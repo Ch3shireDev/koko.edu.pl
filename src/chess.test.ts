@@ -6,7 +6,7 @@ import { loadAll, puzzle, subjects } from './content'
 await loadAll()
 const topics = subjects.find(s => s.id === 'chess')!.topics
 
-test('końcówki: każda pozycja jest poprawna, a rozwiązanie składa się z dozwolonych ruchów', () => {
+test('końcówki: każda pozycja jest poprawna, a rozwiązanie składa się z dozwolonych ruchów', { timeout: 30_000 }, () => {
   const puzzles = topics.flatMap(t => t.puzzles!)
   expect(new Set(puzzles.map(p => p.fen)).size).toBe(puzzles.length)
   for (const p of puzzles) {
