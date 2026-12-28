@@ -339,7 +339,7 @@ progress::-moz-progress-bar { background: var(--accent); }
 .element dl { display: grid; grid-template-columns: auto 1fr; gap: 0 .625rem; align-items: baseline; margin: 0; font-size: .875rem; line-height: 1.35; }
 .element dt { font-size: .75rem; color: var(--muted); }
 .element dd { margin: 0; font-weight: 800; }
-.board { flex: none; width: calc(100% + 2rem); max-width: 26rem; aspect-ratio: 1; margin: 0 -1rem 1rem; }
+.board { flex: none; width: calc(100% + 2rem); max-width: 26rem; aspect-ratio: 1; margin: 0 max(-1rem, (100% - 26rem) / 2) 1rem; }
 .board.small { width: 100%; max-width: 15rem; margin: 0 auto 1rem; border: 2.5px solid var(--ink); }
 /* Panel po złym ruchu zajmuje miejsce Koko i sięga dołu ekranu. */
 .board ~ footer.no { margin-top: auto; }
