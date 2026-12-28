@@ -44,6 +44,14 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 .a-foam .k-left, .a-robot .k-left { animation: flap .3s ease-in-out infinite alternate; }
 .a-foam .k-right, .a-robot .k-right { animation: flap .3s ease-in-out infinite alternate-reverse; }
 
+/* Koko odnosi pudełko, wychodzi za ekran po drugie i wraca na miejsce. */
+.a-hazmat .k-wing { fill: #ffd21f; }
+.a-hazmat .k-body { animation: haul var(--t) ease-in-out both; }
+.a-hazmat .k-torso { animation: waddle .25s ease-in-out 26 alternate; }
+.load { animation: load-up var(--t) step-end both; }
+.first { animation: first var(--t) both; }
+.second { animation: second var(--t) both; }
+
 /* Fizyka. Błysk jest jeden i łagodny, bez migotania. */
 .goggles { animation: goggles var(--t) ease-in-out both; }
 .a-bomb .k-left { animation: press var(--t) ease-in-out both; }
@@ -123,6 +131,11 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 @keyframes colors { 25% { fill: #b78bf0; } 50% { fill: #ff8fc0; } 75% { fill: #ffc34d; } }
 @keyframes s-bubble { from { transform: translateY(12px); opacity: 0; } 40% { opacity: 1; } to { transform: translateY(-22px); opacity: 0; } }
 @keyframes foam { 0%, 18% { transform: scale(.35, 0); } 45% { transform: scale(.8, 1.05); } 70%, 100% { transform: none; } }
+@keyframes haul { 0%, 4% { transform: none; } 15%, 21% { transform: translateX(-81px); } 35%, 38% { transform: translateX(190px); } 53%, 59% { transform: translateX(-81px); } 71%, 100% { transform: none; } }
+@keyframes waddle { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+@keyframes load-up { 0% { opacity: 1; } 17% { opacity: 0; } 36% { opacity: 1; } 55%, 100% { opacity: 0; } }
+@keyframes first { 0%, 16.9% { opacity: 0; transform: translateY(-34px); } 17% { opacity: 1; transform: translateY(-34px); animation-timing-function: ease-in; } 20%, 100% { opacity: 1; transform: none; } }
+@keyframes second { 0%, 54.9% { opacity: 0; transform: translateY(-6px); } 55% { opacity: 1; transform: translateY(-6px); } 57%, 100% { opacity: 1; transform: none; } }
 @keyframes goggles { 0%, 8% { transform: translateY(-32px); } 16%, 100% { transform: none; } }
 @keyframes press { 0%, 18% { transform: rotate(10deg); } 27%, 34% { transform: rotate(-24deg); } 44%, 100% { transform: rotate(0); } }
 @keyframes pressed { 0%, 25%, 42%, 100% { transform: none; } 27%, 34% { transform: translateY(9px); } }

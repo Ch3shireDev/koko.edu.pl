@@ -23,6 +23,13 @@ const bowtie = <path fill="#ef4444" strokeWidth="4" d="M103 142l-15-8v16zm0 0 15
 const table = <><path stroke="#c98b4a" strokeWidth="7" d="M-98 150v36M-26 150v36" /><path fill="#c98b4a" d="M-116 140H-10v10H-116z" /></>
 const flask = <path fill="#e8fbf5" d="M-70 90h20M-66 92v16l-16 24c-3 5 0 8 6 8h32c6 0 9-3 6-8l-16-24V92" />
 const liquid = (color: string) => <path className="liquid" fill={color} strokeWidth="4" d="M-75 124h30l6 9c2 4 0 7-5 7h-32c-5 0-7-3-5-7z" />
+/** Pudełko z niebieskimi kryształami, jak siarczan miedzi. */
+const crate = (x: number, y: number) => (
+  <g transform={`translate(${x} ${y})`} strokeWidth="4">
+    <path fill="#4fc3f7" d="M5 4L3-10l8-8 8 8v14zm24 0V-8l7-7 7 8-1 11z" /><path fill="#8fe0ff" d="M15 4l-1-18 9-10 9 10-1 18z" />
+    <path fill="#d9a566" d="M0 2h48v28H0z" /><path fill="#8fe0ff" strokeWidth="3" d="M24 8l7 8-7 8-7-8z" />
+  </g>
+)
 const tune = (
   <g className="tune-up" strokeWidth="4">
     {[[-120, 60], [-80, 44], [-44, 66]].map(([x, y]) => <path key={x} d={`M${x} ${y}a6 5 0 1 1 0-1V${y - 26}q3 8 11 10`} />)}
@@ -106,6 +113,11 @@ export const SCENES: Record<string, Act[]> = {
         <path className="foam" fill="#ffb3d1" d="M-76 112c-26 2-30-22-14-28-14-16 0-34 16-28 4-20 34-20 36-2 18-4 26 18 12 28 16 8 10 32-12 30z" />
         <path fill="#e8fbf5" d="M-80 104h40M-76 104v36h32v-36" />
       </>,
+    },
+    {
+      name: 'hazmat', left: REACH, look: [-5, 4], held: <g className="load">{crate(-50, 114)}</g>,
+      worn: <><path fill="#ffd21f" fillRule="evenodd" d="M102 8c44 0 52 48 56 86 8 48-14 82-56 82s-66-30-62-76c4-44 22-92 62-92zm1 42c-30 0-44 18-44 42s16 38 44 38 44-14 44-38-14-42-44-42z" /><path strokeWidth="4" d="M103 136v36" /></>,
+      props: <><path fill="#c98b4a" strokeWidth="4" d="M-142 178h70v9h-70z" /><g className="first">{crate(-131, 148)}</g><g className="second">{crate(-131, 118)}</g></>,
     },
   ],
   physics: [
