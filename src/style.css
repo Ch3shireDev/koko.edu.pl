@@ -319,7 +319,7 @@ progress::-moz-progress-bar { background: var(--accent); }
 /* Wewnętrzny div ma pewny rozmiar; elastyczny rodzic zgłasza zapytaniom wysokość 0. */
 .perch { position: relative; flex: 1; }
 .perch div { position: absolute; inset: 0; container-type: size; display: flex; align-items: flex-end; justify-content: flex-end; }
-.perch .koko { display: none; width: min(100cqh, 8rem); margin: 0 .5rem -.5rem 0; }
+.perch .koko { position: relative; display: none; width: min(100cqh, 8rem); margin: 0 .5rem -.5rem 0; }
 @container (min-height: 4.5rem) { .perch .koko { display: block; } }
 .watermark { position: absolute; left: 0; bottom: .5rem; font-size: min(80cqh, 6rem); line-height: 1; opacity: .16; filter: grayscale(.5); }
 @container (max-height: 3.5rem) { .watermark { display: none; } }

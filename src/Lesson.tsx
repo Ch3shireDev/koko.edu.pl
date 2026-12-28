@@ -2,7 +2,7 @@ import { Suspense, lazy, useEffect, useState } from 'react'
 import { Chest } from './Album'
 import { subjects, type Results, type Topic } from './content'
 import { Confetti } from './Confetti'
-import { Because, Choices, Keypad, NextButton, Order, Steps, readingTime } from './Examples'
+import { Because, BusyKoko, Choices, Keypad, NextButton, Order, Steps, readingTime } from './Examples'
 import { log } from './debug'
 import { FigureView } from './FigureView'
 import { Koko } from './Koko'
@@ -196,11 +196,11 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
         </Suspense>
       )}
       {q.place && <PeriodicTable mark={q.element} />}
-      {/* Koko myśli nad zadaniem, jeśli zostało na nią miejsce. */}
+      {/* Koko zajmuje się przedmiotem, jeśli zostało na nią miejsce, zob. Scene.tsx. */}
       <div className="perch" aria-hidden="true">
         <div>
           {topic && <span className="watermark">{topic.icon}</span>}
-          {!answered && <Koko mood="think" />}
+          {!answered && <BusyKoko route={topicOf(q)?.route ?? route} />}
         </div>
       </div>
       {q.moves || q.notes ? null : q.order ? <Order key={`order${s.index}`} question={q} answered={answered} onSubmit={submit} /> : q.parts ? <Because key={`parts${s.index}`} question={q} answered={answered} onSubmit={submit} /> : q.keys && !answered ? <Keypad key={s.index} question={q} onSubmit={submit} /> : <Choices question={q} picked={s.picked} onPick={answer} />}

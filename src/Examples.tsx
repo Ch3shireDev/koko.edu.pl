@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type CSSProperties } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState, type CSSProperties } from 'react'
 import { toQuestion, type Example, type Question, type Topic } from './content'
 import { debug } from './debug'
 import { FigureView } from './FigureView'
@@ -148,6 +148,10 @@ export function Steps({ steps }: { steps: string[] }) {
   return <ol className="steps">{steps.map(step => <li key={step}><span><RichText text={step} /></span></li>)}</ol>
 }
 
+// Scenki to ozdoba: gdy się nie wczytają, zostaje zwykła Koko.
+const Scene = lazy(() => import('./Scene').catch(() => ({ default: (_: { subject: string }) => <Koko mood="think" /> })))
+export const BusyKoko = ({ route }: { route: string }) => <Suspense fallback={<Koko mood="think" />}><Scene subject={route.split('/')[0]} /></Suspense>
+
 /** Wprowadzenie do działu: przykład krok po kroku, a po nim podobny z luką. Nie wpływa na powtórki. */
 export function Intro({ topic, back }: { topic: Topic; back: string }) {
   const examples = topic.examples!
@@ -188,14 +192,14 @@ export function Intro({ topic, back }: { topic: Topic; back: string }) {
         <span>📖 {at.example + 1} z {examples.length}</span>
       </header>
       {trying ? (
-        <Try key={at.example} example={example} last={at.example + 1 === examples.length} onNext={answered} />
+        <Try key={at.example} route={topic.route} example={example} last={at.example + 1 === examples.length} onNext={answered} />
       ) : (
         <>
           <small className="label">Przykład: {example.title}</small>
           <h1 className="question"><RichText text={example.problem} /></h1>
           {example.figure && <FigureView figure={example.figure} />}
           <Steps steps={example.steps.slice(0, at.step + 1)} />
-          <div className="perch" aria-hidden="true"><div><Koko mood={last ? 'happy' : 'think'} /></div></div>
+          <div className="perch" aria-hidden="true"><div><BusyKoko route={topic.route} /></div></div>
           <button className="primary" onClick={() => setAt({ ...at, step: at.step + 1 })}>{last ? 'Teraz ja' : 'Następny krok'}</button>
           <a className="secondary" href={quiz} onClick={leaveTo(quiz)}>Pomiń, od razu quiz</a>
         </>
@@ -204,7 +208,7 @@ export function Intro({ topic, back }: { topic: Topic; back: string }) {
   )
 }
 
-function Try({ example, last, onNext }: { example: Example; last: boolean; onNext: (hit: boolean) => void }) {
+function Try({ route, example, last, onNext }: { route: string; example: Example; last: boolean; onNext: (hit: boolean) => void }) {
   const [picked, setPicked] = useState<number | null>(null)
   const { problem, steps, ...rest } = example.try
   const question = useMemo(() => toQuestion({ id: example.title, level: 2, question: problem, ...rest }), [example])
@@ -215,7 +219,7 @@ function Try({ example, last, onNext }: { example: Example; last: boolean; onNex
       <h1 className="question"><RichText text={problem} /></h1>
       {example.try.figure && <FigureView figure={example.try.figure} />}
       <Steps steps={steps} />
-      <div className="perch" aria-hidden="true"><div>{picked === null && <Koko mood="think" />}</div></div>
+      <div className="perch" aria-hidden="true"><div>{picked === null && <BusyKoko route={route} />}</div></div>
       <Choices question={question} picked={picked} onPick={setPicked} />
       <footer className={picked === null ? '' : ok ? 'ok' : 'no'} aria-live="polite">
         {picked !== null && (

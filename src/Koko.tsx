@@ -9,6 +9,25 @@ const WING = {
   chin: 'M158 122c6-18-4-34-20-34-8 12-4 28 8 38z',
 }
 
+/** Scenka z Scene.tsx: rekwizyty, strój i skrzydła zamiast zwykłej pozy. */
+export type Act = {
+  name: string
+  look?: [number, number]
+  left?: string
+  right?: string
+  /** Rzecz w lewym skrzydle, rusza się razem z nim. */
+  held?: ReactNode
+  /** Strój na tułowiu, pod skrzydłami. */
+  worn?: ReactNode
+  /** Rzecz na oczach. */
+  face?: ReactNode
+  props?: ReactNode
+  /** To, co zasłania Koko, np. wybuch. */
+  front?: ReactNode
+}
+
+const INK = { stroke: '#3b2a2f', strokeWidth: 6, strokeLinecap: 'round', strokeLinejoin: 'round', fill: 'none' } as const
+
 type Look = { body: string; shade: string; wing: string; tail: string; legs?: string; chick?: boolean }
 const PETS: Record<string, Look> = {
   koko: { body: '#fffaf0', shade: '#f0d9b5', wing: '#f8c98b', tail: '#f2a65a' },
@@ -42,14 +61,14 @@ const HANDS: Record<string, ReactNode> = {
  * Maskotka. Pozę daje `mood`, a ruch style.css. `dance` wybiera jeden z trzech tańców radości.
  * Mina `oops` to jej własna wpadka: Koko nigdy nie śmieje się z ucznia.
  */
-export function Koko({ mood = 'happy', dance = 0, wear = progress.profile.wear }: { mood?: Mood; dance?: number; wear?: Profile['wear'] }) {
+export function Koko({ mood = 'happy', dance = 0, wear = progress.profile.wear, act }: { mood?: Mood; dance?: number; act?: Act; wear?: Profile['wear'] }) {
   const pet = PETS[wear.pet ?? 'koko'] ?? PETS.koko
   const hat = HATS[wear.hat ?? '']
   const party = mood === 'cheer' || mood === 'cool'
   const [left, right] = mood === 'cheer' ? WING.up : WING.down
-  const look = mood === 'think' ? [4, -7] : mood === 'peck' ? [0, 5] : [0, 0]
+  const look = act?.look ?? (mood === 'think' ? [4, -7] : mood === 'peck' ? [0, 5] : [0, 0])
   return (
-    <svg className={`koko ${mood} dance${dance % 3}`} viewBox="0 0 200 200" aria-hidden="true">
+    <svg className={`koko ${mood} dance${dance % 3}${act ? ` act a-${act.name}` : ''}`} viewBox="0 0 200 200" aria-hidden="true">
       {party && (
         <g className="confetti" stroke="none">
           {['#ef4444', '#ff9f1c', '#5b4bc4', '#0b7a5e', '#7cc7f2', '#c2185b', '#ffc34d', '#0a7490'].map((c, i) => (
@@ -57,7 +76,8 @@ export function Koko({ mood = 'happy', dance = 0, wear = progress.profile.wear }
           ))}
         </g>
       )}
-      <g className="k-body" stroke="#3b2a2f" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" fill="none">
+      {act?.props && <g {...INK} strokeWidth="5">{act.props}</g>}
+      <g className="k-body" {...INK}>
         <path className="k-tail" fill={pet.tail} d="M48 118C20 112 6 92 12 74c12-2 22 4 28 12-6-16-2-30 10-38 12 6 18 20 18 36z" />
         <g className="k-legs">
           <path strokeWidth="13" d="M82 168v18m-12 4 12-6 12 6M122 168v18m-12 4 12-6 12 6" />
@@ -65,10 +85,11 @@ export function Koko({ mood = 'happy', dance = 0, wear = progress.profile.wear }
         </g>
         <g className="k-torso">
           {!pet.chick && (!hat || wear.hat === 'bow') && <path className="k-comb" fill="#ef4444" d="M76 46C64 30 76 14 90 24c2-20 26-20 28 0 14-10 28 6 14 22z" />}
-          <path fill={pet.body} d="M102 36c34 0 46 26 52 58 8 44-14 78-52 78s-62-28-58-68c4-38 22-68 58-68z" />
+          <path className="k-skin" fill={pet.body} d="M102 36c34 0 46 26 52 58 8 44-14 78-52 78s-62-28-58-68c4-38 22-68 58-68z" />
           <path stroke={pet.shade} d="M78 150q8 8 16 0m14 0q8 8 16 0m-31-14q8 8 16 0" />
-          <path className="k-wing k-left" fill={pet.wing} d={left} />
-          <path className="k-wing k-right" fill={pet.wing} d={mood === 'oops' || mood === 'think' ? WING.chin : right} />
+          {act?.worn}
+          <g className="k-left"><path className="k-wing" fill={pet.wing} d={act?.left ?? left} />{act?.held}</g>
+          <path className="k-wing k-right" fill={pet.wing} d={act?.right ?? (mood === 'oops' || mood === 'think' ? WING.chin : right)} />
           <g fill="#ffb3a7" stroke="none"><circle cx="68" cy="98" r="8" /><circle cx="138" cy="98" r="8" /></g>
           {mood === 'cheer' ? (
             <path d="M72 80q10-16 20 0m22 0q10-16 20 0" />
@@ -88,18 +109,20 @@ export function Koko({ mood = 'happy', dance = 0, wear = progress.profile.wear }
               {mood === 'oops' && <path d="M68 58l18-8m52 8-18-8" />}
             </g>
           )}
-          {wear.extra === 'glasses' && mood !== 'cool' && <path d="M66 76a17 18 0 1 0 34 0 17 18 0 1 0-34 0zm40 0a17 18 0 1 0 34 0 17 18 0 1 0-34 0zm-6 0h6" />}
+          {wear.extra === 'glasses' && mood !== 'cool' && !act?.face && <path d="M66 76a17 18 0 1 0 34 0 17 18 0 1 0-34 0zm40 0a17 18 0 1 0 34 0 17 18 0 1 0-34 0zm-6 0h6" />}
+          {act?.face}
           {!pet.chick && <path className="k-wattle" fill="#ef4444" d="M95 110c-8 16 0 24 8 20 8 4 16-4 8-20z" />}
-          {EXTRAS[wear.extra ?? '']}
+          {!act?.worn && EXTRAS[wear.extra ?? '']}
           {party && <path fill="#b3261e" d="M90 98q13 30 26 0z" />}
           <path className="k-beak" fill="#ff9f1c" d={party ? 'M84 98q19-22 38 0-19 8-38 0z' : 'M86 98q17-18 34 0-17 24-34 0z'} />
           {hat}
-          {HANDS[wear.hand ?? '']}
+          {!act && HANDS[wear.hand ?? '']}
         </g>
         {mood === 'oops' && <path className="k-sweat" fill="#7cc7f2" strokeWidth="4" d="M160 44c-10 14-8 22 0 22s10-8 0-22z" />}
         {mood === 'think' && <g className="k-dots" fill="#fff" strokeWidth="4"><circle cx="152" cy="42" r="5" /><circle cx="167" cy="28" r="7" /><circle cx="186" cy="12" r="9" /></g>}
         {mood === 'sleep' && <g className="k-zzz" strokeWidth="5" stroke="currentColor"><path d="M148 44h12l-12 12h12" /><path d="M166 22h14l-14 14h14" /><path d="M184 0h12l-12 12h12" /></g>}
       </g>
+      {act?.front && <g {...INK} strokeWidth="5">{act.front}</g>}
     </svg>
   )
 }
