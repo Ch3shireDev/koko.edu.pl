@@ -109,6 +109,8 @@ export default function Notes({ notes: text, answered, onReset, onSlip, onDone }
         <details className="hint">
           <summary>📖 Ściąga</summary>
           <Staff notes={SCALE} names />
+          <p>Linie od dołu: <span lang="en"><b>E</b>very <b>G</b>ood <b>H</b>en <b>D</b>oes <b>F</b>ine</span> (każda dobra kura świetnie sobie radzi).</p>
+          <p>Przerwy od dołu: <b lang="en">FACE</b> (twarz).</p>
         </details>
         {onReset && <button onClick={onReset}>⟲ Od początku</button>}
       </div>
