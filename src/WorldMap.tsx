@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import type { Subject, Topic } from './content'
 import { Koko } from './Koko'
-import { MEDALS, mastery, solved, tree, visited } from './plan'
+import { MEDALS, hasAdvanced, mastery, solved, tree, visited } from './plan'
 import { progress, save } from './progress'
 
 /** Krainy kolejnych etapów szkolnych, zawsze w tej kolejności. Klasa w CSS daje kolor lądu. */
@@ -13,7 +13,7 @@ const LANDS = [
 ]
 /** Rzeczy, po których widać, jaki to przedmiot. */
 const THINGS: Record<string, string[]> = {
-  math: ['📐', '🎲'], physics: ['⚡', '🔭'], chemistry: ['⚗️', '🫧'], biology: ['🦋', '🍄'], informatics: ['💾', '🛰️'], chess: ['🏆', '⏱️'],
+  math: ['📐', '🎲'], physics: ['⚡', '🔭'], chemistry: ['⚗️', '🫧'], biology: ['🦋', '🍄'], informatics: ['💾', '🛰️'], chess: ['🏆', '⏱️'], music: ['🎹', '🎻'],
 }
 
 const WIDTH = 320
@@ -80,10 +80,10 @@ export function WorldMap({ subject }: { subject: Subject }) {
         <h1 className="grow">{subject.title}</h1>
         <Koko />
       </header>
-      <div className="levels" role="group" aria-label="Poziom">
+      {hasAdvanced(subject) && <div className="levels" role="group" aria-label="Poziom">
         <button aria-pressed={!advanced} onClick={() => choose(false)}>Podstawowy</button>
         <button aria-pressed={advanced} onClick={() => choose(true)}>Zaawansowany</button>
-      </div>
+      </div>}
       {lands.map((land, l) => {
         const { topics } = land
         const height = TOP + (topics.length - 1) * STEP + 112

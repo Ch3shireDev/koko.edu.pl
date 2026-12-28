@@ -27,6 +27,7 @@ Test dla każdego pomysłu: *czy uczeń może zdobyć nagrodę, niczego nie ćwi
 | Efekt kolekcji | 30 kart z ciekawostkami; puste miejsca w albumie widoczne, powtórki dają kryształy na wybraną kartę (działa) |
 | Mapa krain | Działy leżą na mapie, a etapy szkolne to krainy. Każdy dział, w którym uczeń jeszcze nie był, jest pod chmurami. Rozwiewa je tylko wejście do tego działu. Zaczęte, ukończone (brąz) i zrobione w całości wyglądają inaczej i mają licznik umianych zadań; licznik rośnie tylko za naukę. Nic nie jest zamknięte, testu na przeskok już nie ma. Srebro i złoto za powtórki w terminie (działa) |
 | Wprowadzenie z nagrodą | Przykłady z lukami przed quizem, nieobowiązkowe. 150 punktów za lukę, raz na dział i tylko za komplet, więc samo klikanie nic nie daje (działa) |
+| Czytanie nut na melodiach | Zamiast losowych nut znane utwory. Zła nazwa brzmi źle, a uczeń od razu poprawia; fragment liczy się przy najwyżej 20% pomyłek (działa) |
 | Osiągnięcia | Jawne i ukryte, także za poprawienie własnych błędów |
 | Gorące godziny | Podwójne punkty o stałych, zapowiedzianych porach w ciągu dnia |
 | Jeszcze jedno | Po lekcji największy przycisk to następna lekcja |

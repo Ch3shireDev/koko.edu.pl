@@ -1,0 +1,20 @@
+title: Oda do radości
+description: 'Ludwig van Beethoven, finał IX symfonii. Wszystkie nuty mieszczą się na pięciolinii.'
+icon: 🎆
+phrases:
+  - id: nuty-ode-to-joy-1
+    level: 1
+    notes: h4 h4 c5 d5 d5 c5 h4 a4 g4 g4 a4 h4 h4. a4/8 a4/2
+    explanation: 'Klucz wiolinowy zawija się wokół 2. linii. Tam leży G i od niego najłatwiej liczyć: wyżej są kolejno A, H, C, D.'
+  - id: nuty-ode-to-joy-2
+    level: 1
+    notes: h4 h4 c5 d5 d5 c5 h4 a4 g4 g4 a4 h4 a4. g4/8 g4/2
+    explanation: 'Melodia idzie po sąsiednich dźwiękach. Nuta tuż obok, wyżej lub niżej, to zawsze sąsiednia litera.'
+  - id: nuty-ode-to-joy-3
+    level: 1
+    notes: a4 a4 h4 g4 a4 h4/8 c5/8 h4 g4 a4 h4/8 c5/8 h4 a4 g4 a4 d4/2
+    explanation: 'Ostatnia nuta to skok w dół: D leży tuż pod 1. linią, a wyższe D na 4. linii. Nazwa jest ta sama, bo dzieli je oktawa.'
+  - id: nuty-ode-to-joy-4
+    level: 1
+    notes: h4 h4 c5 d5 d5 c5 h4 a4 g4 g4 a4 h4 a4. g4/8 g4/2
+    explanation: 'Cała melodia z zaledwie sześciu różnych dźwięków. Od 1985 roku to hymn Unii Europejskiej.'

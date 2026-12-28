@@ -168,3 +168,12 @@ Dział z polem `elements` (lista symboli) i `cards` (`nazwa`, `liczba`, `masa`, 
 
 - `board` w zadaniu to pozycja w zapisie FEN, pokazana nad odpowiedziami. Wynik partii ma dwie błędne odpowiedzi zamiast trzech.
 - `puzzles` to zadania z ruchami na szachownicy: `fen`, `moves` (ruchy obu stron w zapisie UCI, pierwszy i ostatni należy do ucznia) i `solution`, czyli to samo w polskim zapisie: K król, H hetman, W wieża, G goniec, S skoczek. `replies` ma dla każdego ruchu ucznia wszystkie złe ruchy z dalszym ciągiem (zaczyna przeciwnik) i skutkiem: `l` wygrywa przeciwnik, `d` remis (oba z tablic końcówek), `a` przewaga przeciwnika, `x` szansa na obronę (oba z oceny silnika).
+
+## Muzyka
+
+Dział z polem `phrases` to jedna melodia. Fragmenty idą po kolei, a każdy ma `id`, `level`, `notes` i `explanation`.
+
+- `notes` to nuty rozdzielone spacją: nazwa z oktawą i długość, np. `g4 h4/8 c5/2.`. `c4` to c¹, `h4` to h¹ (H, nie B). Długość: `/1` cała nuta, `/2` półnuta, bez dopisku ćwierćnuta, `/8` ósemka. Kropka na końcu wydłuża o połowę.
+- Nie ma krzyżyków, bemoli, pauz ani kresek taktowych. Melodię przenieś do tonacji, w której znaki nie są potrzebne.
+- Tylko melodie z domeny publicznej: autor zmarł ponad 70 lat temu albo melodia jest ludowa. Nie przepisuj współczesnych opracowań.
+- Działy układaj od nut na samej pięciolinii do wielu linii dodanych.

@@ -37,7 +37,7 @@ test('seria dni: raz dziennie, mrożenie ratuje przerwę, rekord zostaje', () =>
 test('każdy dział daje lekcję z 10 zadań, najpierw nowych', () => {
   for (const t of subjects.flatMap(s => s.topics)) {
     const skill = { [t.route]: 1.5 } // przy tym poziomie nic nie jest za trudne
-    if (t.exam) continue
+    if (t.exam || t.phrases) continue
     const first = plan(t.route, { cards: {}, skill }, day)
     expect(first.length, t.route).toBe(10)
     const size = (t.tasks?.length ?? 0) + (t.generators?.length ?? 0)
@@ -67,7 +67,7 @@ test('po lekcji: ten sam dział tylko z nowymi zadaniami, nigdy ten sam egzamin'
 
 test('poziom podstawowy: pełne lekcje bez najtrudniejszych zadań, egzamin cały', () => {
   progress.advanced = []
-  for (const t of subjects.flatMap(s => s.topics)) {
+  for (const t of subjects.flatMap(s => s.topics).filter(t => !t.phrases)) {
     const questions = plan(t.route, { cards: {}, skill: { [t.route]: 4 } }, day)
     expect(questions.length, t.route).toBe(t.exam ? t.tasks!.length : 10)
     const hard = new Set(t.tasks?.filter(x => x.level === 3).map(x => x.id))

@@ -1,0 +1,28 @@
+title: Gwiazdka
+description: 'Francuska melodia z XVIII wieku, znana z wariacji Mozarta. Pojawia się C na linii dodanej.'
+icon: ⭐
+phrases:
+  - id: nuty-twinkle-1
+    level: 1
+    notes: c4 c4 g4 g4 a4 a4 g4/2
+    explanation: 'C leży na małej kresce pod pięciolinią. To pierwsza linia dodana u dołu.'
+  - id: nuty-twinkle-2
+    level: 1
+    notes: f4 f4 e4 e4 d4 d4 c4/2
+    explanation: 'Schodzisz po kolei: F między liniami, E na 1. linii, D tuż pod nią i C na linii dodanej.'
+  - id: nuty-twinkle-3
+    level: 1
+    notes: g4 g4 f4 f4 e4 e4 d4/2
+    explanation: 'G jest na 2. linii, a E na 1. linii. F jest między nimi.'
+  - id: nuty-twinkle-4
+    level: 1
+    notes: g4 g4 f4 f4 e4 e4 d4/2
+    explanation: 'To samo co przed chwilą. Rozpoznawanie całych kawałków przyspiesza czytanie.'
+  - id: nuty-twinkle-5
+    level: 1
+    notes: c4 c4 g4 g4 a4 a4 g4/2
+    explanation: 'Początek wraca. Skok z C na G omija trzy dźwięki: D, E i F.'
+  - id: nuty-twinkle-6
+    level: 1
+    notes: f4 f4 e4 e4 d4 d4 c4/2
+    explanation: 'Mozart napisał na ten temat dwanaście wariacji na fortepian.'

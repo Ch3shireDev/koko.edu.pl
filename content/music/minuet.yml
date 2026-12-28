@@ -1,0 +1,20 @@
+title: Menuet z zeszytu Anny Magdaleny Bach
+description: 'Christian Petzold, dawniej przypisywany Bachowi. Od H aż po C nad pięciolinią.'
+icon: 👑
+phrases:
+  - id: nuty-minuet-1
+    level: 2
+    notes: g5 c5/8 d5/8 e5/8 f5/8 g5 c5 c5 a5 f5/8 g5/8 a5/8 h5/8 c6 c5 c5
+    explanation: 'C na 2. linii dodanej u góry i C między 3. a 4. linią dzieli oktawa.'
+  - id: nuty-minuet-2
+    level: 2
+    notes: f5 g5/8 f5/8 e5/8 d5/8 e5 f5/8 e5/8 d5/8 c5/8 h4 c5/8 d5/8 e5/8 c5/8 d5/2.
+    explanation: 'Drugi takt powtarza kształt pierwszego o jeden stopień niżej. Takie powtórzenie nazywa się sekwencją.'
+  - id: nuty-minuet-3
+    level: 2
+    notes: g5 c5/8 d5/8 e5/8 f5/8 g5 c5 c5 a5 f5/8 g5/8 a5/8 h5/8 c6 c5 c5
+    explanation: 'Od F do C idzie się po kolei: 5. linia, nad nią, 1. linia dodana, nad nią, 2. linia dodana.'
+  - id: nuty-minuet-4
+    level: 2
+    notes: f5 g5/8 f5/8 e5/8 d5/8 e5 f5/8 e5/8 d5/8 c5/8 d5 e5/8 d5/8 c5/8 h4/8 c5/2.
+    explanation: 'Dwie linie dodane u góry to A i C, a u dołu C i A.'

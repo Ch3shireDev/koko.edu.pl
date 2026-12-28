@@ -88,7 +88,7 @@ test('zadania z tym samym materiałem idą po kolei', () => {
 })
 
 test('w lekcji nie ma dwóch takich samych zadań, a generator nie wraca pod rząd', { timeout: 30_000 }, () => {
-  for (const topic of subjects.flatMap(s => s.topics))
+  for (const topic of subjects.flatMap(s => s.topics).filter(t => !t.phrases))
     for (const level of [-3, 0, 1, 3])
       for (const known of [false, true])
         for (let run = 0; run < 20; run++) {

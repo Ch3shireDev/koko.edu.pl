@@ -8,13 +8,14 @@ import { FigureView } from './FigureView'
 import { Koko } from './Koko'
 import { leaveTo } from './nav'
 import { ElementCard, PeriodicTable } from './PeriodicTable'
-import { MEDALS, again, choose, isAdaptive, isOpen, mastery, nextRoute, plan, skillIn, topicOf } from './plan'
+import { MEDALS, again, choose, hasAdvanced, isAdaptive, isOpen, mastery, nextRoute, plan, skillIn, topicOf } from './plan'
 import { extendStreak, progress, review, save, today, type Session } from './progress'
 import { ABILITIES, earn, levelOf } from './shop'
 import { bestLevel, points, train } from './skill'
 import { RichText } from './RichText'
 
 const Board = lazy(() => import('./Board'))
+const Notes = lazy(() => import('./Staff'))
 
 const defaultResults: Results = {
   perfect: { emoji: '💎', title: 'Mistrzostwo!', text: 'Perfekcyjny wynik!' },
@@ -59,7 +60,7 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
     const following = nextRoute(route, progress, today())
     const nextTopic = subjects.flatMap(x => x.topics).find(t => t.route === following)
     const subject = route.split('/')[0]
-    const ready = topic && !progress.advanced.includes(subject) && bestLevel(skillIn(route, progress.skill)) === 3
+    const ready = topic && hasAdvanced(subjects.find(x => x.id === subject)!) && !progress.advanced.includes(subject) && bestLevel(skillIn(route, progress.skill)) === 3
     const { xp, points: saldo } = progress.profile
     const level = levelOf(xp)
     const grown = level > levelOf(s.xp ?? xp)
@@ -180,6 +181,11 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
           <Board key={s.index} fen={q.board} moves={q.moves} replies={q.replies} answered={answered} onSlip={() => setS({ ...s, slipped: true })} onDone={hit => answer(hit ? 0 : 1)} />
         </Suspense>
       )}
+      {q.notes && (
+        <Suspense fallback={<div className="staff" />}>
+          <Notes key={s.index} notes={q.notes} answered={answered} onSlip={() => setS({ ...s, slipped: true })} onDone={() => answer(0)} />
+        </Suspense>
+      )}
       {q.place && <PeriodicTable mark={q.element} />}
       {/* Koko myśli nad zadaniem, jeśli zostało na nią miejsce. */}
       <div className="perch" aria-hidden="true">
@@ -188,7 +194,7 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
           {!answered && <Koko mood="think" />}
         </div>
       </div>
-      {q.moves ? null : q.order ? <Order key={`order${s.index}`} question={q} answered={answered} onSubmit={submit} /> : q.parts ? <Because key={`parts${s.index}`} question={q} answered={answered} onSubmit={submit} /> : q.keys && !answered ? <Keypad key={s.index} question={q} onSubmit={submit} /> : <Choices question={q} picked={s.picked} onPick={answer} />}
+      {q.moves || q.notes ? null : q.order ? <Order key={`order${s.index}`} question={q} answered={answered} onSubmit={submit} /> : q.parts ? <Because key={`parts${s.index}`} question={q} answered={answered} onSubmit={submit} /> : q.keys && !answered ? <Keypad key={s.index} question={q} onSubmit={submit} /> : <Choices question={q} picked={s.picked} onPick={answer} />}
       <footer className={answered ? (ok ? 'ok' : 'no') : ''} aria-live="polite">
         {answered && (
           <>

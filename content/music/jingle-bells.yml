@@ -1,0 +1,20 @@
+title: Jingle Bells
+description: 'James Lord Pierpont, 1857. Refren z powtórzeniami i skokami od C do G.'
+icon: 🛷
+phrases:
+  - id: nuty-jingle-bells-1
+    level: 1
+    notes: e4 e4 e4/2 e4 e4 e4/2 e4 g4 c4. d4/8 e4/1
+    explanation: 'E leży na 1. linii. Skok z G na C prowadzi z 2. linii aż na linię dodaną.'
+  - id: nuty-jingle-bells-2
+    level: 1
+    notes: f4 f4 f4. f4/8 f4 e4 e4 e4/8 e4/8 e4 d4 d4 e4 d4/2 g4/2
+    explanation: 'F jest w pierwszej przerwie, licząc od dołu, między 1. a 2. linią.'
+  - id: nuty-jingle-bells-3
+    level: 1
+    notes: e4 e4 e4/2 e4 e4 e4/2 e4 g4 c4. d4/8 e4/1
+    explanation: 'Pusta główka z ogonkiem to półnuta, dwa razy dłuższa od ćwierćnuty. Pusta bez ogonka to cała nuta.'
+  - id: nuty-jingle-bells-4
+    level: 1
+    notes: f4 f4 f4. f4/8 f4 e4 e4 e4/8 e4/8 g4 g4 f4 d4 c4/1
+    explanation: 'Zakończenie schodzi z G przez F i D do C na linii dodanej.'

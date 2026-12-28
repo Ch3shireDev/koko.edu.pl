@@ -33,6 +33,9 @@ export type Generator = {
  * `replies` ma dla każdego ruchu ucznia listę złych ruchów: `zły ruch=dalszy ciąg po przecinku=skutek`. */
 export type Puzzle = { id: string; level: Level; fen: string; moves: string; solution: string; replies: string[] }
 
+/** Fragment melodii do odczytania z pięciolinii. Zapis `notes` opisuje `parseNotes()` w src/notes.ts. */
+export type Phrase = { id: string; level: Level; notes: string; explanation: string }
+
 /** Rzecz do zapamiętania o pierwiastku, z osobnym terminem powtórki. Pytanie układa `drill()` w src/elements.ts. */
 export type Drill = { id: string; level: Level; symbol: string; card: 'nazwa' | 'liczba' | 'masa' | 'miejsce'; pool: string[] }
 
@@ -70,6 +73,8 @@ export type Topic = {
   cards?: Drill['card'][]
   drills?: Drill[]
   puzzles?: Puzzle[]
+  /** Melodia podzielona na fragmenty. Idą po kolei, bez powtórek z innych działów w środku. */
+  phrases?: Phrase[]
 }
 
 export type Subject = {
@@ -109,6 +114,8 @@ export type Question = {
   board?: string
   moves?: string[]
   replies?: string[]
+  /** Nuty, których nazwy uczeń po kolei wybiera. */
+  notes?: string
   /** Symbol pierwiastka, którego kartę pokazujemy po odpowiedzi. */
   element?: string
   /** Pytanie pokazuje miejsce pierwiastka w układzie okresowym. */
@@ -129,7 +136,7 @@ const drills = ({ elements: pool, cards }: Topic): Drill[] | undefined =>
     return { id: `pierwiastek-${symbol}-${card}`, level: card !== 'nazwa' ? 3 : rare ? 2 : 1, symbol, card, pool }
   }))
 
-export const subjects: Subject[] = ['math', 'physics', 'chemistry', 'biology', 'informatics', 'chess'].map(id => {
+export const subjects: Subject[] = ['math', 'physics', 'chemistry', 'biology', 'informatics', 'chess', 'music'].map(id => {
   const subject = files[`../content/${id}/subject.yml`]
   // W yml nazwa pliku to gotowy dział, a obiekt z tytułem to dział do napisania.
   const stages: Subject['stages'] = subject.stages.map(({ topics, ...stage }: { name: string; advanced?: boolean; topics: any[] }) => ({
@@ -150,11 +157,12 @@ export const isLoaded = (subject: string) => loaded.has(subject)
 /** Wczytuje zadania przedmiotu do obiektów ze spisu. Do tego czasu znamy tylko ich id i poziomy. */
 export const load = (subject: string) => (loading[subject] ??= Promise.all(
   subjects.find(s => s.id === subject)!.topics.map(async topic => {
-    const { tasks, generators, puzzles, ...rest } = await full[`../content/${topic.route}.yml`]()
+    const { tasks, generators, puzzles, phrases, ...rest } = await full[`../content/${topic.route}.yml`]()
     Object.assign(topic, rest)
     tasks?.forEach((t: Task, i: number) => Object.assign(topic.tasks![i], t))
     generators?.forEach((g: Generator, i: number) => Object.assign(topic.generators![i], g))
     puzzles?.forEach((p: Puzzle, i: number) => Object.assign(topic.puzzles![i], p))
+    phrases?.forEach((p: Phrase, i: number) => Object.assign(topic.phrases![i], p))
   }),
 ).then(() => { loaded.add(subject) }))
 export const loadAll = () => Promise.all(subjects.map(s => load(s.id)))
@@ -182,6 +190,9 @@ export function puzzle({ id, level, fen, moves, solution, replies }: Puzzle): Qu
   return { id, level, question, board: fen, moves: moves.split(' '), replies, options: ['rozwiązane', 'błąd'], correct: 0, explanation: `Rozwiązanie: ${solution}` }
 }
 
+export const phrase = ({ id, level, notes, explanation }: Phrase, label: string): Question =>
+  ({ id, level, label, notes, question: 'Jak nazywa się ta nuta?', options: ['przeczytane', 'błąd'], correct: 0, explanation })
+
 export function toQuestion(task: Task): Question {
   const { material } = task
   return { ...(material && { material }), ...arrange(task) }
@@ -206,7 +217,7 @@ function arrange(task: Task): Question {
 }
 
 /** To samo zadanie to ten sam tekst i ten sam rysunek. */
-export const same = (a: Question, b: Question) => a.question === b.question && (!a.place || a.element === b.element) && a.board === b.board && a.material?.text === b.material?.text && JSON.stringify(a.figure) === JSON.stringify(b.figure)
+export const same = (a: Question, b: Question) => a.question === b.question && (!a.place || a.element === b.element) && a.board === b.board && a.notes === b.notes && a.material?.text === b.material?.text && JSON.stringify(a.figure) === JSON.stringify(b.figure)
 
 type Vars = Record<string, number | string>
 

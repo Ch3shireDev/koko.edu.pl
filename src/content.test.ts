@@ -31,7 +31,7 @@ test('każdy plik yml jest podpięty do przedmiotu', () => {
     expect(s.title && s.color && s.icon, s.id).toBeTruthy()
     for (const p of s.stages.flatMap(x => x.planned)) expect(p.title && p.description, `${s.id}: ${p.title}`).toBeTruthy()
   }
-  for (const t of topics) expect(t.title && t.description && t.icon && (t.tasks || t.generators || t.elements || t.puzzles), t.route).toBeTruthy()
+  for (const t of topics) expect(t.title && t.description && t.icon && (t.tasks || t.generators || t.elements || t.puzzles || t.phrases), t.route).toBeTruthy()
 })
 
 test('zadania są poprawnie zapisane, bez powtórzonych id i pytań', () => {
@@ -94,7 +94,8 @@ test('długość nie zdradza poprawnej odpowiedzi', () => {
     expect(lengthShare(group, Math.max), `${name}: najdłuższa`).toBeLessThan(0.3)
     expect(lengthShare(group, Math.min), `${name}: najkrótsza`).toBeLessThan(0.3)
   }
-  for (const s of subjects) expect(lengthShare(choices.filter(q => q.subject === s.id), Math.max), s.id).toBeLessThan(0.35)
+  // W muzyce nie ma odpowiedzi do wyboru.
+  for (const s of subjects.filter(s => choices.some(q => q.subject === s.id))) expect(lengthShare(choices.filter(q => q.subject === s.id), Math.max), s.id).toBeLessThan(0.35)
   for (const q of long)
     expect(visibleLength(q.answer), `${q.id}: za długa odpowiedź`).toBeLessThanOrEqual(1.35 * Math.max(...q.wrong.map(visibleLength)))
 })

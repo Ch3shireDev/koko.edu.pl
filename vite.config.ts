@@ -7,11 +7,12 @@ import { parse } from 'yaml'
 const commit = execSync('git rev-parse --short HEAD').toString().trim()
 
 /** Spis działu na start aplikacji: tyle, ile trzeba do medali i powtórek. Reszta przychodzi z przedmiotem. */
-const outline = ({ examples, results: _, tasks, generators, puzzles, ...topic }: any) => ({
+const outline = ({ examples, results: _, tasks, generators, puzzles, phrases, ...topic }: any) => ({
   ...topic,
   ...(examples && { intro: examples.length }),
   ...(tasks && { tasks: tasks.map(({ id, level }: any) => ({ id, level })) }),
   ...(puzzles && { puzzles: puzzles.map(({ id, level }: any) => ({ id, level })) }),
+  ...(phrases && { phrases: phrases.map(({ id, level }: any) => ({ id, level })) }),
   ...(generators && { generators: generators.map(({ id }: any) => ({ id, params: {} })) }),
 })
 

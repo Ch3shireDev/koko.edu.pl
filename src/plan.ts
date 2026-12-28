@@ -1,4 +1,4 @@
-import { generate, narrow, puzzle, same, shuffled, subjects, toQuestion, type Generator, type Question, type Task, type Topic, type Drill, type Puzzle } from './content'
+import { generate, narrow, phrase, puzzle, same, shuffled, subjects, toQuestion, type Generator, type Question, type Task, type Topic, type Drill, type Phrase, type Puzzle, type Subject } from './content'
 import { drill } from './elements'
 import { progress, type Card, type Progress } from './progress'
 import { TARGET, TOO_HARD, bestLevel, chance } from './skill'
@@ -8,12 +8,15 @@ const LENGTH = 10
 const MIXED = 3
 
 type Cards = Record<string, Card>
-type Item = { source: Task | Generator | Drill | Puzzle; topic: Topic }
+type Item = { source: Task | Generator | Drill | Puzzle | Phrase; topic: Topic }
 
-const allOf = (topic: Topic): Item[] => [...(topic.tasks ?? []), ...(topic.generators ?? []), ...(topic.drills ?? []), ...(topic.puzzles ?? [])].map(source => ({ source, topic }))
+const allOf = (topic: Topic): Item[] => [...(topic.tasks ?? []), ...(topic.generators ?? []), ...(topic.drills ?? []), ...(topic.puzzles ?? []), ...(topic.phrases ?? [])].map(source => ({ source, topic }))
 /** Poziom podstawowy pomija najtrudniejsze zadania. Arkusz egzaminu jest zawsze cały. */
 const isAdvanced = (topic: Topic) => progress.advanced.includes(topic.route.split('/')[0])
 const inScope = ({ source, topic }: Item) => topic.exam || !('level' in source) || source.level < 3 || isAdvanced(topic)
+/** Bez najtrudniejszych zadań nie ma czego przełączać. */
+export const hasAdvanced = (subject: Subject) =>
+  subject.stages.some(s => s.advanced) || subject.topics.some(t => allOf(t).some(({ source }) => 'level' in source && source.level === 3))
 const itemsOf = (topic: Topic) => allOf(topic).filter(inScope)
 const items = subjects.flatMap(s => s.topics.flatMap(allOf))
 
@@ -42,8 +45,8 @@ function fresh(item: Item, skill: State['skill'], used: Question[]): Question | 
   }
 }
 
-const make = ({ source }: Item, level: Question['level']): Question =>
-  'params' in source ? generate(narrow(source, level), undefined, level) : 'card' in source ? drill(source, level) : 'moves' in source ? puzzle(source) : toQuestion(source)
+const make = ({ source, topic }: Item, level: Question['level']): Question =>
+  'params' in source ? generate(narrow(source, level), undefined, level) : 'card' in source ? drill(source, level) : 'moves' in source ? puzzle(source) : 'notes' in source ? phrase(source, topic.title) : toQuestion(source)
 const ask = (item: Item, skill: State['skill']) => make(item, levelFor(item, skill))
 const askReview = (item: Item, skill: State['skill']): Question => ({ ...ask(item, skill), label: `Powtórka: ${item.topic.title}` })
 
@@ -135,7 +138,7 @@ export function choose(topic: Topic, { cards, skill }: State, day: number, used:
 }
 
 /** Czy kolejne zadania lekcji wolno wymieniać na lepiej dobrane. */
-export const isAdaptive = (topic: Topic | undefined) => !!topic && !topic.exam
+export const isAdaptive = (topic: Topic | undefined) => !!topic && !topic.exam && !topic.phrases
 
 /** Co robić po lekcji: ten sam dział, dopóki ma nowe lub zaległe zadania, potem powtórki, potem następny dział. */
 export function nextRoute(route: string, p: Known, day: number): string | null {
@@ -155,7 +158,7 @@ export function plan(route: string, state: State, day: number): Question[] {
 
   const subject = subjects.find(s => route.startsWith(`${s.id}/`))!
   const topic = subject.topics.find(t => t.route === route)!
-  if (topic.exam) return itemsOf(topic).map(i => ask(i, skill))
+  if (topic.exam || topic.phrases) return itemsOf(topic).map(i => ask(i, skill))
 
   const mixed = due(cards, day)
     .filter(i => i.topic !== topic && subject.topics.includes(i.topic))

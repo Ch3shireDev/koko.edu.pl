@@ -1,0 +1,20 @@
+title: Poranek
+description: 'Edvard Grieg, muzyka do „Peer Gynta”. Pierwsza linia dodana u góry.'
+icon: 🌅
+phrases:
+  - id: nuty-morning-mood-1
+    level: 2
+    notes: g5 e5 d5 c5 d5 e5
+    explanation: 'G leży tuż nad 5. linią. Do niego nie trzeba jeszcze linii dodanej.'
+  - id: nuty-morning-mood-2
+    level: 2
+    notes: g5 e5 d5 c5 d5/8 e5/8 d5/8 e5/8
+    explanation: 'E w najwyższej przerwie, D na 4. linii i C pod nim.'
+  - id: nuty-morning-mood-3
+    level: 2
+    notes: g5 e5 g5 a5 e5 a5
+    explanation: 'A leży na 1. linii dodanej u góry.'
+  - id: nuty-morning-mood-4
+    level: 2
+    notes: g5 e5 d5 c5/2.
+    explanation: 'W oryginale melodię zaczyna flet, a odpowiada mu obój.'

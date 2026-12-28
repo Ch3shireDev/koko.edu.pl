@@ -1,0 +1,20 @@
+title: Muzyka
+color: '#9a2f6f'
+icon: 🎼
+stages:
+  - name: Na pięciolinii
+    topics:
+      - ode-to-joy
+      - frere-jacques
+      - twinkle
+      - jingle-bells
+      - brahms-lullaby
+      - silent-night
+  - name: Linie dodane
+    topics:
+      - morning-mood
+      - minuet
+      - new-world
+      - prelude-in-c
+      - blue-danube
+      - canon

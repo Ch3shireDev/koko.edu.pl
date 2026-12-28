@@ -1,0 +1,24 @@
+title: Preludium C-dur
+description: 'Johann Sebastian Bach, „Das Wohltemperierte Klavier”, pierwsze takty. Skoki od dołu do góry.'
+icon: 🎹
+phrases:
+  - id: nuty-prelude-in-c-1
+    level: 2
+    notes: c4/8 e4/8 g4/8 c5/8 e5/8 g4/8 c5/8 e5/8
+    explanation: 'C, E i G to akord C-dur, rozłożony na pojedyncze dźwięki. W oryginale każdy taki takt brzmi dwa razy.'
+  - id: nuty-prelude-in-c-2
+    level: 2
+    notes: c4/8 d4/8 a4/8 d5/8 f5/8 a4/8 d5/8 f5/8
+    explanation: 'D pojawia się dwa razy: tuż pod 1. linią i na 4. linii.'
+  - id: nuty-prelude-in-c-3
+    level: 2
+    notes: h3/8 d4/8 g4/8 d5/8 f5/8 g4/8 d5/8 f5/8
+    explanation: 'Najniższe H leży tuż pod 1. linią dodaną u dołu.'
+  - id: nuty-prelude-in-c-4
+    level: 2
+    notes: c4/8 e4/8 g4/8 c5/8 e5/8 g4/8 c5/8 e5/8
+    explanation: 'Wraca akord z początku: C, E, G.'
+  - id: nuty-prelude-in-c-5
+    level: 2
+    notes: c4/8 e4/8 a4/8 e5/8 a5/8 a4/8 e5/8 a5/8
+    explanation: 'Od C na dolnej linii dodanej do A na górnej: cała pięciolinia w pięciu nutach.'

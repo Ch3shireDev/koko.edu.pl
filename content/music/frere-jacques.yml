@@ -1,0 +1,20 @@
+title: Panie Janie
+description: 'Dawna melodia francuska. Dochodzą E i większe skoki.'
+icon: 🔔
+phrases:
+  - id: nuty-frere-jacques-1
+    level: 1
+    notes: g4 a4 h4 g4 g4 a4 h4 g4
+    explanation: 'G, A, H leżą kolejno: na 2. linii, nad nią i na 3. linii.'
+  - id: nuty-frere-jacques-2
+    level: 1
+    notes: h4 c5 d5/2 h4 c5 d5/2
+    explanation: 'H jest na 3., środkowej linii, a D na 4. linii. C mieści się między nimi.'
+  - id: nuty-frere-jacques-3
+    level: 1
+    notes: d5/8 e5/8 d5/8 c5/8 h4 g4 d5/8 e5/8 d5/8 c5/8 h4 g4
+    explanation: 'E leży między 4. a 5. linią, tuż nad D.'
+  - id: nuty-frere-jacques-4
+    level: 1
+    notes: g4 d4 g4/2 g4 d4 g4/2
+    explanation: 'Skok z G na D omija F i E. Dźwięki D, E, F, G to cztery stopnie, więc taki skok nazywa się kwartą.'

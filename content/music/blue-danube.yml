@@ -1,0 +1,28 @@
+title: Nad pięknym modrym Dunajem
+description: 'Johann Strauss syn, 1867. Skoki o ponad oktawę i linie dodane z obu stron.'
+icon: 💃
+phrases:
+  - id: nuty-blue-danube-1
+    level: 2
+    notes: c4 c4 e4 g4 g4/2 g5 g5/2 e5 e5/2
+    explanation: 'Dwa razy G: na 2. linii i tuż nad 5. linią.'
+  - id: nuty-blue-danube-2
+    level: 2
+    notes: c4 c4 e4 g4 g4/2 g5 g5/2 f5 f5/2
+    explanation: 'F na 5. linii leży tuż pod wysokim G.'
+  - id: nuty-blue-danube-3
+    level: 2
+    notes: h3 h3 d4 a4 a4/2 a5 a5/2 f5 f5/2
+    explanation: 'Dwa razy A: między 2. a 3. linią i na 1. linii dodanej u góry.'
+  - id: nuty-blue-danube-4
+    level: 2
+    notes: h3 h3 d4 a4 a4/2 a5 a5/2 e5 e5/2
+    explanation: 'H tuż pod dolną linią dodaną i A na górnej linii dodanej dzielą prawie dwie oktawy.'
+  - id: nuty-blue-danube-5
+    level: 2
+    notes: c4 c4 e4 g4 c5 c5/2 c6 c6/2 g5 g5/2
+    explanation: 'Trzy razy C: na dolnej linii dodanej, między 3. a 4. linią i na 2. linii dodanej u góry.'
+  - id: nuty-blue-danube-6
+    level: 2
+    notes: c4 c4 e4 g4 c5 c5/2 c6 c6/2 a5 a5/2
+    explanation: 'A i C leżą na kolejnych liniach dodanych u góry.'

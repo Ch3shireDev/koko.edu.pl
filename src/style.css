@@ -20,6 +20,7 @@
 .chemistry { --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='42' height='73'%3E%3Cpath d='M21 0v12L0 24.500v24L21 61v12M21 12l21 12.500v24L21 61' fill='none' stroke='%23000' stroke-width='1.500'/%3E%3C/svg%3E"); }
 .biology { --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M8 26Q8 8 26 8 26 26 8 26zM8 26 19 15M38 38q18 0 18 18-18 0-18-18zM38 38l11 11' fill='none' stroke='%23000' stroke-width='1.500'/%3E%3C/svg%3E"); }
 .informatics { --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='92'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.750'%3E%3Cellipse cx='14' cy='14' rx='4.5' ry='7.5' transform='rotate(-8 14 14)'/%3E%3Cpath d='M39 14l4-3.500v15' transform='rotate(6 42 18)'/%3E%3Cellipse cx='70' cy='12' rx='4.5' ry='7.5' transform='rotate(10 70 12)'/%3E%3Cpath d='M17 40l4-3.500v15' transform='rotate(-6 20 44)'/%3E%3Cellipse cx='48' cy='48' rx='4.5' ry='7.5' transform='rotate(8 48 48)'/%3E%3Cpath d='M71 38l4-3.500v15' transform='rotate(-10 74 42)'/%3E%3Cellipse cx='16' cy='74' rx='4.5' ry='7.5' transform='rotate(6 16 74)'/%3E%3Cpath d='M43 74l4-3.500v15' transform='rotate(4 46 78)'/%3E%3Cellipse cx='72' cy='74' rx='4.5' ry='7.5' transform='rotate(-6 72 74)'/%3E%3C/g%3E%3C/svg%3E"); }
+.music { --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='64'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5'%3E%3Cellipse cx='14' cy='26' rx='5' ry='3.500' transform='rotate(-20 14 26)'/%3E%3Cpath d='M19 25V7q1 6 7 9'/%3E%3Cellipse cx='46' cy='56' rx='5' ry='3.500' transform='rotate(-20 46 56)'/%3E%3Cpath d='M51 55V37'/%3E%3C/g%3E%3C/svg%3E"); }
 /* Osobno, bo --accent musi się przeliczyć tam, gdzie zmienia się --color. */
 :root, .themed, .card { --accent: light-dark(var(--color), color-mix(in srgb, var(--color) 45%, white)); }
 
@@ -353,6 +354,28 @@ progress::-moz-progress-bar { background: var(--accent); }
 footer.no.slip { padding: .75rem 1rem 0; }
 .replay { padding: .25rem .625rem; font-weight: 800; color: var(--text); background: var(--card); border: 2px solid var(--ink); border-radius: .75rem; }
 .rewind { grid-template-columns: 1fr 1fr; }
+/* Czytanie nut, zob. Staff.tsx. Koło jest pod kciukiem, za wolnym miejscem dla Koko. */
+.staff { flex: none; display: block; width: 100%; max-width: 26rem; min-height: 6rem; margin: 0 auto; border: 2.5px solid var(--ink); border-radius: 1.125rem; background: var(--card); color: var(--text); }
+.staff path { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; }
+.staff .line { stroke: var(--muted); stroke-width: 1.25; }
+.staff .clef path { stroke-width: 2.75; }
+.staff .open { fill: var(--card); stroke: currentColor; stroke-width: 2.25; }
+.staff .spot { fill: var(--accent); opacity: .16; }
+.staff .now { color: var(--accent); }
+.staff .read { color: var(--good); }
+.staff .missed { color: var(--bad); }
+.staff :is(circle, .head:not(.open), text) { fill: currentColor; }
+.staff text { font-size: 14px; font-weight: 800; text-anchor: middle; }
+.tune { transition: transform .2s; }
+.where { min-height: 1.625rem; margin-top: .375rem; font-weight: 700; color: var(--text); }
+.wheel { --size: clamp(13rem, 38dvh, 17rem); order: 1; flex: none; position: relative; width: var(--size); height: var(--size); margin: 0 auto var(--edge); }
+.wheel > * { position: absolute; inset: 0; margin: auto; }
+.wheel span { width: fit-content; height: fit-content; font-weight: 800; color: var(--muted); }
+.wheel button { --out: calc(var(--size) / 2 - 1.75rem); width: 3.5rem; height: 3.5rem; padding: 0; border: 2.5px solid var(--ink); border-radius: 50%; font-size: 1.375rem; font-weight: 900; color: var(--text); background: var(--card); box-shadow: 0 4px 0 var(--ink); transform: rotate(var(--turn)) translateY(calc(-1 * var(--out))) rotate(calc(-1 * var(--turn))); }
+.wheel button:active { background: color-mix(in srgb, var(--accent) 30%, var(--card)); }
+.wheel .bad { border-color: var(--bad); color: var(--bad); background: var(--bad-bg); box-shadow: none; }
+.wheel .right { border-color: var(--good); background: var(--good-bg); }
+.wheel [data-right] { outline: 3px dashed var(--good); }
 .promote { grid-template-columns: repeat(4, 1fr); }
 .promote, .rewind { display: grid; position: relative; z-index: 1; }
 .rewind button:disabled { opacity: .45; }

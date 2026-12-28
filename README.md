@@ -2,7 +2,7 @@
 
 Darmowa platforma do nauki przedmiotów ścisłych przez rozwiązywanie wielu krótkich zadań. Ma wciągać jak gra i uczyć jak dobry korepetytor.
 
-**Stan:** nowa aplikacja (React, PWA, działa offline) ma ponad 4600 zadań i prawie 700 generatorów w 220 działach, od klasy 4 do matury. W chemii jest trening całego układu okresowego. Na próbę są też końcówki szachowe. Ponad 600 z nich ma rysunek, wykres lub schemat. Są przykłady krok po kroku, krótkie lekcje, trudność dobierana do ucznia, powtórki w odstępach, seria dni i kopia postępu. Działy tworzą mapę krain z medalami, a za naukę są skrzynki z kartami do albumu. Maskotką jest kura Koko.
+**Stan:** nowa aplikacja (React, PWA, działa offline) ma ponad 4600 zadań i prawie 700 generatorów w 220 działach, od klasy 4 do matury. W chemii jest trening całego układu okresowego. Na próbę są też końcówki szachowe i czytanie nut na znanych melodiach. Ponad 600 z nich ma rysunek, wykres lub schemat. Są przykłady krok po kroku, krótkie lekcje, trudność dobierana do ucznia, powtórki w odstępach, seria dni i kopia postępu. Działy tworzą mapę krain z medalami, a za naukę są skrzynki z kartami do albumu. Maskotką jest kura Koko.
 
 ## Założenia
 
