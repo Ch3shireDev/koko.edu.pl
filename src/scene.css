@@ -87,14 +87,14 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 .act .fallen { transform-box: view-box; transform-origin: -103px 128px; animation: fallen var(--t) ease-in both; }
 
 /* Biologia */
-.a-sundew .k-body { animation: eaten var(--t) ease-in-out both; }
-.a-sundew .k-eyes { animation: stunned-late var(--t) both; }
+.a-flytrap .k-body { animation: eaten var(--t) ease-in-out both; }
+.a-flytrap .k-eyes { animation: stunned-late var(--t) both; }
 .can { animation: can var(--t) step-end both; }
-.act .sundew { transform-box: view-box; transform-origin: -90px 158px; animation: sundew var(--t) ease-in-out both; }
+.act .flytrap { transform-box: view-box; transform-origin: -90px 158px; animation: flytrap var(--t) ease-in-out both; }
 .act :is(.jaw-left, .jaw-right) { --open: -30deg; transform-box: view-box; transform-origin: -90px 104px; transform: rotate(var(--open)); animation: jaw var(--t) ease-in-out both; }
 .act .jaw-right { --open: 30deg; }
 .feathers path { opacity: 0; animation: feather var(--t) ease-out both; }
-.a-sundew .k-left { animation: watering var(--t) ease-in-out both; }
+.a-flytrap .k-left { animation: watering var(--t) ease-in-out both; }
 .rain { opacity: 0; animation: raining var(--t) both; }
 .rain path { animation: rain .6s linear infinite; }
 .rain path:nth-child(2) { animation-delay: -.2s; }
@@ -166,8 +166,8 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 @keyframes watering { 0%, 6% { transform: none; } 11%, 30% { transform: rotate(-9deg); } 40%, 52% { transform: rotate(22deg); } 60%, 100% { transform: rotate(8deg); } }
 @keyframes raining { 0%, 9% { opacity: 0; } 11%, 28% { opacity: 1; } 31%, 100% { opacity: 0; } }
 @keyframes rain { from { transform: none; } to { transform: translateY(56px); } }
-@keyframes sundew { 0%, 12% { transform: scale(0); } 24%, 29% { transform: scale(.3); } 38% { transform: scale(1.08); } 41% { transform: none; } 47% { transform: rotate(-16deg); } 52%, 57% { transform: rotate(74deg) scale(2); } 64%, 80% { transform: scale(1.08); } 83% { transform: rotate(-8deg); } 86%, 100% { transform: none; } }
-@keyframes jaw { 0%, 37% { transform: none; } 42% { transform: rotate(var(--open)); } 47%, 50% { transform: rotate(calc(var(--open) * 1.6)); } 52.5%, 63% { transform: none; } 66%, 70%, 74%, 78% { transform: rotate(calc(var(--open) * .25)); } 68%, 72%, 76%, 81% { transform: none; } 84% { transform: rotate(calc(var(--open) * 1.5)); } 92%, 100% { transform: rotate(var(--open)); } }
+@keyframes flytrap { 0%, 12% { transform: scale(0); } 24%, 29% { transform: scale(.3); } 38% { transform: scale(1.08); } 41% { transform: none; } 47% { transform: rotate(-16deg); } 52%, 57% { transform: rotate(74deg) scale(2); } 64%, 80% { transform: scale(1.08); } 83% { transform: rotate(-8deg); } 86%, 100% { transform: none; } }
+@keyframes jaw { 0%, 37% { transform: none; } 42% { transform: rotate(var(--open)); } 47% { transform: rotate(calc(var(--open) * 1.6)); } 50% { transform: rotate(var(--open)); } 52.5%, 63% { transform: none; } 66%, 70%, 74%, 78% { transform: rotate(calc(var(--open) * .25)); } 68%, 72%, 76%, 81% { transform: none; } 84% { transform: rotate(calc(var(--open) * 1.5)); } 92%, 100% { transform: rotate(var(--open)); } }
 @keyframes eaten { 0%, 40% { transform: none; opacity: 1; } 43%, 47% { transform: translateX(7px) rotate(3deg); } 45%, 49% { transform: translateX(3px) rotate(-1deg); } 53% { transform: none; opacity: 1; } 56% { transform: translate(-10px, -40px) scale(.4); opacity: 1; } 56.1%, 83% { transform: translate(-190px, -130px) scale(.2) rotate(-50deg); opacity: 0; } 83.1% { opacity: 1; } 87% { transform: translate(-90px, -72px) scale(.6) rotate(-25deg); } 91% { transform: none; } 93% { transform: scale(1.12, .84); } 96%, 100% { transform: none; opacity: 1; } }
 @keyframes can { 0% { opacity: 1; } 56%, 100% { opacity: 0; } }
 @keyframes stunned-late { 0%, 90%, 94%, 98%, 100% { transform: none; } 92%, 96% { transform: scaleY(.08); } }

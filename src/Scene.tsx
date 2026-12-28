@@ -30,12 +30,12 @@ const crate = (x: number, y: number) => (
     <path fill="#d9a566" d="M0 2h48v28H0z" /><path fill="#8fe0ff" strokeWidth="3" d="M24 8l7 8-7 8-7-8z" />
   </g>
 )
-/** Lewa połowa paszczy rosiczki, z lepkimi włoskami zamiast zębów. Prawa to jej odbicie. */
-const jaw = (
+/** Lewa połowa paszczy muchołówki. Prawa to jej odbicie z zębami niżej o `shift`, żeby się zazębiały. */
+const jaw = (shift = 0) => (
   <>
     <path fill="#5cb85c" d="M-90 104C-138 104-142 20-90 16z" />
     <path fill="#e0445e" strokeWidth="4" d="M-90 104c-18-8-18-80 0-88z" />
-    {[30, 46, 62, 78].map(y => <g key={y} strokeWidth="3"><path d={`M-94 ${y}h14`} /><circle fill="#ff8fc0" cx="-78" cy={y} r="4.500" /></g>)}
+    {[24, 42, 60, 78].map(y => <path key={y} fill="#fffaf0" strokeWidth="3" d={`M-99 ${y + shift - 7}q14 1 25 9-13 4-25 5z`} />)}
     <circle fill="#fff" strokeWidth="4" cx="-114" cy="50" r="9" /><circle fill="#3b2a2f" stroke="none" cx="-111" cy="50" r="4" /><path d="M-126 38l20 5" />
   </>
 )
@@ -200,14 +200,14 @@ export const SCENES: Record<string, Act[]> = {
   ],
   biology: [
     {
-      name: 'sundew', left: REACH, look: [-6, 2],
+      name: 'flytrap', left: REACH, look: [-6, 2],
       held: <g className="can" transform="translate(-4 0)"><path fill="#7cc7f2" d="M-24 100l-24-14m-8 6 12-14" /><path fill="#2f7dd1" d="M-26 94H8v32h-34z" /><path d="M-18 92c0-16 20-16 20 0" /></g>,
       front: <>
-        <g className="sundew">
+        <g className="flytrap">
           <path stroke="#2e8b57" strokeWidth="10" d="M-90 160v-58" />
           <path fill="#5cb85c" strokeWidth="4" d="M-90 150c-26 4-34-10-32-18 16-2 30 4 32 18zm0-6c22 0 28-12 26-20-14 0-24 6-26 20z" />
-          <g className="jaw-left">{jaw}</g>
-          <g className="jaw-right"><g transform="matrix(-1 0 0 1 -180 0)" style={{ transformBox: 'view-box' }}>{jaw}</g></g>
+          <g className="jaw-left">{jaw()}</g>
+          <g className="jaw-right"><g transform="matrix(-1 0 0 1 -180 0)" style={{ transformBox: 'view-box' }}>{jaw(9)}</g></g>
         </g>
         <path fill="#d9743a" d="M-112 156h44v10h-44zm5 10h34l-5 22h-24z" />
         <g className="rain" fill="#7cc7f2" strokeWidth="2">{[-84, -74, -64].map(x => <path key={x} d={`M${x} 92c-5 8-4 12 0 12s5-4 0-12z`} />)}</g>
