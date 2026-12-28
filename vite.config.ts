@@ -52,7 +52,7 @@ export default defineConfig({
         display: 'fullscreen',
         theme_color: '#5b4bc4',
         background_color: '#fdf9f0',
-        // Tło sięga krawędzi, a kurak mieści się w bezpiecznym kole, więc ta sama ikona służy też jako maskable.
+        // Tło sięga krawędzi, a twarz i grzebień Koko mieszczą się w bezpiecznym kole, więc ta sama ikona służy też jako maskable.
         icons: [192, 512].map(n => ({ src: `/icon-${n}.png`, sizes: `${n}x${n}`, type: 'image/png', purpose: 'any maskable' as const })),
       },
     }),

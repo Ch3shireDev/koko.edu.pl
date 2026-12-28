@@ -4,7 +4,7 @@ Platforma edukacyjna (matematyka, fizyka, chemia, biologia, informatyka) z ostr�
 
 ## Stan
 
-React, TypeScript i Vite, PWA działająca w pełni offline. Na start wczytuje się tylko spis działów, a zadania przedmiotu po jego otwarciu (`load()` w `src/content.ts`). Układanie lekcji i powtórek jest w `src/plan.ts`, a pamięć zadań, seria dni i zapis w `src/progress.ts`. Skrzynki i kryształy są w `src/loot.ts`. Maskotka to kura Koko (`src/Koko.tsx`), a na ikonie aplikacji jest biała kurka z bliska (`public/icon.svg`, z niego są PNG).
+React, TypeScript i Vite, PWA działająca w pełni offline. Na start wczytuje się tylko spis działów, a zadania przedmiotu po jego otwarciu (`load()` w `src/content.ts`). Układanie lekcji i powtórek jest w `src/plan.ts`, a pamięć zadań, seria dni i zapis w `src/progress.ts`. Skrzynki i kryształy są w `src/loot.ts`. Maskotka to kura Koko (`src/Koko.tsx`), a na ikonie aplikacji jest ta sama Koko z bliska (`public/icon.svg`, kształty z `src/Koko.tsx`, z niego są PNG i ICO).
 
 Mapę przedmiotu rysuje `src/WorldMap.tsx`: `requires` decyduje tylko o kolejności i podpowiedziach, a wejść można wszędzie. Chmury („Nieznany teren”) ma każdy dział, w którym uczeń jeszcze nie był (`visited()` w `src/plan.ts`); wejście odkrywa tylko ten jeden. Zaczęty dział pokazuje licznik umianych zadań („9 z 23”), ukończony (od brązu) jest zielony, a zrobiony co do zadania złoty. Dział z `examples` ma ekran wyboru (`src/TopicPage.tsx`): nieobowiązkowe Wprowadzenie (`Intro` w `src/Examples.tsx`) i Quiz. Poziom ucznia w dziale liczy `src/skill.ts` (jak Elo, zapis tylko w telefonie), a kolejne zadanie wybiera `choose()` w `src/plan.ts` po każdej odpowiedzi.
 
