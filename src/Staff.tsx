@@ -77,10 +77,10 @@ export default function Notes({ notes: text, answered, onSlip, onDone }: { notes
   const right = nameOf(step)
 
   const pick = (name: string) => {
-    if (answered || now >= notes.length || wrong.includes(name)) return
+    if (answered || now >= notes.length) return
     play(midiOf(nearest(name, step)))
     if (name !== right) {
-      setWrong([...wrong, name])
+      setWrong([...wrong.filter(n => n !== name), name]) // ta sama zła nazwa gra znowu, ale nie liczy się drugi raz
       if (!wrong.length) {
         setMissed([...missed, now])
         if (missed.length + 1 > notes.length * ALLOWED) onSlip()
@@ -111,7 +111,7 @@ export default function Notes({ notes: text, answered, onSlip, onDone }: { notes
       </details>
       <div className="wheel" role="group" aria-label="Nazwa nuty">
         {NAMES.map((name, i) => (
-          <button key={name} style={{ '--turn': `${(i * 360) / 7}deg` } as React.CSSProperties} aria-disabled={wrong.includes(name)}
+          <button key={name} style={{ '--turn': `${(i * 360) / 7}deg` } as React.CSSProperties}
             data-right={(debug.answers && name === right) || undefined}
             className={wrong.includes(name) ? 'bad' : wrong.length > 1 && name === right ? 'right' : ''} onClick={() => pick(name)}>{name}</button>
         ))}
