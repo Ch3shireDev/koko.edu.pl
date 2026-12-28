@@ -87,13 +87,18 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 .act .fallen { transform-box: view-box; transform-origin: -103px 128px; animation: fallen var(--t) ease-in both; }
 
 /* Biologia */
-.a-garden .k-left { animation: watering var(--t) ease-in-out both; }
+.a-sundew .k-body { animation: eaten var(--t) ease-in-out both; }
+.a-sundew .k-eyes { animation: stunned-late var(--t) both; }
+.can { animation: can var(--t) step-end both; }
+.act .sundew { transform-box: view-box; transform-origin: -90px 158px; animation: sundew var(--t) ease-in-out both; }
+.act :is(.jaw-left, .jaw-right) { --open: -30deg; transform-box: view-box; transform-origin: -90px 104px; transform: rotate(var(--open)); animation: jaw var(--t) ease-in-out both; }
+.act .jaw-right { --open: 30deg; }
+.feathers path { opacity: 0; animation: feather var(--t) ease-out both; }
+.a-sundew .k-left { animation: watering var(--t) ease-in-out both; }
 .rain { opacity: 0; animation: raining var(--t) both; }
 .rain path { animation: rain .6s linear infinite; }
 .rain path:nth-child(2) { animation-delay: -.2s; }
 .rain path:nth-child(3) { animation-delay: -.4s; }
-.plant { transform-origin: 50% 100%; animation: grow var(--t) ease-in-out both; }
-.bloom { transform-origin: 50% 50%; animation: bloom var(--t) cubic-bezier(.3, 1.6, .6, 1) both; }
 .a-microscope .k-torso { animation: peer var(--t) ease-in-out both; }
 .amoeba { transform-origin: 50% 50%; animation: amoeba 2.6s ease-in-out infinite alternate; }
 .flying { animation: flying var(--t) ease-in-out both; }
@@ -158,11 +163,15 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 @keyframes hop { 0%, 26%, 32%, 100% { transform: none; } 29% { transform: translateY(-9px); } }
 @keyframes attack { 0%, 25% { transform: translateX(16px); } 40%, 100% { transform: none; } }
 @keyframes fallen { 0%, 38% { transform: none; } 46% { transform: rotate(-90deg); } 49% { transform: rotate(-80deg); } 52%, 100% { transform: rotate(-90deg); } }
-@keyframes watering { 0%, 8% { transform: none; } 16%, 48% { transform: rotate(-9deg); } 60%, 100% { transform: rotate(8deg); } }
-@keyframes raining { 0%, 14% { opacity: 0; } 17%, 46% { opacity: 1; } 49%, 100% { opacity: 0; } }
+@keyframes watering { 0%, 6% { transform: none; } 11%, 30% { transform: rotate(-9deg); } 40%, 52% { transform: rotate(22deg); } 60%, 100% { transform: rotate(8deg); } }
+@keyframes raining { 0%, 9% { opacity: 0; } 11%, 28% { opacity: 1; } 31%, 100% { opacity: 0; } }
 @keyframes rain { from { transform: none; } to { transform: translateY(56px); } }
-@keyframes grow { 0%, 25% { transform: scale(.3, .15); } 65%, 100% { transform: none; } }
-@keyframes bloom { 0%, 62% { transform: scale(0); } 72%, 100% { transform: none; } }
+@keyframes sundew { 0%, 12% { transform: scale(0); } 24%, 29% { transform: scale(.3); } 38% { transform: scale(1.08); } 41% { transform: none; } 47% { transform: rotate(-16deg); } 52%, 57% { transform: rotate(74deg) scale(2); } 64%, 80% { transform: scale(1.08); } 83% { transform: rotate(-8deg); } 86%, 100% { transform: none; } }
+@keyframes jaw { 0%, 37% { transform: none; } 42% { transform: rotate(var(--open)); } 47%, 50% { transform: rotate(calc(var(--open) * 1.6)); } 52.5%, 63% { transform: none; } 66%, 70%, 74%, 78% { transform: rotate(calc(var(--open) * .25)); } 68%, 72%, 76%, 81% { transform: none; } 84% { transform: rotate(calc(var(--open) * 1.5)); } 92%, 100% { transform: rotate(var(--open)); } }
+@keyframes eaten { 0%, 40% { transform: none; opacity: 1; } 43%, 47% { transform: translateX(7px) rotate(3deg); } 45%, 49% { transform: translateX(3px) rotate(-1deg); } 53% { transform: none; opacity: 1; } 56% { transform: translate(-10px, -40px) scale(.4); opacity: 1; } 56.1%, 83% { transform: translate(-190px, -130px) scale(.2) rotate(-50deg); opacity: 0; } 83.1% { opacity: 1; } 87% { transform: translate(-90px, -72px) scale(.6) rotate(-25deg); } 91% { transform: none; } 93% { transform: scale(1.12, .84); } 96%, 100% { transform: none; opacity: 1; } }
+@keyframes can { 0% { opacity: 1; } 56%, 100% { opacity: 0; } }
+@keyframes stunned-late { 0%, 90%, 94%, 98%, 100% { transform: none; } 92%, 96% { transform: scaleY(.08); } }
+@keyframes feather { 0%, 82% { opacity: 0; transform: none; } 84% { opacity: 1; } 100% { opacity: 0; transform: translateY(70px) rotate(60deg); } }
 @keyframes peer { 0%, 100% { transform: none; } 14%, 45%, 60%, 88% { transform: rotate(-12deg); } 52% { transform: rotate(-3deg); } }
 @keyframes amoeba { from { transform: rotate(-12deg) scale(.95, 1.05); } to { transform: rotate(14deg) translateX(4px) scale(1.08, .92); } }
 @keyframes flying { 0% { transform: translate(-260px, 40px); } 18% { transform: translate(-190px, -40px); } 34% { transform: translate(-120px, 30px); } 48% { transform: translate(-60px, -50px); } 60%, 88% { transform: none; } 100% { transform: translate(-90px, -60px); } }

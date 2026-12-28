@@ -30,6 +30,15 @@ const crate = (x: number, y: number) => (
     <path fill="#d9a566" d="M0 2h48v28H0z" /><path fill="#8fe0ff" strokeWidth="3" d="M24 8l7 8-7 8-7-8z" />
   </g>
 )
+/** Lewa połowa paszczy rosiczki, z lepkimi włoskami zamiast zębów. Prawa to jej odbicie. */
+const jaw = (
+  <>
+    <path fill="#5cb85c" d="M-90 104C-138 104-142 20-90 16z" />
+    <path fill="#e0445e" strokeWidth="4" d="M-90 104c-18-8-18-80 0-88z" />
+    {[30, 46, 62, 78].map(y => <g key={y} strokeWidth="3"><path d={`M-94 ${y}h14`} /><circle fill="#ff8fc0" cx="-78" cy={y} r="4.500" /></g>)}
+    <circle fill="#fff" strokeWidth="4" cx="-114" cy="50" r="9" /><circle fill="#3b2a2f" stroke="none" cx="-111" cy="50" r="4" /><path d="M-126 38l20 5" />
+  </>
+)
 const tune = (
   <g className="tune-up" strokeWidth="4">
     {[[-120, 60], [-80, 44], [-44, 66]].map(([x, y]) => <path key={x} d={`M${x} ${y}a6 5 0 1 1 0-1V${y - 26}q3 8 11 10`} />)}
@@ -191,12 +200,18 @@ export const SCENES: Record<string, Act[]> = {
   ],
   biology: [
     {
-      name: 'garden', left: REACH, look: [-6, 4],
-      held: <g transform="translate(-4 0)"><path fill="#7cc7f2" d="M-24 100l-24-14m-8 6 12-14" /><path fill="#2f7dd1" d="M-26 94H8v32h-34z" /><path d="M-18 92c0-16 20-16 20 0" /></g>,
-      props: <>
-        <g className="plant"><path stroke="#2e8b57" strokeWidth="7" d="M-64 160v-36" /><path fill="#5cb85c" strokeWidth="4" d="M-64 150c-20 2-24-12-22-18 14 0 22 6 22 18zm0-6c16 0 20-10 18-16-12 0-18 6-18 16z" /><g className="bloom" fill="#ff8fc0" strokeWidth="4"><circle cx="-76" cy="114" r="8" /><circle cx="-52" cy="114" r="8" /><circle cx="-64" cy="104" r="8" /><circle cx="-64" cy="124" r="8" /><circle fill="#ffc34d" cx="-64" cy="114" r="7" /></g></g>
-        <path fill="#d9743a" d="M-86 156h44v10h-44zm5 10h34l-5 22h-24z" />
-        <g className="rain" fill="#7cc7f2" strokeWidth="2">{[-70, -60, -50].map(x => <path key={x} d={`M${x} 92c-5 8-4 12 0 12s5-4 0-12z`} />)}</g>
+      name: 'sundew', left: REACH, look: [-6, 2],
+      held: <g className="can" transform="translate(-4 0)"><path fill="#7cc7f2" d="M-24 100l-24-14m-8 6 12-14" /><path fill="#2f7dd1" d="M-26 94H8v32h-34z" /><path d="M-18 92c0-16 20-16 20 0" /></g>,
+      front: <>
+        <g className="sundew">
+          <path stroke="#2e8b57" strokeWidth="10" d="M-90 160v-58" />
+          <path fill="#5cb85c" strokeWidth="4" d="M-90 150c-26 4-34-10-32-18 16-2 30 4 32 18zm0-6c22 0 28-12 26-20-14 0-24 6-26 20z" />
+          <g className="jaw-left">{jaw}</g>
+          <g className="jaw-right"><g transform="matrix(-1 0 0 1 -180 0)" style={{ transformBox: 'view-box' }}>{jaw}</g></g>
+        </g>
+        <path fill="#d9743a" d="M-112 156h44v10h-44zm5 10h34l-5 22h-24z" />
+        <g className="rain" fill="#7cc7f2" strokeWidth="2">{[-84, -74, -64].map(x => <path key={x} d={`M${x} 92c-5 8-4 12 0 12s5-4 0-12z`} />)}</g>
+        <g className="feathers" fill="#fffaf0" strokeWidth="3"><path d="M-84 20q14-16 26-8-8 14-26 8z" /><path d="M-100 16q-14-14-24-4 8 12 24 4z" /></g>
       </>,
     },
     {
