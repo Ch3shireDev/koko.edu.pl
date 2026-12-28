@@ -1,0 +1,336 @@
+title: Wzory i proste równania
+description: Wyrażenia z literami i pierwsze równania.
+icon: 🧩
+requires:
+  - natural-operations
+
+examples:
+  - title: Działanie odwrotne
+    for: [simple-equations-02, simple-equations-03, simple-equations-04, simple-equations-07, equation-bracket-division]
+    problem: 'Rozwiąż równanie: $x : 4 - 3 = 2$'
+    steps:
+      - 'Zakrywamy $x : 4$. Coś minus 3 daje 2, więc $x : 4 = 5$.'
+      - Liczba podzielona przez 4 daje 5, więc $x = 5 \cdot 4 = 20$.
+      - 'Sprawdzamy: $20 : 4 - 3 = 5 - 3 = 2$.'
+    try:
+      problem: 'Rozwiąż równanie: $(x + 5) : 3 = 6$'
+      steps:
+        - Zakrywamy nawias. Coś podzielone przez 3 daje 6, więc $x + 5 = 18$.
+        - $x = 18 - 5 = \boxed{?}$
+      answer: '13'
+      wrong:
+        - '1'
+        - '18'
+        - '23'
+      explanation: 'Sprawdzenie: $(13 + 5) : 3 = 18 : 3 = 6$.'
+
+  - title: Zapis z literą
+    for: [simple-equations-05, simple-equations-06, simple-equations-10, simple-equations-16]
+    problem: Bilet do kina kosztuje $b$ zł, a popcorn 12 zł. Zapisz cenę 3 biletów i popcornu.
+    steps:
+      - Trzy bilety kosztują $3 \cdot b$, w skrócie $3b$.
+      - 'Dodajemy popcorn: $3b + 12$.'
+    try:
+      problem: W paczce jest $c$ ciastek. Kupujesz 4 paczki i zjadasz 5 ciastek. Ile ciastek zostało?
+      steps:
+        - W 4 paczkach jest $4c$ ciastek.
+        - 'Odejmujemy zjedzone: $\boxed{?}$'
+      answer: $4c - 5$
+      wrong:
+        - $4c + 5$
+        - $4(c - 5)$
+        - $5c - 4$
+      explanation: Zapis $4(c - 5)$ oznaczałby, że z każdej paczki znika po 5 ciastek.
+
+tasks:
+  - id: simple-equations-01
+    level: 1
+    question: Masz $m$ lat, a siostra jest o 4 lata młodsza. Ile lat ma siostra?
+    answer: $m - 4$
+    wrong:
+      - $4 - m$
+      - $m + 4$
+      - '$m : 4$'
+    explanation: „O 4 młodsza” to odejmowanie od twojego wieku. Dla $m = 12$ siostra ma 8 lat.
+
+  - id: simple-equations-02
+    level: 1
+    question: 'Rozwiąż równanie: $x + 17 = 40$'
+    answer: $23$
+    wrong:
+      - $27$
+      - $33$
+      - $57$
+    explanation: 'Odejmujemy: $40 - 17 = 23$. Sprawdzenie: $23 + 17 = 40$.'
+
+  - id: simple-equations-03
+    level: 1
+    question: 'Rozwiąż równanie: $6 \cdot x = 42$'
+    answer: $7$
+    wrong:
+      - $8$
+      - $36$
+      - $48$
+    explanation: 'Działanie odwrotne do mnożenia to dzielenie: $42 : 6 = 7$.'
+
+  - id: simple-equations-04
+    level: 1
+    question: 'Rozwiąż równanie: $x : 5 = 20$'
+    answer: $100$
+    wrong:
+      - $4$
+      - $15$
+      - $25$
+    explanation: 'Mnożymy: $20 \cdot 5 = 100$. Wynik $4$ wychodzi, gdy zamiast pomnożyć, podzielisz.'
+
+  - id: simple-equations-05
+    level: 1
+    question: Dwa boki trójkąta mają po $a$ cm, a trzeci ma $b$ cm. Jaki jest obwód w centymetrach?
+    answer: $2a + b$
+    wrong:
+      - $2ab$
+      - $a + b$
+      - $2a + 2b$
+    explanation: 'Dodajemy trzy boki: $a + a + b = 2a + b$.'
+
+  - id: simple-equations-06
+    level: 1
+    question: Pewną liczbę $x$ pomnożono przez 3, dodano 7 i otrzymano 34. Które równanie to opisuje?
+    answer: $3x + 7 = 34$
+    wrong:
+      - $3(x + 7) = 34$
+      - $3x = 34 + 7$
+      - $x + 3 + 7 = 34$
+    explanation: Najpierw mnożenie, potem dodawanie. Zapis $3(x + 7)$ odwraca tę kolejność.
+
+  - id: simple-equations-07
+    level: 1
+    question: W równaniu $x - 9 = 15$ Ola odjęła 9 od 15 i wyszło jej 6. Co trzeba poprawić?
+    answer: Dodać 9 do 15, bo $x = 24$
+    wrong:
+      - Odjąć 15 od 9, bo $x = -6$
+      - Pomnożyć 9 przez 15, bo $x = 135$
+      - Nic, bo minus oznacza odejmowanie
+    explanation: 'Działaniem odwrotnym do odejmowania jest dodawanie. Sprawdzenie: $24 - 9 = 15$.'
+
+  - id: simple-equations-08
+    level: 1
+    question: Czy $x + 5$ i $5 + x$ mają tę samą wartość dla każdej liczby $x$?
+    answer: true
+    explanation: Dodawanie jest przemienne, więc kolejność składników nie ma znaczenia.
+
+  - id: simple-equations-23
+    level: 2
+    question: 'Rozwiązaniem którego równania jest liczba 0?'
+    answer: '$5x + 3 = 3$'
+    wrong:
+      - '$x + 3 = 0$'
+      - '$3x = 3$'
+      - '$x : 3 = 3$'
+    explanation: '$5 \cdot 0 + 3 = 3$. Pozostałe rozwiązania to $-3$, $1$ i $9$.'
+
+  - id: simple-equations-10
+    level: 2
+    question: Pizza kosztuje $p$ zł i dzielicie jej cenę po równo na 4 osoby. Każda osoba kupuje też sobie napój za 6 zł. Ile płaci jedna osoba?
+    answer: '$p : 4 + 6$'
+    wrong:
+      - '$(p + 6) : 4$'
+      - $4p + 6$
+      - '$p : 4 - 6$'
+    explanation: 'Dzielimy tylko cenę pizzy. Zapis $(p + 6) : 4$ oznaczałby jeden wspólny napój.'
+
+  - id: simple-equations-24
+    level: 2
+    question: 'Karnet na basen kosztuje 60 zł, a jedno wejście bez karnetu 12 zł. Od ilu wejść karnet się opłaca, czyli jest tańszy?'
+    answer: 'od 6'
+    wrong:
+      - 'od 5'
+      - 'od 4'
+      - 'od 7'
+    explanation: 'Pięć wejść kosztuje $5 \cdot 12 = 60$ zł, czyli tyle samo co karnet. Taniej jest dopiero przy szóstym.'
+
+  - id: simple-equations-12
+    level: 2
+    question: Koszt przejazdu taksówką w złotych to $C = 9 + 3k$, gdzie $k$ to liczba kilometrów. Ile kilometrów przejedziesz za 45 zł?
+    answer: '12'
+    wrong:
+      - '15'
+      - '18'
+      - '144'
+    explanation: 'Odejmujemy opłatę początkową: $45 - 9 = 36$, a potem $36 : 3 = 12$.'
+
+  - id: simple-equations-13
+    level: 2
+    question: Obwód prostokąta to $O = 2a + 2b$. Jak opiszesz ten wzór słowami?
+    answer: Podwój oba boki i dodaj wyniki
+    wrong:
+      - Podwój jeden bok i dodaj do niego drugi
+      - Podwój oba boki i pomnóż wyniki
+      - Dodaj oba boki i podnieś sumę do kwadratu
+    explanation: $2a$ to podwojony bok $a$, $2b$ to podwojony bok $b$, a znak plus oznacza dodawanie.
+
+  - id: simple-equations-14
+    level: 2
+    question: Która liczba spełnia równanie $30 - 2x = 14$?
+    answer: $8$
+    wrong:
+      - $7$
+      - $16$
+      - $22$
+    explanation: $2x$ musi być równe $30 - 14 = 16$, więc $x = 8$. Liczba $16$ to dopiero $2x$.
+
+  - id: simple-equations-15
+    level: 2
+    question: Czy $a + a + a$ i $a \cdot a \cdot a$ to zawsze tyle samo?
+    answer: false
+    explanation: $a + a + a = 3a$. Dla $a = 2$ suma to 6, a iloczyn to 8.
+
+  - id: simple-equations-16
+    level: 2
+    question: Kupujesz 4 jednakowe bilety po $b$ zł. Płacisz banknotem 50 zł i dostajesz 6 zł reszty. Które równanie to opisuje?
+    answer: $50 - 4b = 6$
+    wrong:
+      - $4b - 50 = 6$
+      - $4b = 50 + 6$
+      - $50 - b = 4 \cdot 6$
+    explanation: 'Od 50 zł odejmujemy cenę 4 biletów i zostaje reszta. Bilet kosztuje $44 : 4 = 11$ zł.'
+
+  - id: simple-equations-17
+    level: 3
+    question: Prostokąt ma szerokość $x$ cm, a długość 2 razy większą. Jego obwód to 48 cm. Ile centymetrów ma szerokość?
+    answer: '8'
+    wrong:
+      - '12'
+      - '16'
+      - '24'
+    explanation: 'Obwód to $x + 2x + x + 2x = 6x$, więc $x = 48 : 6 = 8$. Długość to 16 cm.'
+
+  - id: simple-equations-18
+    level: 3
+    question: Do beczki dolano 15 l wody, a potem wylano połowę całej zawartości. Zostało 40 l. Ile litrów było na początku?
+    answer: '65'
+    wrong:
+      - '5'
+      - '80'
+      - '95'
+    explanation: '$(x + 15) : 2 = 40$, więc $x + 15 = 80$ i $x = 65$. Cofamy działania od końca.'
+
+  - id: simple-equations-19
+    level: 3
+    question: Kasia ma $k$ zł. Tomek miał 3 razy więcej, ale wydał 8 zł. Ile złotych mają teraz razem?
+    answer: $4k - 8$
+    wrong:
+      - $3k - 8$
+      - $4k + 8$
+      - $4k - 24$
+    explanation: 'Tomek ma $3k - 8$. Dodajemy pieniądze Kasi: $k + 3k - 8 = 4k - 8$.'
+
+  - id: simple-equations-20
+    level: 3
+    question: Do ułożenia $n$ kwadratów w rzędzie potrzeba $3n + 1$ zapałek. Ile kwadratów ułożysz z 40 zapałek?
+    answer: '13'
+    wrong:
+      - '10'
+      - '14'
+      - '121'
+    explanation: $3n + 1 = 40$, więc $3n = 39$ i $n = 13$. Wynik 10 wychodzi, gdy na każdy kwadrat liczysz 4 zapałki.
+
+  - id: simple-equations-21
+    level: 2
+    question: 'Obwód trójkąta to 27 cm. Ile centymetrów ma $x$?'
+    figure:
+      alt: 'Trójkąt równoramienny. Dwa ramiona mają długość x, a podstawa x + 3'
+      box: [-3, -1.6, 14, 6]
+      draw:
+        - { area: [[0, 0], [11, 0], [5.5, 5.81]] }
+        - { text: [5.5, -1], is: x + 3 }
+        - { text: [1.7, 3.4], is: x }
+        - { text: [9.3, 3.4], is: x }
+    answer: '8'
+    wrong: ['9', '11', '12']
+    explanation: 'Obwód to $x + x + x + 3 = 27$, więc $3x = 24$ i $x = 8$. Wynik 9 pomija dodatkowe 3 cm.'
+
+  - id: simple-equations-22
+    level: 2
+    question: 'Waga jest w równowadze. Ile kilogramów ma jedna paczka $x$?'
+    figure:
+      alt: 'Waga w równowadze. Na lewej szali leżą trzy jednakowe paczki x, a na prawej jedna paczka x i odważnik 8 kg'
+      box: [0, 0, 14, 6.6]
+      draw:
+        - { area: [[6, 0], [8, 0], [7, 2]] }
+        - { line: [[1, 2], [13, 2]] }
+        - { area: [[1, 2], [2.7, 2], [2.7, 3.7], [1, 3.7]] }
+        - { area: [[2.9, 2], [4.6, 2], [4.6, 3.7], [2.9, 3.7]] }
+        - { area: [[1.95, 3.8], [3.65, 3.8], [3.65, 5.5], [1.95, 5.5]] }
+        - { text: [1.85, 2.85], is: x }
+        - { text: [3.75, 2.85], is: x }
+        - { text: [2.8, 4.65], is: x }
+        - { area: [[8.8, 2], [10.5, 2], [10.5, 3.7], [8.8, 3.7]] }
+        - { text: [9.65, 2.85], is: x }
+        - { area: [[10.7, 2], [13, 2], [12.8, 4], [10.9, 4]], tone: accent }
+        - { text: [11.85, 2.95], is: 8 kg }
+    answer: '4'
+    wrong: ['6', '12', '3']
+    explanation: 'Zdejmujemy po jednej paczce z obu stron: $2x = 8$, więc $x = 4$.'
+
+  - id: simple-equations-25
+    level: 1
+    question: 'Rozwiąż równanie: $x + 2{,}5 = 6$'
+    answer: '$x = 3{,}5$'
+    wrong: ['$x = 8{,}5$', '$x = 4{,}5$', '$x = 2{,}4$']
+    explanation: 'Odejmujemy 2,5 od obu stron: $6 - 2{,}5 = 3{,}5$. Sprawdzenie: $3{,}5 + 2{,}5 = 6$.'
+
+generators:
+  - id: equation-bracket-division
+    params: { a: [ 1, 12 ], b: [ 2, 6 ], c: [ 2, 10 ] }
+    compute: { m: b*c, w: m + a }
+    question: 'Rozwiąż równanie: $(x - <a>) : <b> = <c>$'
+    answer: w
+    wrong: [ b*(c + a), m, c + a, b + c + a, w + b, w + 1 ]
+    option: $x = <value>$
+    explanation: |-
+      Nawias podzielony przez $<b>$ daje $<c>$, więc $x - <a> = <m>$.
+      Stąd $x = <m> + <a> = <w>$.
+
+  - id: equation-subtrahend
+    params: { x: [ 2, 40 ], b: [ 2, 40 ] }
+    compute: { a: x + b, s: a + b }
+    question: 'Rozwiąż równanie: $<a> - x = <b>$'
+    answer: x
+    wrong: [ s, b, x + 1, x - 1, x + 10 ]
+    option: $x = <value>$
+    explanation: 'Pytamy, ile trzeba odjąć od $<a>$, żeby zostało $<b>$: $<a> - <b> = <x>$.'
+
+  - id: formula-rental
+    params: { a: [ 5, 15 ], b: [ 2, 9 ], h: [ 2, 9 ] }
+    compute: { m: b*h, w: a + m }
+    question: Wypożyczenie kajaka kosztuje $C = <a> + <b>h$ złotych, gdzie $h$ to liczba godzin. Ile zapłacisz, gdy $h = <h>$?
+    answer: w
+    wrong: [ (a + b)*h, a + b + h, a*h + b, m, w + b ]
+    option: <value> zł
+    explanation: $C = <a> + <b> \cdot <h> = <a> + <m> = <w>$. Mnożenie jest przed dodawaniem.
+
+  - id: simple-equations-strip-figure
+    params: { x: [5, 16], b: [4, 15] }
+    compute: { h: 3*x, c: h + b, u: c/10, q: c - b }
+    question: 'Oblicz długość $x$ z rysunku.'
+    figure:
+      alt: Odcinek długości <c> składa się z trzech równych części x i jednej części długości <b>
+      box: [0, '-0.1*u', c, 2.2*u]
+      draw:
+        - { area: [[0*x, 0], [1*x, 0], [1*x, 1.2*u], [0*x, 1.2*u]] }
+        - { area: [[1*x, 0], [2*x, 0], [2*x, 1.2*u], [1*x, 1.2*u]] }
+        - { area: [[2*x, 0], [3*x, 0], [3*x, 1.2*u], [2*x, 1.2*u]] }
+        - { area: [[h, 0], [c, 0], [c, 1.2*u], [h, 1.2*u]], tone: accent }
+        - { text: [0.5*x, 0.6*u], is: x }
+        - { text: [1.5*x, 0.6*u], is: x }
+        - { text: [2.5*x, 0.6*u], is: x }
+        - { text: [h + b/2, 0.6*u], is: '<b>' }
+        - { line: [[0, 1.6*u], [c, 1.6*u]] }
+        - { line: [[0, 1.45*u], [0, 1.75*u]] }
+        - { line: [[c, 1.45*u], [c, 1.75*u]] }
+        - { text: [c/2, 2.05*u], is: '<c>' }
+    answer: x
+    wrong: [h, x + b, x + 1, x - 1, x + 2, h + 2*b]
+    option: '$<value>$'
+    explanation: 'Rysunek to równanie $3x + <b> = <c>$. Odejmujemy $<b>$ i zostaje $3x = <h>$, więc $x = <x>$.'

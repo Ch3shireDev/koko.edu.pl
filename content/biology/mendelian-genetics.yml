@@ -1,0 +1,296 @@
+title: Genetyka klasyczna
+description: Krzyżówki, grupy krwi, cechy sprzężone z płcią, rodowody i mutacje.
+icon: 🧬
+
+examples:
+  - title: Krzyżówka jednogenowa
+    for: [mendelian-genetics-01, mendelian-genetics-05, mendelian-genetics-08, mendelian-genetics-flower-bars]
+    problem: 'Albinizm wywołuje allel recesywny a. Oboje zdrowi rodzice są nosicielami (Aa). Jakie jest prawdopodobieństwo, że dziecko będzie chore?'
+    steps:
+      - 'Każde z rodziców daje gametę z A lub z a, po 50%.'
+      - 'Możliwe dzieci: AA, Aa, Aa, aa.'
+      - 'Chore jest tylko aa, czyli 1 z 4 możliwości: 25%.'
+    try:
+      problem: 'Jeden rodzic jest nosicielem (Aa), a drugi choruje (aa). Jakie jest prawdopodobieństwo chorego dziecka?'
+      steps:
+        - 'Pierwszy rodzic daje A lub a, a drugi zawsze a.'
+        - 'Dzieci: Aa lub aa. Chorych jest $\boxed{?}\%$'
+      answer: 50%
+      wrong: [25%, 75%, 100%]
+      explanation: 'Połowa gamet nosiciela ma allel a, więc połowa dzieci będzie miała genotyp aa.'
+
+  - title: Cecha sprzężona z płcią
+    for: [mendelian-genetics-09, mendelian-genetics-10, mendelian-genetics-19]
+    problem: 'Daltonizm wywołuje recesywny allel d na chromosomie X. Matka jest nosicielką ($X^D X^d$), a ojciec widzi prawidłowo ($X^D Y$). Którzy synowie będą chorzy?'
+    steps:
+      - 'Syn dostaje od ojca Y, więc jego X pochodzi od matki.'
+      - 'Matka przekaże $X^D$ lub $X^d$, po 50%.'
+      - 'Choruje połowa synów, średnio.'
+    try:
+      problem: 'Ojciec jest daltonistą ($X^d Y$), a matka ma genotyp $X^D X^D$. Jaki genotyp mają córki?'
+      steps:
+        - 'Córka dostaje od ojca $X^d$, a od matki $X^D$.'
+        - 'Każda córka ma więc genotyp $\boxed{?}$'
+      answer: '$X^D X^d$'
+      wrong: ['$X^D X^D$', '$X^d X^d$', '$X^D Y$']
+      explanation: Wszystkie córki są zdrowymi nosicielkami. Żaden syn nie dostanie od ojca allelu d.
+
+tasks:
+  - id: mendelian-genetics-01
+    level: 2
+    question: Hodowca ma czarnego psa i nie wie, czy pies jest BB, czy Bb. Kojarzy go z brązową suką (bb). Urodziło się 5 czarnych i 4 brązowe szczenięta. Jaki jest pies?
+    answer: Bb
+    wrong:
+      - BB
+      - bb
+      - BB lub Bb, nie da się rozstrzygnąć
+    explanation: To krzyżówka testowa. Brązowe szczenię (bb) musiało dostać allel b także od ojca.
+
+  - id: mendelian-genetics-02
+    level: 2
+    question: 'Kwiaty lwiej paszczy: czerwone RR, białe rr, a Rr są różowe. Skrzyżowano dwie rośliny różowe. Jaki będzie stosunek czerwonych, różowych i białych?'
+    answer: '1 : 2 : 1'
+    wrong:
+      - '3 : 0 : 1'
+      - '1 : 1 : 1'
+      - '0 : 4 : 0'
+    explanation: 'To dominacja niepełna: heterozygota ma cechę pośrednią. Stosunek fenotypów jest taki sam jak genotypów.'
+
+  - id: mendelian-genetics-03
+    level: 3
+    question: U królików allel $C$ (futro czarne) dominuje nad $c^h$ (himalajskie) i $c$ (białe), a $c^h$ dominuje nad $c$. Skrzyżowano królika $C c$ z królikiem $c^h c$. Jaki będzie stosunek czarnych, himalajskich i białych?
+    answer: '2 : 1 : 1'
+    wrong:
+      - '1 : 2 : 1'
+      - '3 : 1 : 0'
+      - '1 : 1 : 2'
+    explanation: 'Potomstwo: $C c^h$, $C c$, $c^h c$, $c c$. Dwa pierwsze genotypy dają czarne futro. To allele wielokrotne, tak jak w grupach krwi.'
+
+  - id: mendelian-genetics-04
+    level: 1
+    question: Człowiek z grupą krwi AB ma na krwinkach zarówno antygen A, jak i B. Jak nazywa się taka zależność alleli?
+    answer: kodominacja
+    wrong:
+      - dominacja niepełna
+      - dominacja pełna
+      - dziedziczenie sprzężone z płcią
+    explanation: W kodominacji oba allele ujawniają się obok siebie. W dominacji niepełnej powstaje cecha pośrednia.
+
+  - id: mendelian-genetics-05
+    level: 3
+    question: Matka z grupą A i ojciec z grupą B mają dziecko z grupą 0. Jakie genotypy mają rodzice?
+    answer: $I^A i$ oraz $I^B i$
+    wrong:
+      - $I^A I^A$ oraz $I^B I^B$
+      - $I^A I^A$ oraz $I^B i$
+      - $I^A i$ oraz $I^B I^B$
+    explanation: Dziecko ii dostało allel i od każdego z rodziców.
+
+  - id: mendelian-genetics-06
+    level: 3
+    question: Skrzyżowano groch AaBb (nasiona żółte i gładkie) z takim samym. Cechy dziedziczą się niezależnie. Jaka część potomstwa będzie miała obie cechy recesywne?
+    answer: $\frac{1}{16}$
+    wrong:
+      - $\frac{1}{4}$
+      - $\frac{3}{16}$
+      - $\frac{9}{16}$
+    explanation: Szansa na aa to $\frac{1}{4}$ i na bb też $\frac{1}{4}$, a $\frac{1}{4} \cdot \frac{1}{4} = \frac{1}{16}$.
+
+  - id: mendelian-genetics-07
+    level: 1
+    question: Osoba z kariotypem 45,X rozwija się jako kobieta, a osoba 47,XXY jako mężczyzna. Co decyduje o płci męskiej?
+    answer: obecność chromosomu Y
+    wrong:
+      - liczba chromosomów X
+      - liczba wszystkich chromosomów
+      - brak drugiego chromosomu X
+    explanation: Na chromosomie Y leży gen SRY, który uruchamia rozwój jąder. Liczba chromosomów X nie ma tu decydującego znaczenia.
+
+  - id: mendelian-genetics-08
+    level: 3
+    question: Oboje rodzice są zdrowymi nosicielami choroby recesywnej (Aa). Jakie jest prawdopodobieństwo, że dwoje ich dzieci będzie zdrowych?
+    answer: $\frac{9}{16}$
+    wrong:
+      - $\frac{3}{4}$
+      - $\frac{1}{2}$
+      - $\frac{3}{16}$
+    explanation: 'Dla każdego dziecka to $\frac{3}{4}$, a zdarzenia są niezależne, więc mnożymy: $\frac{3}{4} \cdot \frac{3}{4} = \frac{9}{16}$.'
+
+  - id: mendelian-genetics-09
+    level: 2
+    question: Hemofilia zależy od recesywnego allelu na chromosomie X. Zdrowa matka jest nosicielką, a ojciec zdrowy. Jakie dzieci mogą chorować?
+    answer: tylko synowie
+    wrong:
+      - tylko córki
+      - synowie i córki po równo
+      - żadne z dzieci
+    explanation: Syn ma jeden chromosom X, od matki. Córka zdrowego ojca zawsze dostaje od niego prawidłowy allel.
+
+  - id: mendelian-genetics-10
+    level: 3
+    question: Mężczyzna choruje na hemofilię, a jego żona i rodzina żony są zdrowe od pokoleń. Które wnuki tej pary mogą chorować?
+    answer: synowie ich córek
+    wrong:
+      - synowie ich synów
+      - córki ich synów
+      - wszystkie wnuki
+    explanation: Córki dostają od ojca chromosom X z chorym allelem i są nosicielkami. Synowie dostają od niego chromosom Y.
+
+  - id: mendelian-genetics-11
+    level: 2
+    question: W rodowodzie dwoje zdrowych rodziców ma chorą córkę. Jaki sposób dziedziczenia choroby do tego pasuje?
+    answer: autosomalny recesywny
+    wrong:
+      - autosomalny dominujący
+      - dominujący sprzężony z płcią
+      - recesywny sprzężony z płcią
+    explanation: Zdrowi rodzice musieli być nosicielami. Gdyby gen leżał na X, chora córka miałaby chorego ojca.
+
+  - id: mendelian-genetics-12
+    level: 2
+    question: 'Choroba pojawia się w każdym pokoleniu, choruje około połowa dzieci każdej chorej osoby, a zdrowi rodzice nie mają chorych dzieci. Chorują kobiety i mężczyźni, a chory ojciec miewa chorych synów. To:'
+    answer: dziedziczenie autosomalne dominujące
+    wrong:
+      - dziedziczenie autosomalne recesywne
+      - dziedziczenie sprzężone z płcią recesywne
+      - nowa mutacja u każdej chorej osoby
+    explanation: Tak dziedziczy się pląsawica Huntingtona. Przekazywanie z ojca na syna wyklucza chromosom X.
+
+  - id: mendelian-genetics-21
+    level: 2
+    question: 'Królik himalajski ma białe futro, a ciemne tylko uszy, nos i łapy. Ogolono mu kawałek grzbietu i przykładano tam zimny okład. Odrosło ciemne futro. Jaki to daje wniosek?'
+    answer: 'Temperatura wpływa na działanie genu barwy'
+    wrong:
+      - 'Zimno zmieniło allel barwy w całym ciele'
+      - 'Barwa futra tego królika nie zależy od genów'
+      - 'Potomstwo odziedziczy ciemną plamę na grzbiecie'
+    explanation: 'Enzym potrzebny do wytworzenia barwnika działa u tego królika tylko w chłodniejszych częściach ciała. Genotyp się nie zmienił.'
+
+  - id: mendelian-genetics-14
+    level: 3
+    question: Wysoki wzrost zależy od setek genów i od odżywiania. Jak rozłożą się wzrosty 1000 dorosłych kobiet?
+    answer: najwięcej osób będzie w okolicy średniej
+    wrong:
+      - 'powstaną dwie grupy: niskie i wysokie'
+      - wszystkie osoby będą miały ten sam wzrost
+      - każdy wzrost wystąpi równie często
+    explanation: Takie cechy, zwane wielogenowymi, zmieniają się płynnie. Dwie wyraźne grupy wskazywałyby na jeden gen.
+
+  - id: mendelian-genetics-15
+    level: 2
+    question: Promieniowanie UV i dym tytoniowy wywołują mutacje. Kogo dotyczy związane z nimi ryzyko nowotworu?
+    answer: wszystkich, bo uszkodzenia DNA się sumują
+    wrong:
+      - tylko osób z chorobami genetycznymi
+      - tylko dzieci, bo ich komórki się dzielą
+      - tylko palaczy powyżej 50. roku życia
+    explanation: Mutagen może uszkodzić DNA każdej komórki. Im dłuższe narażenie, tym większe ryzyko.
+
+  - id: mendelian-genetics-16
+    level: 3
+    question: Komórka straciła obie kopie genu, którego białko zatrzymuje cykl komórkowy przy uszkodzonym DNA. Do czego to prowadzi?
+    answer: Podziały bez kontroli i kolejne mutacje
+    wrong:
+      - Natychmiastowa apoptoza komórki
+      - Podziały ustają na zawsze
+      - Powstanie komórki o połowie chromosomów
+    explanation: Taki gen to gen supresorowy. Nowotwór powstaje zwykle dopiero po nagromadzeniu kilku mutacji.
+
+  - id: mendelian-genetics-17
+    level: 1
+    question: Rodzeństwo ma różne zestawy cech, choć nie ma nowych mutacji. Jakiej zmienności to przykład?
+    answer: rekombinacyjnej
+    wrong:
+      - mutacyjnej
+      - środowiskowej
+      - ciągłej
+    explanation: Źródła to crossing-over, losowe rozejście chromosomów i losowe połączenie gamet. Nowe allele tworzą jednak tylko mutacje.
+
+  - id: mendelian-genetics-18
+    level: 2
+    question: Fragment chromosomu 5 odłączył się i przyczepił do chromosomu 12. Liczba chromosomów się nie zmieniła. Jaka to mutacja?
+    answer: 'aberracja strukturalna: translokacja'
+    wrong:
+      - 'aberracja liczbowa: trisomia'
+      - 'mutacja genowa: substytucja'
+      - 'aberracja strukturalna: delecja'
+    explanation: Zmieniła się budowa chromosomów, a nie ich liczba. W delecji fragment ginie, a w translokacji zmienia miejsce.
+
+  - id: mendelian-genetics-19
+    level: 2
+    question: 'Rodowód pokazuje hemofilię. Kwadrat to mężczyzna, a zamalowana osoba jest chora. Jaka jest szansa, że kolejny syn tej pary też będzie chory?'
+    figure:
+      alt: 'Rodowód. Zdrowy ojciec i zdrowa matka mają zdrową córkę i chorego syna'
+      box: [-15, 0, 315, 160]
+      draw:
+        - { line: [[70, 150], [70, 114], [106, 114], [106, 150], [70, 150]] }
+        - { circle: [212, 132, 18] }
+        - { line: [[106, 132], [194, 132]] }
+        - { line: [[150, 132], [150, 80]] }
+        - { line: [[88, 46], [88, 80], [212, 80], [212, 46]] }
+        - { circle: [88, 27, 18] }
+        - { area: [[194, 10], [230, 10], [230, 46], [194, 46]], tone: accent }
+    answer: 50%
+    wrong: [25%, 100%, 0%]
+    explanation: Allel hemofilii leży na chromosomie X, a matka jest nosicielką, więc każdy syn dostaje od niej chory allel z szansą 50%. Wynik 25% dotyczy dowolnego dziecka, a nie syna.
+
+  - id: mendelian-genetics-20
+    level: 2
+    question: 'Zamalowane osoby mają cechę zależną od jednego genu. Jaka to cecha i jakie są genotypy rodziców?'
+    figure:
+      alt: 'Rodowód. Ojciec i matka mają badaną cechę. Ich syn też ją ma, a córka jej nie ma'
+      box: [-15, 0, 315, 160]
+      draw:
+        - { area: [[70, 150], [70, 114], [106, 114], [106, 150]], tone: accent }
+        - { circle: [212, 132, 18], fill: true, tone: accent }
+        - { line: [[106, 132], [194, 132]] }
+        - { line: [[150, 132], [150, 80]] }
+        - { line: [[88, 46], [88, 80], [212, 80], [212, 46]] }
+        - { area: [[70, 10], [106, 10], [106, 46], [70, 46]], tone: accent }
+        - { circle: [212, 27, 18] }
+    answer: 'dominująca, rodzice to Aa i Aa'
+    wrong: ['recesywna, rodzice to aa i aa', 'dominująca, rodzice to AA i AA', 'recesywna, rodzice to Aa i Aa']
+    explanation: Gdyby rodzice mieli genotyp aa, całe potomstwo miałoby tę cechę. Córka bez cechy to aa, więc każde z rodziców dało jej allel a.
+
+  - id: mendelian-genetics-22
+    level: 3
+    question: 'Allel żółtej barwy futra myszy dominuje nad szarym. Po skrzyżowaniu dwóch żółtych heterozygot zawsze rodzi się 2 żółte na 1 szarą, a nie 3 na 1. Dlaczego?'
+    answer: 'Zarodki z dwoma allelami żółtymi giną'
+    wrong:
+      - 'Allel żółty jest sprzężony z chromosomem X'
+      - 'Zarodki z dwoma allelami szarymi giną'
+      - 'Co trzeci żółty allel mutuje w szary'
+    explanation: 'Z proporcji 1 : 2 : 1 znika pierwsza klasa i zostają 2 heterozygoty na 1 homozygotę recesywną. Żółty allel w dwóch kopiach jest śmiertelny.'
+
+generators:
+  - id: mendelian-genetics-dihybrid-count
+    params:
+      k: [2, 40]
+    variants:
+      - { cecha: 'obie cechy dominujące', w: 9, u: '\frac{9}{16}', a: 3, b: 1, c: 12 }
+      - { cecha: 'cechę A dominującą i cechę B recesywną', w: 3, u: '\frac{3}{16}', a: 9, b: 1, c: 4 }
+    compute:
+      N: 16*k
+      R: w*k
+    question: 'Liczba roślin otrzymanych z krzyżówki AaBb × AaBb: **<N>**. Ile z nich powinno mieć <cecha>?'
+    answer: R
+    wrong: [a*k, b*k, c*k, 8*k]
+    option: <value>
+    explanation: 'W potomstwie jest stosunek 9 : 3 : 3 : 1, więc szukana część to $<u>$: $<R>$.'
+
+  - id: mendelian-genetics-flower-bars
+    params: { j: [1, 4] }
+    compute: { w: 10*j, r: 30*j, h: 20*j }
+    question: Skrzyżowano dwie rośliny Aa. Wykres pokazuje potomstwo. Ilu heterozygot spodziewasz się wśród czerwonych roślin?
+    figure:
+      alt: 'Potomstwo: czerwone kwiaty <r>, białe <w>'
+      box: [0, 0, 2, 120]
+      ratio: 0.54
+      step: [1, 10]
+      axes: ['', liczba roślin]
+      draw:
+        - { bars: { czerwone: r, białe: w }, tone: accent }
+    answer: h
+    wrong: [r, w, r + w, 15*j]
+    option: <value>
+    explanation: 'Czerwone to genotypy AA i Aa w stosunku 1 : 2. Heterozygoty to dwie trzecie z $<r>$, czyli $<h>$.'

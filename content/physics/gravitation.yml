@@ -1,0 +1,338 @@
+title: Grawitacja i astronomia
+description: Prawo powszechnego ciążenia, satelity, Wielki Wybuch.
+icon: 🪐
+requires:
+  - mechanics
+
+examples:
+  - title: Siła a odległość
+    for: [gravitation-02, gravitation-03, gravitation-22, gravitation-distance-change, gravitation-radii]
+    problem: Odległość sondy od środka planety wzrosła 3 razy. Jak zmieniła się siła grawitacji?
+    steps:
+      - 'Prawo powszechnego ciążenia: $F = G\frac{m_1 m_2}{r^2}$.'
+      - Odległość jest w mianowniku, więc siła maleje.
+      - 'Odległość jest w kwadracie: $3^2 = 9$. Siła zmalała 9 razy.'
+    try:
+      problem: Odległość sondy od środka planety zmalała 4 razy. Jak zmieniła się siła grawitacji?
+      steps:
+        - Mniejsza odległość oznacza większą siłę.
+        - '$4^2 = 16$, więc siła $\boxed{?}$'
+      answer: wzrosła 16 razy
+      wrong:
+        - wzrosła 4 razy
+        - wzrosła 8 razy
+        - zmalała 16 razy
+      explanation: Siła jest odwrotnie proporcjonalna do kwadratu odległości, więc 4 razy bliżej to 16 razy większa siła.
+
+  - title: Jak długo leci światło?
+    for: [gravitation-signal-time]
+    problem: Słońce jest 150 mln km od nas. Ile czasu leci stamtąd światło z prędkością 300 000 km/s?
+    steps:
+      - 'Czas to droga podzielona przez prędkość: $t = \frac{s}{c}$.'
+      - '$t = \frac{150\,000\,000}{300\,000} = 500$ s, czyli ponad 8 minut.'
+    try:
+      problem: Sonda jest 900 mln km od Ziemi. Ile czasu leci od niej sygnał radiowy z prędkością 300 000 km/s?
+      steps:
+        - $t = \frac{s}{c}$
+        - $t = \frac{900\,000\,000}{300\,000} = \boxed{?}$
+      answer: 3000 s
+      wrong:
+        - 30 000 s
+        - 300 s
+        - 270 s
+      explanation: Skracamy pięć zer i dzielimy 9000 przez 3. Sygnał leci 3000 s, czyli 50 minut.
+
+tasks:
+  - id: gravitation-01
+    level: 1
+    question: Ziemia przyciąga jabłko siłą 2 N. Jaką siłą jabłko przyciąga Ziemię?
+    answer: równą 2 N
+    wrong:
+      - równą 0 N
+      - dużo mniejszą niż 2 N
+      - dużo większą niż 2 N
+    explanation: Siły wzajemnego oddziaływania są równe. Ziemia ma ogromną masę, więc jej przyspieszenia nie zauważasz.
+
+  - id: gravitation-02
+    level: 2
+    question: 'Masa każdej z dwóch planetoid wzrosła 2 razy, a odległość między nimi się nie zmieniła. Siła grawitacji między nimi:'
+    answer: wzrosła 4 razy
+    wrong:
+      - wzrosła 2 razy
+      - wzrosła 8 razy
+      - nie zmieniła się
+    explanation: Siła jest proporcjonalna do iloczynu mas, a ten wzrósł $2 \cdot 2 = 4$ razy.
+
+  - id: gravitation-03
+    level: 3
+    question: 'Masy dwóch ciał i odległość między nimi wzrosły 2 razy. Siła grawitacji między tymi ciałami:'
+    answer: nie zmieniła się
+    wrong:
+      - wzrosła 2 razy
+      - wzrosła 4 razy
+      - zmalała 2 razy
+    explanation: Iloczyn mas wzrósł 4 razy, ale kwadrat odległości też 4 razy, więc zmiany się znoszą.
+
+  - id: gravitation-22
+    level: 3
+    question: 'Planeta ma masę 2 razy większą i promień 2 razy większy niż Ziemia. Jaki jest ciężar ciała na jej powierzchni w porównaniu z ciężarem na Ziemi?'
+    answer: '2 razy mniejszy'
+    wrong:
+      - 'taki sam'
+      - '2 razy większy'
+      - '4 razy mniejszy'
+    explanation: 'Większa masa zwiększa siłę 2 razy, a większy promień zmniejsza ją $2^2 = 4$ razy. Razem siła maleje 2 razy.'
+
+  - id: gravitation-05
+    level: 1
+    question: Satelita krąży wokół Ziemi po orbicie kołowej z wyłączonymi silnikami. Co jest siłą dośrodkową w tym ruchu?
+    answer: siła grawitacji Ziemi
+    wrong:
+      - siła bezwładności satelity
+      - opór rzadkiego powietrza
+      - siła odrzutu gazów
+    explanation: Na satelitę działa praktycznie tylko grawitacja i to ona zakrzywia jego tor. Silniki nie są potrzebne do krążenia.
+
+  - id: gravitation-06
+    level: 2
+    question: Wyobraź sobie, że grawitacja Ziemi nagle znika. Jak poruszałby się Księżyc względem Ziemi?
+    answer: po prostej stycznej do dotychczasowej orbity
+    wrong:
+      - po prostej, dokładnie w stronę przeciwną do Ziemi
+      - nadal po orbicie, bo jest już rozpędzony
+      - po coraz ciaśniejszej spirali w stronę Ziemi
+    explanation: Bez siły dośrodkowej ciało porusza się po prostej z prędkością, którą miało w danej chwili.
+
+  - id: gravitation-07
+    level: 2
+    question: Na wysokości 400 km grawitacja jest tylko trochę słabsza niż na Ziemi. Dlaczego więc astronauci na stacji unoszą się w powietrzu?
+    answer: Stacja i oni razem swobodnie spadają na Ziemię
+    wrong:
+      - Przyciąganie Księżyca równoważy ziemskie
+      - Silniki stacji równoważą ich ciężar
+      - W stacji panuje próżnia, więc nic nie waży
+    explanation: Stacja i astronauci mają to samo przyspieszenie, więc nie naciskają na siebie. To jest stan nieważkości.
+
+  - id: gravitation-08
+    level: 1
+    question: W którym momencie jazdy windą odczuwasz przeciążenie?
+    answer: gdy winda rusza w górę
+    wrong:
+      - gdy winda rusza w dół
+      - gdy winda jedzie w górę ze stałą prędkością
+      - gdy winda hamuje, jadąc w górę
+    explanation: Przyspieszenie w górę oznacza, że podłoga naciska na ciebie mocniej niż w spoczynku.
+
+  - id: gravitation-09
+    level: 2
+    question: Stoisz na wadze w windzie, która rusza w dół. Co pokazuje waga?
+    answer: mniej niż w windzie stojącej
+    wrong:
+      - więcej niż w windzie stojącej
+      - tyle samo, bo masa się nie zmienia
+      - zero, bo winda jedzie w dół
+    explanation: Masa jest stała, ale zmalał nacisk. Zero byłoby dopiero przy swobodnym spadaniu windy.
+
+  - id: gravitation-10
+    level: 3
+    question: Satelita geostacjonarny stale wisi nad tym samym punktem równika. Dlaczego?
+    answer: Obiega Ziemię w ciągu jednej doby
+    wrong:
+      - Nie porusza się, bo równoważą go siły
+      - Porusza się tak wolno, że tego nie widać
+      - Jest poza zasięgiem grawitacji Ziemi
+    explanation: Okres obiegu jest równy okresowi obrotu Ziemi. Prędkość w m/s ma większą, bo zatacza większy okrąg.
+
+  - id: gravitation-11
+    level: 3
+    question: 'Dwa satelity krążą po orbitach kołowych: jeden 400 km, a drugi 20 000 km nad Ziemią. Czy ten niższy ma krótszy okres obiegu?'
+    answer: true
+    explanation: Niżej grawitacja jest silniejsza, satelita porusza się szybciej, a orbita jest krótsza. Jeden obieg trwa około 1,5 h zamiast około 12 h.
+
+  - id: gravitation-12
+    level: 1
+    question: Do mierzenia czego służy rok świetlny?
+    answer: odległości
+    wrong:
+      - czasu
+      - prędkości światła
+      - jasności gwiazd
+    explanation: To odległość, którą światło pokonuje w próżni w ciągu roku, około 9,5 biliona km.
+
+  - id: gravitation-13
+    level: 2
+    question: Patrzysz na gwiazdę odległą o 500 lat świetlnych. Jaką ją widzisz?
+    answer: taką, jaka była 500 lat temu
+    wrong:
+      - taką, jaka jest dzisiaj
+      - taką, jaka będzie za 500 lat
+      - taką, jaka była 500 lat po powstaniu
+    explanation: Światło, które teraz wpada ci do oka, wyruszyło 500 lat temu.
+
+  - id: gravitation-14
+    level: 1
+    question: Planeta krąży 5 razy dalej od Słońca niż Ziemia. Jaka jest jej odległość od Słońca?
+    answer: 5 au
+    wrong:
+      - 0,2 au
+      - 5 lat świetlnych
+      - 5 mln km
+    explanation: Jednostka astronomiczna (au) to średnia odległość Ziemi od Słońca, około 150 mln km.
+
+  - id: gravitation-15
+    level: 1
+    question: Która planeta ma stałą, skalistą powierzchnię?
+    answer: Mars
+    wrong:
+      - Jowisz
+      - Saturn
+      - Uran
+    explanation: Skaliste są Merkury, Wenus, Ziemia i Mars. Pozostałe planety to olbrzymy bez stałej powierzchni.
+
+  - id: gravitation-16
+    level: 1
+    question: Czym jest Słońce na tle Wszechświata?
+    answer: jedną z miliardów gwiazd Galaktyki
+    wrong:
+      - gwiazdą w środku Galaktyki
+      - największą gwiazdą Galaktyki
+      - gwiazdą leżącą między galaktykami
+    explanation: Słońce jest dość typową gwiazdą i leży daleko od centrum Drogi Mlecznej.
+
+  - id: gravitation-17
+    level: 2
+    question: Ile lat minęło w przybliżeniu od Wielkiego Wybuchu?
+    answer: 13,8 mld lat
+    wrong:
+      - 4,6 mld lat
+      - 13,8 mln lat
+      - 138 mld lat
+    explanation: Wszechświat ma około 13,8 mld lat. Układ Słoneczny jest młodszy, ma około 4,6 mld lat.
+
+  - id: gravitation-18
+    level: 2
+    question: Astronomowie obserwują, że prawie wszystkie dalekie galaktyki oddalają się od nas. Co z tego wynika?
+    answer: Wszechświat się rozszerza
+    wrong:
+      - Leżymy w środku Wszechświata
+      - Nasza Galaktyka odpycha inne galaktyki
+      - Galaktyki uciekają przed czarnymi dziurami
+    explanation: 'Rozszerza się przestrzeń, więc z każdej galaktyki widać to samo: inne się oddalają. Środka nie ma.'
+
+  - id: gravitation-19
+    level: 3
+    question: Galaktyka A jest 2 razy dalej od nas niż galaktyka B. Obie są bardzo odległe. Która szybciej się oddala?
+    answer: A, około 2 razy szybciej
+    wrong:
+      - B, około 2 razy szybciej
+      - obie z taką samą prędkością
+      - A, około 4 razy szybciej
+    explanation: Przestrzeń rozszerza się wszędzie, więc im więcej jej dzieli nas od galaktyki, tym szybciej rośnie odległość.
+
+  - id: gravitation-20
+    level: 1
+    question: 'Patrzysz na układ z góry. W którym położeniu Księżyca na Ziemi widać pełnię?'
+    figure:
+      alt: 'Światło Słońca biegnie z lewej strony. Na środku jest Ziemia, wokół niej orbita Księżyca z czterema położeniami: 1 między Słońcem a Ziemią, 2 nad Ziemią, 3 po stronie przeciwnej do Słońca, 4 pod Ziemią'
+      box: [0, 0, 30, 15]
+      draw:
+        - { line: [[0.5, 3.5], [6.5, 3.5]], arrow: true, tone: accent }
+        - { line: [[0.5, 7.5], [6.5, 7.5]], arrow: true, tone: accent }
+        - { line: [[0.5, 11.5], [6.5, 11.5]], arrow: true, tone: accent }
+        - { circle: [19, 7.5, 5.5], tone: muted, dash: true }
+        - { circle: [19, 7.5, 1.6], fill: true }
+        - { text: [19, 4.7], is: 'Ziemia' }
+        - { dot: [13.5, 7.5] }
+        - { text: [12, 7.5], is: '1' }
+        - { dot: [19, 13] }
+        - { text: [19, 14.4], is: '2' }
+        - { dot: [24.5, 7.5] }
+        - { text: [26, 7.5], is: '3' }
+        - { dot: [19, 2] }
+        - { text: [19, 0.6], is: '4' }
+    answer: 'w położeniu 3'
+    wrong: ['w położeniu 1', 'w położeniu 2', 'w położeniu 4']
+    explanation: 'Podczas pełni widzimy całą oświetloną stronę Księżyca, więc jest on po przeciwnej stronie Ziemi niż Słońce. W położeniu 1 jest nów.'
+
+  - id: gravitation-21
+    level: 2
+    question: 'Winda jedzie w górę. Kiedy pasażer czuje się lżejszy niż zwykle?'
+    figure:
+      alt: 'Wykres prędkości windy jadącej w górę: od 0 do 2 s rośnie do 4 m/s, od 2 do 7 s jest stała, od 7 do 9 s maleje do zera'
+      box: [0, 0, 10, 5]
+      ratio: 0.5
+      axes: ['t [s]', 'v [m/s]']
+      draw:
+        - { line: [[0, 0], [2, 4], [7, 4], [9, 0]], tone: accent }
+    answer: 'od 7 s do 9 s'
+    wrong: ['od 0 s do 2 s', 'od 2 s do 7 s', 'przez cały czas jazdy']
+    explanation: 'Gdy winda jadąca w górę hamuje, jej przyspieszenie jest zwrócone w dół, więc podłoga naciska słabiej. Przy ruszaniu pasażer czuje się cięższy.'
+
+  - id: gravitation-23
+    level: 3
+    question: 'Asteroida krąży wokół Słońca po elipsie. Najdalej od niego jest 3 razy dalej niż najbliżej. Ile razy większe jest jej przyspieszenie w punkcie najbliższym?'
+    answer: '9 razy'
+    wrong: ['3 razy', '6 razy', '27 razy']
+    explanation: 'Siła grawitacji, a z nią przyspieszenie, maleje z kwadratem odległości: $3^2 = 9$.'
+
+  - id: gravitation-24
+    level: 2
+    question: 'Ziemia i Księżyc krążą wokół wspólnego środka masy. Gdzie on leży, skoro Ziemia ma około 81 razy większą masę?'
+    answer: 'dużo bliżej środka Ziemi'
+    wrong: ['dużo bliżej środka Księżyca', 'w połowie drogi między nimi', 'dokładnie w środku Ziemi']
+    explanation: 'Odległości od środka masy są odwrotnie proporcjonalne do mas. Punkt leży pod powierzchnią Ziemi, ale nie w jej środku.'
+
+generators:
+  - id: gravitation-signal-time
+    params: { k: [ 2, 60 ] }
+    compute: { d: 3*k, t: 10*k }
+    question: Sonda jest **<d> mln km** od Ziemi. Po jakim czasie dotrze do nas jej sygnał? Prędkość światła to 300 000 km/s.
+    answer: t
+    wrong: [ k, 100*k, d, 30*k ]
+    option: <value> s
+    explanation: $t = \frac{s}{c} = \frac{<d>\,000\,000}{300\,000} = <t>$ s
+
+  - id: gravitation-distance-change
+    params: { n: [ 2, 10 ] }
+    compute: { k: n*n }
+    question: Odległość między środkami dwóch planet wzrosła **<n> razy**. Ile razy zmalała siła grawitacji?
+    answer: k
+    wrong: [ n, 2*n, n*n*n, k + n ]
+    option: <value> razy
+    explanation: 'Siła jest odwrotnie proporcjonalna do kwadratu odległości: $<n>^2 = <k>$.'
+
+  - id: gravitation-elevator
+    params: { m: [ 40, 90 ], a: [ 1, 4 ] }
+    compute: { Q: 10*m, d: m*a, N: Q + d }
+    question: Osoba o masie **<m> kg** stoi w windzie, która rusza w górę z przyspieszeniem **<a> m/s²**. Jaką siłą naciska na podłogę? Przyjmij $g = 10$ m/s².
+    answer: N
+    wrong: [ Q, Q - d, d, Q + a ]
+    option: <value> N
+    explanation: 'Podłoga równoważy ciężar $<Q>$ N i nadaje przyspieszenie: $<m> \cdot <a> = <d>$ N. Razem $<N>$ N.'
+
+  - id: gravitation-radii
+    params: { n: [3, 5] }
+    question: 'Ile razy słabiej Ziemia przyciąga satelitę w tym miejscu niż na swojej powierzchni?'
+    figure:
+      alt: 'Ziemia i oś z podziałką co jeden promień Ziemi, liczoną od jej środka. Satelita jest w odległości <n> promieni od środka'
+      box: [0, 0, 30, 9.6]
+      draw:
+        - { circle: [5, 5, 4.5], fill: true }
+        - { line: [[5, 5], [29.5, 5]] }
+        - { line: [[9.5, 4.6], [9.5, 5.4]] }
+        - { line: [[14, 4.6], [14, 5.4]] }
+        - { line: [[18.5, 4.6], [18.5, 5.4]] }
+        - { line: [[23, 4.6], [23, 5.4]] }
+        - { line: [[27.5, 4.6], [27.5, 5.4]] }
+        - { text: [14, 3.2], is: '2R' }
+        - { text: [18.5, 3.2], is: '3R' }
+        - { text: [23, 3.2], is: '4R' }
+        - { text: [27.5, 3.2], is: '5R' }
+        - { text: [7.3, 3.2], is: 'R' }
+        - { dot: [5, 5] }
+        - { dot: [5 + 4.5*n, 5], tone: accent }
+        - { text: [5 + 4.5*n, 7], is: 'satelita' }
+    answer: n*n
+    wrong: [n, (n - 1)*(n - 1), 2*n, n - 1]
+    option: '<value> razy'
+    explanation: 'Odległość liczy się od środka Ziemi, a nie od powierzchni. Jest $<n>$ razy większa niż na powierzchni, więc siła maleje $<n>^2$ razy.'

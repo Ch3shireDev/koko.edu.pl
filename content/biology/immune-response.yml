@@ -1,0 +1,243 @@
+title: Odporność
+description: Odporność wrodzona i nabyta, przeciwciała, przeszczepy i alergie.
+icon: 🛡️
+
+examples:
+  - title: Pierwszy i drugi kontakt
+    for: [immune-response-19]
+    problem: 'Po pierwszym zakażeniu przeciwciała osiągnęły szczyt po 14 dniach i 100 jednostkach. Po ponownym szczyt wypadł po 5 dniach i 1000 jednostek. Skąd różnica?'
+    steps:
+      - Przy pierwszym kontakcie organizm dopiero wybiera i namnaża pasujące limfocyty.
+      - 'Część z nich zostaje jako komórki pamięci.'
+      - 'Przy drugim kontakcie komórki pamięci reagują od razu, więc odpowiedź jest szybsza i silniejsza.'
+    try:
+      problem: 'Osoba po szczepieniu przeciw odrze styka się z wirusem odry. Jakiej odpowiedzi się spodziewasz?'
+      steps:
+        - 'Szczepionka zawiera antygeny i zostawia komórki pamięci.'
+        - 'Kontakt z wirusem działa więc jak drugi kontakt: odpowiedź jest $\boxed{?}$'
+      answer: szybka i silna
+      wrong: [powolna i słaba, szybka i słaba, powolna i silna]
+      explanation: Dzięki komórkom pamięci wirus zostaje usunięty, zanim rozwinie się choroba.
+
+tasks:
+  - id: immune-response-01
+    level: 1
+    question: Który element odporności działa jednakowo na wszystkie drobnoustroje?
+    answer: kwas solny w żołądku
+    wrong:
+      - przeciwciała w osoczu
+      - limfocyty T pamięci
+      - limfocyty B rozpoznające wirusa grypy
+    explanation: Kwas, skóra, śluz i lizozym to odporność wrodzona, czyli nieswoista. Limfocyty i przeciwciała rozpoznają określony antygen.
+
+  - id: immune-response-02
+    level: 1
+    question: Skaleczenie palca zaczerwieniło się i spuchło. Co powoduje te objawy?
+    answer: rozszerzenie naczyń i napływ osocza do tkanek
+    wrong:
+      - skurcz naczyń i odpływ krwi z palca
+      - wytwarzanie przeciwciał przez komórki naskórka
+      - rozpad limfocytów pamięci w miejscu urazu
+    explanation: To stan zapalny. Dzięki niemu do rany szybciej docierają fagocyty.
+
+  - id: immune-response-03
+    level: 2
+    question: Który proces to odporność humoralna?
+    answer: Przeciwciała z osocza oblepiają bakterię
+    wrong:
+      - Limfocyt T zabija komórkę z wirusem
+      - Makrofag pochłania pył w płucach
+      - Naskórek zatrzymuje bakterie na powierzchni
+    explanation: Odporność humoralna działa przez przeciwciała w płynach ciała. Zabijanie zakażonych komórek przez limfocyty T to odporność komórkowa.
+
+  - id: immune-response-04
+    level: 2
+    question: Wirus ukrył się we wnętrzu komórek wątroby. Które komórki najskuteczniej go stamtąd usuną?
+    answer: limfocyty T cytotoksyczne
+    wrong:
+      - limfocyty B wydzielające przeciwciała
+      - neutrofile
+      - komórki tuczne
+    explanation: Przeciwciała nie wnikają do komórek. Limfocyty T cytotoksyczne rozpoznają zakażone komórki i je zabijają.
+
+  - id: immune-response-05
+    level: 2
+    question: HIV niszczy limfocyty T pomocnicze. Dlaczego upośledza to także wytwarzanie przeciwciał?
+    answer: Limfocyty B nie dostają sygnału do działania
+    wrong:
+      - Limfocyty T same wydzielają przeciwciała
+      - Limfocyty B dojrzewają dopiero w limfocytach T
+      - Szpik przestaje tworzyć krwinki czerwone
+    explanation: Limfocyty T pomocnicze pobudzają limfocyty B i cytotoksyczne. Dlatego nieleczone zakażenie HIV osłabia całą odporność nabytą.
+
+  - id: immune-response-06
+    level: 1
+    question: Które komórki wydzielają przeciwciała?
+    answer: komórki plazmatyczne powstałe z limfocytów B
+    wrong:
+      - makrofagi powstałe z monocytów
+      - limfocyty T cytotoksyczne dojrzałe w grasicy
+      - neutrofile napływające do rany
+    explanation: Po rozpoznaniu antygenu limfocyt B dzieli się na komórki plazmatyczne i komórki pamięci.
+
+  - id: immune-response-07
+    level: 1
+    question: W którym narządzie dojrzewają limfocyty T?
+    answer: w grasicy
+    wrong:
+      - w śledzionie
+      - w wątrobie
+      - w migdałkach
+    explanation: Limfocyty T powstają w szpiku, a dojrzewają w grasicy. W śledzionie, migdałkach i węzłach chłonnych limfocyty spotykają antygeny.
+
+  - id: immune-response-08
+    level: 2
+    question: Osoba, która nigdy nie była szczepiona, głęboko się zraniła i dostała antytoksynę tężcową, czyli gotowe przeciwciała. Jaka to odporność?
+    answer: sztuczna bierna, krótkotrwała
+    wrong:
+      - sztuczna czynna, krótkotrwała
+      - sztuczna czynna, wieloletnia
+      - naturalna bierna, wieloletnia
+    explanation: Organizm nie wytwarza przeciwciał sam, więc nie powstają komórki pamięci. Dlatego podaje się też szczepionkę.
+
+  - id: immune-response-09
+    level: 1
+    question: Noworodek dostaje przeciwciała od matki przez łożysko i z mlekiem. Jaka to odporność?
+    answer: naturalna bierna
+    wrong:
+      - naturalna czynna
+      - sztuczna bierna
+      - sztuczna czynna
+    explanation: Dziecko dostaje gotowe przeciwciała w naturalny sposób. Chronią je w pierwszych miesiącach.
+
+  - id: immune-response-10
+    level: 2
+    question: 'Wykres po szczepieniu pokazuje: dawka 1: słaby wzrost przeciwciał, dawka 2 po 6 tygodniach: szybki i dużo większy wzrost. Po co podaje się drugą dawkę?'
+    answer: żeby pobudzić komórki pamięci
+    wrong:
+      - żeby dostarczyć gotowe przeciwciała
+      - żeby usunąć stare limfocyty
+      - żeby wywołać łagodną postać choroby
+    explanation: Druga dawka przypomina antygen i zwiększa liczbę komórek pamięci. Szczepionka nie zawiera gotowych przeciwciał.
+
+  - id: immune-response-11
+    level: 2
+    question: Brat jest lepszym kandydatem na dawcę nerki niż obca osoba. Dlaczego?
+    answer: Częściej ma podobne antygeny HLA
+    wrong:
+      - Zawsze ma takie same antygeny HLA
+      - Ma te same przeciwciała po szczepieniach
+      - Jego nerki nie mają antygenów HLA
+    explanation: Rodzeństwo dziedziczy geny HLA od tych samych rodziców. Pełna zgodność zdarza się u rodzeństwa w około 25% przypadków.
+
+  - id: immune-response-12
+    level: 1
+    question: Po przeszczepie nerki pacjent stale przyjmuje leki immunosupresyjne. Jakie jest ich główne ryzyko?
+    answer: częstsze zakażenia
+    wrong:
+      - częstsze alergie
+      - odrzucenie nerki
+      - konflikt serologiczny
+    explanation: Leki osłabiają limfocyty, które zaatakowałyby nerkę. Te same limfocyty bronią jednak przed drobnoustrojami.
+
+  - id: immune-response-13
+    level: 3
+    question: Kiedy może dojść do konfliktu serologicznego?
+    answer: matka Rh−, płód Rh+, kolejna ciąża
+    wrong:
+      - matka Rh+, płód Rh−, kolejna ciąża
+      - matka Rh−, płód Rh−, pierwsza ciąża
+      - matka Rh+, płód Rh+, pierwsza ciąża
+    explanation: Matka Rh− po kontakcie z krwią płodu Rh+ wytwarza przeciwciała anty-Rh. W kolejnej ciąży przechodzą one przez łożysko.
+
+  - id: immune-response-14
+    level: 3
+    question: Kobiecie Rh− podaje się po porodzie dziecka Rh+ przeciwciała anty-Rh. Jak to chroni następne dziecko?
+    answer: Niszczą krwinki płodu, zanim matka się uodporni
+    wrong:
+      - Uczą organizm matki wytwarzać własne przeciwciała anty-Rh
+      - Zmieniają grupę krwi matki na Rh+ przed kolejną ciążą
+      - Przechodzą do następnego dziecka i otaczają jego krwinki
+    explanation: To odporność bierna. Układ odpornościowy matki nie zdąży rozpoznać antygenu D i nie tworzy komórek pamięci.
+
+  - id: immune-response-15
+    level: 2
+    question: W cukrzycy typu 1 limfocyty niszczą komórki trzustki wytwarzające insulinę. Do jakich chorób się ją zalicza?
+    answer: autoimmunologicznych
+    wrong:
+      - alergicznych
+      - zakaźnych
+      - wynikających z niedoboru odporności
+    explanation: Układ odpornościowy atakuje własne tkanki. W alergii reaguje zbyt silnie na niegroźny czynnik z zewnątrz.
+
+  - id: immune-response-16
+    level: 3
+    question: Pierwsze użądlenie osy nie dało silnych objawów. Po drugim, rok później, wystąpił wstrząs anafilaktyczny. Dlaczego dopiero wtedy?
+    answer: Pierwszy kontakt tylko uczulił organizm
+    wrong:
+      - Jad drugiej osy był dużo silniejszy
+      - Po roku zanikły komórki pamięci
+      - Pierwszy kontakt osłabił odporność wrodzoną
+    explanation: Po pierwszym kontakcie powstały przeciwciała IgE. Przy drugim komórki tuczne gwałtownie uwolniły histaminę.
+
+  - id: immune-response-17
+    level: 3
+    question: W badaniu krwi przeciwciała IgM przeciw wirusowi są wysokie, a IgG jeszcze niewykrywalne. W typowym zakażeniu najpierw powstają IgM, a później IgG. Co to najpewniej oznacza?
+    answer: świeże zakażenie
+    wrong:
+      - zakażenie sprzed wielu lat
+      - odporność po dawnym szczepieniu
+      - brak kontaktu z wirusem
+    explanation: IgG pojawiają się później i pozostają na długo. Po dawnym zakażeniu lub szczepieniu byłyby obecne IgG.
+
+  - id: immune-response-18
+    level: 2
+    question: Dlaczego przeciwciała przeciw wirusowi odry nie chronią przed wirusem grypy?
+    answer: Mają inne miejsce wiązania antygenu
+    wrong:
+      - Wiążą tylko bakterie, a nie wirusy
+      - Działają tylko u dzieci
+      - Znikają od razu po wyzdrowieniu z odry
+    explanation: Przeciwciało pasuje do określonego antygenu, podobnie jak enzym do substratu. To istota odporności swoistej.
+
+  - id: immune-response-19
+    level: 2
+    question: 'W dniu 0 podano myszy antygen X, a w dniu 28 antygeny X i Y. Co pokazuje linia przerywana?'
+    figure:
+      alt: 'Ilość przeciwciał. Linia ciągła: niski szczyt około dnia 14, a po dniu 28 bardzo szybki i wysoki wzrost. Linia przerywana zaczyna się po dniu 28 i ma niski szczyt około dnia 42'
+      box: [0, 0, 56, 100]
+      ratio: 0.57
+      step: [7, 0]
+      axes: [dzień, przeciwciała]
+      draw:
+        - { line: [[0, 0], [5, 1], [8, 10], [11, 20], [14, 24], [18, 18], [23, 11], [28, 8], [30, 12], [32, 50], [35, 82], [38, 90], [44, 86], [56, 76]], tone: accent }
+        - { line: [[28, 0], [33, 1], [36, 10], [39, 20], [42, 24], [46, 18], [51, 11], [56, 8]], dash: true }
+    answer: pierwszą odpowiedź na Y
+    wrong: [drugą odpowiedź na Y, pierwszą odpowiedź na X, drugą odpowiedź na X]
+    explanation: Linia przerywana ma opóźnienie i niski szczyt, tak jak linia ciągła po dniu 0. Na X czekały już komórki pamięci, więc druga odpowiedź jest szybka i silna.
+
+  - id: immune-response-20
+    level: 2
+    question: 'Bez leczenia HIV niszczy limfocyty Th. AIDS rozpoznaje się między innymi, gdy jest ich mniej niż 200. Kiedy to nastąpi?'
+    figure:
+      alt: 'Limfocyty Th w mikrolitrze krwi: rok 0 900, rok 1 600, rok 2 700, rok 4 550, rok 6 400, rok 8 200, rok 10 50'
+      box: [0, 0, 10, 950]
+      ratio: 0.48
+      step: [1, 200]
+      axes: [lata od zakażenia, limfocyty Th]
+      draw:
+        - { line: [[0, 900], [1, 600], [2, 700], [4, 550], [6, 400], [8, 200], [10, 50]], tone: accent }
+        - { line: [[0, 200], [10, 200]], dash: true }
+    answer: po 8 latach
+    wrong: [po 1 roku, po 6 latach, po 10 latach]
+    explanation: Linia spada poniżej 200 po 8 latach. Wcześniejszy spadek w pierwszym roku nie sięga tej granicy, a leki pozwalają w ogóle jej nie przekroczyć.
+
+  - id: immune-response-21
+    level: 2
+    question: 'Kroplę krwi zmieszano z przeciwciałami anty-A, a drugą z anty-B. Krwinki zlepiły się tylko w pierwszej. Jaka to grupa krwi w układzie AB0?'
+    answer: 'A'
+    wrong:
+      - 'B'
+      - 'AB'
+      - '0'
+    explanation: 'Przeciwciała anty-A zlepiają krwinki z antygenem A. W grupie AB zlepiłyby się obie próbki, a w grupie 0 żadna.'

@@ -1,0 +1,308 @@
+title: Termodynamika
+description: Energia wewnętrzna, ciepło właściwe, pierwsza zasada.
+icon: ♨️
+
+examples:
+  - title: Pierwsza zasada termodynamiki
+    for: [thermodynamics-05, thermodynamics-08, thermodynamics-09, thermodynamics-first-law]
+    problem: Gaz pobrał 500 J ciepła i wykonał pracę 200 J. Jak zmieniła się jego energia wewnętrzna?
+    steps:
+      - Ciepło pobrane zwiększa energię wewnętrzną o 500 J.
+      - Gaz, który wykonuje pracę, oddaje energię, więc odejmujemy 200 J.
+      - 'Zmiana: $500 - 200 = 300$ J. Energia wewnętrzna wzrosła.'
+    try:
+      problem: Sprężasz gaz i wykonujesz nad nim pracę 400 J. Gaz oddaje przy tym 150 J ciepła. O ile wzrosła jego energia wewnętrzna?
+      steps:
+        - Praca wykonana nad gazem zwiększa jego energię o 400 J.
+        - 'Oddane ciepło ją zmniejsza: $400 - 150 = \boxed{?}$'
+      answer: 250 J
+      wrong:
+        - 150 J
+        - 400 J
+        - 550 J
+      explanation: Energię dostarczoną dodajemy, a oddaną odejmujemy. To zasada zachowania energii.
+
+  - title: Topnienie i ogrzewanie
+    for: [thermodynamics-17, thermodynamics-melting]
+    problem: Ile ciepła potrzeba, aby 2 kg lodu o temperaturze 0 °C zamienić w wodę o temperaturze 10 °C? Ciepło topnienia lodu to 330 kJ/kg, a ciepło właściwe wody 4,2 kJ/(kg·°C).
+    steps:
+      - 'Topnienie: $Q_1 = 2 \cdot 330 = 660$ kJ. Temperatura się wtedy nie zmienia.'
+      - 'Ogrzewanie wody: $Q_2 = 4{,}2 \cdot 2 \cdot 10 = 84$ kJ.'
+      - 'Razem: $660 + 84 = 744$ kJ.'
+    try:
+      problem: Ile ciepła potrzeba, aby 1 kg lodu o temperaturze 0 °C zamienić w wodę o temperaturze 50 °C?
+      steps:
+        - 'Topnienie: $Q_1 = 1 \cdot 330 = 330$ kJ.'
+        - 'Ogrzewanie wody: $Q_2 = 4{,}2 \cdot 1 \cdot 50 = 210$ kJ.'
+        - 'Razem: $\boxed{?}$'
+      answer: 540 kJ
+      wrong:
+        - 120 kJ
+        - 210 kJ
+        - 330 kJ
+      explanation: Lód trzeba najpierw stopić, a potem ogrzać powstałą wodę, więc dodajemy oba ciepła.
+
+tasks:
+  - id: thermodynamics-01
+    level: 1
+    question: Między przęsłami mostu zostawia się szczeliny. Po co?
+    answer: Latem przęsła się wydłużają
+    wrong:
+      - Latem przęsła się skracają
+      - Zimą przęsła się wydłużają
+      - Zimą przęsła robią się cięższe
+    explanation: Ciała stałe rozszerzają się po ogrzaniu. Bez szczelin nagrzane przęsła napierałyby na siebie i się wyginały.
+
+  - id: thermodynamics-02
+    level: 2
+    question: Metalowa zakrętka mocno trzyma się słoika. Polewasz ją gorącą wodą i daje się odkręcić. Dlaczego?
+    answer: Metal rozszerza się bardziej niż szkło
+    wrong:
+      - Szkło rozszerza się bardziej niż metal
+      - Metal kurczy się pod wpływem ciepła
+      - Szkło kurczy się pod wpływem ciepła
+    explanation: Oba materiały się rozszerzają, ale metal znacznie mocniej, więc zakrętka robi się luźniejsza.
+
+  - id: thermodynamics-03
+    level: 3
+    question: Metalowa płytka ma okrągły otwór. Ogrzewasz ją równomiernie. Co stanie się z otworem?
+    answer: powiększy się
+    wrong:
+      - zmniejszy się
+      - nie zmieni rozmiaru
+      - zmieni kształt na owalny
+    explanation: Płytka rozszerza się tak, jakby ktoś powiększył całe zdjęcie, razem z otworem. Częsty błąd to myślenie, że metal wypełnia dziurę.
+
+  - id: thermodynamics-04
+    level: 1
+    question: Ogrzewasz o 10 °C po litrze każdej substancji pod stałym ciśnieniem. Która najbardziej zwiększy objętość?
+    answer: powietrze
+    wrong:
+      - woda
+      - olej
+      - stal
+    explanation: Gazy rozszerzają się znacznie mocniej niż ciecze, a ciecze mocniej niż ciała stałe.
+
+  - id: thermodynamics-05
+    level: 2
+    question: Szybko pompujesz oponę i pompka robi się ciepła. Skąd głównie wzięła się energia, która ogrzała powietrze w pompce?
+    answer: z pracy, którą wykonujesz, sprężając powietrze
+    wrong:
+      - z ciepła pobranego z chłodniejszego otoczenia
+      - z ciepła twojej dłoni na rączce pompki
+      - z energii potencjalnej powietrza w oponie
+    explanation: Sprężając gaz, wykonujesz nad nim pracę, a jego energia wewnętrzna i temperatura rosną.
+
+  - id: thermodynamics-06
+    level: 1
+    question: W którym przykładzie energia przekazywana jest w postaci ciepła, a nie pracy?
+    answer: herbata stygnie w kubku
+    wrong:
+      - pocierasz dłonie, żeby je ogrzać
+      - drut nagrzewa się od zginania
+      - hamulce roweru nagrzewają się od tarcia
+    explanation: Ciepło przepływa dzięki różnicy temperatur. W pozostałych przykładach energię dostarcza praca siły.
+
+  - id: thermodynamics-07
+    level: 2
+    question: W szklance i w wannie jest woda o temperaturze 30 °C. Która woda ma większą energię wewnętrzną?
+    answer: ta w wannie, bo ma więcej cząsteczek
+    wrong:
+      - obie taką samą, bo mają równą temperaturę
+      - ta w szklance, bo cząsteczki są bliżej siebie
+      - żadna, bo woda nie jest podgrzewana
+    explanation: Temperatura mówi o średniej energii ruchu cząsteczki, a energia wewnętrzna to suma energii wszystkich cząsteczek.
+
+  - id: thermodynamics-08
+    level: 1
+    question: 'Tłok w cylindrze jest zablokowany. Gaz pobiera 300 J ciepła. Jego energia wewnętrzna:'
+    answer: rośnie o 300 J
+    wrong:
+      - maleje o 300 J
+      - rośnie o 150 J
+      - nie zmienia się
+    explanation: Tłok się nie rusza, więc gaz nie wykonuje pracy. Całe ciepło zwiększa energię wewnętrzną.
+
+  - id: thermodynamics-09
+    level: 3
+    question: Gaz w cylindrze z dobrą izolacją cieplną rozpręża się i wypycha tłok. Co dzieje się z jego temperaturą?
+    answer: Maleje, bo gaz wykonuje pracę kosztem energii wewnętrznej
+    wrong:
+      - Rośnie, bo gaz wykonuje pracę i zyskuje energię
+      - Nie zmienia się, bo nie ma wymiany ciepła
+      - Rośnie, bo gaz zajmuje większą objętość
+    explanation: Ciepło nie dopływa, więc energia na pracę pochodzi z energii wewnętrznej. Dlatego gaz się ochładza.
+
+  - id: thermodynamics-10
+    level: 3
+    question: Kilogram wody i kilogram oleju pobrały tyle samo ciepła. Woda ogrzała się o 10 °C. O ile ogrzał się olej? Ciepło właściwe wody to 4200 J/(kg·°C), a oleju 2100 J/(kg·°C).
+    answer: o 20 °C
+    wrong:
+      - o 5 °C
+      - o 10 °C
+      - o 40 °C
+    explanation: Olej ma 2 razy mniejsze ciepło właściwe, więc to samo ciepło ogrzewa go 2 razy mocniej.
+
+  - id: thermodynamics-11
+    level: 2
+    question: Oparzenie parą o temperaturze 100 °C jest groźniejsze niż taką samą ilością wody o temperaturze 100 °C. Dlaczego?
+    answer: Para oddaje też ciepło skraplania
+    wrong:
+      - Para ma wyższą temperaturę niż woda
+      - Para ma większe ciepło właściwe niż woda
+      - Para lepiej przewodzi ciepło niż woda
+    explanation: Na skórze para najpierw się skrapla i oddaje dużo energii, a dopiero potem powstała woda stygnie.
+
+  - id: thermodynamics-12
+    level: 2
+    question: Zimą jezioro pokrywa lód. Jaką temperaturę ma woda przy dnie głębokiego jeziora?
+    answer: około 4 °C
+    wrong:
+      - około 0 °C
+      - około −4 °C
+      - około 10 °C
+    explanation: Woda ma największą gęstość w 4 °C, więc taka opada na dno. Dzięki temu ryby mogą przetrwać zimę.
+
+  - id: thermodynamics-13
+    level: 1
+    question: Szklana butelka pełna wody pękła w zamrażalniku. Dlaczego?
+    answer: Woda zwiększa objętość, gdy zamarza
+    wrong:
+      - Szkło rozszerza się na mrozie
+      - Woda zmniejsza objętość, gdy zamarza
+      - Lód ma większą gęstość niż woda
+    explanation: Większość substancji kurczy się przy krzepnięciu, a woda odwrotnie. Dlatego lód ma mniejszą gęstość i pływa.
+
+  - id: thermodynamics-14
+    level: 2
+    question: Nad morzem lato jest zwykle chłodniejsze, a zima łagodniejsza niż w głębi lądu. Która własność wody za to odpowiada?
+    answer: duże ciepło właściwe
+    wrong:
+      - mała gęstość lodu
+      - dobre przewodnictwo cieplne
+      - małe ciepło parowania
+    explanation: Woda pobiera i oddaje dużo ciepła przy małej zmianie temperatury, więc łagodzi wahania pogody.
+
+  - id: thermodynamics-15
+    level: 3
+    question: Grzałka o mocy 500 W ogrzewa 1 kg cieczy przez 60 s. Temperatura rośnie o 10 °C. Ile wynosi ciepło właściwe cieczy, jeśli pominiesz straty?
+    answer: 3000 J/(kg·°C)
+    wrong:
+      - 50 J/(kg·°C)
+      - 300 J/(kg·°C)
+      - 30 000 J/(kg·°C)
+    explanation: Grzałka dostarczyła $500 \cdot 60 = 30\,000$ J. Dzielimy przez masę 1 kg i przyrost 10 °C.
+
+  - id: thermodynamics-16
+    level: 3
+    question: Wyznaczasz ciepło właściwe wody, mierząc energię z grzałki i wzrost temperatury. Naczynie nie ma izolacji. Jaki wynik otrzymasz?
+    answer: większy od prawdziwego
+    wrong:
+      - mniejszy od prawdziwego
+      - taki sam jak prawdziwy
+      - raz większy, raz mniejszy
+    explanation: Część energii ucieka do otoczenia, więc woda ogrzewa się słabiej. Dzielisz tę samą energię przez zbyt mały przyrost temperatury.
+
+  - id: thermodynamics-17
+    level: 2
+    question: Czy lód o temperaturze 0 °C pobiera ciepło, gdy topnieje, chociaż jego temperatura nie rośnie?
+    answer: true
+    explanation: Pobrana energia osłabia wiązania między cząsteczkami. Zwiększa energię wewnętrzną, ale nie temperaturę.
+
+  - id: thermodynamics-18
+    level: 2
+    question: Wrzucasz gorącą śrubę do zimnej wody w termosie. Po chwili temperatury się wyrównują. Co jest równe, jeśli pominiesz straty?
+    answer: ciepło oddane przez śrubę i pobrane przez wodę
+    wrong:
+      - spadek temperatury śruby i wzrost temperatury wody
+      - energia wewnętrzna śruby i energia wewnętrzna wody
+      - ciepło właściwe śruby i ciepło właściwe wody
+    explanation: Energia jest zachowana, więc ile ciepła oddała śruba, tyle pobrała woda. Zmiany temperatur są zwykle różne.
+
+  - id: thermodynamics-19
+    level: 3
+    question: 'Metal wrzucono do cieczy o tej samej masie, w termosie. Ile razy większe ciepło właściwe ma ciecz?'
+    figure:
+      alt: 'Wykres temperatury od czasu. Metal stygnie od 80 °C, a ciecz ogrzewa się od 20 °C. Obie linie dochodzą do 30 °C'
+      box: [0, 0, 10, 90]
+      ratio: 0.48
+      step: [1, 10]
+      axes: ['t [min]', 'T [°C]']
+      draw:
+        - { line: [[0, 80], [0.33, 70.6], [0.67, 62.96], [1, 56.76], [1.33, 51.73], [1.67, 47.64], [2, 44.33], [2.33, 41.63], [2.67, 39.44], [3, 37.67], [3.33, 36.23], [3.67, 35.05], [4, 34.1], [4.33, 33.33], [4.67, 32.71], [5, 32.2], [5.33, 31.78], [5.67, 31.45], [6, 31.18], [6.33, 30.95], [6.67, 30.78], [7, 30.63], [7.33, 30.51], [7.67, 30.41], [8, 30.34], [8.33, 30.27], [8.67, 30.22], [9, 30.18], [9.33, 30.15], [9.67, 30.12], [10, 30.1]], tone: accent }
+        - { line: [[0, 20], [0.33, 21.88], [0.67, 23.41], [1, 24.65], [1.33, 25.65], [1.67, 26.47], [2, 27.13], [2.33, 27.67], [2.67, 28.11], [3, 28.47], [3.33, 28.75], [3.67, 28.99], [4, 29.18], [4.33, 29.33], [4.67, 29.46], [5, 29.56], [5.33, 29.64], [5.67, 29.71], [6, 29.76], [6.33, 29.81], [6.67, 29.84], [7, 29.87], [7.33, 29.9], [7.67, 29.92], [8, 29.93], [8.33, 29.95], [8.67, 29.96], [9, 29.96], [9.33, 29.97], [9.67, 29.98], [10, 29.98]] }
+        - { text: [3.1, 58], is: 'metal' }
+        - { text: [1.9, 15], is: 'ciecz' }
+    answer: '5 razy'
+    wrong: ['4 razy', '3 razy', '2 razy']
+    explanation: 'Metal oddał tyle ciepła, ile pobrała ciecz. Ostygł o 50 °C, a ciecz ogrzała się tylko o 10 °C, więc jej ciepło właściwe jest 5 razy większe.'
+
+  - id: thermodynamics-20
+    level: 3
+    question: 'Gaz w cyklu silnika pobrał z grzejnika 900 J ciepła i wykonał 270 J pracy. Ile ciepła oddał do chłodnicy?'
+    answer: '630 J'
+    wrong: ['270 J', '900 J', '1170 J']
+    explanation: 'Po pełnym cyklu energia wewnętrzna wraca do początku, więc $900 = 270 + Q$. Stąd $Q = 630$ J.'
+
+generators:
+  - id: thermodynamics-first-law
+    params: { u: [ 2, 30 ], w: [ 2, 30 ] }
+    compute: { U: 10*u, W: 10*w, Q: U + W }
+    question: Gaz pobrał **<Q> J** ciepła i wykonał pracę **<W> J**. O ile wzrosła jego energia wewnętrzna?
+    answer: U
+    wrong: [ Q + W, Q, W, U + 5 ]
+    option: <value> J
+    explanation: 'Energię pobraną dodajemy, a wykonaną pracę odejmujemy: $<Q> - <W> = <U>$ J.'
+
+  - id: thermodynamics-melting
+    params: { m: [ 2, 12 ] }
+    compute: { Q: 330*m }
+    question: Ile ciepła potrzeba, aby stopić **<m> kg** lodu o temperaturze 0 °C? Ciepło topnienia lodu to 330 kJ/kg.
+    answer: Q
+    wrong: [ 330 + m, 165*m, 2*Q, Q + 330 ]
+    option: <value> kJ
+    explanation: $Q = m \cdot L = <m> \cdot 330 = <Q>$ kJ
+
+  - id: thermodynamics-temperature-rise
+    params: { m: [ 1, 5 ], d: [ 2, 30 ] }
+    compute: { q: 9*m*d }
+    question: Aluminiowy blok o masie **<m> kg** pobrał **<q>00 J** ciepła. O ile wzrosła jego temperatura? Ciepło właściwe aluminium to 900 J/(kg·°C).
+    answer: d
+    wrong: [ d*m, 2*d, d + 10, d + 5, d + 1 ]
+    option: <value> °C
+    explanation: $\Delta T = \frac{Q}{c \cdot m} = \frac{<q>00}{900 \cdot <m>} = <d>$ °C
+
+  - id: thermodynamics-graph-specific-heat
+    params: { c: [1, 5], s: [1, 2] }
+    compute: { p: 10*s, r: 10*s + 40, Q: 40*c }
+    question: 'Wykres dotyczy **1 kg** cieczy. Jakie jest jej ciepło właściwe?'
+    figure:
+      alt: 'Wykres temperatury od pobranego ciepła to odcinek prostej od <p> °C. Po pobraniu <Q> kJ temperatura wynosi <r> °C'
+      box: [0, 0, 50*c, 80]
+      ratio: 0.55
+      step: [10*c, 10]
+      axes: ['Q [kJ]', 'T [°C]']
+      draw:
+        - { line: [[0, p], [50*c, p + 50]], tone: accent }
+        - { dot: [Q, r], tone: accent }
+    answer: c
+    wrong: [10*c, 4*c, c + 1, Q, 2*c]
+    option: '<value> kJ/(kg·°C)'
+    explanation: 'Pobranie <Q> kJ ogrzało ciecz o 40 °C, więc na 1 °C przypada $<Q> : 40 = <c>$ kJ. Temperaturę początkową trzeba odjąć.'
+
+  - id: thermodynamics-graph-melting
+    params: { l: [1, 4], m: [1, 2], s: [1, 2] }
+    compute: { L: 10*l, p: 10*s, e: 10*l*m, r: 10*s + 10*l*m }
+    question: 'Wykres dotyczy próbki metalu o masie **<m> kg**. Jakie jest ciepło topnienia tego metalu?'
+    figure:
+      alt: 'Wykres temperatury od pobranego ciepła: temperatura rośnie do <p> kJ, potem jest stała do <r> kJ i znów rośnie'
+      box: [0, 0, r + 10, 8]
+      ratio: 0.5
+      step: [10, 0]
+      axes: ['Q [kJ]', 'T']
+      draw:
+        - { line: [[0, 1], [p, 5], [r, 5], [r + 10, 7]], tone: accent }
+    answer: L
+    wrong: [L*m, r, p, L + 10, L + 20, L + 5]
+    option: '<value> kJ/kg'
+    explanation: 'Metal topi się na poziomym odcinku, więc pochłania $<r> - <p> = <e>$ kJ. Dzielisz to przez masę: $<e> : <m> = <L>$ kJ/kg.'

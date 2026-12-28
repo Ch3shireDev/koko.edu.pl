@@ -1,0 +1,413 @@
+title: Alkohole i fenole
+description: Reakcje z sodem i zasadami, utrata wody, glikol i glicerol.
+icon: 🧴
+requires:
+  - organic-intro
+
+examples:
+  - title: Alkohol i sód
+    for: [alcohols-phenols-03, alcohols-phenols-20, alcohols-phenols-22, hydrogen-from-alcohols]
+    problem: Ile moli wodoru powstanie, gdy 1 mol etanolu przereaguje z sodem?
+    steps:
+      - 'Sód wypiera wodór z grupy $-OH$: $2C_2H_5OH + 2Na \rightarrow 2C_2H_5ONa + H_2$.'
+      - Z 2 moli etanolu powstaje 1 mol wodoru.
+      - Z 1 mola powstaje więc 0,5 mola wodoru.
+    try:
+      problem: Ile moli wodoru powstanie z 1 mola etano-1,2-diolu i nadmiaru sodu?
+      steps:
+        - 'Cząsteczka $HOCH_2CH_2OH$ ma dwie grupy $-OH$, więc oddaje 2 atomy wodoru.'
+        - 'Dwa atomy tworzą cząsteczkę $H_2$, więc wodoru powstanie $\boxed{?}$'
+      answer: 1 mol
+      wrong:
+        - 0,5 mola
+        - 2 mole
+        - 1,5 mola
+      explanation: 'Każda grupa $-OH$ daje pół cząsteczki $H_2$. Dwie grupy dają jedną cząsteczkę.'
+
+  - title: Utrata wody
+    for: [alcohols-phenols-16]
+    problem: 'Pary etanolu przepuszczono nad gorącym $Al_2O_3$. Co powstało?'
+    steps:
+      - 'Od cząsteczki odrywa się grupa $-OH$ i atom wodoru z sąsiedniego atomu węgla.'
+      - Między tymi atomami węgla powstaje wiązanie podwójne.
+      - 'Wynik: $CH_3CH_2OH \rightarrow CH_2=CH_2 + H_2O$.'
+    try:
+      problem: Jaki węglowodór powstanie w ten sam sposób z propan-1-olu?
+      steps:
+        - 'Z cząsteczki $CH_3CH_2CH_2OH$ odchodzi woda.'
+        - 'Zostaje $\boxed{?}$'
+      answer: $CH_3CH=CH_2$
+      wrong:
+        - $CH_3CH_2CH_3$
+        - $CH_3C \equiv CH$
+        - $CH_2=CH_2$
+      explanation: 'Powstaje propen. Liczba atomów węgla się nie zmienia, a propan miałby o 2 atomy wodoru za dużo.'
+
+tasks:
+  - id: alcohols-phenols-01
+    level: 1
+    question: Który związek jest fenolem?
+    answer: $C_6H_5OH$
+    wrong:
+      - $C_6H_{13}OH$
+      - $C_6H_5CH_2OH$
+      - $C_6H_5CHO$
+    explanation: W fenolu grupa $-OH$ jest połączona wprost z pierścieniem benzenowym. W $C_6H_5CH_2OH$ dzieli je grupa $CH_2$.
+
+  - id: alcohols-phenols-02
+    level: 2
+    question: Dlaczego $C_6H_5CH_2OH$ zaliczamy do alkoholi, a nie do fenoli?
+    answer: Grupa hydroksylowa nie łączy się wprost z pierścieniem
+    wrong:
+      - Cząsteczka ma tylko jedną grupę hydroksylową
+      - Cząsteczka zawiera pierścień benzenowy
+      - Grupa hydroksylowa łączy się wprost z pierścieniem
+    explanation: Między pierścieniem a grupą $-OH$ jest atom węgla z grupy $CH_2$.
+
+  - id: alcohols-phenols-03
+    level: 1
+    question: Jaki gaz wydziela się, gdy do etanolu wrzucisz kawałek sodu?
+    answer: wodór
+    wrong:
+      - tlen
+      - eten
+      - tlenek węgla(IV)
+    explanation: Sód wypiera wodór z grupy $-OH$, a w roztworze zostaje etanolan sodu.
+
+  - id: alcohols-phenols-04
+    level: 2
+    question: Co powstaje w reakcji etanolu z $HBr$?
+    answer: $CH_3CH_2Br + H_2O$
+    wrong:
+      - $CH_3COBr + 2H_2$
+      - $CH_2BrCH_2OH + H_2$
+      - $CH_2BrCH_2Br + H_2O$
+    explanation: Brom zastępuje całą grupę $-OH$, która odchodzi z wodorem jako woda.
+
+  - id: alcohols-phenols-05
+    level: 2
+    question: Do bezbarwnej cieczy dodano świeżo strącony $Cu(OH)_2$. Osad się rozpuścił i powstał szafirowy roztwór. Co to za ciecz?
+    answer: glicerol
+    wrong:
+      - etanol
+      - metanol
+      - propan-1-ol
+    explanation: Taki roztwór dają alkohole z grupami $-OH$ przy sąsiednich atomach węgla. Alkohole monohydroksylowe nie reagują.
+
+  - id: alcohols-phenols-06
+    level: 3
+    question: Do etanolu dodano świeżo strącony $Cu(OH)_2$ i wymieszano bez ogrzewania. Co widać?
+    answer: Niebieski osad się nie rozpuszcza
+    wrong:
+      - Powstaje szafirowy roztwór
+      - Powstaje fioletowy roztwór
+      - Osad staje się ceglasty
+    explanation: Etanol ma jedną grupę $-OH$, więc nie rozpuszcza tego osadu. Szafirowy roztwór dałby glikol lub glicerol.
+
+  - id: alcohols-phenols-25
+    level: 1
+    question: 'Dlaczego etanol miesza się z wodą w każdym stosunku?'
+    answer: 'Tworzy z wodą wiązania wodorowe'
+    wrong:
+      - 'Rozpada się w wodzie na jony'
+      - 'Ma mniejszą gęstość niż woda'
+      - 'Reaguje z wodą i daje eten'
+    explanation: 'Grupa $-OH$ jest polarna i łączy się z cząsteczkami wody, a łańcuch węglowy jest krótki.'
+
+  - id: alcohols-phenols-08
+    level: 2
+    question: Co powstaje w reakcji fenolu z wodorotlenkiem sodu?
+    answer: $C_6H_5ONa + H_2O$
+    wrong:
+      - $C_6H_5ONa + H_2$
+      - $C_6H_6 + Na_2O$
+      - $C_6H_5Na + H_2O_2$
+    explanation: 'Fenol zachowuje się jak kwas: powstają sól (fenolan sodu) i woda. Wodór wydzieliłby się z sodem.'
+
+  - id: alcohols-phenols-09
+    level: 3
+    question: Związek X reaguje z sodem i z $NaOH$. Związek Y reaguje z sodem, ale nie z $NaOH$. Co to za związki?
+    answer: X to fenol, a Y to etanol
+    wrong:
+      - X to etanol, a Y to fenol
+      - X to metanol, a Y to etanol
+      - X to benzen, a Y to fenol
+    explanation: Z zasadą reaguje tylko fenol, bo jest bardziej kwasowy od alkoholi. Benzen nie reaguje nawet z sodem.
+
+  - id: alcohols-phenols-10
+    level: 3
+    question: Do klarownego roztworu fenolanu sodu wprowadzono $CO_2$ i roztwór zmętniał, bo wydzielił się fenol. Co z tego wynika?
+    answer: Fenol jest słabszym kwasem niż kwas węglowy
+    wrong:
+      - Fenol jest mocniejszym kwasem niż kwas węglowy
+      - Fenol jest zasadą i zobojętnia kwas węglowy
+      - Fenol nie ma właściwości kwasowych
+    explanation: Mocniejszy kwas wypiera słabszy z jego soli. $CO_2$ z wodą tworzy kwas węglowy, który wyparł fenol.
+
+  - id: alcohols-phenols-11
+    level: 2
+    question: Jaka liczba powinna stać przed $O_2$? $2C_3H_7OH + \boxed{?}O_2 \rightarrow 6CO_2 + 8H_2O$
+    answer: '9'
+    wrong:
+      - '10'
+      - '18'
+      - '6'
+    explanation: Po prawej jest 20 atomów tlenu, ale dwa pochodzą z propanolu. Zostaje 18, czyli 9 cząsteczek. Pominięcie tych dwóch daje 10.
+
+  - id: alcohols-phenols-12
+    level: 2
+    question: Etanol wrze w 78 °C, a etano-1,2-diol w 197 °C. Dlaczego?
+    answer: Diol ma dwie grupy hydroksylowe i tworzy więcej wiązań wodorowych
+    wrong:
+      - Diol ma dłuższy łańcuch węglowy, więc większą masę cząsteczki
+      - Diol ma wiązanie podwójne w cząsteczce
+      - Diol jest zbudowany z jonów, jak sól
+    explanation: Dwie grupy $-OH$ mocniej wiążą sąsiednie cząsteczki. Oba alkohole mają po 2 atomy węgla.
+
+  - id: alcohols-phenols-13
+    level: 2
+    question: W którym szeregu rozpuszczalność w wodzie maleje?
+    answer: etanol, pentan-1-ol, oktan-1-ol
+    wrong:
+      - oktan-1-ol, pentan-1-ol, etanol
+      - pentan-1-ol, etanol, oktan-1-ol
+      - etanol, oktan-1-ol, pentan-1-ol
+    explanation: Im dłuższy niepolarny łańcuch, tym mniejsze znaczenie ma polarna grupa $-OH$.
+
+  - id: alcohols-phenols-14
+    level: 1
+    question: Bezbarwna, gęsta ciecz o słodkim smaku jest trująca i trafia do płynów do chłodnic. Co to?
+    answer: etano-1,2-diol
+    wrong:
+      - propano-1,2,3-triol
+      - etanol
+      - metanol
+    explanation: To glikol etylenowy. Propano-1,2,3-triol (glicerol) też jest gęsty i słodki, ale nie jest trujący.
+
+  - id: alcohols-phenols-15
+    level: 2
+    question: Metanol w organizmie utlenia się do związków, które uszkadzają wzrok. Do których?
+    answer: metanal i kwas metanowy
+    wrong:
+      - etanal i kwas etanowy
+      - metan i tlenek węgla(IV)
+      - eten i kwas mlekowy
+    explanation: 'Liczba atomów węgla się nie zmienia: z $CH_3OH$ powstaje $HCHO$, a potem $HCOOH$. Etanal powstaje z etanolu.'
+
+  - id: alcohols-phenols-16
+    level: 3
+    question: Z butan-2-olu odrywa się cząsteczka wody. Jakie alkeny mogą powstać?
+    answer: but-1-en i but-2-en
+    wrong:
+      - tylko but-1-en
+      - tylko 2-metylopropen
+      - but-2-en i but-3-en
+    explanation: Wodór może odejść z atomu węgla nr 1 lub 3. Szkielet się nie zmienia, a but-3-en to błędna nazwa but-1-enu.
+
+  - id: alcohols-phenols-17
+    level: 1
+    question: Który alkohol jest polihydroksylowy?
+    answer: glicerol
+    wrong:
+      - butan-2-ol
+      - propan-1-ol
+      - metanol
+    explanation: Glicerol, czyli propano-1,2,3-triol, ma trzy grupy $-OH$. Liczba 2 w nazwie butan-2-ol to położenie jednej grupy.
+
+  - id: alcohols-phenols-18
+    level: 2
+    question: Jak otrzymać etanol z surowca z ropy naftowej, bez udziału drożdży?
+    answer: przyłączyć wodę do etenu
+    wrong:
+      - przyłączyć wodór do etenu
+      - oderwać wodę od etanu
+      - przyłączyć wodę do etynu
+    explanation: $CH_2=CH_2 + H_2O \rightarrow C_2H_5OH$. Wodór i eten dają etan, a woda i etyn dają etanal.
+
+  - id: alcohols-phenols-19
+    level: 1
+    question: Dlaczego z fenolem pracuje się w rękawicach i pod wyciągiem?
+    answer: Parzy skórę, wnika przez nią i jest trujący
+    wrong:
+      - Zapala się od ciepła dłoni
+      - Zapala się w zetknięciu z wodą z powietrza
+      - Wydziela trujący chlor
+    explanation: Fenol jest żrący i toksyczny, a do organizmu przenika także przez skórę.
+
+  - id: alcohols-phenols-20
+    level: 3
+    question: Ile gramów etanolu (46 g/mol) przereaguje całkowicie z 11,5 g sodu (23 g/mol)?
+    answer: 23 g
+    wrong:
+      - 46 g
+      - 11,5 g
+      - 92 g
+    explanation: '11,5 g sodu to 0,5 mola. Etanol i sód reagują w stosunku $1 : 1$, więc potrzeba $0{,}5 \cdot 46 = 23$ g.'
+
+  - id: alcohols-phenols-21
+    level: 1
+    question: Jak nazywa się związek $CH_3CH(OH)CH_3$?
+    answer: propan-2-ol
+    wrong:
+      - propan-1-ol
+      - propanon
+      - propano-1,2-diol
+    explanation: Jedna grupa $-OH$ jest przy środkowym z trzech atomów węgla.
+
+  - id: alcohols-phenols-22
+    level: 2
+    question: Jak nazywa się związek $CH_3CH_2ONa$?
+    answer: etanolan sodu
+    wrong:
+      - etanian sodu
+      - wodorotlenek sodu
+      - metanolan sodu
+    explanation: Powstaje z etanolu, stąd końcówka -olan. Etanian sodu $CH_3COONa$ pochodzi od kwasu etanowego.
+
+  - id: alcohols-phenols-23
+    level: 2
+    question: 'Który związek reaguje z roztworem $NaOH$?'
+    figure:
+      alt: 'Cztery związki z pierścieniem. A: pierścień bez wiązań podwójnych z grupą OH. B: pierścień benzenu z grupą OH. C: pierścień benzenu, grupa CH2 i do niej OH. D: pierścień benzenu, atom O i grupa CH3'
+      box: [0, 0, 300, 180]
+      draw:
+        - { line: [[0, 95], [145, 95], [145, 180], [0, 180], [0, 95]] }
+        - { text: [12, 167], is: 'A' }
+        - { line: [[155, 95], [300, 95], [300, 180], [155, 180], [155, 95]] }
+        - { text: [167, 167], is: 'B' }
+        - { line: [[0, 0], [145, 0], [145, 85], [0, 85], [0, 0]] }
+        - { text: [12, 72], is: 'C' }
+        - { line: [[155, 0], [300, 0], [300, 85], [155, 85], [155, 0]] }
+        - { text: [167, 72], is: 'D' }
+        - { line: [[72.8, 147], [52, 159]] }
+        - { line: [[52, 159], [31.2, 147]] }
+        - { line: [[31.2, 147], [31.2, 123]] }
+        - { line: [[31.2, 123], [52, 111]] }
+        - { line: [[52, 111], [72.8, 123]] }
+        - { line: [[72.8, 123], [72.8, 147]] }
+        - { line: [[72.8, 147], [96.6, 155.9]] }
+        - { text: [110.5, 159], is: 'OH' }
+        - { line: [[227.8, 147], [207, 159]] }
+        - { line: [[221, 145.2], [208.8, 152.2]] }
+        - { line: [[207, 159], [186.2, 147]] }
+        - { line: [[186.2, 147], [186.2, 123]] }
+        - { line: [[191.2, 142], [191.2, 128]] }
+        - { line: [[186.2, 123], [207, 111]] }
+        - { line: [[207, 111], [227.8, 123]] }
+        - { line: [[208.8, 117.8], [221, 124.8]] }
+        - { line: [[227.8, 123], [227.8, 147]] }
+        - { line: [[227.8, 147], [251.6, 155.9]] }
+        - { text: [265.5, 159], is: 'OH' }
+        - { line: [[72.8, 52], [52, 64]] }
+        - { line: [[66, 50.2], [53.8, 57.2]] }
+        - { line: [[52, 64], [31.2, 52]] }
+        - { line: [[31.2, 52], [31.2, 28]] }
+        - { line: [[36.2, 47], [36.2, 33]] }
+        - { line: [[31.2, 28], [52, 16]] }
+        - { line: [[52, 16], [72.8, 28]] }
+        - { line: [[53.8, 22.8], [66, 29.8]] }
+        - { line: [[72.8, 28], [72.8, 52]] }
+        - { line: [[72.8, 52], [89.9, 60.1]] }
+        - { line: [[100.2, 54.2], [103.8, 37.8]] }
+        - { text: [106.5, 64], is: 'CH₂' }
+        - { text: [111.5, 28], is: 'OH' }
+        - { line: [[227.8, 52], [207, 64]] }
+        - { line: [[221, 50.2], [208.8, 57.2]] }
+        - { line: [[207, 64], [186.2, 52]] }
+        - { line: [[186.2, 52], [186.2, 28]] }
+        - { line: [[191.2, 47], [191.2, 33]] }
+        - { line: [[186.2, 28], [207, 16]] }
+        - { line: [[207, 16], [227.8, 28]] }
+        - { line: [[208.8, 22.8], [221, 29.8]] }
+        - { line: [[227.8, 28], [227.8, 52]] }
+        - { line: [[227.8, 52], [242.6, 59.6]] }
+        - { line: [[253.7, 54.4], [258.3, 37.6]] }
+        - { text: [251, 64], is: 'O' }
+        - { text: [269.5, 28], is: 'CH₃' }
+    answer: 'związek B'
+    wrong: ['związek A', 'związek C', 'związek D']
+    explanation: 'Kwasowa jest tylko grupa $-OH$ połączona wprost z pierścieniem aromatycznym. B to fenol, A i C to alkohole, a D nie ma grupy $-OH$.'
+
+  - id: alcohols-phenols-24
+    level: 1
+    question: 'Wykres pokazuje temperatury wrzenia. O ile wyżej wrze etanol niż etan?'
+    figure:
+      alt: 'Temperatury wrzenia od liczby atomów węgla. Alkohole: 1: 65, 2: 78, 3: 97, 4: 118, 5: 138 stopni. Alkany: 1: −162, 2: −89, 3: −42, 4: 0, 5: 36 stopni'
+      box: [0, -180, 5.5, 160]
+      ratio: 0.63
+      axes: ['atomy C', '°C']
+      step: [1, 40]
+      draw:
+        - { line: [[1, 65], [2, 78], [3, 97], [4, 118], [5, 138]], tone: accent }
+        - { dot: [1, 65] }
+        - { dot: [2, 78] }
+        - { dot: [3, 97] }
+        - { dot: [4, 118] }
+        - { dot: [5, 138] }
+        - { text: [2, 118], is: 'alkohole' }
+        - { line: [[1, -162], [2, -89], [3, -42], [4, 0], [5, 36]], tone: accent }
+        - { dot: [1, -162] }
+        - { dot: [2, -89] }
+        - { dot: [3, -42] }
+        - { dot: [4, 0] }
+        - { dot: [5, 36] }
+        - { text: [3.6, -100], is: 'alkany' }
+    answer: 'o około 170 °C'
+    wrong: ['o około 80 °C', 'o około 90 °C', 'o około 230 °C']
+    explanation: 'Dla 2 atomów węgla odczytujesz około 80 °C i −90 °C, a różnica to 170 °C. Podnoszą ją wiązania wodorowe między grupami $-OH$.'
+
+  - id: alcohols-phenols-26
+    level: 2
+    question: 'Do świeżo strąconego $Cu(OH)_2$ dodano badany roztwór i powstał klarowny, szafirowy roztwór. Co to mogło być?'
+    answer: 'glicerol'
+    wrong: ['metanol', 'etanol', 'propan-1-ol']
+    explanation: 'Szafirowy związek z $Cu(OH)_2$ tworzą alkohole z co najmniej dwiema grupami $-OH$ przy sąsiednich atomach węgla.'
+
+generators:
+  - id: hydrogen-from-alcohols
+    params:
+      k:
+        - 1
+        - 15
+    variants:
+      - { nazwa: metanolu, wzor: CH_3OH, z: 1 }
+      - { nazwa: glikolu etylenowego, wzor: C_2H_4(OH)_2, z: 2 }
+      - { nazwa: glicerolu, wzor: C_3H_5(OH)_3, z: 3 }
+    compute:
+      n: 2*k
+      x: k*z
+    question: 'Z nadmiarem sodu przereagowało **<n> mol** <nazwa> $<wzor>$. Ile moli wodoru $H_2$ powstało?'
+    answer: x
+    wrong:
+      - 2*x
+      - k
+      - 2*k
+      - 3*k
+      - 4*k
+      - x + 1
+    option: <value> mol
+    explanation: 'Każda grupa $-OH$ oddaje atom wodoru, a dwa atomy tworzą $H_2$. Powstaje $<n> \cdot <z> : 2 = <x>$ mol.'
+
+  - id: alcohol-combustion-oxygen
+    params:
+      k:
+        - 1
+        - 4
+      m:
+        - 1
+        - 6
+    compute:
+      n: 2*k
+      h: 4*k + 1
+      s: 3*k
+      x: m*s
+    question: 'Spalasz całkowicie alkohol $C_{<n>}H_{<h>}OH$ w ilości **<m> mol**. Ile moli tlenu $O_2$ potrzeba?'
+    answer: x
+    wrong:
+      - 2*x
+      - m*n
+      - x + m
+      - x + 1
+      - 5*m*k
+    option: <value> mol
+    explanation: 'Na 1 mol alkoholu potrzeba <s> mol $O_2$, bo jeden atom tlenu jest już w alkoholu. Razem $<m> \cdot <s> = <x>$ mol.'

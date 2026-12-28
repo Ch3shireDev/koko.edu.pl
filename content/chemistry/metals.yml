@@ -1,0 +1,273 @@
+title: Metale i niemetale
+description: Reakcje metali z wodą i kwasami, pasywacja oraz reakcje niemetali.
+icon: 🔩
+
+examples:
+  - title: Metal z wodą
+    for: [metals-02, metals-15]
+    problem: 'Co powstaje w reakcji wapnia z wodą?'
+    steps:
+      - 'Aktywny metal wypiera z wody wodór i tworzy wodorotlenek.'
+      - 'Wapń tworzy jony $Ca^{2+}$, więc wodorotlenek to $Ca(OH)_2$.'
+      - '$Ca + 2H_2O \rightarrow Ca(OH)_2 + H_2$'
+    try:
+      problem: 'Dokończ równanie reakcji potasu z wodą.'
+      steps:
+        - 'Potas tworzy jony $K^+$, więc powstaje $KOH$ i gaz.'
+        - '$2K + 2H_2O \rightarrow 2KOH + \boxed{?}$'
+      answer: '$H_2$'
+      wrong: ['$O_2$', '$H_2O_2$', '$K_2O$']
+      explanation: 'Po lewej są 4 atomy wodoru, a w $2KOH$ tylko 2. Pozostałe tworzą cząsteczkę $H_2$.'
+
+  - title: Metal z kwasem
+    for: [metals-08, metals-21, hydrogen-from-metal, hydrogen-mass]
+    problem: 'Zapisz równanie reakcji glinu z kwasem solnym.'
+    steps:
+      - 'Powstają sól i wodór: $Al + HCl \rightarrow AlCl_3 + H_2$.'
+      - 'Glin oddaje 3 elektrony, a cząsteczka $H_2$ powstaje z 2. Bierzemy więc 2 atomy glinu i 3 cząsteczki wodoru.'
+      - '$2Al + 6HCl \rightarrow 2AlCl_3 + 3H_2$'
+    try:
+      problem: 'Jaka liczba powinna stać przed $H_2SO_4$? $2Al + \boxed{?}H_2SO_4 \rightarrow Al_2(SO_4)_3 + 3H_2$'
+      steps:
+        - 'Po prawej są 3 reszty $SO_4$ i 6 atomów wodoru.'
+        - 'Przed $H_2SO_4$ wpisujemy $\boxed{?}$'
+      answer: '3'
+      wrong: ['1', '2', '6']
+      explanation: 'Trzy cząsteczki kwasu dają 3 reszty $SO_4$ i 6 atomów wodoru. Wszystko się zgadza.'
+
+tasks:
+  - id: metals-01
+    level: 1
+    question: Do wody z fenoloftaleiną wrzucono kawałek sodu. Co widać?
+    answer: Malinowy roztwór i pęcherzyki gazu
+    wrong: ['Bezbarwny roztwór i pęcherzyki gazu', 'Malinowy roztwór i biały osad na dnie', 'Bezbarwny roztwór bez pęcherzyków']
+    explanation: '$2Na + 2H_2O \rightarrow 2NaOH + H_2$. Fenoloftaleinę barwi zasada, a gaz to wodór.'
+
+  - id: metals-02
+    level: 2
+    question: 'Który metal prawie nie reaguje z zimną wodą, a z gorącą reaguje wyraźnie?'
+    answer: magnez
+    wrong: ['sód', 'potas', 'wapń']
+    explanation: 'Magnez jest mniej aktywny od trzech pozostałych, które reagują już z zimną wodą.'
+
+  - id: metals-03
+    level: 1
+    question: W czym przechowuje się sód w pracowni?
+    answer: w nafcie
+    wrong: ['w wodzie', 'w etanolu', 'w kwasie solnym']
+    explanation: 'Nafta nie reaguje z sodem i odcina go od tlenu i pary wodnej. Woda, etanol i kwas z nim reagują.'
+
+  - id: metals-04
+    level: 1
+    question: 'Glin jest aktywnym metalem, a mimo to aluminiowe okna nie niszczeją. Dlaczego?'
+    answer: Chroni je szczelna warstwa tlenku
+    wrong: ['Glin nie reaguje z tlenem', 'Chroni je porowata warstwa rdzy', 'Glin jest metalem szlachetnym']
+    explanation: 'To pasywacja. Cienka warstwa $Al_2O_3$ mocno przylega do metalu i odcina go od powietrza. Rdza na żelazie odpada.'
+
+  - id: metals-05
+    level: 2
+    question: 'Stężony, zimny kwas azotowy(V) można przewozić w cysternach z glinu. Dlaczego?'
+    answer: Kwas pasywuje powierzchnię glinu
+    wrong: ['Stężony kwas nie reaguje z metalami', 'Glin leży w szeregu za wodorem', 'Kwas azotowy(V) jest słabym kwasem']
+    explanation: 'Kwas utlenia powierzchnię i tworzy szczelną warstwę tlenku, która zatrzymuje dalszą reakcję.'
+
+  - id: metals-06
+    level: 2
+    question: 'Miedź wrzucono do stężonego $HNO_3$ i wydzielił się brunatny gaz. Jaki?'
+    answer: '$NO_2$'
+    wrong: ['$NO$', '$H_2$', '$N_2$']
+    explanation: '$Cu + 4HNO_3 \rightarrow Cu(NO_3)_2 + 2NO_2 + 2H_2O$. Z rozcieńczonym kwasem powstaje bezbarwny $NO$.'
+
+  - id: metals-07
+    level: 3
+    question: 'Co powstaje w reakcji srebra z rozcieńczonym $HNO_3$?'
+    answer: '$AgNO_3$, $NO$ i $H_2O$'
+    wrong: ['$AgNO_3$ i $H_2$', '$AgNO_3$, $NO_2$ i $H_2$', '$Ag_2O$, $N_2$ i $H_2O$']
+    explanation: '$3Ag + 4HNO_3 \rightarrow 3AgNO_3 + NO + 2H_2O$. Srebro nie wypiera wodoru, utlenia je azot z kwasu.'
+
+  - id: metals-08
+    level: 2
+    question: 'Co powstaje w reakcji żelaza z kwasem solnym bez dostępu powietrza?'
+    answer: '$FeCl_2$ i $H_2$'
+    wrong: ['$FeCl_3$ i $H_2$', '$FeCl_2$ i $H_2O$', '$FeCl_3$ i $H_2O$']
+    explanation: 'Jony $H^+$ utleniają żelazo tylko do $Fe^{2+}$: $Fe + 2HCl \rightarrow FeCl_2 + H_2$.'
+
+  - id: metals-09
+    level: 3
+    question: Rozżarzony drut żelazny płonie w chlorze i tworzy brunatny dym. Co to za związek?
+    answer: '$FeCl_3$'
+    wrong: ['$FeCl_2$', '$FeCl$', '$Fe_3Cl$']
+    explanation: '$2Fe + 3Cl_2 \rightarrow 2FeCl_3$. Chlor jest silnym utleniaczem. Z kwasem solnym powstaje $FeCl_2$.'
+
+  - id: metals-10
+    level: 2
+    question: Jak zmienia się przewodnictwo elektryczne metalu, gdy się go ogrzewa?
+    answer: maleje
+    wrong: ['rośnie', 'nie zmienia się', 'najpierw maleje, potem rośnie']
+    explanation: 'Kationy mocniej drgają i utrudniają ruch swobodnych elektronów.'
+
+  - id: metals-11
+    level: 3
+    question: 'Do bezbarwnego roztworu $KBr$ dodano wody chlorowej i roztwór zrobił się żółtopomarańczowy. Co powstało?'
+    answer: '$Br_2$'
+    wrong: ['$HBr$', '$I_2$', '$KCl$']
+    explanation: '$Cl_2 + 2KBr \rightarrow 2KCl + Br_2$. Chlor jest aktywniejszy i wypiera brom. $KCl$ też powstaje, ale jest bezbarwny.'
+
+  - id: metals-12
+    level: 1
+    question: Który fluorowiec jest najaktywniejszy?
+    answer: fluor
+    wrong: ['chlor', 'brom', 'jod']
+    explanation: 'Ma najmniejszy atom i najmocniej przyciąga elektrony. W 17. grupie aktywność maleje w dół, odwrotnie niż wśród litowców.'
+
+  - id: metals-13
+    level: 1
+    question: Co powstaje, gdy magnez reaguje z siarką?
+    answer: siarczek magnezu
+    wrong: ['siarczan(VI) magnezu', 'siarczan(IV) magnezu', 'wodorosiarczek magnezu']
+    explanation: '$Mg + S \rightarrow MgS$. W siarczanach jest jeszcze tlen, którego nie ma w substratach.'
+
+  - id: metals-14
+    level: 2
+    question: 'Azot reaguje z wodorem dopiero w wysokiej temperaturze i z katalizatorem. Dlaczego jest tak mało aktywny?'
+    answer: 'W $N_2$ jest trwałe wiązanie potrójne'
+    wrong: ['Azot jest gazem szlachetnym', 'W $N_2$ atomy łączy wiązanie jonowe', 'Azot nie ma elektronów walencyjnych']
+    explanation: 'Zanim powstanie amoniak, trzeba rozerwać bardzo mocne wiązanie, a to wymaga dużej energii aktywacji.'
+
+  - id: metals-15
+    level: 2
+    question: 'Metal X reaguje z zimną wodą. Y reaguje tylko z kwasem solnym. Z nie reaguje ani z wodą, ani z kwasem solnym. Które to metale: X, Y, Z?'
+    answer: 'Ca, Zn, Ag'
+    wrong: ['Zn, Ca, Ag', 'Ca, Cu, Fe', 'Na, Ag, Zn']
+    explanation: 'Wapń jest bardzo aktywny, cynk wypiera wodór z kwasów, a srebro leży w szeregu za wodorem.'
+
+  - id: metals-16
+    level: 3
+    question: 'Masz po 10 g czterech metali i nadmiar kwasu solnego. Każdy reaguje z kwasem w stosunku molowym 1 : 2. Z którego powstanie najwięcej wodoru? Masy molowe: Mg 24, Ca 40, Fe 56, Zn 65 g/mol.'
+    answer: z magnezu
+    wrong: ['z cynku', 'z żelaza', 'z wapnia']
+    explanation: 'Z każdego mola metalu powstaje 1 mol $H_2$, a w 10 g najwięcej moli ma metal o najmniejszej masie molowej.'
+
+  - id: metals-17
+    level: 2
+    question: Które równanie opisuje reakcję wodoru z azotem?
+    answer: '$3H_2 + N_2 \rightarrow 2NH_3$'
+    wrong: ['$H_2 + N_2 \rightarrow 2NH$', '$2H_2 + N_2 \rightarrow N_2H_4$', '$4H_2 + N_2 \rightarrow 2NH_4$']
+    explanation: 'Produktem jest amoniak. $NH_4^+$ to jon, a nie osobna cząsteczka.'
+
+  - id: metals-18
+    level: 2
+    question: 'Jak zmienia się charakter tlenków w 3. okresie, od sodu do chloru?'
+    answer: 'zasadowy, amfoteryczny, kwasowy'
+    wrong: ['kwasowy, amfoteryczny, zasadowy', 'zasadowy, kwasowy, amfoteryczny', 'amfoteryczny, zasadowy, kwasowy']
+    explanation: 'Tlenki sodu i magnezu są zasadowe, glinu amfoteryczny, a krzemu, fosforu, siarki i chloru kwasowe.'
+
+  - id: metals-19
+    level: 3
+    question: 'Miedź nie reaguje z kwasem solnym, a z azotowym(V) tak. Dlaczego?'
+    answer: 'Utleniaczem jest w nim $NO_3^-$, a nie $H^+$'
+    wrong: ['Kwas azotowy(V) ma więcej jonów $H^+$', 'Kwas solny jest słabszy i nie dysocjuje', 'Miedź tworzy z chlorem związki lotne']
+    explanation: 'Jony $H^+$ są za słabym utleniaczem dla miedzi. Azot(V) utlenia ją i sam się redukuje.'
+
+  - id: metals-20
+    level: 2
+    question: Dlaczego płonącego magnezu NIE wolno gasić wodą?
+    answer: Reaguje z nią i powstaje palny wodór
+    wrong: ['Rozkłada ją na tlen i azot', 'Woda zamienia magnez w kwas', 'Woda jest katalizatorem spalania magnezu']
+    explanation: 'Gorący magnez wypiera z wody wodór, który może wybuchnąć. Taki pożar gasi się suchym piaskiem.'
+
+  - id: metals-21
+    level: 1
+    question: 'Magnez, wapń i bar leżą w 2. grupie. Jakie jony tworzą w reakcjach z kwasami?'
+    answer: o ładunku $2+$
+    wrong: ['o ładunku $1+$', 'o ładunku $2-$', 'o ładunku $3+$']
+    explanation: 'Każdy oddaje dwa elektrony walencyjne, dlatego ich związki mają podobne wzory: $MgCl_2$, $CaCl_2$, $BaCl_2$.'
+
+  - id: metals-22
+    level: 3
+    question: 'Podgrzany proszek miedzi reaguje z siarką w stosunku molowym 2 do 1. Jaki związek powstaje?'
+    answer: '$Cu_2S$'
+    wrong: ['$CuS$', '$CuS_2$', '$CuSO_4$']
+    explanation: 'Na 2 mol miedzi przypada 1 mol siarki: $2Cu + S \rightarrow Cu_2S$. To siarczek miedzi(I).'
+
+  - id: metals-23
+    level: 1
+    question: 'Do kwasu solnego wrzucono po 0,1 mol wiórków Mg, Zn, Fe i Cu. Która krzywa dotyczy cynku?'
+    figure:
+      alt: 'Wykres objętości wodoru od czasu. A rośnie najszybciej, B wolniej, C najwolniej, a D cały czas leży przy zerze'
+      box: [0, 0, 10, 8]
+      ratio: 0.58
+      axes: ['czas', 'objętość H₂']
+      step: [0, 0]
+      draw:
+        - { line: [[0, 0], [0.15, 0.9], [0.44, 2.34], [0.85, 3.67], [1.35, 4.66], [1.93, 5.29], [2.58, 5.66], [3.3, 5.85], [4.08, 5.94], [4.93, 5.97], [5.84, 5.99], [6.8, 6], [7.81, 6], [8.88, 6], [10, 6]], tone: accent }
+        - { line: [[0, 0], [0.15, 0.29], [0.44, 0.83], [0.85, 1.48], [1.35, 2.17], [1.93, 2.84], [2.58, 3.46], [3.3, 4], [4.08, 4.46], [4.93, 4.84], [5.84, 5.14], [6.8, 5.38], [7.81, 5.56], [8.88, 5.69], [10, 5.79]], tone: accent }
+        - { line: [[0, 0], [0.15, 0.11], [0.44, 0.32], [0.85, 0.61], [1.35, 0.93], [1.93, 1.28], [2.58, 1.65], [3.3, 2.03], [4.08, 2.4], [4.93, 2.76], [5.84, 3.11], [6.8, 3.44], [7.81, 3.74], [8.88, 4.02], [10, 4.28]], tone: accent }
+        - { line: [[0, 0.12], [10, 0.12]], tone: accent }
+        - { text: [1.6, 6.4], is: 'A' }
+        - { text: [4.2, 3.7], is: 'B' }
+        - { text: [7.4, 2.6], is: 'C' }
+        - { text: [9.2, 1], is: 'D' }
+    answer: 'krzywa B'
+    wrong: ['krzywa A', 'krzywa C', 'krzywa D']
+    explanation: 'Najszybciej reaguje magnez, potem cynk, a wolniej żelazo. Miedź nie wypiera wodoru z kwasu solnego.'
+
+  - id: metals-24
+    level: 2
+    question: 'Która prosta dotyczy glinu w nadmiarze kwasu solnego? Masy molowe: Al 27, Mg 24, Ca 40, Zn 65.'
+    figure:
+      alt: 'Wykres liczby moli wodoru od masy metalu. Cztery proste od zera, od najbardziej stromej: A, B, C, D'
+      box: [0, 0, 5.4, 0.3]
+      ratio: 0.5
+      axes: ['g metalu', 'mol H₂']
+      step: [1, 0.05]
+      draw:
+        - { line: [[0, 0], [5, 0.28]], tone: accent }
+        - { text: [5.25, 0.28], is: 'A' }
+        - { line: [[0, 0], [5, 0.21]], tone: accent }
+        - { text: [5.25, 0.21], is: 'B' }
+        - { line: [[0, 0], [5, 0.12]], tone: accent }
+        - { text: [5.25, 0.12], is: 'C' }
+        - { line: [[0, 0], [5, 0.08]], tone: accent }
+        - { text: [5.25, 0.08], is: 'D' }
+    answer: 'prosta A'
+    wrong: ['prosta B', 'prosta C', 'prosta D']
+    explanation: 'Mol glinu daje 1,5 mol $H_2$, a mol pozostałych metali 1 mol. Z 27 g glinu jest więc więcej wodoru niż z 24 g magnezu.'
+
+  - id: metals-25
+    level: 2
+    question: 'Trzy metale wrzucono do roztworów soli. X wypiera Y z roztworu, a Y wypiera Z. Który zestaw pasuje do X, Y, Z?'
+    answer: '$Zn$, $Fe$, $Cu$'
+    wrong: ['$Cu$, $Fe$, $Zn$', '$Fe$, $Zn$, $Cu$', '$Zn$, $Cu$, $Fe$']
+    explanation: 'Metal bardziej aktywny wypiera mniej aktywny z roztworu jego soli. Aktywność maleje w kolejności: cynk, żelazo, miedź.'
+
+generators:
+  - id: hydrogen-from-metal
+    params: { k: [2, 10] }
+    variants:
+      - { M: sodu, S: Na, a: '2', b: '1' }
+      - { M: potasu, S: K, a: '2', b: '1' }
+      - { M: glinu, S: Al, a: '2', b: '3' }
+      - { M: magnezu, S: Mg, a: '1', b: '1' }
+      - { M: cynku, S: Zn, a: '1', b: '1' }
+      - { M: wapnia, S: Ca, a: '1', b: '1' }
+    compute: { s: a*k, w: b*k }
+    question: 'Ile moli wodoru powstanie z **<s> mol** <M> i nadmiaru kwasu solnego?'
+    answer: w
+    wrong: [s, 2*s, s*3, w + 1, w + 2]
+    option: <value> mol
+    explanation: 'Z równania: na <a> mol $<S>$ przypada <b> mol $H_2$, więc powstaje <w> mol. Decyduje ładunek jonu metalu.'
+
+  - id: hydrogen-mass
+    params: { n: [2, 12] }
+    variants:
+      - { M: magnezu, S: Mg, A: '24' }
+      - { M: żelaza, S: Fe, A: '56' }
+      - { M: cynku, S: Zn, A: '65' }
+      - { M: wapnia, S: Ca, A: '40' }
+    compute: { m: n*A, w: 2*n }
+    question: 'Ile gramów wodoru powstanie z **<m> g** <M>? $<S> + 2HCl \rightarrow <S>Cl_2 + H_2$. Masy molowe: $<S>$ <A> g/mol, $H_2$ 2 g/mol.'
+    answer: w
+    wrong: [n, 4*n, w + 1, w + 2]
+    option: <value> g
+    explanation: '$<m> : <A> = <n>$ mol metalu, więc powstaje <n> mol $H_2$, czyli $<n> \cdot 2 = <w>$ g.'

@@ -1,0 +1,347 @@
+title: Kombinatoryka
+description: Reguła mnożenia i dodawania.
+icon: 🎰
+
+examples:
+  - title: Reguła mnożenia
+    for: [combinatorics-01, combinatorics-04, combinatorics-06, combinatorics-07, combinatorics-09, combinatorics-10, combinatorics-11, combinatorics-19, combinatorics-outfits-count, combinatorics-two-roles]
+    problem: 'Ile liczb trzycyfrowych o różnych cyfrach można ułożyć z cyfr 1, 2, 3, 4, 5?'
+    steps:
+      - 'Pierwszą cyfrę wybieramy na 5 sposobów.'
+      - 'Cyfry mają być różne, więc na drugą zostają 4 możliwości, a na trzecią 3.'
+      - 'Wybieramy po kolei, więc mnożymy: $5 \cdot 4 \cdot 3 = 60$.'
+    try:
+      problem: 'Ile liczb czterocyfrowych o różnych cyfrach można ułożyć z cyfr 1, 2, 3, 4, 5, 6?'
+      steps:
+        - 'Kolejne cyfry wybieramy na 6, 5, 4 i 3 sposoby.'
+        - '$6 \cdot 5 \cdot 4 \cdot 3 = \boxed{?}$'
+      answer: '360'
+      wrong: ['1296', '18', '24']
+      explanation: 'Wynik $1296 = 6^4$ wychodzi, gdy cyfry mogą się powtarzać.'
+
+  - title: Kiedy dodajemy
+    for: [combinatorics-13, combinatorics-routes-count]
+    problem: 'Kod to jedna z 2 liter i dwie cyfry albo jedna z 3 innych liter i jedna cyfra. Ile jest takich kodów?'
+    steps:
+      - 'Kody pierwszego typu: $2 \cdot 10 \cdot 10 = 200$.'
+      - 'Kody drugiego typu: $3 \cdot 10 = 30$.'
+      - 'Kod jest jednego typu albo drugiego, więc dodajemy: $200 + 30 = 230$.'
+    try:
+      problem: 'Kod to jedna z 3 liter i dwie cyfry albo jedna z 5 innych liter i jedna cyfra. Ile jest takich kodów?'
+      steps:
+        - 'Pierwszy typ: $3 \cdot 10 \cdot 10 = 300$. Drugi typ: $5 \cdot 10 = 50$.'
+        - '$300 + 50 = \boxed{?}$'
+      answer: '350'
+      wrong: ['15000', '800', '250']
+      explanation: 'Mnożymy wybory, które następują po sobie, a dodajemy osobne przypadki.'
+
+tasks:
+  - id: combinatorics-01
+    level: 1
+    question: 'Ile jest czterocyfrowych kodów PIN, jeśli cyfry mogą się powtarzać, a kod może zaczynać się od zera?'
+    answer: '10 000'
+    wrong:
+      - '9999'
+      - '9000'
+      - '5040'
+    explanation: 'Każdą z 4 cyfr wybieramy na 10 sposobów: $10^4 = 10\,000$.'
+
+  - id: combinatorics-02
+    level: 1
+    question: 'Rzucasz trzy razy sześcienną kostką i zapisujesz kolejne wyniki. Ile jest możliwych zapisów?'
+    answer: '216'
+    wrong:
+      - '18'
+      - '120'
+      - '36'
+    explanation: 'Każdy rzut ma 6 wyników: $6 \cdot 6 \cdot 6 = 216$.'
+
+  - id: combinatorics-03
+    level: 1
+    question: 'Test ma 5 pytań, a w każdym zaznaczasz jedną z odpowiedzi A, B, C, D. Na ile sposobów można wypełnić cały test?'
+    answer: '1024'
+    wrong:
+      - '20'
+      - '625'
+      - '120'
+    explanation: 'Wybierasz 5 razy spośród 4 odpowiedzi: $4^5 = 1024$. Wynik 625 to $5^4$, czyli odwrotnie.'
+
+  - id: combinatorics-04
+    level: 1
+    question: 'Na ile sposobów można ustawić 5 osób w kolejce?'
+    answer: '120'
+    wrong:
+      - '25'
+      - '20'
+      - '15'
+    explanation: 'Pierwsze miejsce: 5 osób, drugie: 4 i tak dalej: $5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$.'
+
+  - id: combinatorics-05
+    level: 1
+    question: 'Ile jest liczb trzycyfrowych parzystych?'
+    answer: '450'
+    wrong:
+      - '500'
+      - '405'
+      - '449'
+    explanation: 'Pierwszą cyfrę wybieramy na 9 sposobów, bo nie może być zerem, drugą na 10, a ostatnią na 5.'
+
+  - id: combinatorics-06
+    level: 2
+    question: 'Ile jest czterocyfrowych kodów PIN, w których wszystkie cyfry są różne? Kod może zaczynać się od zera.'
+    answer: '5040'
+    wrong:
+      - '4536'
+      - '10 000'
+      - '3024'
+    explanation: '$10 \cdot 9 \cdot 8 \cdot 7 = 5040$. Wynik 4536 pasuje do liczb czterocyfrowych, które nie zaczynają się od zera.'
+
+  - id: combinatorics-07
+    level: 2
+    question: 'Ile jest liczb trzycyfrowych o różnych cyfrach?'
+    answer: '648'
+    wrong:
+      - '720'
+      - '729'
+      - '504'
+    explanation: 'Pierwsza cyfra: 9 sposobów (bez zera), druga: 9 (zero już wolno), trzecia: 8.'
+
+  - id: combinatorics-08
+    level: 2
+    question: 'Ile jest liczb trzycyfrowych podzielnych przez 5?'
+    answer: '180'
+    wrong:
+      - '200'
+      - '100'
+      - '90'
+    explanation: 'Pierwsza cyfra: 9 sposobów, druga: 10, a ostatnia to 0 lub 5, czyli 2 sposoby.'
+
+  - id: combinatorics-09
+    level: 2
+    question: 'Rzucasz trzy razy monetą i raz kostką, a wyniki zapisujesz po kolei. Ile jest możliwych zapisów?'
+    answer: '48'
+    wrong:
+      - '12'
+      - '14'
+      - '36'
+    explanation: '$2 \cdot 2 \cdot 2 \cdot 6 = 48$. Wynik 12 to dodawanie zamiast mnożenia.'
+
+  - id: combinatorics-10
+    level: 2
+    question: 'Ile jest liczb czterocyfrowych, które mają tylko cyfry nieparzyste?'
+    answer: '625'
+    wrong:
+      - '120'
+      - '1024'
+      - '500'
+    explanation: 'Jest 5 cyfr nieparzystych i mogą się powtarzać: $5^4 = 625$. Wynik 120 pasuje do różnych cyfr.'
+
+  - id: combinatorics-11
+    level: 2
+    question: 'Ile liczb czterocyfrowych można zapisać, używając cyfr 0, 1, 2, 3, jeśli cyfry mogą się powtarzać?'
+    answer: '192'
+    wrong:
+      - '256'
+      - '24'
+      - '64'
+    explanation: 'Na pierwszym miejscu nie może stać zero: $3 \cdot 4 \cdot 4 \cdot 4 = 192$.'
+
+  - id: combinatorics-12
+    level: 2
+    question: 'Ile jest liczb trzycyfrowych, których iloczyn cyfr jest równy 4?'
+    answer: '6'
+    wrong:
+      - '3'
+      - '4'
+      - '9'
+    explanation: 'Cyfry to 1, 1, 4 albo 1, 2, 2. Każdy z tych zestawów można ustawić na 3 sposoby, a przypadki dodajemy.'
+
+  - id: combinatorics-13
+    level: 2
+    question: 'Zuza włoży jedną z 4 bluzek i jedną z 3 spódnic albo jedną z 2 sukienek. Które działanie podaje liczbę strojów?'
+    answer: '$4 \cdot 3 + 2$'
+    wrong:
+      - '$4 \cdot 3 \cdot 2$'
+      - '$4 + 3 + 2$'
+      - '$4 \cdot (3 + 2)$'
+    explanation: 'Bluzkę łączymy ze spódnicą, więc mnożymy. Sukienka to osobny przypadek, więc dodajemy.'
+
+  - id: combinatorics-14
+    level: 2
+    question: 'W sali są 3 wolne miejsca w rzędzie. Na ile sposobów mogą na nich usiąść 3 osoby wybrane z 6, jeśli ważne jest, kto gdzie siedzi?'
+    answer: '120'
+    wrong:
+      - '20'
+      - '216'
+      - '18'
+    explanation: 'Na pierwsze miejsce wybieramy z 6 osób, na drugie z 5, na trzecie z 4: $6 \cdot 5 \cdot 4 = 120$.'
+
+  - id: combinatorics-15
+    level: 2
+    question: 'Ktoś policzył liczby dwucyfrowe o różnych cyfrach tak: $10 \cdot 9 = 90$. Co jest błędem?'
+    answer: 'Pierwsza cyfra nie może być zerem'
+    wrong:
+      - 'Trzeba dodać $10 + 9$, a nie mnożyć'
+      - 'Druga cyfra nie może być zerem'
+      - 'Na drugą cyfrę jest 10 możliwości'
+    explanation: 'Poprawnie to $9 \cdot 9 = 81$: pierwsza cyfra bez zera, a druga dowolna oprócz pierwszej.'
+
+  - id: combinatorics-16
+    level: 3
+    question: 'Ile jest liczb trzycyfrowych, które mają co najmniej jedną cyfrę 7?'
+    answer: '252'
+    wrong:
+      - '271'
+      - '280'
+      - '648'
+    explanation: 'Od wszystkich odejmujemy liczby bez siódemki: $900 - 8 \cdot 9 \cdot 9 = 252$.'
+
+  - id: combinatorics-17
+    level: 3
+    question: 'Trzy dziewczyny i trzech chłopców ustawia się w rzędzie na przemian. Na ile sposobów mogą to zrobić?'
+    answer: '72'
+    wrong:
+      - '36'
+      - '720'
+      - '12'
+    explanation: 'Dziewczyny ustawiamy na 6 sposobów, chłopców na 6, a rząd może zacząć dziewczyna lub chłopiec: $2 \cdot 6 \cdot 6 = 72$.'
+
+  - id: combinatorics-18
+    level: 3
+    question: 'Pięć osób ustawia się w rzędzie. Ala i Ola chcą stać obok siebie. Ile jest takich ustawień?'
+    answer: '48'
+    wrong:
+      - '24'
+      - '120'
+      - '96'
+    explanation: 'Parę traktujemy jak jedną osobę: $4! = 24$ ustawienia. W parze są 2 kolejności, więc $24 \cdot 2 = 48$.'
+
+  - id: combinatorics-19
+    level: 3
+    question: 'Flaga ma mieć trzy poziome pasy. Do wyboru jest 6 kolorów, a sąsiednie pasy muszą być różne. Ile jest takich flag?'
+    answer: '150'
+    wrong:
+      - '120'
+      - '216'
+      - '180'
+    explanation: 'Pierwszy pas: 6 kolorów, drugi: 5, trzeci: 5, bo może mieć kolor pierwszego.'
+
+  - id: combinatorics-20
+    level: 3
+    question: 'Ile dzielników naturalnych ma liczba $2^3 \cdot 3^2$?'
+    answer: '12'
+    wrong:
+      - '6'
+      - '5'
+      - '10'
+    explanation: 'Dzielnik ma postać $2^a \cdot 3^b$, gdzie $a$ to 0, 1, 2 lub 3, a $b$ to 0, 1 lub 2: $4 \cdot 3 = 12$.'
+
+  - id: combinatorics-21
+    level: 3
+    question: 'Ile jest liczb dwucyfrowych większych od 50, które mają różne cyfry?'
+    answer: '44'
+    wrong:
+      - '45'
+      - '49'
+      - '40'
+    explanation: 'Liczb od 51 do 99 jest 49. Odejmujemy 55, 66, 77, 88 i 99.'
+
+  - id: combinatorics-22
+    level: 2
+    question: 'Jedziesz drogami z rysunku z $A$ do $C$ i nigdy nie zawracasz w stronę $A$. Ile jest różnych tras?'
+    figure:
+      alt: 'Mapa dróg. Od A do B prowadzą 2 drogi, od B do C 3 drogi, od A do D 2 drogi, a od D do C 2 drogi'
+      box: [-1, -3.6, 11, 3.6]
+      draw:
+        - { line: [[0, 0], [0.54, 0.48], [1.1, 0.89], [1.69, 1.25], [2.3, 1.56], [2.94, 1.8], [3.6, 1.99], [4.29, 2.13], [5, 2.2]] }
+        - { line: [[0, 0], [0.71, 0.07], [1.4, 0.21], [2.06, 0.4], [2.7, 0.64], [3.31, 0.95], [3.9, 1.31], [4.46, 1.72], [5, 2.2]] }
+        - { line: [[5, 2.2], [5.75, 2.21], [6.46, 2.13], [7.14, 1.98], [7.78, 1.74], [8.39, 1.43], [8.96, 1.03], [9.5, 0.56], [10, 0]] }
+        - { line: [[5, 2.2], [10, 0]] }
+        - { line: [[5, 2.2], [5.5, 1.64], [6.04, 1.17], [6.61, 0.77], [7.22, 0.46], [7.86, 0.22], [8.54, 0.07], [9.25, -0.01], [10, 0]] }
+        - { line: [[0, 0], [0.71, -0.07], [1.4, -0.21], [2.06, -0.4], [2.7, -0.64], [3.31, -0.95], [3.9, -1.31], [4.46, -1.72], [5, -2.2]] }
+        - { line: [[0, 0], [0.54, -0.48], [1.1, -0.89], [1.69, -1.25], [2.3, -1.56], [2.94, -1.8], [3.6, -1.99], [4.29, -2.13], [5, -2.2]] }
+        - { line: [[5, -2.2], [5.54, -1.72], [6.1, -1.31], [6.69, -0.95], [7.3, -0.64], [7.94, -0.4], [8.6, -0.21], [9.29, -0.07], [10, 0]] }
+        - { line: [[5, -2.2], [5.71, -2.13], [6.4, -1.99], [7.06, -1.8], [7.7, -1.56], [8.31, -1.25], [8.9, -0.89], [9.46, -0.48], [10, 0]] }
+        - { dot: [0, 0] }
+        - { dot: [5, 2.2] }
+        - { dot: [10, 0] }
+        - { dot: [5, -2.2] }
+        - { text: [-0.6, 0], is: 'A' }
+        - { text: [5, 2.95], is: 'B' }
+        - { text: [10.6, 0], is: 'C' }
+        - { text: [5, -2.95], is: 'D' }
+    answer: '$10$'
+    wrong: ['$9$', '$20$', '$24$']
+    explanation: 'Przez $B$ jest $2 \cdot 3 = 6$ tras, a przez $D$ jest $2 \cdot 2 = 4$. To osobne przypadki, więc dodajemy.'
+
+  - id: combinatorics-23
+    level: 2
+    question: 'Ile jest liczb trzycyfrowych nieparzystych, w których występują tylko cyfry 0, 1, 2, 3, 4, 5? Cyfry mogą się powtarzać.'
+    answer: '90'
+    wrong: ['75', '100', '108']
+    explanation: 'Setki: 5 możliwości (bez zera), dziesiątki: 6, jedności: 3 (cyfry 1, 3, 5). $5 \cdot 6 \cdot 3 = 90$.'
+
+  - id: combinatorics-24
+    level: 3
+    question: 'Ile jest liczb trzycyfrowych parzystych, w których cyfra 0 występuje dokładnie raz?'
+    answer: '117'
+    wrong: ['81', '90', '162']
+    explanation: 'Zero na końcu: $9 \cdot 9 = 81$. Zero w środku: $9 \cdot 4 = 36$, bo na końcu stoi 2, 4, 6 lub 8. Razem 117.'
+
+generators:
+  - id: combinatorics-outfits-count
+    params: { a: [2, 8], b: [2, 6], c: [2, 5] }
+    compute: { w: a*b*c }
+    question: 'Liczba koszulek w szafie: **<a>**, spodni: **<b>**, par butów: **<c>**. Ile różnych zestawów można z nich ułożyć?'
+    answer: w
+    wrong: [a + b + c, a*b + c, a*b, w + a, a*(b + c), w + b]
+    option: '<value>'
+    explanation: 'Każdy wybór łączy się z każdym, więc mnożymy: $<a> \cdot <b> \cdot <c> = <w>$.'
+
+  - id: combinatorics-two-roles
+    params: { n: [5, 30] }
+    compute: { m: n - 1, w: n*m, nn: n*n }
+    question: 'Liczba członków klubu: **<n>**. Na ile sposobów można wybrać spośród nich przewodniczącego i jego zastępcę?'
+    answer: w
+    wrong: [nn, w/2, n + m, w - m]
+    option: '<value>'
+    explanation: 'Przewodniczącego wybieramy na $<n>$ sposobów, a zastępcę spośród pozostałych: $<n> \cdot <m> = <w>$.'
+
+  - id: combinatorics-pairs-count
+    params: { n: [5, 21] }
+    compute: { m: n - 1, z: n*m, w: z/2 }
+    question: 'Liczba osób w grupie: **<n>**. Na ile sposobów można wybrać z niej dwie osoby, które razem pójdą po sprzęt?'
+    answer: w
+    wrong: [z, n*n, w + n, w - m, 2*n - 1]
+    option: '<value>'
+    explanation: 'Wybierając po kolei, mamy $<n> \cdot <m> = <z>$ możliwości. Kolejność nie ma tu znaczenia, więc każdą parę policzono dwa razy: $<z> : 2 = <w>$.'
+
+  - id: combinatorics-routes-count
+    params: { a: [2, 7], b: [2, 7], c: [1, 6] }
+    compute: { m: a*b, w: m + c }
+    question: 'Liczba dróg z A do B to **<a>**, a z B do C **<b>**. Liczba dróg z A prosto do C, z pominięciem B, to **<c>**. Na ile sposobów można dojechać z A do C?'
+    answer: w
+    wrong: [m*c, a + b + c, m, a*(b + c), w + 1, w + 2]
+    option: '<value>'
+    explanation: 'Przez B: $<a> \cdot <b> = <m>$ sposobów. Trasa prosto do C to osobny przypadek, więc dodajemy: $<m> + <c> = <w>$.'
+
+  - id: combinatorics-map-coloring
+    params: { n: [4, 9] }
+    compute: { b: n - 1, d: n - 2, c: n*b*d, w: c*d }
+    question: 'Pola 1, 2, 3 i 4 malujesz tak, żeby sąsiednie miały różne kolory. Liczba kolorów do wyboru to **<n>**. Na ile sposobów możesz to zrobić?'
+    figure:
+      alt: 'Prostokąt podzielony na cztery pola. Pole 1 zajmuje całą górę. Pod nim leżą obok siebie pola 2, 3 i 4'
+      box: [0, 0, 9, 5]
+      draw:
+        - { line: [[0, 0], [9, 0], [9, 5], [0, 5], [0, 0]] }
+        - { line: [[0, 2.5], [9, 2.5]] }
+        - { line: [[3, 0], [3, 2.5]] }
+        - { line: [[6, 0], [6, 2.5]] }
+        - { text: [4.5, 3.75], is: '1' }
+        - { text: [1.5, 1.25], is: '2' }
+        - { text: [4.5, 1.25], is: '3' }
+        - { text: [7.5, 1.25], is: '4' }
+    answer: w
+    wrong: [c*(n - 3), n*b*b*b, c*b, n*b*c, c]
+    option: '$<value>$'
+    explanation: 'Pole 1: $<n>$, pole 2: $<b>$, pole 3: $<d>$. Pole 4 sąsiaduje z 1 i 3, ale nie z 2, więc znów $<d>$. Iloczyn to $<w>$.'

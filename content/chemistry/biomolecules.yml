@@ -1,0 +1,332 @@
+title: Substancje w organizmach
+description: Tłuszcze, białka i cukry.
+icon: 🥚
+requires:
+  - hydrocarbon-derivatives
+
+examples:
+  - title: Nasycony czy nienasycony?
+    for: [biomolecules-02, biomolecules-06]
+    problem: Masz kwas stearynowy i kwas oleinowy. Który odbarwi wodę bromową?
+    steps:
+      - Wodę bromową odbarwiają związki z wiązaniem podwójnym.
+      - Kwas stearynowy ma tylko wiązania pojedyncze, a oleinowy ma jedno podwójne.
+      - Odbarwi ją kwas oleinowy.
+    try:
+      problem: Masz smalec i olej rzepakowy. Który tłuszcz szybko odbarwi wodę bromową?
+      steps:
+        - W oleju jest dużo reszt kwasów nienasyconych, a w smalcu mniej.
+        - Szybko odbarwi ją $\boxed{?}$
+      answer: olej
+      wrong: [smalec, każdy tak samo, żaden z nich]
+      explanation: Brom przyłącza się do wiązań podwójnych, a tych najwięcej jest w olejach roślinnych.
+
+  - title: Co jest w jedzeniu?
+    for: [biomolecules-17]
+    problem: Na kromkę chleba kapnięto roztworem jodu i pojawiła się granatowa plama. Co wykryto?
+    steps:
+      - Roztwór jodu barwi się na granatowo tylko w obecności skrobi.
+      - W chlebie jest więc skrobia.
+    try:
+      problem: Na biały ser kapnięto stężonym kwasem azotowym(V) i pojawiła się żółta plama. Co wykryto?
+      steps:
+        - Stężony kwas azotowy(V) barwi na żółto jeden rodzaj substancji.
+        - W serze wykryto $\boxed{?}$
+      answer: białko
+      wrong: [skrobię, tłuszcz, glukozę]
+      explanation: Żółta barwa to znak rozpoznawczy białek. Skrobię wykrywamy jodem.
+
+tasks:
+  - id: biomolecules-01
+    level: 1
+    question: Z czego zbudowane są tłuszcze?
+    answer: z reszt glicerolu i kwasów tłuszczowych
+    wrong:
+      - z reszt etanolu i kwasów tłuszczowych
+      - z reszt glicerolu i aminokwasów
+      - z reszt glukozy i glicerolu
+    explanation: Tłuszcze to estry. Alkoholem jest w nich glicerol, który ma trzy grupy $-OH$.
+
+  - id: biomolecules-02
+    level: 2
+    question: Dlaczego olej słonecznikowy jest ciekły, a smalec stały?
+    answer: Olej ma więcej reszt kwasów nienasyconych
+    wrong:
+      - Olej ma więcej reszt kwasów nasyconych
+      - Olej zawiera dużo rozpuszczonej wody
+      - Olej nie zawiera reszt glicerolu
+    explanation: Wiązania podwójne zaginają łańcuchy, więc cząsteczki słabiej do siebie przylegają i tłuszcz topi się łatwiej.
+
+  - id: biomolecules-03
+    level: 1
+    question: Czym najlepiej rozpuścisz plamę z oleju na tkaninie?
+    answer: benzyną
+    wrong: [zimną wodą, octem, roztworem soli]
+    explanation: Tłuszcze są niepolarne i rozpuszczają się w niepolarnych rozpuszczalnikach. W wodzie się nie rozpuszczają.
+
+  - id: biomolecules-04
+    level: 1
+    question: Który z tych tłuszczów jest pochodzenia roślinnego?
+    answer: oliwa
+    wrong: [masło, smalec, tran]
+    explanation: Oliwę wyciska się z oliwek. Tran jest ciekły, ale otrzymuje się go z ryb.
+
+  - id: biomolecules-05
+    level: 3
+    question: Który wzór ma kwas palmitynowy?
+    answer: '$C_{15}H_{31}COOH$'
+    wrong: ['$C_{17}H_{33}COOH$', '$C_{17}H_{35}COOH$', '$C_3H_7COOH$']
+    explanation: 'Kwas palmitynowy ma razem 16 atomów węgla. $C_{17}H_{35}COOH$ to kwas stearynowy, a $C_{17}H_{33}COOH$ oleinowy.'
+
+  - id: biomolecules-06
+    level: 3
+    question: 'Kwas stearynowy to $C_{17}H_{35}COOH$, a oleinowy $C_{17}H_{33}COOH$. Co wynika z tej różnicy?'
+    answer: Kwas oleinowy ma wiązanie podwójne
+    wrong:
+      - Kwas stearynowy ma wiązanie podwójne
+      - Kwas oleinowy ma krótszy łańcuch
+      - Kwas stearynowy ma dwie grupy $-COOH$
+    explanation: Atomów węgla jest tyle samo, a wodoru o 2 mniej. Tyle wodoru ubywa, gdy powstaje jedno wiązanie podwójne.
+
+  - id: biomolecules-07
+    level: 2
+    question: Które dwie grupy ma cząsteczka każdego aminokwasu?
+    answer: aminową i karboksylową
+    wrong:
+      - aminową i hydroksylową
+      - hydroksylową i karboksylową
+      - estrową i karboksylową
+    explanation: 'Mówi o tym nazwa: grupa aminowa $-NH_2$ i grupa kwasowa $-COOH$.'
+
+  - id: biomolecules-08
+    level: 2
+    question: Który wzór przedstawia glicynę, czyli kwas aminooctowy?
+    answer: '$NH_2-CH_2-COOH$'
+    wrong: ['$CH_3-COOH$', '$NH_2-CH_2-CH_3$', '$HO-CH_2-COOH$']
+    explanation: 'To kwas octowy, w którym jeden atom wodoru w grupie $CH_3$ zastąpiono grupą $-NH_2$.'
+
+  - id: biomolecules-09
+    level: 2
+    question: Dwie cząsteczki glicyny łączą się ze sobą. Co oprócz dipeptydu powstaje?
+    answer: woda
+    wrong: [amoniak, wodór, tlenek węgla(IV)]
+    explanation: 'Grupa $-COOH$ traci $-OH$, a grupa $-NH_2$ atom wodoru. Razem dają cząsteczkę wody.'
+
+  - id: biomolecules-10
+    level: 3
+    question: Jaki fragment łączy dwie reszty glicyny w dipeptydzie?
+    answer: '$-CO-NH-$'
+    wrong: ['$-CO-O-$', '$-CH_2-NH_2$', '$-NH-NH-$']
+    explanation: 'To wiązanie peptydowe. Fragment $-CO-O-$ jest w estrach, czyli na przykład w tłuszczach.'
+
+  - id: biomolecules-11
+    level: 1
+    question: Który pierwiastek jest w każdym białku, a nie ma go ani w cukrach, ani w tłuszczach?
+    answer: azot
+    wrong: [węgiel, wodór, tlen]
+    explanation: Azot pochodzi z grup aminowych. Węgiel, wodór i tlen są we wszystkich trzech rodzajach substancji.
+
+  - id: biomolecules-12
+    level: 1
+    question: Ugotowane jajko po ostygnięciu nie staje się znowu płynne. Dlaczego?
+    answer: Białko uległo denaturacji
+    wrong:
+      - Białko tylko się wysoliło
+      - Białko zamieniło się w skrobię
+      - Z białka odparowała cała woda
+    explanation: Wysoka temperatura trwale niszczy budowę przestrzenną białka. Tej przemiany nie da się cofnąć.
+
+  - id: biomolecules-13
+    level: 2
+    question: Do roztworu białka dosypano dużo soli kuchennej i powstał osad. Po dolaniu wody osad zniknął. Co zaszło?
+    answer: odwracalne wysolenie białka
+    wrong:
+      - nieodwracalna denaturacja
+      - rozkład białka na aminokwasy
+      - połączenie aminokwasów w białko
+    explanation: Sól odbiera cząsteczkom białka wodę, ale nie niszczy ich budowy. Dlatego białko może się znowu rozpuścić.
+
+  - id: biomolecules-14
+    level: 2
+    question: Co nieodwracalnie zetnie białko jaja kurzego?
+    answer: roztwór siarczanu(VI) miedzi(II)
+    wrong:
+      - roztwór soli kuchennej w wodzie
+      - woda destylowana
+      - wodny roztwór glukozy
+    explanation: Sole metali ciężkich powodują denaturację. Podobnie działają stężone kwasy, zasady, etanol i wysoka temperatura.
+
+  - id: biomolecules-15
+    level: 2
+    question: Dlaczego etanolem można odkażać skórę?
+    answer: Denaturuje białka bakterii i wirusów
+    wrong:
+      - Zobojętnia kwasy wytwarzane przez bakterie
+      - Odwracalnie wysala białka bakterii
+      - Rozkłada skrobię, którą żywią się bakterie
+    explanation: Bez działających białek bakterie giną. Najlepiej działa etanol zmieszany z wodą, o stężeniu około 70%.
+
+  - id: biomolecules-25
+    level: 1
+    question: 'Który produkt składa się głównie z celulozy?'
+    answer: 'bawełniana wata'
+    wrong:
+      - 'mąka ziemniaczana'
+      - 'miód pszczeli'
+      - 'masło'
+    explanation: 'Mąka ziemniaczana to skrobia, miód to głównie glukoza i fruktoza, a masło to tłuszcz.'
+
+  - id: biomolecules-17
+    level: 2
+    question: Podejrzewasz, że do jogurtu dodano mąki ziemniaczanej. Czym to sprawdzisz?
+    answer: roztworem jodu
+    wrong:
+      - stężonym kwasem azotowym(V)
+      - wodą bromową
+      - papierkiem uniwersalnym
+    explanation: Mąka ziemniaczana to prawie sama skrobia. Kwas azotowy(V) wykryje białko, a ono i tak jest w jogurcie.
+
+  - id: biomolecules-18
+    level: 1
+    question: Który cukier jest cukrem prostym?
+    answer: fruktoza
+    wrong: [sacharoza, skrobia, celuloza]
+    explanation: Fruktozy nie da się rozłożyć na mniejsze cukry. Sacharoza jest dwucukrem, a skrobia i celuloza to wielocukry.
+
+  - id: biomolecules-19
+    level: 2
+    question: Jakie cukry proste powstają po rozłożeniu cukru z cukierniczki?
+    answer: glukoza i fruktoza
+    wrong: [tylko glukoza, tylko fruktoza, glukoza i skrobia]
+    explanation: W cukierniczce jest sacharoza. Samą glukozę dałby rozkład skrobi lub celulozy.
+
+  - id: biomolecules-20
+    level: 3
+    question: 'Glukoza i fruktoza mają ten sam wzór $C_6H_{12}O_6$. Łączą się w sacharozę i powstaje przy tym cząsteczka wody. Jaki wzór ma sacharoza?'
+    answer: '$C_{12}H_{22}O_{11}$'
+    wrong: ['$C_{12}H_{24}O_{12}$', '$C_{12}H_{24}O_{11}$', '$C_{12}H_{22}O_{12}$']
+    explanation: 'Dodajemy oba wzory i odejmujemy $H_2O$: wodoru jest $24 - 2 = 22$, a tlenu $12 - 1 = 11$.'
+
+  - id: biomolecules-21
+    level: 2
+    question: Skrobia i celuloza są zbudowane z reszt glukozy. Czym różnią się dla człowieka?
+    answer: Celulozy nie potrafimy strawić
+    wrong:
+      - Skrobi nie potrafimy strawić
+      - Celuloza daje nam więcej energii
+      - Tylko skrobia jest w roślinach
+    explanation: Reszty glukozy są w nich inaczej połączone. Celuloza przechodzi przez jelita jako błonnik i pobudza ich pracę.
+
+  - id: biomolecules-22
+    level: 3
+    question: Nitka z tkaniny pali się z zapachem przypalonych włosów. Z czego jest zrobiona?
+    answer: z wełny
+    wrong: [z bawełny, z lnu, z polietylenu]
+    explanation: Wełna, tak jak włosy, jest z białka. Bawełna i len to celuloza i pachną jak palony papier.
+
+  - id: biomolecules-23
+    level: 2
+    question: 'Ile cząsteczek glicyny połączyło się w ten łańcuch?'
+    figure:
+      alt: 'Łańcuch po kolei: H2N, CH2, CO, NH, CH2, CO, NH, CH2, COOH'
+      box: [0, 0, 300, 120]
+      draw:
+        - { line: [[18.1, 50.8], [34.2, 68.4]] }
+        - { line: [[51.8, 68.4], [67.9, 50.8]] }
+        - { line: [[84.1, 50.8], [100.2, 68.4]] }
+        - { line: [[117.8, 68.4], [133.2, 51.6]] }
+        - { line: [[150.8, 51.6], [166.9, 69.2]] }
+        - { line: [[183.1, 69.2], [199.2, 51.6]] }
+        - { line: [[216.8, 51.6], [232.2, 68.4]] }
+        - { line: [[249.8, 68.4], [265.9, 50.8]] }
+        - { line: [[78.8, 32], [78.8, 15]] }
+        - { line: [[73.2, 32], [73.2, 15]] }
+        - { line: [[172.2, 88], [172.2, 105]] }
+        - { line: [[177.8, 88], [177.8, 105]] }
+        - { text: [1.5, 42], is: 'H₂N' }
+        - { text: [43, 78], is: 'CH₂' }
+        - { text: [76, 42], is: 'C' }
+        - { text: [109, 78], is: 'NH' }
+        - { text: [142, 42], is: 'CH₂' }
+        - { text: [175, 78], is: 'C' }
+        - { text: [208, 42], is: 'NH' }
+        - { text: [241, 78], is: 'CH₂' }
+        - { text: [290.5, 42], is: 'COOH' }
+        - { text: [76, 5], is: 'O' }
+        - { text: [175, 115], is: 'O' }
+    answer: '3'
+    wrong: ['2', '4', '6']
+    explanation: 'Każda glicyna wnosi jeden fragment $CH_2$, a tu są trzy. Liczba 2 to liczba wiązań peptydowych między nimi.'
+
+  - id: biomolecules-24
+    level: 1
+    question: 'Sześciokąt to reszta glukozy, a pięciokąt reszta fruktozy. Który rysunek przedstawia sacharozę?'
+    figure:
+      alt: 'Cztery rysunki. A: jeden sześciokąt. B: sześciokąt połączony z pięciokątem. C: dwa połączone sześciokąty. D: długi łańcuch sześciokątów'
+      box: [0, 0, 300, 170]
+      draw:
+        - { line: [[0, 90], [145, 90], [145, 170], [0, 170], [0, 90]] }
+        - { text: [12, 157], is: 'A' }
+        - { line: [[155, 90], [300, 90], [300, 170], [155, 170], [155, 90]] }
+        - { text: [167, 157], is: 'B' }
+        - { line: [[0, 0], [145, 0], [145, 80], [0, 80], [0, 0]] }
+        - { text: [12, 67], is: 'C' }
+        - { line: [[155, 0], [300, 0], [300, 80], [155, 80], [155, 0]] }
+        - { text: [167, 67], is: 'D' }
+        - { line: [[98, 128], [88, 145.32], [68, 145.32], [58, 128], [68, 110.68], [88, 110.68], [98, 128]] }
+        - { line: [[226, 128], [216, 145.32], [196, 145.32], [186, 128], [196, 110.68], [216, 110.68], [226, 128]] }
+        - { line: [[240, 128], [253.82, 108.98], [276.18, 116.24], [276.18, 139.76], [253.82, 147.02], [240, 128]] }
+        - { line: [[226, 128], [240, 128]] }
+        - { line: [[71, 38], [61, 55.32], [41, 55.32], [31, 38], [41, 20.68], [61, 20.68], [71, 38]] }
+        - { line: [[125, 38], [115, 55.32], [95, 55.32], [85, 38], [95, 20.68], [115, 20.68], [125, 38]] }
+        - { line: [[71, 38], [85, 38]] }
+        - { line: [[201, 38], [196, 46.66], [186, 46.66], [181, 38], [186, 29.34], [196, 29.34], [201, 38]] }
+        - { line: [[229, 38], [224, 46.66], [214, 46.66], [209, 38], [214, 29.34], [224, 29.34], [229, 38]] }
+        - { line: [[201, 38], [209, 38]] }
+        - { line: [[257, 38], [252, 46.66], [242, 46.66], [237, 38], [242, 29.34], [252, 29.34], [257, 38]] }
+        - { line: [[229, 38], [237, 38]] }
+        - { line: [[285, 38], [280, 46.66], [270, 46.66], [265, 38], [270, 29.34], [280, 29.34], [285, 38]] }
+        - { line: [[257, 38], [265, 38]] }
+        - { line: [[172, 38], [181, 38]] }
+        - { line: [[285, 38], [294, 38]] }
+    answer: 'rysunek B'
+    wrong: ['rysunek A', 'rysunek C', 'rysunek D']
+    explanation: 'Sacharoza powstaje z glukozy i fruktozy. Rysunek A to cukier prosty, a D łańcuch skrobi lub celulozy.'
+
+  - id: biomolecules-26
+    level: 2
+    question: 'Dlaczego gorączka powyżej 42 °C zagraża życiu?'
+    answer: 'białka enzymów ulegają denaturacji'
+    wrong: ['tłuszcze w komórkach się topią', 'woda we krwi zaczyna wrzeć', 'cukry we krwi ulegają fermentacji']
+    explanation: 'Bez działających enzymów ustają reakcje potrzebne do życia. Denaturacja jest nieodwracalna.'
+
+  - id: biomolecules-27
+    level: 2
+    question: 'Masz dwa kwasy: palmitynowy i oleinowy. Którym doświadczeniem je rozróżnisz?'
+    answer: 'dodasz wody bromowej'
+    wrong: ['dodasz roztworu $NaOH$', 'sprawdzisz, czy się palą', 'dodasz jodyny']
+    explanation: 'Kwas oleinowy ma wiązanie podwójne i odbarwia wodę bromową. Z $NaOH$ reagują oba, bo oba są kwasami, i oba się palą.'
+
+generators:
+  - id: peptide-water
+    params: { n: [4, 30] }
+    compute: { w: n - 1 }
+    question: Z **<n>** cząsteczek glicyny powstał jeden prosty łańcuch. Ile cząsteczek wody się przy tym wydzieliło?
+    answer: w
+    wrong: [n, n + 1, n - 2, 2*n, 2*n - 2]
+    option: '<value>'
+    explanation: 'Każde połączenie dwóch reszt daje jedną cząsteczkę wody, a połączeń jest o jedno mniej niż cząsteczek: $<n> - 1 = <w>$.'
+
+  - id: protein-in-food
+    variants:
+      - { F: twarogu, q: 9 }
+      - { F: suchej soczewicy, q: 12 }
+      - { F: chleba, q: 4 }
+      - { F: jajek, q: 6 }
+    params: { k: [1, 8] }
+    compute: { p: 2*q, m: 50*k, w: q*k }
+    question: 100 g <F> zawiera **<p> g** białka. Ile białka jest w **<m> g**?
+    answer: w
+    wrong: [p, p*k, w + 2, w + 5, w + q]
+    option: <value> g
+    explanation: 'Porcja to $\frac{<m>}{100}$ ze 100 g, więc białka jest $\frac{<m>}{100} \cdot <p> = <w>$ g.'

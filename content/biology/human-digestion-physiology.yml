@@ -1,0 +1,275 @@
+title: Odżywianie się człowieka
+description: Enzymy trawienne, wchłanianie, wątroba, mikrobiom i badania.
+icon: 🍽️
+
+examples:
+  - title: Energia z posiłku
+    for: [human-digestion-physiology-fat-share]
+    problem: 'Kanapka zawiera 30 g cukrów, 10 g białka i 8 g tłuszczu. Ile daje energii? 1 g cukrów lub białka to 4 kcal, a 1 g tłuszczu 9 kcal.'
+    steps:
+      - 'Cukry: $30 \cdot 4 = 120$ kcal.'
+      - 'Białko: $10 \cdot 4 = 40$ kcal.'
+      - 'Tłuszcz: $8 \cdot 9 = 72$ kcal. Razem 232 kcal.'
+    try:
+      problem: 'Jogurt zawiera 15 g cukrów, 5 g białka i 4 g tłuszczu. Ile daje energii?'
+      steps:
+        - 'Cukry i białko: $(15 + 5) \cdot 4 = 80$ kcal.'
+        - 'Tłuszcz: $4 \cdot 9 = 36$ kcal. Razem $\boxed{?}$ kcal'
+      answer: 116 kcal
+      wrong: [96 kcal, 216 kcal, 80 kcal]
+      explanation: 'Tłuszcz daje ponad dwa razy więcej energii z 1 g niż cukry.'
+
+tasks:
+  - id: human-digestion-physiology-01
+    level: 2
+    question: |-
+      Do czterech probówek z kleikiem skrobiowym dodano:
+      1: ślinę, 37 °C
+      2: ślinę, 0 °C
+      3: ślinę przegotowaną, 37 °C
+      4: wodę, 37 °C
+
+      Po 20 minutach dodano płyn Lugola. Gdzie nie pojawi się granatowa barwa?
+    answer: tylko w probówce 1
+    wrong:
+      - tylko w probówce 3
+      - w probówkach 1 i 2
+      - w probówkach 1 i 3
+    explanation: Tylko w probówce 1 amylaza działa i rozkłada skrobię. Zimno ją hamuje, a gotowanie denaturuje.
+
+  - id: human-digestion-physiology-02
+    level: 3
+    question: W doświadczeniu ze śliną i skrobią jedna probówka zawiera wodę zamiast śliny. Czego ona dowodzi?
+    answer: Skrobia sama się nie rozkłada w tych warunkach
+    wrong:
+      - Woda przyspiesza działanie amylazy na skrobię
+      - Ślina działa tylko w obecności dodatkowej wody
+      - Płyn Lugola rozkłada skrobię szybciej niż ślina
+    explanation: To próba kontrolna. Bez niej nie wiadomo, czy skrobia nie zniknęła z powodu samej temperatury.
+
+  - id: human-digestion-physiology-03
+    level: 1
+    question: W którym odcinku przewodu pokarmowego zaczyna się trawienie białek?
+    answer: w żołądku
+    wrong:
+      - w jamie ustnej
+      - w dwunastnicy
+      - w jelicie grubym
+    explanation: W żołądku działa pepsyna. W jamie ustnej trawiona jest tylko skrobia.
+
+  - id: human-digestion-physiology-04
+    level: 2
+    question: Pepsyna powstaje jako nieczynny pepsynogen, a aktywuje ją dopiero kwas solny w świetle żołądka. Przed czym to chroni?
+    answer: przed strawieniem komórek, które go wytwarzają
+    wrong:
+      - przed utratą kwasu solnego z żołądka do krwi
+      - przed zbyt szybkim trawieniem skrobi w żołądku
+      - przed zbyt małą ilością białka w diecie
+    explanation: Czynny enzym rozkładałby białka własnych komórek gruczołowych. Ścianę żołądka osłania też śluz.
+
+  - id: human-digestion-physiology-05
+    level: 2
+    question: Kamień zablokował przewód żółciowy. Trawienie czego będzie najbardziej zaburzone?
+    answer: tłuszczów
+    wrong:
+      - skrobi
+      - białek
+      - laktozy
+    explanation: Żółć rozbija tłuszcz na drobne kropelki, dzięki czemu lipaza ma do niego łatwiejszy dostęp.
+
+  - id: human-digestion-physiology-06
+    level: 1
+    question: Żółć nie zawiera enzymów trawiennych. Jaka jest jej rola w trawieniu tłuszczów?
+    answer: Rozbija tłuszcz na drobne krople
+    wrong:
+      - Rozkłada tłuszcz do glicerolu
+      - Zakwasza treść pokarmową w dwunastnicy
+      - Przenosi kwasy tłuszczowe do krwi
+    explanation: To emulgacja, czyli proces fizyczny. Rozkładem chemicznym zajmuje się lipaza trzustkowa.
+
+  - id: human-digestion-physiology-07
+    level: 2
+    question: |-
+      Powierzchnia jelita cienkiego (w przybliżeniu):
+      gładka rura: 0,5 m²
+      z fałdami i kosmkami: 5 m²
+      z mikrokosmkami: 30 m²
+
+      Która cecha zwiększa powierzchnię wchłaniania o najwięcej metrów kwadratowych?
+    answer: mikrokosmki na komórkach nabłonka
+    wrong:
+      - fałdy i kosmki śluzówki jelita
+      - długość samej rury jelita
+      - naczynia krwionośne w kosmkach
+    explanation: Mikrokosmki dodają 25 m², a fałdy z kosmkami 4,5 m². W celiakii kosmki zanikają i wchłanianie słabnie.
+
+  - id: human-digestion-physiology-08
+    level: 2
+    question: Glukoza i aminokwasy wchodzą z kosmka do naczyń krwionośnych. Dokąd najpierw trafia większość produktów trawienia tłuszczów?
+    answer: do naczyń limfatycznych
+    wrong:
+      - do żyły wrotnej wątroby
+      - do tętnic jelita
+      - do przewodu trzustkowego
+    explanation: W komórkach jelita kwasy tłuszczowe znów tworzą tłuszcze i jako duże cząstki przechodzą do limfy.
+
+  - id: human-digestion-physiology-09
+    level: 1
+    question: Po obfitym posiłku krew żyły wrotnej zawiera dużo glukozy. Co robi wątroba?
+    answer: zamienia jej część w glikogen
+    wrong:
+      - wydala jej nadmiar z żółcią
+      - zamienia ją w aminokwasy egzogenne
+      - wydziela enzymy, które ją trawią
+    explanation: Zapas glikogenu wątroba rozkłada później, między posiłkami, i utrzymuje stałe stężenie glukozy.
+
+  - id: human-digestion-physiology-10
+    level: 3
+    question: U pacjenta z ciężką niewydolnością wątroby stwierdzono dużo amoniaku i mało mocznika we krwi. Dlaczego?
+    answer: Wątroba nie zamienia amoniaku w mocznik
+    wrong:
+      - Nerki zamieniają mocznik w amoniak
+      - Jelito przestało wchłaniać aminokwasy
+      - Wątroba wytwarza za dużo białek osocza
+    explanation: Amoniak powstaje z rozkładu aminokwasów i jest toksyczny. Zdrowa wątroba zamienia go w mniej szkodliwy mocznik.
+
+  - id: human-digestion-physiology-11
+    level: 2
+    question: Osoba na diecie wegańskiej łączy fasolę z ryżem. Co dzięki temu zyskuje?
+    answer: komplet aminokwasów egzogennych
+    wrong:
+      - komplet aminokwasów endogennych
+      - witaminę $B_{12}$ z roślin
+      - białko bez udziału aminokwasów
+    explanation: W fasoli brakuje jednych aminokwasów, a w ryżu innych, więc się uzupełniają. Witaminę $B_{12}$ trzeba suplementować.
+
+  - id: human-digestion-physiology-12
+    level: 1
+    question: Który produkt dostarcza najwięcej kwasów tłuszczowych omega-3, należących do NNKT?
+    answer: olej lniany
+    wrong:
+      - masło
+      - smalec
+      - olej kokosowy
+    explanation: W maśle, smalcu i oleju kokosowym przeważają nasycone kwasy tłuszczowe. NNKT są nienasycone i musimy je jeść.
+
+  - id: human-digestion-physiology-13
+    level: 2
+    question: Po długiej antybiotykoterapii pacjent ma biegunkę. Jak to najlepiej wyjaśnić?
+    answer: Zniszczona została część mikrobiomu jelit
+    wrong:
+      - Antybiotyk strawił komórki kosmków jelita
+      - Antybiotyk zahamował wydzielanie śliny
+      - Wirusy jelitowe zostały zabite przez lek
+    explanation: Bakterie jelitowe hamują rozwój drobnoustrojów chorobotwórczych. Bez nich te drugie łatwo się namnażają.
+
+  - id: human-digestion-physiology-14
+    level: 1
+    question: Dorosła osoba unika błonnika. Która zmiana jest najbardziej prawdopodobna?
+    answer: wolniejsze przesuwanie treści w jelicie
+    wrong:
+      - szybsze przesuwanie treści w jelicie
+      - niedobór glukozy z trawienia błonnika
+      - utrata zdolności do trawienia skrobi
+    explanation: Błonnik pobudza ruchy jelit i jest pokarmem dla mikrobiomu. Człowiek nie trawi go do glukozy.
+
+  - id: human-digestion-physiology-15
+    level: 3
+    question: Osoba z anoreksją od miesięcy je bardzo mało. Zatrzymała się u niej miesiączka, a kości słabną. Jak to powiązać?
+    answer: Spadło wydzielanie estrogenów
+    wrong:
+      - Wzrosło wydzielanie estrogenów
+      - Wzrosło wchłanianie wapnia
+      - Spadło wydzielanie kortyzolu
+    explanation: Przy skrajnym niedoborze energii organizm ogranicza wydzielanie hormonów płciowych, które chronią kości. Potrzebna jest pomoc lekarza i psychologa.
+
+  - id: human-digestion-physiology-16
+    level: 2
+    question: Lekarz chce obejrzeć jelito grube od środka i od razu usunąć polip, z którego może rozwinąć się rak. Jakie badanie wybierze?
+    answer: kolonoskopię
+    wrong:
+      - gastroskopię
+      - USG jamy brzusznej
+      - badanie krwi utajonej w kale
+    explanation: Gastroskopia obejmuje przełyk, żołądek i dwunastnicę. USG i badanie kału nie pozwalają usunąć polipa.
+
+  - id: human-digestion-physiology-17
+    level: 3
+    question: Mężczyzna waży 98 kg i ma 1,75 m wzrostu, a jego BMI to 32. Która zmiana ma największy sens w leczeniu otyłości?
+    answer: trwałe zmniejszenie kaloryczności diety i codzienny ruch
+    wrong:
+      - kilkudniowa głodówka powtarzana w każdym miesiącu
+      - usunięcie z diety wszystkich tłuszczów i witamin
+      - zastąpienie posiłków słodzonymi sokami owocowymi
+    explanation: O masie ciała decyduje bilans energii w długim czasie. Głodówki kończą się zwykle powrotem wagi i utratą mięśni.
+
+  - id: human-digestion-physiology-18
+    level: 2
+    question: 'Którędy odpływa z tego kosmka jelitowego większość wchłoniętych tłuszczów?'
+    figure:
+      alt: 'Kosmek w kształcie palca. A to jedna warstwa komórek na powierzchni, B to szeroki ślepo zakończony kanał w środku, C to cienkie naczynie tworzące pętlę wokół kanału, D to przestrzeń na zewnątrz kosmka'
+      box: [-2, 0, 302, 200]
+      draw:
+        - { line: [[85, 5], [88, 120], [98, 160], [120, 185], [150, 194], [180, 185], [202, 160], [212, 120], [215, 5]] }
+        - { line: [[99, 5], [102, 118], [111, 152], [129, 173], [150, 180], [171, 173], [189, 152], [198, 118], [201, 5]] }
+        - { area: [[139, 5], [139, 120], [145, 130], [155, 130], [161, 120], [161, 5]], tone: accent }
+        - { line: [[118, 5], [120, 115], [130, 145], [150, 157], [170, 145], [180, 115], [182, 5]], dash: true }
+        - { line: [[208, 150], [244, 170]] }
+        - { text: [254, 174], is: A }
+        - { line: [[155, 60], [244, 60]] }
+        - { text: [254, 60], is: B }
+        - { line: [[181, 100], [244, 115]] }
+        - { text: [254, 117], is: C }
+        - { text: [45, 110], is: D }
+    answer: naczyniem B
+    wrong: [naczyniem C, warstwą A, przestrzenią D]
+    explanation: B to naczynie limfatyczne, do którego trafia większość tłuszczów. Naczynia krwionośne C zabierają glukozę i aminokwasy.
+
+  - id: human-digestion-physiology-19
+    level: 2
+    question: Dwa śniadania miały tyle samo węglowodanów. Które jest lepsze dla osoby z cukrzycą typu 2?
+    figure:
+      alt: 'Glukoza we krwi w mg/dl. Śniadanie A: 0 minut 90, 30 minut 170, 60 minut 140, 90 minut 95, 120 minut 80. Śniadanie B: 90, 115, 125, 115, 105'
+      box: [0, 60, 120, 180]
+      ratio: 0.42
+      step: [30, 20]
+      axes: [minuty, glukoza w mg/dl]
+      draw:
+        - { line: [[0, 90], [30, 170], [60, 140], [90, 95], [120, 80]] }
+        - { line: [[0, 90], [30, 115], [60, 125], [90, 115], [120, 105]], tone: accent }
+        - { text: [48, 166], is: A }
+        - { text: [104, 124], is: B }
+    answer: B, bo glukoza rośnie wolniej
+    wrong: ['A, bo glukoza szybciej wraca do normy', 'A, bo daje więcej energii', 'B, bo glukoza wcześniej spada']
+    explanation: Po śniadaniu B nie ma gwałtownego skoku glukozy. Takie posiłki mają niski indeks glikemiczny, na przykład płatki owsiane zamiast białej bułki.
+
+generators:
+  - id: human-digestion-physiology-fat-share
+    params:
+      n: [15, 30]
+      q: [2, 4]
+    compute:
+      E: 100*n
+      P: 9*q
+      K: 9*q*n
+      G: q*n
+    question: 'Dieta dostarcza **<E> kcal** dziennie, a **<P>%** tej energii pochodzi z tłuszczu. Ile to gramów tłuszczu? (1 g to 9 kcal)'
+    answer: G
+    wrong: [K, 2*G, G + n, G + 9]
+    option: <value> g
+    explanation: 'Z tłuszczu pochodzi $<K>$ kcal, więc $<K> : 9 = <G>$ g. Zaleca się, by tłuszcz dawał 20-35% energii.'
+
+  - id: human-digestion-physiology-protein-need
+    params:
+      m: [8, 20]
+    variants:
+      - { kto: 'osoba dorosła', d: '0,8', D: '0{,}8', w: 4, z: 8 }
+      - { kto: 'osoba trenująca siłowo', d: '1,6', D: '1{,}6', w: 8, z: 16 }
+    compute:
+      M: 5*m
+      B: m*w
+    question: 'Pewna <kto> potrzebuje dziennie około **<d> g** białka na 1 kg masy ciała. Ile to gramów przy masie **<M> kg**?'
+    answer: B
+    wrong: [M, 2*B, B/2, B + 10, B - 5]
+    option: <value> g
+    explanation: 'Mnożymy zapotrzebowanie przez masę ciała: $<D> \cdot <M> = <B>$ g.'

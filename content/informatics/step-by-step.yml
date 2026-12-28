@@ -1,0 +1,502 @@
+title: Algorytmy krok po kroku
+description: Kolejność poleceń, sterowanie robotem i porządkowanie informacji.
+icon: 👣
+
+examples:
+  - title: Śledzenie robota
+    for: [step-by-step-19, step-by-step-25, robot-position, step-by-step-route]
+    problem: |-
+      Robot stoi na polu 0.
+      ```
+      1. idź 3 pola do przodu
+      2. cofnij się o 1 pole
+      3. idź 4 pola do przodu
+      ```
+      Na którym polu stanie?
+    steps:
+      - Po kroku 1 stoi na polu 3.
+      - 'Po kroku 2 cofa się: $3 - 1 = 2$.'
+      - 'Po kroku 3 idzie dalej: $2 + 4 = 6$.'
+    try:
+      problem: |-
+        Robot stoi na polu 2.
+        ```
+        1. idź 5 pól do przodu
+        2. cofnij się o 3 pola
+        3. idź 1 pole do przodu
+        ```
+        Na którym polu stanie?
+      steps:
+        - 'Po kroku 1: $2 + 5 = 7$.'
+        - 'Po kroku 2: $7 - 3 = 4$.'
+        - 'Po kroku 3: $4 + 1 = \boxed{?}$'
+      answer: '5'
+      wrong:
+        - '3'
+        - '4'
+        - '11'
+      explanation: Liczymy od pola startowego, czyli od 2, a cofanie odejmujemy.
+
+  - title: Algorytm z warunkiem
+    for: [step-by-step-06, step-by-step-flowchart]
+    problem: |-
+      Zacznij od liczby 7.
+      ```
+      1. jeśli jest parzysta, podziel ją przez 2
+      2. w przeciwnym razie dodaj do niej 1
+      3. pomnóż wynik przez 3
+      ```
+      Ile wyjdzie?
+    steps:
+      - 7 jest nieparzyste, więc pomijamy krok 1 i dodajemy 1. Mamy 8.
+      - 'Mnożymy: $8 \cdot 3 = 24$.'
+    try:
+      problem: |-
+        Wykonaj ten sam algorytm dla liczby 10.
+        ```
+        1. jeśli jest parzysta, podziel ją przez 2
+        2. w przeciwnym razie dodaj do niej 1
+        3. pomnóż wynik przez 3
+        ```
+      steps:
+        - '10 jest parzyste, więc dzielimy: $10 : 2 = 5$. Krok 2 pomijamy.'
+        - 'Mnożymy: $5 \cdot 3 = \boxed{?}$'
+      answer: '15'
+      wrong:
+        - '18'
+        - '30'
+        - '33'
+      explanation: Z kroków 1 i 2 wykonujemy tylko jeden. Wynik 18 wychodzi, gdy błędnie zrobimy oba.
+
+tasks:
+  - id: step-by-step-01
+    level: 1
+    question: |-
+      Robot patrzy na północ i wykonuje:
+      ```
+      - obróć się w prawo
+      - obróć się w prawo
+      ```
+      W którą stronę teraz patrzy?
+    answer: na południe
+    wrong:
+      - na wschód
+      - na zachód
+      - na północ
+    explanation: 'Pierwszy obrót: wschód, drugi: południe. Dwa obroty w prawo to zawrócenie.'
+
+  - id: step-by-step-27
+    level: 1
+    question: 'Torebka herbaty leży w pustym kubku. Ułóż algorytm robienia herbaty.'
+    order:
+      - 'zagotuj wodę'
+      - 'zalej torebkę wrzątkiem'
+      - 'odczekaj 3 minuty'
+      - 'wyjmij torebkę'
+    explanation: 'Każdy krok korzysta z poprzedniego: bez wrzątku nie ma czego zalać, a bez czekania herbata się nie zaparzy.'
+
+  - id: step-by-step-28
+    level: 1
+    question: 'Ułóż algorytm przejścia przez ulicę bez świateł.'
+    order:
+      - 'stań przed krawędzią jezdni'
+      - 'spójrz w lewo'
+      - 'spójrz w prawo'
+      - 'spójrz jeszcze raz w lewo'
+      - 'gdy nic nie jedzie, przejdź'
+    explanation: 'Rozglądasz się przed wejściem na jezdnię. Z lewej auta są najbliżej ciebie, więc tam patrzysz na początku i na końcu.'
+
+  - id: step-by-step-04
+    level: 1
+    question: Które polecenie robot wykona dokładnie tak, jak chcesz?
+    answer: Idź 4 pola prosto
+    wrong:
+      - Idź kawałek prosto
+      - Idź prosto dość długo
+      - Idź prosto, aż będzie dobrze
+    explanation: Robot nie zgaduje. Potrzebuje dokładnej liczby albo jasnego warunku.
+
+  - id: step-by-step-05
+    level: 2
+    question: 'W kubku A jest sok, w kubku B mleko, a kubek C jest pusty. Zamień napoje w kubkach A i B miejscami. Ułóż kroki.'
+    order:
+      - 'przelej sok z A do C'
+      - 'przelej mleko z B do A'
+      - 'przelej sok z C do B'
+    explanation: 'Pusty kubek pozwala opróżnić A bez mieszania napojów. Tak samo program zamienia wartości dwóch zmiennych.'
+
+  - id: step-by-step-06
+    level: 1
+    question: |-
+      Rano działasz według algorytmu:
+      ```
+      1. jeśli pada, weź parasol
+      2. w przeciwnym razie weź czapkę
+      3. weź plecak
+      ```
+      Pada deszcz. Co zabierasz?
+    answer: parasol i plecak
+    wrong:
+      - tylko parasol
+      - czapkę i plecak
+      - parasol, czapkę i plecak
+    explanation: Z kroków 1 i 2 wykonujesz tylko jeden. Krok 3 nie ma warunku, więc wykonujesz go zawsze.
+
+  - id: step-by-step-07
+    level: 1
+    question: Klasa planuje wycieczkę krok po kroku. Co trzeba zrobić najpierw?
+    answer: Ustalić, gdzie i po co jedziemy
+    wrong:
+      - Ułożyć listę kolejnych kroków
+      - Sprawdzić, czy plan zadziałał
+      - Wykonać pierwszy krok planu
+    explanation: Najpierw cel, potem analiza sytuacji i plan, a na końcu wykonanie i sprawdzenie.
+
+  - id: step-by-step-08
+    level: 2
+    question: Twój algorytm dał dobry wynik dla liczby 4. Co najlepiej pokaże, że działa też dla innych liczb?
+    answer: Sprawdzenie kilku różnych liczb
+    wrong:
+      - Sprawdzenie liczby 4 jeszcze raz
+      - Dopisanie do niego nowych kroków
+      - Zapisanie go w innym zeszycie
+    explanation: Jeden udany test to za mało. Warto sprawdzić na przykład małą, dużą i nieparzystą liczbę oraz zero.
+
+  - id: step-by-step-09
+    level: 3
+    question: |-
+      Algorytm:
+      ```
+      1. zapisz liczbę 1
+      2. podwój ją
+      3. jeśli jest mniejsza niż 20, wróć do kroku 2
+      4. podaj liczbę
+      ```
+      Jaki będzie wynik?
+    answer: '32'
+    wrong:
+      - '16'
+      - '20'
+      - '64'
+    explanation: 'Kolejno: 2, 4, 8, 16, 32. Liczba 16 jest jeszcze mniejsza niż 20, więc podwajamy ją ostatni raz.'
+
+  - id: step-by-step-10
+    level: 2
+    question: |-
+      Algorytm:
+      ```
+      1. zapisz liczbę 20
+      2. odejmij 6
+      3. jeśli wynik jest większy niż 5, wróć do kroku 2
+      4. podaj wynik
+      ```
+      Co podasz?
+    answer: '2'
+    wrong:
+      - '8'
+      - '5'
+      - '14'
+    explanation: 'Kolejno: 14, 8, 2. Przy 8 trzeba jeszcze raz wrócić do kroku 2.'
+
+  - id: step-by-step-11
+    level: 2
+    question: Które polecenia zamienią liczbę 4 w 14?
+    answer: dodaj 3, pomnóż przez 2
+    wrong:
+      - pomnóż przez 2, dodaj 3
+      - dodaj 2, pomnóż przez 3
+      - pomnóż przez 3, dodaj 3
+    explanation: 4 + 3 = 7 i 7 · 2 = 14. Te same polecenia w odwrotnej kolejności dają 11.
+
+  - id: step-by-step-12
+    level: 2
+    question: Którą informację lepiej pokazać jako drzewo z gałęziami niż jako zwykłą listę?
+    answer: podział zwierząt na grupy i podgrupy
+    wrong:
+      - kroki przepisu na ciasto
+      - kolejne dni tygodnia
+      - przystanki jednej linii autobusu
+    explanation: W drzewie jedna grupa dzieli się na kilka mniejszych. Kroki, dni i przystanki idą po prostu jeden za drugim.
+
+  - id: step-by-step-13
+    level: 2
+    question: |-
+      Rozpoznajesz owoc pytaniami:
+      ```
+      czy jest żółty?
+        tak: czy jest podłużny?
+        nie: czy ma jedną dużą pestkę?
+      ```
+      Na ile pytań odpowiadasz przy jednym owocu?
+    answer: '2'
+    wrong:
+      - '1'
+      - '3'
+      - '4'
+    explanation: Po pierwszej odpowiedzi idziesz tylko jedną gałęzią, więc trzeciego pytania już nie zadajesz.
+
+  - id: step-by-step-14
+    level: 1
+    question: 'Ułóż od najkrótszego czasu do najdłuższego.'
+    order:
+      - 'sekunda'
+      - 'minuta'
+      - 'godzina'
+      - 'doba'
+    explanation: 'Minuta ma 60 sekund, godzina 60 minut, a doba 24 godziny.'
+
+  - id: step-by-step-15
+    level: 2
+    question: |-
+      Szukasz wzrostu najwyższej osoby w rzędzie:
+      ```
+      1. zapamiętaj wzrost pierwszej osoby
+      2. podejdź do następnej
+      3. ?
+      4. powtarzaj kroki 2 i 3 do końca rzędu
+      ```
+      Co wpiszesz w kroku 3?
+    answer: Jeśli jest wyższa, zapamiętaj jej wzrost
+    wrong:
+      - Jeśli jest niższa, zapamiętaj jej wzrost
+      - Zapamiętaj jej wzrost zamiast poprzedniego
+      - Dodaj jej wzrost do zapamiętanego
+    explanation: Zapamiętaną liczbę zmieniamy tylko wtedy, gdy trafimy na większą.
+
+  - id: step-by-step-16
+    level: 3
+    question: |-
+      Trzy liczby stoją w kolejności 6, 4, 1.
+      ```
+      1. jeśli pierwsza jest większa od drugiej, zamień je
+      2. jeśli druga jest większa od trzeciej, zamień je
+      ```
+      Jaka będzie kolejność?
+    answer: 4, 1, 6
+    wrong:
+      - 1, 4, 6
+      - 4, 6, 1
+      - 6, 1, 4
+    explanation: 'Po kroku 1: 4, 6, 1. Po kroku 2: 4, 1, 6. Jedno przejście nie zawsze wystarcza do ułożenia liczb.'
+
+  - id: step-by-step-17
+    level: 1
+    question: Czy zamiana kolejności kroków w algorytmie może zmienić jego wynik?
+    answer: true
+    explanation: Na przykład „dodaj 1, podwój” i „podwój, dodaj 1” dają dla liczby 3 wyniki 8 i 7.
+
+  - id: step-by-step-18
+    level: 2
+    question: Czy każdy problem da się rozwiązać tylko jednym algorytmem?
+    answer: false
+    explanation: Do szkoły można dojść różnymi drogami. Tak samo różne algorytmy mogą dać ten sam wynik.
+
+  - id: step-by-step-19
+    level: 2
+    question: |-
+      Robot wykonuje:
+      ```
+      - idź 2 pola na wschód
+      - idź 3 pola na północ
+      - idź 2 pola na zachód
+      ```
+      Gdzie jest względem startu?
+    answer: 3 pola na północ
+    wrong:
+      - 3 pola na południe
+      - 7 pól na północ
+      - 2 pola na zachód
+    explanation: Ruch na wschód i ruch na zachód się znoszą. Zostają 3 pola na północ.
+
+  - id: step-by-step-20
+    level: 2
+    question: Robot umie skręcać tylko w prawo, za każdym razem o ćwierć obrotu. Ile takich skrętów zastąpi jeden skręt w lewo?
+    answer: '3'
+    wrong:
+      - '1'
+      - '2'
+      - '4'
+    explanation: Trzy ćwiartki w prawo ustawiają robota tak samo jak jedna w lewo. Cztery to pełny obrót.
+
+  - id: step-by-step-21
+    level: 3
+    question: Robot ma obejść kwadrat o boku 3 pól i wrócić na start. Co powinien powtórzyć 4 razy?
+    answer: idź 3 pola, skręć o 90°
+    wrong:
+      - idź 4 pola, skręć o 90°
+      - idź 3 pola, skręć o 45°
+      - idź 3 pola, skręć o 180°
+    explanation: Kwadrat ma 4 równe boki i 4 kąty proste. Liczba 4 to liczba powtórzeń, a nie długość boku.
+
+  - id: step-by-step-22
+    level: 3
+    question: Robot dzieli całą deskę na 5 kawałków. Jednym ruchem robi jedno cięcie w poprzek. Ile cięć wykona?
+    answer: '4'
+    wrong:
+      - '5'
+      - '6'
+      - '3'
+    explanation: Pierwsze cięcie daje od razu 2 kawałki, a każde następne o jeden więcej. Cięć jest o 1 mniej niż kawałków.
+
+  - id: step-by-step-23
+    level: 3
+    question: Kolację robi jedna osoba. Pizza piecze się sama 10 minut, sałatka wymaga 6 minut pracy, a nakrycie stołu 3 minut. Ile minut najkrócej to potrwa?
+    answer: '10'
+    wrong:
+      - '19'
+      - '13'
+      - '16'
+    explanation: Sałatkę i stół (razem 9 minut) można zrobić, gdy pizza jest w piecu. Dobra kolejność oszczędza czas.
+
+  - id: step-by-step-24
+    level: 1
+    question: Robot ma polecenie „podnieś klocek”, ale stoi 2 pola przed klockiem. Co trzeba dodać i gdzie?
+    answer: ruch o 2 pola, przed podniesieniem
+    wrong:
+      - ruch o 2 pola, po podniesieniu
+      - drugie podniesienie klocka, na końcu
+      - obrót w miejscu, przed podniesieniem
+    explanation: Robot wykonuje polecenia po kolei. Najpierw musi dojść, dopiero potem podnieść.
+
+  - id: step-by-step-25
+    level: 2
+    question: |-
+      Robot stoi na polu S i patrzy w stronę strzałki. Wykonuje:
+      ```
+      - idź 2 pola i skręć w prawo
+      - idź 3 pola i skręć w prawo
+      - idź 1 pole
+      ```
+      Na którym polu stanie?
+    figure:
+      alt: 'Plansza ma 8 kolumn i 5 wierszy. Robot S stoi w kolumnie 5, w wierszu 2 od dołu, i patrzy w górę. Pole A: kolumna 2, wiersz 5. Pole B: kolumna 8, wiersz 5. Pole C: kolumna 2, wiersz 3. Pole D: kolumna 8, wiersz 3'
+      box: [0, 0, 9.6, 6]
+      draw:
+        - { line: [[0, 0], [9.6, 0], [9.6, 1.2], [0, 1.2], [0, 2.4], [9.6, 2.4], [9.6, 3.6], [0, 3.6], [0, 4.8], [9.6, 4.8], [9.6, 6], [0, 6]], tone: muted }
+        - { line: [[0, 0], [0, 6], [1.2, 6], [1.2, 0], [2.4, 0], [2.4, 6], [3.6, 6], [3.6, 0], [4.8, 0], [4.8, 6], [6, 6], [6, 0], [7.2, 0], [7.2, 6], [8.4, 6], [8.4, 0], [9.6, 0], [9.6, 6]], tone: muted }
+        - { text: [5.4, 1.65], is: S }
+        - { line: [[5.4, 2.1], [5.4, 2.9]], arrow: true, tone: accent }
+        - { text: [1.8, 5.4], is: A }
+        - { text: [9, 5.4], is: B }
+        - { text: [1.8, 3], is: C }
+        - { text: [9, 3], is: D }
+    answer: D
+    wrong: [A, B, C]
+    explanation: 'Po drugim skręcie w prawo robot patrzy w dół, więc schodzi o jedno pole. Pole B wyjdzie, gdy drugi raz skręcisz w lewo.'
+
+  - id: step-by-step-26
+    level: 2
+    question: 'Robot stoi na polu S. Zamalowane pola to ściany. Który program doprowadzi go do mety M?'
+    figure:
+      alt: 'Plansza ma 5 kolumn i 4 wiersze. S leży w kolumnie 1, w wierszu 1 od dołu. M leży w kolumnie 4, w wierszu 3. Ściany: kolumna 2 wiersz 1, kolumna 4 wiersz 2, kolumna 2 wiersz 3'
+      box: [0, 0, 7, 5.6]
+      draw:
+        - { line: [[0, 0], [7, 0], [7, 1.4], [0, 1.4], [0, 2.8], [7, 2.8], [7, 4.2], [0, 4.2], [0, 5.6], [7, 5.6]], tone: muted }
+        - { line: [[0, 0], [0, 5.6], [1.4, 5.6], [1.4, 0], [2.8, 0], [2.8, 5.6], [4.2, 5.6], [4.2, 0], [5.6, 0], [5.6, 5.6], [7, 5.6], [7, 0]], tone: muted }
+        - { area: [[1.4, 0], [2.8, 0], [2.8, 1.4], [1.4, 1.4]] }
+        - { area: [[4.2, 1.4], [5.6, 1.4], [5.6, 2.8], [4.2, 2.8]] }
+        - { area: [[1.4, 2.8], [2.8, 2.8], [2.8, 4.2], [1.4, 4.2]] }
+        - { text: [0.7, 0.7], is: S }
+        - { text: [4.9, 3.5], is: M }
+    answer: ↑ → → ↑ →
+    wrong: [→ ↑ → ↑ →, ↑ → → → ↑, ↑ ↑ → → →]
+    explanation: 'Najpierw w górę, bo na prawo od S jest ściana. Pozostałe programy mają tyle samo kroków w górę i w prawo, ale wpadają na ścianę.'
+
+generators:
+  - id: robot-position
+    params: {s: [1, 12], a: [4, 12], b: [1, 3], c: [2, 9]}
+    compute: {p: s + a, r: s + a - b, w: s + a - b + c}
+    question: |-
+      Robot stoi na polu numer <s>.
+      ```
+      - do przodu, liczba pól: <a>
+      - do tyłu, liczba pól: <b>
+      - do przodu, liczba pól: <c>
+      ```
+      Na którym polu stanie?
+    answer: w
+    wrong: [s + a + b + c, s + a - b, a - b + c, w - 1, w + 1, s + a - b - c]
+    option: <value>
+    explanation: 'Po kolei: <s> + <a> = <p>, potem <p> - <b> = <r>, na końcu <r> + <c> = <w>.'
+
+  - id: steps-add-multiply
+    params: {n: [2, 10], a: [2, 9], m: [2, 5]}
+    compute: {p: n + a, w: (n + a)*m}
+    question: |-
+      Zacznij od liczby <n>.
+      ```
+      - dodaj <a>
+      - pomnóż wynik przez <m>
+      ```
+      Ile wyjdzie?
+    answer: w
+    wrong: [n + a*m, n*m + a, n + a + m, w + m, w - m, n + a]
+    option: <value>
+    explanation: Najpierw <n> + <a> = <p>, potem <p> · <m> = <w>. Kolejność kroków ma znaczenie.
+
+  - id: steps-backwards
+    params: {x: [2, 20], a: [2, 12]}
+    compute: {p: x + a, w: 2*(x + a)}
+    question: |-
+      Algorytm:
+      ```
+      - weź pewną liczbę
+      - dodaj <a>
+      - podwój wynik
+      ```
+      Wyszło <w>. Od jakiej liczby zaczęto?
+    answer: x
+    wrong: [x + a, w - a, x + 2*a, x + 1, x - 1, w/2 + 1]
+    option: <value>
+    explanation: 'Cofamy kroki od końca: <w> : 2 = <p>, a potem <p> - <a> = <x>.'
+
+  - id: step-by-step-route
+    params: {a: [1, 3], b: [2, 6], c: [1, 2]}
+    compute: {w: a + b + c}
+    question: 'Linia ze strzałką to droga robota z pola S na pole M. Ile razy robot wykona polecenie „idź 1 pole”?'
+    figure:
+      alt: 'Plansza w kratkę. Od pola S droga prowadzi w górę o <a>, potem w prawo o <b> i znowu w górę o <c>. Tam jest pole M'
+      box: [0, 0, 8, 6]
+      draw:
+        - { line: [[0, 0], [8, 0], [8, 1], [0, 1], [0, 2], [8, 2], [8, 3], [0, 3], [0, 4], [8, 4], [8, 5], [0, 5], [0, 6], [8, 6]], tone: muted }
+        - { line: [[0, 0], [0, 6], [1, 6], [1, 0], [2, 0], [2, 6], [3, 6], [3, 0], [4, 0], [4, 6], [5, 6], [5, 0], [6, 0], [6, 6], [7, 6], [7, 0], [8, 0], [8, 6]], tone: muted }
+        - { line: [[0.5, 0.9], [0.5, a + 0.5], [b + 0.5, a + 0.5], [b + 0.5, a + c + 0.1]], arrow: true, tone: accent }
+        - { text: [0.5, 0.5], is: S }
+        - { text: [b + 0.5, a + c + 0.5], is: M }
+    answer: w
+    wrong: [w + 1, w + 2, a + b, b + c, w - 1]
+    option: '<value>'
+    explanation: 'Liczymy przejścia między polami: <a> + <b> + <c> = <w>. Pola startowego nie liczymy, bo robot już na nim stoi.'
+
+  - id: step-by-step-flowchart
+    params: {k: [2, 15]}
+    variants:
+      - {r: '0'}
+      - {r: '1'}
+    compute: {n: 2*k + r, m: (1 - r)*k + r*(n + 1), w: m + 3, v: (1 - r)*(n + 1) + r*k + 3}
+    question: 'Jaki wynik da algorytm z tego schematu?'
+    figure:
+      alt: 'Schemat: zaczynamy od liczby <n>. Pytanie: czy jest parzysta? Tak: podziel przez 2. Nie: dodaj 1. Potem w obu przypadkach: dodaj 3'
+      box: [0, 0.5, 10, 7.9]
+      draw:
+        - { line: [[3.3, 6.9], [6.7, 6.9], [6.7, 7.9], [3.3, 7.9], [3.3, 6.9]] }
+        - { text: [5, 7.4], is: 'liczba <n>' }
+        - { line: [[5, 6.9], [5, 6.2]], arrow: true }
+        - { line: [[2.8, 5.2], [5, 6.2], [7.2, 5.2], [5, 4.2], [2.8, 5.2]] }
+        - { text: [5, 5.2], is: 'parzysta?' }
+        - { line: [[2.8, 5.2], [2.3, 5.2], [2.3, 3.9]], arrow: true }
+        - { line: [[7.2, 5.2], [7.7, 5.2], [7.7, 3.9]], arrow: true }
+        - { text: [2.1, 5.75], is: 'tak' }
+        - { text: [7.9, 5.75], is: 'nie' }
+        - { line: [[0, 2.9], [4.6, 2.9], [4.6, 3.9], [0, 3.9], [0, 2.9]] }
+        - { text: [2.3, 3.4], is: podziel przez 2 }
+        - { line: [[5.4, 2.9], [10, 2.9], [10, 3.9], [5.4, 3.9], [5.4, 2.9]] }
+        - { text: [7.7, 3.4], is: dodaj 1 }
+        - { line: [[2.3, 2.9], [2.3, 2.2], [7.7, 2.2], [7.7, 2.9]] }
+        - { line: [[5, 2.2], [5, 1.5]], arrow: true }
+        - { line: [[3.3, 0.5], [6.7, 0.5], [6.7, 1.5], [3.3, 1.5], [3.3, 0.5]] }
+        - { text: [5, 1], is: dodaj 3 }
+    answer: w
+    wrong: [v, m, n + 3, w + 1, w - 1, n + 5]
+    option: '<value>'
+    explanation: 'Liczba <n> idzie tylko jedną z dwóch dróg i wychodzi z niej <m>. Na końcu zawsze dodajemy 3: <m> + 3 = <w>.'

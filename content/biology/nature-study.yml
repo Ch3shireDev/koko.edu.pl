@@ -1,0 +1,334 @@
+title: Poznawanie przyrody
+description: Obserwacja, doświadczenie, przyrządy i bezpieczna praca.
+icon: 🔍
+
+examples:
+  - title: Planowanie doświadczenia
+    for: [nature-study-05, nature-study-07, nature-study-13, nature-study-16, nature-study-21, nature-study-22]
+    problem: Chcesz sprawdzić, czy rzeżucha potrzebuje wody, żeby wykiełkować. Jak to zaplanujesz?
+    steps:
+      - 'Stawiasz pytanie: czy rzeżucha wykiełkuje bez wody?'
+      - Przygotowujesz dwa takie same talerzyki z watą i tyle samo nasion na każdym.
+      - Podlewasz tylko jeden talerzyk. Oba stoją w tym samym miejscu, więc różni je tylko woda.
+      - Po kilku dniach porównujesz talerzyki i zapisujesz wniosek.
+    try:
+      problem: Chcesz sprawdzić, czy fasola szybciej kiełkuje w cieple. Masz dwa takie same słoiki z fasolą. Co je różni?
+      steps:
+        - W obu słoikach jest tyle samo fasoli i tyle samo wody.
+        - Zmieniasz tylko jedną rzecz. Jest nią $\boxed{?}$
+      answer: temperatura
+      wrong:
+        - ilość wody
+        - liczba nasion
+        - wielkość słoika
+      explanation: Badasz wpływ ciepła, więc tylko temperatura może być inna. Reszta zostaje taka sama.
+
+tasks:
+  - id: nature-study-01
+    level: 1
+    question: Chcesz z bliska obejrzeć skrzydło martwej muchy. Czego użyjesz?
+    answer: lupy
+    wrong:
+      - lornetki
+      - lunety
+      - teleskopu
+    explanation: Lupa powiększa małe rzeczy, które masz blisko. Pozostałe przyrządy służą do patrzenia w dal.
+
+  - id: nature-study-02
+    level: 1
+    question: Chcesz zobaczyć, co robi bocian na gnieździe, i go nie spłoszyć. Co zabierzesz?
+    answer: lornetkę
+    wrong:
+      - lupę
+      - mikroskop
+      - taśmę mierniczą
+    explanation: Lornetka przybliża obraz odległych obiektów, więc nie trzeba podchodzić do gniazda.
+
+  - id: nature-study-03
+    level: 1
+    question: Czym najwygodniej zmierzysz obwód grubego pnia drzewa?
+    answer: taśmą mierniczą
+    wrong:
+      - sztywną linijką
+      - ekierką
+      - drewnianą miarką metrową
+    explanation: Taśma jest giętka, więc owiniesz ją wokół pnia. Sztywna miarka się nie wygnie.
+
+  - id: nature-study-04
+    level: 1
+    question: Co jest obserwacją, a nie doświadczeniem?
+    answer: Liczenie ptaków w karmniku
+    wrong:
+      - Hodowanie fasoli z wodą i bez wody
+      - Trzymanie jednej rośliny w szafie
+      - Posypywanie solą jednej z dwóch kostek lodu
+    explanation: W obserwacji patrzysz, co się dzieje, i niczego nie zmieniasz. W doświadczeniu celowo zmieniasz warunki.
+
+  - id: nature-study-05
+    level: 2
+    question: Badasz, czy rzeżucha potrzebuje światła. Masz dwa talerzyki z nasionami. Co powinno je różnić?
+    answer: tylko ilość światła
+    wrong:
+      - tylko ilość wody
+      - ilość światła i wody
+      - ilość światła i liczba nasion
+    explanation: Zmieniasz tylko to, co badasz. Gdy zmienisz dwie rzeczy, nie wiadomo, która zadziałała.
+
+  - id: nature-study-06
+    level: 3
+    question: Kasia jedną fasolę podlewała i trzymała na oknie. Drugiej nie podlewała i trzymała ją w szafie. Druga zwiędła. Co z tego wynika?
+    answer: Nie wiadomo, czy zabrakło jej wody, czy światła
+    wrong:
+      - Fasoli na pewno zabrakło tylko światła
+      - Fasoli na pewno zabrakło tylko wody
+      - Fasola potrzebuje światła, ale nie wody
+    explanation: 'Kasia zmieniła dwie rzeczy naraz: wodę i światło. Dlatego nie da się wskazać przyczyny.'
+
+  - id: nature-study-07
+    level: 2
+    question: Zuzia sprawdza, czy nawóz przyspiesza wzrost fasoli. Po co hoduje też fasolę bez nawozu?
+    answer: Żeby było z czym porównać wzrost pierwszej fasoli
+    wrong:
+      - Żeby zmierzyć tę samą fasolę dwa razy
+      - Żeby szybciej skończyć doświadczenie
+      - Żeby nawóz działał na obie rośliny
+    explanation: Roślina bez nawozu to próba kontrolna. Bez niej nie wiadomo, czy to nawóz coś zmienił.
+
+  - id: nature-study-08
+    level: 2
+    question: Nauczycielka prosi, żeby ostrożnie sprawdzić zapach płynu w słoiku. Co robisz?
+    answer: Kierujesz zapach dłonią w stronę nosa
+    wrong:
+      - Pochylasz nos nad samym otworem
+      - Bierzesz nad słoikiem głęboki wdech
+      - Moczysz palec i go wąchasz
+    explanation: Tak wdychasz tylko odrobinę zapachu. Niektóre opary mogą podrażnić nos i płuca.
+
+  - id: nature-study-09
+    level: 1
+    question: Masz zawiązane oczy i dotykasz kory różnych drzew. Co możesz tak sprawdzić?
+    answer: czy kora jest chropowata
+    wrong:
+      - jaki kolor ma kora
+      - czy na korze widać plamy
+      - jak wysokie jest drzewo
+    explanation: Dotyk mówi o szorstkości, kształcie i temperaturze. Kolor i plamy poznajesz wzrokiem.
+
+  - id: nature-study-10
+    level: 1
+    question: Znajdujesz w lesie nieznane owoce. Którego zmysłu nie wolno użyć do ich badania?
+    answer: smaku
+    wrong:
+      - wzroku
+      - węchu
+      - słuchu
+    explanation: Nieznane owoce mogą być trujące. Nigdy ich nie próbuj.
+
+  - id: nature-study-11
+    level: 2
+    question: Masz zdjęcie nieznanego ptaka z ogrodu. Gdzie najpewniej znajdziesz jego nazwę?
+    answer: w atlasie ptaków
+    wrong:
+      - w atlasie geograficznym
+      - w kluczu do oznaczania drzew
+      - w słowniku języka polskiego
+    explanation: Atlas ptaków pokazuje ilustracje i opisy gatunków, więc możesz je porównać ze zdjęciem.
+
+  - id: nature-study-12
+    level: 2
+    question: Dwie strony internetowe podają inną długość życia bociana. Co robisz?
+    answer: Sprawdzasz to w encyklopedii
+    wrong:
+      - Obliczasz średnią z obu liczb
+      - Wybierasz stronę z ładniejszymi zdjęciami
+      - Wybierasz większą liczbę
+    explanation: Gdy źródła się różnią, szukasz kolejnego, wiarygodnego. Ładny wygląd strony nie świadczy o prawdzie.
+
+  - id: nature-study-13
+    level: 2
+    question: Od czego zaczynasz planowanie doświadczenia?
+    answer: od pytania, na które szukasz odpowiedzi
+    wrong:
+      - od zapisania wniosku w zeszycie
+      - od porównania wyników z kolegą
+      - od narysowania wykresu z wynikami
+    explanation: Najpierw trzeba wiedzieć, co badasz. Wyniki i wniosek są dopiero na końcu.
+
+  - id: nature-study-14
+    level: 2
+    question: Rzeżucha w szafie wyrosła blada, a na oknie zielona. Które zdanie jest wnioskiem?
+    answer: Rzeżucha zielenieje dzięki światłu
+    wrong:
+      - Rzeżucha w szafie jest blada
+      - Rzeżucha na oknie jest zielona
+      - Obie rzeżuchy rosły przez tydzień
+    explanation: Wniosek odpowiada na pytanie „dlaczego?”. Pozostałe zdania to tylko zapis tego, co widać lub co zrobiono.
+
+  - id: nature-study-15
+    level: 1
+    question: Obserwujesz mrowisko w lesie. Jak robisz to dobrze?
+    answer: Patrzysz z boku i niczego nie ruszasz
+    wrong:
+      - Wkładasz patyk, żeby mrówki wyszły
+      - Odgarniasz wierzch, żeby zajrzeć do środka
+      - Zabierasz kilka mrówek w słoiku
+    explanation: Obserwacja nie powinna szkodzić zwierzętom. Rozgrzebane mrowisko trudno odbudować.
+
+  - id: nature-study-16
+    level: 3
+    question: Badasz, czy fasola kiełkuje w chłodzie. Dlaczego lepiej użyć 20 nasion niż jednego?
+    answer: Jedno nasiono może być uszkodzone
+    wrong:
+      - Jedno nasiono zawsze kiełkuje dłużej
+      - Dwadzieścia nasion potrzebuje mniej wody
+      - Dwadzieścia nasion wytwarza dużo ciepła
+    explanation: Wynik z jednego nasiona może być przypadkiem. Przy wielu nasionach przypadek mniej przeszkadza.
+
+  - id: nature-study-17
+    level: 2
+    question: Wynik doświadczenia jest inny, niż się spodziewasz. Czy należy zmienić go w notatkach, żeby pasował?
+    answer: false
+    explanation: Zapisujesz to, co naprawdę widać. Zaskakujący wynik też czegoś uczy, a doświadczenie można powtórzyć.
+
+  - id: nature-study-18
+    level: 1
+    question: Dlaczego nie wolno patrzeć przez lupę ani lornetkę na Słońce?
+    answer: Można trwale uszkodzić wzrok
+    wrong:
+      - Szkło od razu pęknie
+      - Słońce będzie wyglądać na mniejsze
+      - Obraz Słońca będzie zbyt ciemny
+    explanation: Soczewki skupiają światło. Może ono zniszczyć wnętrze oka, nawet gdy nic nie boli.
+
+  - id: nature-study-19
+    level: 2
+    question: Kropla wody ze stawu wygląda na czystą. Czym sprawdzisz, czy żyją w niej organizmy niewidoczne gołym okiem?
+    answer: mikroskopem
+    wrong:
+      - lupą
+      - lornetką
+      - lunetą
+    explanation: Tak małe organizmy wymagają dużego powiększenia. Lupa powiększa za słabo.
+
+  - id: nature-study-20
+    level: 2
+    question: Tomek liczył ptaki w karmniku w poniedziałek rano i we wtorek wieczorem. Chce porównać dni. Co powinien poprawić?
+    answer: Liczyć zawsze o tej samej porze
+    wrong:
+      - Liczyć tylko wtedy, gdy ptaków jest dużo
+      - Liczyć za każdym razem w innym karmniku
+      - Liczyć we wtorek rano i wieczorem
+    explanation: Pora dnia też wpływa na liczbę ptaków. Porównujemy pomiary zrobione w takich samych warunkach.
+
+  - id: nature-study-21
+    level: 3
+    question: Ania bada, czy sól przyspiesza topnienie lodu. Który zestaw jest najlepszy?
+    answer: dwie równe kostki, sól na jednej
+    wrong:
+      - dwie równe kostki, sól na obu
+      - duża i mała kostka, sól na małej
+      - jedna kostka, a na niej sól
+    explanation: Kostki mają różnić się tylko solą. Mała kostka stopi się szybciej także bez soli.
+
+  - id: nature-study-22
+    level: 3
+    question: Kuba bada, czy woda szybciej paruje w cieple. Jedno naczynie stawia w ciepłym pokoju, a drugie w chłodnym. Co musi być takie samo?
+    answer: ilość wody i kształt naczyń
+    wrong:
+      - temperatura i ilość wody
+      - temperatura i kształt naczyń
+      - temperatura w obu pokojach
+    explanation: Kuba zmienia tylko temperaturę. Z szerszego naczynia woda parowałaby szybciej, więc naczynia muszą być jednakowe.
+
+  - id: nature-study-23
+    level: 1
+    question: 'Rzeżucha dostawała codziennie różną ilość wody. Który wniosek pasuje do wyniku?'
+    figure:
+      alt: 'Wysokość rzeżuchy po tygodniu: bez wody 1 cm, przy 10 ml 4 cm, przy 20 ml 7 cm, przy 40 ml 3 cm'
+      box: [0, 0, 4, 8]
+      ratio: 0.42
+      axes: ['', wysokość w cm]
+      draw:
+        - { bars: { 0 ml: 1, 10 ml: 4, 20 ml: 7, 40 ml: 3 }, tone: accent }
+    answer: Rzeżucha urosła najwyżej przy 20 ml wody
+    wrong: ['Im więcej wody, tym wyższa rzeżucha', 'Im mniej wody, tym wyższa rzeżucha', Ilość wody nie zmienia wzrostu rzeżuchy]
+    explanation: Słupki rosną tylko do 20 ml. Przy 40 ml rzeżucha znów jest niska, więc nadmiar wody też jej szkodzi.
+
+  - id: nature-study-24
+    level: 2
+    question: 'W którym tygodniu fasola urosła najwięcej?'
+    figure:
+      alt: 'Wysokość fasoli w kolejnych tygodniach od 0 do 6: 0, 2, 5, 14, 19, 22 i 23 cm'
+      box: [0, 0, 6, 24]
+      ratio: 0.67
+      step: [1, 4]
+      axes: [tydzień, cm]
+      draw:
+        - { line: [[0, 0], [1, 2], [2, 5], [3, 14], [4, 19], [5, 22], [6, 23]], tone: accent }
+    answer: w trzecim
+    wrong: [w szóstym, w czwartym, w pierwszym]
+    explanation: Między drugim a trzecim pomiarem linia jest najbardziej stroma, bo przybyło 9 cm. W szóstym tygodniu fasola jest najwyższa, ale urosła tylko 1 cm.
+
+generators:
+  - id: bean-growth
+    params:
+      h:
+        - 2
+        - 12
+      d:
+        - 2
+        - 6
+      n:
+        - 3
+        - 9
+    compute:
+      w: h + d*n
+    question: Fasola miała **<h> cm** wysokości. Potem każdego dnia rosła o **<d> cm**. Jaką wysokość miała po **<n> dniach**?
+    answer: w
+    wrong:
+      - h + d
+      - d*n
+      - w - d
+      - w + d
+      - h + d + n
+      - (h + d)*n
+    option: <value> cm
+    explanation: 'Przez <n> dni przybyło $<n> \cdot <d>$ cm. Dodajemy początkową wysokość: $<h> + <n> \cdot <d> = <w>$ cm.'
+
+  - id: magnifier-size
+    params:
+      a:
+        - 2
+        - 12
+      k:
+        - 2
+        - 10
+    compute:
+      w: a*k
+    question: Lupa pokazuje owada **<k> razy** większego niż naprawdę. Owad ma **<a> mm** długości. Jaką długość ma jego obraz?
+    answer: w
+    wrong:
+      - a + k
+      - w + a
+      - w - a
+      - w + k
+      - w + 10
+      - a
+    option: <value> mm
+    explanation: 'Mnożymy długość owada przez powiększenie: $<a> \cdot <k> = <w>$ mm.'
+
+  - id: nature-study-light
+    params: { a: [3, 6], d: [2, 5] }
+    compute: { s: a + d }
+    question: 'O ile centymetrów wyższa jest fasola z okna niż ta z szafy?'
+    figure:
+      alt: 'Wysokość fasoli: na oknie <s> cm, w szafie <a> cm'
+      box: [0, 0, 2, 12]
+      ratio: 0.7
+      axes: ['', cm]
+      draw:
+        - { bars: { okno: s, szafa: a }, tone: accent }
+    answer: d
+    wrong: [s, a, s + a, d + 1]
+    option: <value> cm
+    explanation: 'Odczytujesz wysokość obu słupków i odejmujesz: $<s> - <a> = <d>$ cm.'

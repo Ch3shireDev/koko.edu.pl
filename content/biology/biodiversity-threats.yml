@@ -1,0 +1,232 @@
+title: Różnorodność biologiczna
+description: Poziomy różnorodności, biomy, zagrożenia, reintrodukcja i współpraca krajów.
+icon: 🌍
+
+examples:
+  - title: Która łąka jest bardziej różnorodna
+    problem: 'Na łące A jest 100 roślin: 25 jaskrów, 25 koniczyn, 25 chabrów i 25 maków. Na łące B też 100 roślin z tych 4 gatunków, ale 97 to koniczyna, a po 1 roślinie jest z reszty. Gdzie różnorodność jest większa?'
+    steps:
+      - 'Na obu łąkach są 4 gatunki.'
+      - 'Liczy się też to, jak równo są reprezentowane.'
+      - 'Na łące A żaden gatunek nie dominuje, więc jest bardziej różnorodna.'
+    try:
+      problem: 'Las X: 5 gatunków drzew po 20 sztuk. Las Y: 5 gatunków, w tym 96 sosen i po 1 z reszty. Który las jest bardziej różnorodny?'
+      steps:
+        - 'W obu lasach jest po 5 gatunków i 100 drzew.'
+        - 'Bardziej równy jest udział gatunków w lesie $\boxed{?}$'
+      answer: 'X'
+      wrong: ['Y', 'Y, bo ma więcej sosen', 'żadnym, bo oba mają 5 gatunków']
+      explanation: 'Las X traci mniej po wymarciu jednego gatunku. Las Y to prawie monokultura.'
+
+tasks:
+  - id: biodiversity-threats-01
+    level: 1
+    question: Dlaczego w Dolinie Śmierci nie ma lasów deszczowych, choć jest tam bardzo ciepło?
+    answer: Brakuje tam opadów
+    wrong:
+      - Gleba jest tam stale zamarznięta
+      - Dzień trwa tam za krótko
+      - Nie ma tam drapieżników
+    explanation: Rozmieszczenie biomów zależy głównie od temperatury i opadów. Las deszczowy wymaga obu w dużej ilości.
+
+  - id: biodiversity-threats-02
+    level: 2
+    question: Średnia roczna temperatura −8 °C, a opady poniżej 250 mm rocznie. Jaki biom się tam rozwija?
+    answer: tundra
+    wrong:
+      - tajga
+      - sawanna
+      - las liściasty strefy umiarkowanej
+    explanation: Krótkie lato i wieczna zmarzlina nie pozwalają na wzrost drzew. Rosną tam mchy, porosty i krzewinki.
+
+  - id: biodiversity-threats-03
+    level: 1
+    question: Rolnik zastąpił 12 miejscowych odmian jabłoni jedną, najbardziej plenną. Jaka różnorodność zmalała?
+    answer: genetyczna
+    wrong:
+      - gatunkowa
+      - ekosystemowa
+      - krajobrazowa
+    explanation: Gatunek pozostał ten sam, ale zniknęły allele z innych odmian. Mogą być potrzebne przy nowej chorobie drzew.
+
+  - id: biodiversity-threats-04
+    level: 2
+    question: Rezerwat obejmuje jezioro, bagno i las, a drugi tylko las o tej samej powierzchni. Który typ różnorodności jest większy w pierwszym?
+    answer: ekosystemowa
+    wrong:
+      - genetyczna w jednym gatunku
+      - wiekowa drzew
+      - wiekowa zwierząt
+    explanation: Trzy typy siedlisk dają dom różnym gatunkom, więc zwykle rośnie też różnorodność gatunkowa.
+
+  - id: biodiversity-threats-05
+    level: 3
+    question: Wyspy P i Q mają podobny klimat. P leży 20 km, a Q 900 km od lądu i jest od niej 10 razy mniejsza. Na której jest zwykle więcej gatunków ptaków?
+    answer: Na P, bo jest bliżej i jest większa
+    wrong:
+      - Na Q, bo mniej tam drapieżników z lądu
+      - Na Q, bo izolacja przyspiesza przyloty
+      - Na obu tyle samo, bo klimat jest podobny
+    explanation: Do bliskiej wyspy łatwiej dotrzeć, a na dużej jest więcej siedlisk i mniejsze ryzyko wyginięcia.
+
+  - id: biodiversity-threats-06
+    level: 1
+    question: Dlaczego wiele gatunków endemicznych żyje na odległych wyspach?
+    answer: Ewoluowały tam długo w izolacji
+    wrong:
+      - Zostały tam przywiezione przez ludzi
+      - Mają tam więcej gatunków do krzyżowania
+      - Nie działa tam dobór naturalny
+    explanation: Bez kontaktu z populacją z lądu ich pula genowa zmieniała się osobno. Małe populacje są przy tym łatwe do wytępienia.
+
+  - id: biodiversity-threats-07
+    level: 2
+    question: Autostrada podzieliła las na dwie części. Rysie nie potrafią jej przekroczyć. Jaki będzie skutek po wielu pokoleniach?
+    answer: Spadnie różnorodność genetyczna w obu grupach
+    wrong:
+      - Wzrośnie różnorodność genetyczna w obu grupach
+      - Rysie utworzą jedną, lepiej wymieszaną populację
+      - Obie grupy natychmiast staną się nowym gatunkiem
+    explanation: W małych, izolowanych grupach częściej krzyżują się osobniki spokrewnione. Zapobiega temu przejście dla zwierząt.
+
+  - id: biodiversity-threats-08
+    level: 2
+    question: 'Krajobraz rolny zmieniono: miedze zaorano, oczka wodne zasypano, a pola połączono w jedno duże z rzepakiem. Co stanie się z dzikimi zapylaczami?'
+    answer: Ubędzie ich, bo pokarm jest tylko przez kilka tygodni
+    wrong:
+      - Przybędzie ich, bo rzepak kwitnie przez całe lato
+      - Przybędzie ich, bo zniknęły kryjówki drapieżników
+      - Nic się nie zmieni, bo zapylacze żywią się nasionami
+    explanation: Rzepak kwitnie krótko, a miedze dawały kwiaty przez cały sezon i miejsca na gniazda.
+
+  - id: biodiversity-threats-09
+    level: 3
+    question: Do jeziora wpuszczono obcą, drapieżną rybę. Po 10 latach z 40 rodzimych gatunków zostało 14. Dlaczego rodzime ryby nie poradziły sobie z drapieżnikiem?
+    answer: Nie miały przystosowań do obrony przed nim
+    wrong:
+      - Drapieżnik zmienił ich materiał genetyczny
+      - Krzyżowały się z nim i traciły płodność
+      - Zjadał tylko osobniki stare i chore
+    explanation: Podobnie stało się z rybami Jeziora Wiktorii po wpuszczeniu okonia nilowego. Ofiary i drapieżnik nie ewoluowały razem.
+
+  - id: biodiversity-threats-10
+    level: 1
+    question: Co to jest reintrodukcja gatunku?
+    answer: ponowne wprowadzenie tam, gdzie wyginął
+    wrong:
+      - wprowadzenie tam, gdzie nigdy nie żył
+      - hodowla w ogrodzie zoologicznym bez wypuszczania
+      - przeniesienie do banku nasion
+    explanation: Tak odtworzono na przykład populacje żubra i bobra w Polsce. Wprowadzanie obcych gatunków może zaszkodzić przyrodzie.
+
+  - id: biodiversity-threats-11
+    level: 3
+    question: Wszystkie dzisiejsze żubry pochodzą od 12 osobników. Dlaczego hodowcy prowadzą dla nich księgi rodowodowe?
+    answer: żeby nie krzyżować blisko spokrewnionych zwierząt
+    wrong:
+      - żeby sprawdzić, czy żubry krzyżują się z bydłem
+      - żeby wybrać największe byki do każdego stada
+      - żeby rozpoznawać osobniki po śladach kopyt
+    explanation: Mała liczba założycieli to mała różnorodność genetyczna. Dobieranie par ogranicza ujawnianie chorób recesywnych.
+
+  - id: biodiversity-threats-12
+    level: 2
+    question: Turystka chce przywieźć z wakacji torebkę z krokodyla. O czym powinna pamiętać?
+    answer: Handel takimi wyrobami ogranicza CITES
+    wrong:
+      - Wystarczy zachować paragon ze sklepu
+      - Zakaz dotyczy tylko żywych zwierząt
+      - Zakaz obejmuje tylko gatunki z Polski
+    explanation: Konwencja waszyngtońska (CITES) obejmuje ponad 40 tysięcy gatunków, także ich części i wyroby. Czasem potrzebne jest zezwolenie.
+
+  - id: biodiversity-threats-13
+    level: 1
+    question: Dlaczego ochrona wędrownych bocianów wymaga współpracy wielu państw?
+    answer: Zależą od siedlisk w kilku krajach
+    wrong:
+      - Gniazdują jednocześnie w kilku krajach
+      - Każdy kraj ma własny gatunek bociana
+      - Zimują zawsze w tym samym kraju
+    explanation: Ochrona lęgowisk w Polsce nie wystarczy, jeśli zniknie zimowisko lub miejsca odpoczynku w drodze.
+
+  - id: biodiversity-threats-14
+    level: 3
+    question: Naturalna łąka od lat jest objęta zakazem wstępu i koszenia. Zarasta krzewami, a rzadkie storczyki znikają. Co powinien zrobić zarządca?
+    answer: wrócić do regularnego koszenia
+    wrong:
+      - utrzymać zakaz i czekać dłużej
+      - posadzić więcej krzewów osłonowych
+      - nawieźć łąkę azotem
+    explanation: To ekosystem półnaturalny, utrzymywany przez koszenie lub wypas. Nawożenie wspiera kilka silnych gatunków kosztem storczyków.
+
+  - id: biodiversity-threats-15
+    level: 2
+    question: Gmina planuje osiedle obok obszaru Natura 2000. Czego wymaga prawo?
+    answer: oceny wpływu na chronione siedliska
+    wrong:
+      - automatycznego zakazu każdej budowy
+      - zgody organizacji międzynarodowej CITES
+      - przeniesienia chronionych gatunków do zoo
+    explanation: Na obszarach Natura 2000 działalność jest możliwa, jeśli nie szkodzi znacząco temu, co się tam chroni.
+
+  - id: biodiversity-threats-16
+    level: 2
+    question: Które zachowanie najlepiej pasuje do zrównoważonego rozwoju wsi?
+    answer: pasy kwiatów i lasu między polami
+    wrong:
+      - jedna odmiana zboża na wszystkich polach
+      - osuszenie mokradeł pod nowe pola
+      - wycinka drzew przy rzece przed powodzią
+    explanation: Gospodarka działa, a przyroda zostaje dla następnych pokoleń. Mokradła i zadrzewienia zatrzymują też wodę.
+
+  - id: biodiversity-threats-17
+    level: 1
+    question: Dlaczego utrata jednego gatunku drzewa może zagrozić wielu innym organizmom?
+    answer: Zależą od niego pokarmem i schronieniem
+    wrong:
+      - Zależą od jego liczby chromosomów
+      - Wszystkie krzyżują się z tym drzewem
+      - Wszystkie żyją wyłącznie na jego korzeniach
+    explanation: Na przykład na dębie żyją setki gatunków owadów, a na nich ptaki. Dlatego chroni się całe siedliska, a nie pojedyncze gatunki.
+
+  - id: biodiversity-threats-18
+    level: 2
+    question: 'Wykres dotyczy ptaków leśnych. Las o powierzchni 100 km² zmniejszono do 20 km². Ile gatunków może w nim z czasem zostać?'
+    figure:
+      alt: 'Liczba gatunków: 5 km² 24, 10 km² 30, 20 km² 36, 40 km² 45, 60 km² 51, 80 km² 56, 100 km² 60'
+      box: [0, 0, 100, 66]
+      ratio: 0.49
+      step: [20, 6]
+      axes: ['powierzchnia [km²]', liczba gatunków]
+      draw:
+        - { line: [[0, 0], [1, 13], [2, 18], [5, 24], [10, 30], [20, 36], [30, 41], [40, 45], [60, 51], [80, 56], [100, 60]], tone: accent }
+    answer: około 36
+    wrong: [około 12, około 48, około 60]
+    explanation: Dla 20 km² odczytujesz 36 gatunków, czyli 24 mniej niż dawniej. Wynik 12 to błąd proporcji, bo liczba gatunków nie maleje tak szybko jak powierzchnia.
+
+  - id: biodiversity-threats-19
+    level: 2
+    question: 'Rysie wyginęły w pewnym lesie i planuje się ich powrót. Co trzeba ustalić najpierw?'
+    answer: 'czy przyczyna wyginięcia już ustąpiła'
+    wrong:
+      - 'czy wszystkie rysie pochodzą z jednego miotu'
+      - 'czy rysie są już przyzwyczajone do ludzi'
+      - 'czy w lesie nie ma saren i zajęcy'
+    explanation: 'Jeśli rysie zginęły przez kłusownictwo lub brak pokarmu, a nic się nie zmieniło, nowe też zginą. Potrzebują saren, a spokrewnienie i oswojenie im szkodzą.'
+
+generators:
+  - id: biodiversity-threats-habitat-loss-area
+    params:
+      a: [4, 40]
+      p: [1, 9]
+    compute:
+      A: 100*a
+      P: 10*p
+      L: 10*a*p
+      Z: 100*a - 10*a*p
+    require: p - 5
+    question: 'Las deszczowy zajmował **<A>** km². W ciągu 20 lat wycięto **<P>%** jego powierzchni. Ile kilometrów kwadratowych pozostało?'
+    answer: Z
+    wrong: [L, A - P, Z + 10*a, A + L]
+    option: <value> km²
+    explanation: 'Wycięto $<L>$ km², więc zostało $<A> - <L> = <Z>$ km². Mniejszy obszar utrzyma mniej gatunków.'

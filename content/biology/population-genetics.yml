@@ -1,0 +1,328 @@
+title: Ewolucja populacji
+description: Prawo Hardy'ego-Weinberga, dryf genetyczny, dobór i specjacja.
+icon: 🐢
+
+examples:
+  - title: Od chorych do nosicieli
+    for: [population-genetics-07, population-genetics-08, population-genetics-hetero, population-genetics-recessive]
+    problem: W populacji w równowadze 4% osobników ma genotyp aa. Ile procent osobników to heterozygoty Aa?
+    steps:
+      - Częstość genotypu aa to $q^2 = 0{,}04$, więc $q = 0{,}2$.
+      - Allel A ma częstość $p = 1 - 0{,}2 = 0{,}8$.
+      - 'Heterozygoty: $2pq = 2 \cdot 0{,}8 \cdot 0{,}2 = 0{,}32$, czyli 32%.'
+    try:
+      problem: W populacji w równowadze 9% osobników ma genotyp aa. Ile procent to heterozygoty?
+      steps:
+        - $q^2 = 0{,}09$, więc $q = 0{,}3$ i $p = 0{,}7$.
+        - $2pq = 2 \cdot 0{,}7 \cdot 0{,}3 = \boxed{?}$
+      answer: 42%
+      wrong:
+        - 21%
+        - 49%
+        - 91%
+      explanation: Mnożymy przez 2, bo allel a może pochodzić od matki lub od ojca. 21% to sam iloczyn $pq$.
+
+tasks:
+  - id: population-genetics-01
+    level: 1
+    question: 'Częstość allelu A w populacji wynosi 0,7, a gen ma tylko dwa allele: A i a. Jaka jest częstość allelu a?'
+    answer: 0,3
+    wrong:
+      - 0,7
+      - 0,49
+      - 0,09
+    explanation: Częstości wszystkich alleli sumują się do 1, więc $q = 1 - 0{,}7$. Wartość 0,09 to częstość genotypu aa.
+
+  - id: population-genetics-02
+    level: 1
+    question: Burza zabiła przypadkowo 95% małej populacji jaszczurek. Wśród ocalałych zniknął rzadki allel. Co to za zjawisko?
+    answer: dryf genetyczny
+    wrong:
+      - dobór kierunkowy
+      - przepływ genów
+      - specjacja sympatryczna
+    explanation: O przeżyciu zdecydował przypadek, a nie cechy osobników. To efekt wąskiego gardła.
+
+  - id: population-genetics-03
+    level: 1
+    question: Glebę skaził metal ciężki. Z pokolenia na pokolenie przybywało w niej traw odpornych, a ubywało wrażliwych. Jaki to dobór?
+    answer: kierunkowy
+    wrong:
+      - stabilizujący
+      - różnicujący
+      - sztuczny
+    explanation: Średnia wartość cechy przesuwa się w jedną stronę. Dobór stabilizujący utrzymywałby ją na tym samym poziomie.
+
+  - id: population-genetics-04
+    level: 2
+    question: Na łące przez błąd w mejozie roślina o $2n = 14$ dała potomka o 28 chromosomach. Tworzy on płodne potomstwo tylko z podobnymi do siebie. Co zaszło?
+    answer: specjacja sympatryczna
+    wrong:
+      - specjacja allopatryczna
+      - radiacja adaptacyjna
+      - efekt założyciela
+    explanation: Podwojenie zestawu chromosomów odcięło rozmnażanie z rośliną wyjściową bez żadnej bariery geograficznej.
+
+  - id: population-genetics-05
+    level: 1
+    question: Kaktusy z Ameryki i niektóre wilczomlecze z Afryki mają grube, zielone łodygi i ciernie, choć należą do odległych rodzin. Co to za zjawisko?
+    answer: konwergencja
+    wrong:
+      - dywergencja
+      - dryf genetyczny
+      - radiacja adaptacyjna
+    explanation: Suchy klimat sprzyjał podobnym cechom w dwóch niezależnych liniach. Dywergencja to rozchodzenie się cech u krewnych.
+
+  - id: population-genetics-06
+    level: 1
+    question: Która sytuacja narusza równowagę Hardy'ego-Weinberga?
+    answer: Do populacji stale napływają migranci
+    wrong:
+      - Osobniki kojarzą się całkowicie losowo
+      - Populacja jest bardzo duża
+      - W badanym genie nie zachodzą mutacje
+    explanation: Migranci wnoszą allele o innych częstościach. Pozostałe opisy to warunki równowagi.
+
+  - id: population-genetics-07
+    level: 2
+    question: W dużej populacji w równowadze 16% osobników ma cechę recesywną. Jaka jest częstość allelu dominującego?
+    answer: 0,6
+    wrong:
+      - 0,4
+      - 0,84
+      - 0,36
+    explanation: $q^2 = 0{,}16$, więc $q = 0{,}4$, a $p = 0{,}6$. Częsty błąd to odjęcie 0,16 od 1.
+
+  - id: population-genetics-08
+    level: 2
+    question: Choroba recesywna występuje u 1 osoby na 10 000. Populacja jest w równowadze. Ile mniej więcej osób jest nosicielami?
+    answer: 1 na 50
+    wrong:
+      - 1 na 100
+      - 1 na 5000
+      - 1 na 10 000
+    explanation: $q = 0{,}01$, więc $2pq \approx 0{,}02$. Nosicieli jest około 200 razy więcej niż chorych.
+
+  - id: population-genetics-09
+    level: 2
+    question: W próbie jest 36 osobników AA, 48 Aa i 16 aa. Czy częstości genotypów pasują do równowagi Hardy'ego-Weinberga?
+    answer: tak, bo $p = 0{,}6$ i $2pq = 0{,}48$
+    wrong:
+      - nie, bo heterozygot jest więcej niż homozygot aa
+      - nie, bo $p$ i $q$ nie są równe
+      - tak, bo w każdej próbie jest 100 osobników
+    explanation: Allel A występuje $2 \cdot 36 + 48 = 120$ razy na 200, więc $p = 0{,}6$. Oczekujemy 36, 48 i 16.
+
+  - id: population-genetics-10
+    level: 2
+    question: W próbie 100 osobników jest 50 AA, 0 Aa i 50 aa. O czym może świadczyć brak heterozygot?
+    answer: o kojarzeniu się osobników o tym samym genotypie
+    wrong:
+      - o całkowicie losowym kojarzeniu się osobników
+      - o doborze sprzyjającym heterozygotom Aa
+      - o równowadze Hardy'ego-Weinberga w tej próbie
+    explanation: Przy $p = q = 0{,}5$ spodziewalibyśmy się 50 heterozygot. Mogą to być też dwie odizolowane grupy.
+
+  - id: population-genetics-11
+    level: 2
+    question: Na wyspę trafiło 5 ptaków z wielkiej populacji. Po stu latach allel rzadki na lądzie jest na wyspie powszechny, choć nie daje żadnej korzyści. Dlaczego?
+    answer: Przypadkiem był częsty wśród założycieli
+    wrong:
+      - Klimat wyspy wywołał mutacje tego allelu
+      - Ptaki na wyspie potrzebowały tego allelu
+      - Allele rzadkie zawsze stają się dominujące
+    explanation: To efekt założyciela, odmiana dryfu genetycznego. Mała grupa rzadko ma takie same częstości alleli jak duża populacja.
+
+  - id: population-genetics-12
+    level: 2
+    question: W Afryce, gdzie często występuje malaria, osoby Aa z allelem anemii sierpowatej chorują na malarię łagodniej, a osoby aa ciężko chorują na anemię. Dlaczego allel a się utrzymuje?
+    answer: Dobór sprzyja heterozygotom
+    wrong:
+      - Dobór sprzyja homozygotom aa
+      - Allel a częściej powstaje w gorącym klimacie
+      - Allel a jest dominujący wobec A
+    explanation: Heterozygota ma przewagę nad obiema homozygotami. Tam, gdzie malarii nie ma, częstość allelu maleje.
+
+  - id: population-genetics-13
+    level: 2
+    question: Dwa gatunki żab żyją w jednym stawie. Jeden godzi się w marcu, a drugi w maju. Co utrzymuje je jako osobne gatunki?
+    answer: izolacja rozrodcza w czasie
+    wrong:
+      - izolacja geograficzna
+      - różnica w liczbie mitochondriów
+      - konkurencja o miejsce w stawie
+    explanation: Gdy okresy rozrodu się nie pokrywają, geny nie przepływają, choć żaby żyją obok siebie.
+
+  - id: population-genetics-14
+    level: 2
+    question: Samce pewnych ryb żyjących w mętnym jeziorze są czerwone lub niebieskie. Samice o oczach czulszych na czerwień wybierają samce czerwone. Do czego to może prowadzić bez rozdzielenia jeziora?
+    answer: do specjacji sympatrycznej
+    wrong:
+      - do specjacji allopatrycznej
+      - do dryfu przez wąskie gardło
+      - do ewolucji zbieżnej z rybami morskimi
+    explanation: Wybór partnera ogranicza przepływ genów w obrębie jednego obszaru.
+
+  - id: population-genetics-15
+    level: 2
+    question: Na nowym archipelagu z jednego gatunku ptaka powstało kilkanaście gatunków o różnych dziobach. Co temu sprzyjało?
+    answer: wiele wolnych nisz i mało konkurentów
+    wrong:
+      - silny dobór stabilizujący na wszystkich wyspach
+      - stały przepływ genów między wyspami
+      - jednakowy pokarm na każdej wyspie
+    explanation: To radiacja adaptacyjna. Różne pokarmy i izolacja wysp prowadziły do rozejścia się cech.
+
+  - id: population-genetics-16
+    level: 3
+    question: W populacji w równowadze częstość allelu a, sprzężonego z X, wynosi 0,1. Jaki procent samców i samic ma cechę recesywną, jeśli samce są XY?
+    answer: samce 10%, samice 1%
+    wrong:
+      - samce 1%, samice 10%
+      - samce 10%, samice 18%
+      - samce 5%, samice 1%
+    explanation: 'Samiec ma jeden X, więc cechę ma $q = 10\%$ samców. Samica potrzebuje dwóch alleli: $q^2 = 1\%$. Wartość 18% to nosicielki.'
+
+  - id: population-genetics-17
+    level: 3
+    question: W dużej populacji w równowadze allel a ma częstość $q = 0{,}5$, ale osobniki aa się nie rozmnażają. Jaka jest częstość allelu a wśród osobników, które wydadzą potomstwo?
+    answer: $\frac{1}{3}$
+    wrong:
+      - $\frac{1}{4}$
+      - $\frac{1}{2}$
+      - '0'
+    explanation: Przed doborem jest 25% AA, 50% Aa i 25% aa. Rozmnaża się 25 części AA i 50 Aa, więc $q = \frac{50}{150}$.
+
+  - id: population-genetics-18
+    level: 3
+    question: Rzadki allel recesywny jest śmiertelny u homozygot aa. Dlaczego dobór usuwa go tak wolno?
+    answer: Większość tych alleli kryje się w heterozygotach
+    wrong:
+      - Allele recesywne częściej mutują do dominujących
+      - Osobniki aa mają więcej potomstwa niż AA
+      - Dryf w dużych populacjach chroni rzadkie allele
+    explanation: Przy $q = 0{,}01$ heterozygot jest prawie 200 razy więcej niż homozygot aa, a dobór ich nie widzi.
+
+  - id: population-genetics-19
+    level: 3
+    question: 'Kolejność w czasie form kopalnych: Australopithecus afarensis, Homo habilis, Homo erectus, Homo sapiens. Która cecha pojawiła się najwcześniej?'
+    answer: chodzenie na dwóch nogach
+    wrong:
+      - wytwarzanie złożonych narzędzi
+      - mózg o objętości ponad 1000 cm³
+      - wyraźna bródka
+    explanation: Australopiteki chodziły dwunożnie, choć miały mózg niewiele większy niż szympans. Mózg powiększył się później.
+
+  - id: population-genetics-20
+    level: 3
+    question: Populacje A i B mają takie same częstości alleli wielu genów, mimo że dzieli je duża odległość. Co jest najprostszym wyjaśnieniem?
+    answer: Stały przepływ genów między nimi
+    wrong:
+      - Silny dryf genetyczny w obu populacjach
+      - Brak doboru i brak mutacji od milionów lat
+      - Dobór różnicujący w obu środowiskach
+    explanation: Migracje wyrównują częstości alleli. Dryf działałby osobno w każdej populacji i je różnicował.
+
+  - id: population-genetics-21
+    level: 2
+    question: 'Linie to częstość obojętnego allelu w populacjach 20 i 2000 osobników. Która opisuje małą populację?'
+    figure:
+      alt: 'Częstość allelu przez 20 pokoleń. Linia A mocno skacze w górę i w dół, a na końcu dochodzi do 1. Linia B przez cały czas jest blisko 0,5'
+      box: [0, 0, 20, 1.1]
+      ratio: 0.48
+      step: [4, 0.2]
+      axes: [pokolenie, częstość allelu]
+      draw:
+        - { line: [[0, 0.5], [1, 0.58], [2, 0.45], [3, 0.38], [4, 0.52], [5, 0.65], [6, 0.6], [7, 0.75], [8, 0.68], [10, 0.86], [11, 0.78], [13, 0.92], [15, 0.88], [17, 1], [20, 1]], tone: accent }
+        - { line: [[0, 0.5], [2, 0.51], [4, 0.49], [6, 0.5], [9, 0.48], [12, 0.5], [15, 0.51], [20, 0.49]], dash: true }
+        - { text: [8.6, 0.93], is: A }
+        - { text: [14, 0.38], is: B }
+    answer: A, bo działa w niej silny dryf
+    wrong: ['A, bo działa w niej dobór', 'B, bo działa w niej silny dryf', 'B, bo ma mniej nowych mutacji']
+    explanation: W małej populacji przypadek mocno zmienia częstości alleli i może jeden z nich utrwalić. Allel jest obojętny, więc dobór na niego nie działa.
+
+  - id: population-genetics-22
+    level: 3
+    question: 'To częstości AA, Aa i aa w populacji w równowadze. Jaka część osobników jest heterozygotą, gdy częstość A to 0,8?'
+    figure:
+      alt: 'Trzy krzywe zależne od częstości allelu A. Pierwsza opada od 1 do 0, druga rośnie od 0 do 1, trzecia rośnie od 0 do 0,5 w środku i wraca do 0. Przy 0,8 mają wartości 0,04, 0,64 i 0,32'
+      box: [0, 0, 1, 1]
+      ratio: 0.45
+      step: [0.2, 0.1]
+      axes: [częstość allelu A, częstość genotypu]
+      draw:
+        - { plot: 'x*x', tone: accent }
+        - { plot: '2*x*(1 - x)', tone: accent }
+        - { plot: '(1 - x)*(1 - x)', tone: accent }
+    answer: 0,32
+    wrong: ['0,64', '0,04', '0,16']
+    explanation: 'Heterozygoty opisuje krzywa z maksimum pośrodku: 2 · 0,8 · 0,2 = 0,32. Krzywa rosnąca do 1 to AA (0,64), a opadająca to aa (0,04).'
+
+generators:
+  - id: population-genetics-hetero
+    params:
+      m:
+        - 1
+        - 9
+    require: m - 5
+    compute:
+      q: 10*m
+      h: 2*m*(10 - m)
+      s: m*m
+      d: (10 - m)*(10 - m)
+    question: W populacji w równowadze **<q>%** kopii pewnego genu stanowi allel a, a pozostałe to allel A. Ile procent osobników to heterozygoty?
+    answer: h
+    wrong:
+      - m*(10 - m)
+      - s
+      - d
+      - 100 - s
+      - 100 - h
+    option: <value>%
+    explanation: Heterozygoty to $2pq$, czyli <h>%. Homozygoty aa to $q^2$, czyli <s>%, a AA to <d>%.
+
+  - id: population-genetics-alleles
+    params:
+      a:
+        - 10
+        - 40
+      h:
+        - 5
+        - 20
+    compute:
+      b: 2*h
+      c: 100 - a - 2*h
+    question: W próbie 100 osobników jest **<a>** AA, **<b>** Aa i **<c>** aa. Jaki procent wszystkich kopii tego genu stanowi allel A?
+    answer: a + h
+    wrong:
+      - a
+      - a + 2*h
+      - 2*h
+      - 100 - a - h
+      - 2*a + 2*h
+    option: <value>%
+    explanation: Kopii genu jest 200, a allelu A $2 \cdot <a> + <b>$. Po podzieleniu przez 200 wychodzi $<a>\% + <h>\%$.
+
+  - id: population-genetics-recessive
+    params:
+      m:
+        - 1
+        - 9
+      k:
+        - 1
+        - 9
+    compute:
+      q: 10*m
+      N: 100*k
+      r: m*m*k
+      r0: m*m
+    question: Częstość allelu recesywnego w populacji w równowadze wynosi **<q>%**. Liczba osobników to **<N>**. Ilu osobników o cesze recesywnej można się spodziewać?
+    answer: r
+    wrong:
+      - 10*m*k
+      - 2*m*(10 - m)*k
+      - 100*k - r
+      - (10 - m)*(10 - m)*k
+      - 20*m*k
+    option: <value>
+    explanation: 'Genotyp aa ma częstość $q^2$: $<m> \cdot <m> = <r0>\%$ z <N>.'

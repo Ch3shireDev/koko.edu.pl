@@ -1,0 +1,271 @@
+title: Przekształcenia funkcji
+description: Składanie funkcji, wykresy z wartością bezwzględną i dowodzenie monotoniczności.
+icon: 🔀
+requires: [function-properties]
+
+examples:
+  - title: Składanie funkcji
+    for: [function-transformations-02, function-transformations-09, function-transformations-12, function-transformations-15, function-transformations-18, function-transformations-square, function-transformations-linear]
+    problem: 'Dane są $f(x) = 3x - 1$ i $g(x) = x^2$. Wyznacz $g(f(x))$.'
+    steps:
+      - 'Zaczynamy od funkcji w środku: $f(x) = 3x - 1$.'
+      - 'Ten wynik podstawiamy do $g$, czyli podnosimy do kwadratu: $(3x - 1)^2$.'
+      - 'W odwrotnej kolejności wyszłoby co innego: $f(g(x)) = 3x^2 - 1$.'
+    try:
+      problem: 'Dane są $f(x) = x + 4$ i $g(x) = 5x$. Wyznacz $g(f(x))$.'
+      steps:
+        - 'W środku jest $f(x) = x + 4$.'
+        - 'Mnożymy cały wynik przez 5: $g(f(x)) = \boxed{?}$'
+      answer: '$5x + 20$'
+      wrong: ['$5x + 4$', '$6x + 4$', '$5x + 9$']
+      explanation: '$5(x + 4) = 5x + 20$. Zapis $5x + 4$ to $f(g(x))$.'
+
+  - title: Dowód monotoniczności
+    for: [function-transformations-10, function-transformations-11, function-transformations-17]
+    problem: 'Wykaż, że $f(x) = \frac{1}{x}$ jest malejąca w przedziale $(0, \infty)$.'
+    steps:
+      - 'Bierzemy dowolne liczby $0 < x_1 < x_2$.'
+      - 'Liczymy różnicę: $f(x_2) - f(x_1) = \frac{1}{x_2} - \frac{1}{x_1} = \frac{x_1 - x_2}{x_1 x_2}$.'
+      - 'Licznik jest ujemny, bo $x_1 < x_2$, a mianownik dodatni.'
+      - 'Różnica jest ujemna, więc $f(x_2) < f(x_1)$: funkcja maleje.'
+    try:
+      problem: 'Wykazujesz, że $f(x) = x^2$ maleje w przedziale $(-\infty, 0)$. Dla $x_1 < x_2 < 0$ różnica to $f(x_2) - f(x_1) = (x_2 - x_1)(x_2 + x_1)$. Jaki ma znak?'
+      steps:
+        - 'Czynnik $x_2 - x_1$ jest dodatni, a czynnik $x_2 + x_1$ ujemny.'
+        - 'Iloczyn jest $\boxed{?}$'
+      answer: ujemny
+      wrong: [dodatni, równy zero, zależny od liczb]
+      explanation: 'Plus razy minus daje minus, więc $f(x_2) < f(x_1)$ dla każdej takiej pary.'
+
+tasks:
+  - id: function-transformations-24
+    level: 1
+    question: 'Dana jest funkcja $f(x) = 3x - 4$. Ile wynosi $f(f(3))$?'
+    answer: '$11$'
+    wrong:
+      - '$5$'
+      - '$10$'
+      - '$25$'
+    explanation: 'Najpierw $f(3) = 5$, a potem $f(5) = 11$. Złożenie to nie mnożenie $5 \cdot 5$.'
+
+  - id: function-transformations-02
+    level: 1
+    question: 'Dane są $f(x) = x + 3$ i $g(x) = x^2$. Który wzór opisuje $g(f(x))$?'
+    answer: '$(x + 3)^2$'
+    wrong: ['$x^2 + 3$', '$x^2 + 9$', '$x^2(x + 3)$']
+    explanation: 'Do kwadratu podnosimy cały wynik $f(x)$, czyli $x + 3$. Wzór $x^2 + 3$ to $f(g(x))$.'
+
+  - id: function-transformations-03
+    level: 1
+    question: 'Zbiorem wartości funkcji $f$ jest $\langle -3, 5\rangle$. Jaki zbiór wartości ma $y = |f(x)|$?'
+    answer: '$\langle 0, 5\rangle$'
+    wrong: ['$\langle 3, 5\rangle$', '$\langle -3, 5\rangle$', '$\langle 0, 3\rangle$']
+    explanation: 'Wartości od $-3$ do 0 zamieniają się w liczby od 0 do 3, a one już są w $\langle 0, 5\rangle$.'
+
+  - id: function-transformations-04
+    level: 1
+    question: 'Zbiorem wartości funkcji $f$ jest $\langle -2, 4\rangle$. Jaki zbiór wartości ma $y = 3f(x)$?'
+    answer: '$\langle -6, 12\rangle$'
+    wrong: ['$\langle 1, 7\rangle$', '$\langle -2, 12\rangle$', '$\langle -2, 4\rangle$']
+    explanation: 'Każda wartość rośnie trzykrotnie, także ujemna: $3 \cdot (-2) = -6$.'
+
+  - id: function-transformations-05
+    level: 1
+    question: 'Miejsca zerowe funkcji $f$ to $-4$, 2 i 6. Jakie miejsca zerowe ma $y = f(2x)$?'
+    answer: '$-2$, 1 i 3'
+    wrong: ['$-8$, 4 i 12', '$-4$, 2 i 6', '$-6$, 0 i 4']
+    explanation: 'Musi być $2x = -4$, $2x = 2$ lub $2x = 6$. Wykres zwęża się dwukrotnie.'
+
+  - id: function-transformations-06
+    level: 1
+    question: 'Masz wykres $y = f(x)$. Jak narysować $y = |f(x)|$?'
+    answer: 'Odbić względem osi $x$ tylko część leżącą pod tą osią.'
+    wrong: ['Odbić względem osi $y$ tylko część leżącą na lewo od niej.', 'Odbić cały wykres względem osi $x$.', 'Usunąć część leżącą pod osią $x$, a resztę zostawić.']
+    explanation: 'Ujemne wartości zmieniają znak, a pozostałe się nie zmieniają.'
+
+  - id: function-transformations-07
+    level: 2
+    question: 'Punkt $(6, 4)$ leży na wykresie $y = f(x)$. Który punkt na pewno leży na wykresie $y = f(2x)$?'
+    answer: '$(3, 4)$'
+    wrong: ['$(12, 4)$', '$(6, 8)$', '$(6, 2)$']
+    explanation: 'Dla $x = 3$ mamy $f(2 \cdot 3) = f(6) = 4$. Wykres zwęża się, a nie rozszerza.'
+
+  - id: function-transformations-08
+    level: 2
+    question: 'Ile rozwiązań ma równanie $|x^2 - 4| = 3$?'
+    answer: '$4$'
+    wrong: ['$2$', '$3$', '$1$']
+    explanation: '$x^2 = 7$ lub $x^2 = 1$. Każda z tych możliwości daje dwie liczby.'
+
+  - id: function-transformations-09
+    level: 2
+    question: 'Funkcję $h(x) = \sqrt{x^2 + 1}$ zapisano jako $h(x) = f(g(x))$. Które wzory pasują?'
+    answer: '$f(x) = \sqrt{x}$, $g(x) = x^2 + 1$'
+    wrong: ['$f(x) = x^2 + 1$, $g(x) = \sqrt{x}$', '$f(x) = \sqrt{x} + 1$, $g(x) = x^2$', '$f(x) = x^2$, $g(x) = \sqrt{x + 1}$']
+    explanation: 'Najpierw działa $g$: kwadrat i dodanie 1. Na końcu działa $f$: pierwiastek.'
+
+  - id: function-transformations-10
+    level: 2
+    question: 'Dla każdych $x_1 < x_2$ z pewnego przedziału zachodzi $f(x_1) - f(x_2) > 0$. Jaka jest funkcja $f$ w tym przedziale?'
+    answer: 'malejąca'
+    wrong: ['rosnąca', 'stała', 'niemalejąca']
+    explanation: 'Większemu argumentowi odpowiada mniejsza wartość: $f(x_2) < f(x_1)$. Uważaj na kolejność odejmowania.'
+
+  - id: function-transformations-11
+    level: 2
+    question: 'Dlaczego funkcja $f(x) = \frac{1}{x}$ nie jest malejąca w całej swojej dziedzinie?'
+    answer: 'bo $f(-1) < f(1)$, choć $-1 < 1$'
+    wrong: ['bo $f(1) > f(2)$, choć $1 < 2$', 'bo $f(-2) > f(-1)$, choć $-2 < -1$', 'bo $f(2) > 0$, choć $f(-2) < 0$']
+    explanation: 'Funkcja malejąca musiałaby dać $f(-1) > f(1)$. Maleje osobno w $(-\infty, 0)$ i osobno w $(0, \infty)$.'
+
+  - id: function-transformations-12
+    level: 2
+    question: 'Dane są $f(x) = \sqrt{x}$ i $g(x) = 4 - x^2$. Jaka jest dziedzina funkcji $f(g(x))$?'
+    answer: '$\langle -2, 2\rangle$'
+    wrong: ['$(-2, 2)$', '$\langle 0, 2\rangle$', '$\langle 0, \infty)$']
+    explanation: 'Pod pierwiastkiem jest $4 - x^2 \ge 0$, czyli $x^2 \le 4$. Zero pod pierwiastkiem jest dozwolone.'
+
+  - id: function-transformations-13
+    level: 2
+    question: 'Funkcje $f$ i $g$ są malejące w zbiorze liczb rzeczywistych. Jaka jest funkcja $f(g(x))$?'
+    answer: 'rosnąca'
+    wrong: ['malejąca', 'stała', 'Nie da się tego ustalić.']
+    explanation: 'Gdy $x_1 < x_2$, to $g(x_1) > g(x_2)$, więc $f(g(x_1)) < f(g(x_2))$. Dwa odwrócenia dają rosnącą.'
+
+  - id: function-transformations-14
+    level: 2
+    question: 'Największa wartość funkcji $f$ to 6 i jest przyjmowana dla $x = 4$. Jaką największą wartość ma $y = \frac{1}{2}f(2x)$?'
+    answer: '3 dla $x = 2$'
+    wrong: ['3 dla $x = 8$', '12 dla $x = 2$', '12 dla $x = 8$']
+    explanation: 'Wartości dzielimy przez 2, a argument znajdujemy z $2x = 4$.'
+
+  - id: function-transformations-15
+    level: 2
+    question: 'Dane są $f(x) = 2x + 3$ oraz $f(g(x)) = 4x + 7$. Jaki wzór ma $g$?'
+    answer: '$g(x) = 2x + 2$'
+    wrong: ['$g(x) = 2x + 4$', '$g(x) = 2x + 5$', '$g(x) = 8x + 17$']
+    explanation: '$2g(x) + 3 = 4x + 7$, więc $2g(x) = 4x + 4$ i $g(x) = 2x + 2$.'
+
+  - id: function-transformations-16
+    level: 3
+    question: 'Dla jakiego $m$ równanie $|x^2 - 4| = m$ ma dokładnie trzy rozwiązania?'
+    answer: '$m = 4$'
+    wrong: ['$m = 0$', '$m = 2$', '$m = 3$']
+    explanation: 'Wierzchołek paraboli $(0, -4)$ odbija się do $(0, 4)$. Prosta $y = 4$ przechodzi przez niego i przez dwa ramiona.'
+
+  - id: function-transformations-17
+    level: 3
+    question: 'Badasz monotoniczność $f(x) = \frac{x - 1}{x + 2}$. Ile wynosi $f(x_2) - f(x_1)$?'
+    answer: '$\frac{3(x_2 - x_1)}{(x_1 + 2)(x_2 + 2)}$'
+    wrong: ['$\frac{-3(x_2 - x_1)}{(x_1 + 2)(x_2 + 2)}$', '$\frac{x_2 - x_1}{(x_1 + 2)(x_2 + 2)}$', '$\frac{3(x_2 + x_1)}{(x_1 + 2)(x_2 + 2)}$']
+    explanation: '$f(x) = 1 - \frac{3}{x + 2}$, więc różnica to $\frac{3}{x_1 + 2} - \frac{3}{x_2 + 2}$. Dla $x_1 < x_2 < -2$ jest dodatnia.'
+
+  - id: function-transformations-18
+    level: 3
+    question: 'Dana jest funkcja $f(x) = \frac{1}{1 - x}$. Który wzór opisuje $f(f(x))$ dla $x \neq 0$ i $x \neq 1$?'
+    answer: '$\frac{x - 1}{x}$'
+    wrong: ['$\frac{1 - x}{x}$', '$\frac{1}{(1 - x)^2}$', '$\frac{x}{x - 1}$']
+    explanation: '$1 - \frac{1}{1 - x} = \frac{-x}{1 - x}$, a odwrotność to $\frac{1 - x}{-x} = \frac{x - 1}{x}$.'
+
+  - id: function-transformations-19
+    level: 3
+    question: 'Funkcja $f$ ma dokładnie dwa miejsca zerowe: $-5$ i 2. Jakie miejsca zerowe ma $y = f(|x|)$?'
+    answer: '$-2$ i 2'
+    wrong: ['$-5$ i 2', '$-5$, $-2$, 2 i 5', '2 i 5']
+    explanation: '$|x| = 2$ daje $-2$ i 2. $|x| = -5$ nie ma rozwiązań, więc $-5$ znika.'
+
+  - id: function-transformations-20
+    level: 3
+    question: 'W jakich przedziałach funkcja $f(x) = |x^2 - 6x|$ jest rosnąca?'
+    answer: '$\langle 0, 3\rangle$ i $\langle 6, \infty)$'
+    wrong: ['$(-\infty, 0\rangle$ i $\langle 3, 6\rangle$', '$\langle 3, \infty)$', '$\langle 0, 6\rangle$']
+    explanation: 'Między 0 a 6 parabola odbija się do góry, z wierzchołkiem dla $x = 3$. Rośnie więc od 0 do 3, a potem od 6.'
+
+  - id: function-transformations-21
+    level: 2
+    question: 'Wykres $g$ powstał przez przesunięcie wykresu $f$. Który wzór opisuje $g$?'
+    figure:
+      alt: 'Łamana f przechodzi przez punkty (-1, 1), (1, 3), (3, 0) i (5, 2). Łamana g przechodzi przez punkty (-4, -1), (-2, 1), (0, -2) i (2, 0)'
+      box: [-5, -3, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { line: [[-1, 1], [1, 3], [3, 0], [5, 2]], tone: accent }
+        - { line: [[-4, -1], [-2, 1], [0, -2], [2, 0]] }
+        - { text: [5.3, 2.6], is: 'f' }
+        - { text: [-4.5, -1.3], is: 'g' }
+    answer: '$g(x) = f(x + 3) - 2$'
+    wrong: ['$g(x) = f(x - 3) - 2$', '$g(x) = f(x + 3) + 2$', '$g(x) = f(x + 2) - 3$']
+    explanation: 'Wierzchołek $(1, 3)$ przeszedł na $(-2, 1)$, czyli 3 w lewo i 2 w dół. Przesunięcie w lewo to $x + 3$.'
+
+  - id: function-transformations-22
+    level: 2
+    question: 'Który wzór opisuje wykres z rysunku?'
+    figure:
+      alt: 'Wykres nie schodzi pod oś x. Dotyka jej ostrymi wierzchołkami w -2 i 2, a między nimi wznosi się łagodnym łukiem do punktu (0, 4)'
+      box: [-5, -1, 5, 6]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'sqrt((x*x - 4)*(x*x - 4))' }
+    answer: '$y = |x^2 - 4|$'
+    wrong: ['$y = x^2 - 4$', '$y = |x|^2 - 4$', '$y = (|x| - 2)^2$']
+    explanation: 'Część paraboli $y = x^2 - 4$ spod osi odbito w górę, stąd ostre wierzchołki. Wykres $(|x| - 2)^2$ dotyka osi łagodnie.'
+
+  - id: function-transformations-23
+    level: 3
+    question: 'Dana jest funkcja ${f(x) = x^2 - 2x}$. Czyj wykres jest na rysunku?'
+    figure:
+      alt: 'Wykres symetryczny względem osi y. Przechodzi przez (-2, 0), (0, 0) i (2, 0), a najniższe punkty to (-1, -1) i (1, -1)'
+      box: [-5, -2, 5, 5]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'x*x - 2*sqrt(x*x)' }
+    answer: '$y = f(|x|)$'
+    wrong: ['$y = |f(x)|$', '$y = f(x)$', '$y = f(-x)$']
+    explanation: 'Prawa część to wykres $f$, a lewa jest jej odbiciem w osi $y$. Wykres $|f(x)|$ nie miałby punktów pod osią $x$.'
+
+generators:
+  - id: function-transformations-square
+    params: { a: [2, 6], b: [1, 9], p: [2, 6] }
+    compute: { k: p*p, i: a*p + b, w: a*k + b }
+    question: 'Dane są $f(x) = <a>x + <b>$ i $g(x) = x^2$. Ile wynosi $f(g(<p>))$?'
+    answer: w
+    wrong: [i*i, k*i, a*k, a*p*a*p + b, 2*a*p + b]
+    option: '$<value>$'
+    explanation: 'Najpierw funkcja w środku: $g(<p>) = <k>$. Potem $f(<k>) = <a> \cdot <k> + <b> = <w>$.'
+
+  - id: function-transformations-linear
+    params: { a: [2, 6], b: [1, 7], c: [2, 6], d: [1, 7] }
+    compute: { k: a*c, w: a*d + b }
+    question: 'Dane są $f(x) = <a>x + <b>$ i $g(x) = <c>x + <d>$. Wtedy $f(g(x)) = <k>x + q$. Ile wynosi $q$?'
+    answer: w
+    wrong: [c*b + d, b*d, b + d, a*d, w + 1, w + 2]
+    option: '$q = <value>$'
+    explanation: '$f(g(x)) = <a>(<c>x + <d>) + <b> = <k>x + <w>$. Na końcu zawsze działa funkcja zewnętrzna.'
+
+  - id: function-transformations-zero
+    params: { c: [2, 6], k: [2, 12] }
+    compute: { z: c*k }
+    question: 'Jedynym miejscem zerowym funkcji $f$ jest $<z>$. Jakie miejsce zerowe ma $y = f(<c>x)$?'
+    answer: k
+    wrong: [c*z, z, z - c, z + c]
+    option: '$x = <value>$'
+    explanation: 'Musi być $<c>x = <z>$, więc $x = <k>$. Wykres zwęża się, a nie rozszerza.'
+
+  - id: function-transformations-shifted-value
+    variants:
+      - { d: 0 }
+      - { d: 1 }
+      - { d: -1 }
+    params: { p: [1, 3], q: [1, 3], x: [1, 5], c: [0, 2] }
+    compute: { u: x - p, k: sqrt((u - c)*(u - c)) + d, w: k + q, y1: sqrt((x - c)*(x - c)) + d + q, y2: sqrt((x + p - c)*(x + p - c)) + d + q }
+    question: 'Na rysunku jest wykres funkcji $f$. Dana jest funkcja ${g(x) = f(x - <p>) + <q>}$. Ile wynosi $g(<x>)$?'
+    figure:
+      alt: 'Wykres w kształcie litery V o wierzchołku (<c>, <d>). Od wierzchołka w obie strony rośnie o 1 na każdą jednostkę'
+      box: [-5, -2, 6, 6]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'sqrt((x - <c>)*(x - <c>)) + <d>' }
+    answer: w
+    wrong: [w - 2*q, w - q, x, y1, u + q, y2, w + q]
+    option: '$<value>$'
+    explanation: '$g(<x>) = f(<x> - <p>) + <q> = f(<u>) + <q>$. Z wykresu $f(<u>) = <k>$, więc wynik to $<w>$.'

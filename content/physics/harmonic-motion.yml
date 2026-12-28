@@ -1,0 +1,364 @@
+title: Ruch harmoniczny
+description: Fazy, wahadło matematyczne i energia drgań.
+icon: 🕰️
+requires:
+  - oscillations
+
+examples:
+  - title: Okres ciężarka na sprężynie
+    for: [harmonic-motion-02, harmonic-motion-25, harmonic-motion-20]
+    problem: Ciężarek o masie 0,4 kg wisi na sprężynie o współczynniku sprężystości 10 N/m. Jaki jest okres drgań?
+    steps:
+      - 'Korzystamy ze wzoru $T = 2\pi\sqrt{\frac{m}{k}}$.'
+      - 'Pod pierwiastkiem: $0{,}4 : 10 = 0{,}04$, a $\sqrt{0{,}04} = 0{,}2$.'
+      - '$T = 2\pi \cdot 0{,}2 \approx 1{,}3$ s.'
+    try:
+      problem: Na tej samej sprężynie zawieszasz ciężarek o masie 0,9 kg. Jaki jest teraz okres drgań?
+      steps:
+        - 'Pod pierwiastkiem: $0{,}9 : 10 = 0{,}09$, a $\sqrt{0{,}09} = 0{,}3$.'
+        - '$T = 2\pi \cdot 0{,}3 \approx \boxed{?}$'
+      answer: '1,9 s'
+      wrong:
+        - '0,3 s'
+        - '0,6 s'
+        - '2,8 s'
+      explanation: '$2\pi \cdot 0{,}3 \approx 1{,}9$ s. Wynik 0,6 s wychodzi, gdy zapomnisz o pierwiastku.'
+
+  - title: Odczyt z równania ruchu
+    for: [harmonic-motion-14]
+    problem: 'Ciało drga według równania $x = 0{,}05\sin(4\pi t)$ w jednostkach SI. Jaka jest amplituda i okres?'
+    steps:
+      - Równanie ma postać $x = A\sin(\omega t)$.
+      - 'Przed sinusem stoi amplituda: $A = 0{,}05$ m, czyli 5 cm.'
+      - 'Przy czasie stoi $\omega = 4\pi$ rad/s, więc $T = \frac{2\pi}{\omega} = 0{,}5$ s.'
+    try:
+      problem: 'Inne ciało drga według równania $x = 0{,}1\sin(10\pi t)$. Jaki jest okres drgań?'
+      steps:
+        - Odczytujemy $\omega = 10\pi$ rad/s.
+        - '$T = \frac{2\pi}{10\pi} = \boxed{?}$'
+      answer: '0,2 s'
+      wrong:
+        - '0,1 s'
+        - '5 s'
+        - '10 s'
+      explanation: Okres to 0,2 s. Liczba 5 to częstotliwość w hercach, a 0,1 to amplituda w metrach.
+
+tasks:
+  - id: harmonic-motion-01
+    level: 1
+    question: Ciało drga harmonicznie. Przy wychyleniu 2 cm ma przyspieszenie o wartości 8 m/s². Jakie ma przy wychyleniu 3 cm?
+    answer: '12 m/s²'
+    wrong:
+      - '4 m/s²'
+      - '8 m/s²'
+      - '18 m/s²'
+    explanation: 'Przyspieszenie jest proporcjonalne do wychylenia: $8 \cdot \frac{3}{2} = 12$ m/s². Zwrot ma zawsze ku położeniu równowagi.'
+
+  - id: harmonic-motion-02
+    level: 1
+    question: Ciało o masie 0,5 kg na sprężynie drga z częstością kołową 4 rad/s. Jaki jest współczynnik sprężystości?
+    answer: '8 N/m'
+    wrong:
+      - '2 N/m'
+      - '4 N/m'
+      - '32 N/m'
+    explanation: '$k = m\omega^2 = 0{,}5 \cdot 4^2 = 8$ N/m. Wynik 2 wychodzi, gdy zapomnisz o kwadracie częstości.'
+
+  - id: harmonic-motion-26
+    level: 1
+    question: 'Wózek drga na poziomej sprężynie bez tarcia. Gdzie ma największe przyspieszenie?'
+    answer: 'w skrajnych położeniach'
+    wrong:
+      - 'w położeniu równowagi'
+      - 'w połowie drogi od środka'
+      - 'wszędzie takie samo'
+    explanation: 'Przyspieszenie jest proporcjonalne do wychylenia. W położeniu równowagi jest równe zeru, a największa jest tam prędkość.'
+
+  - id: harmonic-motion-04
+    level: 1
+    question: Kulkę wahadła zamieniono na 4 razy cięższą. Długość wahadła się nie zmieniła. Co stało się z okresem?
+    answer: nie zmienił się
+    wrong:
+      - wzrósł 2 razy
+      - zmalał 2 razy
+      - wzrósł 4 razy
+    explanation: 'We wzorze $T = 2\pi\sqrt{\frac{l}{g}}$ nie ma masy. Masa zmienia okres ciężarka na sprężynie, ale nie wahadła.'
+
+  - id: harmonic-motion-05
+    level: 2
+    question: Z Ziemi na Księżyc zabierasz wahadło i ciężarek na sprężynie. Jak zmienią się okresy ich drgań?
+    answer: okres wahadła wzrośnie, a ciężarka się nie zmieni
+    wrong:
+      - okres ciężarka wzrośnie, a wahadła się nie zmieni
+      - oba okresy wzrosną, bo grawitacja jest słabsza
+      - oba okresy pozostaną takie same jak na Ziemi
+    explanation: Okres wahadła zależy od $g$, a okres ciężarka tylko od masy i sprężyny. Na Księżycu zmieni się tylko położenie równowagi ciężarka.
+
+  - id: harmonic-motion-06
+    level: 2
+    question: Wahadło o długości 1,00 m ma okres 2,02 s. Jakie przyspieszenie ziemskie wynika z tego pomiaru?
+    answer: około 9,7 m/s²
+    wrong:
+      - około 3,1 m/s²
+      - około 6,2 m/s²
+      - około 19,5 m/s²
+    explanation: '$g = \frac{4\pi^2 l}{T^2} = \frac{39{,}5}{4{,}08} \approx 9{,}7$ m/s². Wynik 19,5 wychodzi, gdy nie podniesiesz okresu do kwadratu.'
+
+  - id: harmonic-motion-07
+    level: 2
+    question: Ciało drga z amplitudą 0,1 m i częstością kołową 20 rad/s. Jaka jest jego największa prędkość?
+    answer: '2 m/s'
+    wrong:
+      - '0,2 m/s'
+      - '40 m/s'
+      - '200 m/s'
+    explanation: '$v_{max} = A\omega = 0{,}1 \cdot 20 = 2$ m/s. Liczba 40 to największe przyspieszenie, $A\omega^2$.'
+
+  - id: harmonic-motion-25
+    level: 2
+    question: 'Na dwóch jednakowych sprężynach drgają ciężarki o masach 1 kg i 4 kg. Jak mają się do siebie ich okresy?'
+    answer: 'cięższy ma okres 2 razy dłuższy'
+    wrong:
+      - 'cięższy ma okres 4 razy dłuższy'
+      - 'cięższy ma okres 2 razy krótszy'
+      - 'oba mają taki sam okres'
+    explanation: 'Okres to $T = 2\pi\sqrt{\frac{m}{k}}$. Masa jest 4 razy większa, więc okres $\sqrt{4} = 2$ razy dłuższy.'
+
+  - id: harmonic-motion-09
+    level: 2
+    question: Amplituda drgań ciężarka na sprężynie wzrosła 2 razy. Jak zmieniła się całkowita energia drgań?
+    answer: wzrosła 4 razy
+    wrong:
+      - wzrosła 2 razy
+      - wzrosła 8 razy
+      - nie zmieniła się
+    explanation: '$E = \frac{1}{2}kA^2$, więc energia zależy od kwadratu amplitudy.'
+
+  - id: harmonic-motion-10
+    level: 2
+    question: Amplituda drgań ciężarka na sprężynie wzrosła 2 razy. Jak zmieniły się okres i największa prędkość?
+    answer: okres bez zmian, prędkość 2 razy większa
+    wrong:
+      - okres 2 razy dłuższy, prędkość bez zmian
+      - okres 2 razy dłuższy, prędkość 2 razy większa
+      - okres bez zmian, prędkość 4 razy większa
+    explanation: 'Okres nie zależy od amplitudy. Ciężarek pokonuje w tym samym czasie 2 razy dłuższą drogę, więc $v_{max} = A\omega$ rośnie 2 razy.'
+
+  - id: harmonic-motion-27
+    level: 3
+    question: 'W ciągu minuty tarcie zabrało $\frac{3}{4}$ energii drgań ciężarka na sprężynie. Jak zmieniła się amplituda?'
+    answer: 'zmalała 2 razy'
+    wrong:
+      - 'zmalała 4 razy'
+      - 'zmalała 16 razy'
+      - 'zmalała $\frac{4}{3}$ razy'
+    explanation: 'Została $\frac{1}{4}$ energii, a energia jest proporcjonalna do kwadratu amplitudy. Amplituda zmalała więc $\sqrt{4} = 2$ razy.'
+
+  - id: harmonic-motion-12
+    level: 3
+    question: Ciężarek drga z amplitudą $A$. Przy jakim wychyleniu energia kinetyczna jest równa potencjalnej?
+    answer: '$\frac{A}{\sqrt{2}}$'
+    wrong:
+      - '$\frac{A}{2}$'
+      - '$\frac{A}{4}$'
+      - '$\frac{A\sqrt{3}}{2}$'
+    explanation: 'Szukamy $\frac{1}{2}kx^2 = \frac{1}{2} \cdot \frac{1}{2}kA^2$, więc $x^2 = \frac{A^2}{2}$. Przy $\frac{A}{2}$ energia potencjalna to dopiero jedna czwarta całości.'
+
+  - id: harmonic-motion-13
+    level: 1
+    question: Dwa jednakowe wahadła drgają z tą samą częstotliwością. Gdy jedno jest najdalej w prawo, drugie jest najdalej w lewo. Jakie jest przesunięcie fazowe?
+    answer: '$\pi$'
+    wrong:
+      - '$\frac{\pi}{4}$'
+      - '$\frac{\pi}{2}$'
+      - '$2\pi$'
+    explanation: To fazy przeciwne, czyli różnica pół okresu. Przesunięcie $2\pi$ oznacza cały okres, a więc fazy zgodne.
+
+  - id: harmonic-motion-14
+    level: 2
+    question: Położenie ciała opisuje $x = A\sin(\omega t)$. Jak zależy od czasu jego prędkość?
+    answer: '$v = A\omega\cos(\omega t)$'
+    wrong:
+      - '$v = A\cos(\omega t)$'
+      - '$v = A\omega\sin(\omega t)$'
+      - '$v = -A\omega^2\sin(\omega t)$'
+    explanation: Prędkość jest największa przy przejściu przez $x = 0$, czyli dla $t = 0$, więc opisuje ją cosinus. Ostatni wzór, z $\omega^2$, to przyspieszenie.
+
+  - id: harmonic-motion-15
+    level: 3
+    question: Ciało drga harmonicznie z okresem $T$. Ile czasu mija od położenia równowagi do wychylenia równego połowie amplitudy?
+    answer: '$\frac{T}{12}$'
+    wrong:
+      - '$\frac{T}{4}$'
+      - '$\frac{T}{6}$'
+      - '$\frac{T}{8}$'
+    explanation: '$\sin(\omega t) = \frac{1}{2}$ dla $\omega t = \frac{\pi}{6}$, więc $t = \frac{T}{12}$. Wynik $\frac{T}{8}$ zakłada stałą prędkość, a blisko równowagi ciało jest najszybsze.'
+
+  - id: harmonic-motion-16
+    level: 3
+    question: Rakieta wznosi się pionowo z przyspieszeniem $3g$. Jak zmienia się okres wahadła w jej wnętrzu w porównaniu z okresem na Ziemi?
+    answer: jest 2 razy krótszy
+    wrong:
+      - jest 2 razy dłuższy
+      - jest 4 razy krótszy
+      - 'jest $\sqrt{3}$ razy krótszy'
+    explanation: W układzie rakiety wahadło czuje przyspieszenie $g + 3g = 4g$, a okres jest odwrotnie proporcjonalny do pierwiastka z niego.
+
+  - id: harmonic-motion-17
+    level: 2
+    question: Wahadło odchylono w windzie i puszczono, gdy winda zaczęła swobodnie spadać. Jak zachowa się kulka względem windy?
+    answer: pozostanie w miejscu, bo panuje nieważkość
+    wrong:
+      - będzie wahać się szybciej niż w spoczynku
+      - będzie wahać się tak samo jak w spoczynku
+      - opadnie do pionu i tam się zatrzyma
+    explanation: W spadającej windzie ciężar równoważy siła bezwładności. Nic nie ściąga kulki do pionu, więc drgań nie ma.
+
+  - id: harmonic-motion-18
+    level: 2
+    question: 'Wzór $T = 2\pi\sqrt{\frac{l}{g}}$ dobrze opisuje tylko małe wychylenia wahadła. Dlaczego?'
+    answer: tylko wtedy siła zwrotna jest proporcjonalna do wychylenia
+    wrong:
+      - tylko wtedy można pominąć masę kulki i ciężar nici
+      - przy dużych wychyleniach zmienia się przyspieszenie ziemskie
+      - przy dużych wychyleniach energia nie jest zachowana
+    explanation: Siła zwrotna to $mg\sin\alpha$, a $\sin\alpha \approx \alpha$ tylko dla małych kątów. Przy dużych wychyleniach okres jest trochę dłuższy.
+
+  - id: harmonic-motion-19
+    level: 2
+    question: Jaki kształt ma wykres energii potencjalnej sprężystości w zależności od wychylenia?
+    answer: parabola z minimum w położeniu równowagi
+    wrong:
+      - parabola z maksimum w położeniu równowagi
+      - linia prosta przechodząca przez zero
+      - sinusoida o okresie równym amplitudzie
+    explanation: '$E_p = \frac{1}{2}kx^2$ to funkcja kwadratowa. Sinusoidalnie zmienia się wychylenie w czasie, a prosta opisuje siłę.'
+
+  - id: harmonic-motion-20
+    level: 3
+    question: Sprężynę przecięto na pół i na jednej połowie zawieszono ten sam ciężarek. Jak zmienił się okres drgań?
+    answer: 'zmalał $\sqrt{2}$ razy'
+    wrong:
+      - zmalał 2 razy
+      - 'wzrósł $\sqrt{2}$ razy'
+      - nie zmienił się
+    explanation: 'Połowa sprężyny wydłuża się pod tą samą siłą 2 razy mniej, więc jej $k$ jest 2 razy większe. Ze wzoru $T = 2\pi\sqrt{\frac{m}{k}}$ okres maleje $\sqrt{2}$ razy.'
+
+  - id: harmonic-motion-21
+    level: 1
+    question: Sprężynę o współczynniku sprężystości 200 N/m rozciągnięto o 0,1 m. Jaką ma energię potencjalną?
+    answer: '1 J'
+    wrong:
+      - '2 J'
+      - '10 J'
+      - '20 J'
+    explanation: '$E = \frac{1}{2}kx^2 = \frac{1}{2} \cdot 200 \cdot 0{,}01 = 1$ J. Liczba 20 to siła w niutonach.'
+
+  - id: harmonic-motion-22
+    level: 3
+    question: Ciężarek o masie 0,5 kg na sprężynie o $k = 200$ N/m mija położenie równowagi z prędkością 2 m/s. Jaka jest amplituda drgań?
+    answer: '10 cm'
+    wrong:
+      - '1 cm'
+      - '5 cm'
+      - '14 cm'
+    explanation: '$\frac{1}{2}mv^2 = \frac{1}{2}kA^2$, więc $A = v\sqrt{\frac{m}{k}} = 2 \cdot 0{,}05 = 0{,}1$ m.'
+
+  - id: harmonic-motion-23
+    level: 2
+    question: Mierzysz okres $T$ wahadła dla różnych długości $l$. Który wykres będzie linią prostą przechodzącą przez zero?
+    answer: '$T^2$ od $l$'
+    wrong:
+      - '$T$ od $l$'
+      - '$T$ od $l^2$'
+      - '$\frac{1}{T}$ od $l$'
+    explanation: 'Z $T^2 = \frac{4\pi^2}{g}l$ wynika prosta proporcjonalność. Z jej nachylenia można obliczyć $g$.'
+
+  - id: harmonic-motion-24
+    level: 2
+    question: 'Wykres pokazuje drgania dwóch jednakowych wahadeł. O ile różnią się ich fazy?'
+    figure:
+      alt: 'Wykres wychylenia dwóch wahadeł od czasu, oba mają okres 4 s. Krzywa A ma maksimum w 1 s, a krzywa B w 2 s'
+      box: [0, -3, 10, 3]
+      ratio: 0.5
+      axes: ['t [s]', 'x [cm]']
+      draw:
+        - { plot: '2*sin(1.570796*x)' }
+        - { line: [[0, -2], [0.1, -1.98], [0.2, -1.9], [0.3, -1.78], [0.4, -1.62], [0.5, -1.41], [0.6, -1.18], [0.7, -0.91], [0.8, -0.62], [0.9, -0.31], [1, 0], [1.1, 0.31], [1.2, 0.62], [1.3, 0.91], [1.4, 1.18], [1.5, 1.41], [1.6, 1.62], [1.7, 1.78], [1.8, 1.9], [1.9, 1.98], [2, 2], [2.1, 1.98], [2.2, 1.9], [2.3, 1.78], [2.4, 1.62], [2.5, 1.41], [2.6, 1.18], [2.7, 0.91], [2.8, 0.62], [2.9, 0.31], [3, 0], [3.1, -0.31], [3.2, -0.62], [3.3, -0.91], [3.4, -1.18], [3.5, -1.41], [3.6, -1.62], [3.7, -1.78], [3.8, -1.9], [3.9, -1.98], [4, -2], [4.1, -1.98], [4.2, -1.9], [4.3, -1.78], [4.4, -1.62], [4.5, -1.41], [4.6, -1.18], [4.7, -0.91], [4.8, -0.62], [4.9, -0.31], [5, 0], [5.1, 0.31], [5.2, 0.62], [5.3, 0.91], [5.4, 1.18], [5.5, 1.41], [5.6, 1.62], [5.7, 1.78], [5.8, 1.9], [5.9, 1.98], [6, 2], [6.1, 1.98], [6.2, 1.9], [6.3, 1.78], [6.4, 1.62], [6.5, 1.41], [6.6, 1.18], [6.7, 0.91], [6.8, 0.62], [6.9, 0.31], [7, 0], [7.1, -0.31], [7.2, -0.62], [7.3, -0.91], [7.4, -1.18], [7.5, -1.41], [7.6, -1.62], [7.7, -1.78], [7.8, -1.9], [7.9, -1.98], [8, -2], [8.1, -1.98], [8.2, -1.9], [8.3, -1.78], [8.4, -1.62], [8.5, -1.41], [8.6, -1.18], [8.7, -0.91], [8.8, -0.62], [8.9, -0.31], [9, 0], [9.1, 0.31], [9.2, 0.62], [9.3, 0.91], [9.4, 1.18], [9.5, 1.41], [9.6, 1.62], [9.7, 1.78], [9.8, 1.9], [9.9, 1.98], [10, 2]] }
+        - { text: [1.05, 2.55], is: 'A' }
+        - { text: [2.05, 2.55], is: 'B' }
+    answer: '$\frac{\pi}{2}$'
+    wrong: ['$\pi$', '$\frac{\pi}{4}$', '$2\pi$']
+    explanation: 'Krzywa B jest opóźniona o 1 s, czyli o ćwierć okresu 4 s. Cały okres to $2\pi$, więc ćwierć to $\frac{\pi}{2}$.'
+
+  - id: harmonic-motion-28
+    level: 3
+    question: 'Ciężarek 0,1 kg na sprężynie drga pionowo. Jego największe przyspieszenie to 8 m/s². Jaką siłą ciągnie go sprężyna w najniższym położeniu? Przyjmij $g = 10$ m/s².'
+    answer: '1,8 N'
+    wrong: ['0,2 N', '0,8 N', '1 N']
+    explanation: 'Na dole przyspieszenie jest zwrócone w górę: $F - mg = ma$. $F = 0{,}1 \cdot (10 + 8) = 1{,}8$ N.'
+
+generators:
+  - id: harmonic-motion-acceleration
+    params: { A: [ 2, 10 ], w: [ 2, 9 ] }
+    compute: { a: A*w*w }
+    question: Ciało drga z amplitudą **<A> cm** i częstością kołową **<w> rad/s**. Jakie jest jego największe przyspieszenie?
+    answer: a
+    wrong: [ A*w, A*A*w, a + A, a - A, 2*a ]
+    option: <value> cm/s²
+    explanation: $a_{max} = A\omega^2 = <A> \cdot <w>^2 = <a>$ cm/s². Iloczyn $A\omega$ to największa prędkość.
+
+  - id: harmonic-motion-half
+    params: { e: [ 1, 30 ] }
+    compute: { E: 4*e, K: 3*e }
+    question: Całkowita energia drgań ciężarka na sprężynie wynosi **<E> J**. Jaką energię kinetyczną ma ciężarek przy wychyleniu równym połowie amplitudy?
+    answer: K
+    wrong: [ e, 2*e, E, E + e ]
+    option: <value> J
+    explanation: 'Energia potencjalna to $\left(\frac{1}{2}\right)^2 = \frac{1}{4}$ całości, czyli <e> J. Na kinetyczną zostaje $<E> - <e> = <K>$ J.'
+
+  - id: harmonic-motion-pendulum
+    params: { t: [ 1, 6 ], n: [ 2, 5 ] }
+    compute: { k: n*n, T: n*t }
+    question: Wahadło ma okres **<t> s**. Drugie wahadło jest **<k> razy** dłuższe. Jaki ma okres?
+    answer: T
+    wrong: [ t*k, t, T + 1, T + 2 ]
+    option: <value> s
+    explanation: Okres jest proporcjonalny do pierwiastka z długości, więc rośnie $\sqrt{<k>} = <n>$ razy.
+
+  - id: harmonic-motion-energy-graph
+    params: { d: [1, 6], n: [1, 9] }
+    compute: { A: 2*d, p: 10*n, E: 40*n, q: 4*d*d, k: 30*n }
+    question: 'Ciężarek na sprężynie drga z amplitudą **<A> cm**. Jaką ma energię kinetyczną przy wychyleniu **<d> cm**?'
+    figure:
+      alt: 'Parabola z minimum w zerze. Przy wychyleniu <d> cm energia potencjalna to <p> mJ, a przy <A> cm <E> mJ'
+      box: [-A, 0, A, E]
+      ratio: 0.48
+      step: [d, p]
+      axes: ['x [cm]', 'E pot. [mJ]']
+      draw:
+        - { plot: '<E>*x*x/<q>' }
+    answer: k
+    wrong: [p, E, 2*p, 5*p, 4*p + d]
+    option: '<value> mJ'
+    explanation: 'W skrajnym położeniu cała energia, <E> mJ, jest potencjalna. Przy <d> cm potencjalna to <p> mJ, więc kinetyczna to $<E> - <p> = <k>$ mJ.'
+
+  - id: harmonic-motion-max-speed
+    params: { m: [1, 3] }
+    variants:
+      - { T: 2 }
+      - { T: 4 }
+    compute: { A: 2*m, v: 4*m/T }
+    question: 'Wykres pokazuje drgania harmoniczne. Jaka jest największa prędkość ciała?'
+    figure:
+      alt: 'Wykres wychylenia od czasu. Amplituda to <A> cm, a okres <T> s'
+      box: [0, -6, 8, 6]
+      ratio: 0.55
+      step: [1, 2]
+      axes: ['t [s]', 'x [cm]']
+      draw:
+        - { plot: '<A>*sin(6.28319*x/<T> + 1.5708)' }
+    answer: v
+    wrong: [A, 2*A, A*T, 4*v, v + 1, v + 3]
+    option: '$<value>\pi$ cm/s'
+    explanation: '$v = A\omega = A \cdot \frac{2\pi}{T} = <A> \cdot \frac{2\pi}{<T>} = <v>\pi$ cm/s.'

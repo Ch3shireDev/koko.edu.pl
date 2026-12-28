@@ -1,0 +1,63 @@
+title: Chemia
+color: '#0a7490'
+icon: 🧪
+stages:
+  - name: Klasy 7-8
+    topics:
+      - substances
+      - elements-easy
+      - atomic-structure
+      - reactions
+      - gases
+      - solutions
+      - hydroacids
+      - oxyacids
+      - bases
+      - acids
+      - salts
+      - hydrocarbons
+      - hydrocarbon-derivatives
+      - biomolecules
+  - name: 'Liceum i technikum: zakres podstawowy'
+    topics:
+      - elements-medium
+      - moles
+      - electron-configuration
+      - chemical-bonds
+      - reaction-rates
+      - solution-concentrations
+      - solution-reactions
+      - inorganic-compounds
+      - redox
+      - electrochemistry
+      - metals
+      - inorganic-materials
+      - organic-intro
+      - hydrocarbon-reactions
+      - alcohols-phenols
+      - aldehydes-ketones
+      - carboxylic-acids
+      - esters-fats
+      - amines-amino-acids
+      - proteins-sugars
+      - household-chemistry
+      - environmental-chemistry
+  - name: 'Liceum i technikum: rozszerzenie i matura'
+    advanced: true
+    topics:
+      - elements-hard
+      - isotopes-nuclear
+      - quantum-numbers
+      - molecular-shapes
+      - chemical-equilibrium
+      - separation-analysis
+      - acid-base-theory
+      - hydroxo-complexes
+      - ion-electron-balance
+      - half-cells
+      - periodic-trends
+      - isomerism-mechanisms
+      - hydrocarbons-advanced
+      - amines-peptides
+      - protein-structure
+      - sugar-structure

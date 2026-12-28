@@ -1,0 +1,324 @@
+title: Rośliny
+description: Mchy, paprociowe, nagonasienne i okrytonasienne. Budowa kwiatu, nasiona i kiełkowanie.
+icon: 🌻
+
+examples:
+  - title: Rozpoznawanie grupy roślin
+    for: [plants-01, plants-21]
+    problem: Roślina ma duże pierzaste liście, a na ich spodzie brunatne kupki z zarodnikami. Młode liście są zwinięte jak ślimak. Do jakiej grupy należy?
+    steps:
+      - Wytwarza zarodniki, a nie nasiona. Zostają mchy i paprociowe.
+      - Mchy są małe i nie mają prawdziwych liści ani korzeni.
+      - Duże liście z zarodniami na spodzie to cecha paprociowych.
+    try:
+      problem: Drzewo ma liście w kształcie igieł. Jego nasiona leżą odkryte na łuskach szyszek. Do jakiej grupy należy?
+      steps:
+        - Wytwarza nasiona, więc nie jest mchem ani paprocią.
+        - Jego nasion nie okrywa owoc, więc są to rośliny $\boxed{?}$
+      answer: nagonasienne
+      wrong:
+        - okrytonasienne
+        - paprociowe
+        - zielne
+      explanation: Nagie, czyli nieosłonięte owocem nasiona mają rośliny nagonasienne, np. sosna.
+
+tasks:
+  - id: plants-01
+    level: 1
+    question: Zielona roślina ma 3 cm wysokości, drobne listki i chwytniki zamiast korzeni. Rośnie w gęstej darni. Co to jest?
+    answer: mech
+    wrong:
+      - paproć
+      - skrzyp
+      - trawa
+    explanation: Chwytniki tylko przytwierdzają mech do podłoża. Paprocie, skrzypy i trawy mają prawdziwe korzenie.
+
+  - id: plants-02
+    level: 1
+    question: Które z tych drzew zrzuca igły na zimę?
+    answer: modrzew
+    wrong:
+      - świerk
+      - jodła
+      - sosna
+    explanation: Modrzew to jedyne nasze drzewo iglaste, które co roku jesienią traci wszystkie igły.
+
+  - id: plants-03
+    level: 2
+    question: Suchy mech ważył 10 g, a po zanurzeniu w wodzie i odsączeniu 120 g. Jakie ma to znaczenie w lesie?
+    answer: Mchy magazynują wodę i nawilżają las
+    wrong:
+      - Mchy osuszają glebę po deszczu
+      - Mchy wytwarzają wodę w fotosyntezie
+      - Mchy pobierają korzeniami wodę z głębi gleby
+    explanation: Mech wchłonął 110 g wody, czyli 11 razy więcej, niż sam ważył. Potem oddaje ją powoli i nawilża las.
+
+  - id: plants-04
+    level: 2
+    question: Czy szyszka sosny jest owocem?
+    answer: false
+    explanation: Sosna jest nagonasienna i nie tworzy owoców. Jej nasiona leżą odkryte na łuskach szyszki.
+
+  - id: plants-05
+    level: 2
+    question: Gałązka drzewa iglastego ma długie igły ułożone po dwie. Z jakiego drzewa pochodzi?
+    answer: z sosny zwyczajnej
+    wrong:
+      - ze świerka pospolitego
+      - z jodły pospolitej
+      - z modrzewia europejskiego
+    explanation: Świerk i jodła mają igły pojedyncze, a modrzew ma krótkie igły w pęczkach po kilkadziesiąt.
+
+  - id: plants-06
+    level: 3
+    question: Zimą woda w glebie zamarza i korzenie jej nie pobierają. Dlaczego sosna mimo to nie usycha?
+    answer: Jej igły mają mało powierzchni i tracą mało wody
+    wrong:
+      - Jej igły pobierają wodę ze śniegu
+      - Jej korzenie roztapiają lód w glebie
+      - Jej igły zimą opadają, więc nie parują
+    explanation: 'Igły mają małą powierzchnię i pokrywa je wosk. Drzewa liściaste rozwiązują ten problem inaczej: zrzucają liście.'
+
+  - id: plants-07
+    level: 2
+    question: Podczas przesadzania pelargonii oberwano jej większość cienkich korzeni. Co prawdopodobnie zobaczysz po kilku godzinach w słońcu?
+    answer: Liście zwiędną, bo zabraknie w nich wody
+    wrong:
+      - Liście opadną z nadmiaru tlenu
+      - Łodyga zgnije z nadmiaru soli mineralnych
+      - Łodyga szybko się wydłuży
+    explanation: Najwięcej wody pobierają cienkie korzenie z włośnikami. Liście nadal parują, więc roślina traci więcej wody, niż pobiera.
+
+  - id: plants-08
+    level: 1
+    question: Pszczoła wyszła z kwiatu oblepiona żółtym pyłkiem. Którego elementu kwiatu dotknęła?
+    answer: pręcików z pylnikami
+    wrong:
+      - działek kielicha
+      - zalążni słupka
+      - dna kwiatowego
+    explanation: Pyłek powstaje w pylnikach, czyli górnych częściach pręcików. Słupek ma znamię, na które pyłek trafia.
+
+  - id: plants-28
+    level: 2
+    question: 'W pąku jabłoni obcięto wszystkie pręciki. Gdy kwiat się otworzył, naniesiono na słupek pyłek innej odmiany i osłonięto kwiat torebką. Po co ta torebka?'
+    answer: 'Żeby nie dostał się tam inny pyłek'
+    wrong:
+      - 'Żeby obcięte pręciki mogły odrosnąć'
+      - 'Żeby kwiat dłużej wytwarzał nektar'
+      - 'Żeby pyłek nie wypadł ze słupka'
+    explanation: 'Dzięki torebce wiadomo, że nasiona powstały z wybranego pyłku, a nie z tego, który przyniosły pszczoły.'
+
+  - id: plants-10
+    level: 2
+    question: W strąku fasoli jest 6 nasion. Z czego powstały?
+    answer: z 6 zalążków
+    wrong:
+      - z 6 ziaren pyłku
+      - z 6 słupków
+      - z 6 kwiatów
+    explanation: Z każdego zapłodnionego zalążka powstaje jedno nasiono, a z całej zalążni jeden owoc, czyli strąk.
+
+  - id: plants-11
+    level: 3
+    question: Kwiaty leszczyny nie mają płatków ani zapachu, a pręciki wiszą na zewnątrz i wytwarzają mnóstwo lekkiego pyłku. Co je zapyla?
+    answer: wiatr
+    wrong:
+      - pszczoły
+      - motyle
+      - chrząszcze
+    explanation: Barwne płatki, zapach i nektar służą do wabienia owadów. Kwiaty wiatropylne ich nie potrzebują, za to muszą mieć dużo pyłku.
+
+  - id: plants-12
+    level: 1
+    question: W czasie kwitnienia jabłoni oprysk zabił pszczoły w okolicy. Jaki będzie skutek jesienią?
+    answer: Jabłek będzie mniej
+    wrong:
+      - Jabłek będzie więcej
+      - Jabłek będzie tyle samo co zwykle
+      - Jabłka dojrzeją dużo wcześniej
+    explanation: Bez zapylenia nie dochodzi do zapłodnienia, a z niezapłodnionych kwiatów nie powstają owoce.
+
+  - id: plants-13
+    level: 1
+    question: Owoc łopianu ma haczyki. Jak rozprzestrzeniają się jego nasiona?
+    answer: na sierści i ubraniach
+    wrong:
+      - z wiatrem
+      - z wodą w rzece
+      - przez pękanie owocu
+    explanation: Haczyki czepiają się sierści i ubrań. Owoce roznoszone przez wiatr mają puch albo skrzydełka.
+
+  - id: plants-14
+    level: 3
+    question: Młode jarzębiny często wyrastają pod drutami i płotami, daleko od innych jarzębin. Skąd się tam wzięły?
+    answer: Ptaki zjadły owoce i wydaliły tam nasiona
+    wrong:
+      - Wiatr przywiał tam owoce ze skrzydełkami
+      - Owoce pękły i wystrzeliły nasiona
+      - Korzenie starych jarzębin wypuściły tam nowe pędy
+    explanation: Ptaki zjadają czerwone owoce, a nasiona wydalają nienaruszone, często tam, gdzie siadają.
+
+  - id: plants-15
+    level: 2
+    question: 'Nasiona rzeżuchy umieszczono na dwóch talerzach: na wilgotnej i na suchej wacie. Oba stały obok siebie na parapecie. Co badano?'
+    answer: wpływ wilgotności na kiełkowanie
+    wrong:
+      - wpływ światła na kiełkowanie
+      - wpływ temperatury na kiełkowanie
+      - wpływ kiełkowania na ilość wody
+    explanation: Talerze różniły się tylko wilgotnością. Światło i temperatura były takie same.
+
+  - id: plants-16
+    level: 3
+    question: Fasola w ciemnej szafie i na jasnym parapecie skiełkowała tak samo licznie. Obie miały wodę i ciepło. Jaki to daje wniosek?
+    answer: Światło nie jest fasoli potrzebne do kiełkowania
+    wrong:
+      - Fasola może całe życie rosnąć bez światła
+      - Fasola prowadzi w ciemności fotosyntezę
+      - Fasola w ciemności kiełkuje szybciej
+    explanation: Kiełkująca roślina korzysta z zapasów w nasieniu. Gdy się skończą, bez światła zginie.
+
+  - id: plants-17
+    level: 3
+    question: Badasz wpływ temperatury na kiełkowanie. Pierwszy zestaw to 20 nasion na wilgotnej wacie w 20 °C. Jaki będzie drugi?
+    answer: '20 nasion, wilgotna wata, 5 °C'
+    wrong:
+      - '20 nasion, sucha wata, 5 °C'
+      - '20 nasion, sucha wata, 20 °C'
+      - '2 nasiona, wilgotna wata, 5 °C'
+    explanation: Zestawy mogą różnić się tylko temperaturą. Liczba nasion i ilość wody muszą być takie same.
+
+  - id: plants-18
+    level: 2
+    question: Borówka czarna ma około 40 cm wysokości i zdrewniałe pędy, rozgałęzione tuż przy ziemi. Jaka to forma rośliny?
+    answer: krzewinka
+    wrong:
+      - krzew
+      - drzewo
+      - roślina zielna
+    explanation: Rośliny zielne mają pędy niezdrewniałe. Krzew też rozgałęzia się przy ziemi, ale jest znacznie wyższy.
+
+  - id: plants-19
+    level: 1
+    question: Pod drzewem leżą żołędzie. Co to za drzewo?
+    answer: dąb
+    wrong:
+      - buk
+      - klon
+      - grab
+    explanation: Żołędzie to owoce dębu. Owoce buka to bukiew, a klon ma owoce ze skrzydełkami.
+
+  - id: plants-20
+    level: 2
+    question: Z czego powstał węgiel kamienny, który wydobywa się w Polsce?
+    answer: z dawnych paproci, skrzypów i widłaków
+    wrong:
+      - głównie z dawnych mchów
+      - ze szczątków morskich zwierząt
+      - z dawnych drzew owocowych i traw
+    explanation: Setki milionów lat temu te rośliny tworzyły ogromne lasy. Z mchów powstaje torf.
+
+  - id: plants-21
+    level: 2
+    question: Roślina ma sztywną łodygę podzieloną na człony. Z miejsc ich łączenia wyrastają okółki cienkich gałązek. Rozmnaża się przez zarodniki. Co to jest?
+    answer: skrzyp polny
+    wrong:
+      - mech płonnik
+      - paproć orlica
+      - młody świerk
+    explanation: Członowana łodyga z okółkami to cecha skrzypów. Świerk wytwarza nasiona, a nie zarodniki.
+
+  - id: plants-22
+    level: 2
+    question: Które z tych warzyw jest owocem rośliny?
+    answer: papryka
+    wrong:
+      - marchew
+      - ziemniak
+      - sałata
+    explanation: Owoc powstaje z kwiatu i ma w środku nasiona. Marchew to korzeń, ziemniak to podziemny pęd, a sałata to liście.
+
+  - id: plants-23
+    level: 3
+    question: Dlaczego mchy rzadko rosną w suchych i nasłonecznionych miejscach?
+    answer: Nie mają korzeni i chłoną wodę całą powierzchnią
+    wrong:
+      - Nie mają chloroplastów i szkodzi im światło
+      - Słońce niszczy ich kwiaty, zanim powstaną nasiona
+      - Mają głębokie korzenie, które potrzebują mokrej gleby
+    explanation: Równie łatwo tę wodę tracą, więc w słońcu wysychają. Mchy nie mają też kwiatów ani nasion.
+
+  - id: plants-24
+    level: 1
+    question: Dlaczego drzewa w mieście poprawiają jakość powietrza?
+    answer: Zatrzymują pyły i wytwarzają tlen
+    wrong:
+      - Pochłaniają tlen i oddają azot
+      - Zamieniają pyły w sole mineralne
+      - Ogrzewają powietrze nad ulicami
+    explanation: Na liściach osiada pył ze spalin i kominów. Tlen powstaje w fotosyntezie, w której drzewo pobiera dwutlenek węgla.
+
+  - id: plants-25
+    level: 1
+    question: To przekrój kwiatu. Na którą część musi trafić pyłek, żeby powstały nasiona?
+    figure: &flower
+      alt: 'Przekrój kwiatu. A to wierzchołek słupka, B to rozszerzona dolna część słupka z zalążkiem w środku, C to główka na końcu pręcika, a D to duży płatek z boku'
+      box: [0, 0, 300, 195]
+      draw:
+        - { area: [[128, 42], [85, 45], [45, 80], [25, 140], [62, 128], [96, 90]], tone: accent }
+        - { area: [[172, 42], [215, 45], [255, 80], [275, 140], [238, 128], [204, 90]], tone: accent }
+        - { line: [[150, 0], [150, 36]] }
+        - { area: [[132, 34], [168, 34], [176, 52], [172, 72], [156, 92], [144, 92], [128, 72], [124, 52]] }
+        - { circle: [150, 58, 9], fill: true, tone: accent }
+        - { line: [[150, 92], [150, 140]] }
+        - { area: [[136, 140], [164, 140], [158, 152], [142, 152]] }
+        - { line: [[132, 36], [112, 80], [106, 122]] }
+        - { line: [[168, 36], [188, 80], [194, 122]] }
+        - { circle: [106, 131, 9], fill: true }
+        - { circle: [194, 131, 9], fill: true }
+        - { line: [[165, 46], [212, 16]] }
+        - { text: [150, 170], is: A }
+        - { text: [222, 12], is: B }
+        - { text: [106, 156], is: C }
+        - { text: [240, 96], is: D }
+    answer: na część A
+    wrong: [na część B, na część C, na część D]
+    explanation: A to znamię słupka, do którego przykleja się pyłek. Z pylnika C pyłek pochodzi, a do zalążni B dociera już sama łagiewka.
+
+  - id: plants-26
+    level: 1
+    question: To przekrój kwiatu wiśni. Która część zmieni się w owoc?
+    figure: *flower
+    answer: część B
+    wrong: [część A, część C, część D]
+    explanation: B to zalążnia słupka. Po zapłodnieniu powstaje z niej owoc, a zalążek w środku staje się nasieniem. Płatki opadają.
+
+  - id: plants-27
+    level: 2
+    question: 'A to nasiona w cieple, świetle i z wodą. W B zabrakło światła, w C wody, a w D ciepła. Czego nie potrzebowały do kiełkowania?'
+    figure:
+      alt: 'Liczba nasion, które wykiełkowały: zestaw A 18, B 18, C 0, D 4'
+      box: [0, 0, 4, 20]
+      ratio: 0.5
+      step: [1, 4]
+      axes: ['', wykiełkowało]
+      draw:
+        - { bars: { A: 18, B: 18, C: 0, D: 4 }, tone: accent }
+    answer: światła
+    wrong: [wody, ciepła, wody i ciepła]
+    explanation: Zestawy A i B różnią się tylko światłem, a wynik jest taki sam. Bez wody (C) i w chłodzie (D) nasion wykiełkowało dużo mniej.
+
+generators:
+  - id: germination-percent
+    params: { k: [ 4, 18 ] }
+    variants:
+      - { N: '20', m: '5' }
+      - { N: '25', m: '4' }
+      - { N: '50', m: '2' }
+    compute: { p: k*m }
+    question: 'Wysiane nasiona rzodkiewki: **<N>**. Nasiona, które wykiełkowały: **<k>**. Jaki procent nasion wykiełkował?'
+    answer: p
+    wrong: [ k, 100 - p, N - k, p + 10, p + 5 ]
+    option: <value>%
+    explanation: 'Jedno nasiono to $100\% : <N> = <m>\%$, więc $<k> \cdot <m>\% = <p>\%$.'

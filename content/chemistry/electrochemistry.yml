@@ -1,0 +1,305 @@
+title: Elektrochemia
+description: Ogniwo galwaniczne, SEM, źródła prądu, korozja i ochrona przed nią.
+icon: 🔋
+requires: [redox]
+
+examples:
+  - title: SEM ogniwa
+    for: [electrochemistry-04, electrochemistry-11, cell-emf, cell-emf-same-sign, electrochemistry-potential-axis]
+    problem: 'Ogniwo zbudowano z półogniw cynkowego ($E^0 = -0{,}76$ V) i miedziowego ($E^0 = +0{,}34$ V). Ile wynosi SEM?'
+    steps:
+      - 'Katodą jest półogniwo o wyższym potencjale: miedź. Anodą jest cynk.'
+      - 'SEM to potencjał katody minus potencjał anody.'
+      - '$0{,}34 - (-0{,}76) = 1{,}10$ V'
+    try:
+      problem: 'Półogniwa: żelazowe ($E^0 = -0{,}44$ V) i srebrowe ($E^0 = +0{,}80$ V). Ile wynosi SEM?'
+      steps:
+        - 'Katodą jest srebro, a anodą żelazo.'
+        - '$0{,}80 - (-0{,}44) = \boxed{?}$'
+      answer: 1,24 V
+      wrong: ['0,36 V', '0,44 V', '0,80 V']
+      explanation: 'Odejmowanie liczby ujemnej to dodawanie. Wynik 0,36 V wychodzi po zgubieniu minusa.'
+
+  - title: Równania na elektrodach
+    for: [electrochemistry-01, electrochemistry-06, electrochemistry-08, electrochemistry-19]
+    problem: 'Zapisz równania elektrodowe dla ogniwa $Fe | Fe^{2+} || Cu^{2+} | Cu$.'
+    steps:
+      - 'Po lewej jest anoda, a na niej utlenianie: $Fe \rightarrow Fe^{2+} + 2e^-$.'
+      - 'Po prawej jest katoda, a na niej redukcja: $Cu^{2+} + 2e^- \rightarrow Cu$.'
+    try:
+      problem: 'Co powstaje na anodzie ogniwa $Mg | Mg^{2+} || Ag^+ | Ag$?'
+      steps:
+        - 'Anodą jest magnez i to on się utlenia.'
+        - '$Mg \rightarrow \boxed{?} + 2e^-$'
+      answer: '$Mg^{2+}$'
+      wrong: ['$Mg^{2-}$', '$Mg^+$', '$Ag^+$']
+      explanation: 'Atom oddaje dwa elektrony, więc staje się kationem $2+$. Srebro osadza się na katodzie.'
+
+tasks:
+  - id: electrochemistry-01
+    level: 1
+    question: 'Co dzieje się z płytką cynkową w pracującym ogniwie cynk-miedź? Cynk jest w nim anodą.'
+    answer: 'Ubywa jej, bo cynk się utlenia'
+    wrong: ['Przybywa jej, bo cynk się redukuje', 'Ubywa jej, bo cynk się redukuje', 'Nie zmienia się, bo tylko przewodzi']
+    explanation: '$Zn \rightarrow Zn^{2+} + 2e^-$. Atomy cynku przechodzą do roztworu jako jony.'
+
+  - id: electrochemistry-02
+    level: 1
+    question: Którędy i dokąd płyną elektrony w pracującym ogniwie galwanicznym?
+    answer: przewodem od anody do katody
+    wrong: ['przewodem od katody do anody', 'kluczem od anody do katody', 'roztworem od katody do anody']
+    explanation: 'Elektrony uwolnione na anodzie płyną przewodem tam, gdzie zachodzi redukcja. W roztworach i kluczu poruszają się jony.'
+
+  - id: electrochemistry-03
+    level: 2
+    question: Do czego służy klucz elektrolityczny w ogniwie?
+    answer: Jony z klucza wyrównują ładunki roztworów
+    wrong: ['Elektrony przepływają nim do katody', 'Miesza ze sobą oba roztwory', 'Dostarcza metalu do budowy obu elektrod']
+    explanation: 'Przy anodzie przybywa kationów, a przy katodzie ich ubywa. Bez klucza prąd szybko by ustał.'
+
+  - id: electrochemistry-04
+    level: 2
+    question: 'Półogniwo niklowe ma $E^0 = -0{,}26$ V. W połączeniu z którym półogniwem nikiel będzie katodą?'
+    answer: 'z cynkowym ($-0{,}76$ V)'
+    wrong: ['z cynowym ($-0{,}14$ V)', 'z miedziowym ($+0{,}34$ V)', 'ze srebrowym ($+0{,}80$ V)']
+    explanation: 'Katoda ma wyższy potencjał, a $-0{,}26$ to więcej niż $-0{,}76$.'
+
+  - id: electrochemistry-05
+    level: 1
+    question: 'Potencjały: Mg $-2{,}36$ V, Zn $-0{,}76$ V, Cu $+0{,}34$ V, Ag $+0{,}80$ V. Która para półogniw da największą SEM?'
+    answer: Mg i Ag
+    wrong: ['Mg i Zn', 'Zn i Ag', 'Cu i Ag']
+    explanation: 'Im dalej od siebie leżą potencjały, tym większa SEM. Tu wynosi 3,16 V.'
+
+  - id: electrochemistry-06
+    level: 1
+    question: Które równanie opisuje proces na anodzie ogniwa z magnezem jako anodą?
+    answer: '$Mg \rightarrow Mg^{2+} + 2e^-$'
+    wrong: ['$Mg^{2+} + 2e^- \rightarrow Mg$', '$Mg + 2e^- \rightarrow Mg^{2-}$', '$Mg^{2+} \rightarrow Mg + 2e^-$']
+    explanation: 'Na anodzie zawsze zachodzi utlenianie, czyli oddawanie elektronów.'
+
+  - id: electrochemistry-07
+    level: 2
+    question: 'Do roztworu $Pb(NO_3)_2$ włożono cztery blaszki. Która pokryje się ołowiem? $E^0$: Zn $-0{,}76$ V, Pb $-0{,}13$ V, Cu $+0{,}34$ V, Ag $+0{,}80$ V, Au $+1{,}50$ V.'
+    answer: cynkowa
+    wrong: ['miedziana', 'srebrna', 'złota']
+    explanation: 'Metal o niższym potencjale wypiera z roztworu metal o wyższym. Niższy niż ołów ma tylko cynk.'
+
+  - id: electrochemistry-08
+    level: 2
+    question: 'Jaki jest schemat ogniwa z półogniw żelazowego ($-0{,}44$ V) i srebrowego ($+0{,}80$ V)? Anodę zapisujemy po lewej.'
+    answer: '$Fe | Fe^{2+} || Ag^+ | Ag$'
+    wrong: ['$Ag | Ag^+ || Fe^{2+} | Fe$', '$Fe^{2+} | Fe || Ag | Ag^+$', '$Fe | Ag^+ || Fe^{2+} | Ag$']
+    explanation: 'Anodą jest żelazo. Metal leży na zewnątrz schematu, a jego jony przy kluczu.'
+
+  - id: electrochemistry-09
+    level: 2
+    question: 'W ogniwie cynk-miedź ubyło 6,5 g cynku. Ile miedzi przybyło na katodzie? Masy molowe: Zn 65, Cu 64 g/mol.'
+    answer: 6,4 g
+    wrong: ['6,5 g', '12,8 g', '3,2 g']
+    explanation: '$Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu$. Ubyło 0,1 mol cynku, więc przybyło 0,1 mol miedzi.'
+
+  - id: electrochemistry-23
+    level: 3
+    question: 'Zbudowano dwa ogniwa cynk-miedź z takimi samymi roztworami. W drugim jest 2 razy więcej cynku, a jonów miedzi jest w obu nadmiar. Czym się różnią?'
+    answer: 'drugie odda większy ładunek przy tej samej SEM'
+    wrong:
+      - 'drugie ma 2 razy większą SEM i odda tyle samo ładunku'
+      - 'drugie ma 2 razy większą SEM i odda większy ładunek'
+      - 'drugie ma mniejszą SEM, ale odda większy ładunek'
+    explanation: 'SEM zależy od rodzaju półogniw i stężeń, a nie od masy płytki. Więcej cynku to więcej elektronów do oddania.'
+
+  - id: electrochemistry-11
+    level: 3
+    question: 'SEM ogniwa wynosi 1,56 V. Anodą jest cynk ($-0{,}76$ V). Jaki potencjał ma katoda?'
+    answer: '$+0{,}80$ V'
+    wrong: ['$+2{,}32$ V', '$-0{,}80$ V', '$-2{,}32$ V']
+    explanation: '$E_K - (-0{,}76) = 1{,}56$, więc $E_K = 1{,}56 - 0{,}76 = 0{,}80$ V. To półogniwo srebrowe.'
+
+  - id: electrochemistry-12
+    level: 2
+    question: Czym akumulator różni się od zwykłej baterii alkalicznej?
+    answer: Prąd z ładowarki odwraca w nim reakcję
+    wrong: ['Nie zachodzą w nim reakcje redoks', 'Elektrony przyjmuje w nim anoda', 'Paliwo dopływa do niego z zewnątrz']
+    explanation: 'Dlatego można go używać wiele razy. Dopływu substratów z zewnątrz potrzebuje ogniwo paliwowe.'
+
+  - id: electrochemistry-13
+    level: 1
+    question: 'Autobus napędza ogniwo paliwowe zasilane wodorem i tlenem. Co powstaje w ogniwie?'
+    answer: woda
+    wrong: ['tlenek węgla(IV)', 'amoniak', 'metan']
+    explanation: '$2H_2 + O_2 \rightarrow 2H_2O$. Wodór utlenia się na anodzie, a tlen redukuje na katodzie.'
+
+  - id: electrochemistry-14
+    level: 3
+    question: 'Stal rdzewieje w kropli wody z rozpuszczonym powietrzem. Co ulega redukcji?'
+    answer: tlen
+    wrong: ['żelazo', 'węgiel ze stali', 'jony $OH^-$']
+    explanation: '$O_2 + 2H_2O + 4e^- \rightarrow 4OH^-$. Elektrony pochodzą z żelaza, które się utlenia do $Fe^{2+}$.'
+
+  - id: electrochemistry-15
+    level: 2
+    question: 'Stalowy kadłub statku chroni się blokiem innego metalu, który koroduje zamiast stali. Który metal się nadaje? $E^0$: Fe $-0{,}44$ V.'
+    answer: 'cynk ($-0{,}76$ V)'
+    wrong: ['cyna ($-0{,}14$ V)', 'miedź ($+0{,}34$ V)', 'srebro ($+0{,}80$ V)']
+    explanation: 'Blok musi być anodą, czyli mieć niższy potencjał niż żelazo. To ochrona protektorowa.'
+
+  - id: electrochemistry-16
+    level: 3
+    question: 'Zarysowana blacha pokryta cyną rdzewieje szybciej niż zarysowana blacha pokryta cynkiem. Dlaczego? $E^0$: Zn $-0{,}76$, Fe $-0{,}44$, Sn $-0{,}14$ V.'
+    answer: Żelazo jest anodą wobec cyny
+    wrong: ['Żelazo jest katodą wobec cyny', 'Cyna utlenia się szybciej niż cynk', 'Cynk nie przewodzi prądu']
+    explanation: 'W parze z cyną utlenia się żelazo. W parze z cynkiem utlenia się cynk i nadal chroni rysę.'
+
+  - id: electrochemistry-17
+    level: 2
+    question: 'Stalową rurę połączono wprost z miedzianą i zakopano w wilgotnej ziemi. Co się stanie? $E^0$: Fe $-0{,}44$, Cu $+0{,}34$ V.'
+    answer: Stal zacznie szybciej korodować
+    wrong: ['Miedź zacznie szybciej korodować', 'Oba metale będą korodować wolniej', 'Stal pokryje się warstwą miedzi']
+    explanation: 'Powstaje ogniwo, w którym żelazo jest anodą. Dlatego takie połączenia się izoluje.'
+
+  - id: electrochemistry-18
+    level: 1
+    question: Dlaczego zużyta bateria przestaje dawać prąd?
+    answer: Zużyły się reagujące substancje
+    wrong: ['Uciekły z niej wszystkie elektrony', 'Elektrony zamieniły się w jony', 'Oba półogniwa zamieniły się biegunami']
+    explanation: 'Prąd płynie tak długo, jak zachodzi reakcja. Elektronów w baterii nie ubywa: ile wypłynie, tyle wraca.'
+
+  - id: electrochemistry-19
+    level: 2
+    question: 'Jaka reakcja zachodzi w ogniwie z półogniw miedziowego ($+0{,}34$ V) i srebrowego ($+0{,}80$ V)?'
+    answer: '$Cu + 2Ag^+ \rightarrow Cu^{2+} + 2Ag$'
+    wrong: ['$Cu^{2+} + 2Ag \rightarrow Cu + 2Ag^+$', '$Cu + Ag^+ \rightarrow Cu^{2+} + Ag$', '$Cu^{2+} + 2Ag^+ \rightarrow Cu + 2Ag$']
+    explanation: 'Utlenia się metal o niższym potencjale, a elektronów oddanych i przyjętych jest tyle samo.'
+
+  - id: electrochemistry-20
+    level: 1
+    question: 'Który sposób chroni stalowy most przed korozją, bo odcina wodę i tlen?'
+    answer: malowanie
+    wrong: ['mycie słoną wodą', 'łączenie z miedzią', 'szlifowanie do gołego metalu']
+    explanation: 'Powłoka oddziela stal od otoczenia. Słona woda i kontakt z miedzią korozję przyspieszają.'
+
+  - id: electrochemistry-21
+    level: 2
+    question: 'Która strzałka pokazuje ruch elektronów? $E^0$: Zn $-0{,}76$ V, Cu $+0{,}34$ V.'
+    figure:
+      alt: 'Ogniwo: po lewej blaszka Cu, po prawej Zn, każda w swoim roztworze. Łączy je przewód z woltomierzem i klucz elektrolityczny. Strzałka A nad przewodem jest w prawo, B nad przewodem w lewo, C pod kluczem w prawo, D pod kluczem w lewo'
+      box: [0, 0, 300, 190]
+      draw:
+        - { area: [[15, 0], [115, 0], [115, 58], [15, 58]] }
+        - { line: [[15, 78], [15, 0], [115, 0], [115, 78]] }
+        - { area: [[185, 0], [285, 0], [285, 58], [185, 58]] }
+        - { line: [[185, 78], [185, 0], [285, 0], [285, 78]] }
+        - { line: [[45, 18], [57, 18], [57, 105], [45, 105], [45, 18]] }
+        - { line: [[243, 18], [255, 18], [255, 105], [243, 105], [243, 18]] }
+        - { text: [28, 95], is: 'Cu' }
+        - { text: [275, 95], is: 'Zn' }
+        - { line: [[51, 105], [51, 140], [134, 140]] }
+        - { line: [[166, 140], [249, 140], [249, 105]] }
+        - { circle: [150, 140, 16] }
+        - { text: [150, 140], is: 'V' }
+        - { line: [[88, 28], [88, 110], [212, 110], [212, 28]] }
+        - { line: [[100, 28], [100, 98], [200, 98], [200, 28]] }
+        - { line: [[60, 155], [105, 155]], arrow: true }
+        - { text: [82, 171], is: 'A' }
+        - { line: [[240, 155], [195, 155]], arrow: true }
+        - { text: [218, 171], is: 'B' }
+        - { line: [[127, 78], [173, 78]], arrow: true }
+        - { text: [150, 63], is: 'C' }
+        - { line: [[173, 40], [127, 40]], arrow: true }
+        - { text: [150, 25], is: 'D' }
+    answer: 'strzałka B'
+    wrong: ['strzałka A', 'strzałka C', 'strzałka D']
+    explanation: 'Elektrony płyną przewodem od anody, czyli cynku o niższym potencjale, do miedzi. Przez klucz wędrują jony, a nie elektrony.'
+
+  - id: electrochemistry-22
+    level: 1
+    question: 'Wykres pokazuje masy dwóch płytek w pracującym ogniwie. Czym jest płytka A?'
+    figure:
+      alt: 'Wykres masy dwóch płytek od czasu. Linia A opada, a linia B rośnie'
+      box: [0, 0, 10, 10]
+      ratio: 0.55
+      axes: ['czas', 'masa']
+      step: [0, 0]
+      draw:
+        - { line: [[0, 7], [10, 3]], tone: accent }
+        - { line: [[0, 4], [10, 8]], tone: accent }
+        - { text: [9.2, 2.2], is: 'A' }
+        - { text: [9.2, 8.9], is: 'B' }
+    answer: 'anodą, zachodzi utlenianie'
+    wrong: ['anodą, zachodzi redukcja', 'katodą, zachodzi redukcja', 'katodą, zachodzi utlenianie']
+    explanation: 'Masa A maleje, bo atomy metalu oddają elektrony i przechodzą do roztworu jako jony. Utlenianie zachodzi zawsze na anodzie.'
+
+  - id: electrochemistry-24
+    level: 3
+    question: 'Zbudowano ogniwo z dwóch blaszek srebra. Roztwór $AgNO_3$ w zlewce 1 jest 10 razy bardziej rozcieńczony niż w zlewce 2. Co stanie się z blaszką ze zlewki 2?'
+    answer: 'jej masa wzrośnie'
+    wrong: ['jej masa zmaleje', 'jej masa się nie zmieni', 'rozpuści się całkowicie']
+    explanation: 'Ogniwo dąży do wyrównania stężeń. W bardziej stężonym roztworze jony $Ag^+$ zamieniają się w srebro na blaszce, a w rozcieńczonym srebro się rozpuszcza.'
+
+generators:
+  - id: cell-emf
+    params: {}
+    variants:
+      - { X: Zn, a: '-760', Y: Cu, b: '+340', A: '760', B: '340', d: '420' }
+      - { X: Fe, a: '-440', Y: Cu, b: '+340', A: '440', B: '340', d: '100' }
+      - { X: Ni, a: '-260', Y: Ag, b: '+800', A: '260', B: '800', d: '540' }
+      - { X: Mg, a: '-2360', Y: Cu, b: '+340', A: '2360', B: '340', d: '2020' }
+      - { X: Al, a: '-1660', Y: Ag, b: '+800', A: '1660', B: '800', d: '860' }
+      - { X: Pb, a: '-130', Y: Cu, b: '+340', A: '130', B: '340', d: '210' }
+    compute: { w: b - a }
+    question: 'Ogniwo zbudowano z półogniw $<X>$ ($<a>$ mV) i $<Y>$ ($<b>$ mV). Ile wynosi SEM?'
+    answer: w
+    wrong: [d, A, B, w + 100]
+    option: <value> mV
+    explanation: 'Od potencjału katody $<Y>$ odejmujemy potencjał anody $<X>$: $<b> - (<a>) = <w>$ mV.'
+
+  - id: cell-emf-same-sign
+    params: {}
+    variants:
+      - { X: Zn, a: '-760', Y: Fe, b: '-440', A: '760', B: '440' }
+      - { X: Mg, a: '-2360', Y: Zn, b: '-760', A: '2360', B: '760' }
+      - { X: Al, a: '-1660', Y: Ni, b: '-260', A: '1660', B: '260' }
+      - { X: Fe, a: '-440', Y: Pb, b: '-130', A: '440', B: '130' }
+      - { X: Zn, a: '-760', Y: Ni, b: '-260', A: '760', B: '260' }
+      - { X: Cu, a: '+340', Y: Ag, b: '+800', A: '340', B: '800' }
+    compute: { w: b - a }
+    question: 'Potencjały standardowe półogniw to: $<X>$ $<a>$ mV i $<Y>$ $<b>$ mV. Ile wynosi SEM zbudowanego z nich ogniwa?'
+    answer: w
+    wrong: [A + B, A, B, w + 100]
+    option: <value> mV
+    explanation: 'Katodą jest $<Y>$, bo ma wyższy potencjał: $<b> - (<a>) = <w>$ mV. Potencjałów nie dodajemy.'
+
+  - id: silver-on-cathode
+    params: { n: [2, 9] }
+    variants:
+      - { M: cynku, J: 'Zn^{2+}', q: '2' }
+      - { M: glinu, J: 'Al^{3+}', q: '3' }
+      - { M: magnezu, J: 'Mg^{2+}', q: '2' }
+      - { M: niklu, J: 'Ni^{2+}', q: '2' }
+    compute: { w: n*q }
+    question: 'W ogniwie z katodą srebrową ubyło z anody **<n> mol** <M>. Ile moli srebra się osadziło? Powstają jony $<J>$, a znikają $Ag^+$.'
+    answer: w
+    wrong: [n, w + n, w - n, w + 1, w + 2]
+    option: <value> mol
+    explanation: 'Atom <M> oddaje <q> elektrony, a jon $Ag^+$ przyjmuje jeden, więc $<n> \cdot <q> = <w>$ mol.'
+
+  - id: electrochemistry-potential-axis
+    params: { a: [1, 8], b: [1, 8] }
+    compute: { x: -100*a, y: 100*b, w: y - x }
+    question: 'Punkty to potencjały standardowe półogniw X i Y. Jaką SEM ma ich ogniwo?'
+    figure:
+      alt: 'Pionowa oś potencjału w miliwoltach. Punkt X leży przy <x> mV, a punkt Y przy <y> mV'
+      box: [0, -900, 10, 900]
+      ratio: 0.6
+      axes: ['', 'mV']
+      step: [0, 200]
+      draw:
+        - { dot: [3, x] }
+        - { text: [3.6, x], is: 'X' }
+        - { dot: [7, y] }
+        - { text: [7.6, y], is: 'Y' }
+    answer: y - x
+    wrong: [y, 0 - x, y - x + 100, y - x + 200, 2*y, y - x - 100]
+    option: '<value> mV'
+    explanation: 'Od wyższego potencjału odejmujesz niższy: $<y> - (<x>) = <w>$ mV. Na osi to odległość między punktami.'

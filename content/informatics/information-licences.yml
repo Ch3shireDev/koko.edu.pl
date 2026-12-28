@@ -1,0 +1,294 @@
+title: Informacja i licencje
+description: Ocena źródeł, manipulacja, ślad cyfrowy i rodzaje licencji.
+icon: 📰
+requires: [online-safety]
+
+examples:
+  - title: Czytanie licencji CC
+    for: [information-licences-11, information-licences-12, information-licences-13, information-licences-23]
+    problem: Zdjęcie ma licencję CC BY-NC. Co wolno z nim zrobić?
+    steps:
+      - 'BY: trzeba podać autora.'
+      - 'NC: nie wolno na nim zarabiać.'
+      - Możesz więc dać je do bezpłatnej gazetki z podpisem autora, także po przeróbce.
+    try:
+      problem: Rysunek ma licencję CC BY-ND. Jak wolno go użyć?
+      steps:
+        - 'BY: trzeba podać autora.'
+        - 'ND: rysunek trzeba opublikować $\boxed{?}$'
+      answer: bez przeróbek
+      wrong:
+        - bez zarabiania
+        - bez podpisu
+        - na tej samej licencji
+      explanation: ND pochodzi od „no derivatives”, czyli bez utworów zależnych. Zarabiania zabrania NC.
+
+tasks:
+  - id: information-licences-01
+    level: 1
+    question: Potrzebujesz aktualnej liczby mieszkańców Polski. Gdzie jej poszukasz?
+    answer: na stronie Głównego Urzędu Statystycznego
+    wrong:
+      - w komentarzach pod artykułem o ludności
+      - w popularnym filmie o polskich miastach
+      - na blogu podróżniczym sprzed kilku lat
+    explanation: Urząd sam zbiera te dane, więc jest źródłem pierwotnym. Pozostałe miejsca mogą je tylko powtarzać, czasem z błędem.
+
+  - id: information-licences-02
+    level: 1
+    question: Czytasz w sieci sensacyjną wiadomość. Jak ją najlepiej sprawdzić?
+    answer: znaleźć ją w niezależnych źródłach
+    wrong:
+      - sprawdzić, ile osób ją polubiło
+      - przeczytać ją jeszcze raz uważnie
+      - zobaczyć, czy strona ładnie wygląda
+    explanation: Polubienia i wygląd strony nic nie mówią o prawdzie. Fałszywe wiadomości często są bardzo popularne.
+
+  - id: information-licences-03
+    level: 3
+    question: Pięć portali opisuje to samo zdarzenie i każdy powołuje się na jeden anonimowy wpis. Ile to niezależnych źródeł?
+    answer: '1'
+    wrong:
+      - '5'
+      - '6'
+      - '2'
+    explanation: Wszystkie portale powtarzają jeden wpis. Jeśli jest fałszywy, to wszystkie się mylą.
+
+  - id: information-licences-04
+    level: 1
+    question: Znajdujesz poradnik o ustawieniach telefonu z 2012 roku. Na co trzeba uważać?
+    answer: może opisywać nieaktualną wersję
+    wrong:
+      - musi być płatny
+      - nie wolno go cytować
+      - jest już bez praw autorskich
+    explanation: Telefony i programy szybko się zmieniają. Data publikacji to jedna z pierwszych rzeczy do sprawdzenia.
+
+  - id: information-licences-05
+    level: 1
+    question: Tekst zachwala jeden krem, a na dole jest napis „materiał sponsorowany”. Co to znaczy?
+    answer: Firma zapłaciła redakcji za ten tekst
+    wrong:
+      - Redakcja przetestowała ten krem
+      - Krem ma państwowy certyfikat
+      - Autor sam kupił ten krem
+    explanation: To reklama, więc autor ma powód, żeby pomijać wady. Opinii lepiej poszukać gdzie indziej.
+
+  - id: information-licences-06
+    level: 2
+    question: Widzisz zdjęcie rekina na zalanej ulicy z opisem „dzisiaj w naszym mieście”. Jak sprawdzić, skąd naprawdę pochodzi?
+    answer: wyszukać w sieci to samo zdjęcie
+    wrong:
+      - powiększyć zdjęcie na cały ekran
+      - policzyć, ile osób je udostępniło
+      - zapytać w komentarzu, czy to prawda
+    explanation: Wyszukiwanie obrazem pokazuje, gdzie zdjęcie pojawiło się wcześniej. Często okazuje się stare lub przerobione.
+
+  - id: information-licences-07
+    level: 2
+    question: Chatbot podał ci do referatu tytuł książki i autora. Co zrobisz przed wpisaniem ich do bibliografii?
+    answer: sprawdzisz w katalogu biblioteki, czy ta książka istnieje
+    wrong:
+      - zapytasz tego samego chatbota, czy na pewno się nie myli
+      - zadasz to samo pytanie jeszcze raz innymi słowami
+      - sprawdzisz, czy tytuł nie ma błędów w pisowni
+    explanation: Chatboty potrafią przekonująco zmyślać tytuły. Potrzebne jest źródło niezależne od chatbota.
+
+  - id: information-licences-27
+    level: 3
+    question: 'Artykuł pisze: „Osoby jedzące śniadanie mają lepsze oceny, więc śniadanie poprawia oceny”. Co jest słabym punktem tego wniosku?'
+    answer: 'Obie rzeczy mogą mieć wspólną przyczynę'
+    wrong:
+      - 'Takie dane na pewno są zmyślone'
+      - 'Związek jest na pewno przypadkowy'
+      - 'Oceny trzeba podawać w procentach'
+    explanation: 'Na przykład spokojny poranek w domu może sprzyjać i śniadaniu, i nauce. Współwystępowanie nie dowodzi, że jedno powoduje drugie.'
+
+  - id: information-licences-09
+    level: 3
+    question: Portal pokazuje ci głównie treści podobne do tych, które już klikasz. Jaki może być skutek?
+    answer: rzadziej trafisz na inne opinie
+    wrong:
+      - zobaczysz tylko sprawdzone wiadomości
+      - zobaczysz wpisy po kolei, według daty
+      - portal zbierze o tobie mniej danych
+    explanation: To tak zwana bańka informacyjna. Warto samodzielnie szukać innych źródeł.
+
+  - id: information-licences-10
+    level: 1
+    question: Które zdanie o filmie jest faktem, który można sprawdzić?
+    answer: Film trwa 94 minuty.
+    wrong:
+      - Film trwa za długo.
+      - To najlepszy film roku.
+      - Każdy powinien go obejrzeć.
+    explanation: Długość filmu da się zmierzyć. Pozostałe zdania to opinie.
+
+  - id: information-licences-11
+    level: 1
+    question: Zdjęcie ma licencję CC BY. Co musisz zrobić, gdy go użyjesz?
+    answer: podać autora
+    wrong:
+      - zapłacić autorowi
+      - zapytać autora o zgodę
+      - zostawić je bez przeróbek
+    explanation: Skrót BY to uznanie autorstwa. Zgoda jest już udzielona w licencji, a przeróbki są dozwolone.
+
+  - id: information-licences-12
+    level: 2
+    question: Rysunek ma licencję CC BY-NC. Gdzie nie wolno go użyć bez dodatkowej zgody autora?
+    answer: na kubkach na sprzedaż
+    wrong:
+      - w bezpłatnej gazetce szkolnej
+      - w referacie z biologii
+      - na plakacie w klasie
+    explanation: NC oznacza użycie niekomercyjne, czyli bez zarabiania. Autora trzeba podać w każdym przypadku.
+
+  - id: information-licences-13
+    level: 3
+    question: Zdjęcie ma licencję CC BY-ND. Czego nie wolno ci opublikować?
+    answer: wersji z domalowanym tłem
+    wrong:
+      - całego zdjęcia z podpisem autora
+      - zdjęcia w płatnej książce
+      - zdjęcia w gazetce szkolnej
+    explanation: ND zabrania publikowania przeróbek. Zarabiania zabrania inny skrót, NC, którego tu nie ma.
+
+  - id: information-licences-14
+    level: 3
+    question: Przerabiasz rysunek z licencją CC BY-SA i publikujesz swoją wersję. Co z jej licencją?
+    answer: musi być taka sama
+    wrong:
+      - możesz wybrać dowolną inną licencję
+      - musi zabraniać sprzedaży
+      - musi zabraniać przeróbek
+    explanation: SA znaczy „na tych samych warunkach”. Dzięki temu kolejne wersje też są wolne.
+
+  - id: information-licences-15
+    level: 2
+    question: Poeta zmarł w 1855 roku. Czy wolno wydrukować jego oryginalny wiersz na koszulkach na sprzedaż?
+    answer: Tak, bo wiersz jest w domenie publicznej
+    wrong:
+      - Nie, bo potrzebna jest zgoda jego rodziny
+      - Nie, bo wolno go użyć tylko w szkole
+      - Tak, ale trzeba zapłacić wydawcy książki
+    explanation: Majątkowe prawa autorskie w Polsce wygasają 70 lat po śmierci autora. Nadal podajemy, kto napisał wiersz.
+
+  - id: information-licences-16
+    level: 2
+    question: Program jest darmowy, ale nie wolno go zmieniać, a jego kod jest ukryty. Jaki to typ licencji?
+    answer: freeware
+    wrong:
+      - open source
+      - wersja próbna
+      - domena publiczna
+    explanation: Darmowy nie znaczy otwarty. Open source pozwala oglądać i zmieniać kod.
+
+  - id: information-licences-17
+    level: 1
+    question: Program działa za darmo przez 30 dni, a potem prosi o zakup. Co to jest?
+    answer: wersja próbna (trial)
+    wrong:
+      - freeware
+      - open source
+      - licencja Creative Commons
+    explanation: Wersja próbna pozwala sprawdzić program przed zakupem. Freeware jest darmowy bez limitu czasu.
+
+  - id: information-licences-18
+    level: 2
+    question: Firma chce sama poprawiać błędy w używanym programie i rozdawać poprawioną wersję. Jakiej licencji potrzebuje?
+    answer: otwartej (open source)
+    wrong:
+      - freeware, bez opłat
+      - próbnej, na 30 dni
+      - na wiele stanowisk
+    explanation: Tylko otwarta licencja daje dostęp do kodu oraz prawo do zmian i rozpowszechniania.
+
+  - id: information-licences-19
+    level: 2
+    question: Szkoła kupiła program z licencją na jedno stanowisko, a chce go mieć na 20 komputerach. Co powinna zrobić?
+    answer: dokupić licencje na pozostałe komputery
+    wrong:
+      - zainstalować go wszędzie, bo nie zarabia
+      - zainstalować go wszędzie, ale używać po kolei
+      - zainstalować go wszędzie jako kopię zapasową
+    explanation: Licencja określa liczbę komputerów. To, że szkoła nie zarabia, niczego tu nie zmienia.
+
+  - id: information-licences-20
+    level: 1
+    question: Ktoś zakłada konto z imieniem i zdjęciem koleżanki i pisze w jej imieniu. Jak to ocenisz?
+    answer: to podszywanie się pod inną osobę
+    wrong:
+      - to dozwolony żart, jeśli konto jest prywatne
+      - to zwykłe używanie pseudonimu
+      - to ochrona własnej prywatności
+    explanation: Tożsamość w sieci też należy do konkretnej osoby. Takie konto może jej zaszkodzić i narusza prawo.
+
+  - id: information-licences-21
+    level: 2
+    question: Ktoś wpisuje twoje imię i nazwisko w wyszukiwarkę i znajduje twoje wpisy sprzed kilku lat. Czego to przykład?
+    answer: śladu cyfrowego
+    wrong:
+      - podpisu cyfrowego
+      - kopii zapasowej
+      - otwartej licencji
+    explanation: Wpisy, zdjęcia i komentarze zostają w sieci na długo i tworzą obraz osoby. Warto to sprawdzać i porządkować.
+
+  - id: information-licences-22
+    level: 2
+    question: Czy obraz znaleziony w Internecie bez podpisu autora jest wolny od praw autorskich?
+    answer: false
+    explanation: Prawo autorskie działa od chwili powstania utworu, nawet bez podpisu. Bez licencji nie wiadomo, na co pozwala autor.
+
+  - id: information-licences-23
+    level: 3
+    question: Czy zdjęcie gór z licencją CC0 wolno sprzedawać na pocztówkach bez podawania autora?
+    answer: true
+    explanation: CC0 oznacza, że autor zrzekł się praw w takim stopniu, w jakim pozwala na to prawo. Podanie autora jest wtedy dobrym zwyczajem.
+
+  - id: information-licences-24
+    level: 2
+    question: Szukasz zdjęcia żubra, które wolno przerobić i opublikować. Gdzie je znajdziesz?
+    answer: w Wikimedia Commons, po sprawdzeniu licencji
+    wrong:
+      - w wynikach wyszukiwarki, biorąc pierwsze zdjęcie
+      - na profilu fotografa, robiąc zrzut ekranu
+      - w sklepie ze zdjęciami, kopiując podgląd
+    explanation: To otwarty zasób, w którym przy każdym zdjęciu jest opis licencji. Wyszukiwarka pokazuje też zdjęcia chronione.
+
+  - id: information-licences-25
+    level: 2
+    question: 'Portal pisze: „Klub B ma kilka razy więcej fanów!”. Dlaczego ten wykres wprowadza w błąd?'
+    figure:
+      alt: 'Diagram słupkowy z osią pionową od 90 do 120. Słupek klubu A sięga 95, a słupek klubu B sięga 115'
+      box: [0, 90, 2, 120]
+      ratio: 0.6
+      axes: ['', tys. fanów]
+      step: [1, 5]
+      draw:
+        - { bars: { klub A: 95, klub B: 115 }, tone: accent }
+    answer: Oś pionowa zaczyna się od 90
+    wrong: [Pominięto na nim inne kluby, Powinien to być wykres liniowy, 'Oś podaje tysiące, a nie osoby']
+    explanation: 'Klub A ma 95 tys., a klub B 115 tys. fanów, czyli tylko o około jedną piątą więcej. Ucięta oś powiększa różnicę.'
+
+  - id: information-licences-26
+    level: 3
+    question: 'Artykuł z października pisze: „Chorych stale przybywa” i pokazuje tylko 3 ostatnie miesiące. Co widać na całym wykresie?'
+    figure:
+      alt: 'Wykres liniowy liczby zachorowań w miesiącach od 1 do 10. Kolejne wartości: 60, 55, 45, 40, 30, 25, 20, 15, 25, 35'
+      box: [1, 0, 10, 70]
+      ratio: 0.55
+      axes: [miesiąc, osoby]
+      step: [1, 10]
+      draw:
+        - { line: [[1, 60], [2, 55], [3, 45], [4, 40], [5, 30], [6, 25], [7, 20], [8, 15], [9, 25], [10, 35]], tone: accent }
+    answer: krótki wzrost po długim spadku
+    wrong: [stały wzrost od początku roku, najwięcej chorych w październiku, stały spadek od początku roku]
+    explanation: 'Od stycznia do sierpnia zachorowań ubywało, rosną dopiero od sierpnia. Wybór krótkiego fragmentu danych potrafi odwrócić wniosek.'
+
+  - id: information-licences-28
+    level: 2
+    question: 'Model językowy podał bardzo pewnym tonem datę bitwy i pomylił się o 100 lat. Dlaczego tak się dzieje?'
+    answer: 'układa prawdopodobny tekst, a nie sprawdza faktów'
+    wrong: ['celowo wprowadza w błąd, żeby sprawdzić czujność', 'kopiuje zawsze pierwszą stronę z wyszukiwarki', 'działa poprawnie tylko w języku angielskim']
+    explanation: 'Model przewiduje kolejne słowa na podstawie wzorców z danych. Ton nie mówi nic o prawdziwości, więc fakty trzeba sprawdzić w źródle.'

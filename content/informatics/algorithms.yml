@@ -1,0 +1,526 @@
+title: Algorytmy
+description: Podzielność, cyfry liczby, algorytm Euklidesa, wyszukiwanie, sortowanie i zapis dwójkowy.
+icon: 🔍
+
+examples:
+  - title: Algorytm Euklidesa
+    for: [algorithms-27, algorithms-08, algorithms-10, euclid-gcd, euclid-remainder]
+    problem: Znajdź NWD liczb 48 i 36, zastępując większą liczbę resztą z dzielenia.
+    steps:
+      - '$48 : 36$ to 1 reszty 12. Nowa para: 36 i 12.'
+      - '$36 : 12$ to 3 reszty 0. Kończymy.'
+      - NWD to ostatnia reszta różna od zera, czyli 12.
+    try:
+      problem: Znajdź NWD liczb 60 i 42 tym samym sposobem.
+      steps:
+        - '$60 : 42$ to 1 reszty 18. Nowa para: 42 i 18.'
+        - '$42 : 18$ to 2 reszty 6. Nowa para: 18 i 6.'
+        - '$18 : 6$ to 3 reszty 0, więc NWD to $\boxed{?}$'
+      answer: '6'
+      wrong:
+        - '18'
+        - '3'
+        - '12'
+      explanation: Ostatnia reszta różna od zera to 6. Liczba 18 dzieli tylko siebie, a nie 60 i 42.
+
+  - title: Sortowanie przez wybieranie
+    for: [algorithms-13, algorithms-29, algorithms-23]
+    problem: Posortuj rosnąco 5, 2, 8, 1. Najmniejszą z nieułożonych liczb zamieniaj z pierwszą nieułożoną.
+    steps:
+      - 'Najmniejsza jest 1. Zamieniamy ją z 5: 1, 2, 8, 5.'
+      - Wśród 2, 8, 5 najmniejsza jest 2. Już stoi na miejscu.
+      - 'Wśród 8, 5 najmniejsza jest 5. Zamieniamy: 1, 2, 5, 8.'
+    try:
+      problem: Sortujesz tak samo ciąg 7, 3, 9, 2. Co powstanie po pierwszej zamianie?
+      steps:
+        - Najmniejsza liczba to 2, a na początku stoi 7.
+        - Zamieniamy je miejscami i mamy $\boxed{?}$
+      answer: 2, 3, 9, 7
+      wrong:
+        - 2, 7, 3, 9
+        - 3, 7, 9, 2
+        - 2, 3, 7, 9
+      explanation: 'Zmieniają się tylko dwie liczby: 2 i 7. Reszta zostaje na swoich miejscach.'
+
+tasks:
+  - id: algorithms-01
+    level: 1
+    question: Algorytm oblicza pole prostokąta. Co jest danymi wejściowymi?
+    answer: długości dwóch boków
+    wrong:
+      - pole prostokąta
+      - wzór na pole prostokąta
+      - pole i obwód prostokąta
+    explanation: Dane to informacje, które trzeba podać na początku. Pole jest wynikiem, a wzór częścią algorytmu.
+
+  - id: algorithms-02
+    level: 1
+    question: Algorytm dostaje listę wzrostów uczniów i ma podać wzrost najwyższej osoby. Co jest wynikiem?
+    answer: jedna liczba z tej listy
+    wrong:
+      - cała lista wzrostów
+      - lista ułożona rosnąco
+      - liczba osób na liście
+    explanation: Specyfikacja mówi, co dostajemy i co mamy oddać. Tu oddajemy tylko największą liczbę.
+
+  - id: algorithms-03
+    level: 1
+    question: Jak sprawdzić, czy liczba n jest podzielna przez 7?
+    answer: reszta z dzielenia n przez 7 to 0
+    wrong:
+      - wynik dzielenia n przez 7 to 0
+      - reszta z dzielenia n przez 7 to 7
+      - reszta z dzielenia 7 przez n to 0
+    explanation: Liczba jest podzielna, gdy nic nie zostaje. Reszta z dzielenia przez 7 nigdy nie wynosi 7.
+
+  - id: algorithms-04
+    level: 1
+    question: Jak otrzymać cyfrę jedności liczby naturalnej n?
+    answer: wziąć resztę z dzielenia n przez 10
+    wrong:
+      - podzielić n przez 10 bez reszty
+      - wziąć resztę z dzielenia n przez 2
+      - odjąć od n liczbę 10 tylko jeden raz
+    explanation: 'Na przykład 347 : 10 to 34 reszty 7. Samo dzielenie bez reszty usuwa ostatnią cyfrę.'
+
+  - id: algorithms-26
+    level: 2
+    question: |-
+      ```
+      n = 507, k = 0
+      dopóki n > 0:
+        - zwiększ k o 1
+        - usuń z n ostatnią cyfrę
+      ```
+      Co oznacza k na końcu?
+    answer: 'liczbę cyfr liczby 507'
+    wrong:
+      - 'sumę cyfr liczby 507'
+      - 'ostatnią cyfrę liczby 507'
+      - 'największą cyfrę liczby 507'
+    explanation: 'Każdy obrót pętli usuwa jedną cyfrę i zwiększa k o 1, więc k = 3.'
+
+  - id: algorithms-06
+    level: 3
+    question: |-
+      ```
+      n = 123, w = 0
+      dopóki n > 0:
+        - pomnóż w przez 10
+        - dodaj do w ostatnią cyfrę n
+        - usuń z n ostatnią cyfrę
+      ```
+      Ile wynosi w na końcu?
+    answer: '321'
+    wrong:
+      - '123'
+      - '6'
+      - '3210'
+    explanation: Kolejno w = 3, 32, 321. Algorytm odwraca kolejność cyfr.
+
+  - id: algorithms-27
+    level: 2
+    question: 'Algorytm Euklidesa podał, że NWD dwóch liczb to 1. Co z tego wynika?'
+    answer: 'Ich jedyny wspólny dzielnik to 1'
+    wrong:
+      - 'Obie liczby są pierwsze'
+      - 'Jedna z nich jest równa 1'
+      - 'Obie liczby są nieparzyste'
+    explanation: 'Na przykład 8 i 9 mają NWD równe 1, choć żadna nie jest pierwsza, a jedna jest parzysta.'
+
+  - id: algorithms-08
+    level: 2
+    question: Kiedy kończy się algorytm Euklidesa w wersji z odejmowaniem?
+    answer: gdy obie liczby są równe
+    wrong:
+      - gdy jedna z liczb jest równa 1
+      - gdy różnica jest nieparzysta
+      - gdy obie liczby są parzyste
+    explanation: Odejmujemy mniejszą liczbę od większej, aż się zrównają. Ta wspólna wartość to NWD.
+
+  - id: algorithms-09
+    level: 3
+    question: |-
+      ```
+      a = 20, b = 8
+      dopóki liczby są różne, od większej odejmij mniejszą
+      ```
+      Ile odejmowań wykonasz?
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '5'
+    explanation: 'Kolejne pary: 12 i 8, 4 i 8, 4 i 4. NWD to 4.'
+
+  - id: algorithms-10
+    level: 2
+    question: Z 24 czerwonych i 36 niebieskich koralików robisz jednakowe zestawy. Nic nie może zostać. Jak obliczyć największą liczbę zestawów?
+    answer: znaleźć NWD liczb 24 i 36
+    wrong:
+      - znaleźć NWW liczb 24 i 36
+      - obliczyć różnicę 36 i 24
+      - podzielić sumę 24 i 36 przez 2
+    explanation: Liczba zestawów musi dzielić 24 i 36. Największa taka liczba to NWD, czyli 12.
+
+  - id: algorithms-11
+    level: 1
+    question: |-
+      Szukasz liczby 9, sprawdzając po kolei od lewej: 4, 7, 9, 2, 6.
+      Ile liczb sprawdzisz?
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '5'
+    explanation: Sprawdzasz 4, 7 i 9. Po znalezieniu możesz przerwać.
+
+  - id: algorithms-12
+    level: 2
+    question: Lista ma 50 liczb w przypadkowej kolejności. Szukanej liczby na niej nie ma. Ile liczb trzeba sprawdzić, żeby mieć pewność?
+    answer: '50'
+    wrong:
+      - '1'
+      - '25'
+      - '49'
+    explanation: Bez porządku liczba może być wszędzie, nawet na samym końcu, więc sprawdzamy wszystkie.
+
+  - id: algorithms-13
+    level: 2
+    question: 'Sortujesz rosnąco przez wybieranie: najmniejszą liczbę zamieniasz miejscami z pierwszą. Co powstanie po jednej zamianie z ciągu 6, 3, 8, 1?'
+    answer: 1, 3, 8, 6
+    wrong:
+      - 3, 6, 8, 1
+      - 1, 6, 3, 8
+      - 1, 3, 6, 8
+    explanation: Najmniejsza jest liczba 1. Zamienia się miejscami z 6, a 3 i 8 zostają tam, gdzie były.
+
+  - id: algorithms-29
+    level: 3
+    question: 'Sortujesz rosnąco przez wybieranie ciąg 5, 4, 1, 3, 2. Najmniejszą z nieułożonych liczb zamieniasz z pierwszą nieułożoną. Ułóż stany ciągu po kolejnych zamianach.'
+    order:
+      - '1, 4, 5, 3, 2'
+      - '1, 2, 5, 3, 4'
+      - '1, 2, 3, 5, 4'
+      - '1, 2, 3, 4, 5'
+    explanation: 'Zamieniasz kolejno: 1 z 5, 2 z 4, 3 z 5 i 4 z 5. Po każdej zamianie o jedną liczbę więcej stoi na swoim miejscu.'
+
+  - id: algorithms-15
+    level: 2
+    question: Zapamiętujesz pierwszą z 8 liczb i porównujesz ją z kolejnymi, żeby znaleźć najmniejszą. Ile porównań wykonasz?
+    answer: '7'
+    wrong:
+      - '8'
+      - '4'
+      - '16'
+    explanation: Pierwszej liczby nie ma z czym porównać, więc zostaje 7 pozostałych.
+
+  - id: algorithms-16
+    level: 3
+    question: |-
+      Algorytm szukania największej liczby:
+      ```
+      - m = 0
+      - dla każdej liczby: jeśli jest większa niż m, zapisz ją w m
+      - podaj m
+      ```
+      Dla których danych się pomyli?
+    answer: -5, -2, -9
+    wrong:
+      - 5, 2, 9
+      - 0, 3, 0
+      - -4, 0, 7
+    explanation: Żadna z liczb ujemnych nie jest większa od 0, więc wyjdzie 0. Lepiej zacząć od pierwszej liczby z danych.
+
+  - id: algorithms-17
+    level: 2
+    question: Zapamiętujesz pierwszą liczbę, a potem zmieniasz ją tylko wtedy, gdy trafisz na większą. Ile razy ją zmienisz dla danych 4, 9, 3, 9, 7?
+    answer: '1'
+    wrong:
+      - '2'
+      - '3'
+      - '4'
+    explanation: Zmiana jest tylko przy pierwszej dziewiątce. Druga nie jest większa od zapamiętanej.
+
+  - id: algorithms-18
+    level: 1
+    question: Jak zapiszesz liczbę 6 w systemie dwójkowym?
+    answer: '110'
+    wrong:
+      - '101'
+      - '111'
+      - '011'
+    explanation: 6 = 4 + 2, więc jedynki stoją na pozycjach o wartościach 4 i 2, a na końcu jest 0.
+
+  - id: algorithms-19
+    level: 2
+    question: Do liczby zapisanej dwójkowo jako 101 dopisujesz na końcu zero. Jak zmieni się jej wartość?
+    answer: wzrośnie dwa razy
+    wrong:
+      - wzrośnie dziesięć razy
+      - wzrośnie o jeden
+      - nie zmieni się
+    explanation: 101 to 5, a 1010 to 10. Dziesięć razy rosną liczby w systemie dziesiętnym.
+
+  - id: algorithms-20
+    level: 2
+    question: Jaką największą liczbę zapiszesz na 4 bitach, zaczynając liczenie od zera?
+    answer: '15'
+    wrong:
+      - '16'
+      - '8'
+      - '31'
+    explanation: Cztery jedynki to 8 + 4 + 2 + 1 = 15. Różnych liczb jest 16, ale pierwszą jest 0.
+
+  - id: algorithms-21
+    level: 1
+    question: W kodzie ASCII litera A ma numer 65, a kolejne litery alfabetu angielskiego mają kolejne numery. Jaki numer ma D?
+    answer: '68'
+    wrong:
+      - '67'
+      - '69'
+      - '4'
+    explanation: B to 66, C to 67, D to 68. Od A do D są 3 kroki, a nie 4.
+
+  - id: algorithms-22
+    level: 2
+    question: Dla n = 12 dokładnie jeden warunek jest prawdziwy. Który?
+    answer: n > 10 i n jest parzyste
+    wrong:
+      - n > 10 i n < 12
+      - n < 10 lub n > 12
+      - n jest nieparzyste lub n = 10
+    explanation: Przy „i” muszą być spełnione obie części. 12 nie jest mniejsze od 12 ani większe od 12.
+
+  - id: algorithms-23
+    level: 2
+    question: Czy zwykłe sortowanie przez wybieranie porównuje liczby także wtedy, gdy ciąg jest już posortowany?
+    answer: true
+    explanation: Algorytm nie wie z góry, że ciąg jest ułożony. W każdym kroku i tak szuka najmniejszej liczby.
+
+  - id: algorithms-24
+    level: 3
+    question: |-
+      ```
+      k = 0
+      dla każdej liczby i od 1 do 12: jeśli 12 dzieli się przez i, zwiększ k o 1
+      ```
+      Ile wynosi k na końcu?
+    answer: '6'
+    wrong:
+      - '4'
+      - '5'
+      - '12'
+    explanation: 'Algorytm liczy dzielniki 12: 1, 2, 3, 4, 6, 12. Łatwo pominąć 1 albo samą dwunastkę.'
+
+  - id: algorithms-25
+    level: 2
+    question: Co wypisze algorytm z tego schematu?
+    figure:
+      alt: 'Schemat blokowy: n = 17. Czy n jest większe od 4? Jeśli tak, n zmniejsza się o 5 i wracamy do pytania. Jeśli nie, wypisz n'
+      box: [0, 0, 10, 8.4]
+      ratio: 0.8
+      draw:
+        - { line: [[1.5, 8.3], [4.5, 8.3], [4.5, 7.1], [1.5, 7.1], [1.5, 8.3]] }
+        - { line: [[3, 7.1], [3, 5.6]], arrow: true }
+        - { line: [[3, 5.6], [5, 4.3], [3, 3], [1, 4.3], [3, 5.6]] }
+        - { line: [[5, 4.3], [6.5, 4.3]], arrow: true }
+        - { line: [[6.5, 4.9], [9.9, 4.9], [9.9, 3.7], [6.5, 3.7], [6.5, 4.9]] }
+        - { line: [[8.2, 4.9], [8.2, 6.3], [3, 6.3]], arrow: true }
+        - { line: [[3, 3], [3, 1.4]], arrow: true }
+        - { line: [[1.3, 1.4], [4.7, 1.4], [4.7, 0.2], [1.3, 0.2], [1.3, 1.4]] }
+        - { text: [3, 7.7], is: n = 17 }
+        - { text: [3, 4.3], is: n > 4 }
+        - { text: [8.2, 4.3], is: n = n − 5 }
+        - { text: [3, 0.8], is: wypisz n }
+        - { text: [5.7, 4.9], is: tak }
+        - { text: [3.8, 2.3], is: nie }
+    answer: '2'
+    wrong: ['7', '4', '-3']
+    explanation: 'Kolejne wartości to 17, 12, 7 i 2. Liczba 7 jest jeszcze większa od 4, więc pętla wykona się dla niej ostatni raz.'
+
+  - id: algorithms-30
+    level: 2
+    question: 'Ułóż algorytm, który podaje najmniejszą liczbę z listy.'
+    code: true
+    order:
+      - 'm = pierwsza liczba z listy'
+      - 'dla każdej kolejnej liczby x:'
+      - '  jeśli x < m:'
+      - '    zapisz x w m'
+      - 'podaj m'
+    explanation: 'Najpierw m dostaje wartość, bo inaczej nie ma z czym porównać. Wynik podajesz dopiero po przejrzeniu całej listy.'
+
+  - id: algorithms-28
+    level: 2
+    question: 'Ułóż algorytm, który zamienia liczbę n na zapis dwójkowy.'
+    code: true
+    order:
+      - 'dopóki n > 0:'
+      - '  zapisz resztę z n : 2'
+      - '  podziel n przez 2 bez reszty'
+      - 'odczytaj reszty od końca'
+    explanation: 'Resztę zapisujesz przed dzieleniem, bo potem n jest już inne. Ostatnia reszta to pierwsza cyfra wyniku.'
+
+generators:
+  - id: euclid-gcd
+    params: {g: [2, 15]}
+    variants:
+      - {p: '3', q: '2'}
+      - {p: '5', q: '3'}
+      - {p: '4', q: '3'}
+      - {p: '5', q: '2'}
+      - {p: '7', q: '4'}
+      - {p: '7', q: '5'}
+      - {p: '8', q: '3'}
+      - {p: '5', q: '4'}
+    compute: {a: g*p, b: g*q}
+    question: Znajdź NWD liczb <a> i <b> algorytmem Euklidesa.
+    answer: g
+    wrong: [2*g, 3*g, g + 1, g*q, g*(p - q), g*p*q]
+    option: <value>
+    explanation: 'Obie liczby dzielą się przez <g>: <a> = <g> · <p> i <b> = <g> · <q>. Liczby <p> i <q> nie mają już wspólnego dzielnika większego od 1.'
+
+  - id: euclid-remainder
+    params: {b: [6, 15], k: [2, 6], r: [1, 5]}
+    compute: {a: b*k + r}
+    question: Algorytm Euklidesa dla liczb <a> i <b> zastępuje większą liczbę resztą z dzielenia. Jaka to reszta?
+    answer: r
+    wrong: [k, b - r, a - b, r + 1, k + r, b]
+    option: <value>
+    explanation: <a> = <k> · <b> + <r>, więc zostaje <r>. Reszta jest zawsze mniejsza od <b>.
+
+  - id: digit-sum
+    params: {h: [1, 9], t: [1, 9], u: [1, 9]}
+    compute: {n: 100*h + 10*t + u, s: h + t + u}
+    question: |-
+      ```
+      n = <n>, s = 0
+      dopóki n > 0:
+        - dodaj do s ostatnią cyfrę n
+        - usuń z n ostatnią cyfrę
+      ```
+      Ile wynosi s na końcu?
+    answer: s
+    wrong: [h + t, t + u, u, s + 1, s - 1, s + 10]
+    option: <value>
+    explanation: 'Algorytm dodaje wszystkie cyfry od końca: <u> + <t> + <h> = <s>.'
+
+  - id: binary-to-decimal
+    params: {}
+    variants:
+      - {x: '1001', w: '9', z: '9', j: '2', opis: 8 + 1}
+      - {x: '1010', w: '10', z: '5', j: '2', opis: 8 + 2}
+      - {x: '1100', w: '12', z: '3', j: '2', opis: 8 + 4}
+      - {x: '1110', w: '14', z: '7', j: '3', opis: 8 + 4 + 2}
+      - {x: '10010', w: '18', z: '9', j: '2', opis: 16 + 2}
+      - {x: '10011', w: '19', z: '25', j: '3', opis: 16 + 2 + 1}
+      - {x: '10100', w: '20', z: '5', j: '2', opis: 16 + 4}
+      - {x: '10101', w: '21', z: '21', j: '3', opis: 16 + 4 + 1}
+      - {x: '10110', w: '22', z: '13', j: '3', opis: 16 + 4 + 2}
+      - {x: '11001', w: '25', z: '19', j: '3', opis: 16 + 8 + 1}
+      - {x: '11010', w: '26', z: '11', j: '3', opis: 16 + 8 + 2}
+      - {x: '11100', w: '28', z: '7', j: '3', opis: 16 + 8 + 4}
+    question: Jaką liczbą dziesiętną jest dwójkowe <x>?
+    answer: w
+    wrong: [z, j, w + 1, w - 1, w*2, w + 2]
+    option: <value>
+    explanation: 'Pozycje od prawej mają wartości 1, 2, 4, 8, 16. Dodajemy te, przy których stoi jedynka: <opis> = <w>.'
+
+  - id: algorithms-flow-sum
+    params: {m: [3, 9]}
+    compute: {n: m - 1, w: m*(m - 1)/2}
+    question: 'Co wypisze algorytm z tego schematu?'
+    figure:
+      alt: 'Schemat blokowy: i = 1, s = 0. Czy i jest mniejsze od <m>? Jeśli tak: dodaj i do s, zwiększ i o 1 i wróć do pytania. Jeśli nie: wypisz s'
+      box: [0, 0.8, 10, 8.1]
+      draw:
+        - { line: [[1.1, 6.5], [4.5, 6.5], [4.5, 8], [1.1, 8], [1.1, 6.5]] }
+        - { text: [2.8, 7.53], is: 'i = 1' }
+        - { text: [2.8, 6.97], is: 's = 0' }
+        - { line: [[2.8, 6.5], [2.8, 5.4]], arrow: true }
+        - { line: [[0.7, 4.3], [2.8, 5.4], [4.9, 4.3], [2.8, 3.2], [0.7, 4.3]] }
+        - { text: [2.8, 4.3], is: 'i < <m>' }
+        - { line: [[4.9, 4.3], [6.2, 4.3]], arrow: true }
+        - { text: [5.4, 4.8], is: 'tak' }
+        - { line: [[6.2, 3.55], [9.8, 3.55], [9.8, 5.05], [6.2, 5.05], [6.2, 3.55]] }
+        - { text: [8, 4.58], is: 's = s + i' }
+        - { text: [8, 4.02], is: 'i = i + 1' }
+        - { line: [[8, 5.05], [8, 6], [2.8, 6]], arrow: true }
+        - { line: [[2.8, 3.2], [2.8, 1.9]], arrow: true }
+        - { text: [3.45, 2.6], is: 'nie' }
+        - { line: [[1.1, 0.92], [4.5, 0.92], [4.5, 1.88], [1.1, 1.88], [1.1, 0.92]] }
+        - { text: [2.8, 1.4], is: wypisz s }
+    answer: w
+    wrong: [w + m, w - n, m, w + m + m + 1, w + 1]
+    option: '<value>'
+    explanation: 'Do s dodajemy liczby od 1 do <n>, razem <w>. Dla i = <m> warunek jest już fałszywy, więc <m> nie zostanie dodane.'
+
+  - id: algorithms-flow-count
+    params: {d: [3, 7], q: [3, 7], r: [0, 2]}
+    compute: {n: d*q - r, e: 0 - r}
+    question: 'Co wypisze algorytm z tego schematu?'
+    figure:
+      alt: 'Schemat blokowy: n = <n>, k = 0. Czy n jest większe od 0? Jeśli tak: odejmij <d> od n, zwiększ k o 1 i wróć do pytania. Jeśli nie: wypisz k'
+      box: [0, 0.8, 10, 8.1]
+      draw:
+        - { line: [[1.1, 6.5], [4.5, 6.5], [4.5, 8], [1.1, 8], [1.1, 6.5]] }
+        - { text: [2.8, 7.53], is: 'n = <n>' }
+        - { text: [2.8, 6.97], is: 'k = 0' }
+        - { line: [[2.8, 6.5], [2.8, 5.4]], arrow: true }
+        - { line: [[0.7, 4.3], [2.8, 5.4], [4.9, 4.3], [2.8, 3.2], [0.7, 4.3]] }
+        - { text: [2.8, 4.3], is: 'n > 0' }
+        - { line: [[4.9, 4.3], [6.2, 4.3]], arrow: true }
+        - { text: [5.4, 4.8], is: 'tak' }
+        - { line: [[6.2, 3.55], [9.8, 3.55], [9.8, 5.05], [6.2, 5.05], [6.2, 3.55]] }
+        - { text: [8, 4.58], is: 'n = n − <d>' }
+        - { text: [8, 4.02], is: 'k = k + 1' }
+        - { line: [[8, 5.05], [8, 6], [2.8, 6]], arrow: true }
+        - { line: [[2.8, 3.2], [2.8, 1.9]], arrow: true }
+        - { text: [3.45, 2.6], is: 'nie' }
+        - { line: [[1.1, 0.92], [4.5, 0.92], [4.5, 1.88], [1.1, 1.88], [1.1, 0.92]] }
+        - { text: [2.8, 1.4], is: wypisz k }
+    answer: q
+    wrong: [q - 1, q + 1, -r, n, q + 2]
+    option: '<value>'
+    explanation: 'Zmienna k liczy odejmowania. Po <q> odejmowaniach n wynosi <e>, czyli nie jest już większe od 0. Pytanie jest o k, a nie o n.'
+
+  - id: algorithms-lamps
+    params: {}
+    variants:
+      - {a: '1', b: '0', c: '0', d: '1', e: '0'}
+      - {a: '1', b: '0', c: '1', d: '0', e: '0'}
+      - {a: '1', b: '1', c: '0', d: '0', e: '0'}
+      - {a: '1', b: '0', c: '1', d: '1', e: '0'}
+      - {a: '1', b: '1', c: '0', d: '1', e: '0'}
+      - {a: '1', b: '1', c: '0', d: '0', e: '1'}
+      - {a: '1', b: '0', c: '0', d: '1', e: '1'}
+      - {a: '1', b: '0', c: '1', d: '1', e: '1'}
+      - {a: '1', b: '1', c: '1', d: '0', e: '1'}
+      - {a: '0', b: '1', c: '0', d: '1', e: '1'}
+      - {a: '0', b: '1', c: '1', d: '0', e: '1'}
+      - {a: '0', b: '1', c: '1', d: '1', e: '0'}
+      - {a: '1', b: '1', c: '1', d: '0', e: '0'}
+      - {a: '1', b: '1', c: '0', d: '1', e: '1'}
+      - {a: '0', b: '1', c: '0', d: '0', e: '1'}
+      - {a: '0', b: '1', c: '0', d: '1', e: '0'}
+    compute: {w: 16*a + 8*b + 4*c + 2*d + e, v: a + 2*b + 4*c + 8*d + 16*e, z: a + b + c + d + e}
+    question: 'Lampka z kółkiem w środku świeci i oznacza 1, a zgaszona oznacza 0. Jaką liczbę dziesiętną zapisano lampkami w systemie dwójkowym?'
+    figure:
+      alt: 'Pięć lampek w rzędzie. Od lewej ich stan, gdzie 1 to świeci, a 0 to zgaszona: <a>, <b>, <c>, <d>, <e>'
+      box: [0, 0.1, 8.8, 1.5]
+      draw:
+        - { circle: [1, 0.8, 0.55] }
+        - { circle: [1, 0.8, a*0.3], fill: true }
+        - { circle: [2.7, 0.8, 0.55] }
+        - { circle: [2.7, 0.8, b*0.3], fill: true }
+        - { circle: [4.4, 0.8, 0.55] }
+        - { circle: [4.4, 0.8, c*0.3], fill: true }
+        - { circle: [6.1, 0.8, 0.55] }
+        - { circle: [6.1, 0.8, d*0.3], fill: true }
+        - { circle: [7.8, 0.8, 0.55] }
+        - { circle: [7.8, 0.8, e*0.3], fill: true }
+    answer: w
+    wrong: [v, z, 2*w, w + 1, w - 1]
+    option: '<value>'
+    explanation: 'Od prawej lampki są warte 1, 2, 4, 8 i 16. Suma wartości tych, które świecą, to <w>.'

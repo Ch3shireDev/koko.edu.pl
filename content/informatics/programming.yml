@@ -1,0 +1,611 @@
+title: Programowanie
+description: 'Python: zmienne, warunki, pętle, funkcje i listy.'
+icon: 🐍
+requires: [algorithms]
+
+examples:
+  - title: Pętla for z range
+    for: [programming-09, programming-10, programming-17, programming-21, py-range-sum]
+    problem: |-
+      Co wypisze program?
+      ```
+      x = 1
+      for i in range(4): x = x + i
+      print(x)
+      ```
+    steps:
+      - range(4) daje kolejno 0, 1, 2, 3. Liczby 4 nie ma.
+      - 'x zmienia się tak: 1, 2, 4, 7.'
+      - Program wypisze 7.
+    try:
+      problem: |-
+        Co wypisze program?
+        ```
+        x = 2
+        for i in range(3): x = x + i
+        print(x)
+        ```
+      steps:
+        - Zmienna i przyjmuje wartości 0, 1, 2.
+        - $2 + 0 + 1 + 2 = \boxed{?}$
+      answer: '5'
+      wrong:
+        - '3'
+        - '8'
+        - '6'
+      explanation: Startujemy od 2 i dodajemy 0, 1 oraz 2. Liczby 3 już nie dodajemy.
+
+  - title: Indeksy listy
+    for: [programming-15, programming-25, programming-26, py-list-index]
+    problem: |-
+      Co wypisze program?
+      ```
+      t = [4, 7, 2, 9]
+      print(t[1] + t[3])
+      ```
+    steps:
+      - Indeksy liczymy od 0, więc t[0] to 4, a t[1] to 7.
+      - t[3] to czwarty element, czyli 9.
+      - $7 + 9 = 16$.
+    try:
+      problem: |-
+        Co wypisze program?
+        ```
+        t = [5, 8, 3, 6]
+        print(t[0] + t[2])
+        ```
+      steps:
+        - t[0] to 5, a t[2] to 3.
+        - $5 + 3 = \boxed{?}$
+      answer: '8'
+      wrong:
+        - '13'
+        - '14'
+        - '2'
+      explanation: Pierwszy element ma indeks 0, więc t[2] jest trzeci.
+
+tasks:
+  - id: programming-01
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      a = 5
+      b = a
+      a = 8
+      print(b)
+      ```
+    answer: '5'
+    wrong:
+      - '8'
+      - '13'
+      - a
+    explanation: Zmienna b dostała wartość 5 i późniejsza zmiana a już na nią nie wpływa.
+
+  - id: programming-02
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      x = 7
+      x = x + 2
+      x = x * 2
+      print(x)
+      ```
+    answer: '18'
+    wrong:
+      - '11'
+      - '14'
+      - '9'
+    explanation: Najpierw x = 9, potem 9 * 2 = 18. Instrukcje wykonują się z góry na dół.
+
+  - id: programming-28
+    level: 1
+    question: 'Który warunek sprawdza, czy liczba n jest parzysta?'
+    answer: 'n % 2 == 0'
+    wrong:
+      - 'n // 2 == 0'
+      - 'n % 2 == 1'
+      - 'n / 2 == 2'
+    explanation: 'Znak % daje resztę z dzielenia, a liczba parzysta dzieli się przez 2 bez reszty.'
+
+  - id: programming-04
+    level: 3
+    question: Dana jest liczba n = 472. Która instrukcja wypisze jej cyfrę dziesiątek?
+    answer: print(n // 10 % 10)
+    wrong:
+      - print(n % 10 // 10)
+      - print(n % 100)
+      - print(n // 100 % 10)
+    explanation: n // 10 to 47, a reszta z dzielenia 47 przez 10 to 7. Zapis n // 100 % 10 daje cyfrę setek.
+
+  - id: programming-05
+    level: 2
+    question: |-
+      Użytkownik wpisuje 2, a potem 3. Co wypisze program?
+      ```
+      a = input()
+      b = input()
+      print(a + b)
+      ```
+    answer: '23'
+    wrong:
+      - '5'
+      - '6'
+      - 2 + 3
+    explanation: Funkcja input() zwraca tekst, a dodawanie tekstów je skleja. Do liczenia potrzebne jest int().
+
+  - id: programming-06
+    level: 2
+    question: Która instrukcja wczyta od użytkownika liczbę całkowitą do zmiennej a?
+    answer: a = int(input())
+    wrong:
+      - a = input(int)
+      - a = input()
+      - int(a) = input()
+    explanation: input() daje tekst, a int() zamienia go na liczbę. Wynik zapisujemy w zmiennej po lewej stronie.
+
+  - id: programming-07
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      x = 10
+      if x > 10: print('tak')
+      else: print('nie')
+      ```
+    answer: nie
+    wrong:
+      - tak
+      - tak i nie
+      - nic
+    explanation: 10 nie jest większe od 10, więc wykonuje się część po else.
+
+  - id: programming-08
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      p = 75
+      if p >= 50: print('3')
+      elif p >= 70: print('4')
+      else: print('2')
+      ```
+    answer: '3'
+    wrong:
+      - '4'
+      - '2'
+      - 3 i 4
+    explanation: Program wybiera pierwszy prawdziwy warunek i pomija resztę. Próg 70 powinien stać przed 50.
+
+  - id: programming-09
+    level: 1
+    question: |-
+      Jaką liczbę program wypisze jako ostatnią?
+      ```
+      for i in range(1, 5):
+        print(i)
+      ```
+    answer: '4'
+    wrong:
+      - '5'
+      - '1'
+      - '3'
+    explanation: range(1, 5) daje 1, 2, 3, 4. Liczba podana na końcu już się nie liczy.
+
+  - id: programming-10
+    level: 3
+    question: |-
+      Ile razy wykona się print?
+      ```
+      for i in range(2, 10, 3): print(i)
+      ```
+    answer: '3'
+    wrong:
+      - '8'
+      - '2'
+      - '4'
+    explanation: Zmienna i przyjmuje wartości 2, 5 i 8. Następna byłaby 11, ale to już poza zakresem.
+
+  - id: programming-11
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      x = 20
+      while x > 5: x = x - 4
+      print(x)
+      ```
+    answer: '4'
+    wrong:
+      - '8'
+      - '5'
+      - '0'
+    explanation: 'Kolejno: 16, 12, 8, 4. Przy 8 warunek jest jeszcze prawdziwy, więc odejmujemy ostatni raz.'
+
+  - id: programming-12
+    level: 3
+    question: |-
+      Co się stanie po uruchomieniu?
+      ```
+      x = 1
+      while x != 10: x = x + 2
+      print(x)
+      ```
+    answer: Pętla nigdy się nie skończy
+    wrong:
+      - Program wypisze liczbę 10
+      - Program wypisze liczbę 11
+      - Program zgłosi błąd w pętli
+    explanation: x przyjmuje wartości 3, 5, 7, 9, 11 i omija 10. Warunek x < 10 zatrzymałby pętlę.
+
+  - id: programming-13
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      def f(a): return a * 2
+      print(f(3) + 1)
+      ```
+    answer: '7'
+    wrong:
+      - '8'
+      - '6'
+      - '5'
+    explanation: Funkcja zwraca 6, a dopiero potem dodajemy 1. Wynik 8 dałoby f(3 + 1).
+
+  - id: programming-14
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      def f(a): return a + 1
+      x = 5
+      f(x)
+      print(x)
+      ```
+    answer: '5'
+    wrong:
+      - '6'
+      - '7'
+      - '1'
+    explanation: Funkcja zwróciła 6, ale nikt tego nie zapisał. Trzeba napisać x = f(x).
+
+  - id: programming-15
+    level: 2
+    question: |-
+      Co się stanie po uruchomieniu?
+      ```
+      t = [3, 5, 7]
+      print(t[3])
+      ```
+    answer: 'zgłosi błąd: zły indeks'
+    wrong:
+      - wypisze 7, ostatni element
+      - wypisze 5, środkowy element
+      - wypisze 3, pierwszy element
+    explanation: Indeksy zaczynają się od 0, więc ostatni element to t[2]. Elementu t[3] nie ma.
+
+  - id: programming-16
+    level: 2
+    question: |-
+      Zmienna m ma pierwszy element listy t. Czego brakuje, żeby na końcu m było największą liczbą?
+      ```
+      for x in t:
+        ???
+      ```
+    answer: 'if x > m: m = x'
+    wrong:
+      - 'if x > m: x = m'
+      - 'if x < m: m = x'
+      - 'if m > x: x = m'
+    explanation: Gdy trafimy na liczbę większą od m, zapisujemy ją w m. Zapis x = m niczego nie zapamiętuje.
+
+  - id: programming-17
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      t = [4, 7, 10, 3, 8]
+      k = 0
+      for x in t:
+        if x % 2 == 0: k = k + 1
+      print(k)
+      ```
+    answer: '3'
+    wrong:
+      - '2'
+      - '22'
+      - '5'
+    explanation: 'Program liczy elementy parzyste: 4, 10 i 8. Sumę 22 dałoby k = k + x.'
+
+  - id: programming-18
+    level: 1
+    question: Który warunek sprawdza, czy wiek jest od 13 do 19 włącznie?
+    answer: wiek >= 13 and wiek <= 19
+    wrong:
+      - wiek >= 13 or wiek <= 19
+      - wiek > 13 and wiek < 19
+      - wiek <= 13 and wiek >= 19
+    explanation: Obie części muszą być prawdziwe, więc and. Warunek z or spełnia każda liczba.
+
+  - id: programming-19
+    level: 1
+    question: |-
+      Program zgłasza błąd w linii:
+      ```
+      if x = 5: print(x)
+      ```
+      Co trzeba poprawić?
+    answer: zamienić = na ==
+    wrong:
+      - zamienić = na =>
+      - dodać nawias po if
+      - usunąć dwukropek
+    explanation: Jeden znak = zapisuje wartość w zmiennej, a dwa znaki == porównują.
+
+  - id: programming-20
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      a, b = 36, 24
+      while a != b:
+        if a > b: a = a - b
+        else: b = b - a
+      print(a)
+      ```
+    answer: '12'
+    wrong:
+      - '6'
+      - '24'
+      - '0'
+    explanation: 'To algorytm Euklidesa z odejmowaniem: 36 i 24, potem 12 i 24, na końcu 12 i 12.'
+
+  - id: programming-21
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      s = 0
+      for i in range(1, 4): s = s + i * i
+      print(s)
+      ```
+    answer: '14'
+    wrong:
+      - '30'
+      - '36'
+      - '6'
+    explanation: Dodajemy 1 + 4 + 9 = 14. Wynik 30 wychodzi, gdy błędnie doliczymy jeszcze 4 * 4.
+
+  - id: programming-22
+    level: 2
+    question: |-
+      Żółw rysuje trójkąt równoboczny. O ile stopni ma skręcać?
+      ```
+      for i in range(3):
+        forward(100)
+        right(?)
+      ```
+    answer: '120'
+    wrong:
+      - '60'
+      - '90'
+      - '180'
+    explanation: 'Żółw obraca się razem o 360 stopni, więc 360 : 3 = 120. Kąt 60 stopni jest wewnątrz trójkąta.'
+
+  - id: programming-23
+    level: 1
+    question: Czy instrukcje po else wykonają się, gdy warunek po if jest prawdziwy?
+    answer: false
+    explanation: Program wykonuje tylko jedną z dwóch części. Ta po else jest dla fałszywego warunku.
+
+  - id: programming-24
+    level: 2
+    question: W programie pięć razy powtarza się ten sam fragment obliczeń, ale za każdym razem dla innych liczb. Jak najlepiej go skrócić?
+    answer: napisać funkcję z parametrami
+    wrong:
+      - skopiować fragment jeszcze raz
+      - wpisać wszystkie liczby na stałe
+      - połączyć pięć fragmentów w jedną linię
+    explanation: Funkcję piszesz raz, a wywołujesz z różnymi liczbami. Błąd też poprawiasz tylko w jednym miejscu.
+
+  - id: programming-25
+    level: 1
+    question: 'Strzałka wskazuje element listy t. Jak go odczytasz?'
+    figure:
+      alt: 'Lista t w sześciu pudełkach: 12, 7, 30, 5, 18, 9. Strzałka wskazuje liczbę 5'
+      box: [0, -1.6, 10.8, 1]
+      draw:
+        - { line: [[0, 0], [10.8, 0], [10.8, 1], [0, 1]], tone: muted }
+        - { line: [[0, 0], [0, 1], [1.8, 1], [1.8, 0], [3.6, 0], [3.6, 1], [5.4, 1], [5.4, 0], [7.2, 0], [7.2, 1], [9, 1], [9, 0], [10.8, 0], [10.8, 1]], tone: muted }
+        - { text: [0.9, 0.5], is: '12' }
+        - { text: [2.7, 0.5], is: '7' }
+        - { text: [4.5, 0.5], is: '30' }
+        - { text: [6.3, 0.5], is: '5' }
+        - { text: [8.1, 0.5], is: '18' }
+        - { text: [9.9, 0.5], is: '9' }
+        - { line: [[6.3, -1.5], [6.3, -0.1]], arrow: true, tone: accent }
+    answer: 't[3]'
+    wrong: ['t[4]', 't[5]', 't[2]']
+    explanation: 'Numery zaczynają się od 0, więc czwarty element ma numer 3. Liczba 5 to wartość, a nie numer.'
+
+  - id: programming-26
+    level: 3
+    question: |-
+      Tak wygląda lista list p, wiersz po wierszu. Co wypisze program?
+      ```
+      print(p[1][2])
+      ```
+    figure:
+      alt: 'Tablica liter, 3 wiersze i 4 kolumny. Pierwszy wiersz: K, O, T, A. Drugi: M, S, E, R. Trzeci: P, L, U, W'
+      box: [0, 0, 6, 3.6]
+      draw:
+        - { line: [[0, 0], [6, 0], [6, 1.2], [0, 1.2], [0, 2.4], [6, 2.4], [6, 3.6], [0, 3.6]], tone: muted }
+        - { line: [[0, 0], [0, 3.6], [1.5, 3.6], [1.5, 0], [3, 0], [3, 3.6], [4.5, 3.6], [4.5, 0], [6, 0], [6, 3.6]], tone: muted }
+        - { text: [0.75, 3], is: K }
+        - { text: [2.25, 3], is: O }
+        - { text: [3.75, 3], is: T }
+        - { text: [5.25, 3], is: A }
+        - { text: [0.75, 1.8], is: M }
+        - { text: [2.25, 1.8], is: S }
+        - { text: [3.75, 1.8], is: E }
+        - { text: [5.25, 1.8], is: R }
+        - { text: [0.75, 0.6], is: P }
+        - { text: [2.25, 0.6], is: L }
+        - { text: [3.75, 0.6], is: U }
+        - { text: [5.25, 0.6], is: W }
+    answer: E
+    wrong: [L, O, S]
+    explanation: 'p[1] to drugi wiersz, bo liczymy od 0, a [2] to trzecia litera w tym wierszu. L wyjdzie po zamianie wiersza z kolumną.'
+
+  - id: programming-27
+    level: 2
+    question: |-
+      Żółw startuje w kropce i patrzy w prawo. Co wpisać zamiast ???
+      ```
+      for i in range(3):
+          forward(50)
+          left(90)
+          forward(50)
+          ???
+      ```
+    figure:
+      alt: 'Schodki z trzech stopni. Od kropki: w prawo, w górę, w prawo, w górę, w prawo, w górę'
+      box: [0, 0, 8, 3.2]
+      draw:
+        - { line: [[2.4, 0.1], [3.4, 0.1], [3.4, 1.1], [4.4, 1.1], [4.4, 2.1], [5.4, 2.1], [5.4, 3.1]], tone: accent }
+        - { dot: [2.4, 0.1] }
+    answer: right(90)
+    wrong: [left(90), right(45), left(180)]
+    explanation: 'Po kresce w górę żółw musi znowu patrzeć w prawo, więc skręca w prawo o 90 stopni. Z left(90) narysowałby kwadrat.'
+
+  - id: programming-31
+    level: 1
+    question: 'Ułóż program, który zamienia miejscami wartości a i b.'
+    code: true
+    order:
+      - 'c = a'
+      - 'a = b'
+      - 'b = c'
+    explanation: 'Zmienna c przechowuje starą wartość a. Bez niej instrukcja a = b skasowałaby ją na zawsze.'
+
+  - id: programming-29
+    level: 2
+    question: 'Ułóż program, który wypisze średnią liczb z listy t.'
+    code: true
+    order:
+      - 's = 0'
+      - 'for x in t:'
+      - '  s = s + x'
+      - 'print(s / len(t))'
+    explanation: 'Suma musi mieć wartość 0 przed pętlą, a dzielenie wystarczy raz, gdy suma jest gotowa.'
+
+  - id: programming-30
+    level: 3
+    question: 'Zmienna n ma liczbę naturalną większą od 0. Ułóż program, który wypisze sumę jej cyfr.'
+    code: true
+    order:
+      - 's = 0'
+      - 'while n > 0:'
+      - '  s = s + n % 10'
+      - '  n = n // 10'
+      - 'print(s)'
+    explanation: 'Najpierw dodajesz ostatnią cyfrę, potem ją odcinasz. W odwrotnej kolejności cyfra jedności by przepadła.'
+
+  - id: programming-32
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      x = 5
+      for i in range(3):
+        x = x * i
+      print(x)
+      ```
+    answer: '0'
+    wrong: ['5', '10', '30']
+    explanation: 'Zmienna i przyjmuje wartości 0, 1, 2. Pierwsze mnożenie przez 0 zeruje x i dalej nic tego nie zmieni.'
+
+  - id: programming-33
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      t = [3, 8, 5]
+      m = t[0]
+      for x in t:
+        if x < m:
+          m = x
+        print(m, end=' ')
+      ```
+    answer: '3 3 3'
+    wrong: ['3 8 5', '3', '3 3 5']
+    explanation: 'Instrukcja print jest wewnątrz pętli, więc wykona się dla każdego elementu. Zmienna m trzyma najmniejszą dotychczas liczbę.'
+
+  - id: programming-34
+    level: 2
+    question: 'Który warunek jest prawdziwy tylko dla liczb większych od 10 i mniejszych od 20?'
+    answer: 'x > 10 and x < 20'
+    wrong: ['x > 10 or x < 20', 'x > 10 and x > 20', 'not x > 10 and x < 20']
+    explanation: 'Oba warunki muszą zachodzić naraz, więc łączy je and. Warunek z or jest prawdziwy dla każdej liczby.'
+
+generators:
+  - id: py-range-sum
+    params: {a: [1, 15], n: [3, 8]}
+    compute: {m: n - 1, p: n*(n - 1)/2, w: a + n*(n - 1)/2}
+    question: |-
+      Co wypisze program?
+      ```
+      s = <a>
+      for i in range(<n>): s = s + i
+      print(s)
+      ```
+    answer: w
+    wrong: [w + n, w - a, a + n, w - 1, w + 1, a + n*n]
+    option: <value>
+    explanation: Zmienna i przyjmuje wartości od 0 do <m>. Ich suma to <p>, a <a> + <p> = <w>.
+
+  - id: py-div-mod
+    params: {b: [6, 12], k: [2, 9], r: [1, 5]}
+    variants:
+      - {op: //, d: '1'}
+      - {op: '%', d: '0'}
+    compute: {a: b*k + r, w: d*k + (1 - d)*r, v: d*r + (1 - d)*k}
+    question: |-
+      Co wypisze program?
+      ```
+      print(<a> <op> <b>)
+      ```
+    answer: w
+    wrong: [v, b - r, w + 1, k + r, w + 2, b]
+    option: <value>
+    explanation: <a> = <k> * <b> + <r>. Znak // daje <k> (ile razy się mieści), a znak % daje <r> (resztę).
+
+  - id: py-function-call
+    params: {c: [2, 5], x: [2, 9], y: [2, 9]}
+    compute: {p: c*y, w: x + c*y}
+    question: |-
+      Co wypisze program?
+      ```
+      def f(a, b): return a + <c> * b
+      print(f(<x>, <y>))
+      ```
+    answer: w
+    wrong: [(x + c)*y, y + c*x, x + c + y, c*y, w + c, w - 1]
+    option: <value>
+    explanation: 'a = <x>, b = <y>. Najpierw mnożenie: <c> * <y> = <p>, potem <x> + <p> = <w>.'
+
+  - id: py-list-index
+    params: {x: [1, 9], p: [1, 5], q: [1, 5], r: [1, 5]}
+    compute: {k: x + p + q + r, l: x + p, m: x + p + q, n: x, w: 2*x + 2*p + q}
+    question: |-
+      Co wypisze program?
+      ```
+      t = [<k>, <l>, <m>, <n>]
+      print(t[1] + t[2])
+      ```
+    answer: w
+    wrong: [k + l, m + n, k + m, l + n, k + n + 1]
+    option: <value>
+    explanation: Indeksy zaczynają się od 0, więc t[1] = <l>, a t[2] = <m>. Razem <w>.

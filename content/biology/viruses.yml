@@ -1,0 +1,295 @@
+title: Wirusy
+description: Cykle infekcyjne, retrowirusy i profilaktyka.
+icon: 🦠
+
+examples:
+  - title: Kolejność w cyklu litycznym
+    for: [viruses-04, viruses-21]
+    problem: 'W jakiej kolejności zachodzą etapy: składanie, wnikanie, liza, namnażanie materiału genetycznego?'
+    steps:
+      - 'Wirus najpierw wprowadza kwas nukleinowy: wnikanie.'
+      - Potem komórka kopiuje geny wirusa i wytwarza jego białka.
+      - 'Z gotowych części powstają wiriony, a na końcu komórka pęka: liza.'
+    try:
+      problem: Bakteriofag wszedł w cykl lizogeniczny. Co dzieje się tuż po wniknięciu jego DNA?
+      steps:
+        - W tym cyklu komórka nie pęka od razu.
+        - DNA faga $\boxed{?}$
+      answer: włącza się do chromosomu bakterii
+      wrong:
+        - rozrywa ścianę komórkową bakterii
+        - zamienia się w RNA i opuszcza komórkę
+        - wchodzi do rybosomu bakterii
+      explanation: Wbudowany profag kopiuje się razem z DNA bakterii przy każdym jej podziale.
+
+tasks:
+  - id: viruses-01
+    level: 1
+    question: Fagi oznaczono radioaktywnym fosforem w DNA, a inne radioaktywną siarką w białku. Po infekcji bakterii w komórkach znaleziono głównie fosfor. Co wnika do bakterii?
+    answer: DNA faga
+    wrong:
+      - białko faga
+      - cały wirion faga
+      - osłonka lipidowa faga
+    explanation: To doświadczenie Hersheya i Chase. Dowodzi, że materiałem genetycznym faga jest DNA, bo to ono kieruje powstawaniem nowych fagów.
+
+  - id: viruses-02
+    level: 1
+    question: Który z tych elementów mają wszystkie wirusy?
+    answer: kapsyd z białek
+    wrong:
+      - rybosomy
+      - osłonkę z lipidów
+      - odwrotną transkryptazę
+    explanation: Osłonkę mają tylko niektóre wirusy, a odwrotną transkryptazę retrowirusy i nieliczne inne.
+
+  - id: viruses-03
+    level: 1
+    question: Dlaczego wirus nie rośnie na zwykłej pożywce agarowej?
+    answer: Nie ma własnych rybosomów ani enzymów metabolizmu
+    wrong:
+      - Agar zawiera substancje, które rozpuszczają kapsyd
+      - Potrzebuje pożywki z podwójną ilością glukozy
+      - Rośnie na niej, ale zbyt wolno, żeby to zobaczyć
+    explanation: Wirus może się namnożyć tylko w żywej komórce, dlatego hoduje się go w komórkach lub zarodkach kurzych.
+
+  - id: viruses-04
+    level: 1
+    question: Czym różni się cykl lizogeniczny od litycznego?
+    answer: DNA wirusa wbudowuje się w chromosom bakterii
+    wrong:
+      - Wirus po namnożeniu od razu rozrywa bakterię
+      - Wirus nie wprowadza DNA do bakterii
+      - Bakteria ginie, zanim powstaną nowe wiriony
+    explanation: Bakteria żyje dalej i przekazuje wbudowane DNA potomstwu. Pod wpływem np. promieniowania UV fag może przejść do cyklu litycznego.
+
+  - id: viruses-05
+    level: 1
+    question: Która choroba przenosi się przez zakażoną krew i kontakty seksualne?
+    answer: WZW typu B
+    wrong:
+      - WZW typu A
+      - odra
+      - grypa
+    explanation: WZW A szerzy się drogą pokarmową, a odra i grypa kropelkową. Przeciw WZW B można się zaszczepić.
+
+  - id: viruses-23
+    level: 1
+    question: 'Zakażenie bakteryjne próbuje się leczyć bakteriofagami. Dlaczego fagi nie niszczą przy tym komórek człowieka?'
+    answer: 'Nie potrafią się do nich przyłączyć'
+    wrong:
+      - 'Nie zawierają kwasu nukleinowego'
+      - 'Rozkładają je rybosomy człowieka'
+      - 'Mnożą się tylko poza komórkami'
+    explanation: 'Fag rozpoznaje konkretne cząsteczki na powierzchni bakterii. Komórki człowieka ich nie mają.'
+
+  - id: viruses-07
+    level: 2
+    question: Co robi odwrotna transkryptaza?
+    answer: buduje DNA na matrycy RNA
+    wrong:
+      - buduje RNA na matrycy DNA
+      - buduje białko na matrycy RNA
+      - buduje RNA na matrycy RNA
+    explanation: Dzięki temu retrowirus zamienia swój RNA w DNA, które można wbudować w chromosom komórki.
+
+  - id: viruses-08
+    level: 2
+    question: Lek AZT zostaje dołączony do rosnącej nici DNA, ale nie ma grupy 3'-OH. Co się stanie w komórce zakażonej HIV?
+    answer: Synteza wirusowego DNA się zatrzyma
+    wrong:
+      - Synteza wirusowego DNA przyspieszy
+      - Wirus zamieni swój RNA w białko bez udziału DNA
+      - Rybosomy komórki przestaną działać
+    explanation: Bez grupy 3'-OH nie da się dodać następnego nukleotydu. Lek szczególnie silnie działa na odwrotną transkryptazę.
+
+  - id: viruses-09
+    level: 2
+    question: HIV zakaża limfocyty Th, bo ma białko pasujące do receptora CD4. Co stałoby się, gdyby komórki nie miały CD4?
+    answer: Wirus nie rozpoznałby tych komórek
+    wrong:
+      - Wirus wnikałby do nich przez pory jądrowe
+      - Komórki same wytworzyłyby więcej wirusów
+      - Wirus zamieniłby się w bakteriofaga
+    explanation: Dopasowanie białka wirusa do receptora decyduje, które komórki wirus zaatakuje. Dlatego HIV nie zakaża np. erytrocytów.
+
+  - id: viruses-10
+    level: 2
+    question: Tydzień po ryzykownym kontakcie wykonano test, który wykrywa tylko przeciwciała przeciw HIV. Wynik jest ujemny. Co z niego wynika?
+    answer: Nie wyklucza zakażenia, badanie trzeba powtórzyć
+    wrong:
+      - Wyklucza zakażenie, dalsze badania są zbędne
+      - Potwierdza, że osoba ma odporność na HIV
+      - Potwierdza, że wirus jest w fazie lizogenicznej
+    explanation: Wytworzenie wykrywalnej ilości przeciwciał trwa kilka tygodni. To tak zwane okienko serologiczne. Wcześniej warto iść do lekarza, bo lek po ekspozycji działa w ciągu 72 godzin.
+
+  - id: viruses-11
+    level: 2
+    question: Dlaczego szczepionka przeciw grypie trzeba powtarzać co sezon?
+    answer: Wirus grypy szybko zmienia białka powierzchniowe
+    wrong:
+      - Wirus grypy jest zbyt mały, żeby go zapamiętać
+      - Szczepionka działa tylko na chorobę bakteryjną
+      - Przeciwciała przeciw grypie zamieniają się w wirusy
+    explanation: Polimeraza wirusa popełnia błędy, a segmenty RNA mogą się mieszać. Komórki pamięci słabo rozpoznają nowy szczep.
+
+  - id: viruses-12
+    level: 2
+    question: Mydło szybciej unieszkodliwia wirusa z osłonką niż bez osłonki. Dlaczego?
+    answer: Rozpuszcza osłonkę zbudowaną z lipidów
+    wrong:
+      - Rozpuszcza kapsyd zbudowany z cukrów
+      - Zmienia RNA wirusa w DNA bez osłonki
+      - Zamyka receptory na powierzchni skóry
+    explanation: Bez osłonki z białkami wirus nie rozpozna komórki. Wirusy bezosłonkowe, np. norowirusy, trudniej usunąć, ale mycie rąk i tak pomaga.
+
+  - id: viruses-13
+    level: 2
+    question: Pies z podejrzeniem wścieklizny ugryzł człowieka. Dlaczego można podać szczepionkę już po ugryzieniu?
+    answer: Wirus wolno wędruje nerwami do mózgu
+    wrong:
+      - Wirus namnaża się tylko w skórze
+      - Szczepionka zabija wirusy w mózgu
+      - Wirus nie wnika do komórek człowieka
+    explanation: Zanim wirus dotrze do mózgu, organizm zdąży wytworzyć przeciwciała. Po wystąpieniu objawów choroba jest niemal zawsze śmiertelna.
+
+  - id: viruses-14
+    level: 2
+    question: Genom pewnego wirusa zawiera 28% A, 22% G, 30% C i 20% U. Co to za kwas nukleinowy?
+    answer: jednoniciowy RNA
+    wrong:
+      - dwuniciowy RNA
+      - jednoniciowy DNA
+      - dwuniciowy DNA
+    explanation: Uracyl oznacza RNA. W dwuniciowym byłoby tyle samo A co U oraz tyle samo G co C.
+
+  - id: viruses-15
+    level: 2
+    question: Antybiotyk przepisano pacjentowi z grypą, u którego pojawiło się bakteryjne zapalenie płuc. Czy to było uzasadnione?
+    answer: tak, bo leczy zakażenie bakteryjne
+    wrong:
+      - tak, bo skraca czas samej grypy
+      - nie, bo bakterie nie wywołują zapalenia płuc
+      - nie, bo antybiotyk wzmacnia wirusa
+    explanation: Grypa ułatwia bakteriom wtargnięcie do płuc. Antybiotyk działa na te bakterie, a nie na wirusa.
+
+  - id: viruses-16
+    level: 3
+    question: Bakterie z profagiem naświetlono UV. Po 40 minutach zawiesina się przejaśniła, a liczba fagów gwałtownie wzrosła. Dlaczego?
+    answer: Profag przeszedł w cykl lityczny
+    wrong:
+      - Profag wbudował się w chromosom
+      - UV zabiło fagi i odsłoniło bakterie
+      - Bakterie zaczęły dzielić się szybciej
+    explanation: Uszkodzenie DNA pobudza wycięcie profaga. Namnożone fagi rozrywają komórki, więc zawiesina robi się przejrzysta.
+
+  - id: viruses-17
+    level: 3
+    question: Nieszkodliwe bakterie po zakażeniu fagiem z innego szczepu zaczęły wytwarzać toksynę, a ich potomstwo też ją wytwarza. Jak to wyjaśnić?
+    answer: Fag przeniósł gen toksyny i wbudował go do DNA
+    wrong:
+      - Fag przeniósł gotową toksynę, która sama się kopiuje
+      - Bakterie nauczyły się wytwarzać toksynę od faga
+      - Fag zamienił ścianę bakterii w toksynę białkową
+    explanation: Geny wniesione przez faga lizogenicznego dziedziczą się z chromosomem bakterii. Tak jest np. z toksyną błoniczą.
+
+  - id: viruses-18
+    level: 3
+    question: Retrowirus wbudował swoje DNA tuż przed genem komórki, który pobudza jej podziały. Jaki skutek jest najbardziej prawdopodobny?
+    answer: Gen ulegnie nadmiernej ekspresji i może powstać nowotwór
+    wrong:
+      - Gen ulegnie usunięciu, a komórka wytworzy więcej DNA
+      - Komórka przestanie się dzielić, bo wirus wyciszy jej jądro
+      - Komórka zmieni się w komórkę rozrodczą i zacznie mejozę
+    explanation: Promotor wirusa może uruchomić protoonkogen. Podobne ryzyko trzeba brać pod uwagę w terapii genowej.
+
+  - id: viruses-19
+    level: 3
+    question: HIV leczy się jednocześnie trzema lekami, które działają na różne enzymy wirusa. Dlaczego nie wystarczy jeden?
+    answer: Mutant oporny na wszystkie trzy jest bardzo rzadki
+    wrong:
+      - Trzy leki razem zabijają też zarażone limfocyty
+      - Jeden lek nie dociera do krwi w całości
+      - Trzy leki zamieniają wirusa w nieaktywny profag
+    explanation: Odwrotna transkryptaza często się myli, więc oporność na jeden lek pojawia się szybko. Na trzy naraz jest dużo mniej prawdopodobna.
+
+  - id: viruses-20
+    level: 3
+    question: Szczepionka mRNA zawiera instrukcję budowy jednego białka wirusa. Dlaczego nie może zmienić DNA zaszczepionej osoby?
+    answer: mRNA nie wnika do jądra i nie jest przepisywany na DNA
+    wrong:
+      - mRNA jest niszczony przez przeciwciała, zanim wniknie do komórki
+      - mRNA wbudowuje się tylko do chromosomów bakterii jelitowych
+      - mRNA jest odczytywany w jądrze, a potem na stałe wycinany z DNA
+    explanation: mRNA trafia na rybosomy w cytozolu i szybko się rozkłada. Do wbudowania potrzebne byłyby odwrotna transkryptaza i integraza.
+
+  - id: viruses-21
+    level: 2
+    question: 'W minucie 0 fagi wniknęły do bakterii. Po ilu minutach zaczęły pękać zakażone bakterie?'
+    figure:
+      alt: 'Liczba fagów poza bakteriami: od 0 do 25 minuty prawie zero, potem gwałtownie rośnie do 40 minuty i dalej jest stała'
+      box: [0, 0, 60, 100]
+      ratio: 0.57
+      step: [5, 0]
+      axes: [minuty, fagi poza bakteriami]
+      draw:
+        - { line: [[0, 2], [25, 2], [28, 12], [32, 50], [36, 80], [40, 90], [60, 90]], tone: accent }
+    answer: po 25 minutach
+    wrong: [po 40 minutach, po 60 minutach, od razu po zakażeniu]
+    explanation: Do 25. minuty fagi namnażają się w bakteriach i nie widać ich na zewnątrz. W 40. minucie pękły już wszystkie zakażone komórki.
+
+  - id: viruses-22
+    level: 2
+    question: 'Pacjent z HIV od tygodnia 0 brał jeden lek. Co najlepiej wyjaśnia przebieg linii od 12. tygodnia?'
+    figure:
+      alt: 'Liczba wirusów we krwi: w tygodniu 0 wysoka, do 8 tygodnia spada prawie do zera, do 12 jest niska, a potem rośnie i w 24 tygodniu jest znów wysoka'
+      box: [0, 0, 24, 100]
+      ratio: 0.44
+      step: [4, 0]
+      axes: [tydzień, wirusy we krwi]
+      draw:
+        - { line: [[0, 85], [1, 60], [2, 38], [4, 16], [6, 7], [8, 4], [12, 4], [14, 9], [16, 22], [18, 42], [20, 62], [22, 76], [24, 82]], tone: accent }
+    answer: Namnożyły się wirusy oporne na lek
+    wrong: [Lek zaczął pobudzać podziały wirusów, Organizm zaczął wytwarzać przeciwciała, Wirusy przeszły w postać uśpioną]
+    explanation: Lek zahamował wrażliwe wirusy, a rzadkie mutanty oporne mogły się mnożyć dalej. Dlatego podaje się naraz kilka leków o różnym działaniu.
+
+generators:
+  - id: viruses-rt
+    params:
+      k:
+        - 3
+        - 30
+    compute:
+      n: 300*k
+    question: Retrowirusowe RNA ma długość **<n>** nukleotydów. Odwrotna transkryptaza przepisuje je na dwuniciowe DNA. Ile nukleotydów ma razem w obu niciach?
+    answer: 2*n
+    wrong:
+      - n
+      - 3*n
+      - n/3
+      - 4*n
+      - n/2
+    option: <value>
+    explanation: 'Każda z dwóch nici DNA ma tyle nukleotydów co RNA: $2 \cdot <n>$.'
+
+  - id: viruses-burst
+    params:
+      b:
+        - 2
+        - 9
+      c:
+        - 2
+        - 9
+    compute:
+      B: 10*b
+      C: 100*c
+    question: Każda zakażona bakteria uwalnia **<B>** nowych fagów. W hodowli fagi zakaziły **<C>** bakterii, a wszystkie z nich pękły. Ile nowych fagów powstało?
+    answer: B*C
+    wrong:
+      - B*C/10
+      - B + C
+      - B*C*10
+      - B*C/2
+      - 2*B*C
+    option: <value>
+    explanation: $<B> \cdot <C>$, czyli liczba fagów z jednej komórki razy liczba zakażonych komórek.

@@ -1,0 +1,268 @@
+title: Pochodne węglowodorów
+description: Alkohole, kwas etanowy i estry.
+icon: 🍏
+requires:
+  - hydrocarbons
+  - acids
+
+examples:
+  - title: Nazwa alkoholu
+    for: [hydrocarbon-derivatives-01, hydrocarbon-derivatives-05]
+    problem: 'Jak nazywa się związek $CH_3-CH_2-CH_2-OH$?'
+    steps:
+      - Łańcuch ma 3 atomy węgla, tak jak propan.
+      - 'Grupa $-OH$ oznacza alkohol, więc dodajemy końcówkę „ol”.'
+      - Grupa jest przy pierwszym atomie węgla, stąd nazwa propan-1-ol.
+    try:
+      problem: 'Jak nazywa się związek $CH_3-CH_2-CH_2-CH_2-OH$?'
+      steps:
+        - Łańcuch ma 4 atomy węgla, tak jak butan.
+        - Dodajemy numer i końcówkę alkoholu, więc nazwa to $\boxed{?}$
+      answer: butan-1-ol
+      wrong: [propan-1-ol, pentan-1-ol, kwas butanowy]
+      explanation: 'Kwas miałby grupę $-COOH$ zamiast $-OH$.'
+
+  - title: Nazwa estru
+    for: [hydrocarbon-derivatives-14, hydrocarbon-derivatives-15, hydrocarbon-derivatives-18, hydrocarbon-derivatives-22]
+    problem: Jaki ester powstanie z kwasu etanowego i metanolu?
+    steps:
+      - 'Pierwszy człon pochodzi od kwasu: kwas etanowy daje etanian.'
+      - 'Drugi człon pochodzi od alkoholu: metanol daje metylu.'
+      - Powstaje etanian metylu i woda.
+    try:
+      problem: Jaki ester powstanie z kwasu metanowego i etanolu?
+      steps:
+        - 'Od kwasu metanowego: metanian. Od etanolu: etylu.'
+        - Powstaje woda i $\boxed{?}$
+      answer: metanian etylu
+      wrong: [etanian metylu, etanian etylu, metanian metylu]
+      explanation: Najpierw nazwa od kwasu, a potem od alkoholu. Łatwo je zamienić miejscami.
+
+tasks:
+  - id: hydrocarbon-derivatives-01
+    level: 1
+    question: Który wzór przedstawia alkohol?
+    answer: '$CH_3-CH_2-OH$'
+    wrong: ['$CH_3-COOH$', '$CH_3-CH_2-CH_3$', '$HCOOCH_3$']
+    explanation: 'Alkohole mają grupę $-OH$ połączoną z łańcuchem węglowodorowym. Grupa $-COOH$ to cecha kwasów karboksylowych.'
+
+  - id: hydrocarbon-derivatives-02
+    level: 2
+    question: 'Etanol ma grupę $-OH$, tak jak $NaOH$. Jaki odczyn ma jego wodny roztwór?'
+    answer: obojętny
+    wrong: [słabo zasadowy, silnie zasadowy, kwasowy]
+    explanation: 'Etanol nie dysocjuje, więc nie daje jonów $OH^-$. O odczynie decydują jony, a nie sam zapis wzoru.'
+
+  - id: hydrocarbon-derivatives-03
+    level: 3
+    question: 'Jaka liczba powinna stać przed $O_2$? $C_2H_5OH + \boxed{?}O_2 \rightarrow 2CO_2 + 3H_2O$'
+    answer: '3'
+    wrong: ['2', '4', '7']
+    explanation: 'Po prawej jest 7 atomów tlenu, ale jeden z nich pochodzi z etanolu. Zostaje 6, czyli $3O_2$.'
+
+  - id: hydrocarbon-derivatives-04
+    level: 1
+    question: Alkohol nieznanego pochodzenia może spowodować ślepotę lub śmierć. Jaka domieszka jest tak trująca?
+    answer: metanol
+    wrong: [glicerol, kwas etanowy, etanian etylu]
+    explanation: Metanol wygląda i pachnie jak etanol, ale już kilka mililitrów uszkadza wzrok.
+
+  - id: hydrocarbon-derivatives-05
+    level: 1
+    question: 'Ile grup $-OH$ ma cząsteczka glicerolu, czyli propano-1,2,3-triolu?'
+    answer: '3'
+    wrong: ['1', '2', '4']
+    explanation: Mówi o tym końcówka „triol”. Glicerol to alkohol polihydroksylowy.
+
+  - id: hydrocarbon-derivatives-06
+    level: 2
+    question: Dlaczego glicerol dodaje się do kremów?
+    answer: Wiąże wodę i chroni skórę przed wysychaniem
+    wrong:
+      - Szybko paruje i dzięki temu chłodzi skórę
+      - Ma odczyn zasadowy i zmywa tłuszcz
+      - Zabija bakterie tak dobrze jak etanol
+    explanation: Glicerol to gęsta, higroskopijna ciecz. Nie jest lotny, a jego roztwór ma odczyn obojętny.
+
+  - id: hydrocarbon-derivatives-07
+    level: 1
+    question: Piecząca ciecz z odwłoka mrówek zawiera najprostszy kwas karboksylowy. Jaka jest jego nazwa systematyczna?
+    answer: kwas metanowy
+    wrong: [kwas etanowy, kwas propanowy, kwas butanowy]
+    explanation: 'Kwas mrówkowy ma wzór $HCOOH$, czyli tylko jeden atom węgla, tak jak metan.'
+
+  - id: hydrocarbon-derivatives-08
+    level: 2
+    question: 'Jak nazywa się związek $CH_3-CH_2-COOH$?'
+    answer: kwas propanowy
+    wrong: [kwas etanowy, kwas butanowy, propan-1-ol]
+    explanation: 'Atom węgla z grupy $-COOH$ też się liczy, więc razem są 3 atomy.'
+
+  - id: hydrocarbon-derivatives-09
+    level: 1
+    question: Do octu wrzucono wiórki magnezu i pojawiły się pęcherzyki. Jaki to gaz?
+    answer: wodór
+    wrong: [tlen, tlenek węgla(IV), chlor]
+    explanation: Kwas etanowy, tak jak kwas solny, reaguje z aktywnymi metalami. Powstają sól i wodór.
+
+  - id: hydrocarbon-derivatives-10
+    level: 3
+    question: Które równanie reakcji magnezu z kwasem etanowym jest poprawne?
+    answer: '$2CH_3COOH + Mg \rightarrow (CH_3COO)_2Mg + H_2$'
+    wrong:
+      - '$CH_3COOH + Mg \rightarrow CH_3COOMg + H_2$'
+      - '$2CH_3COOH + Mg \rightarrow (CH_3COO)_2Mg + H_2O$'
+      - '$2CH_3COOH + Mg \rightarrow 2CH_3COOMg + H_2$'
+    explanation: Magnez jest dwuwartościowy, więc łączy się z dwiema resztami kwasowymi. Z metalu powstaje wodór, a nie woda.
+
+  - id: hydrocarbon-derivatives-11
+    level: 2
+    question: Co powstaje w reakcji kwasu etanowego z wodorotlenkiem sodu?
+    answer: etanian sodu i woda
+    wrong:
+      - etanian sodu i wodór
+      - metanian sodu i woda
+      - etanian etylu i woda
+    explanation: To zobojętnianie, więc powstają sól i woda. Wodór powstałby w reakcji z metalem.
+
+  - id: hydrocarbon-derivatives-12
+    level: 2
+    question: Na jakie jony dysocjuje w wodzie kwas etanowy?
+    answer: '$CH_3COO^-$ i $H^+$'
+    wrong: ['$CH_3CO^+$ i $OH^-$', '$CH_3^+$ i $COOH^-$', '$CH_3COO^+$ i $H^-$']
+    explanation: 'Kwasy odszczepiają kationy wodoru $H^+$. Dlatego ocet barwi uniwersalny papierek wskaźnikowy na czerwono.'
+
+  - id: hydrocarbon-derivatives-13
+    level: 2
+    question: Do mieszaniny kwasu etanowego i etanolu dodaje się trochę stężonego kwasu siarkowego(VI). Po co?
+    answer: Przyspiesza reakcję i wiąże wodę
+    wrong:
+      - Zobojętnia powstający ester
+      - Utlenia etanol do kwasu etanowego
+      - Nadaje estrowi owocowy zapach
+    explanation: Kwas siarkowy(VI) jest tu katalizatorem. Pochłania też wodę, dzięki czemu powstaje więcej estru.
+
+  - id: hydrocarbon-derivatives-14
+    level: 2
+    question: Czego użyjesz, żeby otrzymać metanian metylu?
+    answer: kwasu metanowego i metanolu
+    wrong:
+      - kwasu etanowego i metanolu
+      - kwasu metanowego i etanolu
+      - kwasu metanowego i metanu
+    explanation: „Metanian” pochodzi od kwasu, a „metylu” od alkoholu. Metan nie jest alkoholem i nie utworzy estru.
+
+  - id: hydrocarbon-derivatives-15
+    level: 3
+    question: Jaki wzór ma etanian metylu?
+    answer: '$CH_3COOCH_3$'
+    wrong: ['$HCOOCH_3$', '$HCOOCH_2CH_3$', '$CH_3COOCH_2CH_3$']
+    explanation: 'Od kwasu etanowego zostaje $CH_3COO$, a od metanolu $CH_3$. Metanian etylu to $HCOOCH_2CH_3$.'
+
+  - id: hydrocarbon-derivatives-16
+    level: 1
+    question: Ogrzano alkohol z kwasem karboksylowym i poczuto przyjemny zapach owoców. Co powstało?
+    answer: ester
+    wrong: [sól, inny alkohol, inny kwas]
+    explanation: Wiele estrów ma owocowy zapach, dlatego używa się ich jako aromatów w żywności i kosmetykach.
+
+  - id: hydrocarbon-derivatives-17
+    level: 3
+    question: Otwarta butelka wina po kilku tygodniach pachnie octem. Co zaszło?
+    answer: Etanol utlenił się do kwasu etanowego
+    wrong:
+      - Etanol rozłożył się z powrotem na cukier
+      - Etanol wyparował i odsłonił zapach kwasu
+      - Etanol i woda utworzyły pachnący ester
+    explanation: Bakterie octowe wykorzystują do tego tlen z powietrza. Tak produkuje się ocet winny.
+
+  - id: hydrocarbon-derivatives-18
+    level: 2
+    question: Co oprócz estru powstaje w reakcji kwasu etanowego z etanolem?
+    answer: woda
+    wrong: [wodór, tlen, tlenek węgla(IV)]
+    explanation: 'Cząsteczka wody powstaje z grupy $-OH$ jednej substancji i atomu wodoru drugiej.'
+
+  - id: hydrocarbon-derivatives-19
+    level: 1
+    question: Czy etanol miesza się z wodą w każdym stosunku?
+    answer: true
+    explanation: 'Grupa $-OH$ sprawia, że etanol dobrze oddziałuje z polarną wodą. Dlatego spirytus można dowolnie rozcieńczać.'
+
+  - id: hydrocarbon-derivatives-20
+    level: 2
+    question: Dlaczego po wypiciu alkoholu nie wolno prowadzić roweru ani samochodu?
+    answer: Etanol spowalnia pracę układu nerwowego
+    wrong:
+      - Etanol zamienia się w organizmie w metanol
+      - Etanol za bardzo przyspiesza reakcje
+      - Etanol wypiera cały tlen z płuc
+    explanation: Reakcje są wolniejsze, a ocena odległości gorsza. Dla młodego, rozwijającego się mózgu etanol jest szczególnie szkodliwy.
+
+  - id: hydrocarbon-derivatives-21
+    level: 3
+    question: 'Pewien kwas karboksylowy ma w cząsteczce łańcuch bez rozgałęzień i razem 4 atomy węgla. Jaki ma wzór?'
+    answer: '$CH_3CH_2CH_2COOH$'
+    wrong:
+      - '$CH_3CH_2COOH$'
+      - '$CH_3CH_2CH_2CH_2COOH$'
+      - '$CH_3CH_2CH_2CH_2OH$'
+    explanation: 'To kwas butanowy (masłowy). Do 4 atomów wliczamy także ten z grupy $-COOH$.'
+
+  - id: hydrocarbon-derivatives-22
+    level: 2
+    question: 'Jak nazywa się ester z rysunku?'
+    figure:
+      alt: 'Wzór: atom H, dalej C z podwójnie związanym O, dalej O, CH2 i CH3'
+      box: [0, 0, 300, 90]
+      draw:
+        - { line: [[28.5, 20], [66.5, 20]] }
+        - { line: [[72.2, 30], [72.2, 68]] }
+        - { line: [[77.8, 30], [77.8, 68]] }
+        - { line: [[83.5, 20], [126.5, 20]] }
+        - { line: [[143.5, 20], [183, 20]] }
+        - { line: [[217, 20], [253, 20]] }
+        - { text: [20, 20], is: 'H' }
+        - { text: [75, 20], is: 'C' }
+        - { text: [75, 78], is: 'O' }
+        - { text: [135, 20], is: 'O' }
+        - { text: [200, 20], is: 'CH₂' }
+        - { text: [270, 20], is: 'CH₃' }
+    answer: 'metanian etylu'
+    wrong: ['etanian metylu', 'etanian etylu', 'metanian metylu']
+    explanation: 'Część z grupą $C=O$ pochodzi od kwasu i ma 1 atom węgla: metanian. Część za atomem tlenu ma 2 atomy węgla: etylu.'
+
+  - id: hydrocarbon-derivatives-23
+    level: 2
+    question: 'Wykres stężenia alkoholu we krwi zaczyna się o 22:00. O której stężenie spadnie do 0,2‰?'
+    figure:
+      alt: 'Wykres stężenia alkoholu we krwi: prosta malejąca od 1,2 promila w chwili 0 do zera po 12 godzinach'
+      box: [0, 0, 12, 1.2]
+      ratio: 0.5
+      axes: ['godziny', '‰']
+      step: [2, 0.2]
+      draw:
+        - { line: [[0, 1.2], [12, 0]], tone: accent }
+    answer: 'o 8:00'
+    wrong: ['o 6:00', 'o 10:00', 'o 12:00']
+    explanation: 'Do 0,2‰ mija 10 godzin, a 10 godzin po 22:00 jest 8:00. Kawa ani prysznic tego nie przyspieszą.'
+
+  - id: hydrocarbon-derivatives-24
+    level: 3
+    question: 'Mrówka wstrzykuje kwas metanowy $HCOOH$. Czym najlepiej zobojętnisz ukłucie?'
+    answer: 'roztworem sody oczyszczonej'
+    wrong: ['octem spirytusowym', 'roztworem soli kuchennej', 'sokiem z cytryny']
+    explanation: 'Soda oczyszczona $NaHCO_3$ reaguje z kwasem. Ocet i cytryna to też kwasy, a sól kuchenna jest obojętna.'
+
+generators:
+  - id: vinegar-acid-mass
+    variants:
+      - { p: 6 }
+      - { p: 10 }
+    params: { k: [2, 20] }
+    compute: { m: 50*k, w: p*k/2 }
+    question: Ocet to wodny roztwór kwasu etanowego. Ile tego kwasu jest w **<m> g** octu o stężeniu **<p>%**?
+    answer: w
+    wrong: [m - w, 10*w, 2*w, w + 5, w + 10, p]
+    option: <value> g
+    explanation: '$<p>\%$ z $<m>$ g to $\frac{<p>}{100} \cdot <m> = <w>$ g.'

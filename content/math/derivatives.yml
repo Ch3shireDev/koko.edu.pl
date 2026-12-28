@@ -1,0 +1,279 @@
+title: Rachunek różniczkowy
+description: Granica funkcji, pochodna, monotoniczność i optymalizacja.
+icon: 🎢
+requires: [polynomials, function-transformations]
+
+examples:
+  - title: Monotoniczność z pochodnej
+    for: [derivatives-06, derivatives-11, derivatives-19, derivatives-23, derivatives-24, derivatives-minimum]
+    problem: 'W jakim przedziale maleje funkcja $f(x) = x^3 - 3x$?'
+    steps:
+      - 'Liczymy pochodną: $f''(x) = 3x^2 - 3$.'
+      - 'Szukamy miejsc zerowych: $3(x - 1)(x + 1) = 0$, więc $x = -1$ lub $x = 1$.'
+      - 'Między nimi pochodna jest ujemna, więc funkcja maleje w $\langle -1, 1\rangle$.'
+    try:
+      problem: 'W jakim przedziale maleje funkcja $f(x) = x^3 - 27x$?'
+      steps:
+        - '$f''(x) = 3x^2 - 27 = 3(x - 3)(x + 3)$'
+        - 'Pochodna jest ujemna między miejscami zerowymi: $\boxed{?}$'
+      answer: '$\langle -3, 3\rangle$'
+      wrong: ['$\langle -9, 9\rangle$', '$\langle 0, 27\rangle$', '$\langle 3, \infty)$']
+      explanation: '$3x^2 = 27$ daje $x^2 = 9$, czyli $x = \pm 3$.'
+
+  - title: Równanie stycznej
+    for: [derivatives-04, derivatives-08, derivatives-17, derivatives-tangent-slope]
+    problem: 'Wyznacz styczną do wykresu $f(x) = x^2$ w punkcie o pierwszej współrzędnej 3.'
+    steps:
+      - 'Punkt styczności: $f(3) = 9$, czyli $(3, 9)$.'
+      - 'Współczynnik kierunkowy to pochodna: $f''(x) = 2x$, więc $f''(3) = 6$.'
+      - '$y = 6(x - 3) + 9$, czyli $y = 6x - 9$.'
+    try:
+      problem: 'Wyznacz styczną do wykresu $f(x) = x^2$ w punkcie o pierwszej współrzędnej 2.'
+      steps:
+        - '$f(2) = 4$ i $f''(2) = 4$.'
+        - '$y = 4(x - 2) + 4$, czyli $\boxed{?}$'
+      answer: '$y = 4x - 4$'
+      wrong: ['$y = 4x + 4$', '$y = 2x$', '$y = 4x - 8$']
+      explanation: '$4x - 8 + 4 = 4x - 4$. Sprawdzenie: dla $x = 2$ wychodzi 4.'
+
+tasks:
+  - id: derivatives-01
+    level: 1
+    question: 'Jaką pochodną ma funkcja $f(x) = 3x^4$?'
+    answer: '$12x^3$'
+    wrong: ['$12x^4$', '$7x^3$', '$3x^3$']
+    explanation: 'Wykładnik schodzi jako mnożnik i maleje o 1: $3 \cdot 4x^3$.'
+
+  - id: derivatives-26
+    level: 1
+    question: 'Która funkcja ma pochodną równą 0 dla każdego $x$?'
+    answer: '$f(x) = 7$'
+    wrong:
+      - '$f(x) = 7x$'
+      - '$f(x) = x^7$'
+      - '$f(x) = x + 7$'
+    explanation: 'Funkcja stała się nie zmienia, więc styczna do jej wykresu jest wszędzie pozioma.'
+
+  - id: derivatives-25
+    level: 1
+    question: 'Oblicz $\lim\limits_{x \to 2} (x^2 + 3x)$.'
+    answer: '$10$'
+    wrong:
+      - '$7$'
+      - '$6$'
+      - '$0$'
+    explanation: 'Wielomian jest ciągły, więc wystarczy podstawić: $4 + 6 = 10$. Siedem to wartość pochodnej w tym punkcie.'
+
+  - id: derivatives-04
+    level: 1
+    question: 'Co oznacza liczba $f''(2)$ na wykresie funkcji $f$?'
+    answer: 'współczynnik kierunkowy stycznej w punkcie $(2, f(2))$'
+    wrong: ['drugą współrzędną punktu wykresu dla $x = 2$', 'największą wartość funkcji w otoczeniu $x = 2$', 'współczynnik kierunkowy prostej przez $(0, 0)$ i $(2, f(2))$']
+    explanation: 'Pochodna mówi, jak stromo biegnie styczna. Druga współrzędna punktu to $f(2)$.'
+
+  - id: derivatives-05
+    level: 1
+    question: 'Położenie ciała opisuje wzór $s(t) = 2t^2 + 3t$ (w metrach, $t$ w sekundach). Jaką prędkość ma ciało w chwili $t = 4$?'
+    answer: '19 m/s'
+    wrong: ['11 m/s', '44 m/s', '16 m/s']
+    explanation: 'Prędkość to pochodna położenia: $4t + 3$, dla $t = 4$ to 19. Wynik 11 to średnia prędkość od startu.'
+
+  - id: derivatives-06
+    level: 1
+    question: 'Pochodna funkcji $f$ jest dodatnia w całym przedziale $(1, 5)$. Która nierówność na pewno zachodzi?'
+    answer: '$f(2) < f(4)$'
+    wrong: ['$f(2) > f(4)$', '$f(2) > 0$', '$f(4) > 0$']
+    explanation: 'Dodatnia pochodna oznacza, że funkcja rośnie. Jej wartości mogą być ujemne.'
+
+  - id: derivatives-07
+    level: 2
+    question: 'Oblicz $\lim\limits_{x \to 2^-} \frac{x + 1}{x - 2}$.'
+    answer: '$-\infty$'
+    wrong: ['$\infty$', '$3$', '$0$']
+    explanation: 'Licznik dąży do 3, a mianownik do 0 przez liczby ujemne, bo $x < 2$.'
+
+  - id: derivatives-08
+    level: 2
+    question: 'Która prosta jest styczna do wykresu $f(x) = x^2 + 3x$ w punkcie o pierwszej współrzędnej 1?'
+    answer: '$y = 5x - 1$'
+    wrong: ['$y = 5x + 4$', '$y = 4x$', '$y = 5x + 1$']
+    explanation: '$f(1) = 4$ i $f''(1) = 5$, więc $y = 5(x - 1) + 4 = 5x - 1$.'
+
+  - id: derivatives-09
+    level: 2
+    question: 'Jaką pochodną ma funkcja $f(x) = \frac{x}{x + 1}$?'
+    answer: '$\frac{1}{(x + 1)^2}$'
+    wrong: ['$\frac{-1}{(x + 1)^2}$', '$\frac{2x + 1}{(x + 1)^2}$', '$\frac{1}{x + 1}$']
+    explanation: '$\frac{1 \cdot (x + 1) - x \cdot 1}{(x + 1)^2}$. W liczniku jest różnica, a jej kolejność ma znaczenie.'
+
+  - id: derivatives-10
+    level: 2
+    question: 'Jaką pochodną ma funkcja $f(x) = (2x + 1)^3$?'
+    answer: '$6(2x + 1)^2$'
+    wrong: ['$3(2x + 1)^2$', '$2(2x + 1)^2$', '$6(2x + 1)^3$']
+    explanation: 'Pochodna funkcji zewnętrznej to $3(2x + 1)^2$, a wewnętrznej 2. Łatwo zapomnieć o tej dwójce.'
+
+  - id: derivatives-11
+    level: 2
+    question: 'W jakim przedziale maleje funkcja $f(x) = x^3 - 12x$?'
+    answer: '$\langle -2, 2\rangle$'
+    wrong: ['$\langle -4, 4\rangle$', '$\langle 0, 12\rangle$', '$\langle 2, \infty)$']
+    explanation: '$f''(x) = 3x^2 - 12 = 3(x - 2)(x + 2)$ jest ujemna między $-2$ a 2.'
+
+  - id: derivatives-12
+    level: 2
+    question: 'Dla jakiego $x$ funkcja $f(x) = x^3 - 3x^2$ ma maksimum lokalne?'
+    answer: '$x = 0$'
+    wrong: ['$x = 2$', '$x = 1$', '$x = 3$']
+    explanation: '$f''(x) = 3x(x - 2)$ zmienia znak z plusa na minus w 0. W 2 jest minimum.'
+
+  - id: derivatives-13
+    level: 2
+    question: 'Dana jest funkcja $f(x) = \sqrt{x}$. Ile wynosi $f''(4)$?'
+    answer: '$\frac{1}{4}$'
+    wrong: ['$\frac{1}{2}$', '$1$', '$4$']
+    explanation: '$f''(x) = \frac{1}{2\sqrt{x}}$, więc $f''(4) = \frac{1}{2 \cdot 2} = \frac{1}{4}$.'
+
+  - id: derivatives-14
+    level: 2
+    question: 'W którym przedziale funkcja $f(x) = x^3 + x - 3$ na pewno ma miejsce zerowe?'
+    answer: '$(1, 2)$'
+    wrong: ['$(0, 1)$', '$(-1, 0)$', '$(2, 3)$']
+    explanation: '$f(1) = -1$ i $f(2) = 7$ mają różne znaki, a funkcja jest ciągła. To własność Darboux.'
+
+  - id: derivatives-15
+    level: 2
+    question: 'Jeśli $f''(0) = 0$, to funkcja $f$ musi mieć w zerze ekstremum.'
+    answer: false
+    explanation: 'Dla $f(x) = x^3$ mamy $f''(0) = 0$, a funkcja cały czas rośnie. Pochodna musi jeszcze zmienić znak.'
+
+  - id: derivatives-16
+    level: 2
+    question: 'Dana jest funkcja $f(x) = x^2 \cdot g(x)$, a $g(1) = 3$ i $g''(1) = 5$. Ile wynosi $f''(1)$?'
+    answer: '$11$'
+    wrong: ['$10$', '$8$', '$15$']
+    explanation: 'Pochodna iloczynu: $2x \cdot g(x) + x^2 \cdot g''(x)$, czyli $2 \cdot 3 + 5 = 11$. Iloczyn pochodnych $2 \cdot 5$ to błąd.'
+
+  - id: derivatives-17
+    level: 2
+    question: 'Dla jakich $x$ styczna do wykresu $f(x) = x^3 - 3x$ jest równoległa do prostej $y = 9x$?'
+    answer: '$x = -2$ lub $x = 2$'
+    wrong: ['$x = -1$ lub $x = 1$', 'tylko $x = 2$', '$x = -3$ lub $x = 3$']
+    explanation: 'Współczynniki kierunkowe muszą być równe: $3x^2 - 3 = 9$, więc $x^2 = 4$.'
+
+  - id: derivatives-18
+    level: 3
+    question: 'Z kwadratowej kartki o boku 12 cm wycinasz w rogach kwadraty o boku $x$ i składasz otwarte pudełko. Dla jakiego $x$ ma ono największą objętość?'
+    answer: '2 cm'
+    wrong: ['3 cm', '4 cm', '1 cm']
+    explanation: '$V(x) = x(12 - 2x)^2$, a $V''(x) = 12(x - 2)(x - 6)$. W przedziale $(0, 6)$ maksimum jest dla $x = 2$.'
+
+  - id: derivatives-19
+    level: 3
+    question: 'Dla jakich $a$ funkcja $f(x) = x^3 + ax^2 + 3x$ jest rosnąca w całym zbiorze liczb rzeczywistych?'
+    answer: '$\langle -3, 3\rangle$'
+    wrong: ['$(-3, 3)$', '$\langle -9, 9\rangle$', '$\langle 0, 3\rangle$']
+    explanation: '$f''(x) = 3x^2 + 2ax + 3 \ge 0$, gdy $4a^2 - 36 \le 0$. Dla $a = \pm 3$ pochodna zeruje się tylko w jednym punkcie, więc $f$ nadal rośnie.'
+
+  - id: derivatives-20
+    level: 3
+    question: 'Oblicz $\lim\limits_{x \to 0} \frac{\sqrt{x + 4} - 2}{x}$.'
+    answer: '$\frac{1}{4}$'
+    wrong: ['$\frac{1}{2}$', '$0$', '$4$']
+    explanation: 'Mnożymy przez $\sqrt{x + 4} + 2$ i zostaje $\frac{1}{\sqrt{x + 4} + 2}$. To także pochodna $\sqrt{x}$ dla $x = 4$.'
+
+  - id: derivatives-21
+    level: 3
+    question: 'Prostokąt ma dwa wierzchołki na osi $x$, a dwa na paraboli $y = 12 - x^2$ nad tą osią. Jakie może mieć największe pole?'
+    answer: '$32$'
+    wrong: ['$16$', '$24$', '$48$']
+    explanation: 'Dla szerokości $2x$ pole to $2x(12 - x^2)$. Pochodna $24 - 6x^2$ zeruje się dla $x = 2$, a pole to $4 \cdot 8 = 32$.'
+
+  - id: derivatives-22
+    level: 3
+    question: 'Jaką najmniejszą wartość ma funkcja $f(x) = x + \frac{4}{x}$ dla $x > 0$?'
+    answer: '$4$'
+    wrong: ['$2$', '$5$', '$1$']
+    explanation: '$f''(x) = 1 - \frac{4}{x^2} = 0$ dla $x = 2$. Pytamy o wartość: $f(2) = 2 + 2 = 4$.'
+
+  - id: derivatives-23
+    level: 2
+    question: 'Na rysunku jest wykres **pochodnej** $f''$. W którym przedziale funkcja $f$ maleje?'
+    figure:
+      alt: 'Wykres pochodnej to parabola z ramionami w górę. Przecina oś x w punktach -1 i 3, a wierzchołek ma w punkcie (1, -2)'
+      box: [-4, -3, 6, 4]
+      axes: [x, 'y']
+      draw:
+        - { plot: '0.5*(x + 1)*(x - 3)' }
+    answer: '$\langle -1, 3\rangle$'
+    wrong: ['$(-\infty, 1\rangle$', '$\langle 1, \infty)$', '$\langle 3, \infty)$']
+    explanation: 'Funkcja $f$ maleje tam, gdzie $f''$ jest ujemna, czyli pod osią $x$. W przedziale $(-\infty, 1\rangle$ maleje sama pochodna.'
+
+  - id: derivatives-24
+    level: 2
+    question: 'Na rysunku jest wykres **pochodnej** $f''$. Dla jakiego $x$ funkcja $f$ ma maksimum lokalne?'
+    figure:
+      alt: 'Wykres pochodnej to parabola z ramionami w dół. Przecina oś x w punktach -2 i 2, a wierzchołek ma w punkcie (0, 2)'
+      box: [-5, -3, 5, 4]
+      axes: [x, 'y']
+      draw:
+        - { plot: '2 - x*x/2' }
+    answer: '$x = 2$'
+    wrong: ['$x = 0$', '$x = -2$', 'nie ma takiego $x$']
+    explanation: 'W $x = 2$ pochodna zmienia znak z plusa na minus, więc $f$ przestaje rosnąć i zaczyna maleć. W $x = 0$ maksimum ma pochodna.'
+
+  - id: derivatives-27
+    level: 3
+    question: 'Dla jakiego $x > \sqrt{3}$ funkcja $f(x) = \frac{x^3}{x^2 - 3}$ ma najmniejszą wartość?'
+    answer: '3'
+    wrong: ['2', '6', '9']
+    explanation: '$f''(x) = \frac{x^2(x^2 - 9)}{(x^2 - 3)^2}$. Dla $x > \sqrt{3}$ pochodna zmienia znak z minusa na plus tylko w $x = 3$.'
+
+generators:
+  - id: derivatives-value
+    params: { a: [2, 5], b: [2, 9], p: [1, 4] }
+    compute: { m: 3*a, n: 2*b, w: m*p*p - n*p }
+    question: 'Dana jest funkcja $f(x) = <a>x^3 - <b>x^2$. Ile wynosi $f''(<p>)$?'
+    answer: w
+    wrong: [m*p*p + n*p, a*p*p*p - b*p*p, m*p*p - b*p, a*p*p - b*p, w + n, w - b]
+    option: '$<value>$'
+    explanation: '$f''(x) = <m>x^2 - <n>x$, a dla $x = <p>$ to $<w>$. Najpierw pochodna, dopiero potem podstawianie.'
+
+  - id: derivatives-limit
+    params: { a: [2, 15] }
+    compute: { k: a*a, w: 2*a }
+    question: 'Oblicz $\lim\limits_{x \to <a>} \frac{x^2 - <k>}{x - <a>}$.'
+    answer: w
+    wrong: [a, '0', k, w + 1]
+    option: '$<value>$'
+    explanation: 'Licznik to $(x - <a>)(x + <a>)$. Po skróceniu zostaje $x + <a>$, co dąży do $<w>$.'
+
+  - id: derivatives-minimum
+    params: { k: [2, 9] }
+    compute: { s: k*k, c: 3*s }
+    question: 'Dla jakiego $x$ funkcja $f(x) = x^3 - <c>x$ ma minimum lokalne?'
+    answer: k
+    wrong: [-k, s, 3*k, c, '0']
+    option: '$x = <value>$'
+    explanation: '$f''(x) = 3x^2 - <c> = 0$, gdy $x^2 = <s>$. Dla $x = <k>$ pochodna zmienia znak z minusa na plus, a dla $x = -<k>$ odwrotnie.'
+
+  - id: derivatives-tangent-slope
+    variants:
+      - { k: 1 }
+      - { k: -1 }
+    params: { p: [-2, 2], q: [-2, 3], m: [-2, 3] }
+    require: m*(m - q)
+    compute: { r: p + 1, u: q + m }
+    question: 'Prosta jest styczna do wykresu $f$ w zaznaczonym punkcie. Ile wynosi $f''(<p>)$?'
+    figure:
+      alt: 'Wykres funkcji i styczna do niego w punkcie (<p>, <q>). Styczna przechodzi też przez punkt (<r>, <u>)'
+      box: [-5, -5, 6, 6]
+      axes: [x, 'y']
+      draw:
+        - { plot: '<k>*(x - <p>)*(x - <p>)/2 + <m>*(x - <p>) + <q>' }
+        - { plot: '<m>*(x - <p>) + <q>', tone: muted }
+        - { dot: [p, q], tone: accent }
+    answer: m
+    wrong: [q, -m, m + 1, m - 1, p, m + 2]
+    option: '$<value>$'
+    explanation: 'Pochodna w punkcie to współczynnik kierunkowy stycznej. Na 1 w prawo styczna zmienia wysokość o $<m>$, więc $f''(<p>) = <m>$. Liczba $<q>$ to $f(<p>)$.'

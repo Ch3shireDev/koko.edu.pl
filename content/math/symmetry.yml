@@ -1,0 +1,291 @@
+title: Symetrie
+description: Symetralna, dwusieczna, figury osiowo- i środkowosymetryczne.
+icon: 🦋
+requires:
+  - plane-geometry
+
+examples:
+  - title: Punkt na symetralnej
+    for: [symmetry-11, symmetry-14, perpendicular-bisector-perimeter]
+    problem: Punkt $P$ leży na symetralnej odcinka $AB$. $|PA| = 7$ cm, a $|AB| = 6$ cm. Jaki obwód ma trójkąt $ABP$?
+    steps:
+      - 'Punkt na symetralnej jest tak samo odległy od obu końców: $|PB| = |PA| = 7$ cm.'
+      - 'Obwód: $7 + 7 + 6 = 20$ cm.'
+    try:
+      problem: Punkt $P$ leży na symetralnej odcinka $AB$. $|PA| = 9$ cm, a $|AB| = 10$ cm. Jaki obwód ma trójkąt $ABP$?
+      steps:
+        - 'Z symetralnej: $|PB| = |PA| = 9$ cm.'
+        - '$9 + 9 + 10 = \boxed{?}$'
+      answer: '28 cm'
+      wrong: ['19 cm', '29 cm', '27 cm']
+      explanation: Równe są odcinki $PA$ i $PB$, a nie $PA$ i $AB$.
+
+  - title: Dwusieczna kąta
+    for: [symmetry-13, symmetry-15, symmetry-16, bisector-full-angle, triangle-bisectors-angle]
+    problem: Kąt ma 84°. Jaki kąt tworzy jego dwusieczna z każdym z ramion?
+    steps:
+      - Dwusieczna dzieli kąt na dwa równe kąty.
+      - '$84° : 2 = 42°$.'
+    try:
+      problem: Dwusieczna tworzy z ramieniem kąta 35°. Ile ma cały kąt?
+      steps:
+        - Z drugim ramieniem też tworzy 35°.
+        - '$2 \cdot 35° = \boxed{?}$'
+      answer: '70°'
+      wrong: ['35°', '17,5°', '145°']
+      explanation: Cały kąt to dwie równe połowy.
+
+tasks:
+  - id: symmetry-01
+    level: 1
+    question: Ile osi symetrii ma kwadrat?
+    answer: '4'
+    wrong: ['1', '2', '8']
+    explanation: Dwie osie przechodzą przez środki boków, a dwie to przekątne.
+
+  - id: symmetry-02
+    level: 2
+    question: Ile osi symetrii ma prostokąt o bokach 3 cm i 5 cm?
+    answer: '2'
+    wrong: ['0', '1', '4']
+    explanation: Osie przechodzą przez środki przeciwległych boków. Przekątna nie jest osią, bo po złożeniu wzdłuż niej części się nie pokryją.
+
+  - id: symmetry-03
+    level: 2
+    question: Równoległobok nie jest ani prostokątem, ani rombem. Jaką ma symetrię?
+    answer: Ma środek, ale nie ma osi
+    wrong:
+      - Ma oś, ale nie ma środka
+      - Ma dwie osie i środek symetrii
+      - Nie ma ani osi, ani środka
+    explanation: Po obrocie o 180° wokół przecięcia przekątnych pokryje się sam ze sobą. Złożenie na pół już się nie uda.
+
+  - id: symmetry-05
+    level: 2
+    question: Czy trójkąt równoboczny ma środek symetrii?
+    answer: false
+    explanation: Po obrocie o 180° trójkąt stoi na wierzchołku, więc nie pokrywa się z początkowym.
+
+  - id: symmetry-06
+    level: 2
+    question: Która wielka litera ma środek symetrii, ale nie ma osi symetrii?
+    answer: N
+    wrong: [A, H, E]
+    explanation: Litera N po obrocie o 180° wygląda tak samo. A i E mają tylko oś, a H ma i osie, i środek.
+
+  - id: symmetry-07
+    level: 1
+    question: Która wielka litera ma pionową oś symetrii?
+    answer: M
+    wrong: [B, N, E]
+    explanation: Lewa połowa litery M jest odbiciem prawej. B i E mają oś poziomą, a N nie ma żadnej.
+
+  - id: symmetry-08
+    level: 1
+    question: Ile osi symetrii ma dziesięciokąt foremny?
+    answer: '10'
+    wrong: ['5', '1', '20']
+    explanation: Wielokąt foremny ma tyle osi symetrii, ile boków. Pięć z nich łączy tu wierzchołki, a pięć środki boków.
+
+  - id: symmetry-09
+    level: 2
+    question: Który wielokąt foremny ma środek symetrii?
+    answer: sześciokąt
+    wrong: [pięciokąt, trójkąt, siedmiokąt]
+    explanation: Środek symetrii mają wielokąty foremne o parzystej liczbie boków, bo każdy wierzchołek ma wtedy wierzchołek naprzeciwko.
+
+  - id: symmetry-10
+    level: 1
+    question: Odcinek $AB$ ma 12 cm. Jego symetralna przecina go w punkcie $M$. Jaką długość ma odcinek $AM$?
+    answer: '6 cm'
+    wrong: ['4 cm', '12 cm', '24 cm']
+    explanation: Symetralna przechodzi przez środek odcinka i jest do niego prostopadła.
+
+  - id: symmetry-11
+    level: 2
+    question: Studnia ma stać w równej odległości od domów $A$ i $B$. Gdzie można ją wykopać?
+    answer: na symetralnej odcinka $AB$
+    wrong:
+      - tylko w środku odcinka $AB$
+      - na prostej $AB$, za jednym z domów
+      - na okręgu o średnicy $AB$
+    explanation: Każdy punkt symetralnej jest tak samo odległy od obu końców odcinka. Środek odcinka to tylko jeden z nich.
+
+  - id: symmetry-12
+    level: 3
+    question: Sklep ma być w równej odległości od trzech domów, które są wierzchołkami trójkąta. Jak zawsze znajdziesz to miejsce?
+    answer: To punkt przecięcia symetralnych boków
+    wrong:
+      - To punkt przecięcia dwusiecznych kątów
+      - To punkt przecięcia wysokości trójkąta
+      - To środek najdłuższego boku trójkąta
+    explanation: Punkt na symetralnej jest równo odległy od dwóch domów. Dwusieczne dają równą odległość od boków, a nie od wierzchołków.
+
+  - id: symmetry-13
+    level: 2
+    question: Dwie proste ulice się przecinają. Lampa ma stać między nimi, w równej odległości od obu. Gdzie?
+    answer: na dwusiecznej kąta między ulicami
+    wrong:
+      - na symetralnej odcinka jednej z ulic
+      - na prostej prostopadłej do jednej z ulic
+      - w dowolnym miejscu między ulicami
+    explanation: Punkty dwusiecznej są tak samo odległe od obu ramion kąta.
+
+  - id: symmetry-14
+    level: 3
+    question: Wierzchołek $C$ rombu $ABCD$ leży na symetralnej boku $AB$ i na symetralnej boku $AD$. Jakie kąty ma ten romb?
+    answer: 60° i 120°
+    wrong: [45° i 135°, 90° i 90°, 30° i 150°]
+    explanation: 'Z symetralnej $|CA| = |CB|$, a boki rombu są równe. Trójkąt $ABC$ jest więc równoboczny i ma kąty po 60°.'
+
+  - id: symmetry-15
+    level: 3
+    question: Jaki kąt tworzą dwusieczne dwóch kątów przyległych?
+    answer: '90°'
+    wrong: ['45°', '60°', '180°']
+    explanation: Kąty przyległe mają razem 180°, a ich połówki razem 90°. Nie zależy to od miar tych kątów.
+
+  - id: symmetry-16
+    level: 1
+    question: Kąt 80° podzielono dwusieczną, a potem jedną z połówek znowu podzielono dwusieczną. Ile ma najmniejszy z powstałych kątów?
+    answer: '20°'
+    wrong: ['40°', '10°', '30°']
+    explanation: 'Najpierw $80° : 2 = 40°$, potem $40° : 2 = 20°$.'
+
+  - id: symmetry-17
+    level: 3
+    question: 'Punkt $E$ leży na boku $AB$ prostokąta $ABCD$ i na symetralnej przekątnej $AC$. Wiadomo, że $|AE| = 5$ i $|EB| = 3$. Jaką długość ma bok $BC$?'
+    answer: '4'
+    wrong: ['3', '5', '8']
+    explanation: 'Z symetralnej $|EC| = |EA| = 5$. W trójkącie prostokątnym $EBC$ mamy $\sqrt{5^2 - 3^2} = 4$.'
+
+  - id: symmetry-18
+    level: 2
+    question: Punkt $P$ leży na symetralnej odcinka $AB$, a kąt $PAB$ ma 40°. Ile ma kąt $APB$?
+    answer: '100°'
+    wrong: ['40°', '50°', '140°']
+    explanation: '$|PA| = |PB|$, więc kąt $PBA$ też ma 40°. Zostaje $180° - 80° = 100°$.'
+
+  - id: symmetry-19
+    level: 3
+    question: Trójkąt o bokach 3, 4 i 5 odbito symetrycznie względem prostej zawierającej bok 4. Jaką figurę tworzy trójkąt razem ze swoim odbiciem?
+    answer: trójkąt o bokach 5, 5 i 6
+    wrong:
+      - trójkąt o bokach 5, 5 i 8
+      - prostokąt o bokach 3 i 4
+      - romb o boku długości 5
+    explanation: 'Bok 4 leży na osi. Boki 3 są do niej prostopadłe, więc łączą się w odcinek $3 + 3 = 6$.'
+
+  - id: symmetry-20
+    level: 1
+    question: Która figura ma nieskończenie wiele osi symetrii?
+    answer: koło
+    wrong: [półkole, kwadrat, ośmiokąt foremny]
+    explanation: Osią symetrii koła jest każda prosta przechodząca przez jego środek. Półkole ma tylko jedną oś.
+
+  - id: symmetry-21
+    level: 2
+    question: Punkt $O$ jest środkiem symetrii figury. Punkt $A$ tej figury leży 5 cm od $O$, a $A'$ to punkt symetryczny do niego. Jaka jest odległość od $A$ do $A'$?
+    answer: '10 cm'
+    wrong: ['5 cm', '2,5 cm', '7,5 cm']
+    explanation: Punkt $O$ jest środkiem odcinka $AA'$, więc po obu stronach jest po 5 cm.
+
+  - id: symmetry-22
+    level: 1
+    question: Gdzie leży środek symetrii równoległoboku?
+    answer: w przecięciu przekątnych
+    wrong: [w przecięciu wysokości, w środku dłuższego boku, w wierzchołku kąta ostrego]
+    explanation: Przekątne równoległoboku dzielą się na połowy, więc każdy wierzchołek ma symetryczny naprzeciwko.
+
+  - id: symmetry-23
+    level: 1
+    question: 'Ile osi symetrii ma ta figura?'
+    figure:
+      alt: Krzyż złożony z dwóch pasków przecinających się na środku pod kątem prostym. Poziomy pasek jest dłuższy od pionowego
+      box: [-6, -3, 6, 3]
+      draw:
+        - { area: [[-5, -0.8], [-0.8, -0.8], [-0.8, -2.8], [0.8, -2.8], [0.8, -0.8], [5, -0.8], [5, 0.8], [0.8, 0.8], [0.8, 2.8], [-0.8, 2.8], [-0.8, 0.8], [-5, 0.8]] }
+    answer: '2'
+    wrong: ['4', '1', '0']
+    explanation: 'Oś pozioma i pionowa dzielą figurę na pasujące połówki. Osie ukośne nie działają, bo ramiona krzyża mają różną długość.'
+
+  - id: symmetry-24
+    level: 2
+    question: 'Jaką symetrię ma ta figura?'
+    figure:
+      alt: 'Figura w kształcie litery S z kwadratów: dwa kwadraty w dolnym rzędzie i dwa w górnym, przesunięte o jeden kwadrat w prawo'
+      box: [-1.5, 0, 4.5, 2]
+      draw:
+        - { area: [[0, 0], [2, 0], [2, 1], [3, 1], [3, 2], [1, 2], [1, 1], [0, 1]] }
+        - { line: [[1, 0], [1, 1], [2, 1], [2, 2]], tone: muted }
+    answer: 'Ma środek, ale nie ma osi symetrii'
+    wrong: ['Ma oś, ale nie ma środka symetrii', Ma środek i dwie osie symetrii, 'Nie ma ani środka, ani osi symetrii']
+    explanation: 'Obrót o 180° nakłada figurę na siebie, więc ma środek symetrii. Po złożeniu wzdłuż żadnej prostej połówki się nie pokrywają.'
+
+  - id: symmetry-25
+    level: 2
+    question: 'Który punkt jest symetryczny do $P$ względem prostej $k$?'
+    figure:
+      alt: 'Ukośna prosta k prowadzi przez punkty (0, 0) i (8, 8). Punkt P to (2, 6), A to (6, 2), B to (8, 4), C to (2, 1), D to (4, 2)'
+      box: [0, 0, 10, 8]
+      axes: ['', '']
+      step: [1, 1]
+      ratio: 0.8
+      draw:
+        - { line: [[0, 0], [8, 8]], tone: accent }
+        - { text: [7.2, 7.9], is: k }
+        - { dot: [2, 6], is: P, tone: accent }
+        - { dot: [6, 2], is: A, tone: accent }
+        - { dot: [8, 4], is: B, tone: accent }
+        - { dot: [2, 1], tone: accent }
+        - { text: [2.55, 0.75], is: C }
+        - { dot: [4, 2], is: D, tone: accent }
+    answer: '$A$'
+    wrong: ['$B$', '$C$', '$D$']
+    explanation: 'Odcinek $PA$ jest prostopadły do $k$, a prosta dzieli go na połowy. Punkt $C$ leży pionowo pod $P$, ale $PC$ nie jest prostopadły do $k$.'
+
+generators:
+  - id: bisector-full-angle
+    params: { w: [10, 85] }
+    compute: { d: 2*w }
+    question: Dwusieczna tworzy z ramieniem kąta **<w>°**. Ile ma cały kąt?
+    answer: d
+    wrong: [w, 180 - w, d + 10, d - 5, 180 - d]
+    option: <value>°
+    explanation: 'Dwusieczna dzieli kąt na dwie równe części: $2 \cdot <w>° = <d>°$.'
+
+  - id: perpendicular-bisector-perimeter
+    params: { p: [5, 20], b: [2, 9] }
+    compute: { o: 2*p + b }
+    question: Punkt $P$ leży na symetralnej odcinka $AB$. Wiadomo, że $|PA| = <p>$ cm i $|AB| = <b>$ cm. Jaki obwód ma trójkąt $ABP$?
+    answer: o
+    wrong: [p + b, 2*b + p, 2*p, o + 1, o + 2]
+    option: <value> cm
+    explanation: '$|PB| = |PA| = <p>$ cm, więc obwód to $2 \cdot <p> + <b> = <o>$ cm.'
+
+  - id: triangle-bisectors-angle
+    params: { k: [10, 40], m: [10, 40] }
+    compute: { a: 2*k, b: 2*m, s: k + m, w: 180 - s }
+    question: W trójkącie $ABC$ kąt przy $A$ ma **<a>°**, a przy $B$ ma **<b>°**. Dwusieczne tych kątów przecinają się w punkcie $P$. Ile ma kąt $APB$?
+    answer: w
+    wrong: [180 - a - b, s, w + 10, w - 10, a + b]
+    option: <value>°
+    explanation: 'W trójkącie $ABP$ dwa kąty mają $<k>°$ i $<m>°$, więc trzeci to $180° - <s>° = <w>°$.'
+
+  - id: symmetry-reflection-figure
+    params: { a: [1, 4], d: [1, 4], b: [1, 5] }
+    require: a - d
+    compute: { m: a + d, w: a + 2*d, e: 2*d }
+    question: 'Punkt $P$ odbito względem przerywanej prostej. Jaka jest **pierwsza** współrzędna obrazu?'
+    figure:
+      alt: 'Punkt P ma współrzędne (<a>, <b>). Pionowa przerywana prosta przechodzi przez <m> na osi x'
+      box: [0, 0, 12, 7]
+      axes: [x, 'y']
+      step: [1, 1]
+      draw:
+        - { line: [[m, 0], [m, 7]], dash: true }
+        - { dot: [a, b], is: P, tone: accent }
+    answer: w
+    wrong: [m, e, w + 1, w - 1, m + a, b]
+    option: '$<value>$'
+    explanation: 'Od $P$ do prostej jest $<d>$ w poziomie, a obraz leży tyle samo po drugiej stronie: $<m> + <d> = <w>$.'

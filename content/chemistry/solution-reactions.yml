@@ -1,0 +1,306 @@
+title: Reakcje w roztworach
+description: Dysocjacja, pH, odczyn soli, zobojętnianie i osady w zapisie jonowym.
+icon: 🌈
+
+examples:
+  - title: Stężenie jonów i pH
+    for: [solution-reactions-04, solution-reactions-05, solution-reactions-06, solution-reactions-20]
+    problem: 'Jakie pH ma kwas solny o stężeniu 0,001 mol/dm³?'
+    steps:
+      - '$HCl$ dysocjuje całkowicie, więc stężenie jonów $H^+$ też wynosi 0,001 mol/dm³.'
+      - '$0{,}001 = 10^{-3}$'
+      - 'pH to wykładnik z przeciwnym znakiem, czyli 3.'
+    try:
+      problem: 'Jakie pH ma roztwór $HNO_3$ o stężeniu 0,01 mol/dm³?'
+      steps:
+        - 'To mocny kwas, więc stężenie jonów $H^+$ to $0{,}01 = 10^{-2}$ mol/dm³.'
+        - 'pH wynosi $\boxed{?}$'
+      answer: '2'
+      wrong: ['1', '10', '12']
+      explanation: 'Wykładnik to $-2$, więc pH jest równe 2. Roztwór kwasu ma pH mniejsze od 7.'
+
+  - title: Zapis jonowy skrócony
+    for: [solution-reactions-12, solution-reactions-17]
+    problem: 'Zapisz skrócone równanie: $AgNO_3 + NaCl \rightarrow AgCl + NaNO_3$. Osadem jest $AgCl$.'
+    steps:
+      - 'Rozbijamy na jony wszystko poza osadem: $Ag^+ + NO_3^- + Na^+ + Cl^- \rightarrow AgCl + Na^+ + NO_3^-$.'
+      - 'Skreślamy jony, które są po obu stronach: $Na^+$ i $NO_3^-$.'
+      - 'Zostaje $Ag^+ + Cl^- \rightarrow AgCl$.'
+    try:
+      problem: 'Z roztworów $Pb(NO_3)_2$ i $KI$ wytrąca się $PbI_2$. Jaka liczba powinna stać przed $I^-$ w zapisie skróconym?'
+      steps:
+        - 'Osad $PbI_2$ składa się z jonów $Pb^{2+}$ i $I^-$.'
+        - 'Ładunki muszą się znosić: $Pb^{2+} + \boxed{?}I^- \rightarrow PbI_2$'
+      answer: '2'
+      wrong: ['1', '3', '4']
+      explanation: 'Jeden jon $2+$ zobojętniają dwa jony $1-$.'
+
+tasks:
+  - id: solution-reactions-01
+    level: 2
+    question: 'Kwas fosforowy(V) dysocjuje stopniowo. Które równanie opisuje pierwszy stopień?'
+    answer: '$H_3PO_4 \rightleftarrows H^+ + H_2PO_4^-$'
+    wrong: ['$H_3PO_4 \rightleftarrows 3H^+ + PO_4^{3-}$', '$H_2PO_4^- \rightleftarrows H^+ + HPO_4^{2-}$', '$H_3PO_4 \rightleftarrows H^+ + HPO_4^{2-}$']
+    explanation: 'W każdym stopniu odrywa się jeden jon $H^+$. Drugi stopień zaczyna się od $H_2PO_4^-$.'
+
+  - id: solution-reactions-02
+    level: 2
+    question: 'Które równanie opisuje dysocjację siarczanu(VI) żelaza(III)?'
+    answer: '$Fe_2(SO_4)_3 \rightarrow 2Fe^{3+} + 3SO_4^{2-}$'
+    wrong: ['$Fe_2(SO_4)_3 \rightarrow 2Fe^{2+} + 3SO_4^{2-}$', '$Fe_2(SO_4)_3 \rightarrow 3Fe^{2+} + 2SO_4^{3-}$', '$Fe_2(SO_4)_3 \rightarrow Fe^{3+} + SO_4^{2-}$']
+    explanation: 'Indeksy stają się współczynnikami. Ładunki się równoważą: $2 \cdot 3 = 3 \cdot 2$.'
+
+  - id: solution-reactions-03
+    level: 1
+    question: 'Który kwas jest w wodzie praktycznie całkowicie zdysocjowany?'
+    answer: '$HNO_3$'
+    wrong: ['$H_2S$', '$H_2CO_3$', '$CH_3COOH$']
+    explanation: 'To mocny kwas. W pozostałych na jony rozpada się tylko mała część cząsteczek.'
+
+  - id: solution-reactions-04
+    level: 3
+    question: 'Kwas octowy o stężeniu 0,1 mol/dm³ jest zdysocjowany w 1%. Jakie jest stężenie jonów $H^+$?'
+    answer: 0,001 mol/dm³
+    wrong: ['0,1 mol/dm³', '0,01 mol/dm³', '0,099 mol/dm³']
+    explanation: '1% z 0,1 to $0{,}01 \cdot 0{,}1 = 0{,}001$ mol/dm³. Taki roztwór ma pH 3.'
+
+  - id: solution-reactions-05
+    level: 2
+    question: 'Kwas solny i kwas octowy mają to samo stężenie 0,1 mol/dm³. Który ma niższe pH?'
+    answer: 'solny, bo dysocjuje całkowicie'
+    wrong: ['solny, bo ma mniejszą masę molową', 'octowy, bo ma więcej atomów wodoru', 'żaden, bo stężenia są równe']
+    explanation: 'O pH decyduje stężenie jonów $H^+$. Kwas octowy jest słaby i daje ich znacznie mniej.'
+
+  - id: solution-reactions-06
+    level: 3
+    question: '10 cm³ kwasu solnego o pH 2 rozcieńczono wodą do 100 cm³. Jakie jest teraz pH?'
+    answer: '3'
+    wrong: ['1', '2,2', '12']
+    explanation: 'Stężenie jonów $H^+$ zmalało 10 razy: z $10^{-2}$ do $10^{-3}$ mol/dm³. To zmiana pH o 1.'
+
+  - id: solution-reactions-07
+    level: 2
+    question: 'Sok ma pH 3, a kawa pH 5. Ile razy większe jest stężenie jonów $H^+$ w soku?'
+    answer: 100 razy
+    wrong: ['2 razy', '20 razy', '1000 razy']
+    explanation: 'Każda jednostka pH to zmiana 10-krotna, więc dwie jednostki to $10 \cdot 10 = 100$ razy.'
+
+  - id: solution-reactions-08
+    level: 2
+    question: 'Wodny roztwór amoniaku $NH_3$ barwi fenoloftaleinę na malinowo. Jakie jony powstają w reakcji amoniaku z wodą?'
+    answer: '$NH_4^+$ i $OH^-$'
+    wrong: ['$NH_2^-$ i $H_3O^+$', '$NH_4^+$ i $O^{2-}$', '$N^{3-}$ i $H^+$']
+    explanation: '$NH_3 + H_2O \rightleftarrows NH_4^+ + OH^-$. Zasadowy odczyn powodują jony $OH^-$.'
+
+  - id: solution-reactions-09
+    level: 2
+    question: 'Który roztwór zabarwi fenoloftaleinę na malinowo?'
+    answer: '$Na_2CO_3$'
+    wrong: ['$NaCl$', '$NH_4Cl$', '$KNO_3$']
+    explanation: 'To sól mocnej zasady i słabego kwasu, więc ma odczyn zasadowy. $NH_4Cl$ ma odczyn kwasowy, a pozostałe obojętny.'
+
+  - id: solution-reactions-10
+    level: 3
+    question: 'Który roztwór ma pH mniejsze od 7?'
+    answer: '$AlCl_3$'
+    wrong: ['$K_2S$', '$Na_2SO_4$', '$KCl$']
+    explanation: 'To sól słabej zasady i mocnego kwasu. $K_2S$ ma odczyn zasadowy, a dwie pozostałe sole obojętny.'
+
+  - id: solution-reactions-11
+    level: 3
+    question: 'Które równanie tłumaczy zasadowy odczyn roztworu $K_2CO_3$?'
+    answer: '$CO_3^{2-} + H_2O \rightleftarrows HCO_3^- + OH^-$'
+    wrong: ['$K^+ + H_2O \rightleftarrows KOH + H^+$', '$CO_2 + H_2O \rightleftarrows HCO_3^- + H^+$', '$K_2CO_3 \rightarrow 2K^+ + CO_3^{2-}$']
+    explanation: 'Anion słabego kwasu zabiera wodzie jon $H^+$ i zostają jony $OH^-$. Jony $K^+$ z wodą nie reagują.'
+
+  - id: solution-reactions-12
+    level: 2
+    question: 'Zmieszano roztwory $MgCl_2$ i $NaOH$. Powstał biały osad. Jaki jest skrócony zapis jonowy?'
+    answer: '$Mg^{2+} + 2OH^- \rightarrow Mg(OH)_2$'
+    wrong: ['$Na^+ + Cl^- \rightarrow NaCl$', '$Mg^{2+} + OH^- \rightarrow MgOH$', '$MgCl_2 + 2OH^- \rightarrow Mg(OH)_2 + 2Cl^-$']
+    explanation: 'Osadem jest wodorotlenek magnezu. $NaCl$ dobrze się rozpuszcza, a $MgCl_2$ jest w roztworze w postaci jonów.'
+
+  - id: solution-reactions-13
+    level: 2
+    question: 'Zmieszano 100 cm³ kwasu solnego o stężeniu 0,1 mol/dm³ i 100 cm³ roztworu $NaOH$ o stężeniu 0,1 mol/dm³. Jakie jest pH?'
+    answer: '7'
+    wrong: ['1', '13', '14']
+    explanation: 'Moli kwasu i zasady jest po równo i oba są mocne, więc w roztworze została sól o odczynie obojętnym.'
+
+  - id: solution-reactions-14
+    level: 3
+    question: 'Zmieszano roztwory z 0,3 mol $HCl$ i 0,2 mol $Ba(OH)_2$. Jaki jest odczyn?'
+    answer: zasadowy
+    wrong: ['kwasowy', 'obojętny', 'zależny od ilości wody']
+    explanation: '0,2 mol $Ba(OH)_2$ daje 0,4 mol jonów $OH^-$, a jonów $H^+$ jest 0,3 mol. Zostaje nadmiar $OH^-$.'
+
+  - id: solution-reactions-15
+    level: 1
+    question: 'W czterech roztworach o stężeniu 0,1 mol/dm³ zanurzono elektrody z żarówką. W roztworze której substancji zaświeci najjaśniej?'
+    answer: chlorku sodu
+    wrong: ['kwasu octowego', 'amoniaku', 'glukozy']
+    explanation: 'Sól rozpada się na jony całkowicie. Kwas octowy i amoniak tylko w małej części, a glukoza wcale.'
+
+  - id: solution-reactions-16
+    level: 1
+    question: 'Do roztworu $NaOH$ wkraplasz kwas solny. Co dzieje się z pH?'
+    answer: maleje
+    wrong: ['rośnie', 'nie zmienia się', 'od razu spada do zera']
+    explanation: 'Jony $H^+$ wiążą jony $OH^-$ w wodę, więc roztwór jest coraz mniej zasadowy.'
+
+  - id: solution-reactions-17
+    level: 1
+    question: 'W reakcji $HNO_3$ z $KOH$ dwa rodzaje jonów nie biorą udziału. Które?'
+    answer: '$K^+$ i $NO_3^-$'
+    wrong: ['$H^+$ i $OH^-$', '$K^+$ i $OH^-$', '$H^+$ i $NO_3^-$']
+    explanation: 'Reagują tylko jony $H^+$ i $OH^-$, z których powstaje woda. Pozostałe są po obu stronach równania.'
+
+  - id: solution-reactions-18
+    level: 2
+    question: 'Który odczynnik usunie jony $Ca^{2+}$ z roztworu w postaci osadu?'
+    answer: '$Na_2CO_3$'
+    wrong: ['$NaNO_3$', '$NaCl$', '$HCl$']
+    explanation: '$Ca^{2+} + CO_3^{2-} \rightarrow CaCO_3$. Chlorek i azotan(V) wapnia dobrze się rozpuszczają.'
+
+  - id: solution-reactions-19
+    level: 3
+    question: 'Jakie pH ma roztwór $NaOH$ o stężeniu 0,01 mol/dm³ w 25 °C?'
+    answer: '12'
+    wrong: ['2', '10', '14']
+    explanation: 'Stężenie jonów $OH^-$ to $10^{-2}$, więc pOH wynosi 2, a pH to $14 - 2 = 12$.'
+
+  - id: solution-reactions-20
+    level: 1
+    question: 'W roztworze stężenie jonów $H^+$ wynosi $10^{-9}$ mol/dm³ (25 °C). Jaki ma odczyn?'
+    answer: zasadowy
+    wrong: ['kwasowy', 'obojętny', 'silnie kwasowy']
+    explanation: 'pH wynosi 9, czyli więcej niż 7. Jonów $H^+$ jest mniej niż w czystej wodzie.'
+
+  - id: solution-reactions-21
+    level: 2
+    question: 'Rolnik chce sprawdzić, czy próbka to $KCl$, czy $NH_4Cl$. Ma tylko wodę i papierek uniwersalny. Co wskaże $NH_4Cl$?'
+    answer: pH mniejsze od 7
+    wrong: ['pH większe od 7', 'pH równe 7', 'biały osad w wodzie']
+    explanation: 'Jon $NH_4^+$ oddaje wodzie jon $H^+$, więc roztwór jest lekko kwasowy. Roztwór $KCl$ jest obojętny.'
+
+  - id: solution-reactions-22
+    level: 2
+    question: 'Rysunek pokazuje kwas $HA$ w wodzie, bez cząsteczek wody. Jaki jest stopień dysocjacji tego kwasu?'
+    figure:
+      alt: 'Naczynie. Sześć cząsteczek HA, dwa osobne jony H+ i dwa osobne jony A−'
+      box: [0, 0, 300, 135]
+      draw:
+        - { line: [[10, 0], [290, 0], [290, 135], [10, 135], [10, 0]] }
+        - { circle: [38, 113, 11] }
+        - { text: [38, 113], is: 'H' }
+        - { circle: [63, 113, 14], fill: true }
+        - { text: [63, 113], is: 'A' }
+        - { circle: [133, 115, 11] }
+        - { text: [133, 115], is: 'H' }
+        - { circle: [158, 115, 14], fill: true }
+        - { text: [158, 115], is: 'A' }
+        - { circle: [228, 108, 11] }
+        - { text: [228, 108], is: 'H' }
+        - { circle: [253, 108, 14], fill: true }
+        - { text: [253, 108], is: 'A' }
+        - { circle: [43, 62, 11] }
+        - { text: [43, 62], is: 'H' }
+        - { circle: [68, 62, 14], fill: true }
+        - { text: [68, 62], is: 'A' }
+        - { circle: [223, 58, 11] }
+        - { text: [223, 58], is: 'H' }
+        - { circle: [248, 58, 14], fill: true }
+        - { text: [248, 58], is: 'A' }
+        - { circle: [138, 22, 11] }
+        - { text: [138, 22], is: 'H' }
+        - { circle: [163, 22, 14], fill: true }
+        - { text: [163, 22], is: 'A' }
+        - { circle: [100, 88, 14] }
+        - { text: [100, 88], is: 'H⁺' }
+        - { circle: [210, 24, 14] }
+        - { text: [210, 24], is: 'H⁺' }
+        - { circle: [150, 68, 14], fill: true }
+        - { text: [150, 68], is: 'A⁻' }
+        - { circle: [70, 22, 14], fill: true }
+        - { text: [70, 22], is: 'A⁻' }
+    answer: '25%'
+    wrong: ['33%', '40%', '75%']
+    explanation: 'Rozpadły się 2 cząsteczki z 8, bo do 6 całych doliczasz 2 rozpadnięte: $\frac{2}{8} = 25\%$.'
+
+  - id: solution-reactions-23
+    level: 3
+    question: 'Który odczynnik po dodaniu do roztworu $CuSO_4$ da **dwa** różne osady naraz?'
+    answer: '$Ba(OH)_2$'
+    wrong: ['$BaCl_2$', '$NaOH$', '$KNO_3$']
+    explanation: 'Powstają $Cu(OH)_2$ i $BaSO_4$. Z $BaCl_2$ wytrąci się tylko $BaSO_4$, a z $NaOH$ tylko $Cu(OH)_2$.'
+
+  - id: solution-reactions-24
+    level: 3
+    question: 'Do białej zawiesiny wodorotlenku dodano $HCl$ i powstał klarowny roztwór. Ta sama zawiesina z $H_2SO_4$ nadal była mętna. Co to za wodorotlenek?'
+    answer: '$Ca(OH)_2$'
+    wrong: ['$Al(OH)_3$', '$Mg(OH)_2$', '$Zn(OH)_2$']
+    explanation: '$CaCl_2$ dobrze rozpuszcza się w wodzie, a $CaSO_4$ słabo, więc zostaje jako osad. Siarczany(VI) glinu, magnezu i cynku są rozpuszczalne.'
+
+  - id: solution-reactions-25
+    level: 2
+    question: 'Do roztworu z jonami $Ag^+$ wkraplano bezbarwny roztwór i powstał biały osad. Co mogło być w pipecie?'
+    answer: 'roztwór $KCl$'
+    wrong: ['roztwór $KNO_3$', 'roztwór $HNO_3$', 'roztwór $NaNO_3$']
+    explanation: '$AgCl$ jest biały i nierozpuszczalny. Wszystkie azotany(V) dobrze się rozpuszczają, więc nie dają osadu.'
+
+generators:
+  - id: dissociation-degree
+    params: { p: [1, 30], k: [2, 9] }
+    compute: { N: 100*k, r: p*k }
+    question: 'W wodzie rozpuszczono **<N>** cząsteczek kwasu, a na jony rozpadło się **<r>**. Jaki jest stopień dysocjacji?'
+    answer: p
+    wrong: [r, 100 - p, p + k, 2*p, p + 1]
+    option: <value>%
+    explanation: 'Dzielimy cząsteczki zdysocjowane przez wszystkie: $\frac{<r>}{<N>} = <p>\%$.'
+
+  - id: neutralization-moles
+    params: { n: [2, 9] }
+    variants:
+      - { F: HCl, v: '1' }
+      - { F: HNO_3, v: '1' }
+      - { F: H_2SO_4, v: '2' }
+      - { F: H_3PO_4, v: '3' }
+    compute: { w: n*v }
+    question: 'Ile moli $NaOH$ potrzeba do całkowitego zobojętnienia **<n> mol** $<F>$?'
+    answer: w
+    wrong: [n, 2*n, 3*n, n + v, w + 1]
+    option: <value> mol
+    explanation: 'Z 1 mol $<F>$ powstaje <v> mol jonów $H^+$, a każdy wiąże jeden jon $OH^-$: $<n> \cdot <v> = <w>$ mol.'
+
+  - id: ions-from-salt
+    params: { n: [2, 9] }
+    variants:
+      - { F: NaCl, a: '1', b: '1' }
+      - { F: CaCl_2, a: '1', b: '2' }
+      - { F: K_2SO_4, a: '2', b: '1' }
+      - { F: K_3PO_4, a: '3', b: '1' }
+      - { F: 'Fe(NO_3)_3', a: '1', b: '3' }
+      - { F: 'Al_2(SO_4)_3', a: '2', b: '3' }
+    compute: { i: a + b, w: n*i }
+    question: 'Ile moli jonów powstanie po całkowitej dysocjacji **<n> mol** $<F>$?'
+    answer: w
+    wrong: [n, w + n, w - n, i, w + 1, w + 2]
+    option: <value> mol
+    explanation: 'Z 1 mol soli powstają kationy i aniony w stosunku <a> do <b>, razem <i> mol. Zatem $<n> \cdot <i> = <w>$ mol.'
+
+  - id: solution-reactions-titration-plot
+    params: { k: [2, 9] }
+    compute: { v: 2*k }
+    question: 'Do kwasu solnego dodawano $NaOH$ o stężeniu 0,5 mol/dm³. Ile milimoli $HCl$ było na początku?'
+    figure:
+      alt: 'Wykres pH od objętości dodanej zasady. pH rośnie powoli od 1, przy <v> cm³ przechodzi przez 7 i kończy się przy 13'
+      box: [0, 0, 20, 14]
+      ratio: 0.46
+      axes: ['cm³ NaOH', 'pH']
+      step: [2, 2]
+      draw:
+        - { line: [[0, 1], [v - 2, 2], [v - 0.6, 3.2], [v - 0.2, 5], [v + 0.2, 9], [v + 0.6, 10.8], [v + 2, 12], [20, 13]], tone: accent }
+    answer: k
+    wrong: [v, 2*v, k + 1, k + 2, 5*v]
+    option: '<value> mmol'
+    explanation: 'Kwas znika przy pH 7, po dodaniu <v> cm³. To $0{,}5 \cdot <v> = <k>$ mmol $NaOH$, a z $HCl$ reaguje on w stosunku 1 do 1.'

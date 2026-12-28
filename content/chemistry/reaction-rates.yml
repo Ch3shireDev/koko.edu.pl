@@ -1,0 +1,317 @@
+title: Szybkość i energia reakcji
+description: Szybkość reakcji, energia aktywacji, entalpia i katalizator.
+icon: ⏱️
+
+examples:
+  - title: Średnia szybkość reakcji
+    for: [average-rate]
+    problem: 'W ciągu 30 s stężenie substratu spadło z 0,8 do 0,2 mol/dm³. Jaka była średnia szybkość jego zużywania?'
+    steps:
+      - 'Zmiana stężenia: $0{,}8 - 0{,}2 = 0{,}6$ mol/dm³.'
+      - 'Dzielimy przez czas: $0{,}6 : 30 = 0{,}02$ mol/(dm³·s).'
+    try:
+      problem: 'W ciągu 10 s stężenie substratu spadło z 0,9 do 0,4 mol/dm³. Jaka była średnia szybkość jego zużywania?'
+      steps:
+        - 'Zmiana stężenia: $0{,}9 - 0{,}4 = 0{,}5$ mol/dm³.'
+        - 'Dzielimy przez czas: $0{,}5 : 10 = \boxed{?}$'
+      answer: 0,05 mol/(dm³·s)
+      wrong: ['0,04 mol/(dm³·s)', '0,09 mol/(dm³·s)', '0,5 mol/(dm³·s)']
+      explanation: 'Liczy się zmiana stężenia, a nie jego wartość na początku (0,09) lub na końcu (0,04).'
+
+  - title: Energia na wykresie
+    for: [reaction-rates-03, reaction-rates-12, reaction-rates-13, reaction-rates-21, activation-energy, enthalpy-from-levels, reaction-rates-activation-plot]
+    problem: 'Na wykresie energii substraty są na poziomie 50 kJ, szczyt na 120 kJ, a produkty na 20 kJ. Ile wynosi energia aktywacji i $\Delta H$?'
+    steps:
+      - 'Energia aktywacji to droga od substratów do szczytu: $120 - 50 = 70$ kJ.'
+      - '$\Delta H$ to produkty minus substraty: $20 - 50 = -30$ kJ.'
+      - 'Wartość ujemna oznacza, że reakcja oddaje energię.'
+    try:
+      problem: 'Substraty są na poziomie 40 kJ, szczyt na 100 kJ, a produkty na 70 kJ. Ile wynosi $\Delta H$?'
+      steps:
+        - 'Od energii produktów odejmujemy energię substratów.'
+        - '$70 - 40 = \boxed{?}$'
+      answer: '$+30$ kJ'
+      wrong: ['$-30$ kJ', '$+60$ kJ', '$+110$ kJ']
+      explanation: 'Produkty mają więcej energii, więc reakcja ją pobiera. 60 kJ to energia aktywacji.'
+
+tasks:
+  - id: reaction-rates-01
+    level: 1
+    question: 'Dla spalania metanu $\Delta H = -890$ kJ/mol. Co mówi znak minus?'
+    answer: Reakcja oddaje energię
+    wrong: ['Reakcja pobiera energię', 'Reakcja zachodzi wolno', 'Reakcja zużywa katalizator']
+    explanation: 'Produkty mają niższą energię niż substraty, a różnica trafia do otoczenia.'
+
+  - id: reaction-rates-02
+    level: 1
+    question: 'Proszek cynkowy reaguje z kwasem szybciej niż blaszka o tej samej masie. Dlaczego?'
+    answer: Ma większą powierzchnię styku z kwasem
+    wrong: ['Zawiera więcej moli cynku niż blaszka', 'Ma wyższą temperaturę niż blaszka', 'Jest katalizatorem tej reakcji']
+    explanation: 'W proszku więcej atomów cynku leży na powierzchni, więc zderzeń z jonami $H^+$ jest więcej.'
+
+  - id: reaction-rates-03
+    level: 2
+    question: Do reakcji dodano katalizator. Co zmieni się na wykresie energii?
+    answer: wysokość szczytu
+    wrong: ['poziom substratów', 'poziom produktów', 'różnica między substratami i produktami']
+    explanation: 'Katalizator otwiera drogę o niższej energii aktywacji. Początek i koniec są te same, więc $\Delta H$ się nie zmienia.'
+
+  - id: reaction-rates-04
+    level: 2
+    question: Dlaczego ogrzanie bardzo przyspiesza reakcję?
+    answer: Więcej cząsteczek ma energię potrzebną do reakcji
+    wrong: ['Energia aktywacji spada do zera i nie jest już potrzebna', 'Cząsteczek substratu przybywa', 'Produkty mają mniejszą energię']
+    explanation: 'Do reakcji prowadzą tylko zderzenia o dość dużej energii. Po ogrzaniu jest ich znacznie więcej.'
+
+  - id: reaction-rates-05
+    level: 1
+    question: Dlaczego mleko w lodówce psuje się wolniej?
+    answer: Niska temperatura spowalnia reakcje
+    wrong: ['Niska temperatura zatrzymuje wszystkie reakcje', 'W lodówce nie ma tlenu', 'Zimno działa jak katalizator']
+    explanation: 'Reakcje nadal zachodzą, tylko wolniej. Dlatego mleko w końcu i tak kwaśnieje.'
+
+  - id: reaction-rates-06
+    level: 2
+    question: 'Wiórki magnezu reagują z kwasem solnym: A 1 mol/dm³, 20 °C; B 1 mol/dm³, 50 °C; C 2 mol/dm³, 20 °C; D 2 mol/dm³, 50 °C. Które próby porównasz, żeby zbadać wpływ stężenia?'
+    answer: A i C
+    wrong: ['A i B', 'A i D', 'B i C']
+    explanation: 'Różnić się może tylko badany czynnik. W A i C temperatura jest taka sama, a stężenie inne.'
+
+  - id: reaction-rates-07
+    level: 1
+    question: 'W którym zestawie cynk przereaguje z kwasem solnym najszybciej?'
+    answer: 'proszek, 2 mol/dm³, 50 °C'
+    wrong: ['blaszka, 2 mol/dm³, 50 °C', 'proszek, 1 mol/dm³, 50 °C', 'proszek, 2 mol/dm³, 20 °C']
+    explanation: 'Pomaga rozdrobnienie, większe stężenie i wyższa temperatura, tu wszystko naraz.'
+
+  - id: reaction-rates-08
+    level: 2
+    question: 'Którą reakcję przyspieszy zwiększenie ciśnienia przez sprężenie mieszaniny substratów?'
+    answer: '$N_2 + 3H_2 \rightarrow 2NH_3$'
+    wrong: ['$NaOH + HCl \rightarrow NaCl + H_2O$', '$Zn + 2HCl \rightarrow ZnCl_2 + H_2$', '$2Al + 3S \rightarrow Al_2S_3$']
+    explanation: 'Sprężenie zwiększa stężenie gazów, a tylko w tej reakcji substratami są gazy.'
+
+  - id: reaction-rates-09
+    level: 2
+    question: '$CaCO_3 \rightarrow CaO + CO_2$, $\Delta H = +178$ kJ. Co dzieje się z energią przy rozkładzie 2 mol $CaCO_3$?'
+    answer: pobranych zostaje 356 kJ
+    wrong: ['oddanych zostaje 356 kJ', 'pobranych zostaje 178 kJ', 'pobranych zostaje 89 kJ']
+    explanation: 'Dodatnia $\Delta H$ to pobieranie energii, a na 2 mol potrzeba jej dwa razy więcej.'
+
+  - id: reaction-rates-10
+    level: 1
+    question: 'W reakcji endoenergetycznej energia produktów jest:'
+    answer: wyższa niż substratów
+    wrong: ['niższa niż substratów', 'taka sama jak substratów', 'równa energii aktywacji']
+    explanation: 'Reakcja pobrała energię z otoczenia i zawierają ją teraz produkty, dlatego $\Delta H > 0$.'
+
+  - id: reaction-rates-11
+    level: 2
+    question: 'Dla $2H_2 + O_2 \rightarrow 2H_2O$ $\Delta H = -572$ kJ. Ile wynosi $\Delta H$ reakcji $2H_2O \rightarrow 2H_2 + O_2$ w tych samych warunkach?'
+    answer: '$+572$ kJ'
+    wrong: ['$-572$ kJ', '$+286$ kJ', '$-286$ kJ']
+    explanation: 'Reakcja odwrotna ma tę samą wartość z przeciwnym znakiem. Ile się wydzieliło, tyle trzeba dostarczyć.'
+
+  - id: reaction-rates-12
+    level: 3
+    question: 'Energia aktywacji reakcji wynosi 80 kJ, a $\Delta H = -30$ kJ. Jaka jest energia aktywacji reakcji odwrotnej?'
+    answer: 110 kJ
+    wrong: ['50 kJ', '80 kJ', '30 kJ']
+    explanation: 'Produkty leżą 30 kJ niżej niż substraty, więc do szczytu mają $80 + 30 = 110$ kJ.'
+
+  - id: reaction-rates-13
+    level: 2
+    question: 'Bez katalizatora energia aktywacji wynosi 75 kJ, a $\Delta H = -98$ kJ. Z katalizatorem energia aktywacji to 50 kJ. Ile wynosi teraz $\Delta H$?'
+    answer: '$-98$ kJ'
+    wrong: ['$-73$ kJ', '$-123$ kJ', '$-48$ kJ']
+    explanation: '$\Delta H$ zależy tylko od energii substratów i produktów, a tych katalizator nie zmienia.'
+
+  - id: reaction-rates-14
+    level: 2
+    question: 'Reakcja cynku z kwasem najpierw jest burzliwa, a potem coraz wolniejsza, mimo stałej temperatury. Dlaczego?'
+    answer: Maleje stężenie kwasu
+    wrong: ['Rośnie energia aktywacji', 'Maleje masa molowa cynku', 'Produkty zamieniają się w katalizator']
+    explanation: 'Kwas się zużywa, więc zderzeń jonów $H^+$ z cynkiem jest coraz mniej.'
+
+  - id: reaction-rates-15
+    level: 2
+    question: 'Metan z powietrzem spala się egzoenergetycznie, ale w pokojowej temperaturze mieszanina nie zapala się sama. Czego brakuje?'
+    answer: energii aktywacji
+    wrong: ['katalizatora', 'nadmiaru azotu', 'dodatniej entalpii']
+    explanation: 'Iskra daje pierwszym cząsteczkom energię aktywacji. Potem wystarcza ciepło z samej reakcji.'
+
+  - id: reaction-rates-16
+    level: 3
+    question: 'W reakcji $N_2 + 3H_2 \rightarrow 2NH_3$ wodoru ubywa z szybkością 0,3 mol/(dm³·s). Z jaką szybkością przybywa amoniaku?'
+    answer: 0,2 mol/(dm³·s)
+    wrong: ['0,3 mol/(dm³·s)', '0,1 mol/(dm³·s)', '0,6 mol/(dm³·s)']
+    explanation: 'Na 3 mol zużytego $H_2$ powstają 2 mol $NH_3$, więc $0{,}3 \cdot \frac{2}{3} = 0{,}2$.'
+
+  - id: reaction-rates-17
+    level: 3
+    question: 'Proszek i blaszka cynkowa o równych masach przereagowały do końca z nadmiarem kwasu. Skąd zebrano więcej wodoru?'
+    answer: z obu prób tyle samo
+    wrong: ['z próby z proszkiem', 'z próby z blaszką', 'z próby, która trwała dłużej']
+    explanation: 'Rozdrobnienie zmienia czas reakcji. Ilość wodoru zależy od liczby moli cynku, a ta jest taka sama.'
+
+  - id: reaction-rates-18
+    level: 1
+    question: 'Enzymy w proszku do prania przyspieszają rozkład plam i się przy tym nie zużywają. Jaką mają rolę?'
+    answer: katalizatorów
+    wrong: ['substratów', 'produktów', 'rozpuszczalników']
+    explanation: 'Enzymy to białka, które obniżają energię aktywacji. W zbyt gorącej wodzie tracą działanie.'
+
+  - id: reaction-rates-19
+    level: 2
+    question: 'Czy reakcja o dużej ujemnej $\Delta H$ musi zachodzić szybko?'
+    answer: false
+    explanation: 'O szybkości decyduje energia aktywacji, a nie $\Delta H$. Papier w powietrzu latami się nie zapala.'
+
+  - id: reaction-rates-20
+    level: 3
+    question: 'Do reakcji użyto tej samej masy cynku i 100 cm³ kwasu solnego. Która zmiana zwiększy szybkość, ale NIE zmieni ilości wodoru, jeśli kwas jest w nadmiarze?'
+    answer: podgrzanie kwasu
+    wrong: ['dodanie cynku', 'zmniejszenie masy cynku', 'rozcieńczenie kwasu wodą']
+    explanation: 'Ilość wodoru wyznacza cynk, bo kwasu jest za dużo. Rozcieńczenie spowolniłoby reakcję.'
+
+  - id: reaction-rates-21
+    level: 2
+    question: Rysunek pokazuje, jak zmienia się energia podczas reakcji. Ile wynosi $\Delta H$?
+    figure:
+      alt: Wykres energii. Substraty mają 40 kJ, szczyt 100 kJ, a produkty 20 kJ
+      box: [0, 0, 8, 120]
+      ratio: 0.7
+      step: [0, 20]
+      axes: ['', 'E [kJ]']
+      draw:
+        - { line: [[0, 40], [2, 40], [2.7, 52], [3.2, 78], [3.6, 95], [4, 100], [4.4, 94], [4.9, 66], [5.4, 34], [6, 20], [8, 20]], tone: accent }
+        - { text: [1.1, 54], is: substraty }
+        - { text: [6.9, 34], is: produkty }
+    answer: '$-20$ kJ'
+    wrong: ['$20$ kJ', '$60$ kJ', '$-80$ kJ']
+    explanation: 'Od energii produktów odejmujesz energię substratów: $20 - 40 = -20$ kJ. Różnica 60 kJ to energia aktywacji.'
+
+  - id: reaction-rates-22
+    level: 2
+    question: 'Linia przerywana to blaszka cynkowa w nadmiarze kwasu. Która krzywa to proszek o tej samej masie?'
+    figure:
+      alt: 'Wykres objętości wodoru od czasu. Krzywa przerywana rośnie i się wyrównuje. A: stromsza, kończy się wyżej. B: stromsza, kończy się niżej. C: stromsza, kończy się na tym samym poziomie. D: łagodniejsza'
+      box: [0, 0, 10, 10]
+      ratio: 0.5
+      axes: ['czas', 'objętość H₂']
+      step: [0, 0]
+      draw:
+        - { line: [[0, 0], [0.15, 0.29], [0.44, 0.83], [0.85, 1.48], [1.35, 2.17], [1.93, 2.84], [2.58, 3.46], [3.3, 4], [4.08, 4.46], [4.93, 4.84], [5.84, 5.14], [6.8, 5.38], [7.81, 5.56], [8.88, 5.69], [10, 5.79]], dash: true }
+        - { line: [[0, 0], [0.15, 1.07], [0.44, 2.86], [0.85, 4.63], [1.35, 6.07], [1.93, 7.11], [2.58, 7.77], [3.3, 8.17], [4.08, 8.39], [4.93, 8.5], [5.84, 8.56], [6.8, 8.58], [7.81, 8.59], [8.88, 8.6], [10, 8.6]], tone: accent }
+        - { line: [[0, 0], [0.15, 0.33], [0.44, 0.86], [0.85, 1.37], [1.35, 1.78], [1.93, 2.05], [2.58, 2.22], [3.3, 2.31], [4.08, 2.36], [4.93, 2.38], [5.84, 2.39], [6.8, 2.4], [7.81, 2.4], [8.88, 2.4], [10, 2.4]], tone: accent }
+        - { line: [[0, 0], [0.15, 0.75], [0.44, 1.99], [0.85, 3.23], [1.35, 4.24], [1.93, 4.96], [2.58, 5.42], [3.3, 5.7], [4.08, 5.85], [4.93, 5.93], [5.84, 5.97], [6.8, 5.99], [7.81, 6], [8.88, 6], [10, 6]], tone: accent }
+        - { line: [[0, 0], [0.15, 0.12], [0.44, 0.35], [0.85, 0.64], [1.35, 0.99], [1.93, 1.36], [2.58, 1.75], [3.3, 2.14], [4.08, 2.52], [4.93, 2.89], [5.84, 3.24], [6.8, 3.58], [7.81, 3.88], [8.88, 4.16], [10, 4.42]], tone: accent }
+        - { text: [9.4, 9.4], is: 'A' }
+        - { text: [9.4, 1.5], is: 'B' }
+        - { text: [2.9, 6.5], is: 'C' }
+        - { text: [9.4, 3.5], is: 'D' }
+    answer: 'krzywa C'
+    wrong: ['krzywa A', 'krzywa B', 'krzywa D']
+    explanation: 'Proszek reaguje szybciej, więc krzywa jest stromsza. Cynku jest tyle samo, więc wodoru też powstanie tyle samo.'
+
+  - id: reaction-rates-23
+    level: 2
+    question: 'Linia przerywana pokazuje reakcję z katalizatorem. O ile katalizator obniżył energię aktywacji?'
+    figure:
+      alt: 'Dwa wykresy energii z tym samym początkiem 30 kJ i końcem 10 kJ. Linia ciągła ma szczyt 100 kJ, a przerywana 60 kJ'
+      box: [0, 0, 8, 110]
+      ratio: 0.54
+      axes: ['', 'E [kJ]']
+      step: [0, 10]
+      draw:
+        - { line: [[0, 30], [2, 30], [2.7, 44], [3.2, 72], [3.6, 94], [4, 100], [4.4, 93], [4.9, 62], [5.4, 26], [6, 10], [8, 10]], tone: accent }
+        - { line: [[2, 30], [2.7, 36], [3.2, 47], [3.6, 57], [4, 60], [4.4, 56], [4.9, 40], [5.4, 20], [6, 10]], dash: true }
+        - { text: [1.1, 42], is: 'substraty' }
+        - { text: [6.9, 22], is: 'produkty' }
+    answer: 'o 40 kJ'
+    wrong: ['o 60 kJ', 'o 70 kJ', 'o 30 kJ']
+    explanation: 'Bez katalizatora energia aktywacji to $100 - 30 = 70$ kJ, a z nim $60 - 30 = 30$ kJ. Różnica wynosi 40 kJ.'
+
+  - id: reaction-rates-24
+    level: 2
+    material: &proby
+      text: 'Uczniowie wrzucili po 1 g cynku do trzech probówek z 10 cm³ kwasu solnego o takim samym stężeniu. Probówki miały temperaturę 10 °C, 30 °C i 50 °C. Mierzyli czas do zaniku cynku: 240 s, 60 s i 15 s (dane przykładowe).'
+    question: 'Jaki problem badawczy rozwiązuje to doświadczenie?'
+    answer: 'Jak temperatura wpływa na szybkość reakcji cynku z kwasem?'
+    wrong: ['Jak stężenie kwasu wpływa na szybkość reakcji cynku z kwasem?', 'Jak masa cynku wpływa na szybkość jego reakcji z kwasem?', 'Czy cynk reaguje z kwasem solnym i jaki gaz wtedy powstaje?']
+    explanation: 'Między probówkami różni się tylko temperatura. Masa cynku, objętość i stężenie kwasu są wszędzie takie same.'
+
+  - id: reaction-rates-25
+    level: 2
+    material: *proby
+    question: 'Ile razy wzrasta szybkość reakcji, gdy temperatura rośnie o 20 °C?'
+    answer: '4 razy'
+    wrong: ['2 razy', '8 razy', '16 razy']
+    explanation: 'Ten sam cynk znika 4 razy szybciej: $240 : 60 = 4$ oraz $60 : 15 = 4$.'
+
+  - id: reaction-rates-26
+    level: 3
+    question: '1 dm³ ciekłej mieszaniny zawiera 8 mol propanu i 2 mol butanu. Entalpie spalania to −2220 i −2880 kJ/mol. Ile energii wydzieli się po całkowitym spaleniu?'
+    answer: '23 520 kJ'
+    wrong: ['5100 kJ', '25 500 kJ', '27 480 kJ']
+    explanation: '$8 \cdot 2220 + 2 \cdot 2880 = 17\,760 + 5760 = 23\,520$ kJ. Średnia z obu entalpii nie uwzględnia składu mieszaniny.'
+
+generators:
+  - id: average-rate
+    params: { v: [1, 4], t: [2, 6], b: [1, 6] }
+    compute: { d: v*t, a: b + d }
+    question: 'W ciągu **<t> min** stężenie substratu spadło z **<a>** do **<b> mol/dm³**. Jaka była średnia szybkość jego zużywania?'
+    answer: v
+    wrong: [d, a, a + b, v + 1, v + 2]
+    option: <value> mol/(dm³·min)
+    explanation: 'Zmianę stężenia dzielimy przez czas: $(<a> - <b>) : <t> = <v>$ mol/(dm³·min).'
+
+  - id: activation-energy
+    params: { x: [1, 8], y: [1, 8], z: [1, 8] }
+    compute: { S: 10*x, w: 10*(y + z), T: 10*(x + y + z), P: 10*(x + y) }
+    question: 'Na wykresie energii substraty są na poziomie **<S> kJ**, szczyt na **<T> kJ**, a produkty na **<P> kJ**. Ile wynosi energia aktywacji?'
+    answer: w
+    wrong: [T, T - P, P - S, S, w + 10, w + 20]
+    option: <value> kJ
+    explanation: 'Mierzymy od substratów do szczytu: $<T> - <S> = <w>$ kJ. Poziom produktów nie ma tu znaczenia.'
+
+  - id: enthalpy-from-levels
+    params: { x: [1, 9], y: [1, 9], z: [2, 6] }
+    require: x - y
+    compute: { S: 10*x, P: 10*y, T: 10*(x + y + z), w: P - S }
+    question: 'Substraty mają energię **<S> kJ**, produkty **<P> kJ**, a szczyt wykresu leży na **<T> kJ**. Ile wynosi $\Delta H$?'
+    answer: w
+    wrong: [S - P, T - S, T - P, S + P, T]
+    option: '$<value>$ kJ'
+    explanation: '$\Delta H$ to energia produktów minus energia substratów: $<P> - <S> = <w>$ kJ.'
+
+  - id: heat-of-burning
+    params: { n: [2, 9] }
+    variants:
+      - { F: CH_4, h: '890' }
+      - { F: H_2, h: '286' }
+      - { F: C, h: '394' }
+      - { F: CO, h: '283' }
+    compute: { Q: n*h }
+    question: 'Podczas spalania $<F>$ $\Delta H = -<h>$ kJ/mol. Ile energii wydzieli się przy spaleniu **<n> mol**?'
+    answer: Q
+    wrong: [h, Q + h, h + n, Q - h, Q + 10]
+    option: <value> kJ
+    explanation: '$<n> \cdot <h> = <Q>$ kJ. Znak minus mówi tylko, że energia jest oddawana.'
+
+  - id: reaction-rates-activation-plot
+    params: { s: [3, 5], a: [2, 4], d: [1, 3] }
+    compute: { S: 20*s, A: 20*a, T: S + A, P: S - 20*d, H: T - P }
+    question: 'Wykres pokazuje energię podczas reakcji. Ile wynosi energia aktywacji?'
+    figure:
+      alt: 'Wykres energii. Substraty mają <S> kJ, szczyt <T> kJ, a produkty <P> kJ'
+      box: [0, 0, 8, 200]
+      ratio: 0.6
+      axes: ['', 'E [kJ]']
+      step: [0, 20]
+      draw:
+        - { line: [[0, S], [2, S], [2.7, S + 0.2*A], [3.2, S + 0.6*A], [3.6, S + 0.9*A], [4, T], [4.4, T - 0.08*H], [4.9, T - 0.4*H], [5.4, T - 0.8*H], [6, P], [8, P]], tone: accent }
+    answer: A
+    wrong: [S, T, H, S - P, A + 20, A + 40]
+    option: '<value> kJ'
+    explanation: 'Od szczytu odejmujesz energię substratów, a nie zero ani energię produktów: $<T> - <S> = <A>$ kJ.'

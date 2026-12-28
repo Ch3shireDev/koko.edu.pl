@@ -1,0 +1,361 @@
+title: Zadania tekstowe
+description: Plan rozwiązania i sprawdzanie, czy wynik ma sens.
+icon: 📝
+requires:
+  - natural-operations
+
+examples:
+  - title: Plan krok po kroku
+    for: [word-problems-01, word-shopping]
+    problem: Kupujesz 3 zeszyty po 4 zł i długopis za 6 zł. Płacisz banknotem 20 zł. Ile dostaniesz reszty?
+    steps:
+      - 'Zeszyty: $3 \cdot 4 = 12$ zł.'
+      - 'Całe zakupy: $12 + 6 = 18$ zł.'
+      - 'Reszta: $20 - 18 = 2$ zł.'
+    try:
+      problem: Kupujesz 4 bułki po 2 zł i sok za 5 zł. Płacisz banknotem 20 zł. Ile dostaniesz reszty?
+      steps:
+        - 'Całe zakupy: $4 \cdot 2 + 5 = 13$ zł.'
+        - $20 - 13 = \boxed{?}$
+      answer: 7 zł
+      wrong:
+        - 8 zł
+        - 12 zł
+        - 13 zł
+      explanation: 13 zł to koszt zakupów, a pytanie dotyczy reszty. Na końcu wróć do pytania z zadania.
+
+  - title: Od końca
+    for: [word-problems-14, word-backwards]
+    problem: Ola wydała połowę pieniędzy, a potem jeszcze 10 zł. Zostało jej 15 zł. Ile miała na początku?
+    steps:
+      - 'Cofamy ostatni wydatek: $15 + 10 = 25$ zł.'
+      - To połowa wszystkich pieniędzy, więc na początku było $2 \cdot 25 = 50$ zł.
+    try:
+      problem: Kuba oddał bratu połowę kart, a potem jeszcze 6 kart. Zostało mu 12. Ile kart miał na początku?
+      steps:
+        - Przed oddaniem 6 kart miał $12 + 6 = 18$.
+        - 'To połowa wszystkich kart: $2 \cdot 18 = \boxed{?}$'
+      answer: '36'
+      wrong:
+        - '18'
+        - '24'
+        - '30'
+      explanation: 'Sprawdzenie: połowa z 36 to 18, a $18 - 6 = 12$.'
+
+tasks:
+  - id: word-problems-01
+    level: 1
+    question: Bilet normalny kosztuje 20 zł, a ulgowy 12 zł. Idą 2 osoby dorosłe i 3 dzieci z biletami ulgowymi. Ile zapłacą razem?
+    answer: 76 zł
+    wrong:
+      - 32 zł
+      - 84 zł
+      - 160 zł
+    explanation: $2 \cdot 20 + 3 \cdot 12 = 40 + 36 = 76$. Kwota 84 zł wychodzi po zamianie liczby biletów.
+
+  - id: word-problems-02
+    level: 1
+    question: „Jacek ma 9 lat i 2 koty. Jego siostra jest o 4 lata starsza. Ile lat ma siostra?” Która informacja jest niepotrzebna?
+    answer: Jacek ma 2 koty
+    wrong:
+      - Jacek ma 9 lat
+      - siostra jest starsza od Jacka
+      - różnica wieku to 4 lata
+    explanation: Wiek siostry to $9 + 4 = 13$ lat. Liczba kotów nie ma na to wpływu.
+
+  - id: word-problems-03
+    level: 1
+    question: Cztery osoby policzyły prędkości w zadaniach. Który wynik na pewno trzeba sprawdzić jeszcze raz?
+    answer: 'pieszy: 50 km/h'
+    wrong:
+      - 'rowerzysta: 18 km/h'
+      - 'samochód: 90 km/h'
+      - 'pociąg: 120 km/h'
+    explanation: Pieszy idzie około 5 km/h, więc ktoś pewnie pomylił się o jedno zero.
+
+  - id: word-problems-04
+    level: 1
+    question: W autobusie jedzie 18 osób. Na przystanku 7 osób wysiada, a 4 wsiadają. Ile osób jedzie dalej?
+    answer: '15'
+    wrong:
+      - '7'
+      - '21'
+      - '29'
+    explanation: $18 - 7 + 4 = 15$. Wynik 21 wychodzi, gdy zamienisz wsiadanie z wysiadaniem.
+
+  - id: word-problems-05
+    level: 1
+    question: Kupiono 4 paczki po 6 baterii i 5 baterii luzem. Na które pytanie odpowiada działanie $4 \cdot 6 + 5$?
+    answer: Ile baterii kupiono razem?
+    wrong:
+      - Ile baterii było w paczkach?
+      - Ile paczek i baterii luzem kupiono?
+      - O ile więcej baterii było w paczkach?
+    explanation: $4 \cdot 6$ to baterie w paczkach, a $+ 5$ dodaje te luzem.
+
+  - id: word-problems-06
+    level: 1
+    question: Jedna mokra koszulka schnie na słońcu 2 godziny. Czy trzy takie koszulki rozwieszone obok siebie schną 6 godzin?
+    answer: false
+    explanation: Schną w tym samym czasie, więc nadal 2 godziny. Nie każdą sytuację opisuje mnożenie.
+
+  - id: word-problems-07
+    level: 1
+    question: Trzy jednakowe soki kosztują 12 zł. Czy 20 zł wystarczy na 5 takich soków?
+    answer: true
+    explanation: 'Jeden sok kosztuje $12 : 3 = 4$ zł, a pięć soków $5 \cdot 4 = 20$ zł.'
+
+  - id: word-problems-08
+    level: 2
+    question: Jogurt kosztuje 2 zł, a paczka 6 takich jogurtów 9 zł. Ile oszczędzasz, gdy kupisz paczkę zamiast 6 pojedynczych?
+    answer: 3 zł
+    wrong:
+      - 7 zł
+      - 6 zł
+      - 1,50 zł
+    explanation: Sześć pojedynczych kosztuje $6 \cdot 2 = 12$ zł, a $12 - 9 = 3$ zł. Cena jednego jogurtu z paczki to 1,50 zł.
+
+  - id: word-problems-09
+    level: 2
+    question: Deska ma 2,5 m długości. Ile całych kawałków po 40 cm da się z niej uciąć?
+    answer: '6'
+    wrong:
+      - '5'
+      - '7'
+      - '62'
+    explanation: '$250 : 40$ to 6 i reszta 10 cm. Z reszty nie będzie całego kawałka, więc zaokrąglamy w dół.'
+
+  - id: word-problems-21
+    level: 2
+    question: 'Ola czyta codziennie 15 stron książki. Po 4 dniach zostało jej 40 stron. Ile stron ma cała książka?'
+    answer: '100'
+    wrong:
+      - '60'
+      - '55'
+      - '160'
+    explanation: 'Przeczytała $4 \cdot 15 = 60$ stron, a $60 + 40 = 100$.'
+
+  - id: word-problems-11
+    level: 2
+    question: 2 kg jabłek i 1 kg gruszek kosztują razem 14 zł. Kilogram gruszek kosztuje 6 zł. Ile kosztuje kilogram jabłek?
+    answer: 4 zł
+    wrong:
+      - 5 zł
+      - 7 zł
+      - 8 zł
+    explanation: Na 2 kg jabłek zostaje $14 - 6 = 8$ zł, więc 1 kg kosztuje 4 zł. Kwota 8 zł dotyczy dwóch kilogramów.
+
+  - id: word-problems-12
+    level: 2
+    question: '„Suma dwóch liczb to 20, a jedna jest o 4 większa od drugiej”. Zosia podała odpowiedź: 14 i 6. Czy to dobry wynik?'
+    answer: Nie, bo różnica to 8, a nie 4
+    wrong:
+      - Tak, bo suma to dokładnie 20
+      - Nie, bo suma nie jest równa 20
+      - Tak, bo 14 jest większe od 6
+    explanation: Sprawdzamy wszystkie warunki. Suma się zgadza, ale różnica nie. Dobra odpowiedź to 12 i 8.
+
+  - id: word-problems-13
+    level: 2
+    question: Kasia jest o 3 cm wyższa od Ani i o 5 cm wyższa od Wojtka. Kto jest najniższy? Pomóż sobie rysunkiem.
+    answer: Wojtek
+    wrong:
+      - Kasia
+      - Ania
+      - za mało danych
+    explanation: Ania jest niższa od Kasi o 3 cm, a Wojtek aż o 5 cm, więc jest też o 2 cm niższy od Ani.
+
+  - id: word-problems-14
+    level: 2
+    question: Z 32 osób połowa wybrała basen, a połowa pozostałych kino. Reszta poszła do parku. Ile osób było w parku?
+    answer: '8'
+    wrong:
+      - '0'
+      - '4'
+      - '16'
+    explanation: Po wyborze basenu zostaje 16 osób. Połowa z nich, czyli 8, wybiera kino, a drugie 8 park.
+
+  - id: word-problems-15
+    level: 3
+    question: Na podwórku są kury i króliki. Mają razem 10 głów i 28 nóg. Ile jest królików?
+    answer: '4'
+    wrong:
+      - '5'
+      - '6'
+      - '7'
+    explanation: 'Dziesięć kur miałoby 20 nóg. Zamiana kury na królika dodaje 2 nogi, a brakuje 8, więc $8 : 2 = 4$. Kur jest 6.'
+
+  - id: word-problems-16
+    level: 3
+    question: Ślimak jest na dnie studni o głębokości 10 m. W dzień wspina się o 3 m, a w nocy zsuwa o 2 m. Którego dnia wyjdzie na górę?
+    answer: ósmego
+    wrong:
+      - siódmego
+      - dziewiątego
+      - dziesiątego
+    explanation: Po 7 dobach jest na wysokości 7 m, a ósmego dnia dochodzi do $7 + 3 = 10$ m. Potem już się nie zsuwa.
+
+  - id: word-problems-17
+    level: 3
+    question: Książka i zeszyt kosztują razem 30 zł. Książka jest o 20 zł droższa od zeszytu. Ile kosztuje zeszyt?
+    answer: 5 zł
+    wrong:
+      - 10 zł
+      - 15 zł
+      - 25 zł
+    explanation: Bez tych 20 zł zostaje 10 zł na dwie równe części, po 5 zł. Przy zeszycie za 10 zł książka kosztowałaby 30 zł.
+
+  - id: word-problems-18
+    level: 3
+    question: Ogródek ma wymiary 8 m i 5 m. Otaczasz go siatką po 6 zł za metr i zostawiasz 1 m wolnego na furtkę. Ile zapłacisz za siatkę?
+    answer: 150 zł
+    wrong:
+      - 72 zł
+      - 156 zł
+      - 240 zł
+    explanation: Obwód to 26 m, siatki trzeba $26 - 1 = 25$ m, a $25 \cdot 6 = 150$ zł. Kwota 240 zł wychodzi, gdy policzysz pole.
+
+  - id: word-problems-19
+    level: 3
+    question: W turnieju gra 5 drużyn. Każda gra z każdą jeden mecz. Ile meczów się odbędzie?
+    answer: '10'
+    wrong:
+      - '5'
+      - '20'
+      - '25'
+    explanation: 'Każda drużyna gra 4 mecze, ale jeden mecz należy do dwóch drużyn: $5 \cdot 4 : 2 = 10$.'
+
+  - id: word-problems-20
+    level: 2
+    question: 'Smycz psa ma 4 m i jest przypięta w punkcie $P$. Do czego pies **nie** dosięgnie?'
+    figure:
+      alt: 'Plan z kratką co 1 metr. Smycz jest przypięta w punkcie P. Miska leży 3 metry w lewo i 1 w górę, kość 1 w prawo i 3 w dół, buda 2 w lewo i 2 w dół, a piłka 3 metry w prawo i 3 w górę od P'
+      box: [-5, -3.6, 5, 3.6]
+      axes: [m, m]
+      draw:
+        - { dot: [0, 0], tone: accent }
+        - { text: [0.45, 0.5], is: P }
+        - { dot: [-3, 1], is: miska, tone: accent }
+        - { dot: [1, -3], is: kość, tone: accent }
+        - { dot: [-2, -2], is: buda, tone: accent }
+        - { dot: [3, 3], is: piłka, tone: accent }
+    answer: do piłki
+    wrong: [do miski, do kości, do budy]
+    explanation: 'Smycz sięga 4 m w każdą stronę. Do piłki jest 3 m w prawo i 3 m w górę, czyli na skos ponad 4 m.'
+
+  - id: word-problems-22
+    level: 2
+    question: 'Klasy A, B i C zebrały razem 96 kg makulatury. A i B miały razem 61 kg, a B i C 58 kg. Ile zebrała klasa B?'
+    answer: '23 kg'
+    wrong: ['30 kg', '35 kg', '38 kg']
+    explanation: 'Klasa C zebrała $96 - 61 = 35$ kg, więc B ma $58 - 35 = 23$ kg.'
+
+  - id: word-problems-23
+    level: 2
+    question: 'Drużyny zaczynają grę co 3 minuty, pierwsza o 9:00. Każda gra 10 minut. Ile drużyn gra o 9:14?'
+    answer: '3'
+    wrong: ['2', '4', '5']
+    explanation: 'Starty są o 9:00, 9:03, 9:06, 9:09 i 9:12. O 9:14 skończyły już dwie pierwsze (o 9:10 i 9:13), więc grają trzy.'
+
+  - id: word-problems-24
+    level: 2
+    question: 'W 8 koszach jest 240 owoców, w każdym tyle samo. W każdym koszu jest o 4 jabłka więcej niż gruszek. Ile jest wszystkich jabłek?'
+    answer: '136'
+    wrong: ['104', '122', '124']
+    explanation: 'W koszu jest 30 owoców: 17 jabłek i 13 gruszek. Razem $8 \cdot 17 = 136$ jabłek. Różnica 4 jest w każdym koszu osobno.'
+
+  - id: word-problems-25
+    level: 3
+    question: 'Na 8 puszek karmy brakuje 6 zł. Po kupieniu 5 puszek zostaje 4,50 zł. Ile kosztuje jedna puszka?'
+    answer: '3,50 zł'
+    wrong: ['0,50 zł', '2,10 zł', '4,50 zł']
+    explanation: 'Trzy puszki kosztują tyle, ile zostało, i jeszcze tyle, ile brakuje: $4{,}50 + 6 = 10{,}50$ zł. Jedna to 3,50 zł.'
+
+  - id: word-problems-26
+    level: 3
+    question: 'Co czwarta osoba wchodząca na festyn dostaje balon, a co szósta czapkę. Pierwsza dostała jedno i drugie. Weszło 100 osób. Ile z nich dostało i balon, i czapkę?'
+    answer: '9'
+    wrong: ['4', '8', '10']
+    explanation: 'Obie rzeczy dostaje co dwunasta osoba, licząc od pierwszej: 1, 13, 25, ..., 97. To 9 osób.'
+
+generators:
+  - id: word-shopping
+    params: { n: [ 2, 6 ], c: [ 3, 9 ], k: [ 10, 20 ] }
+    compute: { m: n*c, w: m + k }
+    question: Zeszyt kosztuje <c> zł, a pudełko kredek <k> zł. Kupujesz kredki i <n> szt. takich zeszytów. Ile zapłacisz?
+    answer: w
+    wrong: [ n*(c + k), c + k, n + c + k, m, n*k + c ]
+    option: <value> zł
+    explanation: Zeszyty kosztują $<n> \cdot <c> = <m>$ zł, a z kredkami $<m> + <k> = <w>$ zł.
+
+  - id: word-times-more
+    params: { x: [ 3, 20 ], k: [ 2, 6 ] }
+    compute: { p: k + 1, n: x*p, w: k*x }
+    question: 'Tomek i Ewa mają razem tyle znaczków: $<n>$. Tomek ma ich $<k>$ razy więcej niż Ewa. Ile znaczków ma Tomek?'
+    answer: w
+    wrong: [ x, n - k, w - x, w + k, w - k ]
+    option: $<value>$
+    explanation: |-
+      Ewa ma 1 część, a Tomek $<k>$, więc wszystkich części jest $<p>$: $<n> : <p> = <x>$.
+      Tomek ma $<k> \cdot <x> = <w>$.
+
+  - id: word-backwards
+    params: { a: [ 5, 30 ], b: [ 5, 30 ] }
+    compute: { s: a + b, w: 2*s }
+    question: Maja wydała połowę oszczędności, a potem jeszcze <a> zł. Zostało jej <b> zł. Ile miała na początku?
+    answer: w
+    wrong: [ s, 2*a + b, 2*b + a, 2*b, w + a ]
+    option: <value> zł
+    explanation: 'Cofamy ostatni wydatek: $<b> + <a> = <s>$ zł. To połowa, więc na początku było $<w>$ zł.'
+
+  - id: word-sum-difference
+    params: { x: [ 2, 30 ], d: [ 2, 20 ] }
+    compute: { y: x + d, s: x + y, m: 2*x }
+    question: Suma dwóch liczb to $<s>$, a jedna jest o $<d>$ większa od drugiej. Jaka jest większa z nich?
+    answer: y
+    wrong: [ x, m, y + d, y + 1, y - 1 ]
+    option: $<value>$
+    explanation: Bez nadwyżki zostaje $<s> - <d> = <m>$, czyli dwa razy po $<x>$. Większa to $<x> + <d> = <y>$.
+
+  - id: word-problems-parts-figure
+    params: { k: [2, 5], e: [4, 15] }
+    compute: { n: (k + 1)*e, q: k + 1, w: k*e }
+    question: 'Tomek i Ewa mają razem tyle znaczków: $<n>$. Rysunek pokazuje, jak się nimi dzielą. Ile znaczków ma Tomek?'
+    figure:
+      alt: 'Schemat z jednakowych pól. Ewa ma jedno pole, a Tomek tyle takich pól: <k>'
+      box: [-1.7, -0.2, 5.1, 2.4]
+      draw:
+        - { text: [-0.8, 1.8], is: Ewa }
+        - { text: [-0.8, 0.5], is: Tomek }
+        - { area: [[0, 1.35], [1, 1.35], [1, 2.25], [0, 2.25]], tone: accent }
+        - { area: [[0, 0.05], [k, 0.05], [k, 0.95], [0, 0.95]] }
+        - { line: [[1, 0.05], [1, 0.95]] }
+        - { line: [[2, 0.05], [2, 0.95]] }
+        - { line: [[(3 + k - sqrt((3 - k)*(3 - k)))/2, 0.05], [(3 + k - sqrt((3 - k)*(3 - k)))/2, 0.95]] }
+        - { line: [[(4 + k - sqrt((4 - k)*(4 - k)))/2, 0.05], [(4 + k - sqrt((4 - k)*(4 - k)))/2, 0.95]] }
+    answer: w
+    wrong: [e, n - k, w - e, w + 1, w - 1, w + k]
+    option: '$<value>$'
+    explanation: 'Wszystkich pól jest $<q>$, więc jedno to $<n> : <q> = <e>$. Tomek ma ich $<k>$: $<k> \cdot <e> = <w>$.'
+
+  - id: word-problems-frame-figure
+    params: { a: [8, 16], b: [5, 9], k: [1, 3] }
+    require: a - b
+    compute: { x: a + 2*k, y: b + 2*k, w: 2*x + 2*y }
+    question: 'Dookoła basenu jest chodnik o stałej szerokości. Jaką długość ma płot, który stoi wzdłuż zewnętrznego brzegu chodnika?'
+    figure:
+      alt: Prostokątny basen <a> m na <b> m w środku większego prostokąta. Odstęp między nimi z każdej strony to <k> m
+      box: ['-0.2*x', '-0.03*x', 1.25*x, y + 0.05*x]
+      draw:
+        - { line: [[0, 0], [x, 0], [x, 'y'], [0, 'y'], [0, 0]] }
+        - { area: [[k, k], [k + a, k], [k + a, k + b], [k, k + b]], tone: accent }
+        - { text: [x/2, k + 0.09*x], is: '<a> m' }
+        - { text: [k + 0.12*x, y/2 + 0.02*x], is: '<b> m' }
+        - { line: [[x + 0.05*x, 0], [x + 0.05*x, k]] }
+        - { line: [[x + 0.03*x, 0], [x + 0.07*x, 0]] }
+        - { line: [[x + 0.03*x, k], [x + 0.07*x, k]] }
+        - { text: [x + 0.17*x, k/2], is: '<k> m' }
+    answer: w
+    wrong: [2*a + 2*b, w - 4*k, x + y, x*y, w + 4*k]
+    option: '<value> m'
+    explanation: 'Chodnik wydłuża każdy bok z obu stron, więc płot ma boki $<a> + 2 \cdot <k> = <x>$ m i $<b> + 2 \cdot <k> = <y>$ m. Obwód to $<w>$ m.'

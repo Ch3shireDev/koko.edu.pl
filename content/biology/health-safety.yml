@@ -1,0 +1,339 @@
+title: Zdrowie i bezpieczeństwo
+description: Choroby zakaźne, pierwsza pomoc, trucizny, uzależnienia i zdrowy styl życia.
+icon: 🩹
+
+examples:
+  - title: Opatrywanie małego skaleczenia
+    problem: Masz małe skaleczenie na kolanie. Co robisz po kolei?
+    steps:
+      - Myjesz ręce wodą z mydłem, żeby nie wprowadzić zarazków do rany.
+      - Przemywasz ranę czystą, bieżącą wodą i usuwasz piasek.
+      - Osuszasz skórę wokół rany jałową gazą.
+      - Zaklejasz ranę plastrem z opatrunkiem. O skaleczeniu mówisz dorosłemu.
+    try:
+      problem: Koleżanka ma większe otarcie na łokciu. Rana jest już przemyta. Czym ją osłonisz?
+      steps:
+        - Opatrunek ma być czysty i nie może przyklejać się do rany włóknami.
+        - Na ranę kładziesz $\boxed{?}$ i mocujesz ją bandażem.
+      answer: jałową gazę
+      wrong:
+        - zwykłą watę
+        - papierową chusteczkę
+        - używany ręcznik
+      explanation: Jałowa gaza nie ma zarazków. Włókna waty i chusteczki przyklejają się do rany.
+
+tasks:
+  - id: health-safety-01
+    level: 1
+    question: Po powrocie z lasu widzisz na nodze wbitego kleszcza. Co trzeba zrobić?
+    answer: Wyjąć go pęsetą i obserwować skórę
+    wrong:
+      - Posmarować go masłem i poczekać, aż odpadnie
+      - Zgnieść go palcami
+      - Zostawić go, dopóki nie zaboli
+    explanation: Poproś o pomoc dorosłego. Tłuszcz i zgniatanie zwiększają ryzyko, że kleszcz przekaże zarazki.
+
+  - id: health-safety-02
+    level: 2
+    question: Tydzień po ukąszeniu przez kleszcza wokół śladu powiększa się czerwona plama. Co robisz?
+    answer: Mówisz dorosłemu i idziecie do lekarza
+    wrong:
+      - Czekasz miesiąc, aż plama sama zniknie
+      - Smarujesz plamę kremem i nikomu nie mówisz
+      - Rozgrzewasz plamę ciepłym okładem
+    explanation: Taki rumień może być objawem boreliozy. Lekarz przepisze leki, a wcześnie leczona choroba zwykle mija.
+
+  - id: health-safety-03
+    level: 2
+    question: W górach kolegę ukąsiła w nogę żmija. Co robisz?
+    answer: Każesz mu leżeć i dzwonisz pod 112
+    wrong:
+      - Wysysasz jad i go wypluwasz
+      - Nacinasz ranę, żeby jad szybko wypłynął
+      - Biegniecie razem do schroniska
+    explanation: Ruch przyspiesza rozchodzenie się jadu, więc noga musi być nieruchoma. Wysysanie i nacinanie szkodzi.
+
+  - id: health-safety-04
+    level: 2
+    question: Na ścieżce leży wąż. Po czym najłatwiej poznasz, że to żmija, a nie zaskroniec?
+    answer: ma ciemny zygzak na grzbiecie
+    wrong:
+      - ma żółte plamy za głową
+      - ma język rozdwojony na końcu
+      - ma ciało pokryte łuskami
+    explanation: Żółte plamy ma niegroźny zaskroniec. Zygzaka czasem nie widać, dlatego do żadnego węża nie podchodź.
+
+  - id: health-safety-05
+    level: 1
+    question: Pszczoła użądliła cię w rękę i zostawiła żądło. Co robisz?
+    answer: Usuwasz żądło i chłodzisz skórę
+    wrong:
+      - Zostawiasz żądło, aż samo wypadnie
+      - Rozgrzewasz skórę gorącą wodą
+      - Drapiesz skórę, żeby żądło wyszło
+    explanation: Żądło wciąż wpuszcza jad, więc trzeba je szybko usunąć. Zimny okład zmniejsza ból i obrzęk.
+
+  - id: health-safety-06
+    level: 3
+    question: Po użądleniu osy koledze puchnie twarz i trudno mu oddychać. Co robisz?
+    answer: Dzwonisz pod 112
+    wrong:
+      - Podajesz wodę i czekasz
+      - Kładziesz lód i wracacie do gry
+      - Prowadzisz go pieszo do domu
+    explanation: To objawy groźnego uczulenia. Pomoc musi przyjechać jak najszybciej.
+
+  - id: health-safety-07
+    level: 1
+    question: Która z tych roślin jest trująca?
+    answer: konwalia majowa
+    wrong:
+      - mniszek lekarski
+      - lipa drobnolistna
+      - malina właściwa
+    explanation: Trująca jest cała konwalia, także czerwone owoce. Z mniszka, lipy i malin robi się napary i przetwory.
+
+  - id: health-safety-08
+    level: 2
+    question: Młodsza siostra zjadła w lesie nieznane czarne owoce. Na razie czuje się dobrze. Co robisz?
+    answer: Od razu dzwonisz pod 112
+    wrong:
+      - Czekasz, czy rozboli ją brzuch
+      - Dajesz jej coś słodkiego do jedzenia
+      - Pozwalasz jej położyć się spać
+    explanation: Objawy zatrucia mogą pojawić się później, więc nie czekaj i zawołaj dorosłego. Zachowaj resztki owoców, żeby lekarz mógł je rozpoznać.
+
+  - id: health-safety-09
+    level: 3
+    question: Na nogę kapnął ci sok barszczu Sosnowskiego. Co robisz?
+    answer: Zmywasz sok i chowasz skórę przed słońcem
+    wrong:
+      - Wystawiasz skórę na słońce, żeby wyschła
+      - Rozcierasz sok, żeby szybciej się wchłonął
+      - Czekasz, czy pojawią się bąble
+    explanation: Pod wpływem słońca sok tej rośliny powoduje bolesne oparzenia. Pokaż skórę dorosłemu.
+
+  - id: health-safety-10
+    level: 1
+    question: Musisz kichnąć i nie masz chusteczki. Gdzie kichasz?
+    answer: w zgięcie łokcia
+    wrong:
+      - w otwartą dłoń
+      - w obie dłonie
+      - w bok, bez zasłaniania
+    explanation: Z dłoni zarazki trafiają na klamki i zabawki. Łokciem prawie niczego nie dotykasz.
+
+  - id: health-safety-11
+    level: 2
+    question: Chora na grypę osoba kaszle w autobusie. Jak wirusy najczęściej trafiają do innych pasażerów?
+    answer: z kropelkami w powietrzu
+    wrong:
+      - z kurzem z podłogi
+      - przez zdrową skórę dłoni
+      - przez ukłucie owada
+    explanation: To droga kropelkowa. Zarazki wnikają przez nos, usta i oczy.
+
+  - id: health-safety-12
+    level: 1
+    question: Po zjedzeniu kremu z surowych jaj kilka osób się rozchorowało. Jak bakterie dostały się do ich ciała?
+    answer: przez układ pokarmowy
+    wrong:
+      - przez układ oddechowy
+      - przez skaleczoną skórę
+      - przez ukłucie komara
+    explanation: Bakterie salmonelli mogą być w surowych jajach. Dokładne gotowanie lub smażenie je zabija.
+
+  - id: health-safety-13
+    level: 3
+    question: W klasie wiele osób choruje na grypę. Co najlepiej chroni przed zarażeniem przez cały sezon?
+    answer: szczepienie przed sezonem
+    wrong:
+      - antybiotyk brany na zapas
+      - jedna duża porcja witamin
+      - picie gorącej herbaty
+    explanation: Szczepionka uczy organizm rozpoznawać wirusa. Antybiotyki działają na bakterie, a grypę wywołuje wirus.
+
+  - id: health-safety-14
+    level: 1
+    question: Na butelce widzisz znak z czaszką i skrzyżowanymi kośćmi. Co oznacza?
+    answer: substancję trującą
+    wrong:
+      - substancję żrącą
+      - substancję wybuchową
+      - substancję drażniącą
+    explanation: Taka substancja może zaszkodzić nawet w małej ilości. Nie otwieraj butelki i odstaw ją.
+
+  - id: health-safety-15
+    level: 2
+    question: Na dłoń kapnął ci środek do udrażniania rur ze znakiem substancji żrącej. Co robisz?
+    answer: Długo płuczesz dłoń pod bieżącą wodą
+    wrong:
+      - Wycierasz dłoń suchym ręcznikiem
+      - Smarujesz dłoń tłustym kremem
+      - Zawijasz dłoń w bandaż i czekasz na dorosłego
+    explanation: Substancja żrąca niszczy skórę, dopóki się jej nie spłucze. Potem powiedz o tym dorosłemu.
+
+  - id: health-safety-16
+    level: 2
+    question: Dezodorant w sprayu może wybuchnąć po ogrzaniu. Gdzie najgroźniej go zostawić?
+    answer: w aucie stojącym w słońcu
+    wrong:
+      - w szafce w łazience
+      - na półce w piwnicy
+      - w zacienionym garażu
+    explanation: Latem wnętrze auta mocno się nagrzewa. W gorącej puszce rośnie ciśnienie i może ona pęknąć.
+
+  - id: health-safety-17
+    level: 2
+    question: Dlaczego podeszwy butów do biegania robi się z gumy, a nie ze szkła?
+    answer: Guma jest sprężysta, a szkło kruche
+    wrong:
+      - Guma jest krucha, a szkło sprężyste
+      - Guma jest plastyczna, a szkło sprężyste
+      - Guma jest krucha, a szkło plastyczne
+    explanation: Guma ugina się i wraca do kształtu, więc łagodzi wstrząsy. Szkło pękłoby po pierwszym kroku.
+
+  - id: health-safety-18
+    level: 1
+    question: Ugniatasz kulkę z modeliny i zachowuje ona nowy kształt. Jaka jest miękka modelina?
+    answer: plastyczna
+    wrong:
+      - sprężysta
+      - krucha
+      - twarda
+    explanation: Ciało sprężyste wróciłoby do dawnego kształtu, a kruche by pękło.
+
+  - id: health-safety-19
+    level: 2
+    question: Dlaczego dzieci nie powinny pić napojów energetycznych?
+    answer: Kofeina psuje sen i przyspiesza bicie serca
+    wrong:
+      - Kofeina wywołuje senność w ciągu dnia
+      - Mają za mało cukru, żeby dać energię
+      - Zastępują obiad, bo mają dużo białka
+    explanation: Mają dużo kofeiny i zwykle dużo cukru. W Polsce nie wolno ich sprzedawać osobom do 18 lat.
+
+  - id: health-safety-20
+    level: 3
+    question: Co najbardziej wskazuje na uzależnienie od telefonu?
+    answer: Rezygnujesz dla niego ze snu i spotkań
+    wrong:
+      - Codziennie rozmawiasz przez niego z babcią
+      - Sprawdzasz w nim rozkład autobusów
+      - Nosisz go w plecaku na wycieczki
+    explanation: Osoba uzależniona traci kontrolę i zaniedbuje ważne sprawy. Pomóc może rozmowa z dorosłym.
+
+  - id: health-safety-21
+    level: 1
+    question: Starszy kolega częstuje cię papierosem i mówi, że jeden nie szkodzi. Co robisz?
+    answer: Odmawiasz i odchodzisz
+    wrong:
+      - Próbujesz raz, żeby sprawdzić
+      - Bierzesz go i chowasz na później
+      - Zapalasz, ale się nie zaciągasz
+    explanation: Nikotyna szybko uzależnia, a dym jest szkodliwy od pierwszego papierosa. Zawsze możesz powiedzieć „nie”.
+
+  - id: health-safety-22
+    level: 2
+    question: Które śniadanie da ci energię na najdłużej?
+    answer: owsianka z jogurtem i jabłkiem
+    wrong:
+      - płatki czekoladowe i słodki sok
+      - drożdżówka i gorąca czekolada
+      - biała bułka z kremem czekoladowym
+    explanation: Płatki owsiane i owoce mają błonnik i trawią się powoli. Po samych słodkich produktach szybko wraca głód.
+
+  - id: health-safety-23
+    level: 2
+    question: Jedziesz rowerem po zmroku. Jakie światła musi mieć rower?
+    answer: białe z przodu i czerwone z tyłu
+    wrong:
+      - czerwone z przodu i białe z tyłu
+      - białe z przodu i białe z tyłu
+      - tylko białe z przodu
+    explanation: Kolor świateł mówi kierowcom, czy jedziesz w ich stronę, czy się oddalasz.
+
+  - id: health-safety-24
+    level: 1
+    question: Zimą chcesz pojeździć na łyżwach. Gdzie jest bezpiecznie?
+    answer: na lodowisku
+    wrong:
+      - na zamarzniętym stawie
+      - na zamarzniętej rzece
+      - na zamarzniętym jeziorze
+    explanation: Lód na stawie, rzece lub jeziorze może być miejscami cienki i nagle się załamać.
+
+  - id: health-safety-25
+    level: 1
+    question: 'To liczba kleszczy na jednej łące. Kiedy ryzyko ukąszenia jest największe?'
+    figure:
+      alt: 'Liczba kleszczy w miesiącach: marzec 2, kwiecień 8, maj 14, czerwiec 12, lipiec 6, sierpień 5, wrzesień 9, październik 4'
+      box: [0, 0, 8, 16]
+      ratio: 0.63
+      step: [1, 2]
+      axes: ['', kleszcze]
+      draw:
+        - { bars: { III: 2, IV: 8, V: 14, VI: 12, VII: 6, VIII: 5, IX: 9, X: 4 }, tone: accent }
+    answer: w maju i czerwcu
+    wrong: [w lipcu i sierpniu, we wrześniu i październiku, w marcu i kwietniu]
+    explanation: W maju i czerwcu słupki są najwyższe. W pełni lata kleszczy jest mniej, ale po każdym spacerze i tak obejrzyj skórę.
+
+  - id: health-safety-26
+    level: 1
+    question: W budynku wybuchł pożar, a ty jesteś w klasie. Którędy wychodzisz?
+    figure:
+      alt: 'Plan korytarza. Klasa jest pośrodku. Na lewo od niej jest winda, a na końcu schody A. Na prawo blisko klasy jest ogień, a za nim schody B'
+      box: [0, 50, 300, 175]
+      draw:
+        - { line: [[0, 60], [0, 120], [35, 120]] }
+        - { line: [[95, 120], [130, 120]] }
+        - { line: [[160, 120], [300, 120], [300, 60], [0, 60]] }
+        - { line: [[110, 120], [110, 168], [180, 168], [180, 120]] }
+        - { line: [[35, 120], [35, 168], [95, 168], [95, 120]] }
+        - { text: [145, 146], is: klasa }
+        - { text: [65, 146], is: winda }
+        - { text: [36, 90], is: schody A }
+        - { text: [262, 90], is: schody B }
+        - { circle: [198, 103, 12], fill: true, tone: accent }
+        - { text: [198, 77], is: ogień }
+    answer: w lewo, do schodów A
+    wrong: ['w prawo, do schodów B', 'w lewo, do windy', 'zostajesz na środku korytarza']
+    explanation: Na drodze do schodów B jest ogień. Windą w czasie pożaru nie wolno jechać, bo może stanąć i wypełnić się dymem.
+
+  - id: health-safety-27
+    level: 2
+    question: Ola potrzebuje co najmniej 9 godzin snu. Ile razy w tych dniach spała za krótko?
+    figure:
+      alt: 'Długość snu: poniedziałek 9 godzin, wtorek 8, środa 10, czwartek 7, piątek 9'
+      box: [0, 0, 5, 11]
+      ratio: 0.63
+      axes: ['', godziny snu]
+      draw:
+        - { bars: { pon.: 9, wt.: 8, śr.: 10, czw.: 7, pt.: 9 }, tone: accent }
+    answer: 2 razy
+    wrong: [4 razy, 3 razy, 1 raz]
+    explanation: Mniej niż 9 godzin było we wtorek i w czwartek. „Co najmniej 9” znaczy, że równo 9 godzin wystarcza.
+
+generators:
+  - id: sugar-in-drink
+    params:
+      c:
+        - 4
+        - 12
+      k:
+        - 2
+        - 10
+    compute:
+      v: 100*k
+      w: c*k
+    question: W 100 ml słodkiego napoju jest **<c> g** cukru. Ile cukru jest w **<v> ml** tego napoju?
+    answer: w
+    wrong:
+      - c
+      - c + k
+      - w + c
+      - w - c
+      - v - 100
+      - w + 10
+    option: <value> g
+    explanation: <v> ml to <k> razy po 100 ml, więc $<k> \cdot <c> = <w>$ g cukru.

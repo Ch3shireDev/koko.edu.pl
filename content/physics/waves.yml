@@ -1,0 +1,289 @@
+title: Drgania i fale
+description: Okres, częstotliwość, długość fali oraz dźwięk.
+icon: 🎸
+requires:
+  - uniform-motion
+
+examples:
+  - title: Częstotliwość i okres
+    for: [waves-02, frequency, waves-graph-period]
+    problem: Wahadło wykonało 20 drgań w 10 s. Jaka jest częstotliwość i okres?
+    steps:
+      - 'Częstotliwość to liczba drgań na sekundę: $f = \frac{20}{10} = 2$ Hz.'
+      - 'Okres to czas jednego drgania: $T = \frac{1}{f} = \frac{1}{2} = 0{,}5$ s.'
+    try:
+      problem: Sprężyna wykonała 12 drgań w 3 s. Jaki jest okres drgań?
+      steps:
+        - $f = \frac{12}{3} = 4$ Hz
+        - $T = \frac{1}{4} = \boxed{?}$
+      answer: 0,25 s
+      wrong:
+        - 4 s
+        - 0,4 s
+        - 0,75 s
+      explanation: Jedno drganie trwa $\frac{1}{4}$ sekundy, czyli 0,25 s.
+
+  - title: Prędkość fali
+    for: [wave-speed, waves-graph-speed]
+    problem: Fala ma długość 2 m i częstotliwość 5 Hz. Z jaką prędkością się rozchodzi?
+    steps:
+      - W ciągu sekundy powstaje 5 fal, każda długa na 2 m.
+      - Prędkość to $v = \lambda \cdot f = 2 \cdot 5 = 10$ m/s.
+    try:
+      problem: Fala ma długość 3 m i częstotliwość 4 Hz. Z jaką prędkością się rozchodzi?
+      steps:
+        - $v = \lambda \cdot f$
+        - $v = 3 \cdot 4 = \boxed{?}$
+      answer: 12 m/s
+      wrong:
+        - 7 m/s
+        - 0,75 m/s
+        - 34 m/s
+      explanation: 'Mnożymy długość fali przez częstotliwość: $3 \cdot 4 = 12$ m/s.'
+
+tasks:
+  - id: waves-01
+    level: 1
+    question: 'Jednostką częstotliwości jest:'
+    answer: herc
+    wrong:
+      - sekunda
+      - metr
+      - decybel
+    explanation: 1 herc to jedno drganie na sekundę.
+
+  - id: waves-02
+    level: 2
+    question: 'Okres drgań wynosi 0,5 s. Częstotliwość to:'
+    answer: 2 Hz
+    wrong:
+      - 0,5 Hz
+      - 5 Hz
+      - 20 Hz
+    explanation: $f = \frac{1}{T} = \frac{1}{0{,}5} = 2$ Hz
+
+  - id: waves-03
+    level: 1
+    question: Czy dźwięk rozchodzi się w próżni?
+    answer: false
+    explanation: Dźwięk to drgania ośrodka, na przykład powietrza. W próżni nie ma co drgać.
+
+  - id: waves-04
+    level: 2
+    question: 'Wysokość dźwięku zależy od:'
+    answer: częstotliwości
+    wrong:
+      - amplitudy
+      - prędkości
+      - głośności
+    explanation: Im większa częstotliwość drgań, tym wyższy dźwięk.
+
+  - id: waves-05
+    level: 1
+    question: 'Głośność dźwięku zależy głównie od:'
+    answer: amplitudy drgań
+    wrong:
+      - okresu drgań
+      - długości fali
+      - temperatury
+    explanation: Większa amplituda oznacza większą energię fali i głośniejszy dźwięk.
+
+  - id: waves-06
+    level: 2
+    question: 'Ultradźwięki mają częstotliwość:'
+    answer: powyżej 20 000 Hz
+    wrong:
+      - poniżej 20 Hz
+      - około 440 Hz
+      - od 20 do 20 000 Hz
+    explanation: Człowiek słyszy mniej więcej od 20 Hz do 20 000 Hz. Ultradźwięki są powyżej tego zakresu.
+
+  - id: waves-07
+    level: 2
+    question: 'Grzmot słychać 3 s po błysku. Burza jest w odległości około:'
+    answer: 1 km
+    wrong:
+      - 3 km
+      - 100 m
+      - 10 km
+    explanation: 'Dźwięk pokonuje około 340 m w ciągu sekundy: $340 \cdot 3 = 1020$ m.'
+
+  - id: waves-08
+    level: 3
+    question: Czy fale radiowe i światło mają w próżni taką samą prędkość?
+    answer: true
+    explanation: Obie są falami elektromagnetycznymi i biegną z prędkością około 300 000 km/s.
+
+  - id: waves-09
+    level: 2
+    question: 'Dźwięk rozchodzi się najszybciej w:'
+    answer: stali
+    wrong:
+      - powietrzu
+      - wodzie
+      - próżni
+    explanation: W stali to około 5000 m/s, w wodzie około 1500 m/s, a w powietrzu około 340 m/s.
+
+  - id: waves-10
+    level: 1
+    question: 'Amplituda drgań to:'
+    answer: największe wychylenie z położenia równowagi
+    wrong:
+      - czas jednego drgania
+      - liczba drgań w ciągu sekundy
+      - odległość między dwoma sąsiednimi grzbietami fali
+    explanation: Czas jednego drgania to okres, liczba drgań na sekundę to częstotliwość.
+
+  - id: waves-11
+    level: 1
+    question: Rysunek pokazuje falę w jednej chwili. Jaka jest jej długość?
+    figure:
+      alt: Wykres fali. Grzbiety są w 1, 5 i 9 metrze i mają wysokość 2 cm, a doliny w 3 i 7 metrze mają głębokość 2 cm
+      box: [0, -3, 10, 3]
+      ratio: 0.55
+      axes: ['x [m]', 'y [cm]']
+      draw:
+        - { plot: '2*sin(1.5708*x)' }
+    answer: 4 m
+    wrong: [2 m, 8 m, 5 m]
+    explanation: Długość fali to odległość sąsiednich grzbietów, czyli od 1 m do 5 m. Od grzbietu do doliny jest tylko pół fali.
+
+  - id: waves-12
+    level: 1
+    question: Rysunek pokazuje falę w jednej chwili. Jaka jest jej amplituda?
+    figure:
+      alt: Wykres fali. Grzbiety są w 1, 5 i 9 metrze i mają wysokość 2 cm, a doliny w 3 i 7 metrze mają głębokość 2 cm
+      box: [0, -3, 10, 3]
+      ratio: 0.55
+      axes: ['x [m]', 'y [cm]']
+      draw:
+        - { plot: '2*sin(1.5708*x)' }
+    answer: 2 cm
+    wrong: [4 cm, 1 cm, 3 cm]
+    explanation: Amplituda to największe wychylenie od środka, czyli 2 cm. Od doliny do grzbietu jest 4 cm, czyli dwie amplitudy.
+
+  - id: waves-13
+    level: 2
+    question: 'Mikrofon zapisał dwa dźwięki w tym samym czasie. Który jest głośniejszy, a który wyższy?'
+    figure:
+      alt: 'Dwa wykresy drgań w tym samym odcinku czasu. Dźwięk A ma dużą amplitudę i 3 drgania, dźwięk B małą amplitudę i 9 drgań'
+      box: [-1, 0, 12, 9]
+      ratio: 0.5
+      draw:
+        - { line: [[0, 6.3], [12, 6.3]], tone: muted, dash: true }
+        - { line: [[0, 1.6], [12, 1.6]], tone: muted, dash: true }
+        - { line: [[0, 6.3], [0.17, 6.82], [0.33, 7.3], [0.5, 7.71], [0.67, 8.03], [0.83, 8.23], [1, 8.3], [1.17, 8.23], [1.33, 8.03], [1.5, 7.71], [1.67, 7.3], [1.83, 6.82], [2, 6.3], [2.17, 5.78], [2.33, 5.3], [2.5, 4.89], [2.67, 4.57], [2.83, 4.37], [3, 4.3], [3.17, 4.37], [3.33, 4.57], [3.5, 4.89], [3.67, 5.3], [3.83, 5.78], [4, 6.3], [4.17, 6.82], [4.33, 7.3], [4.5, 7.71], [4.67, 8.03], [4.83, 8.23], [5, 8.3], [5.17, 8.23], [5.33, 8.03], [5.5, 7.71], [5.67, 7.3], [5.83, 6.82], [6, 6.3], [6.17, 5.78], [6.33, 5.3], [6.5, 4.89], [6.67, 4.57], [6.83, 4.37], [7, 4.3], [7.17, 4.37], [7.33, 4.57], [7.5, 4.89], [7.67, 5.3], [7.83, 5.78], [8, 6.3], [8.17, 6.82], [8.33, 7.3], [8.5, 7.71], [8.67, 8.03], [8.83, 8.23], [9, 8.3], [9.17, 8.23], [9.33, 8.03], [9.5, 7.71], [9.67, 7.3], [9.83, 6.82], [10, 6.3], [10.17, 5.78], [10.33, 5.3], [10.5, 4.89], [10.67, 4.57], [10.83, 4.37], [11, 4.3], [11.17, 4.37], [11.33, 4.57], [11.5, 4.89], [11.67, 5.3], [11.83, 5.78], [12, 6.3]], tone: accent }
+        - { line: [[0, 1.6], [0.08, 1.94], [0.17, 2.24], [0.25, 2.43], [0.33, 2.5], [0.42, 2.43], [0.5, 2.24], [0.58, 1.94], [0.67, 1.6], [0.75, 1.26], [0.83, 0.96], [0.92, 0.77], [1, 0.7], [1.08, 0.77], [1.17, 0.96], [1.25, 1.26], [1.33, 1.6], [1.42, 1.94], [1.5, 2.24], [1.58, 2.43], [1.67, 2.5], [1.75, 2.43], [1.83, 2.24], [1.92, 1.94], [2, 1.6], [2.08, 1.26], [2.17, 0.96], [2.25, 0.77], [2.33, 0.7], [2.42, 0.77], [2.5, 0.96], [2.58, 1.26], [2.67, 1.6], [2.75, 1.94], [2.83, 2.24], [2.92, 2.43], [3, 2.5], [3.08, 2.43], [3.17, 2.24], [3.25, 1.94], [3.33, 1.6], [3.42, 1.26], [3.5, 0.96], [3.58, 0.77], [3.67, 0.7], [3.75, 0.77], [3.83, 0.96], [3.92, 1.26], [4, 1.6], [4.08, 1.94], [4.17, 2.24], [4.25, 2.43], [4.33, 2.5], [4.42, 2.43], [4.5, 2.24], [4.58, 1.94], [4.67, 1.6], [4.75, 1.26], [4.83, 0.96], [4.92, 0.77], [5, 0.7], [5.08, 0.77], [5.17, 0.96], [5.25, 1.26], [5.33, 1.6], [5.42, 1.94], [5.5, 2.24], [5.58, 2.43], [5.67, 2.5], [5.75, 2.43], [5.83, 2.24], [5.92, 1.94], [6, 1.6], [6.08, 1.26], [6.17, 0.96], [6.25, 0.77], [6.33, 0.7], [6.42, 0.77], [6.5, 0.96], [6.58, 1.26], [6.67, 1.6], [6.75, 1.94], [6.83, 2.24], [6.92, 2.43], [7, 2.5], [7.08, 2.43], [7.17, 2.24], [7.25, 1.94], [7.33, 1.6], [7.42, 1.26], [7.5, 0.96], [7.58, 0.77], [7.67, 0.7], [7.75, 0.77], [7.83, 0.96], [7.92, 1.26], [8, 1.6], [8.08, 1.94], [8.17, 2.24], [8.25, 2.43], [8.33, 2.5], [8.42, 2.43], [8.5, 2.24], [8.58, 1.94], [8.67, 1.6], [8.75, 1.26], [8.83, 0.96], [8.92, 0.77], [9, 0.7], [9.08, 0.77], [9.17, 0.96], [9.25, 1.26], [9.33, 1.6], [9.42, 1.94], [9.5, 2.24], [9.58, 2.43], [9.67, 2.5], [9.75, 2.43], [9.83, 2.24], [9.92, 1.94], [10, 1.6], [10.08, 1.26], [10.17, 0.96], [10.25, 0.77], [10.33, 0.7], [10.42, 0.77], [10.5, 0.96], [10.58, 1.26], [10.67, 1.6], [10.75, 1.94], [10.83, 2.24], [10.92, 2.43], [11, 2.5], [11.08, 2.43], [11.17, 2.24], [11.25, 1.94], [11.33, 1.6], [11.42, 1.26], [11.5, 0.96], [11.58, 0.77], [11.67, 0.7], [11.75, 0.77], [11.83, 0.96], [11.92, 1.26], [12, 1.6]] }
+        - { text: [-0.6, 6.3], is: 'A' }
+        - { text: [-0.6, 1.6], is: 'B' }
+    answer: 'A głośniejszy, B wyższy'
+    wrong: ['A głośniejszy i wyższy', 'B głośniejszy, A wyższy', 'B głośniejszy i wyższy']
+    explanation: 'Głośność zależy od amplitudy, a większą ma A. Wysokość zależy od częstotliwości, a B wykonuje więcej drgań w tym samym czasie.'
+
+  - id: waves-14
+    level: 2
+    question: 'Dźwięk przechodzi z powietrza do wody, w której biegnie szybciej. Co dzieje się z długością fali?'
+    answer: 'rośnie'
+    wrong: ['maleje']
+    reason:
+      answer: 'częstotliwość się nie zmienia, a prędkość rośnie'
+      wrong: ['częstotliwość rośnie razem z prędkością', 'częstotliwość maleje, a prędkość się nie zmienia']
+    explanation: '$\lambda = \frac{v}{f}$. Częstotliwość narzuca źródło, więc przy większej prędkości fala jest dłuższa.'
+
+  - id: waves-15
+    level: 2
+    question: 'Między siedmioma kolejnymi grzbietami fali na wodzie jest razem 12 m. Jaka jest długość fali?'
+    answer: '2 m'
+    wrong: ['1,7 m', '6 m', '12 m']
+    explanation: 'Siedem grzbietów wyznacza sześć odstępów: $12 : 6 = 2$ m.'
+
+  - id: waves-16
+    level: 2
+    question: 'Statek wysyła ultradźwięk i po 0,4 s odbiera echo od dna. Jak głębokie jest morze? Dźwięk w wodzie ma prędkość 1500 m/s.'
+    answer: '300 m'
+    wrong: ['150 m', '600 m', '3750 m']
+    explanation: 'Dźwięk biegnie w dół i z powrotem: $1500 \cdot 0{,}4 = 600$ m to dwie głębokości.'
+
+  - id: waves-17
+    level: 2
+    question: 'Komar macha skrzydłami 600 razy na sekundę, a trzmiel 200. Który dźwięk jest wyższy i ile razy krótszy ma okres?'
+    answer: 'komara, 3 razy krótszy'
+    wrong: ['trzmiela, 3 razy krótszy', 'komara, 400 razy krótszy', 'trzmiela, 9 razy krótszy']
+    explanation: 'Większa częstotliwość to wyższy dźwięk. Okres jest odwrotnością częstotliwości, więc jest 3 razy krótszy.'
+
+  - id: waves-18
+    level: 3
+    question: 'Zawodnik na mecie włącza stoper, gdy słyszy strzał startera oddalonego o 100 m. Jaki popełnia błąd? Dźwięk ma prędkość 340 m/s.'
+    answer: 'czas jest za krótki o ok. 0,3 s'
+    wrong: ['czas jest za długi o ok. 0,3 s', 'czas jest za krótki o ok. 3,4 s', 'czas jest za długi o ok. 3,4 s']
+    explanation: 'Dźwięk biegnie $100 : 340 \approx 0{,}3$ s, więc stoper rusza za późno. Lepiej patrzeć na błysk lub dym.'
+
+generators:
+  - id: frequency
+    params: { f: [ 2, 20 ], t: [ 2, 12 ] }
+    compute: { n: f*t }
+    question: Struna wykonała **<n>** drgań w **<t> s**. Jaka jest częstotliwość?
+    answer: f
+    wrong: [ n - t, f + 1, f - 1, f + 2 ]
+    option: <value> Hz
+    explanation: 'Dzielimy liczbę drgań przez czas: $f = \frac{<n>}{<t>} = <f>$ Hz'
+
+  - id: wave-speed
+    params: { l: [ 2, 9 ], f: [ 2, 40 ] }
+    compute: { v: l*f }
+    question: Fala ma długość **<l> m** i częstotliwość **<f> Hz**. Z jaką prędkością się rozchodzi?
+    answer: v
+    wrong: [ l + f, v + l, v + f, v + 10, v + 1 ]
+    option: <value> m/s
+    explanation: $v = \lambda \cdot f = <l> \cdot <f> = <v>$ m/s
+
+  - id: echo
+    params: { k: [ 1, 5 ] }
+    compute: { t: 2*k, d: 340*k, s: 680*k }
+    question: Krzyczysz w stronę skały i po **<t> s** słyszysz echo. Jak daleko jest skała? Prędkość dźwięku to 340 m/s.
+    answer: d
+    wrong: [ s, 170*k, d + 100, d + 170 ]
+    option: <value> m
+    explanation: 'Dźwięk przebył $340 \cdot <t> = <s>$ m, ale tam i z powrotem. Do skały jest połowa: $<d>$ m.'
+
+  - id: waves-graph-speed
+    params: { A: [1, 3], f: [3, 9] }
+    variants:
+      - { n: 1, z: 3.1416 }
+      - { n: 2, z: 3.1416 }
+      - { n: 3, z: 3.1416 }
+      - { n: 4, z: 0 }
+    compute: { L: 2*n, v: 2*n*f }
+    question: 'Rysunek pokazuje falę w jednej chwili. Jej częstotliwość to **<f> Hz**. Z jaką prędkością się rozchodzi?'
+    figure:
+      alt: 'Wykres fali o amplitudzie <A> cm. Wykres przecina oś poziomą co <n> m'
+      box: [0, -4, 12, 4]
+      ratio: 0.5
+      axes: ['x [m]', 'y [cm]']
+      draw:
+        - { plot: '<A>*sin(6.28319*x/<L> + <z>)' }
+    answer: v
+    wrong: [n*f, A*f, 2*v, L, L + f, f + 1]
+    option: '<value> m/s'
+    explanation: 'Z wykresu odczytujesz długość fali, <L> m. Prędkość to $<L> \cdot <f> = <v>$ m/s.'
+
+  - id: waves-graph-period
+    params: { A: [1, 3] }
+    variants:
+      - { n: 1, z: 3.1416 }
+      - { n: 2, z: 3.1416 }
+      - { n: 3, z: 3.1416 }
+      - { n: 4, z: 0 }
+    compute: { T: 2*n }
+    question: 'Wykres pokazuje wychylenie struny w czasie. Jaki jest okres jej drgań?'
+    figure:
+      alt: 'Wykres wychylenia od czasu. Struna drga z amplitudą <A> mm. Wykres przecina oś poziomą co <n> ms'
+      box: [0, -4, 12, 4]
+      ratio: 0.5
+      axes: ['t [ms]', 'y [mm]']
+      draw:
+        - { plot: '<A>*sin(6.28319*x/<T> + <z>)' }
+    answer: T
+    wrong: [n, 2*T, T + A, '12', 3*n]
+    option: '<value> ms'
+    explanation: 'Okres to czas jednego pełnego drgania, z wychyleniem w górę i w dół. Połowa tego czasu, <n> ms, to dopiero pół drgania.'

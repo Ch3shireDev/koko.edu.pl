@@ -1,0 +1,227 @@
+title: Zasady i Wodorotlenki
+description: Budowa, właściwości żrące, wskaźniki pH oraz dysocjacja jonowa zasad i wodorotlenków.
+icon: 🧼
+results:
+  perfect:
+    emoji: 💎
+    title: Mistrzostwo!
+    text: Perfekcyjny wynik! Wodorotlenki i zasady nie mają przed Tobą tajemnic.
+  great:
+    emoji: 🏆
+    title: Świetny wynik!
+    text: Brakuje Ci bardzo niewiele do 100%. Spróbuj jeszcze raz, aby wyeliminować ostatnie błędy!
+  good:
+    emoji: 🥈
+    title: Dobry początek!
+    text: Masz solidne podstawy, ale możesz uzyskać znacznie lepszy wynik. Rozwiąż test ponownie, by utrwalić wiedzę.
+  poor:
+    emoji: 📖
+    title: Wymaga powtórki
+    text: Ten dział wymaga jeszcze trochę nauki. Przeczytaj wyjaśnienia i spróbuj uzyskać lepszy wynik w kolejnym podejściu.
+
+examples:
+  - title: Wzór wodorotlenku
+    for: [bases-04, bases-06, bases-12]
+    problem: Jaki wzór ma wodorotlenek magnezu?
+    steps:
+      - Magnez jest dwuwartościowy, a grupa $OH$ jednowartościowa.
+      - 'Na jeden atom magnezu przypadają dwie grupy: $Mg(OH)_2$.'
+    try:
+      problem: Jaki wzór ma wodorotlenek żelaza(III)?
+      steps:
+        - Żelazo jest tu trójwartościowe.
+        - Wzór to $\boxed{?}$
+      answer: $Fe(OH)_3$
+      wrong:
+        - $FeOH$
+        - $Fe_3OH$
+        - $Fe(OH)_2$
+      explanation: Trójwartościowe żelazo łączy się z trzema jednowartościowymi grupami $OH$.
+
+tasks:
+  - id: bases-01
+    level: 1
+    question: Co to są wodorotlenki?
+    answer: Związki metali z grupami wodorotlenowymi
+    wrong:
+      - Związki węgla i tlenu
+      - Sole kwasów beztlenowych
+      - Roztwory tlenków niemetali w wodzie
+    explanation: Wodorotlenki to związki chemiczne zbudowane z kationów metalu (lub kationu amonu) i anionów wodorotlenowych ($OH^-$).
+
+  - id: bases-02
+    level: 3
+    question: Każda zasada jest wodorotlenkiem, ale czy każdy wodorotlenek jest zasadą?
+    answer: Nie, zasadami są tylko wodorotlenki rozpuszczalne w wodzie
+    wrong:
+      - Tak, to synonimy
+      - Nie, zasadami są tylko wodorotlenki nierozpuszczalne w wodzie
+      - Zasady to wyłącznie wodorotlenki metali ciężkich
+    explanation: Zasadami nazywamy tylko te wodorotlenki, które dobrze rozpuszczają się w wodzie (głównie wodorotlenki metali 1 i 2 grupy układu okresowego).
+
+  - id: bases-03
+    level: 1
+    question: Jakiego koloru nabiera fenoloftaleina w roztworze o odczynie zasadowym?
+    answer: Zmienia kolor na malinowy
+    wrong:
+      - Pozostaje bezbarwna
+      - Zmienia kolor na żółty
+      - Zmienia kolor na niebieski
+    explanation: Fenoloftaleina to wskaźnik, który w środowisku zasadowym (pH > 7) zabarwia się na charakterystyczny malinowy kolor.
+
+  - id: bases-04
+    level: 1
+    question: 'Wzór sumaryczny wodorotlenku sodu to:'
+    answer: $NaOH$
+    wrong:
+      - $Na(OH)_2$
+      - $Na_2OH$
+      - $SOH$
+    explanation: Sód (Na) jest w pierwszej grupie układu okresowego, więc jest jednowartościowy. Grupa wodorotlenowa (OH) również jest jednowartościowa, stąd wzór $NaOH$.
+
+  - id: bases-05
+    level: 2
+    question: 'Wodorotlenek wapnia w postaci zawiesiny w wodzie jest potocznie nazywany:'
+    answer: Mlekiem wapiennym
+    wrong:
+      - Wodą wapienną
+      - Wapnem gaszonym
+      - Wapnem palonym
+    explanation: Zawiesina wodorotlenku wapnia ($Ca(OH)_2$) w wodzie to mleko wapienne. Klarowny roztwór nad osadem to woda wapienna.
+
+  - id: bases-06
+    level: 1
+    question: Jaka jest wartościowość grupy wodorotlenowej ($-OH$) w wodorotlenkach?
+    answer: I
+    wrong:
+      - II
+      - III
+      - IV
+    explanation: Grupa wodorotlenowa pochodzi od cząsteczki wody, od której oderwano jeden atom wodoru. Zawsze jest jednowartościowa (I).
+
+  - id: bases-07
+    level: 2
+    question: 'Odczyn zasadowy roztworów wodnych jest spowodowany obecnością:'
+    answer: Anionów wodorotlenowych ($OH^-$)
+    wrong:
+      - Kationów wodoru ($H^+$)
+      - Atomów tlenu
+      - Cząsteczek kwasu węglowego ($H_2CO_3$)
+    explanation: Zgodnie z teorią Arrheniusa, zasady to substancje, które w roztworze wodnym dysocjują z wytworzeniem anionów wodorotlenowych ($OH^-$).
+
+  - id: bases-08
+    level: 1
+    question: 'Wodorotlenek potasu ($KOH$) ma właściwości:'
+    answer: Silnie żrące
+    wrong:
+      - Silnie utleniające
+      - Kwasowe
+      - Bielące
+    explanation: $KOH$, podobnie jak $NaOH$, to silna zasada o właściwościach silnie żrących. Niszczy tkanki i wiele materiałów.
+
+  - id: bases-09
+    level: 3
+    question: Który z poniższych wodorotlenków jest praktycznie nierozpuszczalny w wodzie (nie tworzy zasady)?
+    answer: $Cu(OH)_2$
+    wrong:
+      - $NaOH$
+      - $KOH$
+      - $Ba(OH)_2$
+    explanation: Wodorotlenek miedzi(II) ($Cu(OH)_2$) to niebieski, galaretowaty osad, który nie rozpuszcza się w wodzie.
+
+  - id: bases-10
+    level: 1
+    question: 'Reakcja zobojętniania zachodzi między:'
+    answer: Kwasem a zasadą
+    wrong:
+      - Kwasem a metalem
+      - Zasadą a wodą
+      - Dwoma różnymi kwasami
+    explanation: W reakcji zobojętniania kwas reaguje z zasadą, tworząc sól i wodę (kationy $H^+$ łączą się z anionami $OH^-$).
+
+  - id: bases-11
+    level: 1
+    question: 'pH roztworów o odczynie zasadowym przyjmuje wartości:'
+    answer: Większe od 7
+    wrong:
+      - Mniejsze od 7
+      - Równe 7
+      - Zawsze równe 14
+    explanation: Skala pH dla roztworów wodnych wynosi od 0 do 14. Wartości powyżej 7 oznaczają odczyn zasadowy.
+
+  - id: bases-12
+    level: 2
+    question: 'Wzór wodorotlenku glinu to:'
+    answer: $Al(OH)_3$
+    wrong:
+      - $AlOH$
+      - $Al_2(OH)_3$
+      - $Al_3OH$
+    explanation: Glin leży w 13. grupie układu okresowego i w związkach jest trójwartościowy. Wymaga połączenia z trzema jednowartościowymi grupami $-OH$.
+
+  - id: bases-13
+    level: 2
+    question: Jakie właściwości fizyczne wykazują wodne roztwory zasad przy kontakcie ze skórą?
+    answer: Są śliskie w dotyku
+    wrong:
+      - Są szorstkie
+      - Szybko wysychają
+      - Nie różnią się od wody
+    explanation: Zasady w dotyku wydają się śliskie (mydlaste). Wynika to z faktu, że reagują z tłuszczami na naszej skórze, tworząc mydła (proces zmydlania).
+
+  - id: bases-14
+    level: 3
+    question: "Związkiem chemicznym znanym potocznie jako 'wapno gaszone' jest:"
+    answer: Wodorotlenek wapnia
+    wrong:
+      - Tlenek wapnia
+      - Węglan wapnia
+      - Siarczan(VI) wapnia
+    explanation: Wapno gaszone to wodorotlenek wapnia $Ca(OH)_2$, otrzymywany przez 'gaszenie' wodą wapna palonego ($CaO$).
+
+  - id: bases-15
+    level: 2
+    question: 'W reakcji tlenku sodu ($Na_2O$) z wodą powstaje:'
+    answer: Wodorotlenek sodu
+    wrong:
+      - Kwas sodowy
+      - Nadtlenek sodu i wodór
+      - Tlen i sód
+    explanation: 'Tlenki metali 1 i 2 grupy to tlenki zasadowe. Ich reakcja z wodą prowadzi do powstania wodorotlenków: $Na_2O + H_2O \rightarrow 2NaOH$.'
+
+  - id: bases-16
+    level: 3
+    question: Które równanie opisuje dysocjację wodorotlenku wapnia?
+    answer: $Ca(OH)_2 \rightarrow Ca^{2+} + 2OH^-$
+    wrong:
+      - $Ca(OH)_2 \rightarrow Ca^{2+} + OH^-$
+      - $Ca(OH)_2 \rightarrow Ca^+ + 2OH^-$
+      - $Ca(OH)_2 \rightarrow CaO + H_2O$
+    explanation: Jeden kation $Ca^{2+}$ i dwa aniony $OH^-$ dają razem ładunek zero.
+
+  - id: bases-17
+    level: 3
+    question: Z których substancji otrzymasz osad wodorotlenku miedzi(II)?
+    answer: $CuSO_4$ i $NaOH$
+    wrong:
+      - $CuO$ i $H_2O$
+      - $Cu$ i $H_2O$
+      - $CuSO_4$ i $HCl$
+    explanation: Tlenek miedzi(II) i miedź nie reagują z wodą. Trudno rozpuszczalny wodorotlenek strąca się z roztworu soli zasadą.
+
+  - id: bases-18
+    level: 2
+    question: Środek do udrażniania rur zawiera wodorotlenek sodu. Jakie może mieć pH?
+    answer: '13'
+    wrong:
+      - '7'
+      - '5'
+      - '2'
+    explanation: Roztwór wodorotlenku sodu jest silnie zasadowy, więc jego pH jest dużo większe od 7.
+
+  - id: bases-19
+    level: 2
+    question: 'Do trzech probówek z wodą wrzucono $CaO$, $Na_2O$ i $CuO$, a potem dodano fenoloftaleinę. W których pojawi się malinowa barwa?'
+    answer: 'z $CaO$ i z $Na_2O$'
+    wrong: ['z $CaO$ i z $CuO$', 'tylko z $Na_2O$', 'we wszystkich trzech']
+    explanation: 'Tlenki wapnia i sodu reagują z wodą i dają zasady. Tlenek miedzi(II) z wodą nie reaguje.'

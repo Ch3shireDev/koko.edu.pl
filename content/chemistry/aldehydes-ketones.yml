@@ -1,0 +1,336 @@
+title: Aldehydy i ketony
+description: Utlenianie alkoholi, próby Tollensa i Trommera.
+icon: 🪞
+requires:
+  - alcohols-phenols
+
+examples:
+  - title: Utlenianie alkoholu
+    for: [aldehydes-ketones-05, aldehydes-ketones-07, aldehydes-ketones-21, aldehydes-ketones-23]
+    problem: 'Propan-1-ol ogrzano z $CuO$. Co powstało?'
+    steps:
+      - 'Tlenek miedzi(II) odbiera wodór z grupy $-OH$ i z atomu węgla, przy którym ona stoi.'
+      - 'Powstaje grupa $C=O$, a obok miedź i woda.'
+      - 'Grupa $-OH$ była na końcu łańcucha, więc produkt to aldehyd: propanal $CH_3CH_2CHO$.'
+    try:
+      problem: 'Propan-2-ol ogrzano z $CuO$. Co powstało?'
+      steps:
+        - 'Grupa $-OH$ jest przy środkowym atomie węgla, więc tam powstaje $C=O$.'
+        - 'Produkt to $\boxed{?}$'
+      answer: propanon
+      wrong:
+        - propanal
+        - propen
+        - kwas propanowy
+      explanation: 'Powstaje keton $CH_3COCH_3$, bo grupa karbonylowa jest między dwoma atomami węgla.'
+
+  - title: Srebro w próbie Tollensa
+    for: [tollens-silver-mass]
+    problem: Ile moli srebra powstanie, gdy w próbie Tollensa przereagują 3 mole propanalu?
+    steps:
+      - 'Aldehyd utlenia się do kwasu i oddaje 2 elektrony.'
+      - 'Każdy jon $Ag^+$ przyjmuje 1 elektron, więc na 1 mol aldehydu przypadają 2 mole srebra.'
+      - 'Z 3 moli propanalu powstaje $3 \cdot 2 = 6$ moli srebra.'
+    try:
+      problem: Ile moli srebra powstanie z 0,5 mola etanalu?
+      steps:
+        - Z 1 mola etanalu powstają 2 mole srebra.
+        - 'Z 0,5 mola powstaje $\boxed{?}$'
+      answer: 1 mol
+      wrong:
+        - 0,5 mola
+        - 2 mole
+        - 0,25 mola
+      explanation: 'Mnożysz: $0{,}5 \cdot 2 = 1$ mol. Dzielenie przez 2 to częsty błąd.'
+
+tasks:
+  - id: aldehydes-ketones-01
+    level: 1
+    question: Który związek jest ketonem?
+    answer: $CH_3COCH_2CH_3$
+    wrong:
+      - $CH_3CH_2CH_2CHO$
+      - $CH_3COOCH_3$
+      - $CH_3CH(OH)CH_2CH_3$
+    explanation: W ketonie grupa $CO$ leży między dwoma atomami węgla. Zapis $-CHO$ na końcu oznacza aldehyd.
+
+  - id: aldehydes-ketones-02
+    level: 1
+    question: Z czym w cząsteczce aldehydu zawsze łączy się atom węgla grupy karbonylowej?
+    answer: z atomem wodoru
+    wrong:
+      - z grupą hydroksylową
+      - z dwoma atomami węgla
+      - z atomem azotu
+    explanation: Dlatego aldehyd ma grupę $-CHO$. Dwa atomy węgla obok $CO$ to cecha ketonu, a grupa $-OH$ to cecha kwasu.
+
+  - id: aldehydes-ketones-03
+    level: 2
+    question: Ile atomów węgla ma cząsteczka najprostszego ketonu?
+    answer: '3'
+    wrong:
+      - '1'
+      - '2'
+      - '4'
+    explanation: Grupa $CO$ musi mieć po obu stronach atom węgla. To propanon $CH_3COCH_3$.
+
+  - id: aldehydes-ketones-04
+    level: 1
+    question: Drucik miedziany pokryty czarnym $CuO$ rozgrzano i włożono do par etanolu. Jaki związek organiczny powstał?
+    answer: etanal
+    wrong:
+      - eten
+      - etan
+      - propanal
+    explanation: 'Etanol się utlenił: $C_2H_5OH + CuO \rightarrow CH_3CHO + Cu + H_2O$. Liczba atomów węgla się nie zmienia.'
+
+  - id: aldehydes-ketones-05
+    level: 2
+    question: Czarny drucik po włożeniu na gorąco do par etanolu robi się miedzianoczerwony. Dlaczego?
+    answer: Tlenek miedzi(II) redukuje się do miedzi
+    wrong:
+      - Tlenek miedzi(II) rozpuszcza się w alkoholu
+      - Miedź utlenia się do tlenku miedzi(II)
+      - Etanol pokrywa drucik nową warstwą osadu
+    explanation: Etanol oddaje elektrony i się utlenia, a $CuO$ jest utleniaczem i przechodzi w miedź.
+
+  - id: aldehydes-ketones-06
+    level: 2
+    question: Metanol utleniono tlenkiem miedzi(II). Co powstało?
+    answer: $HCHO + Cu + H_2O$
+    wrong:
+      - $HCOOH + Cu + H_2$
+      - $CH_3CHO + Cu + H_2O$
+      - $CH_4 + CuO_2$
+    explanation: $CH_3OH + CuO \rightarrow HCHO + Cu + H_2O$. $CH_3CHO$ ma o jeden atom węgla za dużo.
+
+  - id: aldehydes-ketones-07
+    level: 3
+    question: Alkohol utleniono tlenkiem miedzi(II). Produkt nie daje lustra srebrnego. Który to był alkohol?
+    answer: propan-2-ol
+    wrong:
+      - propan-1-ol
+      - etanol
+      - metanol
+    explanation: Z propan-2-olu powstaje keton, a ketony nie reagują z odczynnikiem Tollensa. Pozostałe alkohole dają aldehydy.
+
+  - id: aldehydes-ketones-08
+    level: 1
+    question: Aldehyd ogrzano łagodnie z odczynnikiem Tollensa. Co widać?
+    answer: lśniącą warstwę srebra na szkle
+    wrong:
+      - ceglasty osad na dnie probówki
+      - szafirowy, klarowny roztwór
+      - fioletowe zabarwienie roztworu
+    explanation: Aldehyd redukuje jony srebra do metalu. Ceglasty osad to wynik próby Trommera.
+
+  - id: aldehydes-ketones-09
+    level: 2
+    question: Jaki wzór ma ceglasty osad w dodatniej próbie Trommera?
+    answer: $Cu_2O$
+    wrong:
+      - $CuO$
+      - $Cu(OH)_2$
+      - $CuOH_2$
+    explanation: To tlenek miedzi(I). Miedź zmieniła stopień utlenienia z II na I, a $CuO$ jest czarny.
+
+  - id: aldehydes-ketones-10
+    level: 2
+    question: W próbie Trommera po ogrzaniu zamiast ceglastego osadu pojawił się czarny. Którą substancję badano?
+    answer: propanon
+    wrong:
+      - propanal
+      - etanal
+      - metanal
+    explanation: 'Keton nie redukuje miedzi. Wodorotlenek miedzi(II) tylko się rozłożył: $Cu(OH)_2 \rightarrow CuO + H_2O$.'
+
+  - id: aldehydes-ketones-11
+    level: 2
+    question: W którą substancję zmienia się propanal, gdy redukuje $Cu(OH)_2$ w próbie Trommera?
+    answer: w kwas propanowy
+    wrong:
+      - w kwas etanowy
+      - w propan-1-ol
+      - w propanon
+    explanation: Grupa $-CHO$ utlenia się do $-COOH$, a liczba atomów węgla zostaje. W zasadowym roztworze kwas występuje jako sól.
+
+  - id: aldehydes-ketones-12
+    level: 3
+    question: Co powstaje w próbie Trommera z etanalu? $CH_3CHO + 2Cu(OH)_2 \rightarrow$
+    answer: $CH_3COOH + Cu_2O + 2H_2O$
+    wrong:
+      - $CH_3COOH + 2CuO + H_2O$
+      - $CH_3CH_2OH + Cu_2O + H_2O$
+      - $CH_3COCH_3 + Cu_2O + 2H_2O$
+    explanation: Aldehyd utlenia się do kwasu, a miedź(II) redukuje się do miedzi(I).
+
+  - id: aldehydes-ketones-13
+    level: 2
+    question: Jaką rolę pełni etanal w próbie Tollensa?
+    answer: reduktora
+    wrong:
+      - utleniacza
+      - katalizatora
+      - wskaźnika
+    explanation: Etanal oddaje elektrony jonom srebra i sam się utlenia. Utleniaczem są jony srebra.
+
+  - id: aldehydes-ketones-14
+    level: 1
+    question: 'Formalina, używana do utrwalania preparatów, to wodny roztwór:'
+    answer: metanalu
+    wrong:
+      - metanolu
+      - propanonu
+      - kwasu metanowego
+    explanation: Metanal (aldehyd mrówkowy) jest trującym gazem, a w wodzie tworzy formalinę.
+
+  - id: aldehydes-ketones-15
+    level: 1
+    question: Który związek miesza się z wodą w każdym stosunku i dobrze rozpuszcza lakiery oraz tłuszcze?
+    answer: propanon
+    wrong:
+      - heksan
+      - oktan-1-ol
+      - benzen
+    explanation: Propanon (aceton) jest w wielu zmywaczach. Heksan i benzen też rozpuszczają tłuszcze, ale nie mieszają się z wodą.
+
+  - id: aldehydes-ketones-16
+    level: 3
+    question: Ile jest aldehydów i ketonów o wzorze $C_4H_8O$ łącznie?
+    answer: '3'
+    wrong:
+      - '2'
+      - '1'
+      - '4'
+    explanation: To butanal, 2-metylopropanal i butanon. Butan-3-on to błędna nazwa butan-2-onu.
+
+  - id: aldehydes-ketones-17
+    level: 2
+    question: Jak nazywa się związek $CH_3CH(CH_3)CHO$?
+    answer: 2-metylopropanal
+    wrong:
+      - 3-metylopropanal
+      - butan-2-on
+      - 2-metylobutanal
+    explanation: Numerujesz od węgla grupy $-CHO$. Łańcuch główny ma 3 atomy węgla, a grupa metylowa jest przy drugim.
+
+  - id: aldehydes-ketones-18
+    level: 2
+    question: Roztwór etanalu długo stał w otwartej butelce i nabrał odczynu kwasowego. Co powstało?
+    answer: kwas etanowy
+    wrong:
+      - etanol
+      - kwas metanowy
+      - propanon
+    explanation: 'Tlen z powietrza utlenił grupę $-CHO$ do $-COOH$: $2CH_3CHO + O_2 \rightarrow 2CH_3COOH$.'
+
+  - id: aldehydes-ketones-19
+    level: 2
+    question: Dlaczego propanon nie utlenia się w próbie Tollensa?
+    answer: Nie ma atomu wodoru przy grupie karbonylowej
+    wrong:
+      - Nie ma atomu tlenu połączonego z atomem węgla
+      - Nie rozpuszcza się w wodzie z amoniakiem
+      - Ma grupę hydroksylową zamiast karbonylowej
+    explanation: Aldehyd łatwo zamienia ten wodór na $-OH$ i staje się kwasem. W ketonie trzeba by rozerwać łańcuch węglowy.
+
+  - id: aldehydes-ketones-20
+    level: 3
+    question: Propan-1-ol wrze w 97 °C, a propanal w 48 °C. Dlaczego propanal wrze niżej?
+    answer: Jego cząsteczki nie tworzą ze sobą wiązań wodorowych
+    wrong:
+      - Jego cząsteczka jest prawie dwa razy lżejsza
+      - Jego cząsteczka ma krótszy łańcuch węglowy
+      - Jego cząsteczki łączą silniejsze wiązania wodorowe
+    explanation: 'W aldehydzie żaden atom wodoru nie łączy się z tlenem. Masy cząsteczek są podobne: 60 u i 58 u.'
+
+  - id: aldehydes-ketones-21
+    level: 3
+    question: Ciecz A daje lustro srebrne. Ciecz B po utlenieniu $CuO$ daje taki sam związek jak A. Ciecz C to izomer propanalu bez reakcji Tollensa. Wskaż możliwy zestaw.
+    answer: A etanal, B etanol, C propanon
+    wrong:
+      - A etanol, B etanal, C propanon
+      - A propanon, B propan-2-ol, C etanal
+      - A etanal, B metanol, C propanon
+    explanation: Lustro daje aldehyd, więc A to etanal. Powstaje on z etanolu, bo liczba atomów węgla musi się zgadzać.
+
+  - id: aldehydes-ketones-22
+    level: 2
+    question: 'Końce i załamania linii to atomy węgla. Jak nazywa się ten związek?'
+    figure:
+      alt: 'Zygzak z pięciu atomów węgla. Z czwartym atomem od lewej połączony jest podwójnie atom O'
+      box: [0, 0, 300, 95]
+      draw:
+        - { line: [[70, 20], [110, 42]] }
+        - { line: [[110, 42], [150, 20]] }
+        - { line: [[150, 20], [190, 42]] }
+        - { line: [[190, 42], [230, 20]] }
+        - { line: [[187.2, 42], [187.2, 78]] }
+        - { line: [[192.8, 42], [192.8, 78]] }
+        - { text: [190, 88], is: 'O' }
+    answer: 'pentan-2-on'
+    wrong: ['pentan-4-on', 'pentan-3-on', 'pentanal']
+    explanation: 'Łańcuch numerujesz od końca bliższego grupie $C=O$, czyli tu od prawej. W aldehydzie ta grupa byłaby na końcu.'
+
+  - id: aldehydes-ketones-23
+    level: 2
+    question: 'Pary związku z rysunku przepuszczono nad gorącym $CuO$. Co powstało? Końce i załamania linii to atomy węgla.'
+    figure:
+      alt: 'Zygzak z czterech atomów węgla. Z drugim atomem połączona jest grupa OH'
+      box: [0, 0, 300, 95]
+      draw:
+        - { line: [[90, 20], [130, 42]] }
+        - { line: [[130, 42], [170, 20]] }
+        - { line: [[170, 20], [210, 42]] }
+        - { line: [[130, 42], [130, 78]] }
+        - { text: [135.5, 88], is: 'OH' }
+    answer: 'butanon'
+    wrong: ['butanal', 'propanon', 'kwas butanowy']
+    explanation: 'Grupa $-OH$ jest przy drugim atomie węgla, więc to alkohol drugorzędowy. Taki alkohol utlenia się do ketonu.'
+
+  - id: aldehydes-ketones-24
+    level: 2
+    question: 'Odczynnik $NaBH_4$ redukuje grupę karbonylową aldehydów i ketonów do grupy $-OH$. Co powstanie z propan-2-onu?'
+    answer: 'propan-2-ol'
+    wrong: ['propan-1-ol', 'kwas propanowy', 'propanal']
+    explanation: 'Grupa $C{=}O$ jest na drugim atomie węgla, więc tam pojawi się $-OH$. Do alkoholu pierwszorzędowego prowadzi redukcja aldehydu.'
+
+generators:
+  - id: tollens-silver-mass
+    params:
+      n:
+        - 1
+        - 12
+    compute:
+      a: 2*n
+      x: 216*n
+    question: 'W próbie Tollensa całkowicie przereagował etanal w ilości **<n> mol**. Ile gramów srebra (108 g/mol) powstało?'
+    answer: x
+    wrong:
+      - 108*n
+      - 432*n
+      - 54*n
+      - x + 108
+      - 324*n
+    option: <value> g
+    explanation: 'Na 1 mol aldehydu przypadają 2 mole srebra, więc powstaje $<a> \cdot 108 = <x>$ g.'
+
+  - id: ketone-molar-mass
+    params:
+      n:
+        - 3
+        - 12
+    compute:
+      h: 2*n
+      c: 12*n
+      M: 14*n + 16
+    question: 'Keton jest nasycony, ma jedną grupę karbonylową i tyle atomów węgla: **<n>**. Jaka jest jego masa molowa (C: 12, H: 1, O: 16)?'
+    answer: M
+    wrong:
+      - 14*n + 18
+      - 14*n + 14
+      - 14*n + 32
+      - 14*n + 2
+      - 14*n
+    option: <value> g/mol
+    explanation: 'Wzór ogólny to $C_nH_{2n}O$, więc masa molowa wynosi $<c> + <h> + 16 = <M>$ g/mol. O 2 więcej ma alkohol.'

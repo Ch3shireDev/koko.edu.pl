@@ -1,0 +1,594 @@
+# Pierwiastki w kolejności liczby atomowej. Grupę, okres i typ liczy src/elements.ts.
+# mass: masa atomowa, a dla nietrwałych liczba masowa jednego z najtrwalszych izotopów.
+# fact: cecha, po której da się rozpoznać pierwiastek. Służy też za pytanie, więc nie może zawierać jego nazwy.
+# about: skąd się go bierze i do czego służy. Widać to po odpowiedzi i na karcie pierwiastka.
+- symbol: H
+  name: wodór
+  mass: 1.008
+  fact: 'Najlżejszy pierwiastek. Razem z tlenem tworzy wodę.'
+  about: 'Otrzymuje się go głównie z gazu ziemnego, a także z wody za pomocą prądu. Potrzebny do produkcji amoniaku i jako paliwo.'
+- symbol: He
+  name: hel
+  mass: 4.0026
+  fact: 'Lekki i niepalny gaz, którym wypełnia się balony.'
+  about: 'Wydobywa się go razem z gazem ziemnym. Skroplony chłodzi magnesy w rezonansie magnetycznym.'
+- symbol: Li
+  name: lit
+  mass: 6.94
+  fact: 'Najlżejszy metal. Jest w akumulatorach telefonów.'
+  about: 'Pozyskuje się go ze słonych jezior i ze skał. Trafia do akumulatorów aut i telefonów.'
+- symbol: Be
+  name: beryl
+  mass: 9.0122
+  fact: 'Lekki metal, z którego zrobiono lustra teleskopu Webba.'
+  about: 'Wydobywa się go z rzadkich minerałów. Robi się z niego okienka lamp rentgenowskich i części satelitów.'
+- symbol: B
+  name: bor
+  mass: 10.81
+  fact: 'Półmetal dodawany do szkła, które wytrzymuje nagłe zmiany temperatury.'
+  about: 'Pochodzi z boraksu, wydobywanego głównie w Turcji. Trafia do szkła żaroodpornego.'
+- symbol: C
+  name: węgiel
+  mass: 12.011
+  fact: 'Tworzy diament, grafit i wszystkie związki organiczne.'
+  about: 'Jest w węglu kamiennym, ropie i każdym organizmie. Grafit pisze w ołówkach, a diament tnie skały.'
+- symbol: N
+  name: azot
+  mass: 14.007
+  fact: 'Główny składnik powietrza, około 78%.'
+  about: 'Oddziela się go od skroplonego powietrza. Służy do produkcji nawozów i do szybkiego mrożenia.'
+- symbol: O
+  name: tlen
+  mass: 15.999
+  fact: 'Gaz potrzebny do oddychania i spalania.'
+  about: 'Oddziela się go od skroplonego powietrza. Używają go huty stali i szpitale.'
+- symbol: F
+  name: fluor
+  mass: 18.998
+  fact: 'Najbardziej aktywny niemetal. Jego związki są w paście do zębów.'
+  about: 'Otrzymuje się go prądem ze związków z minerału fluorytu. Jest w teflonie i pastach do zębów.'
+- symbol: Ne
+  name: neon
+  mass: 20.18
+  fact: 'Gaz szlachetny, który świeci na czerwono w rurkach reklam.'
+  about: 'Oddziela się go od skroplonego powietrza. Świeci w reklamach i pracuje w laserach.'
+- symbol: Na
+  name: sód
+  mass: 22.99
+  fact: 'Miękki metal, który gwałtownie reaguje z wodą. Jest w soli kuchennej.'
+  about: 'Otrzymuje się go prądem ze stopionej soli kuchennej. Z jego związków robi się mydło i szkło.'
+- symbol: Mg
+  name: magnez
+  mass: 24.305
+  fact: 'Lekki metal, który pali się oślepiająco białym płomieniem. Jest w chlorofilu.'
+  about: 'Pozyskuje się go z dolomitu i z wody morskiej. Z jego stopów robi się felgi i części samolotów.'
+- symbol: Al
+  name: glin
+  mass: 26.982
+  fact: 'Lekki metal, z którego robi się puszki i folię kuchenną.'
+  about: 'Otrzymuje się go prądem z boksytu. Pochłania to tyle energii, że bardzo opłaca się oddawać puszki.'
+- symbol: Si
+  name: krzem
+  mass: 28.085
+  fact: 'Półmetal, z którego robi się układy scalone. Jest w piasku.'
+  about: 'Otrzymuje się go z piasku kwarcowego w piecu z węglem. Robi się z niego procesory i panele słoneczne.'
+- symbol: P
+  name: fosfor
+  mass: 30.974
+  fact: 'Niemetal, którego biała odmiana świeci w ciemności i sama się zapala.'
+  about: 'Pochodzi ze skał zwanych fosforytami. Większość trafia do nawozów.'
+- symbol: S
+  name: siarka
+  mass: 32.06
+  fact: 'Żółty niemetal. Pali się niebieskim płomieniem i daje duszący gaz.'
+  about: 'Odzyskuje się ją przy oczyszczaniu ropy i gazu, a w Polsce także wydobywa. Robi się z niej kwas siarkowy.'
+- symbol: Cl
+  name: chlor
+  mass: 35.45
+  fact: 'Żółtozielony, trujący gaz. Odkaża się nim wodę w basenach.'
+  about: 'Otrzymuje się go prądem z roztworu soli. Odkaża wodę i jest w plastiku PVC.'
+- symbol: Ar
+  name: argon
+  mass: 39.95
+  fact: 'Gaz szlachetny, którego w powietrzu jest najwięcej, prawie 1%.'
+  about: 'Oddziela się go od skroplonego powietrza. Osłania gorący metal podczas spawania.'
+- symbol: K
+  name: potas
+  mass: 39.098
+  fact: 'Miękki metal, który barwi płomień na fioletowo. Jest w nawozach.'
+  about: 'Wydobywa się go jako sole po wyschniętych morzach. Prawie cały trafia do nawozów.'
+- symbol: Ca
+  name: wapń
+  mass: 40.078
+  fact: 'Metal, którego związki budują kości i muszle.'
+  about: 'Jest w wapieniu, kredzie i gipsie. Bez jego związków nie byłoby cementu.'
+- symbol: Sc
+  name: skand
+  mass: 44.956
+  fact: 'Lekki metal nazwany na cześć północnego regionu Europy.'
+  about: 'Odzyskuje się go przy przeróbce innych rud. Wzmacnia lekkie stopy glinu.'
+- symbol: Ti
+  name: tytan
+  mass: 47.867
+  fact: 'Lekki i bardzo wytrzymały metal na implanty i części samolotów.'
+  about: 'Otrzymuje się go z minerałów zbieranych też z plaż. Jego tlenek to biały barwnik farb.'
+- symbol: V
+  name: wanad
+  mass: 50.942
+  fact: 'Metal dodawany do stali na narzędzia. Nazwany od nordyckiej bogini.'
+  about: 'Odzyskuje się go z żużla po wytopie stali. Wzmacnia narzędzia i sprężyny.'
+- symbol: Cr
+  name: chrom
+  mass: 51.996
+  fact: 'Twardy, błyszczący metal. Dzięki niemu stal nierdzewna nie rdzewieje.'
+  about: 'Najwięcej wydobywa się go w Republice Południowej Afryki. Trafia do stali nierdzewnej.'
+- symbol: Mn
+  name: mangan
+  mass: 54.938
+  fact: 'Metal z baterii alkalicznych. Jego związek z potasem i tlenem barwi wodę na fioletowo.'
+  about: 'Wydobywa się go głównie w Afryce i Australii. Prawie cały zużywają huty stali.'
+- symbol: Fe
+  name: żelazo
+  mass: 55.845
+  fact: 'Najczęściej używany metal. Główny składnik stali.'
+  about: 'Wytapia się je z rudy z użyciem koksu w wielkim piecu. Ze stali powstają mosty, auta i budynki.'
+- symbol: Co
+  name: kobalt
+  mass: 58.933
+  fact: 'Metal, którego związki barwią szkło na niebiesko. Jest w witaminie B₁₂.'
+  about: 'Większość pochodzi z kopalń w Kongu. Trafia do akumulatorów i magnesów.'
+- symbol: Ni
+  name: nikiel
+  mass: 58.693
+  fact: 'Srebrzysty metal z monet. W biżuterii często uczula skórę.'
+  about: 'Najwięcej wydobywa go Indonezja. Trafia do stali nierdzewnej i akumulatorów.'
+- symbol: Cu
+  name: miedź
+  mass: 63.546
+  fact: 'Czerwonawy metal na przewody elektryczne. Pokrywa się zieloną patyną.'
+  about: 'W Polsce wydobywa się ją w okolicach Lubina i Polkowic. Robi się z niej kable i silniki.'
+- symbol: Zn
+  name: cynk
+  mass: 65.38
+  fact: 'Metal, którego warstwa chroni blachę dachów i karoserii przed rdzą.'
+  about: 'Otrzymuje się go z rud siarczkowych. Pokrywa się nim stal, a z miedzią tworzy mosiądz.'
+- symbol: Ga
+  name: gal
+  mass: 69.723
+  fact: 'Metal, który topi się w dłoni.'
+  about: 'Odzyskuje się go przy produkcji glinu. Jest w diodach LED i małych, szybkich ładowarkach.'
+- symbol: Ge
+  name: german
+  mass: 72.63
+  fact: 'Półmetal z pierwszych tranzystorów, nazwany od łacińskiej nazwy Niemiec.'
+  about: 'Odzyskuje się go przy produkcji cynku. Trafia do światłowodów i kamer termowizyjnych.'
+- symbol: As
+  name: arsen
+  mass: 74.922
+  fact: 'Półmetal, którego tlenek był słynną trucizną.'
+  about: 'To produkt uboczny hut miedzi. Trafia do elektroniki, na przykład laserów.'
+- symbol: Se
+  name: selen
+  mass: 78.971
+  fact: 'Niemetal nazwany od Księżyca. Jest go dużo w orzechach brazylijskich.'
+  about: 'Odzyskuje się go przy oczyszczaniu miedzi. Odbarwia szkło, a w małych dawkach jest potrzebny organizmowi.'
+- symbol: Br
+  name: brom
+  mass: 79.904
+  fact: 'Jedyny niemetal, który w temperaturze pokojowej jest cieczą.'
+  about: 'Pozyskuje się go z bardzo słonej wody, na przykład z Morza Martwego. Zmniejsza palność tworzyw.'
+- symbol: Kr
+  name: krypton
+  mass: 83.798
+  fact: 'Gaz szlachetny, którego nazwa to po grecku „ukryty”.'
+  about: 'Oddziela się go od skroplonego powietrza. Wypełnia ciepłe okna między szybami.'
+- symbol: Rb
+  name: rubid
+  mass: 85.468
+  fact: 'Miękki metal nazwany od ciemnoczerwonych linii w widmie.'
+  about: 'Odzyskuje się go przy produkcji litu. Pracuje w zegarach atomowych satelitów nawigacji.'
+- symbol: Sr
+  name: stront
+  mass: 87.62
+  fact: 'Metal, którego związki barwią fajerwerki na czerwono.'
+  about: 'Otrzymuje się go z minerału celestynu. Trafia do fajerwerków i tanich magnesów.'
+- symbol: Y
+  name: itr
+  mass: 88.906
+  fact: 'Metal, który z barem, miedzią i tlenem tworzy znany nadprzewodnik.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Dzięki niemu diody LED świecą na biało.'
+- symbol: Zr
+  name: cyrkon
+  mass: 91.224
+  fact: 'Metal z osłon paliwa jądrowego. Jego tlenek udaje diament w biżuterii.'
+  about: 'Otrzymuje się go z ciężkich piasków z plaż. Z jego tlenku robi się korony zębów.'
+- symbol: Nb
+  name: niob
+  mass: 92.906
+  fact: 'Metal nazwany od mitycznej córki Tantala.'
+  about: 'Prawie cały pochodzi z Brazylii. Wzmacnia stal, a w tomografach tworzy nadprzewodzące magnesy.'
+- symbol: Mo
+  name: molibden
+  mass: 95.95
+  fact: 'Metal, którego związek z siarką jest suchym smarem.'
+  about: 'Często wydobywa się go razem z miedzią. Trafia do stali odpornej na gorąco i do smarów.'
+- symbol: Tc
+  name: technet
+  mass: 98
+  fact: 'Pierwszy pierwiastek otrzymany sztucznie. Używa się go w badaniach serca i kości.'
+  about: 'Powstaje w reaktorach jądrowych. Lekarze podają go pacjentom, żeby zobaczyć pracę narządów.'
+- symbol: Ru
+  name: ruten
+  mass: 101.07
+  fact: 'Metal szlachetny nazwany od łacińskiej nazwy Rusi.'
+  about: 'Odzyskuje się go przy produkcji platyny. Trafia do styków elektrycznych i twardych dysków.'
+- symbol: Rh
+  name: rod
+  mass: 102.91
+  fact: 'Metal szlachetny nazwany od różowych soli. Pokrywa się nim białe złoto.'
+  about: 'Odzyskuje się go przy produkcji platyny. Oczyszcza spaliny w katalizatorach aut.'
+- symbol: Pd
+  name: pallad
+  mass: 106.42
+  fact: 'Metal szlachetny, który pochłania wodór jak gąbka.'
+  about: 'Wydobywa się go głównie w Rosji i Afryce. Oczyszcza spaliny w katalizatorach aut.'
+- symbol: Ag
+  name: srebro
+  mass: 107.87
+  fact: 'Metal, który najlepiej przewodzi prąd. Robi się z niego sztućce i biżuterię.'
+  about: 'W Polsce odzyskuje się je przy produkcji miedzi. Trafia do paneli słonecznych, elektroniki i biżuterii.'
+- symbol: Cd
+  name: kadm
+  mass: 112.41
+  fact: 'Trujący metal z dawnych akumulatorów niklowych i żółtej farby.'
+  about: 'Odzyskuje się go przy produkcji cynku. Jest trujący, więc jego użycie mocno ograniczono.'
+- symbol: In
+  name: ind
+  mass: 114.82
+  fact: 'Miękki metal z ekranów dotykowych.'
+  about: 'Odzyskuje się go przy produkcji cynku. Tworzy przezroczystą, przewodzącą warstwę ekranów dotykowych.'
+- symbol: Sn
+  name: cyna
+  mass: 118.71
+  fact: 'Metal, którym lutuje się przewody i pokrywa puszki na żywność.'
+  about: 'Wytapia się ją z rudy, głównie w Azji. Z miedzią tworzy brąz.'
+- symbol: Sb
+  name: antymon
+  mass: 121.76
+  fact: 'Półmetal, którego symbol pochodzi od łacińskiego słowa stibium.'
+  about: 'Najwięcej wydobywają go Chiny. Zmniejsza palność tworzyw i utwardza ołów w akumulatorach.'
+- symbol: Te
+  name: tellur
+  mass: 127.6
+  fact: 'Półmetal nazwany od łacińskiego słowa oznaczającego Ziemię.'
+  about: 'Odzyskuje się go przy oczyszczaniu miedzi. Trafia do cienkich paneli słonecznych.'
+- symbol: I
+  name: jod
+  mass: 126.9
+  fact: 'Niemetal, który po ogrzaniu daje fioletowe pary. Potrzebuje go tarczyca.'
+  about: 'Pozyskuje się go z solanek i ze złóż w Chile. Odkaża rany i jest dodawany do soli kuchennej.'
+- symbol: Xe
+  name: ksenon
+  mass: 131.29
+  fact: 'Gaz szlachetny z jasnych reflektorów samochodowych.'
+  about: 'Oddziela się go od skroplonego powietrza. Napędza silniki jonowe satelitów.'
+- symbol: Cs
+  name: cez
+  mass: 132.91
+  fact: 'Miękki metal, na którym opiera się definicja sekundy.'
+  about: 'Otrzymuje się go z rzadkiego minerału z Kanady i Afryki. Odmierza czas w zegarach atomowych.'
+- symbol: Ba
+  name: bar
+  mass: 137.33
+  fact: 'Metal, którego siarczan pije się przed prześwietleniem żołądka.'
+  about: 'Wydobywa się go jako ciężki minerał baryt. Większość pomaga w wierceniu szybów naftowych.'
+- symbol: La
+  name: lantan
+  mass: 138.91
+  fact: 'Metal, od którego wzięła nazwę rodzina 14 pierwiastków szóstego okresu.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Trafia do soczewek i akumulatorów hybryd.'
+- symbol: Ce
+  name: cer
+  mass: 140.12
+  fact: 'Metal z kamieni do zapalniczek, nazwany od planety karłowatej.'
+  about: 'To najpospolitszy lantanowiec. Jego tlenkiem poleruje się szkło.'
+- symbol: Pr
+  name: prazeodym
+  mass: 140.91
+  fact: 'Lantanowiec, którego nazwa znaczy „zielony bliźniak”.'
+  about: 'Otrzymuje się go razem z neodymem. Trafia do magnesów i barwi szkło na zielonożółto.'
+- symbol: Nd
+  name: neodym
+  mass: 144.24
+  fact: 'Lantanowiec z najsilniejszych magnesów trwałych, z żelazem i borem.'
+  about: 'Najwięcej wydobywają go Chiny. Jego magnesy są w słuchawkach i silnikach aut elektrycznych.'
+- symbol: Pm
+  name: promet
+  mass: 145
+  fact: 'Promieniotwórczy lantanowiec nazwany od tytana, który ukradł ogień.'
+  about: 'W skałach prawie go nie ma, więc powstaje w reaktorach. Zasilał małe baterie jądrowe.'
+- symbol: Sm
+  name: samar
+  mass: 150.36
+  fact: 'Lantanowiec, który z kobaltem tworzy magnesy odporne na gorąco.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Trafia do magnesów i leków na ból kości.'
+- symbol: Eu
+  name: europ
+  mass: 151.96
+  fact: 'Lantanowiec nazwany od kontynentu.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Świeci w zabezpieczeniach banknotów.'
+- symbol: Gd
+  name: gadolin
+  mass: 157.25
+  fact: 'Lantanowiec z kontrastu do rezonansu magnetycznego.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Pochłania neutrony w reaktorach.'
+- symbol: Tb
+  name: terb
+  mass: 158.93
+  fact: 'Lantanowiec, który daje zielone światło w świetlówkach.'
+  about: 'Otrzymuje się go głównie z chińskich glin. Trafia do luminoforów i silnych magnesów.'
+- symbol: Dy
+  name: dysproz
+  mass: 162.5
+  fact: 'Lantanowiec, którego nazwa to po grecku „trudno dostępny”.'
+  about: 'Otrzymuje się go głównie z chińskich glin. Dzięki niemu magnesy silników nie słabną na gorąco.'
+- symbol: Ho
+  name: holm
+  mass: 164.93
+  fact: 'Lantanowiec nazwany od łacińskiej nazwy Sztokholmu.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Jego laserem rozbija się kamienie nerkowe.'
+- symbol: Er
+  name: erb
+  mass: 167.26
+  fact: 'Lantanowiec, który wzmacnia sygnał w światłowodach.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Barwi też szkło na różowo.'
+- symbol: Tm
+  name: tul
+  mass: 168.93
+  fact: 'Lantanowiec nazwany od legendarnej krainy na dalekiej północy.'
+  about: 'To jeden z najrzadszych lantanowców. Trafia do laserów i przenośnych aparatów rentgenowskich.'
+- symbol: Yb
+  name: iterb
+  mass: 173.05
+  fact: 'Przedostatni lantanowiec, nazwany od szwedzkiej wsi.'
+  about: 'Otrzymuje się go z rud pierwiastków ziem rzadkich. Trafia do laserów, które tną metal.'
+- symbol: Lu
+  name: lutet
+  mass: 174.97
+  fact: 'Ostatni lantanowiec, nazwany od łacińskiej nazwy Paryża.'
+  about: 'To jeden z najdroższych lantanowców. Trafia do skanerów PET i leków na nowotwory.'
+- symbol: Hf
+  name: hafn
+  mass: 178.49
+  fact: 'Metal z prętów sterujących reaktorów, nazwany od łacińskiej nazwy Kopenhagi.'
+  about: 'Odzyskuje się go przy oczyszczaniu cyrkonu. Jest też w tranzystorach procesorów.'
+- symbol: Ta
+  name: tantal
+  mass: 180.95
+  fact: 'Metal z kondensatorów w telefonach, nazwany od ukaranego króla z mitu.'
+  about: 'Otrzymuje się go z rudy zwanej koltanem, często z Afryki. Trafia do elektroniki i implantów.'
+- symbol: W
+  name: wolfram
+  mass: 183.84
+  fact: 'Metal o najwyższej temperaturze topnienia. Był w żarnikach żarówek.'
+  about: 'Najwięcej wydobywają go Chiny. Robi się z niego wiertła i ostrza.'
+- symbol: Re
+  name: ren
+  mass: 186.21
+  fact: 'Bardzo rzadki metal nazwany od niemieckiej rzeki.'
+  about: 'W Polsce odzyskuje się go przy produkcji miedzi. Trafia do łopatek silników odrzutowych.'
+- symbol: Os
+  name: osm
+  mass: 190.23
+  fact: 'Metal o największej gęstości ze wszystkich pierwiastków.'
+  about: 'Odzyskuje się go przy produkcji platyny. Jego twarde stopy były w końcówkach piór.'
+- symbol: Ir
+  name: iryd
+  mass: 192.22
+  fact: 'Metal, którego warstwa w skałach zdradza upadek planetoidy sprzed 66 mln lat.'
+  about: 'Odzyskuje się go przy produkcji platyny. Trafia do trwałych świec zapłonowych.'
+- symbol: Pt
+  name: platyna
+  mass: 195.08
+  fact: 'Metal szlachetny. Z jego stopu z irydem zrobiono dawny wzorzec kilograma.'
+  about: 'Większość pochodzi z Republiki Południowej Afryki. Trafia do katalizatorów i leków na nowotwory.'
+- symbol: Au
+  name: złoto
+  mass: 196.97
+  fact: 'Żółty metal szlachetny. Rozpuszcza go dopiero woda królewska.'
+  about: 'Wydobywa się je z rud i wypłukuje z piasku rzek. Trafia do biżuterii, elektroniki i skarbców banków.'
+- symbol: Hg
+  name: rtęć
+  mass: 200.59
+  fact: 'Jedyny metal, który w temperaturze pokojowej jest cieczą.'
+  about: 'Otrzymuje się ją z czerwonego minerału cynobru. Była w termometrach, dziś się z niej rezygnuje.'
+- symbol: Tl
+  name: tal
+  mass: 204.38
+  fact: 'Bardzo trujący metal z dawnych trutek na szczury.'
+  about: 'To produkt uboczny hut. Dziś w śladowych ilościach pomaga badać serce.'
+- symbol: Pb
+  name: ołów
+  mass: 207.2
+  fact: 'Ciężki, miękki i trujący metal. Chroni przed promieniami rentgenowskimi.'
+  about: 'Wytapia się go z rudy zwanej galeną, a dużo pochodzi z recyklingu. Jest w akumulatorach aut.'
+- symbol: Bi
+  name: bizmut
+  mass: 208.98
+  fact: 'Ciężki metal, którego kryształy mienią się kolorami tęczy.'
+  about: 'Odzyskuje się go przy produkcji ołowiu. Jest w lekach na żołądek i zastępuje trujący ołów.'
+- symbol: Po
+  name: polon
+  mass: 209
+  fact: 'Promieniotwórczy pierwiastek nazwany na cześć ojczyzny Marii Skłodowskiej-Curie.'
+  about: 'W rudach uranu są tylko jego ślady, więc powstaje w reaktorach. Usuwa ładunki elektryczne w fabrykach.'
+- symbol: At
+  name: astat
+  mass: 210
+  fact: 'Najrzadszy pierwiastek w skorupie Ziemi, z grupy fluorowców.'
+  about: 'Powstaje w akceleratorach i znika po kilku godzinach. Bada się go jako lek na nowotwory.'
+- symbol: Rn
+  name: radon
+  mass: 222
+  fact: 'Promieniotwórczy gaz szlachetny, który zbiera się w piwnicach.'
+  about: 'Powstaje w skałach z rozpadu radu. Szkodzi płucom, dlatego warto wietrzyć piwnice.'
+- symbol: Fr
+  name: frans
+  mass: 223
+  fact: 'Promieniotwórczy litowiec nazwany na cześć ojczyzny odkrywczyni.'
+  about: 'Powstaje z rozpadu aktynu i znika w kilkadziesiąt minut. Służy tylko do badań.'
+- symbol: Ra
+  name: rad
+  mass: 226
+  fact: 'Promieniotwórczy berylowiec, którym dawniej malowano świecące wskazówki zegarków.'
+  about: 'Małżeństwo Curie przerobiło tony rudy uranu, żeby go wydzielić. Dawniej leczono nim nowotwory.'
+- symbol: Ac
+  name: aktyn
+  mass: 227
+  fact: 'Metal, od którego wzięła nazwę rodzina 14 pierwiastków siódmego okresu.'
+  about: 'Powstaje głównie w reaktorach. Bada się go jako lek na nowotwory.'
+- symbol: Th
+  name: tor
+  mass: 232.04
+  fact: 'Promieniotwórczy metal nazwany od nordyckiego boga piorunów.'
+  about: 'Otrzymuje się go z piasków z monacytem. Może być paliwem przyszłych reaktorów.'
+- symbol: Pa
+  name: protaktyn
+  mass: 231.04
+  fact: 'Promieniotwórczy metal, z którego po rozpadzie powstaje aktyn.'
+  about: 'W rudach uranu są tylko jego ślady. Pomaga ustalić wiek osadów na dnie oceanu.'
+- symbol: U
+  name: uran
+  mass: 238.03
+  fact: 'Promieniotwórczy metal wydobywany z rud jako paliwo elektrowni jądrowych.'
+  about: 'Najwięcej wydobywa go Kazachstan. Przed użyciem w reaktorze zwykle się go wzbogaca.'
+- symbol: Np
+  name: neptun
+  mass: 237
+  fact: 'Pierwszy pierwiastek za uranem, nazwany od planety.'
+  about: 'Powstaje w reaktorach z uranu. Robi się z niego pluton do zasilania sond kosmicznych.'
+- symbol: Pu
+  name: pluton
+  mass: 244
+  fact: 'Promieniotwórczy metal, który zasila sondy kosmiczne Voyager.'
+  about: 'Powstaje w reaktorach z uranu. Był też materiałem na broń jądrową.'
+- symbol: Am
+  name: ameryk
+  mass: 243
+  fact: 'Aktynowiec z czujników dymu.'
+  about: 'Powstaje w reaktorach z plutonu. W czujniku dymu wystarcza mniej niż milionowa część grama.'
+- symbol: Cm
+  name: kiur
+  mass: 247
+  fact: 'Aktynowiec nazwany na cześć małżeństwa odkrywców polonu i radu.'
+  about: 'Powstaje w reaktorach. Łaziki marsjańskie badają nim skład skał.'
+- symbol: Bk
+  name: berkel
+  mass: 247
+  fact: 'Aktynowiec nazwany od miasta w Kalifornii, w którym go otrzymano.'
+  about: 'Powstaje w reaktorach po kilka miligramów. Z niego otrzymano tenes.'
+- symbol: Cf
+  name: kaliforn
+  mass: 251
+  fact: 'Aktynowiec nazwany od amerykańskiego stanu.'
+  about: 'Powstaje w reaktorach. Wysyła neutrony, więc pomaga uruchamiać reaktory.'
+- symbol: Es
+  name: einstein
+  mass: 252
+  fact: 'Aktynowiec nazwany na cześć twórcy teorii względności.'
+  about: 'Odkryto go w pyle po wybuchu bomby wodorowej w 1952 roku. Służy tylko do badań.'
+- symbol: Fm
+  name: ferm
+  mass: 257
+  fact: 'Aktynowiec nazwany na cześć budowniczego pierwszego reaktora jądrowego.'
+  about: 'Odkryto go w pyle po wybuchu bomby wodorowej w 1952 roku. Służy tylko do badań.'
+- symbol: Md
+  name: mendelew
+  mass: 258
+  fact: 'Aktynowiec nazwany na cześć twórcy układu okresowego.'
+  about: 'Powstaje w akceleratorze. Pierwsza próbka miała około 17 atomów, więc zastosowań nie ma.'
+- symbol: No
+  name: nobel
+  mass: 259
+  fact: 'Aktynowiec nazwany na cześć fundatora słynnej nagrody.'
+  about: 'Powstaje w akceleratorze, gdy w kiur uderza węgiel. Zastosowań nie ma.'
+- symbol: Lr
+  name: lorens
+  mass: 262
+  fact: 'Aktynowiec nazwany na cześć wynalazcy cyklotronu.'
+  about: 'Powstaje w akceleratorze, gdy w kaliforn uderza bor. Zastosowań nie ma.'
+- symbol: Rf
+  name: rutherford
+  mass: 267
+  fact: 'Sztuczny pierwiastek nazwany na cześć odkrywcy jądra atomowego.'
+  about: 'Powstaje w akceleratorze, gdy w kaliforn uderza węgiel. Zastosowań nie ma.'
+- symbol: Db
+  name: dubn
+  mass: 268
+  fact: 'Sztuczny pierwiastek nazwany od miasta pod Moskwą, w którym go badano.'
+  about: 'Powstaje w akceleratorze, gdy w kaliforn uderza azot. Zastosowań nie ma.'
+- symbol: Sg
+  name: seaborg
+  mass: 269
+  fact: 'Sztuczny pierwiastek nazwany na cześć współodkrywcy plutonu.'
+  about: 'Powstaje w akceleratorze, gdy w kaliforn uderza tlen. Zastosowań nie ma.'
+- symbol: Bh
+  name: bohr
+  mass: 270
+  fact: 'Sztuczny pierwiastek nazwany na cześć twórcy modelu atomu z orbitami.'
+  about: 'Powstaje w akceleratorze, gdy w bizmut uderza chrom. Zastosowań nie ma.'
+- symbol: Hs
+  name: has
+  mass: 269
+  fact: 'Sztuczny pierwiastek nazwany od niemieckiego kraju związkowego.'
+  about: 'Powstaje w akceleratorze, gdy w ołów uderza żelazo. Zastosowań nie ma.'
+- symbol: Mt
+  name: meitner
+  mass: 278
+  fact: 'Sztuczny pierwiastek nazwany na cześć fizyczki, która wyjaśniła rozszczepienie jądra.'
+  about: 'Powstaje w akceleratorze, gdy w bizmut uderza żelazo. Pierwszy był tylko jeden atom.'
+- symbol: Ds
+  name: darmsztadt
+  mass: 281
+  fact: 'Sztuczny pierwiastek nazwany od niemieckiego miasta, w którym go otrzymano.'
+  about: 'Powstaje w akceleratorze, gdy w ołów uderza nikiel. Zastosowań nie ma.'
+- symbol: Rg
+  name: roentgen
+  mass: 282
+  fact: 'Sztuczny pierwiastek nazwany na cześć odkrywcy promieni X.'
+  about: 'Powstaje w akceleratorze, gdy w bizmut uderza nikiel. Zastosowań nie ma.'
+- symbol: Cn
+  name: kopernik
+  mass: 285
+  fact: 'Sztuczny pierwiastek nazwany na cześć astronoma, który wstrzymał Słońce.'
+  about: 'Powstaje w akceleratorze, gdy w ołów uderza cynk. Zastosowań nie ma.'
+- symbol: Nh
+  name: nihon
+  mass: 286
+  fact: 'Sztuczny pierwiastek nazwany od azjatyckiego kraju, w którym go otrzymano.'
+  about: 'Powstaje w akceleratorze, gdy w bizmut uderza cynk. Zastosowań nie ma.'
+- symbol: Fl
+  name: flerow
+  mass: 289
+  fact: 'Sztuczny pierwiastek z grupy węglowców, nazwany na cześć rosyjskiego fizyka.'
+  about: 'Powstaje w akceleratorze, gdy w pluton uderza wapń. Zastosowań nie ma.'
+- symbol: Mc
+  name: moskow
+  mass: 290
+  fact: 'Sztuczny pierwiastek nazwany od regionu stolicy Rosji.'
+  about: 'Powstaje w akceleratorze, gdy w ameryk uderza wapń. Zastosowań nie ma.'
+- symbol: Lv
+  name: liwermor
+  mass: 293
+  fact: 'Sztuczny pierwiastek z grupy tlenowców, nazwany od miasta z laboratorium w Kalifornii.'
+  about: 'Powstaje w akceleratorze, gdy w kiur uderza wapń. Zastosowań nie ma.'
+- symbol: Ts
+  name: tenes
+  mass: 294
+  fact: 'Sztuczny pierwiastek z grupy fluorowców, nazwany od amerykańskiego stanu.'
+  about: 'Powstaje w akceleratorze, gdy w berkel uderza wapń. Zastosowań nie ma.'
+- symbol: Og
+  name: oganeson
+  mass: 294
+  fact: 'Ostatni znany pierwiastek układu okresowego.'
+  about: 'Powstaje w akceleratorze, gdy w kaliforn uderza wapń. Otrzymano dotąd tylko kilka atomów.'

@@ -1,0 +1,300 @@
+title: Informatyka w społeczeństwie
+description: Projekty zespołowe, e-usługi, dostępność i skutki automatyzacji.
+icon: 🏙️
+
+examples:
+  - title: Ile trwa projekt
+    for: [it-society-schedule, it-society-gantt]
+    problem: Grafika zajmie 4 dni, a program 6 dni. Mogą powstawać jednocześnie. Potem 2 dni trwają testy całości. Ile dni potrwa projekt?
+    steps:
+      - Testy ruszą dopiero, gdy gotowe są obie części.
+      - Dłuższa część trwa 6 dni, więc na nią trzeba poczekać.
+      - $6 + 2 = 8$ dni.
+    try:
+      problem: Strona zajmie 5 dni, a baza danych 3 dni. Mogą powstawać jednocześnie. Potem 4 dni trwa ich łączenie. Ile dni potrwa projekt?
+      steps:
+        - Łączenie ruszy po dłuższej z części, czyli po 5 dniach.
+        - $5 + 4 = \boxed{?}$
+      answer: '9'
+      wrong:
+        - '12'
+        - '7'
+        - '8'
+      explanation: Prac wykonywanych jednocześnie nie dodajemy. Wynik 12 dotyczyłby jednej osoby, która robi wszystko po kolei.
+
+tasks:
+  - id: it-society-01
+    level: 1
+    question: Zespół ma zrobić aplikację dla szkolnej biblioteki. Od czego najlepiej zacząć?
+    answer: od rozmów z jej użytkownikami
+    wrong:
+      - od wyboru kolorów i logo aplikacji
+      - od napisania instrukcji obsługi
+      - od kupienia miejsca na serwerze
+    explanation: Najpierw trzeba wiedzieć, jaki problem rozwiązujecie. Dopiero potem ma sens projekt i program.
+
+  - id: it-society-02
+    level: 2
+    question: Przed programowaniem zespół pokazuje pięciu osobom ekrany narysowane na kartkach i prosi o „zamówienie książki”. Co na tym zyska?
+    answer: tanio wykryje niejasne miejsca
+    wrong:
+      - sprawdzi, czy program działa szybko
+      - pozna liczbę błędów w kodzie
+      - uniknie testów gotowej aplikacji
+    explanation: Zmiana rysunku trwa minutę, a zmiana gotowego programu nawet kilka dni. Testy i tak będą potrzebne później.
+
+  - id: it-society-03
+    level: 3
+    question: Dwie osoby zmieniły tę samą linię programu w osobnych gałęziach Gita. Co się stanie przy łączeniu gałęzi?
+    answer: Git zgłosi konflikt i poprosi o wybór
+    wrong:
+      - Git zachowa zmianę wysłaną wcześniej
+      - Git usunie tę linię z programu
+      - Git połączy obie zmiany w jedną linię
+    explanation: Git sam łączy zmiany w różnych miejscach. Gdy dotyczą tej samej linii, decyzję musi podjąć człowiek.
+
+  - id: it-society-04
+    level: 3
+    question: Tydzień przed terminem projekt programistyczny się opóźnia. Kierownik dodaje cztery nowe osoby. Co może się stać?
+    answer: Praca jeszcze zwolni, bo trzeba je wdrożyć
+    wrong:
+      - Projekt skończy się dokładnie dwa razy szybciej
+      - Z programu znikną błędy, bo sprawdzi go więcej osób
+      - Termin przestanie mieć znaczenie dla klienta
+    explanation: Nowe osoby muszą poznać kod, a uczą je ci, którzy dotąd programowali. To tak zwane prawo Brooksa.
+
+  - id: it-society-05
+    level: 1
+    question: Chcesz złożyć wniosek do urzędu przez Internet, bez płatnego podpisu. Co potwierdzi twoją tożsamość?
+    answer: profil zaufany
+    wrong:
+      - skan podpisu w załączniku
+      - adres e-mail z nazwiskiem
+      - konto w mediach społecznościowych
+    explanation: Profil zaufany jest bezpłatny i powiązany z numerem PESEL. Skan podpisu może wkleić każdy.
+
+  - id: it-society-06
+    level: 1
+    question: Lekarz wystawił e-receptę. Co wystarczy podać w aptece, gdy nie masz przy sobie telefonu z aplikacją?
+    answer: 4-cyfrowy kod i numer PESEL
+    wrong:
+      - imię, nazwisko i nazwę leku
+      - hasło do konta pacjenta
+      - numer telefonu lekarza
+    explanation: Kod przychodzi SMS-em lub e-mailem, można go zapisać na kartce. Hasła nie podaje się nikomu.
+
+  - id: it-society-07
+    level: 1
+    question: Miasto likwiduje kasy i sprzedaje bilety tylko w aplikacji. Kto straci na tym najwięcej?
+    answer: osoby bez smartfona
+    wrong:
+      - osoby z biletem miesięcznym w aplikacji
+      - kierowcy autobusów
+      - osoby płacące telefonem
+    explanation: To przykład wykluczenia cyfrowego. Warto zostawić też automat lub sprzedaż u kierowcy.
+
+  - id: it-society-08
+    level: 2
+    question: Formularz zaznacza błędnie wypełnione pola tylko czerwoną ramką zamiast zielonej. Jak go poprawić dla osób z daltonizmem?
+    answer: dodać przy polu opis błędu
+    wrong:
+      - użyć ciemniejszej czerwieni i jaśniejszej zieleni
+      - zmienić układ pól w formularzu
+      - pogrubić obie ramki
+    explanation: Sama barwa nie może być jedyną informacją. Tekst odczyta też program dla osób niewidomych.
+
+  - id: it-society-09
+    level: 1
+    question: Film szkolny mają zrozumieć osoby niesłyszące. Co dodasz?
+    answer: napisy z ważnymi dźwiękami
+    wrong:
+      - audiodeskrypcję
+      - głośniejszą muzykę
+      - lektora czytającego opisy scen
+    explanation: Napisy zastępują dźwięk, więc obejmują też np. „dzwoni telefon”. Audiodeskrypcja opisuje obraz osobom niewidomym.
+
+  - id: it-society-10
+    level: 2
+    question: Osoba z niesprawnymi rękami nie używa myszy. Jak najprościej sprawdzić, czy poradzi sobie z twoją stroną?
+    answer: przejść stronę samym klawiszem Tab i Enter
+    wrong:
+      - otworzyć stronę w innej przeglądarce
+      - powiększyć tekst na stronie do 200%
+      - wyłączyć na stronie wszystkie obrazy
+    explanation: Wiele urządzeń wspomagających działa jak klawiatura. Jeśli Tab omija przycisk, ta osoba go nie użyje.
+
+  - id: it-society-11
+    level: 1
+    question: Szukasz stażu dla programistów. Co najlepiej pokaże twoje umiejętności?
+    answer: własne projekty z opisem twojej roli
+    wrong:
+      - lista gier, w które grasz od lat
+      - zdjęcie przy trzech monitorach
+      - duża liczba obserwujących w sieci
+    explanation: Projekt można obejrzeć i o niego zapytać. Tak świadomie buduje się wizerunek w sieci.
+
+  - id: it-society-12
+    level: 2
+    question: System do wyboru kandydatów uczył się na dawnych decyzjach firmy, która rzadko zatrudniała kobiety. Co zrobi najpewniej?
+    answer: powtórzy dawną niesprawiedliwość
+    wrong:
+      - będzie wybierać kandydatów losowo
+      - wyrówna szanse, bo komputer jest bezstronny
+      - odrzuci wszystkie zgłoszenia od mężczyzn
+    explanation: Model naśladuje wzorce z danych, także te krzywdzące. Obiektywny jest tylko tak, jak jego dane.
+
+  - id: it-society-13
+    level: 1
+    question: Które zadanie najłatwiej zautomatyzować?
+    answer: przepisywanie danych z faktur
+    wrong:
+      - rozmowę z pacjentem o obawach
+      - godzenie skłóconych pracowników
+      - wymyślanie nowej usługi dla firmy
+    explanation: Automatyzacja najlepiej działa tam, gdzie kroki są powtarzalne i łatwo opisać je regułami.
+
+  - id: it-society-14
+    level: 2
+    question: Głos w telefonie brzmi jak szef i żąda pilnego przelewu na nowe konto. Co powinna zrobić księgowa?
+    answer: oddzwonić na numer szefa, który zna
+    wrong:
+      - zadać rozmówcy pytanie o imię szefa
+      - zrobić przelew, bo rozpoznaje głos
+      - poprosić rozmówcę o e-mail z potwierdzeniem
+    explanation: Głos można podrobić programem. Potwierdzenie musi iść inną drogą niż ta, którą wybiera rozmówca.
+
+  - id: it-society-15
+    level: 2
+    question: Większość śladu węglowego smartfona powstaje przy jego produkcji. Co najbardziej zmniejszy twój ślad?
+    answer: używanie telefonu kilka lat dłużej
+    wrong:
+      - ładowanie telefonu tylko w nocy
+      - wymiana telefonu co rok na oszczędniejszy
+      - trzymanie telefonu w trybie ciemnym
+    explanation: Rzadszy zakup to mniej wyprodukowanych urządzeń. Prąd do ładowania to mała część całości.
+
+  - id: it-society-16
+    level: 2
+    question: Chcesz napisać aplikację pokazującą opóźnienia autobusów w mieście. Skąd legalnie wziąć aktualne położenie pojazdów?
+    answer: z otwartych danych miasta
+    wrong:
+      - z telefonów pasażerów bez pytania
+      - z rozkładu wiszącego na przystanku
+      - z włamania do systemu przewoźnika
+    explanation: Wiele miast udostępnia takie dane za darmo do ponownego użycia. Rozkład pokazuje plan, a nie opóźnienia.
+
+  - id: it-society-17
+    level: 2
+    question: Portal układa wpisy tak, żeby ludzie spędzali na nim jak najwięcej czasu. Jaki może być skutek uboczny?
+    answer: promowanie treści budzących gniew
+    wrong:
+      - pokazywanie wpisów tylko w kolejności dat
+      - ukrywanie wpisów, które mają dużo komentarzy
+      - skracanie czasu spędzanego w sieci
+    explanation: Silne emocje zatrzymują uwagę, więc algorytm je nagradza. Cel programu nie musi być zgodny z dobrem użytkownika.
+
+  - id: it-society-18
+    level: 3
+    question: W tłumie 10 000 osób jest 10 poszukiwanych. Kamera rozpoznaje każdą z nich, ale myli się też przy 1% pozostałych osób. Kogoś zatrzymano po alarmie. Jaka jest szansa, że to osoba poszukiwana?
+    answer: około 1 na 11
+    wrong:
+      - około 99 na 100
+      - około 1 na 2
+      - około 10 na 11
+    explanation: Fałszywych alarmów jest około 100, a prawdziwych 10. Poszukiwanych jest więc 10 na 110 zatrzymanych.
+
+  - id: it-society-19
+    level: 3
+    question: Gmina uruchamia e-usługi, a chce zmniejszyć wykluczenie cyfrowe seniorów. Które działanie najlepiej usuwa jego przyczyny?
+    answer: kursy z pomocą na miejscu i sprzęt w bibliotece
+    wrong:
+      - reklama nowych e-usług w mediach społecznościowych
+      - wyższe opłaty za sprawy załatwiane w okienku
+      - nowa wersja aplikacji z większą liczbą funkcji
+    explanation: Przyczyną jest brak sprzętu i umiejętności. Reklama w sieci nie dotrze do osób, które z niej nie korzystają.
+
+  - id: it-society-20
+    level: 2
+    question: Uczysz się z kursu programowania online. Po czym najlepiej poznasz, że naprawdę umiesz pętle?
+    answer: Napiszesz program bez podglądania
+    wrong:
+      - Obejrzysz wszystkie filmy o pętlach
+      - Rozumiesz gotowy kod z lekcji
+      - Dostaniesz odznakę za ukończenie działu
+    explanation: Śledzenie cudzego rozwiązania daje złudne poczucie, że się umie. Prawdziwym sprawdzianem jest samodzielne zadanie.
+
+  - id: it-society-21
+    level: 3
+    question: Firma sprawdza dwie wersje strony. Wersję A pokazuje w poniedziałek, a B w sobotę. B ma więcej zakupów. Jaki błąd popełniono?
+    answer: Różnicę mógł wywołać dzień tygodnia
+    wrong:
+      - Porównano zakupy zamiast liczby kolorów
+      - Wersję B trzeba było pokazać jako pierwszą
+      - Wersje nie mogą się różnić wyglądem
+    explanation: Obie wersje trzeba pokazywać w tym samym czasie, a użytkowników przydzielać losowo.
+
+  - id: it-society-22
+    level: 2
+    question: 'Zespół miał skończyć 30 zadań w 10 dni. Kreskowana linia to plan, a ciągła pokazuje, ile zadań zostało. Po ile zadań dziennie trzeba teraz robić, żeby zdążyć?'
+    figure:
+      alt: 'Wykres pozostałych zadań. Plan: od 30 w dniu 0 równo do 0 w dniu 10. Naprawdę: 30 w dniu 0, 26 w dniu 2, 20 w dniu 4 i 16 w dniu 6'
+      box: [0, 0, 10, 32]
+      ratio: 0.6
+      axes: [dzień, zadania]
+      step: [1, 4]
+      draw:
+        - { line: [[0, 30], [10, 0]], dash: true }
+        - { line: [[0, 30], [2, 26], [4, 20], [6, 16]], tone: accent }
+        - { dot: [6, 16], tone: accent }
+    answer: '4'
+    wrong: ['3', '2', '5']
+    explanation: 'Zostało 16 zadań i 4 dni: 16 : 4 = 4. Tempo 3 zadania dziennie wystarczałoby tylko przy pracy zgodnej z planem.'
+
+generators:
+  - id: it-society-schedule
+    params: {a: [2, 9], d: [1, 5], c: [1, 6]}
+    compute: {b: a + d, w: a + d + c}
+    question: 'Praca nad aplikacją i nad stroną może trwać jednocześnie. Aplikacja wymaga tylu dni: <b>, a strona tylu: <a>. Potem trzeba testować całość, liczba dni: <c>. Po ilu dniach najwcześniej skończy się projekt?'
+    answer: w
+    wrong: [2*a + d + c, a + c, 2*a + d, w + 1, w - 1, w + 2]
+    option: <value>
+    explanation: 'Testy ruszą po dłuższej pracy, czyli po <b> dniach: <b> + <c> = <w>. Czasów prac równoległych nie dodajemy.'
+
+  - id: it-society-automation
+    params: {h: [2, 12]}
+    variants:
+      - {m: '5', d: '12'}
+      - {m: '10', d: '6'}
+      - {m: '15', d: '4'}
+      - {m: '20', d: '3'}
+      - {m: '30', d: '2'}
+    compute: {t: 60*h, w: h*d}
+    question: 'Czas napisania skryptu to <h> godz. Potem oszczędza on <m> min każdego dnia. Po ilu dniach zwróci się czas pracy nad nim?'
+    answer: w
+    wrong: [w + d, w - d, 2*w, w + 1, w - 1, h*m]
+    option: <value>
+    explanation: '<h> godz. to <t> min, a <t> : <m> = <w>. Najpierw trzeba zamienić godziny na minuty.'
+
+  - id: it-society-gantt
+    params: {a: [1, 3], c: [1, 3], s: [1, 3], e: [1, 3]}
+    compute: {b: c + s, d: s + e, f: a + b, g: a + c, h: f + 2}
+    question: 'Testy czekają na aplikację i teksty. Pisanie tekstów potrwa o <d> dni dłużej niż w planie. O ile dni opóźni się koniec?'
+    figure:
+      alt: 'Plan prac w dniach. Projekt: od 0 do <a>. Aplikacja: od <a> do <f>. Teksty: od <a> do <g>. Testy: od <f> do <h>'
+      box: [0, 0, 12, 8.4]
+      ratio: 0.68
+      axes: [dni, '']
+      step: [1, 0]
+      draw:
+        - { area: [[0, 6.2], [a, 6.2], [a, 7.1], [0, 7.1]], tone: accent }
+        - { text: [1.4, 7.7], is: projekt }
+        - { area: [[a, 4.2], [f, 4.2], [f, 5.1], [a, 5.1]], tone: accent }
+        - { text: [a + 1.6, 5.7], is: aplikacja }
+        - { area: [[a, 2.2], [g, 2.2], [g, 3.1], [a, 3.1]], tone: accent }
+        - { text: [a + 1.2, 3.7], is: teksty }
+        - { area: [[f, 0.2], [h, 0.2], [h, 1.1], [f, 1.1]], tone: accent }
+        - { text: [f + 1, 1.7], is: testy }
+    answer: e
+    wrong: [d, s, e + 1, d + 1, '0', d + s]
+    option: '<value>'
+    explanation: 'Teksty miały być gotowe przed aplikacją, a ich zapas w dniach to <s>. Testy przesuwa dopiero reszta: <d> - <s> = <e>.'

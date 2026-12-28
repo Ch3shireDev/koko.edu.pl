@@ -1,0 +1,347 @@
+title: Układy równań
+description: Dwie niewiadome i interpretacja na wykresie.
+icon: 🔗
+requires: [linear-equations]
+
+examples:
+  - title: Dodawanie stronami
+    for: [equation-systems-01, equation-systems-05, equation-systems-11, equation-systems-14, equation-systems-system-sum-difference, equation-systems-system-add-equations]
+    problem: 'Rozwiąż układ: $\begin{cases} x + y = 10 \\ x - y = 4 \end{cases}$'
+    steps:
+      - 'W jednym równaniu jest $y$, a w drugim $-y$. Po dodaniu stron $y$ zniknie.'
+      - 'Dodajemy: $2x = 14$, więc $x = 7$.'
+      - 'Wstawiamy do pierwszego: $7 + y = 10$, więc $y = 3$.'
+      - 'Sprawdzamy w drugim: $7 - 3 = 4$. Zgadza się.'
+    try:
+      problem: 'Rozwiąż układ: $\begin{cases} 2x + y = 11 \\ x - y = 1 \end{cases}$'
+      steps:
+        - 'Dodajemy stronami: $3x = 12$, więc $x = 4$.'
+        - 'Z drugiego równania $y = \boxed{?}$'
+      answer: '$3$'
+      wrong: ['$5$', '$4$', '$-3$']
+      explanation: '$4 - y = 1$, więc $y = 3$. Sprawdzenie: $2 \cdot 4 + 3 = 11$.'
+
+  - title: Zadanie z treścią
+    for: [equation-systems-15, equation-systems-system-tickets]
+    problem: 'Trzy zeszyty i dwa długopisy kosztują 16 zł, a jeden zeszyt i dwa długopisy 8 zł. Ile kosztuje zeszyt?'
+    steps:
+      - 'Oznaczamy: $z$ to cena zeszytu, $d$ to cena długopisu.'
+      - 'Zapisujemy układ: $\begin{cases} 3z + 2d = 16 \\ z + 2d = 8 \end{cases}$'
+      - 'Odejmujemy stronami: $2z = 8$, więc $z = 4$ zł.'
+    try:
+      problem: 'Cztery bułki i sok kosztują 14 zł, a dwie bułki i sok 10 zł. Ile kosztuje bułka?'
+      steps:
+        - '$\begin{cases} 4b + s = 14 \\ 2b + s = 10 \end{cases}$'
+        - 'Po odjęciu stronami $2b = 4$, więc $b = \boxed{?}$'
+      answer: '2 zł'
+      wrong: ['4 zł', '6 zł', '3 zł']
+      explanation: 'Różnica to dwie bułki za 4 zł, więc jedna kosztuje 2 zł. Sok kosztuje 6 zł.'
+
+tasks:
+  - id: equation-systems-01
+    level: 1
+    question: 'Która para liczb spełnia układ $\begin{cases} x + y = 5 \\ 2x - y = 4 \end{cases}$?'
+    answer: '$x = 3$, $y = 2$'
+    wrong:
+      - '$x = 2$, $y = 3$'
+      - '$x = 4$, $y = 1$'
+      - '$x = 1$, $y = 4$'
+    explanation: '$3 + 2 = 5$ i $2 \cdot 3 - 2 = 4$. Pozostałe pary pasują tylko do pierwszego równania.'
+
+  - id: equation-systems-02
+    level: 1
+    question: 'Wykresy równań układu to dwie różne proste równoległe. Ile rozwiązań ma układ?'
+    answer: 'żadnego'
+    wrong:
+      - 'jedno'
+      - 'dwa'
+      - 'nieskończenie wiele'
+    explanation: 'Rozwiązanie to punkt wspólny prostych, a takie proste nie mają punktów wspólnych.'
+
+  - id: equation-systems-03
+    level: 1
+    question: 'Rozwiąż układ: $\begin{cases} y = 2x \\ x + y = 12 \end{cases}$'
+    answer: '$x = 4$, $y = 8$'
+    wrong:
+      - '$x = 6$, $y = 6$'
+      - '$x = 8$, $y = 4$'
+      - '$x = 6$, $y = 12$'
+    explanation: 'Podstawiamy $2x$ za $y$: $x + 2x = 12$, więc $x = 4$ i $y = 8$.'
+
+  - id: equation-systems-04
+    level: 1
+    question: 'W klasie jest 30 osób. Dziewczyn jest o 4 więcej niż chłopców. Który układ to opisuje?'
+    answer: '$\begin{cases} d + c = 30 \\ d = c + 4 \end{cases}$'
+    wrong:
+      - '$\begin{cases} d + c = 30 \\ c = d + 4 \end{cases}$'
+      - '$\begin{cases} d + c = 30 \\ d = 4c \end{cases}$'
+      - '$\begin{cases} d - c = 30 \\ d = c + 4 \end{cases}$'
+    explanation: 'Razem to suma $d + c$. Dziewczyn jest więcej, więc do liczby chłopców dodajemy 4.'
+
+  - id: equation-systems-05
+    level: 1
+    question: 'Co najszybciej usunie $y$ z układu $\begin{cases} 2x + 3y = 12 \\ 5x - 3y = 9 \end{cases}$?'
+    answer: 'dodanie równań stronami'
+    wrong:
+      - 'odjęcie równań stronami'
+      - 'pomnożenie pierwszego równania przez 5'
+      - 'podzielenie obu równań przez 3'
+    explanation: '$3y$ i $-3y$ dają po dodaniu zero, więc zostaje $7x = 21$.'
+
+  - id: equation-systems-06
+    level: 2
+    question: 'Co przedstawiają na wykresie równania układu $\begin{cases} x + 2y = 3 \\ 2x + 4y = 6 \end{cases}$?'
+    answer: 'tę samą prostą'
+    wrong:
+      - 'dwie proste prostopadłe'
+      - 'dwie różne proste równoległe'
+      - 'dwie proste o jednym punkcie wspólnym'
+    explanation: 'Drugie równanie to pierwsze pomnożone przez 2. Układ ma nieskończenie wiele rozwiązań.'
+
+  - id: equation-systems-23
+    level: 2
+    question: 'Ile rozwiązań ma układ $\begin{cases} y = 2x + 1 \\ y = 3x + 1 \end{cases}$?'
+    answer: 'jedno'
+    wrong:
+      - 'żadnego'
+      - 'dwa'
+      - 'nieskończenie wiele'
+    explanation: 'Proste mają różne współczynniki kierunkowe, więc przecinają się w jednym punkcie: $(0, 1)$.'
+
+  - id: equation-systems-24
+    level: 2
+    question: 'Zosia i Jan mają razem 50 zł. Gdyby Zosia dała Janowi 5 zł, mieliby po równo. Ile ma Zosia?'
+    answer: '30 zł'
+    wrong:
+      - '25 zł'
+      - '20 zł'
+      - '35 zł'
+    explanation: 'Po oddaniu 5 zł każde ma 25 zł, więc przedtem Zosia miała 30 zł, a Jan 20 zł.'
+
+  - id: equation-systems-09
+    level: 2
+    question: 'Mama jest teraz 3 razy starsza od Oli. Za 12 lat będzie od niej 2 razy starsza. Ile lat ma teraz Ola?'
+    answer: '12 lat'
+    wrong:
+      - '24 lata'
+      - '36 lat'
+      - '18 lat'
+    explanation: '$m = 3o$ i $m + 12 = 2(o + 12)$, więc $3o + 12 = 2o + 24$ i $o = 12$. Mama ma 36 lat.'
+
+  - id: equation-systems-10
+    level: 2
+    question: 'Kajak płynie z prądem 8 km/h, a pod prąd 4 km/h. Jaka jest prędkość prądu rzeki?'
+    answer: '2 km/h'
+    wrong:
+      - '4 km/h'
+      - '6 km/h'
+      - '3 km/h'
+    explanation: '$k + p = 8$ i $k - p = 4$. Po odjęciu stronami $2p = 4$, więc $p = 2$. Kajak na stojącej wodzie płynie 6 km/h.'
+
+  - id: equation-systems-11
+    level: 2
+    question: 'Chcesz dodać równania $\begin{cases} 2x + y = 7 \\ 3x - 4y = 5 \end{cases}$ tak, żeby zniknął $y$. Co trzeba zrobić najpierw?'
+    answer: 'Pomnożyć pierwsze przez $4$'
+    wrong:
+      - 'Pomnożyć pierwsze przez $-4$'
+      - 'Pomnożyć drugie przez $4$'
+      - 'Pomnożyć pierwsze przez $3$'
+    explanation: 'Potrzebujemy $4y$ i $-4y$, więc całe pierwsze równanie mnożymy przez 4: $8x + 4y = 28$.'
+
+  - id: equation-systems-12
+    level: 2
+    question: 'Z którym równaniem układ $\begin{cases} y = 2x + 1 \\ \boxed{?} \end{cases}$ **nie** ma rozwiązań?'
+    answer: '$y = 2x - 3$'
+    wrong:
+      - '$y = -2x + 1$'
+      - '$2y = 4x + 2$'
+      - '$y = 3x + 1$'
+    explanation: 'Proste o tym samym współczynniku kierunkowym i różnych wyrazach wolnych są równoległe. $2y = 4x + 2$ to ta sama prosta.'
+
+  - id: equation-systems-13
+    level: 2
+    question: 'Prostokąt ma obwód 34 cm, a jeden bok jest o 5 cm dłuższy od drugiego. Jakie ma pole?'
+    answer: '66 cm²'
+    wrong:
+      - '60 cm²'
+      - '84 cm²'
+      - '170 cm²'
+    explanation: '$a + b = 17$ i $a - b = 5$, więc $a = 11$, $b = 6$. Pole to $11 \cdot 6 = 66$ cm².'
+
+  - id: equation-systems-14
+    level: 2
+    question: 'Ile wynosi $x$ w układzie $\begin{cases} \frac{x}{2} + y = 4 \\ x - y = 2 \end{cases}$?'
+    answer: '$4$'
+    wrong:
+      - '$2$'
+      - '$6$'
+      - '$3$'
+    explanation: 'Dodajemy stronami: $\frac{3}{2}x = 6$, więc $x = 4$ i $y = 2$.'
+
+  - id: equation-systems-15
+    level: 2
+    question: 'Dwa bilety normalne i jeden ulgowy kosztują 50 zł, a jeden normalny i jeden ulgowy 30 zł. Ile kosztuje ulgowy?'
+    answer: '10 zł'
+    wrong:
+      - '20 zł'
+      - '15 zł'
+      - '5 zł'
+    explanation: 'Różnica to jeden bilet normalny: $50 - 30 = 20$ zł. Ulgowy kosztuje $30 - 20 = 10$ zł.'
+
+  - id: equation-systems-16
+    level: 3
+    question: 'Dla jakich liczb $a$ układ $\begin{cases} x - 3y = 2 \\ 2x - 6y = a \end{cases}$ jest sprzeczny?'
+    answer: 'dla każdej oprócz 4'
+    wrong:
+      - 'tylko dla 4'
+      - 'dla każdej oprócz 2'
+      - 'dla żadnej liczby'
+    explanation: 'Pierwsze równanie razy 2 to $2x - 6y = 4$. Dla $a = 4$ rozwiązań jest nieskończenie wiele, a dla innych liczb nie ma ich wcale.'
+
+  - id: equation-systems-17
+    level: 3
+    question: 'Para $x = 2$, $y = -1$ spełnia układ $\begin{cases} ax + 3y = 5 \\ x - by = 5 \end{cases}$. Ile wynosi $a + b$?'
+    answer: '$7$'
+    wrong:
+      - '$1$'
+      - '$4$'
+      - '$-2$'
+    explanation: '$2a - 3 = 5$ daje $a = 4$, a $2 + b = 5$ daje $b = 3$.'
+
+  - id: equation-systems-18
+    level: 3
+    question: 'Z roztworów soli 10% i 30% trzeba otrzymać 400 g roztworu 25%. Ile roztworu 30% trzeba wziąć?'
+    answer: '300 g'
+    wrong:
+      - '200 g'
+      - '100 g'
+      - '250 g'
+    explanation: '$x + y = 400$ i $0{,}1x + 0{,}3y = 100$, więc $x = 100$ i $y = 300$. Stężenie jest bliżej 30%, więc tego roztworu jest więcej.'
+
+  - id: equation-systems-19
+    level: 3
+    question: 'Suma cyfr liczby dwucyfrowej to 9. Po przestawieniu cyfr liczba jest większa o 27. Jaka to liczba?'
+    answer: '36'
+    wrong:
+      - '63'
+      - '45'
+      - '27'
+    explanation: 'Cyfry $d$ i $j$: $d + j = 9$ oraz $9(j - d) = 27$, czyli $j - d = 3$. Stąd $j = 6$, $d = 3$.'
+
+  - id: equation-systems-20
+    level: 3
+    question: 'Prosta $y = ax + b$ przechodzi przez punkty $(1, 5)$ i $(3, 1)$. Ile wynosi $b$?'
+    answer: '$7$'
+    wrong:
+      - '$-2$'
+      - '$5$'
+      - '$3$'
+    explanation: 'Układ: $a + b = 5$ i $3a + b = 1$. Po odjęciu $2a = -4$, więc $a = -2$ i $b = 7$.'
+
+  - id: equation-systems-21
+    level: 1
+    question: 'Proste na rysunku to wykresy równań układu. Jakie jest jego rozwiązanie?'
+    figure:
+      alt: 'Dwie proste, rosnąca i malejąca. Rosnąca przecina oś y w -3, a malejąca w 1. Przecinają się pod osią x'
+      box: [-5, -5, 5, 3]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'x - 3' }
+        - { plot: '1 - x' }
+    answer: '$x = 2,\ y = -1$'
+    wrong: ['$x = -1,\ y = 2$', '$x = -3,\ y = 1$', '$x = 3,\ y = 1$']
+    explanation: 'Rozwiązanie to współrzędne punktu przecięcia, czyli $(2, -1)$. Liczby $-3$ i 1 to przecięcia prostych z osią $y$.'
+
+  - id: equation-systems-22
+    level: 2
+    question: 'Który układ przedstawiono na rysunku?'
+    figure:
+      alt: 'Prosta rosnąca przechodzi przez (-1, 0) i (0, 1), a prosta malejąca przez (0, 4) i (2, 0)'
+      box: [-5, -3, 5, 5]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'x + 1' }
+        - { plot: '4 - 2*x' }
+        - { dot: [1, 2] }
+    answer: '$\begin{cases} y = x + 1 \\ y = -2x + 4 \end{cases}$'
+    wrong: ['$\begin{cases} y = x - 1 \\ y = -2x + 4 \end{cases}$', '$\begin{cases} y = x + 1 \\ y = 2x + 4 \end{cases}$', '$\begin{cases} y = x + 1 \\ y = -4x + 2 \end{cases}$']
+    explanation: 'Proste przecinają oś $y$ w 1 i 4, a współczynniki kierunkowe to 1 i $-2$. Para $(1, 2)$ spełnia oba równania.'
+
+  - id: equation-systems-25
+    level: 2
+    question: 'Dwie szkoły mają razem 900 uczniów. Na wycieczkę jedzie 10% uczniów pierwszej i 20% drugiej, razem 130 osób. Ilu uczniów ma pierwsza szkoła?'
+    answer: '500'
+    wrong: ['400', '450', '600']
+    explanation: '$x + y = 900$ i $0{,}1x + 0{,}2y = 130$. Drugie równanie razy 10: $x + 2y = 1300$, więc $y = 400$ i $x = 500$.'
+
+  - id: equation-systems-26
+    level: 2
+    question: 'W magazynach było $x$ i $y$ skrzynek. Z pierwszego sprzedano 20%, a z drugiego 10%. W drugim została połowa tego, co w pierwszym. Które równanie to opisuje?'
+    answer: '$0{,}9y = 0{,}5 \cdot 0{,}8x$'
+    wrong: ['$0{,}8x = 0{,}5 \cdot 0{,}9y$', '$0{,}1y = 0{,}5 \cdot 0{,}2x$', '$0{,}9x = 0{,}5 \cdot 0{,}8y$']
+    explanation: 'Zostało $0{,}8x$ i $0{,}9y$. Połowa pierwszej ilości równa się drugiej. Równanie z $0{,}1$ i $0{,}2$ opisuje skrzynki sprzedane.'
+
+generators:
+  - id: equation-systems-system-sum-difference
+    params: { y: [1, 15], d: [1, 9] }
+    compute: { x: y + d, s: x + y, t: s + d }
+    question: 'Ile wynosi $x$ w układzie $\begin{cases} x + y = <s> \\ x - y = <d> \end{cases}$?'
+    answer: x
+    wrong: [y, t, s - d, x + 1]
+    option: '$x = <value>$'
+    explanation: 'Dodajemy stronami: $2x = <t>$, więc $x = <x>$. Wtedy $y = <y>$.'
+
+  - id: equation-systems-system-add-equations
+    params: { x: [1, 9], y: [1, 9], a: [2, 5], b: [2, 5] }
+    compute: { c: a*x + b*y, d: x - b*y, k: a + 1, s: c + d }
+    question: 'Ile wynosi $x$ w układzie $\begin{cases} <a>x + <b>y = <c> \\ x - <b>y = <d> \end{cases}$?'
+    answer: x
+    wrong: [y, x + 1, x - 1, x + y, x + 2]
+    option: '$x = <value>$'
+    explanation: 'Dodajemy stronami, żeby usunąć $y$: $<k>x = <s>$, więc $x = <x>$. Wtedy $y = <y>$.'
+
+  - id: equation-systems-system-tickets
+    params: { a: [4, 20], b: [4, 20] }
+    variants:
+      - { p: '30', q: '20' }
+      - { p: '25', q: '15' }
+      - { p: '40', q: '25' }
+      - { p: '18', q: '12' }
+    compute: { s: a + b, t: a*p + b*q, r: p - q, m: q*s, e: t - m }
+    question: 'Bilet normalny kosztuje **<p> zł**, a ulgowy **<q> zł**. Liczba sprzedanych biletów to **<s>**, a zapłacono za nie razem **<t> zł**. Ile było biletów normalnych?'
+    answer: a
+    wrong: [b, a + 1, a - 1, a + 2, s]
+    option: '<value>'
+    explanation: '$n + u = <s>$ i $<p>n + <q>u = <t>$. Same ulgowe dałyby $<m>$ zł. Różnicę $<e>$ zł dzielimy przez $<r>$ i mamy $<a>$.'
+
+  - id: equation-systems-lines-common-point
+    params: { a: [2, 6], x: [-5, 6], b: [1, 9] }
+    require: x
+    compute: { y: a*x + b, k: a + 1, c: y + x, e: c - b }
+    question: 'Proste $y = <a>x + <b>$ i $y = <c> - x$ przecinają się w jednym punkcie. Jaka jest jego współrzędna $x$?'
+    answer: x
+    wrong: [-x, y, x + 1, x - 1, e]
+    option: '$<value>$'
+    explanation: '$<a>x + <b> = <c> - x$, więc $<k>x = <e>$ i $x = <x>$.'
+
+  - id: equation-systems-graph-solution
+    variants:
+      - { a: 1, c: -1 }
+      - { a: 2, c: -1 }
+      - { a: 1, c: -2 }
+    params: { p: [-3, 3], q: [-3, 3] }
+    require: p*q*(p - q)*(p + q)
+    compute: { b: q - a*p, d: q - c*p }
+    question: 'Proste na rysunku to wykresy równań układu. Ile wynosi $y$ w jego rozwiązaniu?'
+    figure:
+      alt: 'Dwie proste przecinają oś y w punktach <b> i <d>. Ich współczynniki kierunkowe to <a> i <c>'
+      box: [-5, -4, 5, 4]
+      axes: [x, 'y']
+      draw:
+        - { plot: '<a>*x + <b>' }
+        - { plot: '<c>*x + <d>' }
+        - { dot: [p, q], tone: accent }
+    answer: q
+    wrong: [p, -q, -p, b, d]
+    option: '$<value>$'
+    explanation: 'Proste przecinają się w punkcie $(<p>, <q>)$. Druga współrzędna to $y = <q>$, a pierwsza to $x = <p>$.'

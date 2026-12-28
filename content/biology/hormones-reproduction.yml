@@ -1,0 +1,300 @@
+title: Hormony i rozmnażanie
+description: Gruczoły dokrewne, regulacja cukru we krwi, układ rozrodczy, ciąża i dojrzewanie.
+icon: 👶
+
+examples:
+  - title: Kiedy wypada owulacja?
+    for: [ovulation-day]
+    problem: Cykl miesiączkowy trwa 28 dni. Owulacja następuje około 14 dni przed kolejną miesiączką. W którym dniu cyklu wypada?
+    steps:
+      - Dni cyklu liczymy od pierwszego dnia miesiączki.
+      - 'Odejmujemy 14 dni od długości cyklu: $28 - 14 = 14$.'
+      - Owulacja wypada około 14. dnia. To przybliżenie, bo cykl może się przesuwać.
+    try:
+      problem: Cykl miesiączkowy trwa 32 dni. Około którego dnia cyklu wypada owulacja?
+      steps:
+        - Owulacja następuje około 14 dni przed końcem cyklu.
+        - 'Liczymy: $32 - 14 = \boxed{?}$'
+      answer: 18. dnia
+      wrong:
+        - 14. dnia
+        - 16. dnia
+        - 28. dnia
+      explanation: Owulacja nie wypada zawsze 14. dnia. Stała jest w przybliżeniu druga część cyklu, po owulacji.
+
+tasks:
+  - id: hormones-reproduction-01
+    level: 1
+    question: Dziecko rośnie bardzo wolno, bo ma za mało hormonu wzrostu. Który gruczoł pracuje źle?
+    answer: przysadka
+    wrong:
+      - tarczyca
+      - trzustka
+      - nadnercza
+    explanation: Przysadka leży u podstawy mózgu i wydziela hormon wzrostu. Jego niedobór można leczyć zastrzykami.
+
+  - id: hormones-reproduction-02
+    level: 2
+    question: Pacjentka tyje, choć mało je, jest zmęczona i ciągle jej zimno. Lekarz sprawdza hormon, który przyspiesza przemianę materii. Który gruczoł go wydziela?
+    answer: tarczyca
+    wrong:
+      - trzustka
+      - przysadka
+      - nadnercza
+    explanation: Tarczyca wydziela tyroksynę. Przy jej niedoborze przemiana materii zwalnia i organizm wytwarza mniej ciepła.
+
+  - id: hormones-reproduction-03
+    level: 1
+    question: Nagle wyskakuje na ciebie szczekający pies. Serce przyspiesza, źrenice się rozszerzają. Który hormon tak działa?
+    answer: adrenalina
+    wrong:
+      - insulina
+      - tyroksyna
+      - progesteron
+    explanation: Adrenalina z nadnerczy przygotowuje ciało do ucieczki lub obrony. Działa w ciągu kilku sekund.
+
+  - id: hormones-reproduction-04
+    level: 2
+    question: Od obiadu minęło wiele godzin i poziom glukozy we krwi spada. Co zrobi zdrowy organizm?
+    answer: wydzieli glukagon, a wątroba uwolni glukozę
+    wrong:
+      - wydzieli glukagon, a wątroba zmagazynuje glukozę
+      - wydzieli insulinę, a wątroba uwolni glukozę
+      - wydzieli insulinę, a wątroba zmagazynuje glukozę
+    explanation: Glukagon podnosi poziom glukozy, a insulina go obniża. Działają przeciwnie i razem utrzymują go w normie.
+
+  - id: hormones-reproduction-05
+    level: 3
+    question: Po wypiciu słodkiego roztworu glukoza we krwi osoby A wzrosła z 90 do 135 mg/dl i po 2 godzinach wróciła do 95. U osoby B wzrosła ze 140 do 290 i nadal wynosi 250. Jaki to daje wniosek?
+    answer: Osoba B może chorować na cukrzycę
+    wrong:
+      - Osoba A może chorować na cukrzycę
+      - Osoba B wytwarza zbyt dużo insuliny
+      - Osobie A brakuje insuliny
+    explanation: U osoby B glukoza nie przechodzi sprawnie z krwi do komórek. Insuliny jest za mało albo działa za słabo.
+
+  - id: hormones-reproduction-06
+    level: 3
+    question: Kolega z cukrzycą wziął insulinę, ale nie zjadł śniadania. Jest przytomny, ale drży, poci się i słabnie. Co mu podać?
+    answer: słodki sok
+    wrong:
+      - kolejną dawkę insuliny
+      - szklankę wody
+      - kawałek sera
+    explanation: Insulina obniżyła mu glukozę za bardzo, więc potrzebuje szybko wchłanianego cukru. Gdyby stracił przytomność, nic nie podawaj i dzwoń pod 112.
+
+  - id: hormones-reproduction-07
+    level: 1
+    question: Przysadka leży pod mózgiem, a jej hormony działają na odległe narządy. Jak tam docierają?
+    answer: z krwią
+    wrong:
+      - wzdłuż nerwów
+      - przez przewody gruczołów
+      - z sokami trawiennymi
+    explanation: Gruczoły dokrewne nie mają przewodów i wydzielają hormony wprost do krwi. Nerwami biegną impulsy.
+
+  - id: hormones-reproduction-08
+    level: 1
+    question: Gdzie powstają plemniki?
+    answer: w jądrach
+    wrong:
+      - w najądrzach
+      - w nasieniowodach
+      - w gruczole krokowym
+    explanation: W najądrzach plemniki dojrzewają i są przechowywane, a nasieniowodami tylko płyną. Jądra wytwarzają też testosteron.
+
+  - id: hormones-reproduction-09
+    level: 3
+    question: Jądra leżą w mosznie, poza jamą brzuszną. Jakie ma to znaczenie?
+    answer: Plemniki powstają prawidłowo w nieco niższej temperaturze
+    wrong:
+      - Plemniki powstają prawidłowo w nieco wyższej temperaturze
+      - Plemniki mają stamtąd krótszą drogę do cewki moczowej
+      - Testosteron może stamtąd omijać krew
+    explanation: W mosznie jest o kilka stopni chłodniej niż wewnątrz ciała. Dlatego częste przegrzewanie szkodzi plemnikom.
+
+  - id: hormones-reproduction-10
+    level: 2
+    question: Gdzie zwykle dochodzi do zapłodnienia?
+    answer: w jajowodzie
+    wrong:
+      - w macicy
+      - w jajniku
+      - w pochwie
+    explanation: Komórka jajowa po uwolnieniu z jajnika trafia do jajowodu. Dopiero zarodek zagnieżdża się w macicy.
+
+  - id: hormones-reproduction-11
+    level: 1
+    question: W którym narządzie zarodek i płód rozwijają się aż do porodu?
+    answer: w macicy
+    wrong:
+      - w jajniku
+      - w jajowodzie
+      - w pochwie
+    explanation: Zarodek zagnieżdża się w błonie śluzowej macicy. Podczas porodu mięśnie macicy wypychają dziecko.
+
+  - id: hormones-reproduction-12
+    level: 2
+    question: Dlaczego alkohol wypity w ciąży szkodzi dziecku?
+    answer: Przenika przez łożysko do krwi dziecka
+    wrong:
+      - Rozpuszcza błony otaczające płód
+      - Trafia pępowiną do żołądka dziecka
+      - Zatrzymuje się w łożysku i je zatyka
+    explanation: Alkohol uszkadza zwłaszcza rozwijający się mózg. Nie ma dawki bezpiecznej w ciąży.
+
+  - id: hormones-reproduction-13
+    level: 2
+    question: Nikotyna zwęża naczynia krwionośne łożyska. Jaki jest skutek palenia w ciąży?
+    answer: Dziecko dostaje mniej tlenu i wolniej rośnie
+    wrong:
+      - Dziecko dostaje więcej tlenu i rodzi się za duże
+      - Dziecko dostaje mniej ciepła i więcej się rusza
+      - Dziecko dostaje z krwi matki za dużo cukru
+    explanation: Mniej krwi w łożysku to mniej tlenu i pokarmu. Dzieci palących matek częściej rodzą się za wcześnie i z małą masą.
+
+  - id: hormones-reproduction-14
+    level: 1
+    question: W jakiej kolejności przebiega rozwój człowieka?
+    answer: zygota, zarodek, płód, noworodek
+    wrong:
+      - zarodek, zygota, płód, noworodek
+      - zygota, płód, zarodek, noworodek
+      - płód, zarodek, zygota, noworodek
+    explanation: Zygota to pierwsza komórka po zapłodnieniu. Od około 9. tygodnia rozwijające się dziecko nazywamy płodem.
+
+  - id: hormones-reproduction-15
+    level: 1
+    question: Skąd bierze się krwawienie podczas miesiączki?
+    answer: złuszcza się błona śluzowa macicy
+    wrong:
+      - pęka ściana jajowodu
+      - złuszcza się nabłonek pochwy
+      - rozpada się jajnik po owulacji
+    explanation: Błona śluzowa macicy przygotowała się na przyjęcie zarodka. Gdy nie ma ciąży, usuwa się i odbudowuje w następnym cyklu.
+
+  - id: hormones-reproduction-16
+    level: 3
+    question: Po owulacji rośnie we krwi ilość progesteronu. Po co?
+    answer: by przygotować macicę na przyjęcie zarodka
+    wrong:
+      - by od razu wywołać kolejną owulację
+      - by rozpocząć złuszczanie błony śluzowej macicy
+      - by komórka jajowa mogła się dzielić
+    explanation: Progesteron utrzymuje grubą, ukrwioną błonę śluzową macicy. Gdy jego ilość spada, zaczyna się miesiączka.
+
+  - id: hormones-reproduction-17
+    level: 1
+    question: Chłopakowi w wieku 14 lat obniżył się głos i pojawił się zarost. Który hormon to spowodował?
+    answer: testosteron
+    wrong:
+      - progesteron
+      - tyroksyna
+      - insulina
+    explanation: Testosteron wydzielają jądra. U dziewcząt za zmiany w okresie dojrzewania odpowiadają głównie estrogeny z jajników.
+
+  - id: hormones-reproduction-18
+    level: 2
+    question: Trzynastoletni Kuba jest o głowę niższy od koleżanek z klasy i jeszcze nie przeszedł mutacji. Czy to powód do niepokoju?
+    answer: Nie, bo każdy dojrzewa w swoim tempie, a dziewczęta zwykle wcześniej
+    wrong:
+      - Nie, bo chłopcy w ogóle nie mają gwałtownego skoku wzrostu
+      - Tak, bo chłopcy zwykle dojrzewają wcześniej niż dziewczęta
+      - Tak, bo w tym wieku wszyscy powinni kończyć dojrzewanie
+    explanation: Skok wzrostu u chłopców zaczyna się przeciętnie około dwóch lat później niż u dziewcząt. W razie wątpliwości można zapytać lekarza.
+
+  - id: hormones-reproduction-19
+    level: 2
+    question: Szczepienie przeciw wirusowi HPV zmniejsza ryzyko pewnego nowotworu. Którego?
+    answer: raka szyjki macicy
+    wrong:
+      - raka piersi
+      - raka płuca
+      - czerniaka skóry
+    explanation: Większość przypadków raka szyjki macicy wywołuje HPV, przenoszony drogą płciową. Szczepi się dziewczęta i chłopców.
+
+  - id: hormones-reproduction-20
+    level: 2
+    question: Czy brak objawów oznacza, że ktoś na pewno nie ma choroby przenoszonej drogą płciową?
+    answer: false
+    explanation: HIV, kiła czy HPV mogą długo nie dawać objawów, a mimo to zakażać. Pewność daje badanie.
+
+  - id: hormones-reproduction-21
+    level: 2
+    question: Po co kobieta, która czuje się zdrowo, robi regularnie cytologię?
+    answer: by wykryć zmiany, zanim rozwinie się rak
+    wrong:
+      - by zabezpieczyć się przed zakażeniem HPV
+      - by usunąć chore komórki szyjki macicy
+      - by sprawdzić, czy zbliża się owulacja
+    explanation: Cytologia tylko wykrywa nieprawidłowe komórki szyjki macicy. Wcześnie znalezione zmiany łatwo wyleczyć.
+
+  - id: hormones-reproduction-22
+    level: 2
+    question: Mężczyzna po sześćdziesiątce ma coraz większe trudności z oddawaniem moczu. Powiększenie którego narządu może uciskać cewkę moczową?
+    answer: gruczołu krokowego
+    wrong:
+      - jądra
+      - najądrza
+      - nadnercza
+    explanation: Gruczoł krokowy, czyli prostata, otacza początek cewki moczowej. Regularne badania pozwalają wcześnie wykryć jego raka.
+
+  - id: hormones-reproduction-23
+    level: 3
+    question: Młodej kobiecie usunięto z powodu choroby oba jajniki. Jaki będzie skutek?
+    answer: Przestanie miesiączkować
+    wrong:
+      - Będzie miesiączkować dwa razy częściej
+      - Komórki jajowe zacznie wytwarzać macica
+      - W jej krwi przybędzie estrogenów
+    explanation: Jajniki wydzielają estrogeny i progesteron, które sterują cyklem. Bez nich nie ma ani owulacji, ani miesiączki.
+
+  - id: hormones-reproduction-24
+    level: 3
+    question: Bliźnięta dwujajowe bywają różnej płci. Jak powstają?
+    answer: z dwóch komórek jajowych i dwóch plemników
+    wrong:
+      - z jednej komórki jajowej i dwóch plemników
+      - z dwóch komórek jajowych i jednego plemnika
+      - z jednej zygoty, która podzieliła się na dwie części
+    explanation: To dwa osobne zapłodnienia, więc bliźnięta są podobne jak zwykłe rodzeństwo. Z jednej zygoty powstają bliźnięta jednojajowe.
+
+  - id: hormones-reproduction-25
+    level: 1
+    question: 'Wykres pokazuje grubość błony śluzowej macicy w cyklu. Kiedy trwa miesiączka?'
+    figure:
+      alt: 'Grubość błony śluzowej: w dniu 0 12 mm, w dniu 5 2 mm, w dniu 10 5 mm, w dniu 15 9 mm, w dniu 20 11 mm, w dniu 25 12 mm, w dniu 28 12 mm'
+      box: [0, 0, 28, 14]
+      ratio: 0.57
+      step: [5, 2]
+      axes: [dzień cyklu, mm]
+      draw:
+        - { line: [[0, 12], [5, 2], [10, 5], [15, 9], [20, 11], [25, 12], [28, 12]], tone: accent }
+    answer: od 1. do 5. dnia
+    wrong: [od 5. do 15. dnia, od 12. do 16. dnia, od 20. do 25. dnia]
+    explanation: W pierwszych dniach błona szybko robi się cienka, bo złuszcza się i wypływa z krwią. Potem odrasta przed kolejną owulacją.
+
+  - id: hormones-reproduction-26
+    level: 1
+    question: W których miesiącach ciąży dziecko najbardziej przybiera na wadze?
+    figure:
+      alt: 'Masa płodu: w 3 miesiącu 0,03 kg, w 4 0,15 kg, w 5 0,4 kg, w 6 0,9 kg, w 7 1,5 kg, w 8 2,4 kg, w 9 3,4 kg'
+      box: [0, 0, 9, 4]
+      ratio: 0.57
+      step: [1, 0.5]
+      axes: [miesiąc ciąży, kg]
+      draw:
+        - { line: [[0, 0], [2, 0], [3, 0.03], [4, 0.15], [5, 0.4], [6, 0.9], [7, 1.5], [8, 2.4], [9, 3.4]], tone: accent }
+    answer: w 8. i 9.
+    wrong: [w 1. i 2., w 3. i 4., w 6. i 7.]
+    explanation: Linia jest najbardziej stroma na końcu ciąży, gdy przybywa około 1 kg na miesiąc. Na początku powstają narządy, ale masa jest bardzo mała.
+
+generators:
+  - id: ovulation-day
+    params: { c: [ 24, 35 ] }
+    compute: { d: c - 14 }
+    question: 'Długość cyklu miesiączkowego: **<c> dni**. Owulacja następuje około 14 dni przed kolejną miesiączką. Którego dnia cyklu wypada?'
+    answer: d
+    wrong: [ '14', d + 3, d - 3, c - 7, d + 1 ]
+    option: około <value>. dnia
+    explanation: 'Odejmujemy 14 od długości cyklu: $<c> - 14 = <d>$. To przybliżenie, bo cykl może się przesuwać.'

@@ -1,0 +1,326 @@
+title: Magnetyzm i indukcja
+description: Pole magnetyczne, prąd przemienny i transformator.
+icon: 🧭
+
+examples:
+  - title: Pole wokół przewodu
+    for: [magnetic-induction-02, magnetic-induction-04, magnetic-induction-22]
+    problem: Prąd w pionowym przewodzie płynie w górę. Patrzysz na przewód z góry. W którą stronę biegną linie pola magnetycznego?
+    steps:
+      - Linie pola są okręgami wokół przewodu.
+      - Obejmij w myślach przewód prawą dłonią, kciuk wskazuje kierunek prądu, czyli górę.
+      - 'Zgięte palce pokazują zwrot linii: z góry widać ruch przeciwny do ruchu wskazówek zegara.'
+    try:
+      problem: Prąd w pionowym przewodzie płynie w dół. Patrzysz na przewód z góry. W którą stronę biegną linie pola?
+      steps:
+        - Kciuk prawej dłoni wskazuje teraz dół.
+        - Palce pokazują, że linie biegną $\boxed{?}$
+      answer: zgodnie z ruchem wskazówek zegara
+      wrong:
+        - przeciwnie do ruchu wskazówek zegara
+        - promieniście od przewodu na zewnątrz
+        - równolegle do przewodu, w dół
+      explanation: Po odwróceniu prądu linie nadal są okręgami, ale mają przeciwny zwrot.
+
+  - title: Transformator
+    for: [magnetic-induction-transformer, magnetic-induction-turns]
+    problem: Uzwojenie pierwotne ma 1000 zwojów i napięcie 200 V. Wtórne ma 50 zwojów. Jakie jest na nim napięcie?
+    steps:
+      - Napięcia mają się do siebie tak jak liczby zwojów.
+      - 'Zwojów jest mniej: $1000 : 50 = 20$ razy.'
+      - 'Napięcie też jest 20 razy mniejsze: $200 : 20 = 10$ V.'
+    try:
+      problem: Uzwojenie pierwotne ma 600 zwojów i napięcie 120 V. Wtórne ma 30 zwojów. Jakie jest na nim napięcie?
+      steps:
+        - 'Zwojów jest mniej: $600 : 30 = 20$ razy.'
+        - 'Napięcie: $120 : 20 = \boxed{?}$'
+      answer: 6 V
+      wrong:
+        - 4 V
+        - 100 V
+        - 2400 V
+      explanation: Mniej zwojów po stronie wtórnej oznacza mniejsze napięcie. Wynik 2400 V to mnożenie zamiast dzielenia.
+
+tasks:
+  - id: magnetic-induction-01
+    level: 1
+    question: Jaki zwrot mają linie pola magnetycznego na zewnątrz magnesu sztabkowego?
+    answer: od bieguna N do bieguna S
+    wrong:
+      - od bieguna S do bieguna N
+      - od obu biegunów na zewnątrz
+      - z zewnątrz do obu biegunów
+    explanation: Linie wychodzą z bieguna N i wchodzą do S, a wewnątrz magnesu się zamykają. Taki zwrot pokazuje igła kompasu.
+
+  - id: magnetic-induction-02
+    level: 1
+    question: Jaki kształt mają linie pola magnetycznego wokół długiego, prostego przewodu z prądem?
+    answer: okręgi wokół przewodu
+    wrong:
+      - proste równoległe do przewodu
+      - proste rozchodzące się od przewodu
+      - pętle łączące końce przewodu
+    explanation: Linie leżą w płaszczyznach prostopadłych do przewodu. Prosto od środka rozchodzą się linie pola elektrycznego ładunku.
+
+  - id: magnetic-induction-03
+    level: 2
+    question: 'Pole magnetyczne długiej zwojnicy z prądem na zewnątrz jest najbardziej podobne do pola:'
+    answer: magnesu sztabkowego
+    wrong:
+      - prostego przewodu z prądem
+      - naelektryzowanej kulki
+      - dwóch magnesów zwróconych do siebie biegunami N
+    explanation: Jeden koniec zwojnicy działa jak biegun N, a drugi jak S. Wewnątrz zwojnicy pole jest prawie jednorodne.
+
+  - id: magnetic-induction-04
+    level: 2
+    question: Sypiesz opiłki żelaza na kartkę wokół przewodu z prądem i układają się w okręgi. Dlaczego?
+    answer: W polu magnetycznym stają się małymi magnesami
+    wrong:
+      - Elektryzują się i odpychają od przewodu
+      - Płynie przez nie prąd z przewodu
+      - Ciepło przewodu przesuwa je na boki
+    explanation: Każdy opiłek namagnesowuje się i ustawia wzdłuż linii pola, jak igła kompasu.
+
+  - id: magnetic-induction-05
+    level: 2
+    question: Elektron spoczywa w polu magnetycznym magnesu. Jaka siła magnetyczna na niego działa?
+    answer: żadna
+    wrong:
+      - skierowana do bieguna N
+      - skierowana do bieguna S
+      - prostopadła do linii pola
+    explanation: Pole magnetyczne działa tylko na ładunki, które się poruszają. Na spoczywający działa pole elektryczne.
+
+  - id: magnetic-induction-06
+    level: 3
+    question: Proton wpada w pole magnetyczne prostopadle do jego linii. Co dzieje się z jego ruchem?
+    answer: tor się zakrzywia, a wartość prędkości się nie zmienia
+    wrong:
+      - tor się zakrzywia, a wartość prędkości rośnie
+      - tor pozostaje prosty, a wartość prędkości rośnie
+      - tor pozostaje prosty, a wartość prędkości maleje
+    explanation: Siła magnetyczna jest prostopadła do prędkości, więc zmienia tylko jej kierunek.
+
+  - id: magnetic-induction-07
+    level: 2
+    question: 'Przewód z prądem między biegunami magnesu jest wypychany w górę. Zmieniasz kierunek prądu na przeciwny. Siła działa teraz:'
+    answer: w dół
+    wrong:
+      - w górę, ale słabiej
+      - w stronę bieguna N
+      - w stronę bieguna S
+    explanation: Zwrot siły magnetycznej zależy od kierunku prądu. Siła jest zawsze prostopadła do przewodu i do linii pola.
+
+  - id: magnetic-induction-08
+    level: 3
+    question: 'Przewód z prądem między biegunami magnesu jest wypychany w górę. Odwracasz jednocześnie prąd i magnes. Siła działa teraz:'
+    answer: w górę, tak jak przedtem
+    wrong:
+      - w dół
+      - wzdłuż przewodu
+      - wcale, bo zmiany się znoszą
+    explanation: Każda z tych zmian osobno odwraca siłę, więc obie razem dają zwrot początkowy.
+
+  - id: magnetic-induction-09
+    level: 2
+    question: W którym urządzeniu wykorzystuje się siłę, jaką pole magnetyczne działa na przewód z prądem?
+    answer: w głośniku
+    wrong:
+      - w czajniku
+      - w diodzie LED
+      - w baterii
+    explanation: Prąd płynie przez cewkę w polu magnesu. Zmienna siła porusza cewką i membraną. Tak samo działa silnik elektryczny.
+
+  - id: magnetic-induction-10
+    level: 2
+    question: Zorze polarne widać głównie w okolicach biegunów. Dlaczego?
+    answer: Pole magnetyczne Ziemi kieruje tam cząstki ze Słońca
+    wrong:
+      - Bieguny Ziemi leżą najbliżej Słońca
+      - Mroźne powietrze samo zaczyna tam świecić
+      - Lód odbija tam najwięcej światła słonecznego
+    explanation: Naładowane cząstki poruszają się wzdłuż linii pola i koło biegunów wpadają w atmosferę, pobudzając ją do świecenia.
+
+  - id: magnetic-induction-11
+    level: 1
+    question: Przed czym chroni nas pole magnetyczne Ziemi?
+    answer: przed wiatrem słonecznym
+    wrong:
+      - przed promieniowaniem ultrafioletowym
+      - przed uderzeniami planetoid
+      - przed promieniowaniem podczerwonym
+    explanation: Wiatr słoneczny to strumień naładowanych cząstek, które pole odchyla. Ultrafiolet nie ma ładunku, zatrzymuje go ozon.
+
+  - id: magnetic-induction-12
+    level: 1
+    question: Zwojnica jest połączona z czułym amperomierzem. Kiedy płynie w niej prąd?
+    answer: gdy wsuwasz do niej magnes
+    wrong:
+      - gdy magnes leży w niej nieruchomo
+      - gdy magnes stoi tuż obok
+      - gdy zwojnica i magnes jadą razem
+    explanation: Prąd indukuje się, gdy magnes i zwojnica poruszają się względem siebie. Samo silne pole nie wystarczy.
+
+  - id: magnetic-induction-13
+    level: 2
+    question: Wsuwasz magnes do zwojnicy i wskazówka amperomierza wychyla się w prawo. Co się stanie, gdy będziesz go wysuwać?
+    answer: wskazówka wychyli się w lewo
+    wrong:
+      - wskazówka znów wychyli się w prawo
+      - wskazówka pozostanie na zerze
+      - wskazówka zatrzyma się po prawej stronie
+    explanation: Pole w zwojnicy teraz słabnie, a nie rośnie, więc prąd indukowany płynie w przeciwną stronę.
+
+  - id: magnetic-induction-14
+    level: 3
+    question: Obok elektromagnesu stoi druga zwojnica z żarówką, bez połączenia przewodami. Elektromagnes zasila bateria z wyłącznikiem. Kiedy w drugiej zwojnicy płynie prąd?
+    answer: tylko w chwili włączania i wyłączania
+    wrong:
+      - cały czas, gdy elektromagnes jest włączony
+      - tylko wtedy, gdy elektromagnes jest wyłączony
+      - nigdy, bo zwojnice się nie stykają
+    explanation: Prąd indukuje się tylko wtedy, gdy zmienia się pole magnetyczne. Przy stałym prądzie pole jest stałe.
+
+  - id: magnetic-induction-15
+    level: 1
+    question: Jaka przemiana energii zachodzi w prądnicy elektrowni wiatrowej?
+    answer: mechaniczna w elektryczną
+    wrong:
+      - elektryczna w mechaniczną
+      - cieplna w elektryczną
+      - chemiczna w elektryczną
+    explanation: Wiatr obraca wirnik, a zmienne pole magnetyczne wywołuje prąd. Odwrotną przemianę wykonuje silnik.
+
+  - id: magnetic-induction-16
+    level: 3
+    question: Kręcisz korbką prądnicy, do której dołączono jedną żarówkę. Ktoś dołącza równolegle drugą. Co czujesz, kręcąc tak samo szybko?
+    answer: korbka obraca się ciężej
+    wrong:
+      - korbka obraca się lżej
+      - korbka obraca się tak samo
+      - korbka zaczyna obracać się sama
+    explanation: Dwie żarówki pobierają więcej energii, a ta pochodzi z twojej pracy. Tak działa zasada zachowania energii.
+
+  - id: magnetic-induction-17
+    level: 1
+    question: Czym prąd przemienny w gniazdku różni się od prądu z baterii?
+    answer: Okresowo zmienia kierunek i wartość
+    wrong:
+      - Płynie zawsze w tę samą stronę
+      - Ma stałą wartość, ale większą
+      - Płynie bez udziału elektronów
+    explanation: W sieci prąd płynie na przemian w obie strony, a bateria daje prąd w jednym kierunku.
+
+  - id: magnetic-induction-18
+    level: 2
+    question: Prąd w polskiej sieci ma częstotliwość 50 Hz. Jaki jest jego okres?
+    answer: 0,02 s
+    wrong:
+      - 0,05 s
+      - 0,2 s
+      - 50 s
+    explanation: $T = \frac{1}{f} = \frac{1}{50} = 0{,}02$ s
+
+  - id: magnetic-induction-19
+    level: 2
+    question: Uzwojenie pierwotne transformatora podłączasz na stałe do baterii. Czy żarówka po stronie wtórnej będzie świecić?
+    answer: Nie, bo pole w rdzeniu się nie zmienia
+    wrong:
+      - Tak, bo rdzeń przewodzi prąd do żarówki
+      - Tak, bo pole w rdzeniu jest stałe
+      - Nie, bo rdzeń nie styka się z baterią
+    explanation: Transformator działa dzięki indukcji, a ta wymaga zmiennego pola. Dlatego zasila się go prądem przemiennym.
+
+  - id: magnetic-induction-20
+    level: 3
+    question: Dlaczego energię elektryczną przesyła się na duże odległości pod bardzo wysokim napięciem?
+    answer: Prąd jest wtedy mniejszy, więc przewody mniej się grzeją
+    wrong:
+      - Prąd jest wtedy większy, więc energia dociera szybciej
+      - Przewody mają wtedy znacznie mniejszy opór
+      - Prąd przemienny zamienia się wtedy w stały
+    explanation: Tę samą moc $P = U \cdot I$ można przesłać małym prądem przy dużym napięciu. Napięcie zmieniają transformatory.
+
+  - id: magnetic-induction-21
+    level: 2
+    question: Czy w transformatorze prąd przepływa przez rdzeń z jednego uzwojenia do drugiego?
+    answer: false
+    explanation: Uzwojenia są od siebie odizolowane. Energię przenosi zmienne pole magnetyczne w rdzeniu.
+
+  - id: magnetic-induction-22
+    level: 2
+    question: 'Prąd w przewodzie płynie prosto w twoją stronę. Jak zwrócone jest pole magnetyczne w punkcie P?'
+    figure:
+      alt: 'Przekrój przewodu, w którym prąd płynie w stronę patrzącego, oznaczony kółkiem z kropką. Punkt P leży nad przewodem'
+      box: [0, 0, 30, 14]
+      draw:
+        - { circle: [15, 6, 1.4] }
+        - { dot: [15, 6] }
+        - { text: [15, 3.2], is: 'przewód' }
+        - { circle: [15, 6, 5.2], tone: muted, dash: true }
+        - { dot: [15, 11.2], is: 'P', tone: accent }
+    answer: 'w lewo'
+    wrong: ['w prawo', 'w górę rysunku', 'w dół rysunku']
+    explanation: 'Kciuk prawej dłoni ustaw w stronę prądu, czyli do siebie. Zgięte palce pokazują kierunek przeciwny do ruchu wskazówek zegara, więc nad przewodem pole jest zwrócone w lewo.'
+
+  - id: magnetic-induction-23
+    level: 1
+    question: 'Rysunek pokazuje linie pola magnetycznego między dwoma magnesami. Jakie bieguny oznaczono X i Y?'
+    figure:
+      alt: 'Dwa magnesy naprzeciwko siebie. Biegun X jest po lewej, Y po prawej. Linie pola między nimi mają strzałki od Y do X'
+      box: [0, 0, 30, 10]
+      draw:
+        - { area: [[1, 3], [10, 3], [10, 7], [1, 7]] }
+        - { area: [[20, 3], [29, 3], [29, 7], [20, 7]] }
+        - { text: [7.8, 5], is: 'X' }
+        - { text: [22.2, 5], is: 'Y' }
+        - { line: [[20, 5], [19, 5], [18, 5], [17, 5], [16, 5], [15, 5], [14, 5]], arrow: true, tone: accent }
+        - { line: [[14, 5], [13, 5], [12, 5], [11, 5], [10, 5]], tone: accent }
+        - { line: [[20, 3.9], [19, 3.43], [18, 3.07], [17, 2.81], [16, 2.65], [15, 2.6], [14, 2.65]], arrow: true, tone: accent }
+        - { line: [[14, 2.65], [13, 2.81], [12, 3.07], [11, 3.43], [10, 3.9]], tone: accent }
+        - { line: [[20, 6.1], [19, 6.57], [18, 6.93], [17, 7.19], [16, 7.35], [15, 7.4], [14, 7.35]], arrow: true, tone: accent }
+        - { line: [[14, 7.35], [13, 7.19], [12, 6.93], [11, 6.57], [10, 6.1]], tone: accent }
+    answer: 'X to S, Y to N'
+    wrong: ['X to N, Y to S', 'X i Y to N', 'X i Y to S']
+    explanation: 'Na zewnątrz magnesów linie pola biegną od N do S. Strzałki prowadzą od Y do X, więc Y to N.'
+
+generators:
+  - id: magnetic-induction-transformer
+    params: { n: [ 2, 20 ], u: [ 5, 24 ] }
+    compute: { U: n*u }
+    question: Uzwojenie pierwotne transformatora ma **<n> razy** więcej zwojów niż wtórne. Na pierwotnym jest napięcie **<U> V**. Jakie jest na wtórnym?
+    answer: u
+    wrong: [ U*n, U - n, u + n, 2*u, U ]
+    option: <value> V
+    explanation: 'Napięcie jest tyle razy mniejsze, ile razy mniej jest zwojów: $<U> : <n> = <u>$ V.'
+
+  - id: magnetic-induction-turns
+    params: { k: [ 2, 6 ], u: [ 5, 24 ] }
+    compute: { N: 230*k, n: k*u }
+    question: Uzwojenie pierwotne ma **<N> zwojów** i napięcie **230 V**. Ile zwojów musi mieć wtórne, żeby dawało **<u> V**?
+    answer: n
+    wrong: [ u, N - u, n + k, 2*n, 230 - u ]
+    option: '<value>'
+    explanation: 'Zwoje na 1 V: $<N> : 230 = <k>$. Na $<u>$ V: $<k> \cdot <u> = <n>$.'
+
+  - id: magnetic-induction-frequency
+    params: { m: [1, 3] }
+    variants:
+      - { T: 10, h: 5, F: 100, z: 3.1416 }
+      - { T: 20, h: 10, F: 50, z: 3.1416 }
+      - { T: 40, h: 20, F: 25, z: 0 }
+    compute: { u: 10*m }
+    question: 'Wykres pokazuje napięcie przemienne. Jaką ma częstotliwość?'
+    figure:
+      alt: 'Wykres napięcia od czasu. Wykres przecina oś poziomą co <h> ms, a największe napięcie to <u> V'
+      box: [0, -40, 60, 40]
+      ratio: 0.55
+      step: [5, 10]
+      axes: ['t [ms]', 'U [V]']
+      draw:
+        - { plot: '<u>*sin(6.28319*x/<T> + <z>)' }
+    answer: F
+    wrong: [2*F, T, 4*F, F + T, 5*F]
+    option: '<value> Hz'
+    explanation: 'Pełne drganie trwa <T> ms, więc w 1 s, czyli w 1000 ms, mieści się ich $1000 : <T> = <F>$. Od zera do zera jest tylko pół okresu.'

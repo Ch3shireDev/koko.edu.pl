@@ -1,0 +1,259 @@
+title: Ciepło i temperatura
+description: Przepływ ciepła, zmiany stanu skupienia i ciepło właściwe.
+icon: 🌡️
+requires:
+  - work-energy
+
+examples:
+  - title: Ile ciepła potrzeba?
+    for: [heat-12, heat-water]
+    problem: Ile ciepła potrzeba, aby ogrzać 2 kg wody o 10 °C? Ciepło właściwe wody to 4,2 kJ/(kg·°C).
+    steps:
+      - Ogrzanie 1 kg wody o 1 °C wymaga 4,2 kJ.
+      - 'Mnożymy przez masę i zmianę temperatury: $Q = 4{,}2 \cdot 2 \cdot 10 = 84$ kJ.'
+    try:
+      problem: Ile ciepła potrzeba, aby ogrzać 3 kg wody o 20 °C?
+      steps:
+        - $Q = c \cdot m \cdot \Delta T$
+        - $Q = 4{,}2 \cdot 3 \cdot 20 = \boxed{?}$
+      answer: 252 kJ
+      wrong:
+        - 60 kJ
+        - 126 kJ
+        - 27,2 kJ
+      explanation: $3 \cdot 20 = 60$, a $4{,}2 \cdot 60 = 252$ kJ.
+
+tasks:
+  - id: heat-01
+    level: 2
+    question: 'Lód topnieje w temperaturze 0 °C. Dopóki cały się nie stopi, jego temperatura:'
+    answer: nie zmienia się
+    wrong:
+      - rośnie
+      - maleje
+      - waha się
+    explanation: Dostarczana energia idzie na zmianę stanu skupienia, a nie na wzrost temperatury.
+
+  - id: heat-02
+    level: 1
+    question: 'Ciepło samo przepływa:'
+    answer: od ciała cieplejszego do zimniejszego
+    wrong:
+      - od ciała zimniejszego do cieplejszego
+      - od ciała większego do mniejszego
+      - tylko w próżni
+    explanation: Przepływ trwa, aż temperatury się wyrównają.
+
+  - id: heat-03
+    level: 1
+    question: 'Metalowa łyżka w gorącej herbacie nagrzewa się dzięki:'
+    answer: przewodnictwu
+    wrong:
+      - konwekcji
+      - promieniowaniu
+      - parowaniu
+    explanation: Energia przechodzi przez metal między sąsiednimi cząsteczkami.
+
+  - id: heat-04
+    level: 1
+    question: 'Ciepłe powietrze znad kaloryfera unosi się w górę. To:'
+    answer: konwekcja
+    wrong:
+      - przewodnictwo
+      - promieniowanie
+      - sublimacja
+    explanation: Ciepłe powietrze ma mniejszą gęstość, więc się unosi i przenosi energię.
+
+  - id: heat-05
+    level: 1
+    question: 'Energia ze Słońca dociera na Ziemię dzięki:'
+    answer: promieniowaniu
+    wrong:
+      - konwekcji
+      - przewodnictwu
+      - parowaniu
+    explanation: Tylko promieniowanie przenosi energię przez próżnię.
+
+  - id: heat-06
+    level: 2
+    question: Czy sweter sam wytwarza ciepło?
+    answer: false
+    explanation: Sweter zatrzymuje powietrze, które słabo przewodzi ciepło. Ogrzewa cię własne ciało.
+
+  - id: heat-07
+    level: 2
+    question: 'Sublimacja to przejście ze stanu:'
+    answer: stałego w gazowy
+    wrong:
+      - stałego w ciekły
+      - ciekłego w gazowy
+      - gazowego w ciekły
+    explanation: Tak znika suchy lód. Przejście stałego w ciekły to topnienie, a ciekłego w gazowy to parowanie.
+
+  - id: heat-08
+    level: 1
+    question: 'Para wodna osiada na zimnym lustrze jako krople. To:'
+    answer: skraplanie
+    wrong:
+      - parowanie
+      - topnienie
+      - sublimacja
+    explanation: Skraplanie to przejście ze stanu gazowego w ciekły.
+
+  - id: heat-09
+    level: 2
+    question: Dlaczego po wyjściu z wody jest ci zimno?
+    answer: Parująca woda zabiera ciepło ze skóry
+    wrong:
+      - Woda jest zawsze zimniejsza od powietrza
+      - Skóra przestaje wytwarzać ciepło
+      - Mokra skóra nie przewodzi ciepła
+    explanation: Parowanie wymaga energii, a woda pobiera ją z ciała.
+
+  - id: heat-10
+    level: 3
+    question: 'Temperatura ciała zależy od:'
+    answer: średniej energii ruchu cząsteczek
+    wrong:
+      - liczby cząsteczek w tym ciele
+      - jego objętości i kształtu
+      - ilości ciepła w ciele
+    explanation: Im szybciej poruszają się cząsteczki, tym wyższa temperatura.
+
+  - id: heat-11
+    level: 2
+    question: 'Wykres pokazuje ogrzewanie substancji, która na początku była ciałem stałym. W jakim stanie jest w 7. minucie?'
+    figure:
+      alt: 'Wykres ogrzewania: temperatura rośnie od 0 do 30 °C w ciągu 2 min, jest stała do 5 min, rośnie do 80 °C w 9 min i dalej jest stała'
+      box: [0, 0, 12, 100]
+      ratio: 0.48
+      step: [1, 10]
+      axes: ['t [min]', 'T [°C]']
+      draw:
+        - { line: [[0, 0], [2, 30], [5, 30], [9, 80], [12, 80]], tone: accent }
+        - { line: [[7, 0], [7, 55]], dash: true }
+    answer: 'ciekłym'
+    wrong: ['stałym', 'gazowym', 'częściowo stałym i ciekłym']
+    explanation: 'Topnienie skończyło się w 5. minucie, a wrzenie zacznie się w 9. Między nimi cała substancja jest cieczą.'
+
+  - id: heat-12
+    level: 3
+    question: 'Jednakowe grzałki ogrzewają tyle samo cieczy A i cieczy B. Która ciecz ma większe ciepło właściwe i ile razy?'
+    figure:
+      alt: 'Wykres temperatury od czasu, dwie proste od 20 °C. Po 4 minutach ciecz A ma 60 °C, a ciecz B 40 °C'
+      box: [0, 0, 6, 90]
+      ratio: 0.48
+      step: [1, 10]
+      axes: ['t [min]', 'T [°C]']
+      draw:
+        - { line: [[0, 20], [5.5, 75]], tone: accent }
+        - { line: [[0, 20], [5.5, 47.5]] }
+        - { text: [5.75, 75], is: 'A' }
+        - { text: [5.75, 47.5], is: 'B' }
+        - { dot: [4, 60], tone: accent }
+        - { dot: [4, 40] }
+    answer: 'B, 2 razy większe'
+    wrong: ['A, 2 razy większe', 'A, 1,5 raza większe', 'B, 1,5 raza większe']
+    explanation: 'W 4 min A ogrzewa się o 40 °C, a B tylko o 20 °C, więc B potrzebuje 2 razy więcej ciepła na stopień. Porównuj przyrosty, a nie same temperatury.'
+
+  - id: heat-13
+    level: 1
+    question: 'Wchodzisz zimą do ciepłego pokoju i okulary pokrywają się kropelkami. Skąd wzięła się ta woda?'
+    answer: 'Para wodna z powietrza skropliła się na szkłach.'
+    wrong: ['Para wodna z powietrza sublimowała na szkłach.', 'Mróz z dworu stopił się na ciepłych szkłach.', 'Woda wyparowała z powietrza na zimne szkła.']
+    explanation: 'Zimne szkła ochładzają powietrze tuż przy sobie, a para wodna zamienia się w ciecz. Sublimacja to przejście z ciała stałego w gaz.'
+
+  - id: heat-14
+    level: 2
+    question: 'Do izolowanego naczynia wlano wodę o temperaturze 0 °C i wrzucono lód o temperaturze 0 °C. Co się stanie po długim czasie?'
+    answer: 'ilość lodu i wody się nie zmieni'
+    wrong: ['cały lód się stopi', 'cała woda zamarznie', 'stopi się tylko część lodu']
+    explanation: 'Temperatury są równe, więc ciepło nie przepływa. Bez niego lód się nie stopi, a woda nie zamarznie.'
+
+  - id: heat-15
+    level: 2
+    question: 'Czajnik o mocy 2 kW ogrzewa 1 kg wody od 20 °C do 100 °C. Ile to potrwa bez strat ciepła? Ciepło właściwe wody to 4200 J/(kg·°C).'
+    answer: '168 s'
+    wrong: ['84 s', '210 s', '336 s']
+    explanation: '$Q = 1 \cdot 4200 \cdot 80 = 336\,000$ J. $t = 336\,000 : 2000 = 168$ s.'
+
+  - id: heat-16
+    level: 2
+    question: 'Zmieszano 1 kg wody o temperaturze 20 °C i 3 kg wody o temperaturze 60 °C. Jaka będzie temperatura końcowa bez strat ciepła?'
+    answer: '50 °C'
+    wrong: ['30 °C', '40 °C', '45 °C']
+    explanation: 'Zimna woda ogrzewa się o tyle więcej, ile razy jest jej mniej: $\frac{1 \cdot 20 + 3 \cdot 60}{4} = 50$ °C. Zwykła średnia 40 °C działa tylko dla równych mas.'
+
+  - id: heat-17
+    level: 2
+    question: 'Dwa ciała są w równowadze termicznej, gdy mają równe:'
+    answer: 'temperatury'
+    wrong: ['masy', 'energie wewnętrzne', 'ciepła właściwe']
+    explanation: 'Przy równych temperaturach ciepło nie przepływa. Energie wewnętrzne mogą być różne, jak w szklance i w wannie.'
+
+  - id: heat-18
+    level: 1
+    question: 'Zimą dotykasz metalowej poręczy i drewnianej ławki, które stoją obok siebie na mrozie. Która ma niższą temperaturę?'
+    answer: 'obie mają taką samą'
+    wrong: ['metalowa poręcz', 'drewniana ławka', 'ta, która ma mniejszą masę']
+    explanation: 'Stoją długo w tym samym powietrzu, więc mają jego temperaturę. Metal wydaje się zimniejszy, bo szybciej odbiera ciepło dłoni.'
+
+  - id: heat-19
+    level: 3
+    question: 'Ile ciepła trzeba, żeby 2 kg lodu o temperaturze 0 °C zamienić w wodę o temperaturze 10 °C? Ciepło topnienia lodu to 330 kJ/kg, a ciepło właściwe wody 4,2 kJ/(kg·°C).'
+    answer: '744 kJ'
+    wrong: ['84 kJ', '414 kJ', '660 kJ']
+    explanation: 'Topnienie: $2 \cdot 330 = 660$ kJ. Ogrzanie wody: $2 \cdot 4{,}2 \cdot 10 = 84$ kJ. Razem 744 kJ.'
+
+generators:
+  - id: heat-water
+    params: { m: [ 1, 5 ], k: [ 2, 12 ] }
+    compute: { d: 5*k, Q: 21*m*k }
+    question: Ile ciepła potrzeba, aby ogrzać **<m> kg** wody o **<d> °C**? Ciepło właściwe wody to 4,2 kJ/(kg·°C).
+    answer: Q
+    wrong: [ m*d, 2*Q, Q + 21, Q + 42 ]
+    option: <value> kJ
+    explanation: $Q = c \cdot m \cdot \Delta T = 4{,}2 \cdot <m> \cdot <d> = <Q>$ kJ
+
+  - id: kelvin
+    params: { t: [ 1, 100 ] }
+    compute: { T: t + 273 }
+    question: Ile kelwinów to **<t> °C**?
+    answer: T
+    wrong: [ 273 - t, T + 100, T - 10, T + 10 ]
+    option: <value> K
+    explanation: 'Do temperatury w stopniach Celsjusza dodajemy 273: $<t> + 273 = <T>$ K'
+
+  - id: heat-melting-point
+    params: { p: [1, 3], d: [2, 4], k: [2, 4], j: [3, 5] }
+    compute: { s: '10', a: 10*k, r: p + d, w: p + d + 2, b: 10*(k + j) }
+    question: 'Stałą substancję ogrzewano, aż się stopiła i zaczęła wrzeć. W jakiej temperaturze się topi?'
+    figure:
+      alt: 'Wykres ogrzewania: temperatura rośnie od 10 °C do <a> °C w czasie <p> min, jest stała do <r> min, rośnie do <b> °C w <w> min i dalej jest stała'
+      box: [0, 0, 12, 100]
+      ratio: 0.55
+      step: [1, 10]
+      axes: ['t [min]', 'T [°C]']
+      draw:
+        - { line: [[0, s], [p, a], [r, a], [w, b], [12, b]], tone: accent }
+    answer: a
+    wrong: [b, '10', b - a, a + 10, a - 5]
+    option: '<value> °C'
+    explanation: 'Podczas topnienia temperatura stoi w miejscu. Pierwszy poziomy odcinek jest przy <a> °C, a drugi, przy <b> °C, to wrzenie.'
+
+  - id: heat-melting-time
+    params: { p: [1, 3], d: [2, 4], k: [2, 4], j: [3, 5] }
+    compute: { s: '10', a: 10*k, r: p + d, w: p + d + 2, b: 10*(k + j) }
+    question: 'Stałą substancję ogrzewano, aż się stopiła i zaczęła wrzeć. Jak długo trwało topnienie?'
+    figure:
+      alt: 'Wykres ogrzewania: temperatura rośnie od 10 °C do <a> °C w czasie <p> min, jest stała do <r> min, rośnie do <b> °C w <w> min i dalej jest stała'
+      box: [0, 0, 12, 100]
+      ratio: 0.55
+      step: [1, 10]
+      axes: ['t [min]', 'T [°C]']
+      draw:
+        - { line: [[0, s], [p, a], [r, a], [w, b], [12, b]], tone: accent }
+    answer: d
+    wrong: [r, p, w, d + 1, 2 + d]
+    option: '<value> min'
+    explanation: 'Topnienie to pierwszy poziomy odcinek: od <p> min do <r> min, czyli <d> min.'

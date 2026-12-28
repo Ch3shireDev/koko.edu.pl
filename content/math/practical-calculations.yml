@@ -1,0 +1,444 @@
+title: Obliczenia praktyczne
+description: Czas, kalendarz, skala, masa, prędkość i proste procenty.
+icon: ⏱️
+
+examples:
+  - title: Obliczenia zegarowe
+    for: [practical-calculations-03, practical-time-between, practical-calculations-clock-figure]
+    problem: Film zaczyna się o 17:45 i trwa 1 h 50 min. O której się skończy?
+    steps:
+      - Do 18:00 brakuje 15 minut.
+      - Z 1 h 50 min zostaje jeszcze 1 h 35 min.
+      - 1 h 35 min po 18:00 to 19:35.
+    try:
+      problem: Pociąg rusza o 9:40 i jedzie 45 minut. O której dojedzie?
+      steps:
+        - Do 10:00 brakuje 20 minut.
+        - Z 45 minut zostaje 25, więc pociąg dojedzie o $\boxed{?}$
+      answer: 10:25
+      wrong:
+        - 9:85
+        - 10:15
+        - 10:05
+      explanation: Godzina ma 60 minut, a nie 100, więc po 9:59 jest 10:00.
+
+  - title: Skala mapy
+    for: [practical-calculations-14, practical-calculations-15, practical-calculations-20, practical-plan-scale]
+    problem: 'Na mapie w skali 1 : 50 000 droga ma 4 cm. Ile kilometrów ma w terenie?'
+    steps:
+      - 1 cm na mapie to 50 000 cm w terenie.
+      - $4 \cdot 50\,000 = 200\,000$ cm.
+      - $200\,000$ cm to 2000 m, czyli 2 km.
+    try:
+      problem: 'Na mapie w skali 1 : 100 000 szlak ma 3 cm. Ile kilometrów ma w terenie?'
+      steps:
+        - $3 \cdot 100\,000 = 300\,000$ cm, czyli 3000 m.
+        - W kilometrach to $\boxed{?}$
+      answer: 3 km
+      wrong:
+        - 0,3 km
+        - 30 km
+        - 300 km
+      explanation: 1 km to 1000 m, czyli 100 000 cm. W tej skali 1 cm na mapie to 1 km.
+
+tasks:
+  - id: practical-calculations-01
+    level: 1
+    question: Pełna bateria telefonu wystarcza na 12 godzin. Teraz jest naładowana w 25%. Na ile godzin wystarczy?
+    answer: '3'
+    wrong:
+      - '4'
+      - '6'
+      - '9'
+    explanation: '25% to jedna czwarta całości: $12 : 4 = 3$.'
+
+  - id: practical-calculations-02
+    level: 1
+    question: Rower kosztuje 600 zł. Zaliczka to 10% ceny. Ile wynosi zaliczka?
+    answer: 60 zł
+    wrong:
+      - 6 zł
+      - 10 zł
+      - 540 zł
+    explanation: '10% to jedna dziesiąta: $600 : 10 = 60$. Kwota 540 zł zostaje do zapłaty później.'
+
+  - id: practical-calculations-03
+    level: 1
+    question: Autobus odjechał o 7:48 i dojechał o 8:15. Ile minut trwała jazda?
+    answer: '27'
+    wrong:
+      - '33'
+      - '37'
+      - '67'
+    explanation: Do 8:00 minęło 12 minut, a potem jeszcze 15. Razem 27.
+
+  - id: practical-calculations-04
+    level: 1
+    question: Wycieczka trwała 2 h 15 min. Ile to minut?
+    answer: '135'
+    wrong:
+      - '75'
+      - '215'
+      - '145'
+    explanation: $2 \cdot 60 + 15 = 135$. Wynik 215 wychodzi, gdy liczysz 100 minut w godzinie.
+
+  - id: practical-calculations-05
+    level: 1
+    question: Do przystanku jest 2,5 km. Ile to metrów?
+    answer: '2500'
+    wrong:
+      - '250'
+      - '2050'
+      - 25 000
+    explanation: 1 km to 1000 m, więc $2{,}5 \cdot 1000 = 2500$.
+
+  - id: practical-calculations-06
+    level: 1
+    question: Na termometrze jedna kreska to 2 °C. Słupek kończy się 3 kreski poniżej zera. Jaka jest temperatura?
+    answer: $-6$ °C
+    wrong:
+      - $-3$ °C
+      - $-5$ °C
+      - $6$ °C
+    explanation: $3 \cdot 2 = 6$ stopni, a poniżej zera piszemy minus.
+
+  - id: practical-calculations-07
+    level: 1
+    question: Czy 0,5 t to 5000 kg?
+    answer: false
+    explanation: 1 tona to 1000 kg, więc pół tony to 500 kg.
+
+  - id: practical-calculations-08
+    level: 2
+    question: W mieście mieszka 3000 osób. Biblioteka zaprosiła 1% z nich na spotkanie. Ile osób zaprosiła?
+    answer: '30'
+    wrong:
+      - '3'
+      - '100'
+      - '300'
+    explanation: '1% to jedna setna: $3000 : 100 = 30$. Liczba 300 to 10%.'
+
+  - id: practical-calculations-09
+    level: 2
+    question: Dziś jest środa. Jaki dzień tygodnia będzie za 17 dni?
+    answer: sobota
+    wrong:
+      - piątek
+      - niedziela
+      - środa
+    explanation: Co 7 dni wraca środa. $17 = 2 \cdot 7 + 3$, więc liczymy 3 dni od środy.
+
+  - id: practical-calculations-10
+    level: 2
+    question: Jest 25 marca. Za ile dni będzie 5 kwietnia?
+    answer: '11'
+    wrong:
+      - '10'
+      - '12'
+      - '20'
+    explanation: Marzec ma 31 dni, więc do końca marca jest 6 dni, a potem jeszcze 5.
+
+  - id: practical-calculations-11
+    level: 2
+    question: W którym roku luty będzie miał 29 dni?
+    answer: '2032'
+    wrong:
+      - '2030'
+      - '2034'
+      - '2035'
+    explanation: 'Rok przestępny dzieli się przez 4 (wyjątkiem są niektóre pełne setki lat): $2032 : 4 = 508$.'
+
+  - id: practical-calculations-12
+    level: 2
+    question: Paczka waży 3 kg 5 dag. Jak zapiszesz to w kilogramach?
+    answer: 3,05 kg
+    wrong:
+      - 3,5 kg
+      - 3,005 kg
+      - 3,15 kg
+    explanation: 1 kg to 100 dag, więc 5 dag to pięć setnych kilograma.
+
+  - id: practical-calculations-13
+    level: 2
+    question: Kilogram cukierków kosztuje 30 zł. Ile zapłacisz za 20 dag?
+    answer: 6 zł
+    wrong:
+      - 1,50 zł
+      - 3 zł
+      - 60 zł
+    explanation: 10 dag to jedna dziesiąta kilograma, czyli 3 zł. 20 dag kosztuje dwa razy tyle.
+
+  - id: practical-calculations-14
+    level: 2
+    question: 'Model auta w skali 1 : 20 ma długość 22 cm. Jak długie jest prawdziwe auto?'
+    answer: 4,4 m
+    wrong:
+      - 1,1 m
+      - 2,2 m
+      - 44 m
+    explanation: $22 \cdot 20 = 440$ cm, czyli 4,4 m.
+
+  - id: practical-calculations-15
+    level: 2
+    question: 'Pokój ma długość 6 m. Ile centymetrów będzie miał na planie w skali 1 : 50?'
+    answer: '12'
+    wrong:
+      - '3'
+      - '30'
+      - '120'
+    explanation: '6 m to 600 cm, a na planie wszystko jest 50 razy mniejsze: $600 : 50 = 12$.'
+
+  - id: practical-calculations-16
+    level: 2
+    question: 'Ten sam dom narysowano na dwóch planach: 1 : 100 i 1 : 1000. Czy większy jest na planie 1 : 100?'
+    answer: true
+    explanation: 'W skali 1 : 100 dom zmniejszono 100 razy, a w skali 1 : 1000 aż 1000 razy.'
+
+  - id: practical-calculations-17
+    level: 3
+    question: Ile to jest 1,2 godziny?
+    answer: 1 h 12 min
+    wrong:
+      - 1 h 2 min
+      - 1 h 20 min
+      - 1 h 30 min
+    explanation: 0,2 godziny to $0{,}2 \cdot 60 = 12$ minut. Godzina nie ma 100 minut, więc nie czytamy tego jak 1 h 20 min.
+
+  - id: practical-calculations-18
+    level: 3
+    question: Samochód jedzie ze stałą prędkością 90 km/h. Ile kilometrów przejedzie w 20 minut?
+    answer: '30'
+    wrong:
+      - '18'
+      - '45'
+      - '1800'
+    explanation: '20 minut to jedna trzecia godziny, więc $90 : 3 = 30$. Mnożenie $90 \cdot 20$ miesza godziny z minutami.'
+
+  - id: practical-calculations-19
+    level: 3
+    question: Rowerzysta jedzie z prędkością 5 m/s. Ile to kilometrów na godzinę?
+    answer: '18'
+    wrong:
+      - '5'
+      - '30'
+      - '300'
+    explanation: 'W godzinie jest 3600 sekund: $5 \cdot 3600 = 18\,000$ m, czyli 18 km. Wynik 300 to metry na minutę.'
+
+  - id: practical-calculations-20
+    level: 3
+    question: Droga ma w terenie 8 km, a na mapie 4 cm. Jaka jest skala mapy?
+    answer: '1 : 200 000'
+    wrong:
+      - '1 : 2000'
+      - '1 : 20 000'
+      - '1 : 800 000'
+    explanation: '8 km to $800\,000$ cm. Na 1 cm mapy przypada $800\,000 : 4 = 200\,000$ cm.'
+
+  - id: practical-calculations-21
+    level: 2
+    question: 'Która droga ze szkoły na basen jest najkrótsza?'
+    figure:
+      alt: 'Plan czterech dróg ze szkoły na basen. Przez rynek: 500 i 400 metrów. Przez park: 350 i 400. Przez sklep: 450 i 350. Przez most: 600 i 450'
+      box: [-1.9, -4.6, 8.9, 3.5]
+      draw:
+        - { line: [[0, 0], [4.143, 2.8], [7, 0]] }
+        - { line: [[0, 0], [3.232, 1.344], [7, 0]] }
+        - { line: [[0, 0], [4.071, -1.918], [7, 0]] }
+        - { line: [[0, 0], [4.625, -3.822], [7, 0]] }
+        - { dot: [4.143, 2.8], tone: accent }
+        - { text: [4.143, 3.3], is: rynek }
+        - { text: [2.5687, 1.736], is: '500' }
+        - { text: [5.5715, 1.4], is: '400' }
+        - { dot: [3.232, 1.344], tone: accent }
+        - { text: [3.232, 0.744], is: park }
+        - { text: [1.616, 0.672], is: '350' }
+        - { text: [5.116, 0.672], is: '400' }
+        - { dot: [4.071, -1.918], tone: accent }
+        - { text: [4.071, -1.268], is: sklep }
+        - { text: [2.0355, -0.959], is: '450' }
+        - { text: [5.5355, -0.959], is: '350' }
+        - { dot: [4.625, -3.822], tone: accent }
+        - { text: [4.625, -4.322], is: most }
+        - { text: [2.8675, -2.3696], is: '600' }
+        - { text: [5.8125, -1.911], is: '450' }
+        - { dot: [0, 0], tone: accent }
+        - { dot: [7, 0], tone: accent }
+        - { text: [-1.05, 0], is: szkoła }
+        - { text: [8, 0], is: basen }
+    answer: przez park
+    wrong: [przez rynek, przez sklep, przez most]
+    explanation: 'Przez park jest $350 + 400 = 750$ m. Przez sklep 800 m, przez rynek 900 m, a przez most 1050 m.'
+
+  - id: practical-calculations-22
+    level: 1
+    question: '10 dag żelków kosztuje 3,20 zł. Ile kosztuje kilogram?'
+    answer: '32 zł'
+    wrong: ['16 zł', '64 zł', '320 zł']
+    explanation: 'Kilogram to 100 dag, czyli 10 razy więcej: $10 \cdot 3{,}20 = 32$ zł.'
+
+  - id: practical-calculations-23
+    level: 2
+    question: 'Odcinek serialu trwa 8 minut i 20 sekund. Ile całych odcinków obejrzysz w godzinę?'
+    answer: '7'
+    wrong: ['6', '8', '9']
+    explanation: 'Odcinek ma $8 \cdot 60 + 20 = 500$ s, a godzina 3600 s. $3600 : 500 = 7{,}2$, więc cały zmieści się 7 razy.'
+
+  - id: practical-calculations-24
+    level: 2
+    question: 'Samochód przejechał 4 km w 3 minuty. Z jaką średnią prędkością jechał?'
+    answer: '80 km/h'
+    wrong: ['60 km/h', '75 km/h', '120 km/h']
+    explanation: 'Godzina to 20 razy po 3 minuty, więc w godzinę przejechałby $20 \cdot 4 = 80$ km.'
+
+  - id: practical-calculations-25
+    level: 3
+    question: 'Samochód przejechał 54 km w 45 minut. Czy jadąc dalej tak samo szybko, przejedzie 75 km w godzinę?'
+    answer: 'nie'
+    wrong: ['tak']
+    reason:
+      answer: 'w godzinę pokonuje 72 km'
+      wrong: ['w godzinę pokonuje 80 km', 'w godzinę pokonuje 69 km']
+    explanation: '15 minut to $54 : 3 = 18$ km, więc w godzinę wychodzi $4 \cdot 18 = 72$ km.'
+
+  - id: practical-calculations-26
+    level: 1
+    question: 'Zdjęcie ma 4 MB, a film jest 3,5 razy większy. O ile megabajtów film jest większy od zdjęcia?'
+    answer: '10 MB'
+    wrong: ['3,5 MB', '7,5 MB', '14 MB']
+    explanation: 'Film ma $3{,}5 \cdot 4 = 14$ MB, czyli o $14 - 4 = 10$ MB więcej. Pytanie „o ile” wymaga jeszcze odejmowania.'
+
+generators:
+  - id: practical-train-distance
+    params: { k: [ 6, 14 ], t: [ 2, 6 ] }
+    compute: { v: 10*k, w: v*t }
+    question: Pociąg jedzie ze stałą prędkością <v> km/h. Jaką drogę pokona w czasie <t> h?
+    answer: w
+    wrong: [ v + t, w + v, w - v, w + 10, w - 10 ]
+    option: <value> km
+    explanation: W każdej godzinie pokonuje <v> km, więc $<v> \cdot <t> = <w>$ km.
+
+  - id: practical-time-between
+    params: { h: [ 7, 20 ], a: [ 31, 58 ], b: [ 10, 30 ] }
+    compute: { g: h + 1, z: 60 - a, w: z + b }
+    question: Ile minut mija od <h>:<a> do <g>:<b>?
+    answer: w
+    wrong: [ a - b, w + 40, w + 10, a + b, w + 60 ]
+    option: $<value>$
+    explanation: Do pełnej godziny brakuje $60 - <a> = <z>$ min, a potem mija jeszcze $<b>$ min. Razem $<w>$.
+
+  - id: practical-plan-scale
+    params: { a: [ 2, 15 ], k: [ 2, 10 ] }
+    compute: { s: 100*k, c: a*s, w: a*k }
+    question: 'Na planie w skali 1 : <s> ścieżka ma <a> cm. Ile metrów ma naprawdę?'
+    answer: w
+    wrong: [ 10*w, 100*w, k, a + k, w + k ]
+    option: <value> m
+    explanation: $<a> \cdot <s> = <c>$ cm, a 100 cm to 1 m. Wychodzi $<w>$ m.
+
+  - id: practical-tank-percent
+    params: { k: [ 4, 40 ] }
+    variants:
+      - { p: '50', d: '2', part: połowa }
+      - { p: '25', d: '4', part: jedna czwarta }
+      - { p: '20', d: '5', part: jedna piąta }
+      - { p: '10', d: '10', part: jedna dziesiąta }
+    compute: { n: k*d }
+    question: Zbiornik mieści <n> l wody i jest napełniony w <p>%. Ile litrów wody w nim jest?
+    answer: k
+    wrong: [ 2*k, n - k, k + 5, k + 1, k - 2 ]
+    option: $<value>$
+    explanation: '<p>% to <part> całości: $<n> : <d> = <k>$.'
+
+  - id: practical-calculations-plan-figure
+    params: { a: [3, 8], b: [2, 4] }
+    variants:
+      - { s: 20 }
+      - { s: 50 }
+      - { s: 100 }
+      - { s: 200 }
+    require: a - b
+    compute: { n: a + b, w: n*s }
+    question: 'Bok kratki na planie to <s> m w terenie. Jaką długość ma droga od domu $D$ do szkoły $S$?'
+    figure:
+      alt: 'Plan na kratce. Droga z D prowadzi w prawo, a potem w górę do S. Liczba kratek w prawo: <a>, w górę: <b>'
+      box: [0, 0, 10, 6]
+      axes: ['', '']
+      step: [1, 1]
+      draw:
+        - { line: [[1, 1], [1 + a, 1], [1 + a, 1 + b]], tone: accent }
+        - { dot: [1, 1], is: D, tone: accent }
+        - { dot: [1 + a, 1 + b], is: S, tone: accent }
+    answer: w
+    wrong: ['n', a*b, w + s, w - s, a*s]
+    option: '<value> m'
+    explanation: 'Droga ma $<a> + <b> = <n>$ kratek, a każda to <s> m: $<n> \cdot <s> = <w>$ m.'
+
+  - id: practical-calculations-jug-figure
+    params: { i: [2, 8] }
+    variants:
+      - { s: 10 }
+      - { s: 20 }
+      - { s: 25 }
+      - { s: 50 }
+      - { s: 100 }
+    require: i - 5
+    compute: { z: 10*s, e: 5*s, v: i*s, r: 10 - i, w: r*s }
+    question: 'Ile mililitrów wody trzeba dolać, żeby sięgała najwyższej kreski?'
+    figure:
+      alt: 'Naczynie z podziałką w mililitrach. Między dnem a kreską <e> jest 5 równych odstępów, najwyższa kreska to <z>. Woda sięga kreski numer <i>, licząc od dna'
+      box: [-5, -0.3, 8, 11.2]
+      ratio: 0.66
+      draw:
+        - { area: [[0, 0], [4, 0], [4, i], [0, i]], tone: accent }
+        - { line: [[0, 11.2], [0, 0], [4, 0], [4, 11.2]] }
+        - { line: [[3.2, 1], [4, 1]] }
+        - { line: [[3.2, 2], [4, 2]] }
+        - { line: [[3.2, 3], [4, 3]] }
+        - { line: [[3.2, 4], [4, 4]] }
+        - { line: [[2.6, 5], [4, 5]] }
+        - { line: [[3.2, 6], [4, 6]] }
+        - { line: [[3.2, 7], [4, 7]] }
+        - { line: [[3.2, 8], [4, 8]] }
+        - { line: [[3.2, 9], [4, 9]] }
+        - { line: [[2.6, 10], [4, 10]] }
+        - { text: [5.2, 5], is: '<e>' }
+        - { text: [5.2, 10], is: '<z>' }
+        - { text: [7, 10], is: ml }
+    answer: w
+    wrong: [v, r, w + s, w - s, 10*r]
+    option: '$<value>$'
+    explanation: 'Jeden odstęp to $<e> : 5 = <s>$ ml. Do najwyższej kreski brakuje odstępów: $<r>$, więc trzeba dolać $<r> \cdot <s> = <w>$ ml.'
+
+  - id: practical-calculations-clock-figure
+    params: { h: [1, 11], m: [1, 10] }
+    require: h - m
+    compute: { f: 5*m, w: 60 - f }
+    question: 'Ile minut brakuje do najbliższej pełnej godziny?'
+    figure:
+      alt: 'Zegar ze wskazówkami. Krótka minęła godzinę <h>, a długa wskazuje kreskę numer <m> na tarczy z 12 kreskami'
+      box: [-7, -5, 7, 5]
+      draw:
+        - { circle: [0, 0, 5] }
+        - { line: [[0, 4.5], [0, 5]] }
+        - { line: [[2.25, 3.897], [2.5, 4.33]] }
+        - { line: [[3.897, 2.25], [4.33, 2.5]] }
+        - { line: [[4.5, 0], [5, 0]] }
+        - { line: [[3.897, -2.25], [4.33, -2.5]] }
+        - { line: [[2.25, -3.897], [2.5, -4.33]] }
+        - { line: [[0, -4.5], [0, -5]] }
+        - { line: [[-2.25, -3.897], [-2.5, -4.33]] }
+        - { line: [[-3.897, -2.25], [-4.33, -2.5]] }
+        - { line: [[-4.5, 0], [-5, 0]] }
+        - { line: [[-3.897, 2.25], [-4.33, 2.5]] }
+        - { line: [[-2.25, 3.897], [-2.5, 4.33]] }
+        - { text: [0, 3.85], is: '12' }
+        - { text: [3.9, 0], is: '3' }
+        - { text: [0, -3.85], is: '6' }
+        - { text: [-3.9, 0], is: '9' }
+        - { line: [[0, 0], [0 + 3.2*sin((90 - 30*m + 90)*3.14159/180), 0 + 3.2*sin((90 - 30*m)*3.14159/180)]], tone: accent }
+        - { line: [[0, 0], [0 + 1.9*sin((90 - 30*h - 2.5*m + 90)*3.14159/180), 0 + 1.9*sin((90 - 30*h - 2.5*m)*3.14159/180)]] }
+        - { dot: [0, 0], tone: accent }
+    answer: w
+    wrong: [f, 60 - 5*h, w + 5, w - 5, 12 - m]
+    option: '$<value>$'
+    explanation: 'Długa wskazówka pokazuje $<m> \cdot 5 = <f>$ minut po godzinie. Brakuje $60 - <f> = <w>$ minut.'

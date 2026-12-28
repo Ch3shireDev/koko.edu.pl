@@ -1,0 +1,338 @@
+title: Funkcje trygonometryczne
+description: Miara łukowa, wzory i równania trygonometryczne.
+icon: 🌊
+requires: [trigonometry]
+
+examples:
+  - title: Stopnie i radiany
+    for: [trigonometric-functions-01, trigonometric-functions-radians]
+    problem: 'Zamień $240°$ na miarę łukową.'
+    steps:
+      - '$180°$ to $\pi$, więc $240°$ to $\frac{240}{180} \cdot \pi$.'
+      - 'Skracamy ułamek przez 60: $\frac{4\pi}{3}$.'
+    try:
+      problem: 'Zamień $135°$ na miarę łukową.'
+      steps:
+        - '$\frac{135}{180} \cdot \pi$, a ułamek skracamy przez 45.'
+        - 'Wynik: $\boxed{?}$'
+      answer: '$\frac{3\pi}{4}$'
+      wrong: ['$\frac{2\pi}{3}$', '$\frac{4\pi}{3}$', '$\frac{5\pi}{4}$']
+      explanation: '$135 : 45 = 3$ i $180 : 45 = 4$, więc to $\frac{3\pi}{4}$.'
+
+  - title: Równanie trygonometryczne
+    for: [trigonometric-functions-09, trigonometric-functions-18]
+    problem: 'Rozwiąż równanie $2\cos x = 1$ w przedziale $\langle 0, 2\pi\rangle$.'
+    steps:
+      - 'Dzielimy przez 2: $\cos x = \frac{1}{2}$.'
+      - 'Kąt ostry o takim cosinusie to $\frac{\pi}{3}$.'
+      - 'Cosinus jest dodatni także w czwartej ćwiartce: $2\pi - \frac{\pi}{3} = \frac{5\pi}{3}$.'
+    try:
+      problem: 'Rozwiąż równanie $\sqrt{2}\sin x = 1$ w przedziale $\langle 0, 2\pi\rangle$.'
+      steps:
+        - '$\sin x = \frac{\sqrt{2}}{2}$, więc $x = \frac{\pi}{4}$.'
+        - 'Sinus jest dodatni także w drugiej ćwiartce, więc $x = \boxed{?}$'
+      answer: '$\frac{3\pi}{4}$'
+      wrong: ['$\frac{5\pi}{4}$', '$\frac{7\pi}{4}$', '$\frac{\pi}{2}$']
+      explanation: 'Dla sinusa drugi kąt to $\pi - \frac{\pi}{4} = \frac{3\pi}{4}$.'
+
+tasks:
+  - id: trigonometric-functions-01
+    level: 1
+    question: 'Ile to jest $150°$ w mierze łukowej?'
+    answer: '$\frac{5\pi}{6}$'
+    wrong: ['$\frac{3\pi}{4}$', '$\frac{2\pi}{3}$', '$\frac{6\pi}{5}$']
+    explanation: '$\frac{150}{180} = \frac{5}{6}$. Ułamek $\frac{6}{5}$ wychodzi po odwróceniu dzielenia.'
+
+  - id: trigonometric-functions-25
+    level: 1
+    question: 'W której ćwiartce leży końcowe ramię kąta $\frac{5\pi}{4}$?'
+    answer: 'w trzeciej'
+    wrong:
+      - 'w pierwszej'
+      - 'w drugiej'
+      - 'w czwartej'
+    explanation: '$\frac{5\pi}{4} = 225°$, a trzecia ćwiartka to kąty od $180°$ do $270°$.'
+
+  - id: trigonometric-functions-03
+    level: 1
+    question: 'Jaki okres podstawowy ma funkcja $f(x) = \sin 2x$?'
+    answer: '$\pi$'
+    wrong: ['$2\pi$', '$4\pi$', '$\frac{\pi}{2}$']
+    explanation: 'Argument rośnie dwa razy szybciej, więc okres skraca się dwukrotnie: $2\pi : 2 = \pi$.'
+
+  - id: trigonometric-functions-04
+    level: 1
+    question: 'Któremu wyrażeniu jest równe $\cos(\pi - x)$?'
+    answer: '$-\cos x$'
+    wrong: ['$\cos x$', '$\sin x$', '$-\sin x$']
+    explanation: 'Przy $\pi$ nazwa funkcji się nie zmienia. Dla ostrego $x$ kąt leży w drugiej ćwiartce, a tam cosinus jest ujemny.'
+
+  - id: trigonometric-functions-05
+    level: 1
+    question: 'Ile wynosi $\sin \frac{7\pi}{6}$?'
+    answer: '$-\frac{1}{2}$'
+    wrong: ['$\frac{1}{2}$', '$-\frac{\sqrt{3}}{2}$', '$\frac{\sqrt{3}}{2}$']
+    explanation: '$\sin\left(\pi + \frac{\pi}{6}\right) = -\sin \frac{\pi}{6}$. W trzeciej ćwiartce sinus jest ujemny.'
+
+  - id: trigonometric-functions-06
+    level: 1
+    question: 'Jaki zbiór wartości ma funkcja $f(x) = 3\sin x - 1$?'
+    answer: '$\langle -4, 2\rangle$'
+    wrong: ['$\langle -3, 3\rangle$', '$\langle -2, 4\rangle$', '$\langle -1, 1\rangle$']
+    explanation: '$3\sin x$ przyjmuje wartości od $-3$ do 3, a odjęcie 1 przesuwa je w dół.'
+
+  - id: trigonometric-functions-07
+    level: 2
+    question: 'Kąt $\alpha$ jest ostry i $\sin\alpha = \frac{3}{5}$. Ile wynosi $\sin 2\alpha$?'
+    answer: '$\frac{24}{25}$'
+    wrong: ['$\frac{6}{5}$', '$\frac{12}{25}$', '$\frac{7}{25}$']
+    explanation: '$\cos\alpha = \frac{4}{5}$, więc $2\sin\alpha\cos\alpha = \frac{24}{25}$. Wynik $\frac{6}{5}$ jest niemożliwy, bo sinus nie przekracza 1.'
+
+  - id: trigonometric-functions-08
+    level: 2
+    question: 'Ile wynosi $\sin 75°$?'
+    answer: '$\frac{\sqrt{6} + \sqrt{2}}{4}$'
+    wrong: ['$\frac{\sqrt{6} - \sqrt{2}}{4}$', '$\frac{\sqrt{2} + 1}{2}$', '$\frac{\sqrt{3} + \sqrt{2}}{4}$']
+    explanation: '$\sin(45° + 30°) = \sin 45°\cos 30° + \cos 45°\sin 30°$. Nie wolno dodać samych sinusów.'
+
+  - id: trigonometric-functions-09
+    level: 2
+    question: 'Rozwiąż równanie $\sin x = \frac{1}{2}$ w przedziale $\langle 0, 2\pi\rangle$.'
+    answer: '$x = \frac{\pi}{6}$ lub $x = \frac{5\pi}{6}$'
+    wrong: ['$x = \frac{\pi}{6}$ lub $x = \frac{7\pi}{6}$', '$x = \frac{\pi}{3}$ lub $x = \frac{2\pi}{3}$', '$x = \frac{\pi}{6}$ lub $x = \frac{11\pi}{6}$']
+    explanation: 'Sinus jest dodatni w pierwszej i drugiej ćwiartce, więc drugi kąt to $\pi - \frac{\pi}{6}$.'
+
+  - id: trigonometric-functions-10
+    level: 2
+    question: 'Jakie są wszystkie rozwiązania równania $\cos x = 0$ ($k$ jest liczbą całkowitą)?'
+    answer: '$x = \frac{\pi}{2} + k\pi$'
+    wrong: ['$x = \frac{\pi}{2} + 2k\pi$', '$x = k\pi$', '$x = 2k\pi$']
+    explanation: 'Cosinus zeruje się dla $\frac{\pi}{2}$ i $\frac{3\pi}{2}$, czyli co $\pi$. Dodawanie $2k\pi$ gubi połowę rozwiązań.'
+
+  - id: trigonometric-functions-11
+    level: 2
+    question: 'Ile rozwiązań ma równanie $\operatorname{tg} x = 1$ w przedziale $\langle 0, 4\pi\rangle$?'
+    answer: '$4$'
+    wrong: ['$2$', '$8$', '$1$']
+    explanation: 'Tangens ma okres $\pi$, a przedział ma długość $4\pi$. Pierwsze rozwiązanie to $\frac{\pi}{4}$.'
+
+  - id: trigonometric-functions-12
+    level: 2
+    question: 'Wiadomo, że $\cos\alpha = \frac{1}{3}$. Ile wynosi $\cos 2\alpha$?'
+    answer: '$-\frac{7}{9}$'
+    wrong: ['$\frac{2}{3}$', '$\frac{7}{9}$', '$-\frac{8}{9}$']
+    explanation: '$\cos 2\alpha = 2\cos^2\alpha - 1 = \frac{2}{9} - 1 = -\frac{7}{9}$.'
+
+  - id: trigonometric-functions-26
+    level: 2
+    question: 'Która funkcja jest parzysta?'
+    answer: '$y = \cos x$'
+    wrong:
+      - '$y = \sin x$'
+      - '$y = \operatorname{tg} x$'
+      - '$y = \sin 2x$'
+    explanation: '$\cos(-x) = \cos x$, więc wykres jest symetryczny względem osi $y$. Pozostałe funkcje są nieparzyste.'
+
+  - id: trigonometric-functions-14
+    level: 2
+    question: 'Wiadomo, że $\operatorname{tg}\alpha = 2$ i $\operatorname{tg}\beta = 3$. Ile wynosi $\operatorname{tg}(\alpha + \beta)$?'
+    answer: '$-1$'
+    wrong: ['$1$', '$5$', '$\frac{5}{7}$']
+    explanation: '$\frac{2 + 3}{1 - 2 \cdot 3} = \frac{5}{-5} = -1$. Tangensów nie wolno po prostu dodać.'
+
+  - id: trigonometric-functions-15
+    level: 2
+    question: 'Rozwiąż nierówność $\sin x > \frac{1}{2}$ w przedziale $\langle 0, 2\pi\rangle$.'
+    answer: '$\left(\frac{\pi}{6}, \frac{5\pi}{6}\right)$'
+    wrong: ['$\left(\frac{\pi}{6}, \frac{\pi}{2}\right)$', '$\left(\frac{\pi}{3}, \frac{2\pi}{3}\right)$', '$\left(\frac{\pi}{6}, 2\pi\right)$']
+    explanation: 'Sinus równa się $\frac{1}{2}$ dla $\frac{\pi}{6}$ i $\frac{5\pi}{6}$. Między nimi wykres leży wyżej.'
+
+  - id: trigonometric-functions-16
+    level: 3
+    question: 'Jaka jest największa wartość funkcji $f(x) = \sin x + \sqrt{3}\cos x$?'
+    answer: '$2$'
+    wrong: ['$1 + \sqrt{3}$', '$\sqrt{3}$', '$4$']
+    explanation: '$f(x) = 2\sin\left(x + \frac{\pi}{3}\right)$. Sinus i cosinus nie osiągają 1 dla tego samego $x$, więc nie dodajemy maksimów.'
+
+  - id: trigonometric-functions-17
+    level: 3
+    question: 'Ile rozwiązań ma równanie $2\cos^2 x + \cos x - 1 = 0$ w przedziale $\langle 0, 2\pi\rangle$?'
+    answer: '$3$'
+    wrong: ['$4$', '$2$', '$1$']
+    explanation: 'Dla $t = \cos x$ mamy $t = \frac{1}{2}$ lub $t = -1$. Pierwsza wartość daje dwa kąty, a druga tylko $\pi$.'
+
+  - id: trigonometric-functions-18
+    level: 3
+    question: 'Rozwiąż równanie $\sin 2x = \cos x$ w przedziale $\langle 0, \pi\rangle$.'
+    answer: '$x = \frac{\pi}{6}$, $\frac{\pi}{2}$ lub $\frac{5\pi}{6}$'
+    wrong: ['$x = \frac{\pi}{6}$ lub $x = \frac{5\pi}{6}$', '$x = \frac{\pi}{6}$ lub $x = \frac{\pi}{2}$', '$x = \frac{\pi}{3}$, $\frac{\pi}{2}$ lub $\frac{2\pi}{3}$']
+    explanation: '$\cos x(2\sin x - 1) = 0$. Podzielenie przez $\cos x$ gubi rozwiązanie $\frac{\pi}{2}$.'
+
+  - id: trigonometric-functions-19
+    level: 3
+    question: 'Wiadomo, że $\sin\alpha + \cos\alpha = \frac{1}{2}$. Ile wynosi $\sin 2\alpha$?'
+    answer: '$-\frac{3}{4}$'
+    wrong: ['$\frac{3}{4}$', '$\frac{1}{4}$', '$-\frac{3}{8}$']
+    explanation: 'Po podniesieniu do kwadratu: $1 + 2\sin\alpha\cos\alpha = \frac{1}{4}$, więc $\sin 2\alpha = -\frac{3}{4}$.'
+
+  - id: trigonometric-functions-20
+    level: 3
+    question: 'Któremu wyrażeniu jest równe $\cos^4 x - \sin^4 x$?'
+    answer: '$\cos 2x$'
+    wrong: ['$1$', '$\sin 2x$', '$\cos 4x$']
+    explanation: 'To $(\cos^2 x - \sin^2 x)(\cos^2 x + \sin^2 x)$, a drugi czynnik jest równy 1.'
+
+  - id: trigonometric-functions-21
+    level: 3
+    question: 'Oblicz $\cos 20° \cdot \cos 40° \cdot \cos 80°$.'
+    answer: '$\frac{1}{8}$'
+    wrong: ['$\frac{1}{4}$', '$\frac{1}{2}$', '$\frac{\sqrt{3}}{8}$']
+    explanation: 'Mnożymy i dzielimy przez $8\sin 20°$, a potem trzy razy stosujemy $2\sin\alpha\cos\alpha = \sin 2\alpha$. Wychodzi $\frac{\sin 160°}{8\sin 20°} = \frac{1}{8}$.'
+
+  - id: trigonometric-functions-22
+    level: 2
+    question: 'Który wzór opisuje wykres z rysunku?'
+    figure:
+      alt: 'Sinusoida o wartościach od -1 do 1. Między zerem a 2π mieszczą się dwa pełne okresy, a na prawo od zera wykres rośnie'
+      box: [-3.6, -2, 7, 2]
+      ratio: 0.55
+      axes: [x, 'y']
+      step: [0, 1]
+      draw:
+        - { plot: 'sin(2*x)' }
+        - { line: [[-3.14, -1.4], [-3.14, 1.3]], tone: muted, dash: true }
+        - { text: [-3.14, -1.7], is: '−π' }
+        - { line: [[3.14, -1.4], [3.14, 1.3]], tone: muted, dash: true }
+        - { text: [3.14, -1.7], is: 'π' }
+        - { line: [[6.28, -1.4], [6.28, 1.3]], tone: muted, dash: true }
+        - { text: [6.28, -1.7], is: '2π' }
+    answer: '$y = \sin 2x$'
+    wrong: ['$y = 2\sin x$', '$y = \sin\frac{x}{2}$', '$y = \sin(x + 2)$']
+    explanation: 'Wartości są od $-1$ do 1, a okres to $\pi$, czyli dwa razy krótszy niż zwykle. Wzór $2\sin x$ rozciągałby wykres w pionie.'
+
+  - id: trigonometric-functions-23
+    level: 2
+    question: 'Który wzór opisuje wykres z rysunku?'
+    figure:
+      alt: 'Sinusoida o wartościach od -1 do 1 i okresie 2π. W zerze ma wartość -1, a potem rośnie i przecina oś x w połowie drogi od 0 do π'
+      box: [-3.6, -2, 7, 2]
+      ratio: 0.55
+      axes: [x, 'y']
+      step: [0, 1]
+      draw:
+        - { plot: 'sin(x - 1.570796)' }
+        - { line: [[-3.14, -1.4], [-3.14, 1.3]], tone: muted, dash: true }
+        - { text: [-3.14, -1.7], is: '−π' }
+        - { line: [[3.14, -1.4], [3.14, 1.3]], tone: muted, dash: true }
+        - { text: [3.14, -1.7], is: 'π' }
+        - { line: [[6.28, -1.4], [6.28, 1.3]], tone: muted, dash: true }
+        - { text: [6.28, -1.7], is: '2π' }
+        - { dot: [1.57, 0] }
+        - { line: [[1.57, -1.4], [1.57, 1.3]], tone: muted, dash: true }
+        - { text: [1.57, -1.7], is: 'π/2' }
+    answer: '$y = \sin\left(x - \frac{\pi}{2}\right)$'
+    wrong: ['$y = \sin\left(x + \frac{\pi}{2}\right)$', '$y = \sin x - \frac{\pi}{2}$', '$y = \sin x - 1$']
+    explanation: 'Sinusoida jest przesunięta o $\frac{\pi}{2}$ w prawo, a to zapisujemy z minusem. Dla $x = 0$ wartość to $\sin\left(-\frac{\pi}{2}\right) = -1$.'
+
+  - id: trigonometric-functions-24
+    level: 2
+    question: 'Ile rozwiązań ma równanie $f(x) = 1$ w przedziale $\langle 0, 2\pi\rangle$?'
+    figure:
+      alt: 'Wykres funkcji f to sinusoida o wartościach od -1 do 2 i okresie π. Dla zera wartość to 0,5, a potem wykres rośnie'
+      box: [-3.6, -2, 7, 3]
+      ratio: 0.6
+      axes: [x, 'y']
+      step: [0, 1]
+      draw:
+        - { plot: '1.5*sin(2*x) + 0.5' }
+        - { line: [[-3.14, -1.4], [-3.14, 1.3]], tone: muted, dash: true }
+        - { text: [-3.14, -1.7], is: '−π' }
+        - { line: [[3.14, -1.4], [3.14, 1.3]], tone: muted, dash: true }
+        - { text: [3.14, -1.7], is: 'π' }
+        - { line: [[6.28, -1.4], [6.28, 1.3]], tone: muted, dash: true }
+        - { text: [6.28, -1.7], is: '2π' }
+    answer: '$4$'
+    wrong: ['$2$', '$6$', '$3$']
+    explanation: 'Prosta $y = 1$ przecina każdą z dwóch górnych fal między 0 a $2\pi$ po dwa razy. Fala na lewo od zera jest poza przedziałem.'
+
+  - id: trigonometric-functions-27
+    level: 3
+    question: 'Ile rozwiązań ma równanie $\sin 2x = \sin x$ w przedziale $\langle 0, 2\pi)$?'
+    answer: '4'
+    wrong: ['2', '3', '5']
+    explanation: '$\sin x(2\cos x - 1) = 0$. Z pierwszego czynnika: $0$ i $\pi$, z drugiego: $\frac{\pi}{3}$ i $\frac{5\pi}{3}$. Dzielenie przez $\sin x$ gubi dwa rozwiązania.'
+
+generators:
+  - id: trigonometric-functions-radians
+    params: {}
+    variants:
+      - { t: '\frac{\pi}{6}', d: 30, l: 1, m: 6 }
+      - { t: '\frac{\pi}{5}', d: 36, l: 1, m: 5 }
+      - { t: '\frac{\pi}{4}', d: 45, l: 1, m: 4 }
+      - { t: '\frac{\pi}{3}', d: 60, l: 1, m: 3 }
+      - { t: '\frac{2\pi}{5}', d: 72, l: 2, m: 5 }
+      - { t: '\frac{2\pi}{3}', d: 120, l: 2, m: 3 }
+      - { t: '\frac{3\pi}{4}', d: 135, l: 3, m: 4 }
+      - { t: '\frac{5\pi}{6}', d: 150, l: 5, m: 6 }
+      - { t: '\frac{7\pi}{6}', d: 210, l: 7, m: 6 }
+      - { t: '\frac{5\pi}{4}', d: 225, l: 5, m: 4 }
+      - { t: '\frac{4\pi}{3}', d: 240, l: 4, m: 3 }
+      - { t: '\frac{5\pi}{3}', d: 300, l: 5, m: 3 }
+      - { t: '\frac{11\pi}{6}', d: 330, l: 11, m: 6 }
+    question: 'Ile stopni ma kąt $<t>$?'
+    answer: d
+    wrong: [d + 30, d + 15, 360 - d, d - 15]
+    option: '$<value>°$'
+    explanation: '$\pi$ to $180°$, więc $\frac{<l> \cdot 180°}{<m>} = <d>°$.'
+
+  - id: trigonometric-functions-zeros
+    params: { k: [2, 14] }
+    compute: { d: 2*k, w: 2*k + 1 }
+    question: 'Ile rozwiązań ma równanie $\sin <k>x = 0$ w przedziale $\langle 0, 2\pi\rangle$?'
+    answer: w
+    wrong: [d, k, k + 1, 2*d]
+    option: '$<value>$'
+    explanation: '$<k>x = m\pi$, więc rozwiązania są co $\frac{\pi}{<k>}$. W przedziale mieści się $<d>$ takich odcinków, a końców jest o jeden więcej: <w>.'
+
+  - id: trigonometric-functions-maximum
+    params: { a: [2, 9], b: [1, 9] }
+    compute: { w: a + b }
+    question: 'Jaka jest największa wartość funkcji $f(x) = <b> - <a>\cos 3x$?'
+    answer: w
+    wrong: [b - a, b, a, 3*a + b, b + 1]
+    option: '$<value>$'
+    explanation: 'Największa wartość jest wtedy, gdy $\cos 3x = -1$: $<b> + <a> = <w>$. Trójka przy $x$ zmienia tylko okres.'
+
+  - id: trigonometric-functions-arc
+    params: { m: [2, 9] }
+    variants:
+      - { k: 1, n: 2, t: '\frac{\pi}{2}' }
+      - { k: 1, n: 3, t: '\frac{\pi}{3}' }
+      - { k: 2, n: 3, t: '\frac{2\pi}{3}' }
+      - { k: 3, n: 4, t: '\frac{3\pi}{4}' }
+      - { k: 1, n: 6, t: '\frac{\pi}{6}' }
+      - { k: 5, n: 6, t: '\frac{5\pi}{6}' }
+    compute: { r: n*m, w: k*m }
+    question: 'Okrąg ma promień $<r>$. Jaką długość ma łuk oparty na kącie środkowym $<t>$?'
+    answer: w
+    wrong: [2*w, k*r, w + 1, 4*w]
+    option: '$<value>\pi$'
+    explanation: 'Długość łuku to kąt w radianach razy promień: $<t> \cdot <r> = <w>\pi$.'
+
+  - id: trigonometric-functions-amplitude-from-graph
+    params: { a: [1, 3], c: [-2, 2] }
+    require: c
+    compute: { g: a + c, l: c - a }
+    question: 'Na rysunku jest wykres funkcji $f(x) = a\sin x + c$, gdzie $a > 0$. Ile wynosi $a$?'
+    figure:
+      alt: 'Sinusoida o największej wartości <g> i najmniejszej <l>'
+      box: [-3.6, -5, 7, 5]
+      ratio: 0.75
+      axes: [x, 'y']
+      step: [0, 1]
+      draw:
+        - { plot: '<a>*sin(x) + <c>' }
+    answer: a
+    wrong: [g, 2*a, a + 1, 2*a + c, a + 2, g + 1, 2*(a + c)]
+    option: '$<value>$'
+    explanation: 'Amplituda to połowa odległości między największą a najmniejszą wartością, czyli od $<l>$ do $<g>$. Wykres jest przesunięty o $c = <c>$.'

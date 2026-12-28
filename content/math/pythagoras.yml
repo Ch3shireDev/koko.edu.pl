@@ -1,0 +1,284 @@
+title: Twierdzenie Pitagorasa
+description: Boki trójkąta prostokątnego, przekątne, wysokości i odległości.
+icon: 📐
+requires:
+  - powers
+
+examples:
+  - title: Szukamy przeciwprostokątnej
+    for: [pythagoras-02, pythagoras-06, pythagoras-07, pythagoras-08, pythagoras-hypotenuse, pythagoras-shortcut-figure]
+    problem: Przyprostokątne mają długości 6 i 8. Jak długa jest przeciwprostokątna?
+    steps:
+      - 'Kwadrat przeciwprostokątnej to suma kwadratów przyprostokątnych: $c^2 = 6^2 + 8^2$.'
+      - 'Liczymy: $c^2 = 36 + 64 = 100$.'
+      - 'Pierwiastkujemy: $c = \sqrt{100} = 10$.'
+    try:
+      problem: Przyprostokątne mają długości 5 i 12. Jak długa jest przeciwprostokątna?
+      steps:
+        - $c^2 = 25 + 144 = 169$
+        - $c = \sqrt{169} = \boxed{?}$
+      answer: '13'
+      wrong:
+        - '17'
+        - '169'
+        - '7'
+      explanation: $13 \cdot 13 = 169$. Samych długości nie dodajemy.
+
+  - title: Szukamy przyprostokątnej
+    for: [pythagoras-01, pythagoras-leg, pythagoras-isosceles-figure]
+    problem: Przeciwprostokątna ma długość 17, a jedna przyprostokątna 8. Jak długa jest druga?
+    steps:
+      - 'Znamy najdłuższy bok, więc odejmujemy: $b^2 = 17^2 - 8^2$.'
+      - 'Liczymy: $b^2 = 289 - 64 = 225$.'
+      - 'Pierwiastkujemy: $b = \sqrt{225} = 15$.'
+    try:
+      problem: Przeciwprostokątna ma długość 25, a jedna przyprostokątna 7. Jak długa jest druga?
+      steps:
+        - $b^2 = 625 - 49 = 576$
+        - $b = \sqrt{576} = \boxed{?}$
+      answer: '24'
+      wrong:
+        - '18'
+        - '26'
+        - '32'
+      explanation: $24 \cdot 24 = 576$. Przyprostokątna musi być krótsza od 25.
+
+tasks:
+  - id: pythagoras-01
+    level: 1
+    question: Drabina o długości 5 m stoi 3 m od ściany. Jak wysoko sięga?
+    answer: 4 m
+    wrong:
+      - 2 m
+      - 8 m
+      - $\sqrt{34}$ m
+    explanation: 'Drabina to przeciwprostokątna: $5^2 - 3^2 = 25 - 9 = 16$, więc sięga na 4 m.'
+
+  - id: pythagoras-02
+    level: 2
+    question: 'Przekątna kwadratu o boku 6 ma długość:'
+    answer: $6\sqrt{2}$
+    wrong:
+      - $12$
+      - $6\sqrt{3}$
+      - $36$
+    explanation: $6^2 + 6^2 = 72$, a $\sqrt{72} = 6\sqrt{2}$.
+
+  - id: pythagoras-03
+    level: 3
+    question: 'Wysokość trójkąta równobocznego o boku 8 ma długość:'
+    answer: $4\sqrt{3}$
+    wrong:
+      - $4\sqrt{2}$
+      - $8\sqrt{3}$
+      - $4$
+    explanation: 'Wysokość dzieli podstawę na połowy: $8^2 - 4^2 = 48$, a $\sqrt{48} = 4\sqrt{3}$.'
+
+  - id: pythagoras-04
+    level: 2
+    question: Czy trójkąt o bokach 6, 8 i 11 jest prostokątny?
+    answer: false
+    explanation: $6^2 + 8^2 = 100$, a $11^2 = 121$. Wyniki są różne.
+
+  - id: pythagoras-05
+    level: 1
+    question: Czy trójkąt o bokach 9, 12 i 15 jest prostokątny?
+    answer: true
+    explanation: $9^2 + 12^2 = 81 + 144 = 225 = 15^2$.
+
+  - id: pythagoras-06
+    level: 2
+    question: 'Przyprostokątne mają długości 1 i 2. Przeciwprostokątna ma długość:'
+    answer: $\sqrt{5}$
+    wrong:
+      - $3$
+      - $\sqrt{3}$
+      - $5$
+    explanation: $1^2 + 2^2 = 5$, więc przeciwprostokątna to $\sqrt{5}$.
+
+  - id: pythagoras-07
+    level: 3
+    question: 'Odległość między punktami $(1, 2)$ i $(4, 6)$ to:'
+    answer: $5$
+    wrong:
+      - $7$
+      - $25$
+      - $\sqrt{7}$
+    explanation: Różnice współrzędnych to 3 i 4, więc $\sqrt{3^2 + 4^2} = 5$.
+
+  - id: pythagoras-08
+    level: 3
+    question: 'Przekątne rombu mają długości 6 i 8. Bok rombu ma długość:'
+    answer: $5$
+    wrong:
+      - $7$
+      - $10$
+      - $14$
+    explanation: 'Przekątne przecinają się w połowie pod kątem prostym: $3^2 + 4^2 = 25$, więc bok to 5.'
+
+  - id: pythagoras-09
+    level: 1
+    question: 'Przeciwprostokątna to bok, który leży:'
+    answer: naprzeciw kąta prostego
+    wrong:
+      - przy kącie prostym
+      - naprzeciw kąta ostrego
+      - na dole rysunku
+    explanation: Przeciwprostokątna leży naprzeciw kąta prostego i jest najdłuższym bokiem.
+
+  - id: pythagoras-12
+    level: 3
+    question: 'Trójkąt prostokątny ma boki 6, 8 i 10. Jaką długość ma wysokość opuszczona na najdłuższy bok?'
+    answer: '$4{,}8$'
+    wrong:
+      - '$2{,}4$'
+      - '$5$'
+      - '$7$'
+    explanation: 'Pole to $\frac{6 \cdot 8}{2} = 24$, a także $\frac{10 \cdot h}{2}$. Stąd $h = 4{,}8$.'
+
+  - id: pythagoras-11
+    level: 2
+    question: 'Na bokach trójkąta zbudowano kwadraty. Jakie pole ma ten ze znakiem zapytania?'
+    figure:
+      alt: 'Trójkąt prostokątny z kwadratami na bokach. Kwadrat na przeciwprostokątnej ma pole 100, na jednej przyprostokątnej 36, a na drugiej jest znak zapytania'
+      box: [-14, -8.4, 18, 14.4]
+      draw:
+        - { area: [[0, 0], [8, 0], [0, 6]] }
+        - { line: [[0, 0], [8, 0], [8, -8], [0, -8], [0, 0]] }
+        - { line: [[0, 0], [0, 6], [-6, 6], [-6, 0], [0, 0]] }
+        - { line: [[8, 0], [0, 6], [6, 14], [14, 8], [8, 0]] }
+        - { angle: [[8, 0], [0, 0], [0, 6]] }
+        - { text: [7, 7], is: '100' }
+        - { text: [-3, 3], is: '36' }
+        - { text: [4, -4], is: '?' }
+    answer: '64'
+    wrong: ['136', '8', '32']
+    explanation: 'Pole kwadratu na przeciwprostokątnej to suma dwóch pozostałych, więc $100 - 36 = 64$. Liczba 8 to bok tego kwadratu.'
+
+  - id: pythagoras-13
+    level: 2
+    question: 'Romb ma obwód 40 cm, a jedna z jego przekątnych 12 cm. Jaką długość ma druga?'
+    answer: '16 cm'
+    wrong: ['8 cm', '14 cm', '20 cm']
+    explanation: 'Bok ma 10 cm. Połowy przekątnych i bok tworzą trójkąt prostokątny: $\sqrt{10^2 - 6^2} = 8$. Cała przekątna to 16 cm.'
+
+  - id: pythagoras-14
+    level: 3
+    question: 'Obwód trójkąta równoramiennego to 32 cm, a ramię jest o 2 cm krótsze od podstawy. Jakie ma pole?'
+    answer: '48 cm²'
+    wrong: ['40 cm²', '60 cm²', '96 cm²']
+    explanation: '$x + 2(x - 2) = 32$, więc podstawa ma 12 cm, a ramię 10 cm. Wysokość: $\sqrt{10^2 - 6^2} = 8$. Pole: $\frac{12 \cdot 8}{2} = 48$.'
+
+  - id: pythagoras-15
+    level: 3
+    question: 'Trapez równoramienny ma ramiona po 10 cm, wysokość 8 cm i krótszą podstawę 5 cm. Jakie ma pole?'
+    answer: '88 cm²'
+    wrong: ['64 cm²', '96 cm²', '176 cm²']
+    explanation: 'Z każdej strony dłuższa podstawa wystaje o $\sqrt{10^2 - 8^2} = 6$ cm, więc ma $5 + 2 \cdot 6 = 17$ cm. Pole: $\frac{(5 + 17) \cdot 8}{2} = 88$.'
+
+  - id: pythagoras-16
+    level: 3
+    question: 'Oba trójkąty na rysunku są prostokątne i równoramienne, a $|BD| = \sqrt{8}$. Jaki obwód ma czworokąt $ABCD$?'
+    figure:
+      alt: 'Czworokąt ABCD z przekątną BD. Kąt przy A w trójkącie ABD jest prosty, a w trójkącie BCD prosty jest kąt przy D'
+      box: [-0.7, -0.6, 4.7, 2.7]
+      draw:
+        - { area: [[0, 0], [0, 2], [4, 2], [2, 0]] }
+        - { line: [[0, 0], [0, 2], [4, 2], [2, 0], [0, 0]] }
+        - { line: [[0, 2], [2, 0]] }
+        - { angle: [[0, 2], [0, 0], [2, 0]] }
+        - { angle: [[0, 2], [2, 0], [4, 2]] }
+        - { text: [-0.3, -0.25], is: A }
+        - { text: [-0.3, 2.25], is: B }
+        - { text: [4.3, 2.25], is: C }
+        - { text: [2.1, -0.3], is: D }
+    answer: '$8 + 2\sqrt{2}$'
+    wrong: ['$8$', '$8 + 4\sqrt{2}$', '$4 + 4\sqrt{2}$']
+    explanation: '$|BD|$ to przekątna kwadratu o boku 2, więc $|AB| = |AD| = 2$. W drugim trójkącie $|CD| = \sqrt{8} = 2\sqrt{2}$ i $|BC| = \sqrt{8 + 8} = 4$. Razem $8 + 2\sqrt{2}$.'
+
+  - id: pythagoras-17
+    level: 2
+    question: 'Ze schroniska do wieży idzie się 6 km na północ i 8 km na wschód, a muzeum stoi 10 km na zachód od schroniska. Czy w linii prostej z muzeum do wieży jest 20 km?'
+    answer: 'nie'
+    wrong: ['tak']
+    reason:
+      answer: 'schronisko nie leży na odcinku od muzeum do wieży'
+      wrong: ['schronisko leży bliżej muzeum niż wieży', 'schronisko leży w połowie drogi, a każda część ma 10 km']
+    explanation: 'Do wieży jest ze schroniska $\sqrt{6^2 + 8^2} = 10$ km, ale nie dokładnie na wschód. Prosta droga z muzeum ma $\sqrt{18^2 + 6^2} \approx 19$ km.'
+
+generators:
+  - id: pythagoras-hypotenuse
+    params: { k: [ 1, 4 ] }
+    variants:
+      - { p: '3', q: '4', r: '5' }
+      - { p: '5', q: '12', r: '13' }
+      - { p: '8', q: '15', r: '17' }
+      - { p: '7', q: '24', r: '25' }
+    compute: { a: p*k, b: q*k, c: r*k, s: a*a + b*b }
+    question: Przyprostokątne trójkąta mają długości $<a>$ i $<b>$. Jaką długość ma przeciwprostokątna?
+    answer: c
+    wrong: [ a + b, c + 1, c - 1, c + 2 ]
+    option: $<value>$
+    explanation: $<a>^2 + <b>^2 = <s>$, a $\sqrt{<s>} = <c>$.
+
+  - id: pythagoras-leg
+    params: { k: [ 1, 4 ] }
+    variants:
+      - { p: '3', q: '4', r: '5' }
+      - { p: '5', q: '12', r: '13' }
+      - { p: '8', q: '15', r: '17' }
+      - { p: '7', q: '24', r: '25' }
+    compute: { a: p*k, b: q*k, c: r*k, s: b*b }
+    question: Przeciwprostokątna ma długość $<c>$, a jedna z przyprostokątnych $<a>$. Jaką długość ma druga?
+    answer: b
+    wrong: [ c - a, b + 1, b - 1, b + 2 ]
+    option: $<value>$
+    explanation: $<c>^2 - <a>^2 = <s>$, a $\sqrt{<s>} = <b>$.
+
+  - id: pythagoras-shortcut-figure
+    params: { m: [1, 5] }
+    variants:
+      - { x: 3, y: 4, z: 5 }
+      - { x: 5, y: 12, z: 13 }
+      - { x: 8, y: 15, z: 17 }
+      - { x: 20, y: 21, z: 29 }
+    compute: { a: 10*m*y, b: 10*m*x, c: 10*m*z, s: a + b, w: s - c }
+    question: 'O ile metrów krótsza jest ścieżka na skos od drogi wzdłuż boków trawnika?'
+    figure:
+      alt: Prostokątny trawnik o bokach <a> m i <b> m. Przerywana ścieżka łączy przeciwległe rogi
+      box: ['-0.05*y', '-0.17*y', 1.35*y, x + 0.03*y]
+      draw:
+        - { area: [[0, 0], ['y', 0], ['y', x], [0, x]] }
+        - { line: [[0, 0], ['y', x]], dash: true }
+        - { text: [y/2, '-0.1*y'], is: '<a> m' }
+        - { text: [1.14*y, x/2], is: '<b> m' }
+    answer: w
+    wrong: [c, c - a, c - b, a - b, w + 10]
+    option: '<value> m'
+    explanation: 'Ścieżka na skos ma $\sqrt{<a>^2 + <b>^2} = <c>$ m, a boki razem $<s>$ m. Różnica: $<s> - <c> = <w>$ m.'
+
+  - id: pythagoras-isosceles-figure
+    params: { m: [1, 3] }
+    variants:
+      - { x: 3, y: 4, z: 5 }
+      - { x: 4, y: 3, z: 5 }
+      - { x: 5, y: 12, z: 13 }
+      - { x: 12, y: 5, z: 13 }
+      - { x: 8, y: 15, z: 17 }
+      - { x: 15, y: 8, z: 17 }
+    compute: { a: m*x, w: m*y, c: m*z, b: 2*a }
+    question: 'Jaką wysokość ma ten trójkąt równoramienny?'
+    figure:
+      alt: Trójkąt równoramienny o podstawie <b> cm i ramionach <c> cm. Przerywana linia to wysokość opuszczona na podstawę
+      box: ['-x - 0.5*z', '-0.25*z', x + 0.5*z, y + 0.05*z]
+      ratio: 
+      draw:
+        - { area: [['-x', 0], [x, 0], [0, 'y']] }
+        - { line: [[0, 0], [0, 'y']], dash: true }
+        - { angle: [[x, 0], [0, 0], [0, 'y']], tone: muted }
+        - { text: [0, '-0.14*z'], is: '<b> cm' }
+        - { text: [x/2 + 0.21*z, 0.5*y + 0.1*z], is: '<c> cm' }
+    answer: w
+    wrong: [c - a, a, w + 1, w - 1, w + 2]
+    option: '<value> cm'
+    explanation: 'Wysokość dzieli podstawę na połowy po $<a>$ cm: $\sqrt{<c>^2 - <a>^2} = <w>$ cm.'

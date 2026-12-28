@@ -1,0 +1,327 @@
+title: Bakterie i archeowce
+description: Budowa ściany, odżywianie, oddychanie, zmienność i choroby.
+icon: 🧫
+
+examples:
+  - title: Ile bakterii było w próbce
+    for: [prokaryotes-cfu]
+    problem: Próbkę rozcieńczono 100 razy i wysiano 1 ml na pożywkę. Wyrosło 20 kolonii. Ile bakterii było w 1 ml próbki przed rozcieńczeniem?
+    steps:
+      - Każda kolonia powstała z jednej komórki, więc w 1 ml rozcieńczenia było 20 bakterii.
+      - 'Przed rozcieńczeniem było ich 100 razy więcej: $20 \cdot 100 = 2000$.'
+    try:
+      problem: Próbkę rozcieńczono 1000 razy i wysiano 1 ml. Wyrosło 30 kolonii. Ile bakterii było w 1 ml próbki?
+      steps:
+        - W 1 ml rozcieńczenia było 30 bakterii.
+        - 'W próbce: $30 \cdot 1000 = \boxed{?}$'
+      answer: 30 000
+      wrong:
+        - '1030'
+        - '3000'
+        - 300 000
+      explanation: Rozcieńczenie 1000 razy oznacza, że w próbce było 1000 razy więcej bakterii.
+
+tasks:
+  - id: prokaryotes-23
+    level: 1
+    question: 'W kropli wody z jednej strony umieszczono cukier. Bakterie z rzęskami zgromadziły się przy nim, a taki sam szczep bez rzęsek pozostał rozproszony. Do czego służą rzęski?'
+    answer: 'do płynięcia w stronę pokarmu'
+    wrong:
+      - 'do trawienia cukru poza komórką'
+      - 'do przyłączania cukru do DNA'
+      - 'do osłony komórki przed cukrem'
+    explanation: 'Szczepy różnią się tylko rzęskami, a skutkiem jest brak ruchu. Podążanie za substancją chemiczną to chemotaksja.'
+
+  - id: prokaryotes-02
+    level: 1
+    question: Po barwieniu metodą Grama jedne bakterie są fioletowe, a drugie różowe. Które są różowe?
+    answer: Gram-ujemne, z cienką warstwą mureiny
+    wrong:
+      - Gram-dodatnie, z grubą warstwą mureiny
+      - Gram-ujemne, z grubą warstwą mureiny
+      - Gram-dodatnie, bez ściany komórkowej
+    explanation: Cienka mureina nie zatrzymuje fioletowego kompleksu przy odbarwianiu alkoholem, więc widać różowy barwnik kontrastowy.
+
+  - id: prokaryotes-03
+    level: 1
+    question: Bakterie nitryfikacyjne utleniają amoniak i z uzyskanej energii budują związki organiczne z $CO_2$. Jak się odżywiają?
+    answer: chemoautotroficznie
+    wrong:
+      - fotoautotroficznie
+      - heterotroficznie jako pasożyty
+      - heterotroficznie jako saprobionty
+    explanation: Energia pochodzi z utleniania związku nieorganicznego, a węgiel z $CO_2$.
+
+  - id: prokaryotes-04
+    level: 1
+    question: Pod mikroskopem widać kuliste bakterie ułożone w długie łańcuszki. Co to za forma?
+    answer: paciorkowce
+    wrong:
+      - gronkowce
+      - krętki
+      - laseczki
+    explanation: Ziarenkowce w łańcuszkach to paciorkowce, a w nieregularnych gronach gronkowce.
+
+  - id: prokaryotes-05
+    level: 1
+    question: Ktoś skaleczył się brudnym narzędziem i po kilku dniach ma bolesne skurcze mięśni, zaczynające się od szczęki. Na jaką chorobę to wskazuje?
+    answer: tężec
+    wrong:
+      - gruźlicę
+      - boreliozę
+      - salmonellozę
+    explanation: Laseczki tężca żyją w głębokiej ranie bez tlenu i wydzielają toksynę, która wywołuje skurcze.
+
+  - id: prokaryotes-06
+    level: 1
+    question: Które zakażenie bakteryjne przenosi się głównie drogą płciową?
+    answer: rzeżączka
+    wrong:
+      - gruźlica
+      - tężec
+      - salmonelloza
+    explanation: Rzeżączkę wywołuje dwoinka. Podobnie szerzy się kiła, dlatego warto używać prezerwatywy i badać się.
+
+  - id: prokaryotes-07
+    level: 2
+    question: Penicylina blokuje tworzenie wiązań w mureinie. Dlaczego nie szkodzi komórkom człowieka?
+    answer: Nie mają ściany z mureiny
+    wrong:
+      - Mają grubszą ścianę z mureiny
+      - Rozkładają ją rybosomami
+      - Mają jądro, które ją zatrzymuje
+    explanation: Lek działa na strukturę, której nasze komórki nie mają. Na bakterie bez mureiny też nie zadziała.
+
+  - id: prokaryotes-08
+    level: 2
+    question: Rolnik długo trzyma pole zalane wodą. W glebie bez tlenu ubywa azotanów, a do powietrza ulatuje $N_2$. Jak bakterie używają azotanów?
+    answer: jako akceptora elektronów zamiast tlenu
+    wrong:
+      - jako źródła energii zamiast glukozy
+      - jako budulca ściany zamiast mureiny
+      - jako źródła węgla zamiast $CO_2$
+    explanation: To denitryfikacja, rodzaj oddychania beztlenowego. Dla rolnika oznacza stratę nawozu.
+
+  - id: prokaryotes-09
+    level: 2
+    question: Do hodowli bakterii wrażliwych na antybiotyk dodano bakterie oporne. Po pewnym czasie oporne stały się także te pierwsze, choć nie wystąpiła nowa mutacja. Jak to możliwe?
+    answer: Dostały plazmid podczas koniugacji
+    wrong:
+      - Pobrały od nich odporne rybosomy
+      - Nauczyły się rozkładać antybiotyk
+      - Podzieliły się przez mejozę
+    explanation: Koniugacja przenosi geny między komórkami. Dlatego oporność może szybko objąć różne szczepy.
+
+  - id: prokaryotes-10
+    level: 2
+    question: Martwe bakterie z otoczką zmieszano z żywymi bez otoczki. Wśród żywych pojawiły się komórki z otoczką, a ich potomstwo też ją miało. Co się stało?
+    answer: Żywe bakterie pobrały DNA martwych
+    wrong:
+      - Martwe bakterie ożyły po zmieszaniu
+      - Żywe bakterie pobrały gotowe otoczki
+      - Żywe bakterie skopiowały białka martwych
+    explanation: To transformacja. Pobranie gotowej otoczki nie wyjaśniłoby, dlaczego dziedziczy ją potomstwo.
+
+  - id: prokaryotes-11
+    level: 2
+    question: Koniugację nazywa się procesem płciowym, ale nie rozmnażaniem. Dlaczego?
+    answer: Miesza geny, ale nie zwiększa liczby komórek
+    wrong:
+      - Zwiększa liczbę komórek, ale nie miesza genów
+      - Zachodzi tylko między komórkami archeowców
+      - Wymaga powstania gamet i ich połączenia
+    explanation: Po koniugacji nadal są dwie komórki, tylko jedna ma nowe geny. Bakterie rozmnażają się przez podział.
+
+  - id: prokaryotes-12
+    level: 2
+    question: Czym błona archeowców różni się od błony bakterii?
+    answer: Ma lipidy z wiązaniami eterowymi
+    wrong:
+      - Ma fosfolipidy z resztami cukrów prostych
+      - Składa się wyłącznie z białek
+      - Zawiera mureinę między warstwami
+    explanation: Wiązania eterowe i rozgałęzione łańcuchy są trwalsze od estrowych, co pomaga m.in. w gorących źródłach.
+
+  - id: prokaryotes-13
+    level: 2
+    question: W żołądku krowy archeowce wytwarzają metan z wodoru i $CO_2$. Kiedy mogą to robić?
+    answer: tylko w środowisku bez tlenu
+    wrong:
+      - tylko przy dostępie światła
+      - tylko w obecności azotanów
+      - tylko przy dużym stężeniu soli
+    explanation: Metanogeny są ścisłymi beztlenowcami. Ich metan przyczynia się do ocieplania klimatu.
+
+  - id: prokaryotes-14
+    level: 2
+    question: Zupę gotowano 10 minut i zostawiono szczelnie zamkniętą. Po tygodniu zepsuły ją bakterie. Co mogło przetrwać gotowanie?
+    answer: przetrwalniki laseczek
+    wrong:
+      - otoczki śluzowe bakterii
+      - komórki dzielących się pałeczek
+      - plazmidy bakterii Gram-ujemnych
+    explanation: Przetrwalniki znoszą wysoką temperaturę i suszę. Zabija je dopiero np. sterylizacja parą pod ciśnieniem w 121 °C.
+
+  - id: prokaryotes-15
+    level: 2
+    question: 'Na pożywce z bakteriami leżą krążki z antybiotykami. Strefy bez bakterii mają średnicę: A 0 mm, B 9 mm, C 24 mm. Średnica samego krążka to 6 mm, a przy A bakterie rosną do jego krawędzi. Co wynika z badania?'
+    answer: Bakterie są oporne na A, najwrażliwsze na C
+    wrong:
+      - Bakterie są oporne na C, najwrażliwsze na A
+      - Bakterie są tak samo wrażliwe na B i C
+      - Bakterie są oporne na A, B i C
+    explanation: Im szersza strefa, tym mocniej antybiotyk hamuje wzrost. Wybór leku zależy jeszcze od dawki i miejsca zakażenia.
+
+  - id: prokaryotes-16
+    level: 3
+    question: Lizozym rozkłada mureinę. Bakterie Gram-dodatnie potraktowano nim w wodzie destylowanej i w roztworze o stężeniu takim jak w komórce. Co zobaczysz?
+    answer: W wodzie pękną, w roztworze staną się kuliste
+    wrong:
+      - W wodzie staną się kuliste, w roztworze pękną
+      - W obu płynach pękną tak samo szybko
+      - W obu płynach zachowają swój pierwotny kształt
+    explanation: Ściana chroni przed pęknięciem i nadaje kształt. Bez niej woda napływa do komórki, chyba że stężenia są równe.
+
+  - id: prokaryotes-17
+    level: 3
+    question: Bakteria rośnie w ciemności na pożywce z jonami $Fe^{2+}$, solami mineralnymi i powietrzem, ale bez związków organicznych. Po usunięciu $Fe^{2+}$ przestaje rosnąć. Czym jest dla niej żelazo?
+    answer: źródłem energii, bo je utlenia
+    wrong:
+      - źródłem węgla do budowy cukrów
+      - akceptorem elektronów, bo je redukuje
+      - barwnikiem pochłaniającym światło
+    explanation: To chemoautotrof. Utlenia $Fe^{2+}$ do $Fe^{3+}$, a węgiel bierze z $CO_2$ z powietrza.
+
+  - id: prokaryotes-18
+    level: 3
+    question: Szczep A nie wytwarza histydyny, a szczep B nie wytwarza leucyny. Po zmieszaniu na pożywce bez obu aminokwasów wyrosło kilka kolonii. Żaden szczep osobno nie rośnie. Jaka jest najlepsza kontrola, że zadziałał kontakt komórek?
+    answer: hodowla A i B rozdzielonych filtrem, który przepuszcza DNA
+    wrong:
+      - hodowla A i B razem na pożywce z obu aminokwasami
+      - hodowla samego A na pożywce z dodatkiem histydyny
+      - hodowla A i B razem w wyższej temperaturze
+    explanation: Jeśli za filtrem kolonie nie powstają, potrzebny był kontakt, czyli koniugacja. Transformacja zaszłaby także przez filtr.
+
+  - id: prokaryotes-19
+    level: 3
+    question: Archeowce mają rybosomy 70S jak bakterie, ale ich geny kodujące rRNA są bardziej podobne do genów eukariontów. Jaki wniosek wyciągasz?
+    answer: Archeowce są bliżej spokrewnione z eukariontami
+    wrong:
+      - Archeowce są bliżej spokrewnione z bakteriami
+      - Archeowce powstały z eukariontów przez utratę jądra
+      - Archeowce, bakterie i eukarionty nie są spokrewnione
+    explanation: Wielkość rybosomu to cecha pierwotna. O pokrewieństwie lepiej mówią sekwencje.
+
+  - id: prokaryotes-20
+    level: 3
+    question: Naukowcy podali myszom antybiotyk o szerokim działaniu. Czas krzepnięcia ich krwi się wydłużył. Jakie jest najlepsze wyjaśnienie?
+    answer: Zginęły bakterie jelitowe, które wytwarzają witaminę K
+    wrong:
+      - Zginęły płytki krwi, które mają ścianę z mureiny
+      - Antybiotyk rozłożył białka odpowiedzialne za krzepnięcie
+      - Bakterie jelitowe zaczęły zużywać więcej wapnia
+    explanation: Witamina K jest potrzebna do wytwarzania czynników krzepnięcia. Płytki krwi nie mają ściany komórkowej.
+
+  - id: prokaryotes-21
+    level: 2
+    question: Penicylina działa tylko na komórki, które budują nową ścianę. W której fazie hodowli zabije największą część bakterii?
+    figure:
+      alt: 'Krzywa wzrostu bakterii w skali logarytmicznej. W fazie A liczba się nie zmienia, w fazie B szybko rośnie, w fazie C jest stała i najwyższa, w fazie D spada'
+      box: [-8, 0, 308, 180]
+      draw:
+        - { line: [[20, 10], [20, 175]], arrow: true }
+        - { line: [[20, 10], [298, 10]], arrow: true }
+        - { line: [[20, 38], [70, 40], [82, 48], [135, 130], [150, 138], [215, 138], [230, 130], [285, 75]], tone: accent }
+        - { line: [[76, 10], [76, 165]], dash: true, tone: muted }
+        - { line: [[142, 10], [142, 165]], dash: true, tone: muted }
+        - { line: [[222, 10], [222, 165]], dash: true, tone: muted }
+        - { text: [48, 100], is: A }
+        - { text: [94, 100], is: B }
+        - { text: [182, 100], is: C }
+        - { text: [240, 90], is: D }
+        - { text: [272, 24], is: czas }
+        - { text: [48, 172], is: liczba }
+    answer: w fazie B
+    wrong: [w fazie A, w fazie C, w fazie D]
+    explanation: W fazie B prawie wszystkie komórki intensywnie się dzielą i budują ścianę. W C jest ich najwięcej, ale brakuje pożywki i mało która się dzieli.
+
+  - id: prokaryotes-22
+    level: 2
+    question: 'Kropki to bakterie w pożywce, a tlen dociera tylko do jej górnej części. W której probówce jest bezwzględny beztlenowiec?'
+    figure:
+      alt: 'Cztery probówki. W A kropki są tylko u góry, w B tylko na dnie, w C wszędzie, ale najwięcej u góry, w D równomiernie w całej pożywce'
+      box: [-15, 0, 315, 200]
+      draw:
+        - { line: [[15, 190], [15, 30], [65, 30], [65, 190]] }
+        - { line: [[88, 190], [88, 30], [138, 30], [138, 190]] }
+        - { line: [[162, 190], [162, 30], [212, 30], [212, 190]] }
+        - { line: [[235, 190], [235, 30], [285, 30], [285, 190]] }
+        - { line: [[15, 172], [65, 172]], tone: muted }
+        - { line: [[88, 172], [138, 172]], tone: muted }
+        - { line: [[162, 172], [212, 172]], tone: muted }
+        - { line: [[235, 172], [285, 172]], tone: muted }
+        - { dot: [26, 160], tone: accent }
+        - { dot: [41, 163], tone: accent }
+        - { dot: [54, 158], tone: accent }
+        - { dot: [33, 148], tone: accent }
+        - { dot: [48, 147], tone: accent }
+        - { dot: [98, 41], tone: accent }
+        - { dot: [113, 40], tone: accent }
+        - { dot: [128, 43], tone: accent }
+        - { dot: [105, 54], tone: accent }
+        - { dot: [121, 55], tone: accent }
+        - { dot: [173, 161], tone: accent }
+        - { dot: [187, 164], tone: accent }
+        - { dot: [201, 159], tone: accent }
+        - { dot: [179, 148], tone: accent }
+        - { dot: [195, 147], tone: accent }
+        - { dot: [186, 110], tone: accent }
+        - { dot: [175, 75], tone: accent }
+        - { dot: [200, 48], tone: accent }
+        - { dot: [246, 158], tone: accent }
+        - { dot: [272, 146], tone: accent }
+        - { dot: [252, 125], tone: accent }
+        - { dot: [274, 108], tone: accent }
+        - { dot: [248, 90], tone: accent }
+        - { dot: [270, 70], tone: accent }
+        - { dot: [250, 50], tone: accent }
+        - { dot: [274, 42], tone: accent }
+        - { text: [40, 12], is: A }
+        - { text: [113, 12], is: B }
+        - { text: [187, 12], is: C }
+        - { text: [260, 12], is: D }
+    answer: w probówce B
+    wrong: [w probówce A, w probówce C, w probówce D]
+    explanation: Dla bezwzględnych beztlenowców tlen jest trujący, więc rosną tylko na dnie. Bakterie z C rosną z tlenem i bez, a z D tlen znoszą, ale go nie używają.
+
+  - id: prokaryotes-24
+    level: 2
+    question: 'Na jednej desce pokrojono surowego kurczaka, a zaraz potem sałatę. Kurczaka dobrze upieczono, a mimo to goście zachorowali na salmonellozę. Jak do tego doszło?'
+    answer: 'Bakterie z deski trafiły na sałatę'
+    wrong:
+      - 'Bakterie przetrwały pieczenie w kurczaku'
+      - 'Przetrwalniki pałeczek wykiełkowały w piecu'
+      - 'Bakterie powstały z soku sałaty'
+    explanation: 'Sałaty nikt nie ogrzewał, więc bakterie z surowego mięsa przeżyły. Pałeczki Salmonella nie tworzą przetrwalników i giną podczas pieczenia.'
+
+generators:
+  - id: prokaryotes-cfu
+    params:
+      k:
+        - 12
+        - 95
+    variants:
+      - r: 100
+      - r: 1000
+    compute:
+      N: k*r
+    question: 'Próbkę wody rozcieńczono **<r> razy** i wysiano 1 ml na pożywkę. Liczba kolonii, które wyrosły: **<k>**. Ile bakterii było w 1 ml nierozcieńczonej próbki?'
+    answer: N
+    wrong:
+      - N/10
+      - N*10
+      - k
+      - k + r
+      - 2*N
+    option: <value>
+    explanation: 'Jedna kolonia pochodzi od jednej komórki, a próbka była <r> razy bardziej stężona: $<k> \cdot <r>$.'

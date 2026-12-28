@@ -1,0 +1,411 @@
+title: Równania i nierówności
+description: Liniowe, kwadratowe i proste wielomianowe.
+icon: 🎯
+requires: [algebraic-expressions, linear-equations]
+
+examples:
+  - title: Równanie kwadratowe
+    for: [equations-inequalities-09, equations-inequalities-18, equations-inequalities-21, equations-inequalities-quadratic-larger-root, equations-inequalities-quadratic-positive-root]
+    problem: 'Rozwiąż równanie: $x^2 - 5x + 6 = 0$'
+    steps:
+      - 'Odczytujemy współczynniki: $a = 1$, $b = -5$, $c = 6$.'
+      - 'Liczymy wyróżnik: $\Delta = b^2 - 4ac = 25 - 24 = 1$, więc $\sqrt{\Delta} = 1$.'
+      - '$x_1 = \frac{-b - \sqrt{\Delta}}{2a} = \frac{5 - 1}{2} = 2$'
+      - '$x_2 = \frac{-b + \sqrt{\Delta}}{2a} = \frac{5 + 1}{2} = 3$'
+    try:
+      problem: 'Znajdź większe rozwiązanie równania: $x^2 - 6x + 5 = 0$'
+      steps:
+        - '$\Delta = 36 - 20 = 16$, więc $\sqrt{\Delta} = 4$.'
+        - '$x_2 = \frac{6 + 4}{2} = \boxed{?}$'
+      answer: '$5$'
+      wrong: ['$10$', '$-5$', '$8$']
+      explanation: 'Dzielimy całą sumę przez $2a = 2$, więc wynik to 5. Drugie rozwiązanie to 1.'
+
+  - title: Nierówność kwadratowa
+    for: [equations-inequalities-10, equations-inequalities-19, equations-inequalities-20, equations-inequalities-22, equations-inequalities-quadratic-inequality-count, equations-inequalities-graph-integer-solutions]
+    problem: 'Rozwiąż nierówność: $x^2 - 2x - 3 \ge 0$'
+    steps:
+      - 'Szukamy miejsc zerowych: $\Delta = 16$, więc $x_1 = -1$ i $x_2 = 3$.'
+      - 'Przy $x^2$ stoi liczba dodatnia, więc ramiona paraboli idą w górę.'
+      - 'Wykres jest nad osią na zewnątrz miejsc zerowych, a pod osią między nimi.'
+      - 'Wynik: $(-\infty, -1 \rangle \cup \langle 3, \infty)$. Nierówność jest nieostra, więc końce należą do zbioru.'
+    try:
+      problem: 'Rozwiąż nierówność: $x^2 - 4x - 5 \le 0$'
+      steps:
+        - 'Miejsca zerowe to $-1$ i $5$, a ramiona idą w górę.'
+        - 'Szukamy miejsc pod osią lub na niej: $\boxed{?}$'
+      answer: '$\langle -1, 5 \rangle$'
+      wrong: ['$(-1, 5)$', '$\langle -5, 1 \rangle$', '$(-\infty, -1 \rangle \cup \langle 5, \infty)$']
+      explanation: 'Parabola jest pod osią między miejscami zerowymi. Znak $\le$ dołącza końce.'
+
+tasks:
+  - id: equations-inequalities-01
+    level: 1
+    question: 'Rozwiąż równanie: $x^2 = 49$'
+    answer: '$x = -7$ lub $x = 7$'
+    wrong:
+      - 'tylko $x = 7$'
+      - '$x = 0$ lub $x = 7$'
+      - '$x = 24{,}5$'
+    explanation: 'Kwadrat równy 49 mają dwie liczby: $7$ i $-7$.'
+
+  - id: equations-inequalities-02
+    level: 1
+    question: 'Rozwiąż nierówność: $3x - 5 < 7$'
+    answer: '$(-\infty, 4)$'
+    wrong:
+      - '$(4, \infty)$'
+      - '$(-\infty, 4 \rangle$'
+      - '$(-\infty, \frac{2}{3})$'
+    explanation: '$3x < 12$, więc $x < 4$. Nierówność jest ostra, więc 4 nie należy do zbioru.'
+
+  - id: equations-inequalities-03
+    level: 1
+    question: 'Rozwiąż równanie: $(x - 3)(x + 8) = 0$'
+    answer: '$x = 3$ lub $x = -8$'
+    wrong:
+      - '$x = -3$ lub $x = 8$'
+      - '$x = 3$ lub $x = 8$'
+      - '$x = -3$ lub $x = -8$'
+    explanation: 'Iloczyn jest zerem, gdy któryś czynnik jest zerem: $x - 3 = 0$ lub $x + 8 = 0$.'
+
+  - id: equations-inequalities-04
+    level: 1
+    question: 'Ile wynosi wyróżnik $\Delta$ trójmianu $2x^2 - 3x - 2$?'
+    answer: '$25$'
+    wrong:
+      - '$-7$'
+      - '$19$'
+      - '$17$'
+    explanation: '$\Delta = (-3)^2 - 4 \cdot 2 \cdot (-2) = 9 + 16 = 25$.'
+
+  - id: equations-inequalities-05
+    level: 1
+    question: 'Która liczba spełnia nierówność $5 - 2x > 1$?'
+    answer: '$1$'
+    wrong:
+      - '$2$'
+      - '$3$'
+      - '$4$'
+    explanation: '$-2x > -4$, więc $x < 2$. Przy dzieleniu przez liczbę ujemną znak nierówności się odwraca.'
+
+  - id: equations-inequalities-06
+    level: 2
+    question: 'Rozwiąż nierówność: $-2x \le 6$'
+    answer: '$\langle -3, \infty)$'
+    wrong:
+      - '$(-\infty, -3 \rangle$'
+      - '$\langle 3, \infty)$'
+      - '$(-\infty, 3 \rangle$'
+    explanation: 'Dzielimy przez $-2$ i odwracamy znak: $x \ge -3$.'
+
+  - id: equations-inequalities-07
+    level: 2
+    question: 'Ile rozwiązań ma równanie $2(x + 3) = 2x + 6$?'
+    answer: 'nieskończenie wiele'
+    wrong:
+      - 'dokładnie jedno'
+      - 'dokładnie dwa'
+      - 'nie ma rozwiązań'
+    explanation: 'Po wymnożeniu obie strony są takie same, więc pasuje każda liczba rzeczywista.'
+
+  - id: equations-inequalities-08
+    level: 2
+    question: 'Co wiadomo o równaniu $3(x - 1) = 3x + 2$?'
+    answer: 'nie ma rozwiązań'
+    wrong:
+      - 'pasuje tylko $x = 0$'
+      - 'pasuje każda liczba'
+      - 'ma dwa rozwiązania'
+    explanation: 'Po odjęciu $3x$ zostaje $-3 = 2$, a to nigdy nie jest prawdą. Równanie jest sprzeczne.'
+
+  - id: equations-inequalities-09
+    level: 2
+    question: 'Które równanie **nie** ma rozwiązań rzeczywistych?'
+    answer: '$x^2 + 4x + 5 = 0$'
+    wrong:
+      - '$x^2 + 4x + 4 = 0$'
+      - '$x^2 + 4x - 5 = 0$'
+      - '$x^2 - 4x = 0$'
+    explanation: '$\Delta = 16 - 20 = -4$. Ujemny wyróżnik oznacza brak rozwiązań.'
+
+  - id: equations-inequalities-10
+    level: 2
+    question: 'Rozwiąż nierówność: $x^2 - 9 > 0$'
+    answer: '$(-\infty, -3) \cup (3, \infty)$'
+    wrong:
+      - '$(-3, 3)$'
+      - '$(3, \infty)$'
+      - '$(-\infty, -9) \cup (9, \infty)$'
+    explanation: 'Miejsca zerowe to $-3$ i $3$. Parabola z ramionami w górę jest nad osią na zewnątrz nich.'
+
+  - id: equations-inequalities-11
+    level: 2
+    question: 'Rozwiąż nierówność: $x^2 < 16$'
+    answer: '$(-4, 4)$'
+    wrong:
+      - '$(-\infty, 4)$'
+      - '$(-8, 8)$'
+      - '$(-\infty, -4) \cup (4, \infty)$'
+    explanation: '$x^2 - 16 < 0$ między miejscami zerowymi $-4$ i $4$. Na przykład $(-5)^2 = 25$ to za dużo.'
+
+  - id: equations-inequalities-12
+    level: 2
+    question: 'Rozwiąż równanie: $x^3 - 4x = 0$'
+    answer: '$x \in \{-2, 0, 2\}$'
+    wrong:
+      - '$x \in \{-2, 2\}$'
+      - '$x \in \{0, 2\}$'
+      - '$x \in \{0, 4\}$'
+    explanation: '$x(x^2 - 4) = x(x - 2)(x + 2) = 0$. Dzielenie przez $x$ zgubiłoby rozwiązanie 0.'
+
+  - id: equations-inequalities-13
+    level: 2
+    question: 'Jakie rozwiązania rzeczywiste ma równanie $(x^2 + 4)(x - 5) = 0$?'
+    answer: 'tylko $5$'
+    wrong:
+      - '$-2$ i $5$'
+      - '$-2$, $2$ i $5$'
+      - '$-4$ i $5$'
+    explanation: '$x^2 + 4$ jest zawsze dodatnie, więc zerem może być tylko $x - 5$.'
+
+  - id: equations-inequalities-14
+    level: 2
+    question: 'Ile wynosi suma wszystkich rozwiązań równania $(x^2 - 9)(x + 1) = 0$?'
+    answer: '$-1$'
+    wrong:
+      - '$1$'
+      - '$2$'
+      - '$8$'
+    explanation: 'Rozwiązania to $-3$, $3$ i $-1$, a ich suma to $-1$. Trzeba pamiętać o obu rozwiązaniach $x^2 = 9$.'
+
+  - id: equations-inequalities-15
+    level: 2
+    question: 'Ktoś podzielił obie strony równania $x^2 = 6x$ przez $x$ i dostał $x = 6$. Co poszło źle?'
+    answer: 'Przepadło rozwiązanie $x = 0$'
+    wrong:
+      - 'Przepadło rozwiązanie $x = -6$'
+      - 'Powinno wyjść $x = \sqrt{6}$'
+      - 'Powinno wyjść tylko $x = 3$'
+    explanation: 'Przez $x$ wolno dzielić tylko wtedy, gdy nie jest zerem. Lepiej zapisać $x(x - 6) = 0$.'
+
+  - id: equations-inequalities-16
+    level: 2
+    question: 'Prostokąt ma pole 40 cm², a jeden bok jest o 3 cm dłuższy od drugiego. Jaką długość ma krótszy bok?'
+    answer: '5 cm'
+    wrong:
+      - '8 cm'
+      - '4 cm'
+      - '10 cm'
+    explanation: '$x(x + 3) = 40$ daje $x = 5$ lub $x = -8$. Długość nie może być ujemna.'
+
+  - id: equations-inequalities-17
+    level: 2
+    question: 'Jaka jest największa liczba całkowita spełniająca nierówność $\frac{x + 1}{2} < \frac{x + 5}{3}$?'
+    answer: '$6$'
+    wrong:
+      - '$7$'
+      - '$8$'
+      - '$5$'
+    explanation: 'Mnożymy przez 6: $3x + 3 < 2x + 10$, więc $x < 7$. Liczba 7 nie spełnia nierówności ostrej.'
+
+  - id: equations-inequalities-18
+    level: 3
+    question: 'Dla jakiej liczby $m$ równanie $x^2 - 2x + m = 0$ ma dokładnie jedno rozwiązanie?'
+    answer: '$1$'
+    wrong:
+      - '$-1$'
+      - '$2$'
+      - '$4$'
+    explanation: 'Wyróżnik musi być zerem: $4 - 4m = 0$, więc $m = 1$. Wtedy $(x - 1)^2 = 0$.'
+
+  - id: equations-inequalities-19
+    level: 3
+    question: 'Rozwiąż nierówność: $-x^2 + 6x - 5 > 0$'
+    answer: '$(1, 5)$'
+    wrong:
+      - '$(-5, -1)$'
+      - '$(-\infty, 1) \cup (5, \infty)$'
+      - '$(-\infty, -5) \cup (-1, \infty)$'
+    explanation: 'Miejsca zerowe to 1 i 5, a ramiona idą w dół, więc parabola jest nad osią między nimi.'
+
+  - id: equations-inequalities-20
+    level: 3
+    question: 'Ile liczb całkowitych spełnia nierówność $x^2 - 3x - 10 \le 0$?'
+    answer: '$8$'
+    wrong:
+      - '$7$'
+      - '$6$'
+      - '$4$'
+    explanation: 'Rozwiązaniem jest $\langle -2, 5 \rangle$, a w nim liczby $-2, -1, 0, 1, 2, 3, 4, 5$.'
+
+  - id: equations-inequalities-21
+    level: 3
+    question: 'Liczba $2$ jest jednym z rozwiązań równania $x^2 + bx - 6 = 0$. Jakie jest drugie?'
+    answer: '$-3$'
+    wrong:
+      - '$3$'
+      - '$1$'
+      - '$-1$'
+    explanation: 'Podstawiamy 2: $4 + 2b - 6 = 0$, więc $b = 1$. Równanie $x^2 + x - 6 = 0$ ma rozwiązania $2$ i $-3$.'
+
+  - id: equations-inequalities-22
+    level: 2
+    question: 'Na rysunku jest wykres ${f(x) = x^2 - 2x - 3}$. Rozwiąż nierówność $f(x) \le 0$.'
+    figure:
+      alt: 'Parabola z ramionami w górę przecina oś x w punktach -1 i 3, a wierzchołek ma w punkcie (1, -4)'
+      box: [-4, -5, 6, 3]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'x*x - 2*x - 3' }
+        - { dot: [-1, 0] }
+        - { dot: [3, 0] }
+    answer: '$x \in \langle -1, 3\rangle$'
+    wrong: ['$x \in \langle -4, 0\rangle$', '$x \in (-1, 3)$', '$x \in (-\infty, -1\rangle \cup \langle 3, \infty)$']
+    explanation: 'Szukamy $x$, dla których wykres jest pod osią lub na niej. Liczby od $-4$ do 0 to wartości funkcji.'
+
+  - id: equations-inequalities-23
+    level: 2
+    question: 'Na rysunku są wykresy funkcji $f$ i $g$. Dla jakich $x$ zachodzi $f(x) > g(x)$?'
+    figure:
+      alt: 'Parabola f z wierzchołkiem (0, 4) i ramionami w dół przecina rosnącą prostą g w punktach (-2, 0) i (1, 3)'
+      box: [-5, -3, 5, 5]
+      axes: [x, 'y']
+      draw:
+        - { plot: '4 - x*x' }
+        - { plot: 'x + 2', tone: muted }
+        - { dot: [-2, 0] }
+        - { dot: [1, 3] }
+        - { text: [2.7, -1.6], is: 'f' }
+        - { text: [2.8, 3.9], is: 'g' }
+    answer: '$(-2, 1)$'
+    wrong: ['$(0, 3)$', '$(-2, 2)$', '$(-\infty, -2) \cup (1, \infty)$']
+    explanation: 'Parabola jest nad prostą między punktami przecięcia. Przedział $(-2, 2)$ to rozwiązanie nierówności $f(x) > 0$.'
+
+  - id: equations-inequalities-24
+    level: 2
+    question: 'Zbiór rozwiązań której nierówności zaznaczono na osi?'
+    figure:
+      alt: 'Oś liczbowa z zaznaczonymi wszystkimi liczbami od -2 w prawo. Kółko przy -2 jest zamalowane'
+      box: [-5.6, -1.2, 6, 1.6]
+      draw:
+        - { line: [[-5.6, 0], [6, 0]], arrow: true }
+        - { line: [[-5, -0.15], [-5, 0.15]] }
+        - { line: [[-4, -0.15], [-4, 0.15]] }
+        - { line: [[-3, -0.15], [-3, 0.15]] }
+        - { line: [[-2, -0.15], [-2, 0.15]] }
+        - { line: [[-1, -0.15], [-1, 0.15]] }
+        - { line: [[0, -0.15], [0, 0.15]] }
+        - { line: [[1, -0.15], [1, 0.15]] }
+        - { line: [[2, -0.15], [2, 0.15]] }
+        - { line: [[3, -0.15], [3, 0.15]] }
+        - { line: [[4, -0.15], [4, 0.15]] }
+        - { line: [[5, -0.15], [5, 0.15]] }
+        - { text: [-5, -0.85], is: '−5' }
+        - { text: [-4, -0.85], is: '−4' }
+        - { text: [-3, -0.85], is: '−3' }
+        - { text: [-2, -0.85], is: '−2' }
+        - { text: [-1, -0.85], is: '−1' }
+        - { text: [0, -0.85], is: '0' }
+        - { text: [1, -0.85], is: '1' }
+        - { text: [2, -0.85], is: '2' }
+        - { text: [3, -0.85], is: '3' }
+        - { text: [4, -0.85], is: '4' }
+        - { text: [5, -0.85], is: '5' }
+        - { line: [[-2, 0], [-2, 1], [5.8, 1]], tone: accent }
+        - { dot: [-2, 0], tone: accent }
+    answer: '$-3x \le 6$'
+    wrong: ['$-3x \ge 6$', '$3x \le -6$', '$-3x < 6$']
+    explanation: 'Zaznaczono $x \ge -2$. Dzielimy $-3x \le 6$ przez $-3$ i odwracamy znak. Przy ostrym znaku kółko byłoby puste.'
+
+  - id: equations-inequalities-25
+    level: 2
+    question: 'Rozwiąż równanie: $\frac{x + 3}{2x - 1} = \frac{2}{3}$'
+    answer: '$x = 11$'
+    wrong: ['$x = 7$', '$x = 1$', '$x = -11$']
+    explanation: 'Mnożymy na krzyż: $3(x + 3) = 2(2x - 1)$, czyli $3x + 9 = 4x - 2$. Stąd $x = 11$, a mianownik nie jest wtedy zerem.'
+
+  - id: equations-inequalities-26
+    level: 2
+    question: 'Jakie rozwiązania ma równanie $\frac{x + 4}{(x + 1)(x - 5)} = 0$?'
+    answer: 'tylko $-4$'
+    wrong: ['$-1$ i $5$', '$-4$, $-1$ i $5$', 'nie ma rozwiązań']
+    explanation: 'Ułamek jest zerem, gdy licznik jest zerem, a mianownik nie. Liczby $-1$ i $5$ są wykluczone z dziedziny.'
+
+  - id: equations-inequalities-27
+    level: 2
+    question: 'Rozwiąż równanie: $x^3 + 2x^2 - 9x - 18 = 0$'
+    answer: '$-3$, $-2$, $3$'
+    wrong: ['$-3$, $2$, $3$', '$-2$, $9$', '$-9$, $-2$, $9$']
+    explanation: 'Grupujemy: $x^2(x + 2) - 9(x + 2) = (x + 2)(x^2 - 9)$. Z drugiego nawiasu wychodzą 3 i $-3$.'
+
+  - id: equations-inequalities-28
+    level: 2
+    question: 'Suma wszystkich rozwiązań równania $2(x + 5)(x - 1)(x - m) = 0$ to 0. Ile wynosi $m$?'
+    answer: '4'
+    wrong: ['$-4$', '6', '$-6$']
+    explanation: 'Rozwiązania to $-5$, 1 i $m$. Z warunku $-5 + 1 + m = 0$ wychodzi $m = 4$.'
+
+generators:
+  - id: equations-inequalities-quadratic-larger-root
+    params: { r: [1, 8], d: [1, 5] }
+    compute: { w: r + d, b: r + w, c: r*w }
+    question: 'Podaj większe rozwiązanie równania: $x^2 - <b>x + <c> = 0$'
+    answer: w
+    wrong: [r, -w, b, c, w + 1]
+    option: '$x = <value>$'
+    explanation: '$<r> + <w> = <b>$ i $<r> \cdot <w> = <c>$, więc równanie to $(x - <r>)(x - <w>) = 0$. Większe rozwiązanie to $<w>$.'
+
+  - id: equations-inequalities-quadratic-positive-root
+    params: { r: [1, 9], d: [2, 7] }
+    compute: { s: r + d, c: r*s }
+    question: 'Podaj dodatnie rozwiązanie równania: $x^2 + <d>x - <c> = 0$'
+    answer: r
+    wrong: [s, d, -r, -s, r + 1]
+    option: '$x = <value>$'
+    explanation: 'Równanie to $(x - <r>)(x + <s>) = 0$, bo $<s> - <r> = <d>$ i $<r> \cdot <s> = <c>$. Drugie rozwiązanie to $-<s>$.'
+
+  - id: equations-inequalities-inequality-largest-integer
+    params: { a: [2, 9], x: [-6, 9], b: [1, 9] }
+    compute: { c: a*x + b, d: a*x, w: x - 1 }
+    question: 'Jaka jest największa liczba całkowita spełniająca nierówność $<a>x + <b> < <c>$?'
+    answer: w
+    wrong: [x, x + 1, x - 2, d]
+    option: '$<value>$'
+    explanation: '$<a>x < <d>$, więc $x < <x>$. Nierówność jest ostra, więc $<x>$ odpada i zostaje $<w>$.'
+
+  - id: equations-inequalities-inequality-flip-sign
+    params: { a: [2, 9], x: [-6, 9], b: [1, 20] }
+    compute: { c: b - a*x, d: -a*x, w: x + 1 }
+    question: 'Jaka jest najmniejsza liczba całkowita spełniająca nierówność $<b> - <a>x < <c>$?'
+    answer: w
+    wrong: [x, x - 1, x + 2, -w]
+    option: '$<value>$'
+    explanation: '$-<a>x < <d>$. Dzielimy przez $-<a>$ i odwracamy znak: $x > <x>$. Pierwsza liczba całkowita to $<w>$.'
+
+  - id: equations-inequalities-quadratic-inequality-count
+    params: { p: [1, 9], q: [1, 9] }
+    require: p + q - 2
+    compute: { w: p + q - 1 }
+    question: 'Ile liczb całkowitych spełnia nierówność $(x - <p>)(x + <q>) < 0$?'
+    answer: w
+    wrong: [w + 1, w + 2, w - 1, p*q]
+    option: '$<value>$'
+    explanation: 'Parabola jest pod osią między miejscami zerowymi: $x \in (-<q>, <p>)$. Bez końców jest tu $<w>$ liczb całkowitych.'
+
+  - id: equations-inequalities-graph-integer-solutions
+    params: { p: [1, 4], q: [2, 4] }
+    compute: { w: p + q - 1 }
+    question: 'Na rysunku jest wykres funkcji $f$. Ile liczb całkowitych spełnia nierówność $f(x) > 0$?'
+    figure:
+      alt: 'Parabola z ramionami w dół przecina oś x w punktach -<p> i <q>'
+      box: [-6, -4, 6, 9]
+      ratio: 0.75
+      axes: [x, 'y']
+      step: [1, 2]
+      draw:
+        - { plot: '0.5*(x + <p>)*(<q> - x)' }
+    answer: w
+    wrong: [w + 1, w + 2, w - 1, q, p]
+    option: '$<value>$'
+    explanation: 'Wykres jest nad osią dla $x \in (-<p>, <q>)$. Same miejsca zerowe nie spełniają nierówności, więc wynik to $<w>$.'

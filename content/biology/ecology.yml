@@ -1,0 +1,361 @@
+title: Populacje i zależności
+description: Cechy populacji, zakres tolerancji oraz zależności między organizmami.
+icon: 🌿
+requires:
+  - basics
+
+examples:
+  - title: Zagęszczenie populacji
+    for: [ecology-36, population-density]
+    problem: Na łące o powierzchni 50 m² rośnie 200 stokrotek. Jakie jest zagęszczenie tej populacji?
+    steps:
+      - Zagęszczenie mówi, ile osobników przypada na jednostkę powierzchni.
+      - 'Dzielimy liczbę osobników przez powierzchnię: $200 : 50 = 4$.'
+      - Na 1 m² przypadają średnio 4 stokrotki.
+    try:
+      problem: W stawie o powierzchni 300 m² żyje 900 żab. Jakie jest zagęszczenie tej populacji?
+      steps:
+        - Dzielimy liczbę żab przez powierzchnię stawu.
+        - '$900 : 300 = \boxed{?}$'
+      answer: 3 żaby na 1 m²
+      wrong:
+        - 600 żab na 1 m²
+        - 30 żab na 1 m²
+        - 2 żaby na 1 m²
+      explanation: '$900 : 300 = 3$. Liczbę osobników dzielimy przez powierzchnię, a nie odejmujemy.'
+
+  - title: Rozpoznawanie zależności
+    for: [ecology-06, ecology-11, ecology-29, ecology-30]
+    problem: Remora przyczepia się do rekina i zjada resztki jego pokarmu. Rekinowi to nie szkodzi ani nie pomaga. Jaka to zależność?
+    steps:
+      - 'Pytamy o pierwszy organizm: remora zyskuje (+).'
+      - 'Pytamy o drugi: rekin nic nie traci ani nie zyskuje (0).'
+      - Układ (+, 0) to komensalizm. Układ (+, +) to mutualizm, a (+, −) to pasożytnictwo, drapieżnictwo lub roślinożerność.
+    try:
+      problem: Tasiemiec żyje w jelicie psa i zabiera mu pokarm. Jaka to zależność?
+      steps:
+        - Tasiemiec zyskuje (+), a pies traci (−).
+        - Tasiemiec żyje kosztem psa, ale go nie zjada, więc jest to $\boxed{?}$
+      answer: pasożytnictwo
+      wrong:
+        - drapieżnictwo
+        - komensalizm
+        - konkurencja
+      explanation: Drapieżnik zabija i zjada ofiarę. Pasożyt żyje kosztem żywiciela i zwykle go nie zabija.
+
+tasks:
+  - id: ecology-01
+    level: 1
+    question: Czym zajmuje się ekologia?
+    answer: Zależnościami organizmów i środowiska
+    wrong:
+      - Ochroną środowiska przed ludźmi
+      - Budową wewnętrzną organizmów
+      - Nazywaniem nowych gatunków
+    explanation: Ekologia to nauka badająca strukturę i funkcjonowanie przyrody, w tym interakcje między organizmami oraz między nimi a środowiskiem (abiotycznym i biotycznym).
+
+  - id: ecology-03
+    level: 1
+    question: 'Zbiór wszystkich osobników jednego gatunku, zamieszkujących wspólnie dany obszar w tym samym czasie, to:'
+    answer: Populacja
+    wrong:
+      - Biocenoza
+      - Gatunek
+      - Ekosystem
+    explanation: Populacja to grupa krzyżujących się ze sobą osobników tego samego gatunku, zajmująca określoną przestrzeń.
+
+  - id: ecology-06
+    level: 1
+    question: 'Zależność, w której jeden organizm żyje kosztem drugiego, wyrządzając mu szkody (ale z reguły go od razu nie zabijając), to:'
+    answer: Pasożytnictwo
+    wrong:
+      - Drapieżnictwo
+      - Konkurencja
+      - Komensalizm
+    explanation: W pasożytnictwie pasożyt czerpie korzyści kosztem żywiciela, osłabiając go, np. kleszcz i pies.
+
+  - id: ecology-07
+    level: 3
+    question: 'Miejsce w środowisku, w którym żyje dany organizm (zbiór warunków fizycznych i chemicznych), nazywamy:'
+    answer: Siedliskiem
+    wrong:
+      - Niszą ekologiczną
+      - Biotopem
+      - Areałem
+    explanation: Siedlisko (habitat) to przestrzeń fizyczna, w której organizm występuje.
+
+  - id: ecology-08
+    level: 3
+    question: 'Mikoryza (współżycie korzeni drzew z grzybami) to przykład relacji nazywanej:'
+    answer: Mutualizmem
+    wrong:
+      - Komensalizmem
+      - Pasożytnictwem
+      - Konkurencją
+    explanation: 'Obie strony czerpią z tej relacji korzyści: grzyb otrzymuje związki organiczne, a roślina wodę i sole mineralne.'
+
+  - id: ecology-11
+    level: 1
+    question: 'Współzawodnictwo między organizmami o te same, ograniczone zasoby środowiska (np. wodę, światło, pokarm) to:'
+    answer: Konkurencja
+    wrong:
+      - Drapieżnictwo
+      - Allelopatia
+      - Pasożytnictwo
+    explanation: Konkurencja występuje, gdy nisze ekologiczne różnych organizmów lub osobników się pokrywają.
+
+  - id: ecology-12
+    level: 2
+    question: Który z poniższych czynników zaliczamy do abiotycznych czynników środowiska?
+    answer: Temperatura powietrza
+    wrong:
+      - Obecność drapieżników
+      - Dostępność pokarmu
+      - Choroby pasożytnicze
+    explanation: Czynniki abiotyczne to elementy środowiska nieożywionego, takie jak temperatura, światło, woda, czy wiatr.
+
+  - id: ecology-15
+    level: 3
+    question: 'Rola, jaką organizm pełni w ekosystemie, jego wymagania życiowe i powiązania z innymi organizmami to jego:'
+    answer: Nisza ekologiczna
+    wrong:
+      - Siedlisko
+      - Poziom troficzny
+      - Biotop
+    explanation: Nisza ekologiczna opisuje sposób życia organizmu oraz jego pozycję w strukturze i funkcjonowaniu ekosystemu.
+
+  - id: ecology-19
+    level: 2
+    question: Pewna ryba przeżywa w wodzie od 4 °C do 24 °C, a najlepiej rośnie w 14 °C. Co się stanie, gdy woda w jeziorze na stałe ogrzeje się do 26 °C?
+    answer: Ryby tego gatunku wyginą w jeziorze
+    wrong:
+      - Ryby będą rosły szybciej niż dotąd
+      - Ryby będą rosły tak samo jak dotąd
+      - Ryb przybędzie, bo jest cieplej
+    explanation: 26 °C leży poza zakresem tolerancji tego gatunku. Optimum to 14 °C, a górna granica to 24 °C.
+
+  - id: ecology-20
+    level: 2
+    question: Gatunek A znosi temperatury od −10 °C do 35 °C, a gatunek B od 18 °C do 26 °C. Który może zasiedlić więcej różnych środowisk?
+    answer: A, bo ma szerszy zakres tolerancji
+    wrong:
+      - B, bo ma węższy zakres tolerancji
+      - B, bo lepiej znosi wysokie temperatury
+      - Oba tak samo, bo ich zakresy się pokrywają
+    explanation: Im szerszy zakres tolerancji, tym więcej środowisk nadaje się dla gatunku.
+
+  - id: ecology-21
+    level: 2
+    question: Porosty krzaczaste giną, gdy w powietrzu jest dużo tlenku siarki(IV). Rosną licznie na drzewach w pewnym parku. O czym to świadczy?
+    answer: Powietrze w parku jest czyste
+    wrong:
+      - Drzewa w parku są chore
+      - Gleba w parku jest żyzna
+      - W parku jest bardzo wilgotno
+    explanation: Porosty mają wąski zakres tolerancji na zanieczyszczenia, dlatego są gatunkami wskaźnikowymi.
+
+  - id: ecology-23
+    level: 2
+    question: 'W populacji jest dużo młodych osobników, a mało starych. W najbliższych latach jej liczebność prawdopodobnie:'
+    answer: wzrośnie
+    wrong:
+      - zmaleje
+      - nie zmieni się
+      - spadnie do zera
+    explanation: Młode osobniki wkrótce zaczną się rozmnażać, a niewiele osobników umrze ze starości.
+
+  - id: ecology-24
+    level: 2
+    question: W stadzie jest 10% młodych, 30% dorosłych i 60% starych osobników. Jaka przyszłość czeka tę populację bez pomocy człowieka?
+    answer: Jej liczebność zmaleje
+    wrong:
+      - Jej liczebność wzrośnie
+      - Jej liczebność się nie zmieni
+      - Stare osobniki zastąpią młode
+    explanation: Wiele osobników wkrótce umrze, a mało młodych je zastąpi. To populacja wymierająca.
+
+  - id: ecology-25
+    level: 1
+    question: Pingwiny cesarskie stoją zimą stłoczone w jednej grupie. Jakie to rozmieszczenie populacji?
+    answer: skupiskowe
+    wrong:
+      - równomierne
+      - losowe
+      - warstwowe
+    explanation: Osobniki tworzą grupę, bo razem łatwiej im utrzymać ciepło.
+
+  - id: ecology-26
+    level: 2
+    question: Każda para ptaków broni terytorium tej samej wielkości wokół gniazda. Jakie jest rozmieszczenie gniazd?
+    answer: równomierne
+    wrong:
+      - skupiskowe
+      - losowe
+      - warstwowe
+    explanation: Bronienie terytoriów utrzymuje podobne odległości między gniazdami.
+
+  - id: ecology-27
+    level: 2
+    question: Dwa jelenie walczą ze sobą o samice. Jaka to zależność?
+    answer: konkurencja wewnątrzgatunkowa
+    wrong:
+      - konkurencja międzygatunkowa
+      - drapieżnictwo
+      - pasożytnictwo
+    explanation: Osobniki tego samego gatunku rywalizują o ten sam zasób.
+
+  - id: ecology-28
+    level: 2
+    question: Lis i myszołów polują na te same nornice. Jaka zależność łączy lisa z myszołowem?
+    answer: konkurencja międzygatunkowa
+    wrong:
+      - konkurencja wewnątrzgatunkowa
+      - drapieżnictwo
+      - komensalizm
+    explanation: To dwa różne gatunki, które rywalizują o ten sam pokarm. Drapieżnictwo łączy każdego z nich z nornicą.
+
+  - id: ecology-29
+    level: 1
+    question: Pszczoła pije nektar z kwiatu i przenosi pyłek na inne kwiaty. Jaka to zależność?
+    answer: mutualizm
+    wrong:
+      - komensalizm
+      - pasożytnictwo
+      - roślinożerność
+    explanation: 'Zyskują obie strony: pszczoła ma pokarm, a roślina zostaje zapylona.'
+
+  - id: ecology-30
+    level: 1
+    question: Kleszcz pije krew psa. Jaka to zależność?
+    answer: pasożytnictwo
+    wrong:
+      - drapieżnictwo
+      - komensalizm
+      - mutualizm
+    explanation: Kleszcz żyje kosztem psa, ale go nie zabija i nie zjada.
+
+  - id: ecology-31
+    level: 3
+    question: 'Jemioła ma zielone liście, ale wodę i sole mineralne pobiera z drzewa, na którym rośnie. Jest więc:'
+    answer: półpasożytem
+    wrong:
+      - pasożytem całkowitym
+      - komensalem drzewa
+      - drapieżnikiem
+    explanation: Jemioła sama prowadzi fotosyntezę, a drzewu zabiera tylko wodę i sole mineralne.
+
+  - id: ecology-32
+    level: 2
+    question: W lesie bardzo przybyło zajęcy. Co prawdopodobnie stanie się z liczbą lisów?
+    answer: Wzrośnie, bo mają więcej pokarmu
+    wrong:
+      - Zmaleje, bo zające zajmą ich nory
+      - Zmaleje, bo zjedzą za dużo zajęcy
+      - Nie zmieni się, bo lisy nie jedzą roślin
+    explanation: Więcej ofiar pozwala drapieżnikom wychować więcej młodych.
+
+  - id: ecology-33
+    level: 3
+    question: Liczba rysi zwykle rośnie dopiero jakiś czas po wzroście liczby zajęcy. Dlaczego?
+    answer: Rysie potrzebują czasu, by wychować młode
+    wrong:
+      - Zające na początku lepiej się ukrywają
+      - Rysie na początku jedzą rośliny
+      - Rysie czekają, aż zające urosną
+    explanation: Drapieżniki najpierw dostają więcej pokarmu, a dopiero potem przybywa ich młodych.
+
+  - id: ecology-34
+    level: 2
+    question: Która cecha pomaga roślinie bronić się przed roślinożercami?
+    answer: kolce i trujący sok
+    wrong:
+      - barwne i pachnące kwiaty
+      - długie i głębokie korzenie
+      - lekkie nasiona z puchem
+    explanation: Kolce i trucizny zniechęcają do jedzenia. Barwne kwiaty wabią zapylacze.
+
+  - id: ecology-35
+    level: 2
+    question: Linie pokazują liczebność rysi i zajęcy, które są ich głównym pokarmem. Która linia to rysie?
+    figure:
+      alt: 'Dwie falujące linie. Linia A osiąga wysokie szczyty w 2 i 12 roku. Linia B ma szczyty niższe, w 4 i 14 roku'
+      box: [0, 0, 16, 10]
+      ratio: 0.57
+      step: [2, 0]
+      axes: [rok, liczebność]
+      draw:
+        - { plot: '5 + 3*sin(0.6283*x + 0.3142)', tone: accent }
+        - { plot: '2.5 + 1.2*sin(0.6283*x - 0.9425)', tone: muted }
+        - { text: [2.2, 9], is: A }
+        - { text: [4.2, 4.6], is: B }
+    answer: B, bo zmienia się z opóźnieniem
+    wrong: ['B, bo jako pierwsza rośnie i spada', 'A, bo osiąga wyższe wartości', 'A, bo jako pierwsza zaczyna spadać']
+    explanation: Najpierw przybywa zajęcy, a dopiero potem rysi, bo mają więcej jedzenia. Drapieżników jest też zwykle mniej niż ofiar.
+
+  - id: ecology-36
+    level: 2
+    question: 'Każda kropka to jedna stokrotka. Jakie jest zagęszczenie stokrotek w tym kwadracie?'
+    figure:
+      alt: Kwadrat o boku 2 m, a w nim 12 kropek
+      box: [-15, 0, 315, 200]
+      draw:
+        - { area: [[70, 20], [240, 20], [240, 190], [70, 190]] }
+        - { text: [44, 105], is: 2 m }
+        - { text: [155, 7], is: 2 m }
+        - { dot: [95, 170], tone: accent }
+        - { dot: [130, 160], tone: accent }
+        - { dot: [172, 173], tone: accent }
+        - { dot: [215, 158], tone: accent }
+        - { dot: [88, 128], tone: accent }
+        - { dot: [140, 118], tone: accent }
+        - { dot: [190, 126], tone: accent }
+        - { dot: [225, 95], tone: accent }
+        - { dot: [105, 80], tone: accent }
+        - { dot: [160, 72], tone: accent }
+        - { dot: [120, 42], tone: accent }
+        - { dot: [200, 45], tone: accent }
+    answer: 3 na 1 m²
+    wrong: [12 na 1 m², 6 na 1 m², 24 na 1 m²]
+    explanation: 'Kwadrat ma 2 · 2 = 4 m², a stokrotek jest 12, więc na 1 m² przypadają 3. Wynik 6 to dzielenie przez sam bok.'
+
+  - id: ecology-37
+    level: 2
+    question: 'Chcesz oszacować, ile mniszków rośnie na wielkiej łące. Jak zrobisz to najlepiej?'
+    answer: 'Policzysz je w wielu losowych kwadratach'
+    wrong:
+      - 'Policzysz je tam, gdzie rosną najgęściej'
+      - 'Policzysz je w jednym kwadracie przy ścieżce'
+      - 'Policzysz je w miejscach, gdzie jest ich mało'
+    explanation: 'Mniszki nie rosną równomiernie. Dopiero średnia z wielu losowych miejsc dobrze opisuje całą łąkę.'
+
+  - id: ecology-38
+    level: 2
+    question: 'W pewnym lesie w ciągu roku urodziło się 20 saren, a padło 8. Mimo to na koniec roku było ich mniej niż na początku. Co się stało?'
+    answer: 'Dużo więcej saren odeszło, niż przyszło'
+    wrong:
+      - 'Dużo więcej saren przyszło, niż odeszło'
+      - 'Tyle samo saren odeszło, co przyszło'
+      - 'Urodziło się za dużo samców'
+    explanation: 'Same narodziny i śmierci dałyby wzrost o 12 saren. Liczba spadła, więc odeszło co najmniej o 13 więcej, niż przyszło.'
+
+generators:
+  - id: population-density
+    params:
+      d:
+        - 2
+        - 12
+      s:
+        - 2
+        - 30
+    compute:
+      S: 10*s
+      N: d*S
+    question: Na łące o powierzchni **<S> m²** rośnie **<N>** stokrotek. Jakie jest zagęszczenie tej populacji?
+    answer: d
+    wrong:
+      - N - S
+      - d + 1
+      - d - 1
+      - d + 2
+    option: <value> na 1 m²
+    explanation: 'Dzielimy liczbę osobników przez powierzchnię: $<N> : <S> = <d>$.'

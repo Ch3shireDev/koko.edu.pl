@@ -1,0 +1,270 @@
+title: Układy równań kwadratowych
+description: Układy liniowo-kwadratowe i układy dwóch równań kwadratowych.
+icon: 🪢
+requires: [equation-systems, equations-inequalities]
+
+examples:
+  - title: Prosta i parabola
+    for: [quadratic-systems-01, quadratic-systems-02, quadratic-systems-03, quadratic-systems-10, quadratic-systems-11, quadratic-systems-parabola, quadratic-systems-graph-sum]
+    problem: 'Rozwiąż układ: $\begin{cases} y = x^2 \\ y = 2x + 3 \end{cases}$'
+    steps:
+      - 'Lewe strony są równe, więc prawe też: $x^2 = 2x + 3$.'
+      - 'Przenosimy wszystko na jedną stronę: $x^2 - 2x - 3 = 0$, więc $x = -1$ lub $x = 3$.'
+      - 'Do każdego $x$ liczymy $y$: rozwiązania to $(-1, 1)$ i $(3, 9)$.'
+    try:
+      problem: 'Rozwiąż układ: $\begin{cases} y = x^2 \\ y = x + 6 \end{cases}$'
+      steps:
+        - '$x^2 - x - 6 = 0$, więc $x = -2$ lub $x = 3$.'
+        - 'Rozwiązania to $(-2, 4)$ i $\boxed{?}$'
+      answer: '$(3, 9)$'
+      wrong: ['$(3, 6)$', '$(9, 3)$', '$(-3, 9)$']
+      explanation: 'Dla $x = 3$ mamy $y = 3^2 = 9$ i $y = 3 + 6 = 9$.'
+
+  - title: Odejmowanie równań
+    for: [quadratic-systems-12]
+    problem: 'Rozwiąż układ: $\begin{cases} x^2 + y^2 = 5 \\ x^2 + y^2 - 4x = 1 \end{cases}$'
+    steps:
+      - 'Odejmujemy równania stronami. Kwadraty znikają: $4x = 4$, więc $x = 1$.'
+      - 'Podstawiamy do pierwszego równania: $1 + y^2 = 5$, więc $y = -2$ lub $y = 2$.'
+      - 'Rozwiązania to $(1, -2)$ i $(1, 2)$.'
+    try:
+      problem: 'Rozwiąż układ: $\begin{cases} x^2 + y^2 = 10 \\ x^2 + y^2 - 2x = 4 \end{cases}$'
+      steps:
+        - 'Po odjęciu: $2x = 6$, więc $x = 3$.'
+        - '$9 + y^2 = 10$, więc rozwiązania to $\boxed{?}$'
+      answer: '$(3, -1)$ i $(3, 1)$'
+      wrong: ['$(3, 1)$', '$(3, -1)$ i $(-3, 1)$', '$(1, 3)$ i $(-1, 3)$']
+      explanation: '$y^2 = 1$ daje dwie liczby: $-1$ i 1, a $x$ jest w obu przypadkach równe 3.'
+
+tasks:
+  - id: quadratic-systems-01
+    level: 1
+    question: 'Rozwiąż układ: $\begin{cases} y = x^2 \\ y = x + 2 \end{cases}$'
+    answer: '$(-1, 1)$ i $(2, 4)$'
+    wrong: ['$(-2, 4)$ i $(1, 1)$', '$(1, 3)$ i $(2, 4)$', '$(1, -1)$ i $(4, 2)$']
+    explanation: '$x^2 - x - 2 = 0$, więc $x = -1$ lub $x = 2$. Potem $y = x + 2$.'
+
+  - id: quadratic-systems-02
+    level: 1
+    question: 'Ile rozwiązań ma układ $\begin{cases} y = x^2 + 1 \\ y = 1 \end{cases}$?'
+    answer: 'jedno'
+    wrong: ['dwa', 'zero', 'nieskończenie wiele']
+    explanation: '$x^2 + 1 = 1$ tylko dla $x = 0$. Prosta dotyka paraboli w wierzchołku.'
+
+  - id: quadratic-systems-03
+    level: 1
+    question: 'Ile rozwiązań ma układ $\begin{cases} y = x^2 \\ y = 2x - 3 \end{cases}$?'
+    answer: '$0$'
+    wrong: ['$1$', '$2$', '$3$']
+    explanation: '$x^2 - 2x + 3 = 0$ ma $\Delta = 4 - 12 < 0$, więc prosta i parabola się nie spotykają.'
+
+  - id: quadratic-systems-04
+    level: 1
+    question: 'Suma dwóch liczb to 5, a ich iloczyn to 6. Jakie to liczby?'
+    answer: '2 i 3'
+    wrong: ['1 i 6', '1 i 4', '$-2$ i $-3$']
+    explanation: 'Z $y = 5 - x$ mamy $x(5 - x) = 6$, czyli $x^2 - 5x + 6 = 0$. Liczby $-2$ i $-3$ mają sumę $-5$.'
+
+  - id: quadratic-systems-05
+    level: 1
+    question: 'Która para jest rozwiązaniem układu $\begin{cases} x^2 + y^2 = 25 \\ y = x + 1 \end{cases}$?'
+    answer: '$(3, 4)$'
+    wrong: ['$(4, 3)$', '$(-3, -4)$', '$(0, 5)$']
+    explanation: '$9 + 16 = 25$ i $4 = 3 + 1$. Pozostałe punkty leżą na okręgu, ale nie na prostej.'
+
+  - id: quadratic-systems-06
+    level: 1
+    question: 'Z równania $x - 2y = 1$ wyznaczamy $x$ i podstawiamy do $x^2 + y^2 = 10$. Co otrzymamy?'
+    answer: '$5y^2 + 4y - 9 = 0$'
+    wrong: ['$5y^2 - 9 = 0$', '$3y^2 + 4y - 9 = 0$', '$5y^2 + 2y - 9 = 0$']
+    explanation: '$(2y + 1)^2 + y^2 = 4y^2 + 4y + 1 + y^2$. Częsty błąd to pominięcie podwojonego iloczynu $4y$.'
+
+  - id: quadratic-systems-07
+    level: 2
+    question: 'Dwie liczby dodatnie różnią się o 3, a suma ich kwadratów to 65. Jakie to liczby?'
+    answer: '4 i 7'
+    wrong: ['5 i 8', '1 i 8', '2 i 5']
+    explanation: '$x^2 + (x + 3)^2 = 65$ daje $x^2 + 3x - 28 = 0$, więc $x = 4$. Liczby 1 i 8 mają dobrą sumę kwadratów, ale złą różnicę.'
+
+  - id: quadratic-systems-08
+    level: 2
+    question: 'Rozwiąż układ: $\begin{cases} x - y = 1 \\ x^2 - y^2 = 7 \end{cases}$'
+    answer: '$(4, 3)$'
+    wrong: ['$(3, 4)$', '$(8, 7)$', '$(-3, -4)$']
+    explanation: '$x^2 - y^2 = (x - y)(x + y)$, więc $x + y = 7$. Razem z $x - y = 1$ daje to $x = 4$ i $y = 3$.'
+
+  - id: quadratic-systems-09
+    level: 2
+    question: 'Dla jakiego $m$ prosta $y = x + m$ ma z parabolą $y = x^2$ jeden punkt wspólny?'
+    answer: '$m = -\frac{1}{4}$'
+    wrong: ['$m = \frac{1}{4}$', '$m = -4$', '$m = 0$']
+    explanation: '$x^2 - x - m = 0$ ma $\Delta = 1 + 4m$. Zero wychodzi dla $m = -\frac{1}{4}$.'
+
+  - id: quadratic-systems-10
+    level: 2
+    question: 'Rozwiąż układ: $\begin{cases} x^2 + y^2 = 10 \\ y = 3x \end{cases}$'
+    answer: '$(1, 3)$ i $(-1, -3)$'
+    wrong: ['$(1, 3)$ i $(-1, 3)$', '$(3, 1)$ i $(-3, -1)$', '$(1, 3)$ i $(3, 1)$']
+    explanation: '$x^2 + 9x^2 = 10$, więc $x = \pm 1$. Dla $x = -1$ mamy $y = -3$.'
+
+  - id: quadratic-systems-11
+    level: 2
+    question: 'Rozwiąż układ: $\begin{cases} y = x^2 - 2x \\ y = 4 - x^2 \end{cases}$'
+    answer: '$(-1, 3)$ i $(2, 0)$'
+    wrong: ['$(1, 3)$ i $(-2, 0)$', '$(1, -1)$ i $(2, 0)$', '$(-1, 3)$ i $(0, 4)$']
+    explanation: '$2x^2 - 2x - 4 = 0$, czyli $x^2 - x - 2 = 0$. Stąd $x = -1$ lub $x = 2$.'
+
+  - id: quadratic-systems-12
+    level: 2
+    question: 'Odejmij stronami równania układu $\begin{cases} x^2 + y^2 = 5 \\ x^2 + y^2 - 2x - 2y = -1 \end{cases}$. Jaką zależność otrzymasz?'
+    answer: '$x + y = 3$'
+    wrong: ['$x + y = 2$', '$x + y = -3$', '$x - y = 3$']
+    explanation: '$2x + 2y = 5 - (-1) = 6$, więc $x + y = 3$. Kwadraty się redukują.'
+
+  - id: quadratic-systems-13
+    level: 2
+    question: 'Dla jakich $m$ układ $\begin{cases} y = x^2 \\ y = 2x + m \end{cases}$ ma dwa rozwiązania?'
+    answer: '$m > -1$'
+    wrong: ['$m < -1$', '$m > 1$', '$m \ge -1$']
+    explanation: '$x^2 - 2x - m = 0$ ma $\Delta = 4 + 4m$. Dla $m = -1$ rozwiązanie jest tylko jedno.'
+
+  - id: quadratic-systems-14
+    level: 2
+    question: 'W układzie $\begin{cases} y = x^2 \\ y = 3x \end{cases}$ ktoś podzielił $x^2 = 3x$ przez $x$ i zapisał tylko $(3, 9)$. Które rozwiązanie zgubił?'
+    answer: '$(0, 0)$'
+    wrong: ['$(-3, 9)$', '$(0, 3)$', '$(3, 0)$']
+    explanation: 'Dzielenie przez $x$ odrzuca $x = 0$. Lepiej zapisać $x(x - 3) = 0$.'
+
+  - id: quadratic-systems-15
+    level: 3
+    question: 'Rozwiąż układ: $\begin{cases} x^2 + y^2 = 13 \\ x^2 + y^2 - 2x - 2y = 3 \end{cases}$'
+    answer: '$(2, 3)$ i $(3, 2)$'
+    wrong: ['$(2, 3)$ i $(-2, -3)$', '$(1, 4)$ i $(4, 1)$', '$(-2, 3)$ i $(3, -2)$']
+    explanation: 'Po odjęciu $x + y = 5$. Z $x^2 + (5 - x)^2 = 13$ wychodzi $x^2 - 5x + 6 = 0$.'
+
+  - id: quadratic-systems-16
+    level: 3
+    question: 'Prostokąt ma obwód 34 cm i przekątną 13 cm. Jakie ma pole?'
+    answer: '60 cm²'
+    wrong: ['120 cm²', '72 cm²', '65 cm²']
+    explanation: '$a + b = 17$ i $a^2 + b^2 = 169$, więc $2ab = 289 - 169 = 120$. Pole to połowa tej liczby.'
+
+  - id: quadratic-systems-17
+    level: 3
+    question: 'Dla jakich $m$ prosta $y = x + m$ ma z okręgiem $x^2 + y^2 = 4$ jeden punkt wspólny?'
+    answer: '$m = \pm 2\sqrt{2}$'
+    wrong: ['$m = \pm 2$', '$m = \pm 4$', '$m = \pm \sqrt{2}$']
+    explanation: '$2x^2 + 2mx + m^2 - 4 = 0$ ma $\Delta = 32 - 4m^2$. Zero wychodzi dla $m^2 = 8$.'
+
+  - id: quadratic-systems-18
+    level: 3
+    question: 'Rozwiąż układ: $\begin{cases} x^2 + xy = 10 \\ y^2 + xy = 15 \end{cases}$'
+    answer: '$(2, 3)$ i $(-2, -3)$'
+    wrong: ['$(2, 3)$ i $(3, 2)$', '$(2, 3)$ i $(-3, -2)$', '$(2, 3)$ i $(2, -3)$']
+    explanation: 'Suma równań to $(x + y)^2 = 25$. Dla $x + y = 5$ mamy $5x = 10$, a dla $x + y = -5$ mamy $-5x = 10$.'
+
+  - id: quadratic-systems-19
+    level: 3
+    question: 'Ile rozwiązań ma układ $\begin{cases} x^2 + y^2 = 25 \\ xy = 12 \end{cases}$?'
+    answer: '$4$'
+    wrong: ['$2$', '$1$', '$8$']
+    explanation: '$(x + y)^2 = 49$ i $(x - y)^2 = 1$. Rozwiązania to $(3, 4)$, $(4, 3)$, $(-3, -4)$ i $(-4, -3)$.'
+
+  - id: quadratic-systems-20
+    level: 3
+    question: 'Dla jakich $a$ układ $\begin{cases} y = ax^2 \\ y = x - 1 \end{cases}$ ma dokładnie jedno rozwiązanie?'
+    answer: '$a = 0$ lub $a = \frac{1}{4}$'
+    wrong: ['$a = \frac{1}{4}$', '$a = 0$ lub $a = -\frac{1}{4}$', '$a = 0$ lub $a = 4$']
+    explanation: '$ax^2 - x + 1 = 0$ ma $\Delta = 1 - 4a$. Dla $a = 0$ równanie jest liniowe i też ma jedno rozwiązanie.'
+
+  - id: quadratic-systems-21
+    level: 2
+    question: 'Który układ przedstawiono na rysunku?'
+    figure:
+      alt: 'Parabola z ramionami w górę i wierzchołkiem (0, -3) oraz prosta malejąca. Przecinają się w punktach (-2, 1) i (1, -2)'
+      box: [-5, -4, 5, 4]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'x*x - 3' }
+        - { plot: '-x - 1', tone: muted }
+        - { dot: [-2, 1] }
+        - { dot: [1, -2] }
+    answer: '$\begin{cases} y = x^2 - 3 \\ y = -x - 1 \end{cases}$'
+    wrong: ['$\begin{cases} y = x^2 - 3 \\ y = x - 1 \end{cases}$', '$\begin{cases} y = (x - 3)^2 \\ y = -x - 1 \end{cases}$', '$\begin{cases} y = x^2 - 3 \\ y = -x + 1 \end{cases}$']
+    explanation: 'Parabola $y = x^2$ jest przesunięta o 3 w dół, a prosta maleje i przecina oś $y$ w $-1$. Sprawdź na punkcie $(1, -2)$.'
+
+  - id: quadratic-systems-22
+    level: 1
+    question: 'Na rysunku są wykresy obu równań układu. Ile rozwiązań ma układ?'
+    figure:
+      alt: 'Okrąg o środku (0, 0) i promieniu 2 oraz parabola z ramionami w górę. Wierzchołek paraboli to najniższy punkt okręgu, a jej ramiona przecinają okrąg na wysokości 1'
+      box: [-5, -4, 5, 4]
+      axes: [x, 'y']
+      draw:
+        - { circle: [0, 0, 2] }
+        - { plot: 'x*x - 2' }
+    answer: '$3$'
+    wrong: ['$2$', '$4$', '$1$']
+    explanation: 'Każdy punkt wspólny to jedno rozwiązanie. Są dwa przecięcia na wysokości 1 i jeden punkt styczności $(0, -2)$.'
+
+  - id: quadratic-systems-23
+    level: 2
+    question: 'Okrąg i prosta z rysunku to wykresy równań układu. Która para jest jego rozwiązaniem?'
+    figure:
+      alt: 'Okrąg o środku (0, 0) i promieniu 5 oraz prosta, która przecina osie w punktach (1, 0) i (0, 1)'
+      box: [-7, -6, 8, 6]
+      axes: [x, 'y']
+      step: [2, 2]
+      draw:
+        - { circle: [0, 0, 5], tone: accent }
+        - { plot: '1 - x', tone: muted }
+    answer: '$x = 4,\ y = -3$'
+    wrong: ['$x = -3,\ y = -4$', '$x = 1,\ y = 0$', '$x = 0,\ y = 5$']
+    explanation: 'Rozwiązanie leży na obu wykresach naraz. Punkt $(1, 0)$ jest tylko na prostej, a $(0, 5)$ tylko na okręgu.'
+
+generators:
+  - id: quadratic-systems-parabola
+    params: { a: [1, 8], d: [1, 7] }
+    compute: { b: a + d, s: a + b, p: a*b }
+    question: 'Prosta $y = <s>x - <p>$ przecina parabolę $y = x^2$ w dwóch punktach. Jaka jest większa z ich pierwszych współrzędnych?'
+    answer: b
+    wrong: [a, s, b + 1, -a, p]
+    option: '$x = <value>$'
+    explanation: '$x^2 - <s>x + <p> = 0$, czyli $(x - <a>)(x - <b>) = 0$. Większe rozwiązanie to $<b>$.'
+
+  - id: quadratic-systems-product
+    params: { a: [1, 9], b: [1, 9] }
+    require: a - b
+    compute: { s: a + b, q: a*a + b*b, d: 2*a*b, w: a*b }
+    question: 'Wiadomo, że $x + y = <s>$ i $x^2 + y^2 = <q>$. Ile wynosi $xy$?'
+    answer: w
+    wrong: [d, q - s, w + 1, w + s, d + 1]
+    option: '$<value>$'
+    explanation: '$(x + y)^2 = x^2 + 2xy + y^2$, więc $2xy = <s>^2 - <q> = <d>$ i $xy = <w>$.'
+
+  - id: quadratic-systems-squares
+    params: { y: [1, 12], d: [2, 6] }
+    compute: { x: y + d, s: x + y, k: d*s }
+    question: 'Wiadomo, że $x - y = <d>$ i $x^2 - y^2 = <k>$. Ile wynosi $x$?'
+    answer: x
+    wrong: [y, s, x + 1, x - 1, x + d]
+    option: '$x = <value>$'
+    explanation: '$x^2 - y^2 = (x - y)(x + y)$, więc $x + y = <k> : <d> = <s>$. Dodajemy równania: $2x = <s> + <d>$, czyli $x = <x>$.'
+
+  - id: quadratic-systems-graph-sum
+    params: { p: [1, 2], t: [0, 2], c: [0, 3] }
+    compute: { r: -t, m: p - t, n: p*t - c, u: t*t - c, v: p*p - c, w: u + v }
+    question: 'Układ z rysunku ma rozwiązania $(x_1, y_1)$ i $(x_2, y_2)$. Ile wynosi $y_1 + y_2$?'
+    figure:
+      alt: 'Parabola i prosta przecinają się w punktach (<r>, <u>) i (<p>, <v>)'
+      box: [-5, -4, 5, 5]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'x*x - <c>' }
+        - { plot: '<m>*x + <n>', tone: muted }
+        - { dot: [r, u] }
+        - { dot: [p, v] }
+    answer: w
+    wrong: [m, u*v, -w, u, v, w + 1, w - 1, w + 2*c]
+    option: '$<value>$'
+    explanation: 'Wykresy przecinają się na wysokościach $<u>$ i $<v>$. Dodajemy drugie współrzędne: $y_1 + y_2 = <w>$.'

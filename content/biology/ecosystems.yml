@@ -1,0 +1,339 @@
+title: Ekosystemy i sieci pokarmowe
+description: Budowa ekosystemu, łańcuchy i sieci pokarmowe, krążenie materii i przepływ energii.
+icon: 🕸️
+requires:
+  - ecology
+
+examples:
+  - title: Łańcuch pokarmowy
+    for: [ecology-09, ecosystems-01, ecosystems-02, ecosystems-03, ecosystems-15]
+    problem: Trawa → zając → lis. Kim w tym łańcuchu jest lis?
+    steps:
+      - Trawa sama wytwarza pokarm, więc jest producentem.
+      - Zając zjada producenta, więc jest konsumentem I rzędu.
+      - Lis zjada zająca, więc jest konsumentem II rzędu.
+    try:
+      problem: Glony → płoć → szczupak. Kim w tym łańcuchu jest płoć?
+      steps:
+        - Glony są producentem.
+        - Płoć zjada glony, więc jest to $\boxed{?}$
+      answer: konsument I rzędu
+      wrong:
+        - producent
+        - konsument II rzędu
+        - reducent
+      explanation: Konsument I rzędu zjada bezpośrednio producenta.
+
+tasks:
+  - id: ecology-02
+    level: 2
+    question: 'Ekosystem to układ składający się z:'
+    answer: Biocenozy i biotopu
+    wrong:
+      - Tylko roślin i zwierząt na danym obszarze
+      - Populacji i jej siedliska
+      - Samego środowiska nieożywionego
+    explanation: Ekosystem stanowi jedność przestrzenną i fizyczną utworzoną przez ożywioną część (biocenozę) i nieożywione środowisko (biotop).
+
+  - id: ecology-04
+    level: 2
+    question: 'Wszystkie ożywione elementy ekosystemu (zwierzęta, rośliny, grzyby, bakterie) powiązane różnymi zależnościami tworzą:'
+    answer: Biocenozę
+    wrong:
+      - Biotop
+      - Biom
+      - Siedlisko
+    explanation: Biocenoza to ogół organizmów występujących na danym obszarze, powiązanych ze sobą różnymi zależnościami (np. pokarmowymi).
+
+  - id: ecology-05
+    level: 2
+    question: 'Organizmy zamykające łańcuch pokarmowy, które rozkładają martwą materię organiczną do związków nieorganicznych, to:'
+    answer: Reducenci
+    wrong:
+      - Producenci
+      - Konsumenci I rzędu
+      - Drapieżniki szczytowe
+    explanation: Reducenci (np. bakterie i grzyby) przywracają krążenie pierwiastków w przyrodzie, mineralizując szczątki organiczne.
+
+  - id: ecology-09
+    level: 1
+    question: 'Konsumenci pierwszego rzędu to w łańcuchu pokarmowym z reguły:'
+    answer: Roślinożercy
+    wrong:
+      - Organizmy samożywne
+      - Mięsożercy
+      - Pasożyty
+    explanation: Konsumenci I rzędu zjadają bezpośrednio producentów (rośliny lub glony), są więc roślinożercami.
+
+  - id: ecology-14
+    level: 3
+    question: 'Zarastanie jeziora i przekształcanie się go stopniowo w torfowisko, a następnie w las, to przykład:'
+    answer: Sukcesji ekologicznej
+    wrong:
+      - Zaburzenia ekosystemu
+      - Klimaksu
+      - Degradacji siedliska
+    explanation: Sukcesja to kierunkowy, przewidywalny proces zmian w składzie gatunkowym biocenozy, prowadzący do rozwoju bardziej złożonego ekosystemu.
+
+  - id: ecology-16
+    level: 2
+    question: 'Organizmy potrafiące wyprodukować związki organiczne z materii nieorganicznej (np. poprzez fotosyntezę) to:'
+    answer: Autotrofy
+    wrong:
+      - Heterotrofy
+      - Saprobionty
+      - Destruenci
+    explanation: Autotrofy (organizmy samożywne) stanowią pierwszy poziom troficzny jako producenci.
+
+  - id: ecosystems-01
+    level: 1
+    question: Który łańcuch pokarmowy zapisano poprawnie?
+    answer: trawa → zając → lis
+    wrong:
+      - zając → trawa → lis
+      - lis → zając → trawa
+      - trawa → lis → zając
+    explanation: Strzałka prowadzi od zjadanego do zjadającego, a łańcuch zaczyna się od producenta.
+
+  - id: ecosystems-02
+    level: 2
+    question: |-
+      trawa → ślimak → żaba → bocian
+      trawa → mysz → bocian
+      trawa → mysz → lis
+
+      Którego rzędu konsumentem jest bocian w łańcuchu z żabą?
+    answer: III rzędu
+    wrong:
+      - I rzędu
+      - II rzędu
+      - IV rzędu
+    explanation: Ślimak to konsument I rzędu, żaba II rzędu, a bocian III rzędu.
+
+  - id: ecosystems-03
+    level: 2
+    question: |-
+      trawa → ślimak → żaba → bocian
+      trawa → mysz → bocian
+      trawa → mysz → lis
+
+      Które zwierzęta konkurują o ten sam pokarm?
+    answer: bocian i lis
+    wrong:
+      - żaba i bocian
+      - mysz i lis
+      - ślimak i żaba
+    explanation: Bocian i lis jedzą myszy. W pozostałych parach jedno zwierzę zjada drugie.
+
+  - id: ecosystems-04
+    level: 3
+    question: |-
+      trawa → ślimak → żaba → bocian
+      trawa → mysz → bocian
+      trawa → mysz → lis
+
+      Ktoś wytruł wszystkie myszy. Które zwierzę straci jedyne źródło pokarmu?
+    answer: lis
+    wrong:
+      - bocian
+      - żaba
+      - ślimak
+    explanation: W tej sieci lis je tylko myszy. Bocian może jeszcze jeść żaby.
+
+  - id: ecosystems-05
+    level: 3
+    question: |-
+      liście → gąsienice → sikorki → krogulce
+
+      Z lasu zniknęły sikorki. Co na początku stanie się z gąsienicami?
+    answer: Przybędzie ich
+    wrong:
+      - Ubędzie ich
+      - Znikną razem z sikorkami
+      - Ich liczba się nie zmieni
+    explanation: Sikorki jadły gąsienice. Bez nich więcej gąsienic przeżyje, a drzewa stracą więcej liści.
+
+  - id: ecosystems-06
+    level: 2
+    question: Dlaczego łańcuch pokarmowy zaczyna się zwykle od rośliny?
+    answer: Sama wytwarza związki organiczne
+    wrong:
+      - Jest jej w ekosystemie najwięcej
+      - Nie potrzebuje do życia energii
+      - Nie ma naturalnych wrogów
+    explanation: Roślina jest producentem. Z energii światła i prostych substancji tworzy pokarm dla innych.
+
+  - id: ecosystems-07
+    level: 1
+    question: Skąd pochodzi energia w większości ekosystemów lądowych?
+    answer: ze Słońca
+    wrong:
+      - z gleby
+      - od reducentów
+      - z wody i soli mineralnych
+    explanation: Rośliny zamieniają energię światła w energię chemiczną, z której korzystają kolejne organizmy.
+
+  - id: ecosystems-08
+    level: 3
+    question: Dlaczego w ekosystemie jest zwykle mniej drapieżników niż roślinożerców?
+    answer: Na każdym poziomie ubywa energii
+    wrong:
+      - Drapieżniki rozmnażają się tylko raz
+      - Drapieżniki giną w walkach z ofiarami
+      - Roślinożercy żyją dłużej od drapieżników
+    explanation: Organizmy zużywają większość energii na własne życie, więc dla następnego poziomu zostaje jej mało.
+
+  - id: ecosystems-19
+    level: 2
+    question: 'Worki z takimi samymi liśćmi zakopano w lesie na rok. Do worków z dużymi oczkami wchodziły dżdżownice i stonogi, a do worków z drobnymi tylko bakterie i grzyby. W pierwszych ubyło 70% liści, a w drugich 30%. Jaki to daje wniosek?'
+    answer: 'Zwierzęta glebowe przyspieszają rozkład liści'
+    wrong:
+      - 'Bakterie i grzyby nie rozkładają liści bez zwierząt'
+      - 'Zwierzęta glebowe spowalniają rozkład liści'
+      - 'Bakterie i grzyby rozkładają liście tylko w workach'
+    explanation: 'Bez zwierząt liście też się rozkładały, ale wolniej. Dżdżownice i stonogi rozdrabniają je, więc bakterie i grzyby mają do nich łatwiejszy dostęp.'
+
+  - id: ecosystems-10
+    level: 2
+    question: Jak zachowują się materia i energia w ekosystemie?
+    answer: materia krąży, a energia przepływa
+    wrong:
+      - energia krąży, a materia przepływa
+      - materia i energia krążą
+      - materia i energia przepływają
+    explanation: Pierwiastki wracają do gleby i powietrza. Energia rozprasza się jako ciepło i musi stale dopływać ze Słońca.
+
+  - id: ecosystems-11
+    level: 1
+    question: Który zestaw zawiera tylko nieożywione elementy ekosystemu?
+    answer: woda, światło, wiatr
+    wrong:
+      - woda, grzyby, światło
+      - gleba, bakterie, wiatr
+      - glony, powietrze, skały
+    explanation: Grzyby, bakterie i glony to organizmy, czyli elementy ożywione.
+
+  - id: ecosystems-12
+    level: 1
+    question: Który z tych ekosystemów jest sztuczny?
+    answer: pole pszenicy
+    wrong:
+      - torfowisko
+      - jezioro górskie
+      - las łęgowy nad rzeką
+    explanation: Pole założył i utrzymuje człowiek. Bez niego szybko by zarosło.
+
+  - id: ecosystems-13
+    level: 2
+    question: Dlaczego pole uprawne łatwiej niż las pada ofiarą szkodników?
+    answer: Rośnie na nim jeden gatunek rośliny
+    wrong:
+      - Ma mniejszą powierzchnię niż las
+      - Rośliny uprawne nie mają liści z kolcami
+      - Żyje na nim więcej drapieżników
+    explanation: Szkodnik ma dużo pokarmu w jednym miejscu, a jego naturalnych wrogów jest mało.
+
+  - id: ecosystems-14
+    level: 3
+    question: W lesie A sowy jedzą tylko nornice. W lesie B jedzą nornice, myszy i drobne ptaki. Choroba zabija nornice. Gdzie sowy mają większą szansę przetrwać?
+    answer: W lesie B, bo mają inny pokarm
+    wrong:
+      - W lesie A, bo dobrze znają ofiarę
+      - W lesie B, bo było tam więcej nornic
+      - W obu lasach tak samo
+    explanation: Im bardziej złożona sieć pokarmowa, tym łatwiej ekosystem znosi zmiany.
+
+  - id: ecosystems-15
+    level: 2
+    question: 'Zjadasz obiad: ziemniaki i kurczaka, którego karmiono zbożem. Konsumentem którego rzędu jesteś przy tym obiedzie?'
+    answer: I i II rzędu
+    wrong:
+      - tylko I rzędu
+      - tylko II rzędu
+      - II i III rzędu
+    explanation: Jedząc ziemniaki, jesteś konsumentem I rzędu. Kurczak jadł zboże, więc jedząc go, jesteś konsumentem II rzędu.
+
+  - id: ecosystems-16
+    level: 3
+    question: 'Po pożarze lasu na tym samym miejscu wyrastają trawy, krzewy, a potem drzewa. To:'
+    answer: sukcesja wtórna
+    wrong:
+      - sukcesja pierwotna
+      - eutrofizacja
+      - krążenie materii
+    explanation: Gleba już tam była, więc jest to sukcesja wtórna. Pierwotna zaczyna się na nagiej skale lub piasku.
+
+  - id: ecosystems-17
+    level: 2
+    question: Strzałki pokazują, kto jest zjadany przez kogo. Z tej okolicy znikają sowy. Czego najpierw przybędzie?
+    figure:
+      alt: 'Sieć pokarmowa: trawę jedzą mysz i zając, mysz jedzą sowa i lis, a zająca je lis'
+      box: [0, 0, 10, 7]
+      draw:
+        - { line: [[4.4, 0.8], [2.6, 2.7]], arrow: true }
+        - { line: [[5.6, 0.8], [7.4, 2.7]], arrow: true }
+        - { line: [[2, 3.9], [2, 5.8]], arrow: true }
+        - { line: [[2.8, 3.8], [6.9, 6]], arrow: true }
+        - { line: [[8, 3.9], [8, 5.8]], arrow: true }
+        - { text: [5, 0.4], is: trawa }
+        - { text: [2, 3.3], is: mysz }
+        - { text: [8, 3.3], is: zając }
+        - { text: [2, 6.4], is: sowa }
+        - { text: [8, 6.4], is: lis }
+    answer: myszy
+    wrong: [zajęcy, trawy, lisów]
+    explanation: Sowy jedzą tylko myszy, więc bez nich więcej myszy przeżyje. Trawy może wtedy ubyć, bo myszy ją jedzą.
+
+  - id: ecosystems-18
+    level: 2
+    question: Ile różnych łańcuchów pokarmowych prowadzi od trawy do myszołowa?
+    figure:
+      alt: 'Sieć pokarmowa. Trawę jedzą mysz i konik polny. Mysz jedzą wąż i myszołów. Konika je żaba, żabę wąż, a węża myszołów'
+      box: [-8, 0, 308, 210]
+      draw:
+        - { text: [150, 10], is: trawa }
+        - { text: [60, 70], is: mysz }
+        - { text: [230, 70], is: konik polny }
+        - { text: [230, 135], is: żaba }
+        - { text: [140, 135], is: wąż }
+        - { text: [80, 198], is: myszołów }
+        - { line: [[132, 22], [72, 58]], arrow: true }
+        - { line: [[168, 22], [220, 58]], arrow: true }
+        - { line: [[230, 82], [230, 122]], arrow: true }
+        - { line: [[208, 135], [160, 135]], arrow: true }
+        - { line: [[74, 82], [126, 124]], arrow: true }
+        - { line: [[58, 84], [74, 184]], arrow: true }
+        - { line: [[132, 148], [94, 185]], arrow: true }
+    answer: '3'
+    wrong: ['2', '4', '1']
+    explanation: Są trzy drogi, przez mysz, przez mysz i węża oraz przez konika, żabę i węża. Strzałka zawsze prowadzi do tego, kto zjada.
+
+  - id: ecosystems-20
+    level: 2
+    question: 'W morzu na 1 m² przypadają 4 g glonów planktonowych i aż 20 g zwierząt, które się nimi żywią. Jak tak mało glonów może je wyżywić?'
+    answer: 'Glony rozmnażają się bardzo szybko'
+    wrong:
+      - 'Zwierzęta oddają glonom część energii'
+      - 'Zwierzęta planktonowe prowadzą fotosyntezę'
+      - 'Glony nie zużywają energii na życie'
+    explanation: 'Zjedzone glony są stale zastępowane nowymi. W ciągu roku wytwarzają więcej materii niż zwierzęta, choć w jednej chwili jest ich mniej.'
+
+generators:
+  - id: energy-second
+    params:
+      e:
+        - 2
+        - 40
+    compute:
+      E: 1000*e
+      A: 100*e
+      B: 10*e
+    question: Rośliny zgromadziły **<E> kJ** energii. Na każdy następny poziom przechodzi około 10%. Ile energii trafi do drapieżników, które jedzą roślinożerców?
+    answer: B
+    wrong:
+      - A
+      - 2*A
+      - 2*B
+      - e
+    option: <value> kJ
+    explanation: 'Do roślinożerców trafia $<E> : 10 = <A>$ kJ, a do drapieżników $<A> : 10 = <B>$ kJ.'

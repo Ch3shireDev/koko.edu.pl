@@ -1,0 +1,334 @@
+title: Potęgi i pierwiastki
+description: Działania na potęgach, pierwiastki i notacja wykładnicza.
+icon: 🔢
+
+examples:
+  - title: Mnożenie i dzielenie potęg
+    for: [power-multiply, power-divide, power-power]
+    problem: 'Zapisz jako jedną potęgę: $2^3 \cdot 2^4$'
+    steps:
+      - $2^3$ to trzy dwójki pomnożone przez siebie, a $2^4$ to cztery.
+      - 'Razem jest siedem dwójek: $2^{3 + 4} = 2^7$.'
+      - 'Przy dzieleniu dwójki się skracają, więc odejmujemy: $2^7 : 2^4 = 2^3$.'
+    try:
+      problem: 'Zapisz jako jedną potęgę: $5^2 \cdot 5^6$'
+      steps:
+        - Podstawy są takie same, więc dodajemy wykładniki.
+        - $5^{2 + 6} = \boxed{?}$
+      answer: $5^8$
+      wrong:
+        - $5^{12}$
+        - $25^8$
+        - $5^4$
+      explanation: 'Podstawa się nie zmienia, a wykładniki dodajemy: $2 + 6 = 8$.'
+
+  - title: Wyłączanie przed pierwiastek
+    for: [powers-05]
+    problem: 'Uprość: $\sqrt{72}$'
+    steps:
+      - Szukamy największego kwadratu, przez który dzieli się 72. To 36, bo $72 = 36 \cdot 2$.
+      - 'Rozdzielamy pierwiastek: $\sqrt{36} \cdot \sqrt{2} = 6\sqrt{2}$.'
+    try:
+      problem: 'Uprość: $\sqrt{75}$'
+      steps:
+        - $75 = 25 \cdot 3$
+        - $\sqrt{25} \cdot \sqrt{3} = \boxed{?}$
+      answer: $5\sqrt{3}$
+      wrong:
+        - $3\sqrt{5}$
+        - $25\sqrt{3}$
+        - $5\sqrt{15}$
+      explanation: $\sqrt{25} = 5$, a $\sqrt{3}$ zostaje pod pierwiastkiem.
+
+tasks:
+  - id: powers-01
+    level: 1
+    question: 'Oblicz: $(-2)^3$'
+    answer: $-8$
+    wrong:
+      - $8$
+      - $-6$
+      - $6$
+    explanation: $(-2) \cdot (-2) \cdot (-2) = 4 \cdot (-2) = -8$.
+
+  - id: powers-02
+    level: 2
+    question: 'Oblicz: $-3^2$'
+    answer: $-9$
+    wrong:
+      - $9$
+      - $-6$
+      - $6$
+    explanation: 'Bez nawiasu do kwadratu podnosimy tylko 3, a minus zostaje przed wynikiem: $-(3^2) = -9$.'
+
+  - id: powers-03
+    level: 1
+    question: 'Oblicz: $5^0$'
+    answer: $1$
+    wrong:
+      - $0$
+      - $5$
+      - $\frac{1}{5}$
+    explanation: Każda liczba różna od zera podniesiona do potęgi 0 daje 1.
+
+  - id: powers-04
+    level: 2
+    question: 'Oblicz: $\sqrt{0{,}49}$'
+    answer: $0{,}7$
+    wrong:
+      - $0{,}07$
+      - $0{,}245$
+      - $7$
+    explanation: $0{,}7 \cdot 0{,}7 = 0{,}49$.
+
+  - id: powers-05
+    level: 2
+    question: 'Po wyłączeniu czynnika przed pierwiastek $\sqrt{50}$ to:'
+    answer: $5\sqrt{2}$
+    wrong:
+      - $2\sqrt{5}$
+      - $25\sqrt{2}$
+      - $10\sqrt{5}$
+    explanation: $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt{2}$.
+
+  - id: powers-06
+    level: 1
+    question: 'Oblicz: $\sqrt[3]{27}$'
+    answer: $3$
+    wrong:
+      - $9$
+      - $81$
+      - $6$
+    explanation: $3 \cdot 3 \cdot 3 = 27$.
+
+  - id: powers-07
+    level: 2
+    question: Między którymi kolejnymi liczbami leży $\sqrt{40}$?
+    answer: 6 i 7
+    wrong:
+      - 5 i 6
+      - 7 i 8
+      - 20 i 21
+    explanation: $6^2 = 36$, a $7^2 = 49$. Liczba 40 leży między nimi.
+
+  - id: powers-08
+    level: 1
+    question: 'Liczba $3{,}2 \cdot 10^4$ to:'
+    answer: 32 000
+    wrong:
+      - '3200'
+      - 320 000
+      - 0,00032
+    explanation: Mnożenie przez $10^4$ przesuwa przecinek o 4 miejsca w prawo.
+
+  - id: powers-09
+    level: 2
+    question: 'Liczba $0{,}00045$ w notacji wykładniczej to:'
+    answer: $4{,}5 \cdot 10^{-4}$
+    wrong:
+      - $4{,}5 \cdot 10^{-3}$
+      - $4{,}5 \cdot 10^{-5}$
+      - $4{,}5 \cdot 10^{4}$
+    explanation: Przecinek przesuwamy o 4 miejsca w prawo, aby otrzymać $4{,}5$, więc wykładnik to $-4$.
+
+  - id: powers-10
+    level: 2
+    question: 'Oblicz: $2^{10}$'
+    answer: $1024$
+    wrong:
+      - $20$
+      - $512$
+      - $1000$
+    explanation: $2^{10} = 2^5 \cdot 2^5 = 32 \cdot 32 = 1024$.
+
+  - id: powers-11
+    level: 2
+    question: Czy $\sqrt{9} + \sqrt{16} = \sqrt{25}$?
+    answer: false
+    explanation: $\sqrt{9} + \sqrt{16} = 3 + 4 = 7$, a $\sqrt{25} = 5$. Pierwiastków nie dodajemy pod jednym znakiem.
+
+  - id: powers-12
+    level: 2
+    question: 'Oblicz: $\sqrt{2} \cdot \sqrt{8}$'
+    answer: $4$
+    wrong:
+      - $\sqrt{10}$
+      - $16$
+      - $2\sqrt{10}$
+    explanation: $\sqrt{2} \cdot \sqrt{8} = \sqrt{16} = 4$.
+
+  - id: powers-13
+    level: 2
+    question: 'Która liczba leży na osi w punkcie $P$?'
+    figure:
+      alt: 'Oś z liczbami 2, 3, 4 i 5. Punkt P leży prawie w połowie drogi między 3 a 4'
+      box: [1.8, -0.35, 5.3, 0.35]
+      draw:
+        - { line: [[1.8, 0], [5.3, 0]], arrow: true }
+        - { line: [[2, -0.09], [2, 0.09]] }
+        - { text: [2, -0.24], is: '2' }
+        - { line: [[3, -0.09], [3, 0.09]] }
+        - { text: [3, -0.24], is: '3' }
+        - { line: [[4, -0.09], [4, 0.09]] }
+        - { text: [4, -0.24], is: '4' }
+        - { line: [[5, -0.09], [5, 0.09]] }
+        - { text: [5, -0.24], is: '5' }
+        - { dot: [3.4641, 0], is: P, tone: accent }
+    answer: '$\sqrt{12}$'
+    wrong: ['$\sqrt{7}$', '$\sqrt{10}$', '$\sqrt{15}$']
+    explanation: 'Punkt leży blisko środka między 3 a 4, a $3{,}5^2 = 12{,}25$. Liczba $\sqrt{7}$ jest mniejsza od 3, $\sqrt{10}$ to około 3,2, a $\sqrt{15}$ około 3,9.'
+
+  - id: powers-14
+    level: 1
+    question: 'Oblicz sprytnie: $2^5 \cdot 5^5$'
+    answer: '$10^5$'
+    wrong: ['$10^{10}$', '$7^5$', '$10^{25}$']
+    explanation: 'Wykładniki są takie same, więc mnożymy podstawy: $(2 \cdot 5)^5 = 10^5$.'
+
+  - id: powers-15
+    level: 2
+    question: 'Ile to jest $30\,000^3$?'
+    answer: '$27 \cdot 10^{12}$'
+    wrong: ['$3 \cdot 10^{12}$', '$9 \cdot 10^{12}$', '$27 \cdot 10^7$']
+    explanation: '$(3 \cdot 10^4)^3 = 3^3 \cdot 10^{12} = 27 \cdot 10^{12}$. Potęgujemy też trójkę.'
+
+  - id: powers-16
+    level: 2
+    question: 'Zapisz $9^5 \cdot 27^2$ jako potęgę liczby 3.'
+    answer: '$3^{16}$'
+    wrong: ['$3^{10}$', '$3^{21}$', '$3^{60}$']
+    explanation: '$9^5 = (3^2)^5 = 3^{10}$ i $27^2 = (3^3)^2 = 3^6$. Razem $3^{10 + 6} = 3^{16}$.'
+
+  - id: powers-17
+    level: 1
+    question: 'Oblicz: $\sqrt{100} - \sqrt{36}$'
+    answer: '4'
+    wrong: ['2', '8', '64']
+    explanation: '$10 - 6 = 4$. To nie to samo co $\sqrt{100 - 36} = 8$.'
+
+  - id: powers-18
+    level: 2
+    question: 'Oblicz: $\sqrt{169 - 144} + 7$'
+    answer: '12'
+    wrong: ['8', '6', '32']
+    explanation: 'Pod pierwiastkiem najpierw odejmujemy: $\sqrt{25} + 7 = 5 + 7 = 12$. Pierwiastkowanie każdej liczby osobno daje błędne $13 - 12 + 7$.'
+
+  - id: powers-19
+    level: 2
+    question: 'Która liczba jest **większa** od 5?'
+    answer: '$3\sqrt{3}$'
+    wrong: ['$2\sqrt{6}$', '$\sqrt{5} + 2$', '$7 - \sqrt{5}$']
+    explanation: '$5 = \sqrt{25}$, a $3\sqrt{3} = \sqrt{27}$. Pozostałe: $2\sqrt{6} = \sqrt{24}$, a $\sqrt{5}$ to około 2,24.'
+
+  - id: powers-20
+    level: 2
+    question: 'Oblicz: $\frac{\sqrt{75}}{\sqrt{3}}$'
+    answer: '5'
+    wrong: ['25', '$5\sqrt{3}$', '$\sqrt{72}$']
+    explanation: 'Dzielimy liczby pod pierwiastkiem: $\sqrt{75 : 3} = \sqrt{25} = 5$.'
+
+  - id: powers-21
+    level: 2
+    question: 'Między którymi kolejnymi liczbami całkowitymi leży $8 - \sqrt{30}$?'
+    answer: '2 i 3'
+    wrong: ['1 i 2', '3 i 4', '5 i 6']
+    explanation: '$\sqrt{30}$ leży między 5 i 6, dokładniej to około 5,5. Dlatego $8 - \sqrt{30}$ to około 2,5. Między 5 i 6 leży sam pierwiastek.'
+
+  - id: powers-22
+    level: 2
+    question: 'Ułóż liczby od najmniejszej do największej.'
+    order:
+      - '$4{,}2 \cdot 10^{-4}$'
+      - '$0{,}0035$'
+      - '$51 \cdot 10^{-4}$'
+      - '$0{,}06$'
+    explanation: 'Po zamianie na ułamki dziesiętne: 0,00042; 0,0035; 0,0051; 0,06.'
+
+  - id: powers-23
+    level: 2
+    question: 'Liczba $3^{12}$ jest 3 razy większa od:'
+    answer: '$3^{11}$'
+    wrong: ['$3^4$', '$3^9$', '$1^{12}$']
+    explanation: '$3^{12} : 3 = 3^{11}$. Dzielenie przez 3 zmniejsza wykładnik o 1, a nie 3 razy.'
+
+  - id: powers-24
+    level: 2
+    question: 'Oblicz: $\sqrt[3]{0{,}008}$'
+    answer: '0,2'
+    wrong: ['0,02', '0,4', '0,09']
+    explanation: '$0{,}2 \cdot 0{,}2 \cdot 0{,}2 = 0{,}008$.'
+
+  - id: powers-25
+    level: 1
+    question: 'Oblicz: $4^3 - 6^2 : 3^2$'
+    answer: '60'
+    wrong: ['10', '56', '62']
+    explanation: 'Najpierw potęgi: $64 - 36 : 9$. Potem dzielenie: $64 - 4 = 60$.'
+
+generators:
+  - id: power-multiply
+    params: { p: [ 2, 9 ], a: [ 2, 8 ], b: [ 2, 8 ] }
+    compute: { w: a + b }
+    question: 'Zapisz jako jedną potęgę: $<p>^{<a>} \cdot <p>^{<b>}$'
+    answer: w
+    wrong: [ a*b, w + 1, w - 1, w + 2 ]
+    option: $<p>^{<value>}$
+    explanation: 'Przy mnożeniu potęg o tej samej podstawie dodajemy wykładniki: $<a> + <b> = <w>$.'
+
+  - id: power-divide
+    params: { p: [ 2, 9 ], b: [ 2, 8 ], w: [ 2, 8 ] }
+    compute: { a: b + w }
+    question: 'Zapisz jako jedną potęgę: $<p>^{<a>} : <p>^{<b>}$'
+    answer: w
+    wrong: [ a + b, a*b, w + 1, w - 1 ]
+    option: $<p>^{<value>}$
+    explanation: 'Przy dzieleniu potęg o tej samej podstawie odejmujemy wykładniki: $<a> - <b> = <w>$.'
+
+  - id: power-power
+    params: { p: [ 2, 9 ], a: [ 2, 6 ], b: [ 2, 6 ] }
+    compute: { w: a*b }
+    question: 'Zapisz jako jedną potęgę: $(<p>^{<a>})^{<b>}$'
+    answer: w
+    wrong: [ a + b, w + 1, w - 1, w + a ]
+    option: $<p>^{<value>}$
+    explanation: 'Przy potęgowaniu potęgi mnożymy wykładniki: $<a> \cdot <b> = <w>$.'
+
+  - id: square-root
+    params: { a: [ 4, 20 ] }
+    compute: { n: a*a }
+    question: 'Oblicz: $\sqrt{<n>}$'
+    answer: a
+    wrong: [ a + 1, a - 1, a + 2, 2*a ]
+    option: $<value>$
+    explanation: $<a> \cdot <a> = <n>$, więc $\sqrt{<n>} = <a>$.
+
+  - id: powers-squares-figure
+    params: { a: [3, 12], b: [2, 11] }
+    require: a - b
+    compute: { p: a*a, q: b*b, w: a + b }
+    question: 'Dwa kwadraty stoją obok siebie, a liczby to ich pola. Jaka jest długość odcinka $AB$?'
+    figure:
+      alt: 'Dwa kwadraty stoją obok siebie na odcinku AB. Lewy ma pole <p>, a prawy <q>.'
+      box: ['-0.25*(a + b)', '-0.12*(a + b)', 1.25*(a + b), (a + b + sqrt((a - b)*(a - b)))/2 + 0.02*(a + b)]
+      ratio: 
+      draw:
+        - { area: [[0, 0], [a, 0], [a, a], [0, a]] }
+        - { area: [[a, 0], [a + b, 0], [a + b, b], [a, b]] }
+        - { text: [a/2, a/2], is: '<p>' }
+        - { text: [a + b/2, b/2], is: '<q>' }
+        - { text: [0, '-0.08*(a + b)'], is: A }
+        - { text: [a + b, '-0.08*(a + b)'], is: B }
+    answer: w
+    wrong: [p + q, 2*w, w + 1, w - 1]
+    option: '$<value>$'
+    explanation: 'Bok kwadratu to pierwiastek z pola: $\sqrt{<p>} = <a>$ i $\sqrt{<q>} = <b>$. Razem $<a> + <b> = <w>$.'
+
+  - id: powers-same-exponent
+    params: { a: [2, 9], b: [2, 9], n: [3, 9] }
+    require: a - b
+    compute: { w: a*b, s: a + b }
+    question: 'Zapisz jako jedną potęgę: $<a>^{<n>} \cdot <b>^{<n>}$'
+    answer: w
+    wrong: [s, w + a, w - a, w + b, w + 1]
+    option: $<value>^{<n>}$
+    explanation: 'Wykładniki są takie same, więc mnożymy podstawy: $<a> \cdot <b> = <w>$, a wykładnik $<n>$ zostaje.'

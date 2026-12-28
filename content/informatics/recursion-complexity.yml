@@ -1,0 +1,521 @@
+title: Rekurencja i złożoność
+description: Śledzenie wywołań i porównywanie efektywności algorytmów.
+icon: 🌀
+requires: [computational-thinking]
+
+examples:
+  - title: Śledzenie rekurencji
+    for: [recursion-complexity-01, recursion-complexity-02, recursion-complexity-03, recursion-complexity-04, recursion-complexity-05, recursion-complexity-07, recursion-complexity-26, recursion-complexity-linear]
+    problem: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n == 0: return 2
+        return f(n - 1) + 3
+      print(f(2))
+      ```
+    steps:
+      - f(2) potrzebuje f(1), a f(1) potrzebuje f(0).
+      - f(0) = 2, bo to warunek końca.
+      - Wracamy. f(1) = 2 + 3 = 5, a f(2) = 5 + 3 = 8.
+    try:
+      problem: |-
+        Co wypisze program?
+        ```
+        def f(n):
+          if n == 0: return 1
+          return f(n - 1) * 2
+        print(f(3))
+        ```
+      steps:
+        - f(0) = 1.
+        - f(1) = 2, a f(2) = 4.
+        - $4 \cdot 2 = \boxed{?}$
+      answer: '8'
+      wrong:
+        - '6'
+        - '4'
+        - '16'
+      explanation: Funkcja trzy razy mnoży przez 2, zaczynając od 1.
+
+  - title: Liczenie operacji
+    for: [recursion-complexity-14, recursion-complexity-triangle]
+    problem: |-
+      Ile razy wykona się instrukcja k = k + 1?
+      ```
+      for i in range(4):
+        for j in range(i):
+          k = k + 1
+      ```
+    steps:
+      - Dla i = 0 pętla wewnętrzna nie wykona się ani razu.
+      - Dla i = 1, 2, 3 wykona się 1, 2 i 3 razy.
+      - $0 + 1 + 2 + 3 = 6$ razy.
+    try:
+      problem: Ile razy wykona się ta instrukcja, gdy w pierwszej linii będzie range(5)?
+      steps:
+        - Dochodzi i = 4, czyli 4 kolejne wykonania.
+        - $6 + 4 = \boxed{?}$
+      answer: '10'
+      wrong:
+        - '25'
+        - '15'
+        - '20'
+      explanation: Suma 0 + 1 + 2 + 3 + 4 to 10. Wynik 25 byłby, gdyby pętla wewnętrzna zawsze miała 5 kroków.
+
+tasks:
+  - id: recursion-complexity-01
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n == 0: return 1
+        return n * f(n - 1)
+      print(f(4))
+      ```
+    answer: '24'
+    wrong:
+      - '10'
+      - '0'
+      - '12'
+    explanation: To silnia, czyli 4 · 3 · 2 · 1. Zero nie psuje wyniku, bo f(0) zwraca 1.
+
+  - id: recursion-complexity-02
+    level: 1
+    question: |-
+      Co się stanie po uruchomieniu?
+      ```
+      def f(n):
+        return n + f(n - 1)
+      print(f(3))
+      ```
+    answer: Program przerwie błąd zbyt głębokiej rekurencji
+    wrong:
+      - Program wypisze 6 i zakończy działanie
+      - Program wypisze 3 i zakończy działanie
+      - Program będzie czekał, aż ktoś wpisze liczbę
+    explanation: Brakuje warunku końca, więc funkcja wywołuje się dla 2, 1, 0, -1 i dalej, aż skończy się miejsce na stosie.
+
+  - id: recursion-complexity-03
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      def f(a, b):
+        if b == 0: return 0
+        return a + f(a, b - 1)
+      print(f(3, 4))
+      ```
+    answer: '12'
+    wrong:
+      - '7'
+      - '81'
+      - '15'
+    explanation: Funkcja cztery razy dodaje 3, czyli mnoży liczby przez dodawanie.
+
+  - id: recursion-complexity-04
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n <= 1: return 0
+        return 1 + f(n - 2)
+      print(f(7))
+      ```
+    answer: '3'
+    wrong:
+      - '4'
+      - '7'
+      - '0'
+    explanation: Kolejne argumenty to 7, 5, 3, 1. Jedynkę dodajemy trzy razy, bo dla 1 funkcja zwraca 0.
+
+  - id: recursion-complexity-05
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n < 10: return n
+        return n % 10 + f(n // 10)
+      print(f(5208))
+      ```
+    answer: '15'
+    wrong:
+      - '8'
+      - '5'
+      - '8025'
+    explanation: Funkcja dodaje ostatnią cyfrę do sumy pozostałych, czyli 8 + 0 + 2 + 5.
+
+  - id: recursion-complexity-06
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n > 0:
+          f(n - 1)
+          print(n, end=' ')
+      f(3)
+      ```
+    answer: 1 2 3
+    wrong:
+      - 3 2 1
+      - 0 1 2 3
+      - '3'
+    explanation: Wypisywanie stoi po wywołaniu, więc najpierw kończy się f(1), potem f(2) i f(3).
+
+  - id: recursion-complexity-07
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n > 0:
+          f(n // 2)
+          print(n % 2, end='')
+      f(10)
+      ```
+    answer: '1010'
+    wrong:
+      - '0101'
+      - '1011'
+      - '10'
+    explanation: Funkcja wypisuje reszty z dzielenia przez 2 od ostatniej do pierwszej, czyli zapis dwójkowy liczby 10.
+
+  - id: recursion-complexity-08
+    level: 2
+    question: |-
+      Ile razy łącznie zostanie wywołana funkcja g, licząc też pierwsze wywołanie g(24, 18)?
+      ```
+      def g(a, b):
+        if b == 0: return a
+        return g(b, a % b)
+      ```
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '6'
+    explanation: Kolejno g(24, 18), g(18, 6) i g(6, 0). Liczba 6 to wynik, czyli NWD.
+
+  - id: recursion-complexity-09
+    level: 3
+    question: |-
+      Ile razy łącznie zostanie wywołana funkcja f, licząc też pierwsze wywołanie f(5)?
+      ```
+      def f(n):
+        if n < 2: return n
+        return f(n-1) + f(n-2)
+      ```
+    answer: '15'
+    wrong:
+      - '5'
+      - '8'
+      - '9'
+    explanation: f(0) i f(1) to po 1 wywołaniu, a każde następne to suma dwóch poprzednich i 1. Daje to 3, 5, 9, 15.
+
+  - id: recursion-complexity-10
+    level: 2
+    question: 'Wieże Hanoi: żeby przenieść n krążków, przenosisz n - 1, potem największy, a potem znowu n - 1. Ile ruchów trzeba dla 4 krążków?'
+    answer: '15'
+    wrong:
+      - '8'
+      - '16'
+      - '7'
+    explanation: Liczba ruchów to dwa razy poprzednia plus 1. Kolejno 1, 3, 7, 15.
+
+  - id: recursion-complexity-11
+    level: 2
+    question: 'Fraktal Kocha: w każdym kroku każdy odcinek zamienia się w 4 krótsze. Zaczynasz od jednego odcinka. Ile ich będzie po 3 krokach?'
+    answer: '64'
+    wrong:
+      - '12'
+      - '16'
+      - '81'
+    explanation: Każdy krok mnoży liczbę odcinków przez 4, więc jest 4, 16, 64. Wynik 12 to błędne dodawanie po 4.
+
+  - id: recursion-complexity-12
+    level: 1
+    question: Dlaczego algorytmy porównuje się liczbą operacji, a nie czasem w sekundach?
+    answer: Czas zależy też od komputera
+    wrong:
+      - Sekundy są za dużą jednostką
+      - Liczby operacji nie da się policzyć
+      - Czas jest zawsze taki sam dla każdego algorytmu
+    explanation: Ten sam program na szybszym komputerze skończy wcześniej, a liczba operacji się nie zmieni.
+
+  - id: recursion-complexity-24
+    level: 2
+    question: 'Ułóż złożoności od najwolniej do najszybciej rosnącej.'
+    order:
+      - '$O(\log n)$'
+      - '$O(n)$'
+      - '$O(n \log n)$'
+      - '$O(n^2)$'
+      - '$O(2^n)$'
+    explanation: 'Dla n = 1000 to około 10, 1000, 10 000 i milion kroków, a $2^n$ ma wtedy ponad 300 cyfr.'
+
+  - id: recursion-complexity-14
+    level: 2
+    question: |-
+      Jaka jest złożoność tego fragmentu?
+      ```
+      for i in range(n):
+        for j in range(i):
+          k = k + 1
+      ```
+    answer: $O(n^2)$
+    wrong:
+      - $O(n)$
+      - $O(n \log n)$
+      - $O(2^n)$
+    explanation: Kroków jest około połowy z n · n. Stały ułamek nie zmienia rzędu złożoności.
+
+  - id: recursion-complexity-15
+    level: 2
+    question: |-
+      Jaka jest złożoność tego fragmentu?
+      ```
+      while n > 1:
+        n = n // 2
+        k = k + 1
+      ```
+    answer: $O(\log n)$
+    wrong:
+      - $O(n)$
+      - $O(\sqrt{n})$
+      - $O(n^2)$
+    explanation: Każdy krok zmniejsza n o połowę, więc podwojenie n dodaje tylko jeden krok.
+
+  - id: recursion-complexity-16
+    level: 2
+    question: Program najpierw przechodzi listę n liczb, żeby znaleźć największą, a potem drugi raz, żeby policzyć jej wystąpienia. Jaka jest złożoność?
+    answer: $O(n)$
+    wrong:
+      - $O(n^2)$
+      - $O(\log n)$
+      - $O(n \log n)$
+    explanation: Pętle stoją jedna po drugiej, więc kroków jest 2n. Mnożymy tylko przy pętli w pętli.
+
+  - id: recursion-complexity-17
+    level: 2
+    question: Algorytm A wykonuje 100n operacji, a algorytm B wykonuje n · n operacji. Kiedy A jest szybszy?
+    answer: gdy n > 100
+    wrong:
+      - gdy n < 100
+      - zawsze
+      - gdy n > 10
+    explanation: Dla małych n wygrywa B, na przykład dla n = 10 to 100 operacji zamiast 1000. Od n = 101 lepszy jest A.
+
+  - id: recursion-complexity-18
+    level: 3
+    question: Program sprawdza wszystkie podzbiory zbioru, czyli wykonuje $2^n$ kroków. Dla n = 20 działa 1 sekundę. Ile potrwa dla n = 30?
+    answer: około 17 minut
+    wrong:
+      - około 1,5 sekundy
+      - około 10 sekund
+      - około 100 sekund
+    explanation: Każdy nowy element podwaja czas, więc 10 elementów to 1024 razy więcej. 1024 s to około 17 minut.
+
+  - id: recursion-complexity-19
+    level: 3
+    question: Funkcja liczy 2 do potęgi n. Zamieniasz w niej f(n-1) + f(n-1) na 2 * f(n-1), a dla n = 0 nadal zwraca ona 1. Ile wywołań będzie teraz dla n = 10?
+    answer: '11'
+    wrong:
+      - '10'
+      - '1024'
+      - '2047'
+    explanation: Każde wywołanie uruchamia tylko jedno następne, od n = 10 do n = 0. Wcześniej wywołań było 2047.
+
+  - id: recursion-complexity-20
+    level: 3
+    question: Sortowanie przez wstawianie porównuje nową liczbę z sąsiadami po lewej, aż trafi na nie większą. Ile porównań wykona dla 100 liczb już ułożonych rosnąco?
+    answer: '99'
+    wrong:
+      - '100'
+      - '4950'
+      - '9900'
+    explanation: Każda liczba poza pierwszą potrzebuje jednego porównania. To przypadek optymistyczny, a najgorszy wymaga ich 4950.
+
+  - id: recursion-complexity-21
+    level: 3
+    question: Funkcja rekurencyjna sumuje liczby od 1 do n i dla dużego n kończy się błędem pamięci stosu. Pętla działa dobrze. Dlaczego?
+    answer: Każde wywołanie czeka w pamięci na wynik następnego
+    wrong:
+      - Rekurencja liczy sumę z większą liczbą cyfr niż pętla
+      - Pętla wykonuje dużo mniej dodawań niż rekurencja
+      - Funkcja kopiuje cały program przy każdym dodawaniu
+    explanation: Rekurencja potrzebuje tu pamięci rzędu n, a pętla stałej. Dodawań jest w obu mniej więcej tyle samo.
+
+  - id: recursion-complexity-22
+    level: 2
+    question: 'Rysunek pokazuje, jakie wywołania zleca każde wywołanie funkcji. Którym wzorem funkcja liczy f(n)?'
+    figure:
+      alt: Fragment drzewa wywołań. Z f(6) wychodzą f(5) i f(3). Z f(5) wychodzą f(4) i f(2)
+      box: [0, 0.1, 10, 5]
+      draw:
+        - { line: [[4.56, 4.2], [3.24, 3]] }
+        - { line: [[5.48, 4.2], [6.92, 3]] }
+        - { line: [[2.5, 2.2], [1.6, 1]] }
+        - { line: [[3.08, 2.2], [3.92, 1]] }
+        - { text: [5, 4.6], is: f(6) }
+        - { text: [2.8, 2.6], is: f(5) }
+        - { text: [7.4, 2.6], is: f(3) }
+        - { text: [1.3, 0.6], is: f(4) }
+        - { text: [4.2, 0.6], is: f(2) }
+    answer: f(n - 1) + f(n - 3)
+    wrong: [f(n - 1) + f(n - 2), f(n - 2) + f(n - 3), f(n - 1) + f(n / 2)]
+    explanation: 'Z f(6) powstają f(5) i f(3), a z f(5) f(4) i f(2), czyli argumenty o 1 i o 3 mniejsze. Dzielenie 6 na pół pasuje tylko do pierwszego poziomu.'
+
+  - id: recursion-complexity-23
+    level: 2
+    question: 'Wykresy pokazują liczbę kroków dla n danych. Który pasuje do wyszukiwania przez połowienie?'
+    figure:
+      alt: 'Cztery wykresy. A rośnie coraz szybciej. B rośnie równo, po prostej. C rośnie coraz wolniej i przy 16 danych sięga tylko 4. D jest poziomy'
+      box: [0, 0, 18, 16]
+      ratio: 0.62
+      axes: ['n', kroki]
+      step: [0, 0]
+      draw:
+        - { plot: 'x*x/4' }
+        - { line: [[0, 0], [16, 16]], tone: accent }
+        - { line: [[1, 0.6], [1.5, 1.18], [2, 1.6], [3, 2.18], [4, 2.6], [6, 3.18], [8, 3.6], [12, 4.18], [16, 4.6]], tone: accent }
+        - { line: [[0, 1.5], [16, 1.5]], tone: accent }
+        - { text: [6.6, 14.8], is: A }
+        - { text: [15.9, 13.6], is: B }
+        - { text: [17, 4.7], is: C }
+        - { text: [17, 1.5], is: D }
+    answer: C
+    wrong: [A, B, D]
+    explanation: 'Dwa razy więcej danych to tylko jeden krok więcej, więc krzywa prawie się wypłaszcza. Wykres D to stała liczba kroków, a B to przeglądanie po kolei.'
+
+  - id: recursion-complexity-25
+    level: 1
+    question: 'Wieże Hanoi z dwoma krążkami: przenosisz je z A na C, a większy nie może leżeć na mniejszym. Ułóż ruchy.'
+    order:
+      - 'mały z A na B'
+      - 'duży z A na C'
+      - 'mały z B na C'
+    explanation: 'Mały krążek musi zejść z dużego i poczekać na B. Dla n krążków robisz to samo z całą wieżą n - 1.'
+
+  - id: recursion-complexity-26
+    level: 2
+    question: 'Ułóż program, który rekurencyjnie sumuje liczby od 1 do 100.'
+    code: true
+    order:
+      - 'def suma(n):'
+      - '  if n == 0: return 0'
+      - '  return n + suma(n - 1)'
+      - 'print(suma(100))'
+    explanation: 'Warunek końca stoi przed wywołaniem rekurencyjnym. Po return funkcja się kończy, więc niżej nie byłby nigdy sprawdzony.'
+
+  - id: recursion-complexity-27
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      def f(m, n):
+        if n == 1:
+          return m
+        if n % 2 == 0:
+          return f(2 * m, n // 2)
+        return f(2 * m, n // 2) + m
+      print(f(5, 6))
+      ```
+    answer: '30'
+    wrong: ['11', '25', '60']
+    explanation: 'f(5, 6) = f(10, 3) = f(20, 1) + 10 = 30. Funkcja mnoży m przez n, dzieląc n na pół.'
+
+  - id: recursion-complexity-28
+    level: 3
+    question: 'Funkcja f(m, n) dla n = 1 kończy działanie, a dla większych n wywołuje raz f(2 * m, n // 2). Ile razem będzie wywołań, licząc pierwsze f(1, 1024)?'
+    answer: '11'
+    wrong: ['10', '512', '1024']
+    explanation: 'n maleje: 1024, 512, ..., 2, 1. $1024 = 2^{10}$, więc jest 10 połowień i jeszcze pierwsze wywołanie.'
+
+  - id: recursion-complexity-29
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n < 100:
+          return n % 10 * 10 + n // 10
+        r = f(n % 100)
+        return f(n // 100) * 100 + r
+      print(f(1234))
+      ```
+    answer: '2143'
+    wrong: ['4321', '3412', '1243']
+    explanation: 'Funkcja zamienia miejscami cyfry w każdej parze: 12 na 21 i 34 na 43. Całej liczby nie odwraca.'
+
+  - id: recursion-complexity-30
+    level: 3
+    question: 'Każde wywołanie funkcji odcina od liczby dwie ostatnie cyfry i wywołuje się dalej, dopóki coś zostało. Ile będzie wywołań dla liczby 7-cyfrowej?'
+    answer: '4'
+    wrong: ['3', '7', '14']
+    explanation: 'Liczba cyfr: 7, 5, 3, 1. Dla nieparzystej liczby cyfr k wywołań jest $\frac{k + 1}{2}$.'
+
+generators:
+  - id: recursion-complexity-linear
+    params: {a: [2, 9], b: [1, 9], n: [3, 8]}
+    compute: {p: a*n, w: a*n + b}
+    question: |-
+      Co wypisze program?
+      ```
+      def f(n):
+        if n == 0: return <b>
+        return f(n - 1) + <a>
+      print(f(<n>))
+      ```
+    answer: w
+    wrong: [a*n, a + b, w + a, w - a, n + a + b, w + 1]
+    option: <value>
+    explanation: 'Funkcja dodaje <a> tyle razy: <n>, a na końcu f(0) daje <b>. Razem <p> + <b> = <w>.'
+
+  - id: recursion-complexity-triangle
+    params: {n: [5, 30]}
+    compute: {m: n - 1, w: n*(n - 1)/2}
+    question: |-
+      Ile wyniesie k po zakończeniu?
+      ```
+      k = 0
+      for i in range(<n>):
+        for j in range(i): k = k + 1
+      ```
+    answer: w
+    wrong: [n*n, n*(n + 1)/2, n*(n - 1), 2*n, w - 1]
+    option: <value>
+    explanation: 'Pętla wewnętrzna wykonuje kolejno 0, 1, 2, ..., <m> kroków. Ta suma to <n> · <m> : 2 = <w>.'
+
+  - id: recursion-complexity-scaling
+    params: {t: [2, 12], k: [2, 6]}
+    compute: {n: 1000*k, q: k*k, w: t*k*k}
+    question: 'Czas algorytmu jest proporcjonalny do kwadratu liczby danych. Dla 1000 danych działa <t> ms. Ile milisekund potrwa dla <n> danych?'
+    answer: w
+    wrong: [t*k, t*k*k*k, t + k*k, t*k*(k + 1), 2*t*k + 1, t*k*(k + 2)]
+    option: <value>
+    explanation: 'Danych jest <k> razy więcej, więc czas rośnie <k> · <k> = <q> razy: <t> · <q> = <w> ms.'
+
+  - id: recursion-complexity-crossing
+    params: {a: [3, 8]}
+    compute: {w: a + 1}
+    question: 'Krzywe pokazują liczbę kroków algorytmów A i B dla n danych. Dla jakiej najmniejszej liczby danych szybszy jest B?'
+    figure:
+      alt: 'Krzywa A rośnie coraz szybciej, a B po prostej. Najpierw A leży niżej. Krzywe przecinają się dla n równego <a>, a dalej niżej leży B'
+      box: [0, 0, a + 4, a*(a + 4)]
+      ratio: 0.6
+      axes: ['n', kroki]
+      step: [1, 0]
+      draw:
+        - { plot: 'x*x' }
+        - { plot: '<a>*x', tone: muted }
+        - { dot: [a, a*a] }
+        - { text: [a + 0.7, a*(a + 3.6)], is: A }
+        - { text: [a + 3, a*(a + 1.7)], is: B }
+    answer: w
+    wrong: [a, a - 1, a + 2, a + 3]
+    option: '<value>'
+    explanation: 'Szybszy jest ten, którego krzywa leży niżej. Dla n = <a> oba robią tyle samo kroków, więc B wygrywa dopiero od <w>.'

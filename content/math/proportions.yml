@@ -1,0 +1,303 @@
+title: Proporcjonalność prosta
+description: Wielkości proporcjonalne i podział proporcjonalny.
+icon: 🥞
+requires:
+  - fractions
+
+examples:
+  - title: Ile zapłacisz?
+    for: [proportions-16, proportions-17, proportional-cost, proportions-line-figure]
+    problem: 3 kg jabłek kosztują 12 zł. Ile kosztuje 5 kg tych jabłek?
+    steps:
+      - 'Liczymy cenę 1 kg: $12 : 3 = 4$ zł.'
+      - 'Mnożymy przez liczbę kilogramów: $5 \cdot 4 = 20$ zł.'
+    try:
+      problem: 4 bilety kosztują 36 zł. Ile kosztuje 7 takich biletów?
+      steps:
+        - 'Jeden bilet: $36 : 4 = 9$ zł.'
+        - 'Siedem biletów: $7 \cdot 9 = \boxed{?}$'
+      answer: '63 zł'
+      wrong: ['39 zł', '54 zł', '72 zł']
+      explanation: Mnożymy cenę jednego biletu przez 7. Wynik 39 wychodzi, gdy do 36 dodamy różnicę liczby biletów.
+
+  - title: Podział proporcjonalny
+    for: [proportions-10, proportions-11, proportions-12, proportions-18, proportional-split]
+    problem: 'Podziel 40 zł w stosunku 3 : 5.'
+    steps:
+      - 'Wszystkich części jest $3 + 5 = 8$.'
+      - 'Jedna część to $40 : 8 = 5$ zł.'
+      - 'Dzielimy: $3 \cdot 5 = 15$ zł i $5 \cdot 5 = 25$ zł.'
+    try:
+      problem: '60 cukierków podzielono w stosunku 2 : 3. Ile jest w większej części?'
+      steps:
+        - 'Jedna część: $60 : (2 + 3) = 12$.'
+        - 'Większa część: $3 \cdot 12 = \boxed{?}$'
+      answer: '36'
+      wrong: ['24', '20', '40']
+      explanation: Większa część to 3 z 5 równych części. Wynik 20 wychodzi, gdy zapomnimy zsumować części.
+
+tasks:
+  - id: proportions-01
+    level: 2
+    question: Które wielkości są wprost proporcjonalne?
+    answer: masa jabłek i koszt przy stałej cenie
+    wrong:
+      - prędkość i czas przejazdu tej samej trasy
+      - długość boku kwadratu i jego pole
+      - wiek dziecka i jego wzrost w centymetrach
+    explanation: Gdy kupisz 2 razy więcej jabłek, zapłacisz 2 razy więcej. Przy większej prędkości czas przejazdu maleje.
+
+  - id: proportions-02
+    level: 2
+    question: 5 batonów kosztuje 17,50 zł. Ile kosztują 3 takie batony?
+    answer: '10,50 zł'
+    wrong: ['15,50 zł', '7,00 zł', '14,00 zł']
+    explanation: 'Jeden baton kosztuje $17{,}50 : 5 = 3{,}50$ zł, a trzy $3 \cdot 3{,}50 = 10{,}50$ zł.'
+
+  - id: proportions-03
+    level: 1
+    question: Na 4 porcje naleśników potrzeba 200 g mąki. Ile mąki potrzeba na 6 porcji?
+    answer: '300 g'
+    wrong: ['202 g', '250 g', '400 g']
+    explanation: 'Na 1 porcję wystarcza $200 : 4 = 50$ g, więc na 6 porcji $6 \cdot 50 = 300$ g.'
+
+  - id: proportions-04
+    level: 1
+    question: 'Wielkość $y$ jest wprost proporcjonalna do $x$. Gdy $x = 4$, to $y = 10$. Ile wynosi $y$, gdy $x = 6$?'
+    answer: '15'
+    wrong: ['12', '16', '20']
+    explanation: 'Dla $x = 1$ mamy $10 : 4 = 2{,}5$, a $6 \cdot 2{,}5 = 15$. Wynik 12 wychodzi, gdy dodamy 2 zamiast mnożyć.'
+
+  - id: proportions-05
+    level: 2
+    question: W którym zestawie $y$ jest wprost proporcjonalne do $x$?
+    answer: '$x$: 2, 3, 5; $y$: 6, 9, 15'
+    wrong:
+      - '$x$: 2, 3, 5; $y$: 6, 7, 9'
+      - '$x$: 1, 2, 3; $y$: 1, 4, 9'
+      - '$x$: 2, 3, 6; $y$: 12, 8, 4'
+    explanation: 'Iloraz $y : x$ musi być zawsze taki sam. Tutaj wynosi 3.'
+
+  - id: proportions-06
+    level: 1
+    question: Samochód zużywa 6 litrów benzyny na 100 km. Ile zużyje na trasie 250 km?
+    answer: '15 l'
+    wrong: ['12 l', '18 l', '21 l']
+    explanation: '250 km to 2,5 razy więcej niż 100 km, a $2{,}5 \cdot 6 = 15$.'
+
+  - id: proportions-07
+    level: 2
+    question: Taksówka kosztuje 10 zł na start i 4 zł za każdy kilometr. Czy koszt przejazdu jest wprost proporcjonalny do liczby kilometrów?
+    answer: false
+    explanation: Za 1 km zapłacisz 14 zł, a za 2 km 18 zł, a nie 28 zł. Psuje to opłata na start.
+
+  - id: proportions-24
+    level: 2
+    question: 'Cztery osoby pomalują płot w 6 godzin. Ile czasu zajmie to ośmiu osobom, które pracują w tym samym tempie?'
+    answer: '3 godziny'
+    wrong:
+      - '2 godziny'
+      - '6 godzin'
+      - '12 godzin'
+    explanation: 'Dwa razy więcej osób potrzebuje dwa razy mniej czasu. Te wielkości **nie** są wprost proporcjonalne.'
+
+  - id: proportions-09
+    level: 2
+    question: 'Syrop miesza się z wodą w stosunku 1 : 4. Ile syropu trzeba, żeby otrzymać 2 litry napoju?'
+    answer: '400 ml'
+    wrong: ['500 ml', '250 ml', '800 ml']
+    explanation: 'Napój ma $1 + 4 = 5$ części, więc jedna to $2000 : 5 = 400$ ml. Wynik 500 wychodzi, gdy podzielimy tylko przez 4.'
+
+  - id: proportions-10
+    level: 3
+    question: 'Miary kątów trójkąta mają się do siebie jak 2 : 3 : 4. Jaką miarę ma największy kąt?'
+    answer: '80°'
+    wrong: ['60°', '90°', '100°']
+    explanation: 'Części jest $2 + 3 + 4 = 9$, a jedna to $180° : 9 = 20°$. Największy kąt ma $4 \cdot 20° = 80°$.'
+
+  - id: proportions-11
+    level: 2
+    question: Trzy osoby wpłaciły 100 zł, 200 zł i 300 zł, a potem podzieliły zysk 900 zł proporcjonalnie do wpłat. Ile dostała osoba, która wpłaciła najmniej?
+    answer: '150 zł'
+    wrong: ['300 zł', '100 zł', '225 zł']
+    explanation: 'Wpłaty mają się jak 1 : 2 : 3, czyli jest 6 części. Jedna to $900 : 6 = 150$ zł.'
+
+  - id: proportions-12
+    level: 3
+    question: 'Koraliki podzielono na dwie części w stosunku 3 : 5. W większej części jest o 14 koralików więcej niż w mniejszej. Ile było wszystkich koralików?'
+    answer: '56'
+    wrong: ['35', '28', '112']
+    explanation: 'Różnica to $5 - 3 = 2$ części, więc jedna ma 7 koralików. Wszystkich części jest 8, a $8 \cdot 7 = 56$.'
+
+  - id: proportions-13
+    level: 2
+    question: 'W cieście mąka i cukier są w stosunku 5 : 2. Ile cukru trzeba do 350 g mąki?'
+    answer: '140 g'
+    wrong: ['100 g', '70 g', '175 g']
+    explanation: 'Mąka to 5 części, więc jedna ma $350 : 5 = 70$ g. Cukier to 2 części, czyli 140 g.'
+
+  - id: proportions-14
+    level: 1
+    question: 'Wielkość $y$ jest wprost proporcjonalna do $x$. Co stanie się z $y$, gdy $x$ wzrośnie 3 razy?'
+    answer: wzrośnie 3 razy
+    wrong: [wzrośnie o 3, zmaleje 3 razy, wzrośnie 9 razy]
+    explanation: Wielkości wprost proporcjonalne zmieniają się tyle samo razy.
+
+  - id: proportions-15
+    level: 3
+    question: Kilogram sera kosztuje 32 zł. Który wzór opisuje koszt $k$ w złotych, gdy kupujesz $m$ dekagramów sera?
+    answer: '$k = 0{,}32m$'
+    wrong: ['$k = 32m$', '$k = 3{,}2m$', '$k = \frac{m}{32}$']
+    explanation: 'Kilogram to 100 dekagramów, więc 1 dekagram kosztuje $32 : 100 = 0{,}32$ zł.'
+
+  - id: proportions-16
+    level: 2
+    question: Kilogram orzechów kosztuje 40 zł. Ile zapłacisz za 35 dag?
+    answer: '14 zł'
+    wrong: ['1,40 zł', '8,75 zł', '12 zł']
+    explanation: '35 dag to 0,35 kg, a $0{,}35 \cdot 40 = 14$ zł.'
+
+  - id: proportions-17
+    level: 1
+    question: 5 kg ziemniaków kosztuje 15 zł. Które obliczenie da koszt 8 kg?
+    answer: '$15 : 5 \cdot 8$'
+    wrong: ['$15 : 8 \cdot 5$', '$15 + 8 - 5$', '$15 \cdot 8$']
+    explanation: Najpierw liczymy cenę 1 kg, a potem mnożymy ją przez 8.
+
+  - id: proportions-18
+    level: 3
+    question: 'Nagrodę podzielono między trzy osoby w stosunku 2 : 3 : 5. Druga osoba dostała 240 zł. Ile wynosiła cała nagroda?'
+    answer: '800 zł'
+    wrong: ['720 zł', '1200 zł', '400 zł']
+    explanation: '240 zł to 3 części, więc jedna ma 80 zł. Wszystkich części jest 10, czyli razem 800 zł.'
+
+  - id: proportions-19
+    level: 1
+    question: 'W klasie stosunek liczby dziewczyn do liczby chłopaków to 3 : 2. Jaką częścią klasy są dziewczyny?'
+    answer: '$\frac{3}{5}$'
+    wrong: ['$\frac{3}{2}$', '$\frac{2}{3}$', '$\frac{2}{5}$']
+    explanation: 'Cała klasa to $3 + 2 = 5$ części, a dziewczyny to 3 z nich.'
+
+  - id: proportions-20
+    level: 2
+    question: W której ofercie litr tego samego soku jest najtańszy?
+    answer: '1,5 l za 6 zł'
+    wrong: ['1 l za 4,50 zł', '0,5 l za 2,50 zł', '2 l za 8,40 zł']
+    explanation: 'Dzielimy cenę przez objętość: $6 : 1{,}5 = 4$ zł. W pozostałych litr kosztuje 4,50 zł, 5 zł i 4,20 zł.'
+
+  - id: proportions-21
+    level: 3
+    question: Pociąg jedzie ze stałą prędkością i w 45 minut pokonuje 60 km. Jaką drogę pokona w 2 godziny?
+    answer: '160 km'
+    wrong: ['120 km', '150 km', '90 km']
+    explanation: 'W 15 minut pociąg pokonuje $60 : 3 = 20$ km. W 2 godzinach jest osiem kwadransów, a $8 \cdot 20 = 160$.'
+
+  - id: proportions-22
+    level: 2
+    question: 'Która linia pokazuje wielkości wprost proporcjonalne?'
+    figure:
+      alt: Cztery linie w układzie współrzędnych. Linia a jest prosta i wychodzi z zera. Linia b jest prosta i zaczyna się na wysokości 3. Linia c jest prosta i opada. Linia d wychodzi z zera i zakrzywia się w górę
+      box: [0, 0, 8, 8]
+      ratio: 0.7
+      axes: [x, 'y']
+      draw:
+        - { line: [[0, 0], [8, 6]] }
+        - { line: [[0, 3], [7, 8]] }
+        - { line: [[0, 7], [8, 1]] }
+        - { plot: x*x/5, dash: true }
+        - { text: [7.4, 4.7], is: a }
+        - { text: [5.2, 7.4], is: b }
+        - { text: [7.4, 2.3], is: c }
+        - { text: [2.8, 0.75], is: d }
+    answer: '$a$'
+    wrong: ['$b$', '$c$', '$d$']
+    explanation: 'Wykres to prosta przez punkt $(0, 0)$: 2 razy większe $x$ daje 2 razy większe $y$. Linia $b$ też jest prosta, ale zaczyna się od 3.'
+
+  - id: proportions-23
+    level: 3
+    question: 'Kij i drzewo rzucają cienie o tej samej porze. Jaką wysokość ma drzewo?'
+    figure:
+      alt: 'Dwa trójkąty z cieniem na ziemi. Kij ma wysokość 1,5 m i cień 2 m, a drzewo cień 8 m i nieznaną wysokość'
+      box: [-2.4, -1.2, 12.4, 6.4]
+      draw:
+        - { line: [[-0.3, 0], [12.3, 0]] }
+        - { line: [[0, 0], [0, 1.5]] }
+        - { line: [[0, 1.5], [2, 0]], dash: true }
+        - { line: [[3.8, 0], [3.8, 6]] }
+        - { line: [[3.8, 6], [11.8, 0]], dash: true }
+        - { text: [-1.4, 0.9], is: '1,5 m' }
+        - { text: [1, -0.65], is: 2 m }
+        - { text: [7.8, -0.65], is: 8 m }
+        - { text: [3.3, 3], is: '?' }
+    answer: 6 m
+    wrong: [7 m, 8 m, '4,5 m']
+    explanation: 'Cień drzewa jest 4 razy dłuższy od cienia kija ($8 : 2 = 4$), więc drzewo jest 4 razy wyższe: $4 \cdot 1{,}5 = 6$ m.'
+
+  - id: proportions-25
+    level: 1
+    question: 'Na 6 babeczek potrzeba $\frac{3}{4}$ szklanki cukru. Ile szklanek potrzeba na 30 babeczek?'
+    answer: '$3\frac{3}{4}$'
+    wrong: ['$3$', '$3\frac{1}{4}$', '$4\frac{1}{2}$']
+    explanation: '30 babeczek to 5 razy więcej: $5 \cdot \frac{3}{4} = \frac{15}{4} = 3\frac{3}{4}$.'
+
+  - id: proportions-26
+    level: 3
+    question: 'Pociąg jedzie ze stałą prędkością. Drogę 900 m pokonuje w 45 s, a drogę równą swojej długości w 12 s. Ile metrów ma pociąg?'
+    answer: '240 m'
+    wrong: ['75 m', '180 m', '200 m']
+    explanation: 'W 1 s przejeżdża $900 : 45 = 20$ m, więc w 12 s $12 \cdot 20 = 240$ m.'
+
+  - id: proportions-27
+    level: 2
+    question: 'Z materiału na 15 dużych toreb wyjdzie 25 małych. Ile małych toreb wyjdzie z materiału na 60 dużych?'
+    answer: '100'
+    wrong: ['36', '70', '85']
+    explanation: '60 to 4 razy więcej niż 15, więc małych toreb też będzie 4 razy więcej: $4 \cdot 25 = 100$. Dodawanie różnicy nie działa.'
+
+generators:
+  - id: proportional-cost
+    params: { n: [2, 9], c: [2, 12], m: [2, 12] }
+    require: m - n
+    compute: { k: n*c, w: m*c }
+    question: Za **<n> kg** jabłek płaci się **<k> zł**. Ile zapłacisz za **<m> kg** tych samych jabłek?
+    answer: w
+    wrong: [k + m, w + c, w - c, k*m, w + 1, w + 10]
+    option: <value> zł
+    explanation: 'Kilogram kosztuje $<k> : <n> = <c>$ zł, więc zapłacisz $<m> \cdot <c> = <w>$ zł.'
+
+  - id: proportional-split
+    params: { a: [1, 6], d: [1, 5], k: [3, 15] }
+    compute: { b: a + d, s: a + b, T: s*k, x: a*k, y: b*k }
+    question: 'Kwotę **<T> zł** podzielono w stosunku **<a> : <b>**. Ile wynosi większa część?'
+    answer: y
+    wrong: [x, y + k, T - b, k, y + 10]
+    option: <value> zł
+    explanation: 'Części jest $<a> + <b> = <s>$, a jedna to $<T> : <s> = <k>$ zł. Większa część: $<b> \cdot <k> = <y>$ zł.'
+
+  - id: proportional-time
+    params: { r: [5, 20], t: [2, 9], u: [3, 12] }
+    require: u - t
+    compute: { a: r*t, b: r*u }
+    question: Pompa w **<t> min** przepompowuje **<a> l** wody. Ile czasu zajmie jej przepompowanie **<b> l**?
+    answer: u
+    wrong: [r, u + 1, u - 1, u + t, u + 2]
+    option: <value> min
+    explanation: 'W minutę pompa przepompowuje $<a> : <t> = <r>$ l, a $<b> : <r> = <u>$.'
+
+  - id: proportions-line-figure
+    params: { k: [2, 9], m: [1, 4], n: [11, 20] }
+    compute: { a: 2*m, b: a*k, w: n*k, z: 10*k, t: 2*k }
+    question: 'Wykres pokazuje koszt jabłek. Ile zapłacisz za <n> kg?'
+    figure:
+      alt: 'Prosta z punktu zero. Punkt na niej: <a> kg kosztuje <b> zł'
+      box: [0, 0, 10, z]
+      ratio: 0.62
+      axes: [kg, zł]
+      step: [1, 2*k]
+      draw:
+        - { line: [[0, 0], [10, z]], tone: accent }
+        - { dot: [a, b], tone: accent }
+    answer: w
+    wrong: [z, w + k, w - k, n + k, z + n, w + t]
+    option: '<value> zł'
+    explanation: 'Z wykresu: <a> kg kosztuje <b> zł, więc 1 kg to $<b> : <a> = <k>$ zł. Za <n> kg zapłacisz $<n> \cdot <k> = <w>$ zł.'

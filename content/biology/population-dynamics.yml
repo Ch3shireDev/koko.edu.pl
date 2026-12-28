@@ -1,0 +1,280 @@
+title: 'Ekologia: populacje i ekosystemy'
+description: Nisza, tolerancja, dynamika populacji, adaptacje, energia i materia.
+icon: 📈
+
+examples:
+  - title: Metoda znakowania i powtórnych złowień
+    for: [population-dynamics-mark-recapture]
+    problem: 'Złowiono i oznakowano 40 karpi, po czym je wypuszczono. Tydzień później złowiono 50, a 10 z nich miało znak. Ile karpi żyje w stawie?'
+    steps:
+      - 'W drugim połowie oznakowane stanowią $10 : 50$, czyli $\frac{1}{5}$.'
+      - 'Tak samo powinno być w całym stawie: 40 oznakowanych to $\frac{1}{5}$ populacji.'
+      - 'Populacja liczy więc około $5 \cdot 40 = 200$ karpi.'
+    try:
+      problem: 'Oznakowano 30 chrząszczy. W drugiej próbie z 60 chrząszczy 6 miało znak. Ile chrząszczy liczy populacja?'
+      steps:
+        - 'Oznakowane to $6 : 60$, czyli $\frac{1}{10}$ próby.'
+        - 'Cała populacja: $10 \cdot 30 = \boxed{?}$'
+      answer: około 300
+      wrong: [około 90, około 180, około 360]
+      explanation: 'Metoda zakłada, że oznakowane osobniki mieszają się z resztą i żyją tak samo długo.'
+
+tasks:
+  - id: population-dynamics-01
+    level: 1
+    question: Która cecha opisuje siedlisko szczupaka, a nie jego niszę ekologiczną?
+    answer: spokojne, zarośnięte jeziora i rzeki
+    wrong:
+      - polowanie z zasadzki na inne ryby
+      - aktywność głównie za dnia
+      - składanie ikry na zalanych łąkach
+    explanation: Siedlisko to miejsce życia, a nisza to także pokarm, pora aktywności i sposób rozrodu.
+
+  - id: population-dynamics-02
+    level: 2
+    question: 'Dwa gatunki pantofelków hodowano osobno: oba osiągały dużą liczebność. We wspólnej hodowli gatunek A się rozmnożył, a B wyginął. Jaki jest wniosek?'
+    answer: Gatunki o tej samej niszy nie współistnieją długo
+    wrong:
+      - Gatunek A zawsze zjada gatunek B
+      - Gatunek B nie potrafi żyć w żadnej hodowli laboratoryjnej
+      - Oba gatunki odnoszą korzyść ze współżycia
+    explanation: To konkurencyjne wypieranie, opisane przez Gausego. W naturze gatunki często dzielą między siebie zasoby.
+
+  - id: population-dynamics-03
+    level: 2
+    question: Dwa gatunki myszy żywią się nasionami. Gdy żyją osobno, oba jedzą nasiona małe i duże. Gdy żyją razem, jeden je małe, a drugi duże. Co się stało?
+    answer: Konkurencja zawęziła ich nisze
+    wrong:
+      - Konkurencja poszerzyła ich nisze
+      - Powstała między nimi symbioza
+      - Jeden gatunek zaczął pasożytować na drugim
+    explanation: Dzięki podziałowi zasobów mogą współistnieć. Obie strony konkurencji ponoszą jednak koszty.
+
+  - id: population-dynamics-04
+    level: 1
+    question: Pstrąg żyje tylko w wodzie bardzo dobrze natlenionej. Dlaczego nadaje się na bioindykator?
+    answer: Ma wąski zakres tolerancji na niedobór tlenu
+    wrong:
+      - Ma szeroki zakres tolerancji na niedobór tlenu
+      - Zwiększa ilość tlenu w zanieczyszczonej wodzie
+      - Żyje w każdym rodzaju wody w Polsce
+    explanation: Zniknięcie pstrąga szybko sygnalizuje zanieczyszczenie. Gatunek o szerokiej tolerancji nic by nie pokazał.
+
+  - id: population-dynamics-05
+    level: 2
+    question: 'Zakresy tolerancji dwóch roślin na odczyn gleby: K: pH 3,5-5,0, L: pH 5,5-8,5. Na działce rośnie dużo K i wcale nie ma L. Co można wnioskować o glebie?'
+    answer: jest kwaśna
+    wrong:
+      - jest zasadowa
+      - ma odczyn obojętny
+      - nie zawiera wody
+    explanation: Wskaźnikiem jest gatunek o wąskim zakresie. pH mieści się między 3,5 a 5,0.
+
+  - id: population-dynamics-06
+    level: 3
+    question: 'Rzęsa wodna w akwarium: dzień 0: 20 roślin, dzień 10: 80, dzień 20: 320, dzień 40: 600, dzień 60: 610. Dlaczego populacja przestała rosnąć?'
+    answer: Osiągnęła pojemność środowiska
+    wrong:
+      - Przestała się rozmnażać na zawsze
+      - Straciła zdolność do fotosyntezy
+      - Osiągnęła maksymalny wiek osobników
+    explanation: Zabrakło miejsca i soli mineralnych, więc liczba nowych roślin zrównała się z liczbą obumarłych.
+
+  - id: population-dynamics-07
+    level: 2
+    question: Na poletku A posiano 20 nasion słonecznika, a na jednakowym B 200. Rośliny z B są niższe i mają mniej nasion. Co pokazuje doświadczenie?
+    answer: skutki konkurencji wewnątrzgatunkowej
+    wrong:
+      - skutki konkurencji międzygatunkowej
+      - skutki drapieżnictwa na roślinach
+      - skutki mutualizmu między roślinami
+    explanation: W zagęszczeniu rośliny odbierają sobie nawzajem wodę, światło i sole. To jeden gatunek.
+
+  - id: population-dynamics-08
+    level: 1
+    question: Grzyb i zielenica tworzą porost i osobno zwykle nie przeżyłyby w tym miejscu. Jaka to zależność?
+    answer: mutualizm obligatoryjny
+    wrong:
+      - mutualizm fakultatywny
+      - komensalizm
+      - pasożytnictwo
+    explanation: „Obligatoryjny” znaczy konieczny. W fakultatywnym partnerzy odnoszą korzyść, ale mogą żyć osobno.
+
+  - id: population-dynamics-09
+    level: 2
+    question: Podnawka przyczepia się do rekina, dostaje transport i resztki, a rekin nic nie traci ani nie zyskuje. Jaka to zależność?
+    answer: komensalizm
+    wrong:
+      - mutualizm fakultatywny
+      - pasożytnictwo zewnętrzne
+      - konkurencja
+    explanation: Jedna strona korzysta, a dla drugiej kontakt jest obojętny. W mutualizmie korzystają obie.
+
+  - id: population-dynamics-10
+    level: 2
+    question: |-
+      Liczebność nornic i łasic w kolejnych latach:
+      rok 1: nornice 100, łasice 10
+      rok 2: nornice 300, łasice 15
+      rok 3: nornice 250, łasice 40
+      rok 4: nornice 60, łasice 35
+      rok 5: nornice 50, łasice 8
+
+      Co było główną przyczyną spadku liczby łasic w roku 5?
+    answer: wcześniejszy spadek liczby nornic
+    wrong:
+      - wcześniejszy wzrost liczby nornic
+      - brak kryjówek dla łasic
+      - przegrana walka z nornicami
+    explanation: Najpierw ubywa ofiar, a potem, z opóźnieniem, drapieżników. Tak powstają powtarzające się cykle.
+
+  - id: population-dynamics-11
+    level: 3
+    question: Aby pozbyć się mszyc, opryskano sad środkiem, który zabił też biedronki. Po miesiącu mszyc było więcej niż przed opryskiem. Dlaczego?
+    answer: Mszyce rozmnożyły się bez drapieżników
+    wrong:
+      - Oprysk stał się pokarmem dla mszyc
+      - Biedronki dostarczały mszycom pokarmu i ochrony
+      - Mszyce nauczyły się unikać oprysku
+    explanation: Mszyce mnożą się dużo szybciej niż biedronki. Bez wrogów szybko nadrabiają straty.
+
+  - id: population-dynamics-12
+    level: 1
+    question: Która cecha to przystosowanie tasiemca do pasożytnictwa w jelicie?
+    answer: brak własnego przewodu pokarmowego
+    wrong:
+      - silne mięśnie do szybkiego pływania
+      - dobrze rozwinięte oczy na przedzie ciała
+      - barwa ostrzegawcza ciała
+    explanation: Tasiemiec chłonie strawiony pokarm całą powierzchnią ciała. Główka ma przyssawki i haczyki do zaczepienia.
+
+  - id: population-dynamics-13
+    level: 2
+    question: Nieszkodliwa mucha ma żółto-czarne paski jak osa. Dlaczego ptaki rzadziej ją zjadają?
+    answer: Mylą ją z owadem, który żądli
+    wrong:
+      - Nie widzą jej na tle żółtych kwiatów
+      - Jej paski wydzielają truciznę
+      - Mucha żądli tak samo jak osa
+    explanation: To mimikra. Barwy ostrzegawcze osy uczą drapieżniki unikać wszystkich podobnych owadów.
+
+  - id: population-dynamics-14
+    level: 3
+    question: W wodzie jeziora jest 1 jednostka pewnej trwałej trucizny, w planktonie 200, w małych rybach 3000, a w ptaku rybożernym 50 000. Dlaczego najwięcej jej jest w ptakach?
+    answer: Kumuluje się wraz z każdym poziomem troficznym
+    wrong:
+      - Ptaki piją najwięcej wody z jeziora
+      - Ptaki wytwarzają podobną truciznę do obrony jaj
+      - Każdy poziom rozkłada połowę trucizny
+    explanation: Zwierzę zjada wiele ofiar i nie wydala trwałej substancji. Energia się rozprasza, a trucizna zostaje.
+
+  - id: population-dynamics-15
+    level: 3
+    question: Na 1 ha pola można wyżywić 20 osób zbożem albo 2 osoby mięsem zwierząt karmionych tym zbożem. Dlaczego?
+    answer: Zwierzęta zużywają większość energii na życie
+    wrong:
+      - Zboże zawiera więcej białka niż mięso
+      - Mięso zawiera dużo mniej energii w 1 g niż zboże
+      - Zwierzęta oddają energię z powrotem do gleby
+    explanation: Na kolejny poziom troficzny przechodzi około 10% energii. Reszta idzie na ruch, ciepło i odchody.
+
+  - id: population-dynamics-16
+    level: 2
+    question: Drzewo w lesie obumarło i próchnieje. Jak zawarty w nim węgiel wraca do atmosfery?
+    answer: Reducenci oddychają i uwalniają CO₂
+    wrong:
+      - Reducenci zużywają CO₂ w fotosyntezie
+      - Szczątki zamieniają się w glebie w wodę i tlen
+      - Korzenie innych drzew pobierają CO₂
+    explanation: 'Bakterie i grzyby utleniają związki organiczne. Tak samo oddychają zwierzęta i rośliny. Fotosynteza działa odwrotnie: wiąże CO₂.'
+
+  - id: population-dynamics-17
+    level: 1
+    question: W zamkniętym słoju z roślinami, glebą i bakteriami życie trwa miesiącami. Co musi stale dopływać z zewnątrz?
+    answer: energia światła
+    wrong:
+      - sole mineralne
+      - woda
+      - dwutlenek węgla
+    explanation: Materia krąży w słoju, a energia ulatuje jako ciepło, więc trzeba ją stale dostarczać.
+
+  - id: population-dynamics-18
+    level: 2
+    question: Wykres pokazuje liczebność rozwielitek w akwarium. W którym tygodniu przybyło ich najwięcej?
+    figure:
+      alt: 'Liczebność w kolejnych tygodniach od 0 do 7: 10, 20, 50, 110, 160, 185, 195, 200'
+      box: [0, 0, 7, 220]
+      ratio: 0.7
+      step: [1, 20]
+      axes: [tydzień, liczba]
+      draw:
+        - { line: [[0, 10], [1, 20], [2, 50], [3, 110], [4, 160], [5, 185], [6, 195], [7, 200]], tone: accent }
+    answer: w trzecim
+    wrong: [w siódmym, w pierwszym, w piątym]
+    explanation: Od końca drugiego do końca trzeciego tygodnia przybyło 60 osobników i linia jest najbardziej stroma. W siódmym jest ich najwięcej, ale prawie nie przybywa.
+
+  - id: population-dynamics-19
+    level: 2
+    question: 'Dwa gatunki skorupiaków hodowano na skale osobno i razem. Co z tego wynika?'
+    figure:
+      alt: 'Zajęta powierzchnia skały: A sam 80%, A razem z B 15%, B sam 75%, B razem z A 70%'
+      box: [0, 0, 4, 90]
+      ratio: 0.42
+      step: [1, 10]
+      axes: ['', zajęta skała w %]
+      draw:
+        - { bars: { A sam: 80, A przy B: 15, B sam: 75, B przy A: 70 }, tone: accent }
+    answer: B wypiera A, bo jest silniejszy
+    wrong: ['A wypiera B, bo sam zajmuje więcej', 'A i B pomagają sobie nawzajem', 'A i B nie wpływają na siebie']
+    explanation: Obecność B zmniejsza powierzchnię A z 80% do 15%, a B prawie nic nie traci. Liczy się porównanie „sam” i „razem”, a nie najwyższy słupek.
+
+generators:
+  - id: population-dynamics-mark-recapture
+    params:
+      m: [2, 15]
+      k: [3, 12]
+      r: [2, 9]
+    compute:
+      M: 10*m
+      C: k*r
+      N: 10*m*k
+    require: k - r
+    question: 'Oznakowano i wypuszczono **<M>** ślimaków. W drugiej próbie było ich **<C>**, w tym **<r>** ze znakiem. Na ile ślimaków oceniasz całą populację?'
+    answer: N
+    wrong: [M + C, M*r, M + C - r, N + M, N - M]
+    option: <value>
+    explanation: 'Znak miał co <k>. ślimak w próbie ($<C> : <r> = <k>$), więc populacja liczy około $<M> \cdot <k> = <N>$.'
+
+  - id: population-dynamics-population-growth-rate
+    params:
+      n: [2, 30]
+      b: [11, 30]
+      d: [2, 10]
+    compute:
+      N: 100*n
+      B: n*b
+      D: n*d
+      P: 100*n + n*b - n*d
+      q: b - d
+    question: 'Populacja saren liczy **<N>**. W ciągu roku rodzi się **<b>%** tej liczby, a ginie **<d>%**. Ile saren będzie po roku bez migracji?'
+    answer: P
+    wrong: [N + B, N + b - d, N - D, N + B + D, P + n]
+    option: <value>
+    explanation: 'Przybyło $<B>$, ubyło $<D>$, więc przyrost to $<q>\%$. Razem: $<N> + <B> - <D> = <P>$.'
+
+  - id: population-dynamics-capacity
+    params: { k: [2, 9] }
+    compute: { K: 20*k, h: 10*k }
+    question: 'Do stawu wpuszczono kilka ryb. Jaka jest pojemność środowiska dla tego gatunku?'
+    figure:
+      alt: 'Liczba ryb rośnie najpierw wolno, potem szybko a od 6 roku wynosi stale <K>'
+      box: [0, 0, 9, 200]
+      ratio: 0.57
+      step: [1, 20]
+      axes: [rok, liczba ryb]
+      draw:
+        - { line: [[0, 0.04*K], [1, 0.12*K], [2, 0.3*K], [3, 0.6*K], [4, 0.85*K], [5, 0.96*K], [6, K], [9, K]], tone: accent }
+    answer: K
+    wrong: [h, K + 20, K - 10, K + h]
+    option: <value>
+    explanation: 'Linia wyrównuje się na poziomie $<K>$, bo tyle ryb staw może utrzymać. Przy połowie tej liczby populacja rośnie najszybciej.'

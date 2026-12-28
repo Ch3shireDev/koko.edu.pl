@@ -1,0 +1,348 @@
+title: Podstawy Biologii
+description: Budowa komórki, organizmy, tkanki i podstawowe procesy życiowe roślin i zwierząt.
+icon: 🧬
+results:
+  perfect:
+    emoji: 🧬
+    title: Ekspert biologii!
+    text: Perfekcyjny wynik! Budowa komórki i procesy życiowe nie mają przed Tobą tajemnic.
+  great:
+    emoji: 🔬
+    title: Świetny wynik!
+    text: Brakuje Ci bardzo niewiele do 100%. Świetnie rozumiesz podstawy biologii.
+  good:
+    emoji: 🌱
+    title: Dobry początek!
+    text: Masz solidne podstawy, ale możesz uzyskać znacznie lepszy wynik. Rozwiąż test ponownie.
+  poor:
+    emoji: 🦠
+    title: Wymaga powtórki
+    text: Przejrzyj podstawowe pojęcia biologiczne i spróbuj ponownie, aby utrwalić wiedzę.
+tasks:
+  - id: biology-basics-01
+    level: 1
+    question: Jaka jest podstawowa jednostka strukturalna i funkcjonalna każdego organizmu?
+    answer: Komórka
+    wrong:
+      - Tkanka
+      - Narząd
+      - Białko
+    explanation: Komórka to najmniejsza zdolna do życia i w pełni funkcjonująca jednostka organizmów.
+
+  - id: biology-basics-02
+    level: 1
+    question: 'Proces, w którym rośliny wytwarzają pokarm przy udziale światła to:'
+    answer: Fotosynteza
+    wrong:
+      - Oddychanie tlenowe
+      - Fermentacja
+      - Trawienie
+    explanation: Fotosynteza pozwala roślinom przekształcać energię świetlną w energię chemiczną zmagazynowaną w pokarmie.
+
+  - id: biology-basics-03
+    level: 2
+    question: Który związek odpowiada za transport tlenu we krwi?
+    answer: Hemoglobina
+    wrong:
+      - Insulina
+      - Keratyna
+      - Miozyna
+    explanation: Hemoglobina to czerwony barwnik w erytrocytach (krwinkach czerwonych), który wiąże i transportuje tlen.
+
+  - id: biology-basics-04
+    level: 2
+    question: Gdzie w komórce eukariotycznej zachodzi oddychanie tlenowe?
+    answer: W mitochondriach
+    wrong:
+      - W jądrze komórkowym
+      - W chloroplastach
+      - W rybosomach
+    explanation: Mitochondria pełnią funkcję 'elektrowni' komórki, uwalniając energię (ATP) w procesie oddychania tlenowego.
+
+  - id: biology-basics-05
+    level: 2
+    question: Ile par chromosomów występuje w komórkach somatycznych człowieka?
+    answer: '23'
+    wrong:
+      - '21'
+      - '22'
+      - '46'
+    explanation: Zdrowy człowiek posiada w komórkach somatycznych 23 pary chromosomów, co daje łącznie 46 chromosomów.
+
+  - id: biology-basics-06
+    level: 1
+    question: Która substancja przechowuje informację genetyczną?
+    answer: DNA
+    wrong:
+      - Białko
+      - Glukoza
+      - Hemoglobina
+    explanation: DNA zawiera przepis na budowę i działanie organizmu. Białka powstają na podstawie tego przepisu.
+
+  - id: biology-basics-07
+    level: 2
+    question: Co jest największym narządem w ciele człowieka?
+    answer: Skóra
+    wrong:
+      - Wątroba
+      - Płuca
+      - Jelito cienkie
+    explanation: Skóra to największy narząd pokrywający całe ciało, pełniący funkcje ochronne i termoregulacyjne.
+
+  - id: biology-basics-09
+    level: 1
+    question: Kto sformułował teorię ewolucji poprzez dobór naturalny?
+    answer: Karol Darwin
+    wrong:
+      - Gregor Mendel
+      - Jean-Baptiste Lamarck
+      - Karol Linneusz
+    explanation: Karol Darwin w swoim dziele 'O powstawaniu gatunków' opisał mechanizm ewolucji poprzez dobór naturalny.
+
+  - id: biology-basics-10
+    level: 2
+    question: Która z wymienionych grup NIE jest królestwem organizmów żywych?
+    answer: Wirusy
+    wrong:
+      - Zwierzęta
+      - Rośliny
+      - Grzyby
+    explanation: Wirusy nie mają budowy komórkowej i nie przejawiają samodzielnie funkcji życiowych, dlatego nie zaliczamy ich do organizmów.
+
+  - id: biology-basics-12
+    level: 2
+    question: Jaki hormon obniża poziom glukozy we krwi?
+    answer: Insulina
+    wrong:
+      - Adrenalina
+      - Glukagon
+      - Tyroksyna
+    explanation: Insulina, produkowana przez trzustkę, odpowiada za obniżanie stężenia glukozy we krwi.
+
+  - id: biology-basics-13
+    level: 3
+    question: W której części oka powstaje obraz wzrokowy?
+    answer: Na siatkówce
+    wrong:
+      - Na rogówce
+      - W soczewce
+      - W tęczówce
+    explanation: Siatkówka to wewnętrzna błona oka zawierająca komórki światłoczułe, na której powstaje odwrócony obraz.
+
+  - id: biology-basics-14
+    level: 3
+    question: Która z wymienionych tkanek jest tkanką łączną płynną?
+    answer: Krew
+    wrong:
+      - Tkanka tłuszczowa
+      - Tkanka kostna
+      - Tkanka chrzęstna
+    explanation: Krew to wyjątkowa tkanka łączna, której substancją międzykomórkową jest płynne osocze.
+
+  - id: biology-basics-36
+    level: 1
+    question: 'Oglądasz pod mikroskopem komórki skórki cebuli i komórki z wnętrza policzka. Co mają jedne i drugie?'
+    answer: 'jądro komórkowe'
+    wrong:
+      - 'ścianę komórkową'
+      - 'chloroplasty'
+      - 'dużą wakuolę'
+    explanation: 'Ścianę i dużą wakuolę ma tylko komórka cebuli. Chloroplastów nie ma żadna z nich.'
+
+  - id: biology-basics-17
+    level: 2
+    question: Jak nazywa się proces podziału komórki, w którym powstają dwie identyczne komórki potomne?
+    answer: Mitoza
+    wrong:
+      - Mejoza
+      - Zapłodnienie
+      - Fermentacja
+    explanation: Mitoza prowadzi do powstania dwóch identycznych genetycznie komórek o takiej samej liczbie chromosomów.
+
+  - id: biology-basics-18
+    level: 1
+    question: 'Do zwierząt stałocieplnych należą:'
+    answer: Ptaki i ssaki
+    wrong:
+      - Płazy i gady
+      - Ryby i ssaki
+      - Owady i ptaki
+    explanation: Tylko ptaki i ssaki posiadają fizjologiczne mechanizmy pozwalające na utrzymanie stałej temperatury ciała.
+
+  - id: biology-basics-19
+    level: 1
+    question: Co jest głównym narządem wymiany gazowej u ryb?
+    answer: Skrzela
+    wrong:
+      - Płuca
+      - Tchawki
+      - Skóra
+    explanation: Skrzela są przystosowane do pobierania tlenu rozpuszczonego w środowisku wodnym.
+
+  - id: biology-basics-21
+    level: 2
+    question: Pod mikroskopem widzisz komórkę ze ścianą komórkową, dużą wakuolą i chloroplastami. Skąd pochodzi?
+    answer: z liścia moczarki
+    wrong:
+      - ze skórki cebuli
+      - z naskórka człowieka
+      - z kolonii bakterii
+    explanation: Chloroplasty są w zielonych częściach roślin. Komórki skórki cebuli mają ścianę i wakuolę, ale nie mają chloroplastów.
+
+  - id: biology-basics-22
+    level: 2
+    question: Którą z tych struktur ma komórka bakterii?
+    answer: cytoplazmę
+    wrong:
+      - jądro komórkowe
+      - mitochondrium
+      - chloroplast
+    explanation: Bakteria nie ma jądra ani mitochondriów. Jej DNA leży wprost w cytoplazmie.
+
+  - id: biology-basics-23
+    level: 2
+    question: W której komórce spodziewasz się najwięcej mitochondriów?
+    answer: w komórce mięśnia nogi
+    wrong:
+      - w komórce naskórka
+      - w komórce tkanki tłuszczowej
+      - w czerwonej krwince
+    explanation: Pracujący mięsień potrzebuje dużo energii, a uwalniają ją mitochondria.
+
+  - id: biology-basics-24
+    level: 2
+    question: Moczarka pod lampą wydziela pęcherzyki tlenu. Co się stanie, gdy odsuniesz lampę dalej?
+    answer: Pęcherzyków będzie mniej
+    wrong:
+      - Pęcherzyków będzie więcej
+      - Liczba pęcherzyków się nie zmieni
+      - Pojawią się pęcherzyki azotu
+    explanation: Mniej światła to wolniejsza fotosynteza, więc powstaje mniej tlenu.
+
+  - id: biology-basics-25
+    level: 3
+    question: Uczeń liczył pęcherzyki gazu z moczarki, ustawiając lampę w różnych odległościach. Co badał?
+    answer: wpływ światła na fotosyntezę
+    wrong:
+      - wpływ fotosyntezy na światło
+      - wpływ temperatury na oddychanie
+      - wpływ wody na wzrost moczarki
+    explanation: Zmieniał natężenie światła, a mierzył, ile tlenu powstaje w fotosyntezie.
+
+  - id: biology-basics-26
+    level: 2
+    question: Do butelki z drożdżami, cukrem i ciepłą wodą założono balon. Po godzinie balon się napełnił. Jakim gazem?
+    answer: dwutlenkiem węgla
+    wrong:
+      - tlenem
+      - azotem
+      - tlenkiem węgla(II)
+    explanation: Drożdże prowadzą fermentację. Jej produktem jest dwutlenek węgla.
+
+  - id: biology-basics-27
+    level: 3
+    question: Dlaczego ciasto drożdżowe odstawia się w ciepłe miejsce?
+    answer: Ciepło przyspiesza fermentację
+    wrong:
+      - Ciepło zatrzymuje w cieście wodę
+      - Ciepło zabija drożdże w cieście
+      - Drożdże potrzebują ciepła do fotosyntezy
+    explanation: W cieple drożdże szybciej wytwarzają dwutlenek węgla, który spulchnia ciasto.
+
+  - id: biology-basics-28
+    level: 2
+    question: Czego roślina potrzebuje do fotosyntezy oprócz światła?
+    answer: dwutlenku węgla i wody
+    wrong:
+      - tlenu i wody
+      - tlenu i glukozy
+      - dwutlenku węgla i glukozy
+    explanation: Z dwutlenku węgla i wody powstają glukoza i tlen.
+
+  - id: biology-basics-29
+    level: 3
+    question: Czym oddychanie tlenowe różni się od fermentacji?
+    answer: Uwalnia więcej energii
+    wrong:
+      - Zachodzi tylko u zwierząt
+      - Nie wymaga cukru
+      - Nie wytwarza dwutlenku węgla
+    explanation: Z udziałem tlenu cukier zostaje rozłożony całkowicie, więc uwalnia się więcej energii.
+
+  - id: biology-basics-30
+    level: 2
+    question: Czy rośliny oddychają tylko w nocy?
+    answer: false
+    explanation: Rośliny oddychają cały czas. W dzień prowadzą dodatkowo fotosyntezę.
+
+  - id: biology-basics-31
+    level: 1
+    question: Która kolejność prowadzi od najprostszego do najbardziej złożonego?
+    answer: komórka, tkanka, narząd, organizm
+    wrong:
+      - tkanka, komórka, narząd, organizm
+      - komórka, narząd, tkanka, organizm
+      - narząd, tkanka, komórka, organizm
+    explanation: Komórki tworzą tkanki, tkanki narządy, a narządy układy i cały organizm.
+
+  - id: biology-basics-32
+    level: 1
+    question: Jaką rolę pełni ściana komórkowa?
+    answer: usztywnia i chroni komórkę
+    wrong:
+      - steruje pracą całej komórki
+      - uwalnia energię z cukru
+      - wytwarza pokarm ze światła
+    explanation: Pracą komórki steruje jądro, energię uwalniają mitochondria, a pokarm powstaje w chloroplastach.
+
+  - id: biology-basics-33
+    level: 3
+    question: Dlaczego komórki cebuli nie mają chloroplastów?
+    answer: Cebula rośnie pod ziemią, bez światła
+    wrong:
+      - Komórki cebuli są na to za małe
+      - Cebula nie jest częścią rośliny
+      - Cebula pobiera pokarm z gleby zamiast go wytwarzać
+    explanation: Chloroplasty działają tylko na świetle. Pokarm dla cebuli wytwarzają zielone liście.
+
+  - id: biology-basics-34
+    level: 2
+    question: Komórkę rośliny włożono do bardzo słonej wody i woda z niej uciekła. Która część komórki najbardziej się skurczy?
+    figure:
+      alt: 'Schemat komórki roślinnej. A to gruba zewnętrzna warstwa, B to wielki pęcherzyk zajmujący większość wnętrza, C to duże koło przy brzegu, a D to jedno z wielu małych zielonych ciałek'
+      box: [-15, 0, 315, 190]
+      draw:
+        - { area: [[40, 8], [290, 8], [290, 182], [40, 182]] }
+        - { area: [[50, 18], [280, 18], [280, 172], [50, 172]], tone: muted }
+        - { circle: [92, 132, 24], fill: true }
+        - { area: [[130, 150], [122, 120], [120, 95], [88, 85], [85, 60], [100, 48], [220, 45], [244, 62], [246, 130], [232, 152]], tone: accent }
+        - { circle: [66, 60, 11], fill: true, tone: accent }
+        - { circle: [66, 92, 11], fill: true, tone: accent }
+        - { circle: [90, 32, 11], fill: true, tone: accent }
+        - { circle: [130, 32, 11], fill: true, tone: accent }
+        - { circle: [263, 60, 11], fill: true, tone: accent }
+        - { circle: [263, 95, 11], fill: true, tone: accent }
+        - { circle: [263, 130, 14], fill: true, tone: accent }
+        - { line: [[20, 95], [44, 95]] }
+        - { text: [10, 95], is: A }
+        - { text: [180, 100], is: B }
+        - { text: [92, 132], is: C }
+        - { text: [263, 130], is: D }
+    answer: część B
+    wrong: [część A, część C, część D]
+    explanation: B to wakuola, w której jest większość wody komórki. Ściana komórkowa A jest sztywna i prawie nie zmienia kształtu.
+
+  - id: biology-basics-35
+    level: 2
+    question: 'Fotosynteza ma przebiegać jak najszybciej, a rachunek za lampy ma być jak najniższy. Jaką moc światła wybierzesz?'
+    figure:
+      alt: 'Szybkość fotosyntezy przy mocy światła od 0 do 6: 0, 4, 7, 9, 10, 10 i 10'
+      box: [0, 0, 6, 12]
+      ratio: 0.48
+      step: [1, 2]
+      axes: [moc światła, szybkość fotosyntezy]
+      draw:
+        - { line: [[0, 0], [1, 4], [2, 7], [3, 9], [4, 10], [5, 10], [6, 10]], tone: accent }
+    answer: '4'
+    wrong: ['6', '1', '3']
+    explanation: Od mocy 4 linia biegnie poziomo, więc więcej światła już nic nie daje. Fotosyntezę ogranicza wtedy coś innego, na przykład dwutlenek węgla.

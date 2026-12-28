@@ -1,0 +1,347 @@
+title: Estry i tłuszcze
+description: Estryfikacja, hydroliza, budowa tłuszczów i mydła.
+icon: 🧈
+requires:
+  - carboxylic-acids
+
+examples:
+  - title: Wzór estru
+    for: [esters-fats-01, esters-fats-03, esters-fats-07, esters-fats-20]
+    problem: Jaki ester powstaje z kwasu etanowego i metanolu?
+    steps:
+      - 'Kwas $CH_3COOH$ oddaje grupę $-OH$, a metanol $CH_3OH$ oddaje atom wodoru. Razem dają wodę.'
+      - 'Reszty się łączą: $CH_3COOCH_3$.'
+      - 'Nazwa zaczyna się od kwasu, a kończy na alkoholu: etanian metylu.'
+    try:
+      problem: Jaki wzór ma ester kwasu metanowego i etanolu?
+      steps:
+        - 'Z kwasu $HCOOH$ zostaje $HCOO-$, a z etanolu $-CH_2CH_3$.'
+        - 'Ester ma wzór $\boxed{?}$'
+      answer: $HCOOCH_2CH_3$
+      wrong:
+        - $CH_3COOCH_3$
+        - $CH_3CH_2COOH$
+        - $CH_3COOCH_2CH_3$
+      explanation: 'To metanian etylu. $CH_3COOCH_3$ to jego izomer, który powstaje z kwasu etanowego i metanolu.'
+
+  - title: Hydroliza zasadowa
+    for: [esters-fats-04, esters-fats-12, esters-fats-17, fat-saponification]
+    problem: 'Etanian etylu ogrzano z roztworem $NaOH$. Co powstało?'
+    steps:
+      - 'Pęka wiązanie estrowe w $CH_3COOC_2H_5$ i uwalnia się alkohol: etanol.'
+      - Kwas w obecności zasady od razu zamienia się w sól.
+      - 'Wynik: $CH_3COOC_2H_5 + NaOH \rightarrow CH_3COONa + C_2H_5OH$.'
+    try:
+      problem: 'Co powstanie z $CH_3CH_2COOCH_3$ i $NaOH$?'
+      steps:
+        - 'Kwasowa część estru to $CH_3CH_2COO-$, a alkoholowa to $-CH_3$.'
+        - 'Powstają $\boxed{?}$'
+      answer: propanian sodu i metanol
+      wrong:
+        - etanian sodu i metanol
+        - kwas propanowy i metanol
+        - propanian sodu i woda
+      explanation: Część kwasowa ma 3 atomy węgla razem z grupą karboksylową. Wolny kwas powstaje tylko w środowisku kwasowym.
+
+tasks:
+  - id: esters-fats-01
+    level: 1
+    question: Jak nazywa się związek $CH_3COOCH_3$?
+    answer: etanian metylu
+    wrong:
+      - metanian etylu
+      - etanian etylu
+      - metanian metylu
+    explanation: Część $CH_3COO-$ pochodzi od kwasu etanowego, a $-CH_3$ od metanolu.
+
+  - id: esters-fats-02
+    level: 2
+    question: Po co do mieszaniny kwasu etanowego i etanolu dodaje się trochę stężonego $H_2SO_4$?
+    answer: Przyspiesza reakcję i wiąże wodę
+    wrong:
+      - Zobojętnia nadmiar kwasu etanowego
+      - Utlenia etanol do kwasu etanowego
+      - Dostarcza reszty kwasowej do cząsteczki estru
+    explanation: Jest katalizatorem, a wiążąc wodę, utrudnia rozpad estru z powrotem na kwas i alkohol.
+
+  - id: esters-fats-03
+    level: 1
+    question: Z czego powstaje etanian etylu?
+    answer: z kwasu etanowego i etanolu
+    wrong:
+      - z kwasu etanowego i metanolu
+      - z kwasu metanowego i etanolu
+      - z kwasu propanowego i metanolu
+    explanation: Pierwszy człon nazwy wskazuje kwas, a drugi alkohol. Oba mają tu po 2 atomy węgla.
+
+  - id: esters-fats-04
+    level: 2
+    question: Czym hydroliza estru w roztworze $NaOH$ różni się od hydrolizy z dodatkiem $H_2SO_4$?
+    answer: Zachodzi do końca i daje sól kwasu
+    wrong:
+      - Jest odwracalna i daje wolny kwas
+      - Daje dwie sole i nie daje alkoholu
+      - Wymaga stałego usuwania wody z mieszaniny
+    explanation: W środowisku kwasowym powstaje wolny kwas, który może znów reagować z alkoholem.
+
+  - id: esters-fats-05
+    level: 3
+    question: Dlaczego hydroliza estru w roztworze $NaOH$ jest nieodwracalna?
+    answer: Powstała sól nie reaguje z alkoholem
+    wrong:
+      - Powstały alkohol od razu zmienia się w sól
+      - Powstały kwas odparowuje z mieszaniny
+      - Zasada jest tylko katalizatorem reakcji
+    explanation: Do estryfikacji potrzebny jest kwas z grupą $-COOH$, a w roztworze zostaje anion $-COO^-$. Zasada zużywa się w reakcji.
+
+  - id: esters-fats-06
+    level: 3
+    question: 30 g kwasu etanowego (60 g/mol) całkowicie zamieniono w etanian etylu (88 g/mol). Ile estru powstało?
+    answer: 44 g
+    wrong:
+      - 30 g
+      - 53 g
+      - 88 g
+    explanation: '30 g kwasu to 0,5 mola, więc powstaje 0,5 mola estru: $0{,}5 \cdot 88 = 44$ g. Wynik 53 g to suma mas kwasu i etanolu, bez odjęcia wody.'
+
+  - id: esters-fats-07
+    level: 2
+    question: Który ester jest izomerem kwasu propanowego $C_3H_6O_2$?
+    answer: etanian metylu
+    wrong:
+      - etanian etylu
+      - propanian metylu
+      - metanian metylu
+    explanation: $CH_3COOCH_3$ ma 3 atomy węgla, czyli tyle samo co kwas propanowy. Etanian etylu ma ich 4, a metanian metylu 2.
+
+  - id: esters-fats-08
+    level: 1
+    question: Etanol ogrzano z kwasem etanowym i $H_2SO_4$, a potem wlano do zimnej wody. Na wierzchu zebrała się warstwa o owocowym zapachu. Co w niej jest?
+    answer: etanian etylu
+    wrong:
+      - kwas etanowy
+      - etanian sodu
+      - etanol
+    explanation: Ester słabo rozpuszcza się w wodzie i ma od niej mniejszą gęstość. Etanol i kwas etanowy mieszają się z wodą.
+
+  - id: esters-fats-09
+    level: 1
+    question: Ile wiązań estrowych ma cząsteczka tłuszczu, w której glicerol połączył się z kwasami całkowicie?
+    answer: '3'
+    wrong:
+      - '1'
+      - '2'
+      - '6'
+    explanation: Glicerol ma trzy grupy $-OH$, a każda tworzy ester z jedną cząsteczką kwasu tłuszczowego.
+
+  - id: esters-fats-10
+    level: 2
+    question: Olej słonecznikowy odbarwia więcej wody bromowej niż taka sama ilość smalcu. Co z tego wynika?
+    answer: Olej ma więcej reszt kwasów nienasyconych
+    wrong:
+      - Olej ma więcej reszt kwasów nasyconych
+      - Olej ma więcej wiązań estrowych w każdej cząsteczce
+      - Olej zawiera wolny glicerol, a smalec nie
+    explanation: Brom przyłącza się do wiązań podwójnych między atomami węgla. Wiązania estrowe z nim nie reagują.
+
+  - id: esters-fats-11
+    level: 3
+    question: Trioleinian glicerolu ma trzy reszty kwasu oleinowego, a każda ma jedno wiązanie podwójne $C=C$. Ile moli $H_2$ potrzeba do pełnego utwardzenia 1 mola?
+    answer: 3 mole
+    wrong:
+      - 1 mol
+      - 2 mole
+      - 6 moli
+    explanation: Każde wiązanie $C=C$ przyłącza jedną cząsteczkę $H_2$. Wiązania $C=O$ w grupach estrowych w tej reakcji się nie zmieniają.
+
+  - id: esters-fats-12
+    level: 2
+    question: Smalec długo gotowano z roztworem $NaOH$. Co powstało?
+    answer: glicerol i sole kwasów tłuszczowych
+    wrong:
+      - glicerol i wolne kwasy tłuszczowe, bez soli
+      - etanol i sole kwasów tłuszczowych
+      - woda i sole kwasu etanowego
+    explanation: To zmydlanie. Sole sodowe kwasów tłuszczowych to mydło, a wolne kwasy powstałyby w środowisku kwasowym.
+
+  - id: esters-fats-13
+    level: 1
+    question: Która część cząsteczki mydła $C_{17}H_{35}COONa$ jest hydrofobowa?
+    answer: $C_{17}H_{35}-$
+    wrong:
+      - $-COO^-$
+      - $-COONa$
+      - $Na^+$
+    explanation: Długi łańcuch węglowodorowy unika wody i miesza się z tłuszczem. Część jonowa jest hydrofilowa.
+
+  - id: esters-fats-14
+    level: 2
+    question: Jak ustawia się cząsteczka mydła na granicy kropli tłuszczu i wody?
+    answer: łańcuchem w tłuszczu, grupą jonową w wodzie
+    wrong:
+      - grupą jonową w tłuszczu, łańcuchem w wodzie
+      - cała wewnątrz kropli tłuszczu, z dala od wody
+      - cała w wodzie, z dala od kropli tłuszczu
+    explanation: Dzięki temu kropla ma z zewnątrz warstwę lubiącą wodę i można ją spłukać.
+
+  - id: esters-fats-15
+    level: 2
+    question: W twardej wodzie mydło słabo się pieni i tworzy biały kożuch. Co to za substancja?
+    answer: stearynian wapnia
+    wrong:
+      - stearynian sodu
+      - wolny glicerol
+      - chlorek sodu
+    explanation: 'Jony wapnia strącają osad: $2C_{17}H_{35}COONa + Ca^{2+} \rightarrow (C_{17}H_{35}COO)_2Ca + 2Na^+$.'
+
+  - id: esters-fats-16
+    level: 1
+    question: Dlaczego sama woda nie zmywa plamy z oleju?
+    answer: Olej jest niepolarny, a woda polarna
+    wrong:
+      - Olej jest polarny, a woda niepolarna
+      - Olej reaguje z wodą i twardnieje
+      - Olej ma większą gęstość od wody
+    explanation: Substancje niepolarne słabo mieszają się z polarnymi. Mydło łączy jedne z drugimi.
+
+  - id: esters-fats-17
+    level: 3
+    question: Ester $C_4H_8O_2$ po hydrolizie zasadowej dał metanol. Który to ester?
+    answer: propanian metylu
+    wrong:
+      - etanian etylu
+      - metanian propylu
+      - etanian metylu
+    explanation: Metanol oznacza część metylową. Zostają 3 atomy węgla na kwas propanowy. Etanian metylu ma razem tylko 3 atomy węgla.
+
+  - id: esters-fats-18
+    level: 2
+    question: Stare masło nieprzyjemnie pachnie. Skąd ten zapach?
+    answer: Hydroliza tłuszczu uwolniła kwas butanowy
+    wrong:
+      - Glicerol z tłuszczu zmienił się w etanol
+      - Z tłuszczu powstał lotny etanian etylu
+      - Wodór utwardził tłuszcz zawarty w maśle
+    explanation: Woda, tlen i drobnoustroje rozkładają tłuszcz, czyli masło jełczeje. Kwas butanowy ma ostry zapach.
+
+  - id: esters-fats-19
+    level: 1
+    question: Reszt którego kwasu jest najwięcej w oliwie z oliwek, która w temperaturze pokojowej jest ciekła?
+    answer: oleinowego
+    wrong:
+      - stearynowego
+      - palmitynowego
+      - butanowego
+    explanation: Kwas oleinowy jest nienasycony. Reszty kwasów nasyconych, na przykład stearynowego, przeważają w tłuszczach stałych.
+
+  - id: esters-fats-20
+    level: 2
+    question: 'Końce i załamania linii to atomy węgla. Z jakiego kwasu i alkoholu otrzymasz ten ester?'
+    figure:
+      alt: 'Zygzak: dwa atomy węgla, atom węgla z podwójnie związanym O, atom O i jeden atom węgla'
+      box: [0, 0, 300, 90]
+      draw:
+        - { line: [[70, 42], [110, 20]] }
+        - { line: [[110, 20], [150, 42]] }
+        - { line: [[147.2, 42], [147.2, 75]] }
+        - { line: [[152.8, 42], [152.8, 75]] }
+        - { line: [[150, 42], [181.7, 24.6]] }
+        - { line: [[198.3, 24.6], [230, 42]] }
+        - { text: [150, 85], is: 'O' }
+        - { text: [190, 20], is: 'O' }
+    answer: 'z kwasu propanowego i metanolu'
+    wrong: ['z kwasu etanowego i etanolu', 'z kwasu metanowego i propan-1-olu', 'z kwasu etanowego i metanolu']
+    explanation: 'Od kwasu pochodzi część z grupą $C=O$, razem 3 atomy węgla. Za pojedynczo związanym tlenem jest 1 atom węgla, z metanolu.'
+
+  - id: esters-fats-21
+    level: 2
+    question: 'Ile moli $H_2$ potrzeba do całkowitego utwardzenia 1 mol tego tłuszczu?'
+    figure:
+      alt: 'Cząsteczka tłuszczu: trzy atomy węgla glicerolu, a do każdego przez O i CO dołączony łańcuch. Kolejno od góry: C17H33, C17H35, C17H33'
+      box: [0, 0, 300, 170]
+      draw:
+        - { line: [[30, 125], [30, 85]] }
+        - { line: [[30, 65], [30, 25]] }
+        - { line: [[47, 135], [81.5, 135]] }
+        - { line: [[98.5, 135], [141.5, 135]] }
+        - { line: [[147.2, 145], [147.2, 157]] }
+        - { line: [[152.8, 145], [152.8, 157]] }
+        - { line: [[158.5, 135], [206.5, 135]] }
+        - { line: [[44, 75], [81.5, 75]] }
+        - { line: [[98.5, 75], [141.5, 75]] }
+        - { line: [[147.2, 85], [147.2, 97]] }
+        - { line: [[152.8, 85], [152.8, 97]] }
+        - { line: [[158.5, 75], [206.5, 75]] }
+        - { line: [[47, 15], [81.5, 15]] }
+        - { line: [[98.5, 15], [141.5, 15]] }
+        - { line: [[147.2, 25], [147.2, 37]] }
+        - { line: [[152.8, 25], [152.8, 37]] }
+        - { line: [[158.5, 15], [206.5, 15]] }
+        - { text: [30, 135], is: 'CH₂' }
+        - { text: [90, 135], is: 'O' }
+        - { text: [150, 135], is: 'C' }
+        - { text: [150, 167], is: 'O' }
+        - { text: [232.5, 135], is: 'C₁₇H₃₃' }
+        - { text: [30, 75], is: 'CH' }
+        - { text: [90, 75], is: 'O' }
+        - { text: [150, 75], is: 'C' }
+        - { text: [150, 107], is: 'O' }
+        - { text: [232.5, 75], is: 'C₁₇H₃₅' }
+        - { text: [30, 15], is: 'CH₂' }
+        - { text: [90, 15], is: 'O' }
+        - { text: [150, 15], is: 'C' }
+        - { text: [150, 47], is: 'O' }
+        - { text: [232.5, 15], is: 'C₁₇H₃₃' }
+    answer: '2 mol'
+    wrong: ['1 mol', '3 mol', '5 mol']
+    explanation: 'Grupa nasycona to $C_{17}H_{35}$, a $C_{17}H_{33}$ ma jedno wiązanie $C=C$. Są dwie takie grupy, a wiązania $C=O$ nie przyłączają tu wodoru.'
+
+  - id: esters-fats-22
+    level: 2
+    question: 'Kwas metanowy ogrzano z metanolem i kroplą stężonego $H_2SO_4$. Co powstało?'
+    answer: 'metanian metylu i woda'
+    wrong: ['metanian etylu i woda', 'etanian metylu i woda', 'eter dimetylowy i $CO_2$']
+    explanation: 'Pierwszy człon nazwy pochodzi od kwasu, a drugi od alkoholu: $HCOOCH_3$.'
+
+generators:
+  - id: ester-molar-mass
+    params:
+      p:
+        - 1
+        - 6
+      r:
+        - 1
+        - 6
+    compute:
+      a: 14*p + 32
+      b: 14*r + 18
+      s: a + b
+      M: s - 18
+    question: 'Kwas z jedną grupą $-COOH$ ma masę molową **<a> g/mol**, a alkohol z jedną grupą $-OH$ **<b> g/mol**. Jaką masę molową ma ich ester?'
+    answer: M
+    wrong:
+      - s
+      - s + 18
+      - s - 17
+      - s - 2
+      - s - 36
+    option: <value> g/mol
+    explanation: 'Przy tworzeniu estru odchodzi cząsteczka wody (18 g/mol): $<a> + <b> - 18 = <M>$ g/mol.'
+
+  - id: fat-saponification
+    params:
+      n:
+        - 1
+        - 25
+    compute:
+      x: 3*n
+    question: 'Do zmydlenia użyto tristearynianu glicerolu w ilości **<n> mol**. Ile moli $NaOH$ potrzeba?'
+    answer: x
+    wrong:
+      - n
+      - 2*n
+      - 4*n
+      - 6*n
+      - x + 1
+    option: <value> mol
+    explanation: 'Cząsteczka ma trzy wiązania estrowe, a każde zużywa jeden $NaOH$: $3 \cdot <n> = <x>$ mol.'

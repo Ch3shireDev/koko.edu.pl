@@ -1,0 +1,274 @@
+title: Różnorodność zwierząt
+description: Rozpoznawanie grup bezkręgowców i kręgowców po cechach.
+icon: 🦑
+
+examples:
+  - title: Rozpoznawanie grupy po cechach
+    for: [animal-diversity-02, animal-diversity-04, animal-diversity-08, animal-diversity-16]
+    problem: Zwierzę ma ciało podzielone na podobne segmenty, wtórną jamę ciała i zamknięty układ krwionośny. Nie ma odnóży ani pancerza. Do jakiej grupy należy?
+    steps:
+      - Segmenty wykluczają nicienie i płazińce.
+      - Brak pancerza i członowanych odnóży wyklucza stawonogi.
+      - Segmentacja, wtórna jama ciała i zamknięte krążenie razem wskazują na pierścienice.
+    try:
+      problem: Zwierzę jest obłe, bez segmentów, pokryte oskórkiem i ma jelito z otworem gębowym oraz odbytowym. Do jakiej grupy należy?
+      steps:
+        - Brak segmentów wyklucza pierścienice.
+        - Jelito z dwoma otworami wyklucza płazińce, więc są to $\boxed{?}$
+      answer: nicienie
+      wrong:
+        - płazińce
+        - pierścienice
+        - parzydełkowce
+      explanation: Jelito płazińców ma tylko jeden otwór, a tasiemce nie mają go wcale.
+
+tasks:
+  - id: animal-diversity-01
+    level: 1
+    question: Które zwierzę jest dwuwarstwowe?
+    answer: stułbia
+    wrong:
+      - dżdżownica
+      - wypławek
+      - glista
+    explanation: Parzydełkowce powstają tylko z ektodermy i endodermy. Pozostałe z tych zwierząt mają też mezodermę.
+
+  - id: animal-diversity-02
+    level: 1
+    question: Zwierzę ma 4 pary odnóży krocznych i ciało z głowotułowia i odwłoka. Nie ma czułków. Co to jest?
+    answer: pajęczak
+    wrong:
+      - owad
+      - skorupiak
+      - wij
+    explanation: Owady mają 3 pary odnóży i parę czułków, a skorupiaki dwie pary czułków.
+
+  - id: animal-diversity-03
+    level: 1
+    question: Które zwierzę jest owodniowcem?
+    answer: żółw błotny
+    wrong:
+      - traszka grzebieniasta
+      - karp
+      - rzekotka drzewna
+    explanation: Zarodki gadów, ptaków i ssaków rozwijają się w owodni. Płazy i ryby jej nie mają, więc zwykle składają jaja w wodzie.
+
+  - id: animal-diversity-04
+    level: 1
+    question: Zwierzę ma suchą skórę z rogowymi łuskami, oddycha płucami i ogrzewa się na słońcu. Do jakiej gromady należy?
+    answer: gady
+    wrong:
+      - płazy
+      - ryby
+      - ssaki
+    explanation: Suche, rogowe pokrycie chroni gada przed utratą wody. Płazy mają cienką, wilgotną skórę.
+
+  - id: animal-diversity-05
+    level: 1
+    question: Ośmiornica, ślimak i małż należą do jednego typu. Co je łączy?
+    answer: miękkie ciało z workiem trzewiowym i płaszczem
+    wrong:
+      - zewnętrzna muszla złożona z dwóch połówek
+      - członowane odnóża i chitynowy oskórek
+      - segmentowane ciało i promienista symetria
+    explanation: To cechy mięczaków. Muszla może być dwuczęściowa, jednoczęściowa, wewnętrzna albo zanikła.
+
+  - id: animal-diversity-06
+    level: 1
+    question: Co odróżnia szkarłupnie, np. rozgwiazdę, od innych zwierząt bezkręgowych?
+    answer: układ wodny (ambulakralny)
+    wrong:
+      - parzydełka na ramionach
+      - pancerz z chityny
+      - ciało z segmentów
+    explanation: Układ wypełniony wodą porusza nóżkami. Ramiona rozgwiazdy nie mają parzydełek.
+
+  - id: animal-diversity-07
+    level: 2
+    question: Ukwiał jest przytwierdzony do dna i ma symetrię promienistą. Jaką ma z tego korzyść?
+    answer: Chwyta pokarm nadpływający z każdej strony
+    wrong:
+      - Szybciej ucieka przed drapieżnikiem do przodu
+      - Ma narządy zmysłów skupione w głowie
+      - Może łatwiej zakopywać się w piasku
+    explanation: Symetria dwuboczna z wyraźną głową sprzyja zwierzętom, które aktywnie poruszają się w jednym kierunku.
+
+  - id: animal-diversity-08
+    level: 2
+    question: Która cecha odróżnia pajęczaka od raka rzecznego?
+    answer: brak czułków
+    wrong:
+      - członowane odnóża
+      - otwarty układ krwionośny
+      - oskórek z chityną
+    explanation: Wszystkie stawonogi mają członowane odnóża, chitynowy oskórek i otwarte krążenie. Skorupiaki mają dwie pary czułków.
+
+  - id: animal-diversity-09
+    level: 2
+    question: Wypławek nie ma układu krwionośnego ani narządów oddechowych. Jak tlen dociera do jego komórek?
+    answer: przez dyfuzję z powierzchni płaskiego ciała
+    wrong:
+      - przez tchawki otwarte po bokach ciała
+      - z krwią płynącą w otwartym układzie
+      - przez skrzela ukryte pod płaszczem
+    explanation: Dzięki spłaszczeniu ciała każda komórka leży blisko powierzchni. Tchawki mają owady, a płaszcz mięczaki.
+
+  - id: animal-diversity-10
+    level: 2
+    question: Dziobak składa jaja, a mimo to jest ssakiem. Która cecha o tym przesądza?
+    answer: karmi młode mlekiem
+    wrong:
+      - ma stałą temperaturę ciała
+      - oddycha płucami
+      - jego zarodek ma owodnię
+    explanation: Stałocieplność, płuca i owodnię mają też ptaki. Gruczoły mlekowe występują tylko u ssaków.
+
+  - id: animal-diversity-11
+    level: 2
+    question: Kangurzyca rodzi młode wielkości fasoli, które dalej rozwija się w torbie. Dlaczego rodzi się ono tak wcześnie?
+    answer: Nie ma dobrze rozwiniętego łożyska
+    wrong:
+      - Jego zarodek nie wytwarza owodni
+      - Rozwija się w jaju poza ciałem matki
+      - Matka nie wytwarza dla niego mleka
+    explanation: U torbaczy łożysko jest słabo rozwinięte i krótkotrwałe, dlatego młode długo ssie mleko w torbie.
+
+  - id: animal-diversity-12
+    level: 2
+    question: Larwa ma skrzela, a dorosły osobnik płuca i wilgotną, nagą skórę. Które zwierzę to opisuje?
+    answer: żaba trawna
+    wrong:
+      - jaszczurka zwinka
+      - żółw morski
+      - węgorz europejski
+    explanation: Taka przemiana jest typowa dla płazów. Gady przez całe życie oddychają płucami.
+
+  - id: animal-diversity-13
+    level: 2
+    question: Które zwierzę oddycha płucami, choć całe życie spędza w wodzie?
+    answer: morświn
+    wrong:
+      - rekin polarny
+      - koń morski
+      - ośmiornica
+    explanation: Morświn jest ssakiem i musi wynurzać się po powietrze. Koń morski to ryba.
+
+  - id: animal-diversity-14
+    level: 2
+    question: Ptaki mają pióra, a na nogach rogowe łuski. Jaki wniosek pasuje do tych danych i do drzewa ((ptaki, krokodyle), jaszczurki)?
+    answer: Ptaki odziedziczyły łuski po dawnych gadach
+    wrong:
+      - Ptaki są przodkami krokodyli i jaszczurek
+      - Krokodyle utraciły pióra, które miały jaszczurki
+      - Ptaki i ssaki mają łuski po tym samym przodku
+    explanation: Ptaki to jedna z linii wywodzących się od gadów i najbliżej im dziś do krokodyli.
+
+  - id: animal-diversity-15
+    level: 2
+    question: Owad ma jedną parę skrzydeł, a zamiast drugiej małe buławki, które pomagają utrzymać równowagę w locie. Co to za owad?
+    answer: mucha
+    wrong:
+      - pszczoła
+      - motyl
+      - ważka
+    explanation: U muchówek druga para skrzydeł przekształciła się w przezmianki. Pozostałe owady mają dwie pary skrzydeł.
+
+  - id: animal-diversity-16
+    level: 3
+    question: Pasożyt o płaskim ciele ma przyssawki, rozgałęzione jelito z jednym otworem i jest obojnakiem. Które zwierzę to opisuje?
+    answer: motylica wątrobowa
+    wrong:
+      - tasiemiec nieuzbrojony
+      - glista ludzka
+      - pijawka lekarska
+    explanation: Tasiemiec nie ma jelita, glista jest obła i rozdzielnopłciowa, a pijawka ma segmenty.
+
+  - id: animal-diversity-17
+    level: 3
+    question: U strunowców otwór zarodka, zwany pragębą, staje się odbytem. Tak samo jest u szkarłupni, a u mięczaków i stawonogów zwykle powstaje z niego otwór gębowy. Co z tego wynika?
+    answer: Szkarłupnie są bliżej spokrewnione z nami niż owady
+    wrong:
+      - Szkarłupnie są bliżej spokrewnione z owadami niż z nami
+      - Mięczaki są bliżej spokrewnione z nami niż szkarłupnie
+      - Strunowce i szkarłupnie są zwierzętami dwuwarstwowymi
+    explanation: Strunowce i szkarłupnie to wtórouste. Potwierdzają to również dane z DNA.
+
+  - id: animal-diversity-18
+    level: 3
+    question: Znaleziono kość czaszki zwierzęcia z zębami zróżnicowanymi na siekacze, kły i trzonowce. Do jakiej gromady należało?
+    answer: do ssaków
+    wrong:
+      - do gadów
+      - do płazów
+      - do ryb
+    explanation: U większości ssaków zęby różnią się kształtem i funkcją. U gadów i ryb są przeważnie podobne do siebie.
+
+  - id: animal-diversity-19
+    level: 3
+    question: Larwa pewnego osiadłego zwierzęcia pływa i ma strunę grzbietową. Dorosły osobnik ją traci, przytwierdza się do dna i filtruje wodę. Do którego typu należy to zwierzę?
+    answer: do strunowców
+    wrong:
+      - do mięczaków
+      - do parzydełkowców
+      - do szkarłupni
+    explanation: Tak jest u żachw. O przynależności świadczy struna grzbietowa larwy, a nie wygląd dorosłego osobnika.
+
+  - id: animal-diversity-20
+    level: 3
+    question: Pancerz homara nie rośnie razem z ciałem. Zwierzę zrzuca go i przez pewien czas jest miękkie. Masa ciała rośnie wtedy skokowo. Co się dzieje podczas linienia?
+    answer: Ciało pobiera wodę i rozciąga nowy, miękki oskórek
+    wrong:
+      - Komórki zmniejszają się, żeby zmieścić się w starym pancerzu
+      - Stary pancerz się rozpuszcza i zostaje wchłonięty w całości
+      - Oskórek zamienia się w kość, a potem w chitynę
+    explanation: Potem nowy oskórek twardnieje, a woda jest stopniowo zastępowana tkanką. Dlatego wykres wzrostu stawonogów ma schodki.
+
+  - id: animal-diversity-21
+    level: 2
+    question: Oznaczasz kleszcza za pomocą tego klucza. Do którego końca dojdziesz?
+    figure:
+      alt: 'Klucz. Pytanie pierwsze: odnóża z członów? Jeśli nie, koniec A. Jeśli tak, pytanie drugie: ile par czułków? Zero par to koniec B, jedna para to koniec C, dwie pary to koniec D'
+      box: [0, 0, 300, 190]
+      draw:
+        - { text: [150, 180], is: 'odnóża z członów?' }
+        - { line: [[115, 168], [55, 112]], arrow: true }
+        - { line: [[175, 168], [195, 122]], arrow: true }
+        - { text: [66, 144], is: nie }
+        - { text: [206, 148], is: tak }
+        - { text: [45, 98], is: A }
+        - { text: [205, 108], is: 'ile par czułków?' }
+        - { line: [[170, 96], [128, 36]], arrow: true }
+        - { line: [[205, 96], [205, 36]], arrow: true }
+        - { line: [[240, 96], [278, 36]], arrow: true }
+        - { text: [136, 70], is: '0' }
+        - { text: [194, 66], is: '1' }
+        - { text: [272, 70], is: '2' }
+        - { text: [124, 20], is: B }
+        - { text: [205, 20], is: C }
+        - { text: [282, 20], is: D }
+    answer: do końca B
+    wrong: [do końca A, do końca C, do końca D]
+    explanation: Kleszcz jest pajęczakiem, więc ma członowane odnóża, ale nie ma czułków. Jedną parę czułków mają owady, a dwie skorupiaki.
+
+generators:
+  - id: animal-diversity-legs
+    params:
+      o:
+        - 2
+        - 12
+      p:
+        - 2
+        - 12
+    require: o - p
+    compute:
+      L: 6*o + 8*p
+    question: 'W próbce ściółki są tylko owady i pająki. Owady: **<o>**, pająki: **<p>**. Ile nóg (odnóży krocznych) mają razem?'
+    answer: L
+    wrong:
+      - 8*o + 6*p
+      - 6*o + 6*p
+      - 8*o + 8*p
+      - 6*o + 10*p
+      - 10*o + 8*p
+    option: <value>
+    explanation: 'Owad ma 6 nóg, a pająk 8: $6 \cdot <o> + 8 \cdot <p> = <L>$.'

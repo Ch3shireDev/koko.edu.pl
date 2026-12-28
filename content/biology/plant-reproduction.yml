@@ -1,0 +1,306 @@
+title: 'Rośliny: rozmnażanie i wzrost'
+description: Przemiana pokoleń, zapylenie, kiełkowanie, hormony i ruchy.
+icon: 🌸
+
+examples:
+  - title: Ploidalność w nasieniu
+    for: [plant-reproduction-13, plant-reproduction-16, plant-reproduction-endosperm]
+    problem: Komórki liścia pewnej rośliny okrytonasiennej mają $2n = 14$ chromosomów. Ile chromosomów ma bielmo jej nasienia?
+    steps:
+      - 'Gamety mają $n = 14 : 2 = 7$ chromosomów.'
+      - Bielmo powstaje z komórki centralnej $2n$ i plemnika $n$, więc jest $3n$.
+      - $3 \cdot 7 = 21$ chromosomów.
+    try:
+      problem: Komórki korzenia kukurydzy mają $2n = 20$ chromosomów. Ile chromosomów ma jej bielmo?
+      steps:
+        - Gameta ma $n = 10$.
+        - 'Bielmo jest $3n$: $3 \cdot 10 = \boxed{?}$'
+      answer: '30'
+      wrong:
+        - '20'
+        - '60'
+        - '10'
+      explanation: 20 chromosomów ma zarodek. Bielmo dostaje jeszcze jeden zestaw.
+
+tasks:
+  - id: plant-reproduction-01
+    level: 1
+    question: Która część mchu płonnika jest sporofitem?
+    answer: bezlistna łodyżka z zarodnią
+    wrong:
+      - ulistniona łodyżka z chwytnikami
+      - nitkowaty splątek na ziemi
+      - rodnia z komórką jajową
+    explanation: U mchów dominuje zielony gametofit. Sporofit wyrasta na nim i jest przez niego odżywiany.
+
+  - id: plant-reproduction-02
+    level: 1
+    question: Które pokolenie dominuje u paproci?
+    answer: sporofit, czyli roślina z liśćmi
+    wrong:
+      - gametofit, czyli roślina z liśćmi
+      - sporofit, czyli małe przedrośle
+      - gametofit, czyli małe przedrośle
+    explanation: Duża paproć ma komórki $2n$ i wytwarza zarodniki. Przedrośle to mały gametofit.
+
+  - id: plant-reproduction-03
+    level: 1
+    question: Kwiat ma duże, pachnące płatki, nektar i lepki pyłek. Jak jest najprawdopodobniej zapylany?
+    answer: przez owady
+    wrong:
+      - przez wiatr
+      - przez wodę
+      - własnym pyłkiem
+    explanation: Barwa, zapach i nektar przyciągają zwierzęta. Wiatropylne wytwarzają dużo suchego, lekkiego pyłku.
+
+  - id: plant-reproduction-04
+    level: 1
+    question: Z ziemniaka zostawionego w szafce wyrosły pędy. Jak nazwiesz takie rozmnażanie, gdy z bulwy wyrośnie nowa roślina?
+    answer: wegetatywne
+    wrong:
+      - płciowe
+      - przez zarodniki
+      - przez zapylenie krzyżowe
+    explanation: Bulwa ziemniaka to przekształcony pęd. Potomstwo jest genetycznie takie samo jak roślina macierzysta.
+
+  - id: plant-reproduction-05
+    level: 1
+    question: Siewka w doniczce położonej na boku rośnie w ciemności. Dokąd wygnie się pęd, a dokąd korzeń?
+    answer: pęd w górę, korzeń w dół
+    wrong:
+      - pęd w dół, korzeń w górę
+      - oba w dół, zgodnie z grawitacją
+      - oba poziomo, jak doniczka
+    explanation: Pęd wykazuje geotropizm ujemny, a korzeń dodatni. Światło nie jest do tego potrzebne.
+
+  - id: plant-reproduction-06
+    level: 1
+    question: Zielone banany włożono do torby z dojrzałym jabłkiem i dojrzały szybciej niż te bez jabłka. Co wydzieliło jabłko?
+    answer: etylen
+    wrong:
+      - auksynę
+      - dwutlenek siarki
+      - giberelinę
+    explanation: Etylen jest gazowym hormonem roślinnym, który przyspiesza dojrzewanie owoców.
+
+  - id: plant-reproduction-07
+    level: 2
+    question: Po ścięciu wierzchołka pędu fasoli zaczęły szybko rosnąć pędy boczne. Dlaczego?
+    answer: Zabrakło auksyny hamującej pąki boczne
+    wrong:
+      - Zabrakło etylenu pobudzającego wierzchołek
+      - Pąki boczne dostały więcej światła i tlenu
+      - Korzeń zaczął wytwarzać mniej cytokinin
+    explanation: To dominacja wierzchołkowa. Auksyna z wierzchołka hamuje pąki boczne, dlatego przycinanie zagęszcza żywopłot.
+
+  - id: plant-reproduction-08
+    level: 2
+    question: Wierzchołek siewki osłonięto folią, a resztę oświetlono z boku. Siewka nie wygięła się. Gdy osłonięto wszystko poza wierzchołkiem, wygięła się do światła. Jaki wniosek?
+    answer: Światło odbiera wierzchołek
+    wrong:
+      - Światło odbiera strefa zgięcia
+      - Światło odbierają korzenie
+      - Siewka nie reaguje na światło
+    explanation: Tak wykazał Darwin. Sygnał, którym jest auksyna, płynie z wierzchołka do strefy wzrostu.
+
+  - id: plant-reproduction-09
+    level: 2
+    question: Pęd oświetlono z lewej strony. Gdzie zbierze się więcej auksyny i co zrobi pęd?
+    answer: po prawej, a pęd wygnie się w lewo
+    wrong:
+      - po lewej, a pęd wygnie się w lewo
+      - po prawej, a pęd wygnie się w prawo
+      - po lewej, a pęd wygnie się w prawo
+    explanation: W pędzie auksyna przyspiesza wydłużanie komórek. Strona zacieniona rośnie szybciej i wygina pęd ku światłu.
+
+  - id: plant-reproduction-10
+    level: 2
+    question: Tulipan otwiera się w ciepłym pokoju, a zamyka w chłodnym, niezależnie od tego, z której strony dochodzi ciepło. Jaki to ruch?
+    answer: termonastia
+    wrong:
+      - termotropizm dodatni
+      - fototropizm ujemny
+      - termotropizm ujemny
+    explanation: Nastia nie zależy od kierunku bodźca. Tropizm to wygięcie w stronę bodźca lub od niego.
+
+  - id: plant-reproduction-11
+    level: 2
+    question: Kiełkującym nasionom fasoli wcześnie odcięto oba liścienie. Siewki rosły dużo słabiej niż nieuszkodzone. Dlaczego?
+    answer: Straciły zapas substancji pokarmowych
+    wrong:
+      - Straciły miejsce wytwarzania korzeni
+      - Straciły ochronę przed nadmiarem światła
+      - Straciły tkankę pobierającą wodę z gleby
+    explanation: Dopóki siewka nie ma dużych liści, korzysta z zapasów liścieni. Badanie wymaga kontroli z całymi liścieniami.
+
+  - id: plant-reproduction-12
+    level: 2
+    question: Masz termosy, termometry i nasiona grochu. Które doświadczenie najlepiej wykaże, że kiełkujące nasiona oddychają i wydzielają ciepło?
+    answer: żywe namoczone i ugotowane namoczone, pomiar temperatury
+    wrong:
+      - żywe namoczone i żywe suche, pomiar długości korzeni
+      - ugotowane namoczone i ugotowane suche, pomiar temperatury
+      - żywe namoczone w świetle i w ciemności, pomiar masy
+    explanation: Zestawy różnią się tylko tym, czy nasiona żyją. Oddychanie uwalnia ciepło, więc w termosie z żywymi temperatura rośnie.
+
+  - id: plant-reproduction-13
+    level: 2
+    question: Ile razy dochodzi do zapłodnienia w zalążku rośliny okrytonasiennej i co z tego powstaje?
+    answer: 'dwa razy: zarodek i bielmo'
+    wrong:
+      - 'dwa razy: dwa zarodki'
+      - 'raz: zarodek, a potem z niego bielmo'
+      - 'raz: bielmo, a zarodek bez zapłodnienia'
+    explanation: Jeden plemnik łączy się z komórką jajową, a drugi z komórką centralną.
+
+  - id: plant-reproduction-14
+    level: 2
+    question: Czego sosna nie potrzebuje do zapłodnienia, a paproć tak?
+    answer: wody, w której płyną plemniki
+    wrong:
+      - pyłku przenoszonego przez wiatr
+      - komórki jajowej w rodni
+      - połączenia się gamet w zygotę
+    explanation: U sosny komórki plemnikowe docierają łagiewką pyłkową. To jedna z cech, które pomogły nasiennym opanować ląd.
+
+  - id: plant-reproduction-15
+    level: 2
+    question: 'Kwiaty pierwiosnka są dwojakie: jedne mają długą szyjkę słupka i nisko pręciki, a drugie odwrotnie. Co to daje roślinie?'
+    answer: sprzyja zapyleniu krzyżowemu
+    wrong:
+      - sprzyja samozapyleniu
+      - umożliwia zapylenie przez wiatr
+      - chroni zalążki przed owadami
+    explanation: Pyłek z wysokich pręcików osiada na owadzie tam, gdzie dotknie wysokiego znamienia innego kwiatu. Zwiększa to różnorodność potomstwa.
+
+  - id: plant-reproduction-16
+    level: 3
+    question: Komórki ściany zalążni pewnej rośliny mają $2n = 16$. Ile chromosomów mają komórki owocni, zarodka i bielma?
+    answer: owocnia 16, zarodek 16, bielmo 24
+    wrong:
+      - owocnia 8, zarodek 16, bielmo 24
+      - owocnia 24, zarodek 16, bielmo 16
+      - owocnia 16, zarodek 8, bielmo 16
+    explanation: Owocnia powstaje ze ściany zalążni, więc ma $2n$. Zarodek jest $2n$, a bielmo $3n$.
+
+  - id: plant-reproduction-17
+    level: 3
+    question: Kwiat jabłoni o genotypie aa zapylono pyłkiem drzewa AA. Allel A daje czerwony miąższ. Jaki miąższ będą miały jabłka z tego zapylenia i jaki genotyp zarodki?
+    answer: miąższ jak u aa, a zarodki Aa
+    wrong:
+      - miąższ czerwony, a zarodki Aa
+      - miąższ czerwony, a zarodki AA
+      - miąższ jak u aa, a zarodki aa
+    explanation: Miąższ jabłka to tkanka rośliny matecznej, a ojciec wpływa tylko na zarodek i bielmo.
+
+  - id: plant-reproduction-18
+    level: 3
+    question: Odcięte wierzchołki siewek położono na krążkach agaru, a potem krążki ułożono z lewej strony siewek bez wierzchołków, w ciemności. Pędy wygięły się w prawo. Krążki z czystego agaru nic nie zmieniły. Czego dowodzi ta kontrola?
+    answer: Zgięcie wywołała substancja z wierzchołków, a nie agar
+    wrong:
+      - Zgięcie wywołał sam nacisk krążka na siewkę
+      - Zgięcie wywołało światło padające z prawej strony
+      - Zgięcie wywołał agar, który pobudza podziały komórek
+    explanation: To doświadczenie Wenta. Auksyna przechodzi do agaru, a strona pod krążkiem rośnie szybciej.
+
+  - id: plant-reproduction-19
+    level: 3
+    question: Korzeń ułożono poziomo. Auksyna zebrała się po jego dolnej stronie, a korzeń wygiął się w dół. Co z tego wynika o korzeniu?
+    answer: Duże stężenie auksyny hamuje w nim wydłużanie
+    wrong:
+      - Duże stężenie auksyny pobudza w nim wydłużanie
+      - Auksyna w ogóle nie działa na komórki korzenia
+      - Auksyna działa w korzeniu tylko przy świetle
+    explanation: Dolna strona rośnie wolniej niż górna, więc korzeń zgina się w dół. W pędzie to samo stężenie pobudza wzrost.
+
+  - id: plant-reproduction-20
+    level: 3
+    question: Bardzo małe nasiona sałaty kiełkują tylko w świetle, a po zasypaniu ziemią 5 cm nie kiełkują wcale. Jaka jest z tego korzyść dla rośliny?
+    answer: Małe nasiona nie zużyją zapasów, zanim siewka dotrze do światła
+    wrong:
+      - Duże nasiona kiełkują dopiero po długim okresie przymrozków
+      - Nasiona nie tracą w ciemności wody potrzebnej do kiełkowania
+      - Światło dostarcza nasionom energii do rozkładu skrobi
+    explanation: Małe nasiono ma mało zapasów. Światło jest sygnałem, że siewka jest blisko powierzchni, a nie źródłem energii.
+
+  - id: plant-reproduction-21
+    level: 2
+    question: 'Zamalowane miejsca osłonięto, a siewce B obcięto wierzchołek. Które siewki wygną się do światła?'
+    figure:
+      alt: 'Cztery siewki, światło pada z prawej. A jest cała i odsłonięta, B nie ma wierzchołka, C ma osłonięty wierzchołek, D ma osłoniętą dolną część'
+      box: [-15, 0, 315, 200]
+      draw:
+        - { line: [[4, 30], [240, 30]] }
+        - { line: [[22, 30], [22, 145], [32, 162], [42, 145], [42, 30]] }
+        - { line: [[78, 30], [78, 125], [98, 125], [98, 30]] }
+        - { line: [[134, 30], [134, 145], [144, 162], [154, 145], [154, 30]] }
+        - { area: [[130, 125], [130, 148], [144, 170], [158, 148], [158, 125]], tone: accent }
+        - { line: [[190, 30], [190, 145], [200, 162], [210, 145], [210, 30]] }
+        - { area: [[186, 34], [186, 85], [214, 85], [214, 34]], tone: accent }
+        - { text: [32, 12], is: A }
+        - { text: [88, 12], is: B }
+        - { text: [144, 12], is: C }
+        - { text: [200, 12], is: D }
+        - { line: [[295, 145], [240, 145]], arrow: true }
+        - { line: [[295, 100], [240, 100]], arrow: true }
+        - { text: [264, 170], is: światło }
+    answer: A i D
+    wrong: [A i C, tylko A, 'A, B i D']
+    explanation: Światło odbiera wierzchołek siewki i z niego spływa auksyna. W D jest on odsłonięty, a w B i C nie może zadziałać.
+
+  - id: plant-reproduction-22
+    level: 3
+    question: 'Stężenie auksyny w siewce wynosi X. Co się z nią dzieje?'
+    figure:
+      alt: 'Dwie krzywe. Korzeń rośnie najszybciej przy małym stężeniu auksyny, a przy większym jest hamowany. Pęd rośnie najszybciej przy dużym stężeniu. Przy stężeniu X krzywa pędu jest na szczycie, a krzywa korzenia poniżej linii bez wpływu'
+      box: [-15, 0, 315, 190]
+      draw:
+        - { line: [[20, 5], [20, 188]], arrow: true }
+        - { line: [[20, 80], [298, 80]] }
+        - { line: [[22, 80], [45, 95], [65, 125], [85, 140], [105, 125], [125, 95], [140, 70], [165, 40], [190, 25], [215, 20]], tone: accent }
+        - { line: [[100, 80], [130, 88], [160, 110], [185, 137], [205, 146], [225, 137], [245, 110], [262, 80], [275, 55]], dash: true }
+        - { line: [[205, 10], [205, 170]], tone: muted }
+        - { text: [205, 183], is: X }
+        - { text: [86, 158], is: korzeń }
+        - { text: [160, 146], is: pęd }
+        - { text: [72, 24], is: hamowanie }
+        - { text: [62, 184], is: wzrost }
+        - { text: [252, 8], is: stężenie }
+    answer: 'pęd rośnie, korzeń jest hamowany'
+    wrong: ['korzeń rośnie, pęd jest hamowany', 'pęd i korzeń rosną szybciej', 'pęd i korzeń są hamowane']
+    explanation: Przy X krzywa pędu jest wysoko, a korzenia poniżej poziomej linii. Dlatego auksyna po dolnej stronie wygina pęd w górę, a korzeń w dół.
+
+generators:
+  - id: plant-reproduction-endosperm
+    params:
+      n:
+        - 6
+        - 40
+    compute:
+      d: 2*n
+    question: Komórki liścia rośliny okrytonasiennej mają $2n = <d>$ chromosomów. Ile chromosomów ma komórka jej bielma?
+    answer: 3*n
+    wrong:
+      - 2*n
+      - n
+      - 4*n
+      - 6*n
+      - 2*n + 3
+    option: <value>
+    explanation: 'Gameta ma $<d> : 2 = <n>$ chromosomów, a bielmo jest triploidalne: $3 \cdot <n>$.'
+
+  - id: plant-reproduction-tetrads
+    params:
+      m:
+        - 5
+        - 60
+    question: Komórki macierzyste pyłku przeszły mejozę. Ich liczba to **<m>**. Ile powstało ziaren pyłku, jeśli wszystkie przeżyły?
+    answer: 4*m
+    wrong:
+      - 2*m
+      - m
+      - 8*m
+      - 3*m
+      - 6*m
+    option: <value>
+    explanation: 'Każda komórka $2n$ daje w mejozie 4 komórki haploidalne: $4 \cdot <m>$.'

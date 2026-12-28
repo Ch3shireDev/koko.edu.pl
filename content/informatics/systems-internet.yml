@@ -1,0 +1,354 @@
+title: Systemy i internet
+description: Systemy operacyjne, pliki i uprawnienia, adresy oraz usługi w sieci.
+icon: 🌐
+requires: [networks-multimedia]
+
+examples:
+  - title: Uprawnienia do pliku
+    for: [systems-internet-03]
+    problem: Linux pokazuje przy pliku rwxr-x---. Trzy pierwsze znaki dotyczą właściciela, trzy następne grupy, trzy ostatnie innych osób. Co wolno grupie?
+    steps:
+      - 'Dzielimy zapis na trójki: rwx, r-x, ---.'
+      - Druga trójka to r-x. Litera r to odczyt, w to zapis, a x to uruchamianie.
+      - Grupa może plik czytać i uruchamiać, ale nie może go zmieniać.
+    try:
+      problem: Plik ma uprawnienia rw-r-----. Ile uprawnień do niego ma grupa?
+      steps:
+        - Trójki to rw-, r-- i ---.
+        - Grupy dotyczy druga trójka. Liczba liter w niej to $\boxed{?}$
+      answer: '1'
+      wrong:
+        - '0'
+        - '2'
+        - '3'
+      explanation: Druga trójka r-- pozwala grupie tylko czytać plik.
+
+tasks:
+  - id: systems-internet-01
+    level: 1
+    question: Dwa programy naraz wysyłają dokumenty do jednej drukarki. Co pilnuje, żeby strony się nie pomieszały?
+    answer: system operacyjny
+    wrong:
+      - edytor tekstu
+      - przeglądarka
+      - router
+    explanation: System operacyjny zarządza urządzeniami i ustawia wydruki w kolejce.
+
+  - id: systems-internet-02
+    level: 1
+    question: Program z plikiem .exe pobrany dla Windows nie uruchamia się na Linuksie. Jaka jest najczęstsza przyczyna?
+    answer: Powstał dla innego systemu
+    wrong:
+      - Linux nie obsługuje plików większych niż 1 MB
+      - Komputer ma za mały monitor
+      - Linux uruchamia tylko strony WWW
+    explanation: Program korzysta z funkcji konkretnego systemu. Potrzebna jest wersja dla Linuksa albo zgodna warstwa, np. Wine.
+
+  - id: systems-internet-03
+    level: 3
+    question: 'Linux zapisuje uprawnienia cyframi: 4 to odczyt, 2 to zapis, 1 to uruchamianie, a cyfra jest ich sumą. Plik ma 640 (właściciel, grupa, inni). Co może grupa?'
+    answer: tylko czytać
+    wrong:
+      - czytać i zapisywać
+      - tylko zapisywać
+      - nic
+    explanation: Grupy dotyczy druga cyfra, czyli 4. Właściciel ma 6 = 4 + 2, a inni 0.
+
+  - id: systems-internet-04
+    level: 2
+    question: Jesteś w folderze /home/ola/foto. Dokąd prowadzi ścieżka ../muzyka?
+    answer: /home/ola/muzyka
+    wrong:
+      - /home/ola/foto/muzyka
+      - /home/muzyka
+      - /muzyka
+    explanation: Dwie kropki oznaczają folder o poziom wyżej, czyli /home/ola.
+
+  - id: systems-internet-05
+    level: 2
+    question: Strona używa pliku Kot.JPG, a na serwerze z Linuksem leży kot.jpg. Na komputerze z Windows zdjęcie było widać, a na serwerze nie. Dlaczego?
+    answer: Linux rozróżnia wielkość liter
+    wrong:
+      - Linux nie wyświetla formatu JPG
+      - Serwer kasuje pliki ze zdjęciami
+      - Windows zmienił treść zdjęcia
+    explanation: Dla Linuksa to dwa różne pliki. Najbezpieczniej używać wszędzie małych liter.
+
+  - id: systems-internet-06
+    level: 2
+    question: Komputer działa bardzo wolno. Procesor jest zajęty w 10%, a pamięć RAM w 98%. Co pomoże najszybciej?
+    answer: zamknięcie zbędnych programów
+    wrong:
+      - szybsze łącze internetowe
+      - opróżnienie kosza na pulpicie
+      - wymiana procesora na szybszy
+    explanation: Wąskim gardłem jest pamięć, a nie procesor. Zamknięte programy zwalniają RAM.
+
+  - id: systems-internet-07
+    level: 3
+    question: Gdy zabraknie pamięci RAM, system nie wyłącza programów, ale komputer mocno zwalnia. Dlaczego?
+    answer: Część danych z RAM trafia na dużo wolniejszy dysk
+    wrong:
+      - Procesor przechodzi na system dziesiętny i liczy wolniej
+      - Programy dzielą się jednym oknem
+      - Dysk przestaje zapisywać nowe pliki
+    explanation: To pamięć wirtualna. Dysk ma więcej miejsca, ale odczyt z niego trwa znacznie dłużej niż z RAM.
+
+  - id: systems-internet-08
+    level: 1
+    question: Który adres IPv4 jest zapisany poprawnie?
+    answer: 10.0.255.7
+    wrong:
+      - 10.0.256.7
+      - 10.0.255
+      - 10.0.255.7.1
+    explanation: Adres IPv4 to cztery liczby od 0 do 255. Większa liczba nie zmieści się w 8 bitach.
+
+  - id: systems-internet-09
+    level: 2
+    question: Laptop pokazuje swój adres 192.168.0.14, a strona internetowa widzi cię jako 203.0.113.7. Skąd różnica?
+    answer: Router zamienia adres prywatny na publiczny
+    wrong:
+      - Strona pokazuje adres swojego serwera
+      - Laptop ma dwie karty sieciowe z dwoma adresami
+      - Adres zmienia się przy otwieraniu każdej strony
+    explanation: Adresy 192.168.x.x działają tylko w sieci lokalnej. Na zewnątrz wszystkie urządzenia domu widać pod adresem routera.
+
+  - id: systems-internet-10
+    level: 2
+    question: Dlaczego Internet przechodzi z IPv4 na IPv6?
+    answer: W IPv4 brakuje wolnych adresów
+    wrong:
+      - IPv4 nie pozwala przesyłać filmów
+      - IPv6 działa bez routerów
+      - Adresy IPv6 są krótsze i łatwiejsze do zapamiętania
+    explanation: IPv4 ma 32 bity, czyli około 4,3 mld adresów. IPv6 ma 128 bitów i dłuższe adresy.
+
+  - id: systems-internet-11
+    level: 1
+    question: Przenosisz laptop z domu do szkoły i łączysz go kablem z nową siecią. Co najpewniej się zmieni?
+    answer: adres IP laptopa
+    wrong:
+      - fabryczny adres MAC karty
+      - numer seryjny laptopa
+      - producent karty sieciowej
+    explanation: Adres IP przydziela sieć, do której się podłączasz. Fabryczny adres MAC jest przypisany do karty.
+
+  - id: systems-internet-12
+    level: 3
+    question: Z komputera odpowiada serwer o adresie 203.0.113.5, ale strony nie otwierają się po nazwach. Co sprawdzisz najpierw?
+    answer: ustawienia serwera DNS
+    wrong:
+      - czy kabel sieciowy jest podłączony
+      - ile wolnego miejsca ma dysk
+      - czy karta sieciowa ma adres MAC
+    explanation: Połączenie działa, bo serwer odpowiada. Zawodzi zamiana nazw na adresy, a tym zajmuje się DNS.
+
+  - id: systems-internet-13
+    level: 2
+    question: Administrator chce z domu bezpiecznie wydawać polecenia serwerowi w szkole. Której usługi użyje?
+    answer: SSH
+    wrong:
+      - FTP
+      - SMTP
+      - DNS
+    explanation: SSH daje szyfrowany dostęp do konsoli. FTP przesyła pliki, SMTP pocztę, a DNS zamienia nazwy na adresy.
+
+  - id: systems-internet-14
+    level: 2
+    question: Czytasz pocztę na telefonie i laptopie. Wiadomość usunięta na jednym ma zniknąć też na drugim. Który protokół odbioru wybierzesz?
+    answer: IMAP
+    wrong:
+      - POP3
+      - SMTP
+      - HTTP
+    explanation: IMAP trzyma pocztę na serwerze i synchronizuje urządzenia. POP3 zwykle pobiera kopię na jedno z nich, a SMTP służy do wysyłania.
+
+  - id: systems-internet-15
+    level: 1
+    question: |-
+      Co jest nazwą domeny w adresie
+      https://sklep.example.pl/buty?nr=40
+    answer: sklep.example.pl
+    wrong:
+      - https
+      - buty
+      - nr=40
+    explanation: Na początku jest protokół, potem domena, dalej ścieżka, a po znaku zapytania parametry.
+
+  - id: systems-internet-16
+    level: 2
+    question: Łącze ma 500 Mb/s, a w grze online postać reaguje z opóźnieniem. Pobieranie plików działa świetnie. Co trzeba poprawić?
+    answer: czas odpowiedzi (ping)
+    wrong:
+      - przepustowość łącza
+      - rozdzielczość monitora
+      - pojemność dysku
+    explanation: Gra wysyła mało danych, ale potrzebuje szybkiej odpowiedzi. Szerokie łącze nie skraca drogi pakietu.
+
+  - id: systems-internet-17
+    level: 3
+    question: Śledzisz drogę pakietu przez kolejne routery. Czasy odpowiedzi to 5, 6, 7, 95, 97 ms. Gdzie powstaje opóźnienie?
+    answer: między trzecim a czwartym routerem
+    wrong:
+      - w twoim komputerze
+      - między czwartym a piątym routerem
+      - na każdym odcinku po równo
+    explanation: Skok z 7 do 95 ms jest na czwartym odcinku. Czas piątego routera zawiera już to opóźnienie.
+
+  - id: systems-internet-18
+    level: 1
+    question: Skąd nawigacja w telefonie zna twoje położenie na pustyni, gdzie nie ma zasięgu komórkowego?
+    answer: z sygnałów satelitów
+    wrong:
+      - z adresu IP telefonu
+      - z pobliskich sieci Wi-Fi
+      - ze zdjęć zrobionych aparatem
+    explanation: Odbiornik GPS sam oblicza położenie z sygnałów co najmniej czterech satelitów. Internet potrzebny jest tylko do pobrania mapy.
+
+  - id: systems-internet-19
+    level: 1
+    question: Płacisz telefonem, zbliżając go na kilka centymetrów do terminala. Jaka to łączność?
+    answer: NFC
+    wrong:
+      - GPS
+      - Wi-Fi
+      - LTE
+    explanation: NFC działa na odległość kilku centymetrów, więc trudno przypadkiem zapłacić z daleka.
+
+  - id: systems-internet-20
+    level: 2
+    question: Chcesz wypróbować Linuksa, nie usuwając Windows i nie zmieniając podziału dysku. Co wybierzesz?
+    answer: maszynę wirtualną
+    wrong:
+      - program antywirusowy
+      - defragmentację dysku
+      - nowy sterownik karty graficznej
+    explanation: Maszyna wirtualna to komputer udawany przez program. Drugi system działa w oknie, a jego dysk jest zwykłym plikiem.
+
+  - id: systems-internet-21
+    level: 2
+    question: Nowa drukarka działa z laptopem kolegi, a twój komputer jej nie rozpoznaje. Czego najpewniej brakuje?
+    answer: sterownika
+    wrong:
+      - przeglądarki
+      - adresu e-mail
+      - szybszego procesora
+    explanation: Sterownik to program, który uczy system rozmawiać z konkretnym urządzeniem.
+
+  - id: systems-internet-22
+    level: 3
+    question: Na pendrive jest 20 GB wolnego miejsca, ale system nie chce skopiować na niego filmu o wielkości 5 GB. Mniejsze pliki kopiują się dobrze. Dlaczego?
+    answer: System plików FAT32 nie przyjmuje tak dużego pliku
+    wrong:
+      - Pendrive jest podłączony do złego portu USB
+      - Film ma za wysoką rozdzielczość na ten pendrive
+      - Wolne miejsce trzeba najpierw skasować
+    explanation: W FAT32 jeden plik musi być mniejszy niż 4 GB. Pomaga sformatowanie pendrive’a na exFAT, ale to usuwa z niego dane.
+
+  - id: systems-internet-23
+    level: 3
+    question: 'Jesteś w folderze gry. Która ścieżka prowadzi do pliku raport.txt?'
+    figure:
+      alt: Drzewo folderów. W folderze home są foldery ola i jan. W folderze ola są foldery foto i gry. W folderze jan jest plik raport.txt
+      box: [0, 0, 10, 5.6]
+      draw:
+        - { text: [0.68, 5.02], is: home }
+        - { line: [[0.45, 4.64], [0.45, 4.1], [1.08, 4.1]], tone: muted }
+        - { text: [1.65, 4.1], is: ola }
+        - { line: [[1.55, 3.72], [1.55, 3.18], [2.18, 3.18]], tone: muted }
+        - { text: [2.88, 3.18], is: foto }
+        - { line: [[1.55, 3.72], [1.55, 2.26], [2.18, 2.26]], tone: muted }
+        - { text: [2.75, 2.26], is: gry }
+        - { line: [[0.45, 4.64], [0.45, 1.34], [1.08, 1.34]], tone: muted }
+        - { text: [1.65, 1.34], is: jan }
+        - { line: [[1.55, 0.96], [1.55, 0.42], [2.18, 0.42]], tone: muted }
+        - { text: [3.68, 0.42], is: raport.txt }
+    answer: ../../jan/raport.txt
+    wrong: [../jan/raport.txt, ../../raport.txt, ../ola/jan/raport.txt]
+    explanation: 'Pierwsze .. prowadzi do ola, a drugie do home. Dopiero stamtąd wchodzisz do folderu jan.'
+
+  - id: systems-internet-24
+    level: 2
+    question: 'Komputery A i B widzą się nawzajem, ale nie mają Internetu. Komputer C ma Internet. Który kabel sprawdzisz najpierw?'
+    figure:
+      alt: 'Schemat sieci. Kabel K1 łączy Internet z routerem. K2 łączy router z przełącznikiem 1, a K3 z przełącznikiem 2. Do przełącznika 1 podłączone są komputery A i B, A kablem K4. Do przełącznika 2 podłączony jest komputer C'
+      box: [0, 0, 10, 7]
+      draw:
+        - { line: [[3.54, 6.03], [6.46, 6.03], [6.46, 6.97], [3.54, 6.97], [3.54, 6.03]] }
+        - { text: [5, 6.5], is: Internet }
+        - { line: [[5, 6.02], [5, 5.08]] }
+        - { text: [5.5, 5.55], is: K1 }
+        - { line: [[3.9, 4.12], [6.1, 4.12], [6.1, 5.07], [3.9, 5.07], [3.9, 4.12]] }
+        - { text: [5, 4.6], is: router }
+        - { line: [[3.9, 4.6], [2.6, 4.6], [2.6, 2.98]] }
+        - { text: [2.05, 3.8], is: K2 }
+        - { line: [[6.1, 4.6], [7.9, 4.6], [7.9, 2.98]] }
+        - { text: [8.45, 3.8], is: K3 }
+        - { line: [[0.4, 2.02], [4.8, 2.02], [4.8, 2.98], [0.4, 2.98], [0.4, 2.02]] }
+        - { text: [2.6, 2.5], is: przełącznik 1 }
+        - { line: [[5.8, 2.02], [10, 2.02], [10, 2.98], [5.8, 2.98], [5.8, 2.02]] }
+        - { text: [7.9, 2.5], is: przełącznik 2 }
+        - { line: [[1.4, 2.02], [1.4, 0.98]] }
+        - { text: [0.85, 1.5], is: K4 }
+        - { line: [[3.8, 2.02], [3.8, 0.98]] }
+        - { line: [[7.9, 2.02], [7.9, 0.98]] }
+        - { line: [[0.75, 0.03], [2.05, 0.03], [2.05, 0.97], [0.75, 0.97], [0.75, 0.03]] }
+        - { text: [1.4, 0.5], is: A }
+        - { line: [[3.15, 0.03], [4.45, 0.03], [4.45, 0.97], [3.15, 0.97], [3.15, 0.03]] }
+        - { text: [3.8, 0.5], is: B }
+        - { line: [[7.25, 0.03], [8.55, 0.03], [8.55, 0.97], [7.25, 0.97], [7.25, 0.03]] }
+        - { text: [7.9, 0.5], is: C }
+    answer: K2
+    wrong: [K1, K3, K4]
+    explanation: 'K1 działa, bo C ma Internet. A i B łączą się przez przełącznik 1, więc przerwa jest między nim a routerem.'
+
+generators:
+  - id: systems-internet-address-pool
+    params: {a: [10, 100], d: [20, 120]}
+    compute: {b: a + d, w: d + 1}
+    question: Adresy w sieci domowej różnią się tylko ostatnią liczbą. Router rozdaje liczby od <a> do <b> włącznie. Ile urządzeń może naraz dostać adres?
+    answer: w
+    wrong: [d, d - 1, b, w + 1, '254']
+    option: <value>
+    explanation: Liczymy oba końce, więc <b> - <a> + 1 = <w>. Samo odejmowanie gubi jeden adres.
+
+  - id: systems-internet-time-slice
+    params: {n: [4, 12], q: [5, 20]}
+    compute: {m: n - 1, w: (n - 1)*q}
+    question: 'Procesor daje po kolei każdemu procesowi <q> ms pracy. Liczba procesów: <n>. Ile milisekund proces czeka między końcem swojej pracy a następną swoją kolejką?'
+    answer: w
+    wrong: [n*q, (n - 2)*q, (n + 1)*q, q, n + q]
+    option: <value> ms
+    explanation: 'W tym czasie pracują pozostałe procesy, a jest ich <m>: <m> · <q> = <w>. Własnego czasu nie wliczamy.'
+
+  - id: systems-internet-route
+    params: {a: [3, 9], b: [2, 9], c: [1, 4], j: [1, 3], k: [1, 4]}
+    compute: {w: a + b, v: w + j, d: a + b + j - c, f: w + k}
+    question: 'Liczby to opóźnienia łączy w ms. Jakie najmniejsze opóźnienie może mieć droga pakietu z S do M?'
+    figure:
+      alt: 'Sieć routerów z opóźnieniami w ms: S i A <a>, A i M <b>, S i B <c>, B i M <d>, bezpośrednie łącze S i M <f>'
+      box: [0, 0, 10, 6]
+      draw:
+        - { line: [[1.48, 3.27], [4.52, 4.93]] }
+        - { text: [2.8, 4.47], is: '<a>' }
+        - { line: [[5.48, 4.93], [8.52, 3.27]] }
+        - { text: [7.2, 4.47], is: '<b>' }
+        - { line: [[1.48, 2.73], [4.52, 1.07]] }
+        - { text: [2.8, 1.53], is: '<c>' }
+        - { line: [[5.48, 1.07], [8.52, 2.73]] }
+        - { text: [7.2, 1.53], is: '<d>' }
+        - { line: [[1.55, 3], [8.45, 3]] }
+        - { text: [5, 3.42], is: '<f>' }
+        - { circle: [1, 3, 0.55] }
+        - { text: [1, 3], is: S }
+        - { circle: [5, 5.2, 0.55] }
+        - { text: [5, 5.2], is: A }
+        - { circle: [5, 0.8, 0.55] }
+        - { text: [5, 0.8], is: B }
+        - { circle: [9, 3, 0.55] }
+        - { text: [9, 3], is: M }
+    answer: w
+    wrong: [f, w + j, a + d, b + c, w - 1, w + 1, w + 5]
+    option: '<value>'
+    explanation: 'Droga przez A trwa <a> + <b> = <w> ms, przez B <v> ms, a bezpośrednia <f> ms. Najmniej łączy nie znaczy najszybciej.'

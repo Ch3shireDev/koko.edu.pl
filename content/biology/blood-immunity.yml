@@ -1,0 +1,347 @@
+title: Krążenie i odporność
+description: Serce, naczynia, krew, grupy krwi, szczepienia i choroby układu krążenia.
+icon: ❤️
+
+examples:
+  - title: Mierzenie tętna
+    for: [blood-immunity-16, blood-immunity-trace]
+    problem: W ciągu 15 sekund naliczono 18 uderzeń tętna. Ile uderzeń na minutę wykonuje serce?
+    steps:
+      - 'Minuta ma 60 sekund, czyli $60 : 15 = 4$ takie odcinki.'
+      - 'Mnożymy: $18 \cdot 4 = 72$.'
+      - Tętno wynosi 72 uderzenia na minutę.
+    try:
+      problem: Po biegu naliczono 50 uderzeń w ciągu 20 sekund. Jakie to tętno?
+      steps:
+        - 'W minucie mieszczą się $60 : 20 = 3$ takie odcinki.'
+        - 'Tętno na minutę: $50 \cdot 3 = \boxed{?}$'
+      answer: '150'
+      wrong: ['100', '200', '70']
+      explanation: Liczbę uderzeń mnożymy przez 3, bo 20 sekund to jedna trzecia minuty.
+
+tasks:
+  - id: blood-immunity-01
+    level: 1
+    question: Z rany tryska rytmicznie jasnoczerwona krew. Jakie naczynie uszkodzono?
+    answer: tętnicę
+    wrong:
+      - żyłę
+      - naczynie włosowate
+      - naczynie limfatyczne
+    explanation: W tętnicach krew płynie pod dużym ciśnieniem, w rytmie skurczów serca. Trzeba mocno ucisnąć ranę i wezwać pomoc.
+
+  - id: blood-immunity-02
+    level: 2
+    question: Dlaczego ściana naczyń włosowatych jest bardzo cienka?
+    answer: by substancje łatwo przenikały do tkanek
+    wrong:
+      - by naczynia wytrzymały wysokie ciśnienie
+      - by krew nie mogła się cofać
+      - by krew płynęła w nich najszybciej
+    explanation: Tlen i pokarm przenikają tu do komórek. Duże ciśnienie wytrzymują grube tętnice, a cofaniu zapobiegają zastawki.
+
+  - id: blood-immunity-03
+    level: 1
+    question: Krew dopływa z prawej komory serca do płuc. Co się tam z nią dzieje?
+    answer: pobiera tlen, a oddaje dwutlenek węgla
+    wrong:
+      - pobiera dwutlenek węgla, a oddaje tlen
+      - pobiera tlen i składniki odżywcze
+      - oddaje tlen i składniki odżywcze
+    explanation: To mały obieg krwi. Składniki odżywcze krew pobiera w jelicie cienkim.
+
+  - id: blood-immunity-04
+    level: 2
+    question: Krew wraca z mięśni nogi do serca. Do której jego części wpływa najpierw?
+    answer: do prawego przedsionka
+    wrong:
+      - do lewego przedsionka
+      - do prawej komory
+      - do lewej komory
+    explanation: Duży obieg zaczyna się w lewej komorze, a kończy w prawym przedsionku. Do lewego przedsionka wraca krew z płuc.
+
+  - id: blood-immunity-05
+    level: 3
+    question: Dlaczego lewa komora serca ma grubszą ścianę niż prawa?
+    answer: Tłoczy krew do całego ciała
+    wrong:
+      - Tłoczy krew tylko do płuc
+      - Musi pomieścić dwa razy więcej krwi niż prawa
+      - Zbiera krew powracającą z całego ciała
+    explanation: Duży obieg jest znacznie dłuższy, więc lewa komora pracuje pod większym ciśnieniem. Obie tłoczą tyle samo krwi.
+
+  - id: blood-immunity-06
+    level: 2
+    question: Badanie wykazało u pacjenta bardzo mało płytek krwi. Czego może się obawiać?
+    answer: długiego krwawienia nawet z małej rany
+    wrong:
+      - częstych infekcji bakteryjnych
+      - powstawania zakrzepów w żyłach nóg
+      - duszności przy najmniejszym wysiłku
+    explanation: Płytki krwi odpowiadają za krzepnięcie. Infekcjom sprzyja brak białych krwinek, a duszności brak czerwonych.
+
+  - id: blood-immunity-07
+    level: 1
+    question: Chory ma zapalenie płuc wywołane przez bakterie. Czego przybędzie w jego krwi?
+    answer: białych krwinek
+    wrong:
+      - czerwonych krwinek
+      - hemoglobiny
+      - płytek krwi
+    explanation: Białe krwinki zwalczają zarazki. Dlatego morfologia krwi pomaga wykryć zakażenie.
+
+  - id: blood-immunity-08
+    level: 3
+    question: Po kilku tygodniach w wysokich górach człowiek ma więcej czerwonych krwinek. Co mu to daje?
+    answer: Krew przenosi więcej tlenu mimo rzadkiego powietrza
+    wrong:
+      - Krew lepiej broni organizm przed górskimi zarazkami
+      - Krew szybciej krzepnie po zranieniu
+      - Krew wolniej się wychładza na mrozie
+    explanation: W górach z każdym wdechem dociera do płuc mniej tlenu. Więcej krwinek pozwala go lepiej wykorzystać.
+
+  - id: blood-immunity-09
+    level: 2
+    question: Ranny wymaga natychmiastowego przetoczenia krwinek, a jego grupa krwi nie jest znana. Którą grupę można mu podać?
+    answer: '0 Rh−'
+    wrong:
+      - AB Rh+
+      - A Rh−
+      - '0 Rh+'
+    explanation: Krwinki 0 Rh− nie mają antygenów A, B ani czynnika Rh, więc organizm biorcy ich nie zaatakuje.
+
+  - id: blood-immunity-10
+    level: 3
+    question: Pacjent ma grupę A Rh−. Krwinki którego dawcy może dostać?
+    answer: '0 Rh−'
+    wrong:
+      - A Rh+
+      - AB Rh−
+      - B Rh−
+    explanation: Krwinki dawcy nie mogą mieć antygenów, których nie ma pacjent. A Rh+ ma czynnik Rh, a AB i B mają antygen B.
+
+  - id: blood-immunity-11
+    level: 1
+    question: Dlaczego szpitale stale potrzebują honorowych dawców krwi?
+    answer: Krwi nie da się wyprodukować sztucznie
+    wrong:
+      - Krew dawców nie wymaga żadnych badań
+      - Krew każdego dawcy pasuje do każdego chorego
+      - Pobrana krew zachowuje ważność tylko przez godzinę
+    explanation: Krew do operacji i po wypadkach pochodzi tylko od ludzi. Można ją przechowywać kilka tygodni, więc zapas trzeba uzupełniać.
+
+  - id: blood-immunity-12
+    level: 1
+    question: Kiedy najlepiej zmierzyć ciśnienie krwi?
+    answer: po pięciu minutach siedzenia
+    wrong:
+      - zaraz po wejściu po schodach
+      - w trakcie rozmowy na stojąco
+      - tuż po wypiciu mocnej kawy
+    explanation: Wysiłek, rozmowa i kofeina podnoszą ciśnienie, więc wynik byłby zawyżony.
+
+  - id: blood-immunity-13
+    level: 2
+    question: Dorosły w kilku różnych dniach zmierzył w spoczynku ciśnienie około 155/95 mm Hg. O czym to świadczy?
+    answer: o nadciśnieniu
+    wrong:
+      - o zbyt niskim ciśnieniu
+      - o prawidłowym ciśnieniu
+      - o niedokrwistości
+    explanation: Prawidłowe ciśnienie dorosłego to około 120/80. Stałe wyniki od 140/90 oznaczają nadciśnienie i wymagają wizyty u lekarza.
+
+  - id: blood-immunity-14
+    level: 2
+    question: W ścianach tętnic serca odkłada się cholesterol. Jaki jest tego skutek?
+    answer: Zwężone tętnice przepuszczają mniej krwi
+    wrong:
+      - Rozszerzone tętnice przepuszczają więcej krwi
+      - Grubsze tętnice lepiej chronią przed zawałem
+      - Zwężone tętnice obniżają ciśnienie krwi
+    explanation: To miażdżyca. Gdy dopływ krwi do części serca całkiem ustanie, dochodzi do zawału.
+
+  - id: blood-immunity-15
+    level: 1
+    question: Dziadek czuje silny ucisk w klatce piersiowej, jest blady i spocony. Co zrobić najpierw?
+    answer: zadzwonić pod 112 lub 999
+    wrong:
+      - umówić mu wizytę na jutro
+      - położyć go i poczekać godzinę
+      - zaprowadzić go pieszo do apteki
+    explanation: To mogą być objawy zawału serca. Liczy się każda minuta, bo mięsień sercowy bez krwi obumiera.
+
+  - id: blood-immunity-16
+    level: 3
+    question: W spoczynku serce biegaczki bije 50 razy na minutę, a serce osoby niećwiczącej 75 razy. Obie są zdrowe. Skąd ta różnica?
+    answer: Serce biegaczki przy każdym skurczu tłoczy więcej krwi
+    wrong:
+      - Serce biegaczki jest osłabione ciągłym wysiłkiem
+      - Mięśnie biegaczki w spoczynku nie potrzebują tlenu
+      - Krew biegaczki krąży tylko w małym obiegu
+    explanation: Trening wzmacnia serce. Tę samą ilość krwi przepompowuje ono mniejszą liczbą uderzeń.
+
+  - id: blood-immunity-17
+    level: 2
+    question: Co zwykle zawiera szczepionka?
+    answer: osłabione zarazki lub ich fragmenty
+    wrong:
+      - gotowe przeciwciała od innej osoby
+      - antybiotyk w bardzo małej dawce
+      - witaminy wzmacniające odporność
+    explanation: Organizm uczy się na nich rozpoznawać zarazek i sam wytwarza przeciwciała. Gotowe przeciwciała są w surowicy.
+
+  - id: blood-immunity-18
+    level: 3
+    question: Po ukąszeniu żmii podaje się surowicę z gotowymi przeciwciałami, a nie szczepionkę. Dlaczego?
+    answer: Gotowe przeciwciała działają od razu
+    wrong:
+      - Surowica chroni przed jadem na całe życie
+      - Surowica uczy organizm wytwarzać przeciwciała
+      - Szczepionki działają tylko u małych dzieci
+    explanation: Po szczepieniu organizm potrzebuje wielu dni na wytworzenie przeciwciał. Surowica działa szybko, ale krótko.
+
+  - id: blood-immunity-19
+    level: 2
+    question: Co jest przykładem odporności wrodzonej?
+    answer: zabijanie bakterii przez kwas w żołądku
+    wrong:
+      - przeciwciała powstałe po przebytej odrze
+      - ochrona uzyskana dzięki szczepieniu
+      - przeciwciała podane w surowicy
+    explanation: Odporność wrodzona działa od urodzenia i tak samo na różne zarazki. Pozostałe przykłady to odporność nabyta.
+
+  - id: blood-immunity-20
+    level: 2
+    question: Noworodek jest za mały na szczepienie przeciw odrze. Jak chronią go zaszczepieni ludzie wokół?
+    answer: Nie chorują, więc go nie zarażają
+    wrong:
+      - Przekazują mu przeciwciała, gdy oddychają
+      - Przekazują mu szczepionkę przez dotyk
+      - Zabijają wirusy krążące w powietrzu
+    explanation: Gdy prawie wszyscy są zaszczepieni, wirus nie ma jak krążyć. To odporność zbiorowa.
+
+  - id: blood-immunity-21
+    level: 1
+    question: Masz anginę i wyczuwasz pod żuchwą bolesne zgrubienia. Co to jest?
+    answer: powiększone węzły chłonne
+    wrong:
+      - powiększona tarczyca
+      - skrzepy krwi w żyłach szyi
+      - napięte mięśnie karku
+    explanation: W węzłach chłonnych białe krwinki zwalczają zarazki, dlatego podczas infekcji węzły się powiększają.
+
+  - id: blood-immunity-22
+    level: 2
+    question: Co wiosnę, gdy pylą brzozy, Ola kicha i łzawią jej oczy. Co się dzieje w jej organizmie?
+    answer: Układ odpornościowy zwalcza nieszkodliwy pyłek
+    wrong:
+      - Pyłek zakaża jej drogi oddechowe jak bakteria
+      - Jej odporność jest wiosną zbyt słaba
+      - Pyłek zatyka jej węzły chłonne
+    explanation: Alergia to nadwrażliwość, czyli zbyt silna reakcja układu odpornościowego, a nie brak odporności.
+
+  - id: blood-immunity-23
+    level: 3
+    question: Dlaczego dla chorego na AIDS groźna bywa infekcja, którą inni łatwo pokonują?
+    answer: HIV niszczy komórki odpornościowe
+    wrong:
+      - HIV niszczy czerwone krwinki i płytki
+      - HIV łączy się z innymi wirusami w jeden
+      - HIV uodparnia bakterie na antybiotyki
+    explanation: Bez sprawnych komórek odpornościowych organizm nie zwalcza zarazków. Leki przyjmowane wcześnie zapobiegają AIDS.
+
+  - id: blood-immunity-24
+    level: 2
+    question: Dlaczego po przeszczepie nerki trzeba brać leki osłabiające odporność?
+    answer: Organizm mógłby zniszczyć obcy narząd
+    wrong:
+      - Przeszczepiona nerka nie działa bez leków
+      - Leki zastępują usuniętą nerkę dawcy
+      - Leki przyspieszają gojenie się rany
+    explanation: Układ odpornościowy traktuje przeszczep jak coś obcego. Skutkiem ubocznym jest większa podatność na infekcje.
+
+  - id: blood-immunity-25
+    level: 2
+    question: Masz gorączkę i godzinę po leku z paracetamolem nadal źle się czujesz. Chcesz jeszcze wypić saszetkę na przeziębienie. Co najpierw sprawdzić w ulotce?
+    answer: czy ona też zawiera paracetamol
+    wrong:
+      - czy można ją kupić bez recepty
+      - czy ma dodatek witaminy C
+      - czy można ją popić wodą
+    explanation: Ten sam składnik bywa w wielu lekach, więc łatwo go przedawkować. Zbyt dużo paracetamolu uszkadza wątrobę.
+
+  - id: blood-immunity-26
+    level: 2
+    question: 'To serce tak, jak widzi je lekarz stojący przed pacjentem. Która jama pompuje krew do całego ciała?'
+    figure:
+      alt: 'Schemat serca z czterema jamami: A u góry po lewej stronie rysunku, B u góry po prawej, C na dole po lewej, D na dole po prawej. Strzałki prowadzą z góry na dół'
+      box: [-15, 0, 315, 200]
+      draw:
+        - { area: [[72, 180], [95, 192], [130, 190], [150, 178], [170, 190], [205, 192], [230, 180], [245, 140], [240, 80], [215, 30], [190, 8], [150, 18], [100, 55], [70, 95], [58, 140]] }
+        - { line: [[150, 178], [156, 90], [178, 10]] }
+        - { line: [[60, 118], [85, 118]] }
+        - { line: [[125, 118], [154, 118]] }
+        - { line: [[154, 118], [180, 118]] }
+        - { line: [[220, 118], [242, 118]] }
+        - { line: [[105, 132], [105, 98]], arrow: true, tone: accent }
+        - { line: [[200, 132], [200, 98]], arrow: true, tone: accent }
+        - { text: [105, 155], is: A }
+        - { text: [200, 155], is: B }
+        - { text: [118, 72], is: C }
+        - { text: [200, 72], is: D }
+    answer: jama D
+    wrong: [jama C, jama B, jama A]
+    explanation: D to lewa komora. Lewa strona pacjenta jest na rysunku po prawej, tak jak u kogoś, kto stoi przodem do ciebie.
+
+  - id: blood-immunity-27
+    level: 2
+    question: W których naczyniach krew sama by się cofała, gdyby nie zastawki i ucisk mięśni?
+    figure:
+      alt: 'Ciśnienie krwi w mm Hg: aorta 100, tętniczki 60, naczynia włosowate 25, żyły 5'
+      box: [0, 0, 4, 110]
+      ratio: 0.6
+      step: [1, 10]
+      axes: ['', ciśnienie w mm Hg]
+      draw:
+        - { bars: { aorta: 100, tętniczki: 60, włosow.: 25, żyły: 5 }, tone: accent }
+    answer: w żyłach
+    wrong: [w aorcie, w tętniczkach, w naczyniach włosowatych]
+    explanation: W żyłach ciśnienie jest najniższe, a krew z nóg musi płynąć w górę. Pomagają jej mięśnie, a zastawki nie pozwalają się cofnąć.
+
+  - id: blood-immunity-28
+    level: 1
+    question: 'Kolega skaleczył się w przedramię i rana mocno krwawi. Co robisz najpierw?'
+    answer: 'mocno uciskasz ranę czystą tkaniną'
+    wrong:
+      - 'smarujesz ranę maścią na gojenie'
+      - 'polewasz ranę wodą utlenioną'
+      - 'szukasz w domu tabletek przeciwbólowych'
+    explanation: 'Najpierw trzeba zatrzymać krwawienie, a ucisk robi to najszybciej. Gdy krew nie przestaje płynąć, dzwoń pod 112.'
+
+generators:
+  - id: heart-output
+    params: { p: [ 6, 14 ] }
+    variants: [ { v: '60' }, { v: '70' }, { v: '80' } ]
+    compute: { P: 10*p, V: P*v }
+    question: Przy każdym skurczu lewa komora serca wyrzuca **<v> ml** krwi. Ile krwi przepompuje w minutę przy tętnie **<P>** uderzeń na minutę?
+    answer: V
+    wrong: [ V/10, 10*V, P + v, 2*V, 60*v + P ]
+    option: <value> ml
+    explanation: 'Mnożymy liczbę skurczów przez objętość: $<P> \cdot <v> = <V>$ ml.'
+
+  - id: blood-immunity-trace
+    params: { n: [5, 12] }
+    compute: { p: 10*n }
+    question: 'Każdy grzbiet fali na wykresie to jedno uderzenie serca. Ile razy na minutę bije to serce?'
+    figure:
+      alt: 'Fala tętna w ciągu 6 sekund. Liczba grzbietów: <n>'
+      box: [0, 0, 6, 3.5]
+      ratio: 0.4
+      step: [1, 0]
+      axes: [czas w sekundach, '']
+      draw:
+        - { plot: '2 + sin(1.0472*<n>*x)' }
+    answer: p
+    wrong: [n, 6*n, p + 10, p - 10, 20*n]
+    option: <value>
+    explanation: 'W 6 sekundach jest $<n>$ grzbietów. Minuta to 10 razy więcej: $10 \cdot <n> = <p>$.'

@@ -1,0 +1,357 @@
+title: Sole
+description: Klasyfikacja, dysocjacja, reakcje strąceniowe, nazewnictwo i wzory sumaryczne soli.
+icon: 🧂
+requires: [ acids, bases ]
+results:
+  perfect:
+    emoji: 💎
+    title: Mistrzostwo!
+    text: Perfekcyjny wynik! Sole nie mają przed Tobą tajemnic.
+  great:
+    emoji: 🏆
+    title: Świetny wynik!
+    text: Brakuje Ci bardzo niewiele do 100%. Spróbuj jeszcze raz, aby wyeliminować ostatnie błędy!
+  good:
+    emoji: 🥈
+    title: Dobry początek!
+    text: Masz solidne podstawy, ale możesz uzyskać znacznie lepszy wynik. Rozwiąż test ponownie, by utrwalić wiedzę.
+  poor:
+    emoji: 📖
+    title: Wymaga powtórki
+    text: Ten dział wymaga jeszcze trochę nauki. Przeczytaj wyjaśnienia i spróbuj uzyskać lepszy wynik w kolejnym podejściu.
+
+examples:
+  - title: Reguła krzyżowa
+    for: [salts-02, salts-03, salts-04, salts-11, salts-20, salts-25]
+    problem: Jaki wzór ma fosforan(V) wapnia?
+    steps:
+      - Wapń jest dwuwartościowy, a reszta $PO_4$ trójwartościowa.
+      - 'Wartościowości krzyżujemy: $Ca_3(PO_4)_2$.'
+      - 'Sprawdzamy: $3 \cdot 2 = 6$ oraz $2 \cdot 3 = 6$. Zgadza się.'
+    try:
+      problem: Jaki wzór ma węglan sodu?
+      steps:
+        - Sód jest jednowartościowy, a reszta $CO_3$ dwuwartościowa.
+        - Wzór to $\boxed{?}$
+      answer: $Na_2CO_3$
+      wrong:
+        - $NaCO_3$
+        - $Na(CO_3)_2$
+        - $Na_2(CO_3)_2$
+      explanation: Dwa jednowartościowe atomy sodu równoważą jedną dwuwartościową resztę.
+
+tasks:
+  - id: salts-01
+    level: 1
+    question: Co to są sole?
+    answer: Związki kationów metalu i anionów reszty kwasowej
+    wrong:
+      - Związki wodoru i reszty kwasowej
+      - Roztwory tlenków metali aktywnych w czystej wodzie
+      - Związki węgla i tlenu
+    explanation: Sole to związki chemiczne o budowie jonowej, składające się z kationów metalu (bądź kationu amonu) oraz anionów reszty kwasowej.
+
+  - id: salts-02
+    level: 1
+    question: Jaki jest wzór sumaryczny chlorku sodu (soli kuchennej)?
+    answer: $NaCl$
+    wrong:
+      - $NaClO$
+      - $Na_2Cl$
+      - $NaCl_2$
+    explanation: Sód jest jednowartościowy, a reszta kwasu solnego (chlorowodorowego) również jest jednowartościowa, stąd wzór to $NaCl$.
+
+  - id: salts-03
+    level: 2
+    question: Jaką wartościowość ma reszta kwasowa w fosforanach(V)?
+    answer: III
+    wrong:
+      - I
+      - II
+      - V
+    explanation: Kwas fosforowy(V) ma wzór $H_3PO_4$. Ponieważ zawiera trzy atomy wodoru, jego reszta kwasowa ($PO_4$) jest trójwartościowa.
+
+  - id: salts-04
+    level: 3
+    question: 'Wzór sumaryczny siarczanu(VI) glinu to:'
+    answer: $Al_2(SO_4)_3$
+    wrong:
+      - $AlSO_4$
+      - $Al_3(SO_4)_2$
+      - $Al(SO_4)_3$
+    explanation: Glin jest trójwartościowy (III), a reszta kwasu siarkowego(VI) ($SO_4$) jest dwuwartościowa (II). Po regule krzyżowej otrzymujemy $Al_2(SO_4)_3$.
+
+  - id: salts-05
+    level: 1
+    question: Na czym polega reakcja zobojętniania?
+    answer: Kwas reaguje z zasadą i powstają sól i woda
+    wrong:
+      - Dwie sole łączą się w jedną
+      - Sól rozpada się na jony pod wpływem wody
+      - Metal reaguje z kwasem i wydziela się gazowy wodór
+    explanation: W reakcji zobojętniania jony wodorowe (z kwasu) łączą się z jonami wodorotlenowymi (z zasady), tworząc obojętną cząsteczkę wody, a z pozostałych jonów powstaje sól.
+
+  - id: salts-06
+    level: 2
+    question: Która z wymienionych grup soli jest w całości dobrze rozpuszczalna w wodzie?
+    answer: Azotany(V)
+    wrong:
+      - Siarczki
+      - Węglany
+      - Fosforany(V)
+    explanation: Zgodnie z tabelą rozpuszczalności, wszystkie azotany(V) (sole kwasu azotowego(V)) są dobrze rozpuszczalne w wodzie.
+
+  - id: salts-07
+    level: 2
+    question: Jaki odczyn wykazuje wodny roztwór chlorku sodu ($NaCl$)?
+    answer: Obojętny
+    wrong:
+      - Kwasowy
+      - Zasadowy
+      - Zależy od stężenia
+    explanation: Ten roztwór powstaje, gdy kwas solny i wodorotlenek sodu całkowicie się zobojętnią. Jego pH wynosi 7.
+
+  - id: salts-08
+    level: 1
+    question: 'Głównym składnikiem kredy, marmuru i wapienia jest:'
+    answer: Węglan wapnia
+    wrong:
+      - Siarczan(VI) wapnia
+      - Chlorek wapnia
+      - Azotan(V) wapnia
+    explanation: Skały wapienne zbudowane są w przeważającej części z węglanu wapnia o wzorze $CaCO_3$.
+
+  - id: salts-09
+    level: 2
+    question: Co to jest dysocjacja jonowa soli?
+    answer: Rozpad soli w wodzie na kationy metalu i aniony reszty kwasowej
+    wrong:
+      - Łączenie się jonów w cząsteczki
+      - Rozpad soli w wodzie na kationy wodoru i aniony reszty kwasowej
+      - Parowanie wody z roztworu soli
+    explanation: Rozpuszczalne w wodzie sole dysocjują (rozpadają się) na dodatnio naładowane kationy metalu (lub amonu) i ujemnie naładowane aniony reszty kwasowej.
+
+  - id: salts-10
+    level: 1
+    question: 'Sole kwasu chlorowodorowego (solnego) to:'
+    answer: Chlorki
+    wrong:
+      - Chlorany
+      - Siarczki
+      - Węglany
+    explanation: Kwas chlorowodorowy ($HCl$) to kwas beztlenowy. Jego sole mają końcówkę '-ek', czyli są to chlorki.
+
+  - id: salts-11
+    level: 2
+    question: 'Wzór azotanu(V) srebra, zwanego dawniej lapisem, to:'
+    answer: $AgNO_3$
+    wrong:
+      - $Ag_2NO_3$
+      - $Ag(NO_3)_2$
+      - $AgNO_2$
+    explanation: Srebro w tej soli jest jednowartościowe (I), podobnie jak reszta kwasu azotowego(V) ($NO_3$). Stąd wzór $AgNO_3$.
+
+  - id: salts-13
+    level: 2
+    question: Co powstaje w wyniku reakcji tlenku metalu z kwasem?
+    answer: Sól i woda
+    wrong:
+      - Sól i wodór
+      - Zasada i woda
+      - Dwie różne sole
+    explanation: Tlenki metali (tlenki zasadowe) reagują z kwasami w reakcji zobojętniania, a produktami są sól i woda. Np. $CuO + 2HCl \rightarrow CuCl_2 + H_2O$.
+
+  - id: salts-14
+    level: 1
+    question: 'Sól powszechnie stosowana jako proszek do pieczenia to:'
+    answer: Wodorowęglan sodu
+    wrong:
+      - Węglan sodu
+      - Chlorek sodu
+      - Chlorek potasu
+    explanation: Wodorowęglan sodu ($NaHCO_3$), znany jako soda oczyszczona, rozkłada się w podwyższonej temperaturze, wydzielając tlenek węgla(IV), co spulchnia ciasto.
+
+  - id: salts-15
+    level: 2
+    question: Jaki kolor ma wodny roztwór siarczanu(VI) miedzi(II)?
+    answer: Niebieski
+    wrong:
+      - Bezbarwny
+      - Żółty
+      - Zielony
+    explanation: Uwodnione jony miedzi(II) ($Cu^{2+}$) w roztworze wodnym nadają mu charakterystyczną, niebieską barwę.
+
+  - id: salts-17
+    level: 2
+    question: Na czym polega reakcja strącania osadu?
+    answer: Z roztworów powstaje trudno rozpuszczalny związek
+    wrong:
+      - Sól topi się w wysokiej temperaturze
+      - Woda odparowuje, a sól zostaje w naczyniu
+      - Sól rozkłada się pod wpływem światła
+    explanation: Reakcje strąceniowe zachodzą w roztworach wodnych, gdy jony łączą się ze sobą, tworząc nierozpuszczalną sól, która wytrąca się w postaci osadu.
+
+  - id: salts-18
+    level: 2
+    question: Jaki kolor przyjmuje osad chlorku srebra ($AgCl$)?
+    answer: Biały
+    wrong:
+      - Czarny
+      - Żółty
+      - Czerwony
+    explanation: Chlorek srebra ($AgCl$) to charakterystyczny, biały osad, serowaty, który pod wpływem światła powoli ciemnieje.
+
+  - id: salts-20
+    level: 2
+    question: 'Wzór siarczku potasu to:'
+    answer: $K_2S$
+    wrong:
+      - $KS_2$
+      - $KSO_3$
+      - $K_2SO_4$
+    explanation: Kwas siarkowodorowy ($H_2S$) ma resztę kwasową dwuwartościową ($S^{2-}$). Potas jest jednowartościowy ($K^+$). Z reguły krzyżowej otrzymujemy $K_2S$.
+
+  - id: salts-21
+    level: 2
+    question: Co powstaje w reakcji magnezu z kwasem siarkowym(VI)?
+    answer: siarczan(VI) magnezu i wodór
+    wrong:
+      - siarczan(VI) magnezu i woda
+      - siarczek magnezu i wodór
+      - wodorotlenek magnezu i siarka
+    explanation: Aktywny metal z kwasem tworzy sól i wodór. Woda powstałaby z tlenku lub wodorotlenku.
+
+  - id: salts-22
+    level: 3
+    question: Co powstaje w reakcji $2NaOH + CO_2$?
+    answer: $Na_2CO_3 + H_2O$
+    wrong:
+      - $Na_2CO_3 + H_2$
+      - $NaCO_3 + H_2O$
+      - $Na_2O + H_2CO_3$
+    explanation: Wodorotlenek z tlenkiem niemetalu tworzy sól i wodę.
+
+  - id: salts-23
+    level: 3
+    question: Który zapis jonowy skrócony opisuje zobojętnianie kwasu solnego wodorotlenkiem sodu?
+    answer: $H^+ + OH^- \rightarrow H_2O$
+    wrong:
+      - $Na^+ + Cl^- \rightarrow NaCl$
+      - $2H^+ + O^{2-} \rightarrow H_2O$
+      - $HCl + NaOH \rightarrow NaCl + H_2O$
+    explanation: Jony $Na^+$ i $Cl^-$ zostają w roztworze bez zmian, więc w zapisie skróconym się je pomija.
+
+  - id: salts-24
+    level: 3
+    question: 'Zmieszano roztwory $BaCl_2$ i $Na_2SO_4$. Z tabeli: $NaCl$ dobrze rozpuszczalny, $BaSO_4$ trudno rozpuszczalny. Co się wytrąci?'
+    answer: siarczan(VI) baru
+    wrong:
+      - chlorek sodu
+      - chlorek baru
+      - siarczan(VI) sodu
+    explanation: Osad tworzy ta sól, która jest trudno rozpuszczalna, czyli $BaSO_4$.
+
+  - id: salts-25
+    level: 2
+    question: Jaki wzór ma siarczan(IV) sodu?
+    answer: $Na_2SO_3$
+    wrong:
+      - $Na_2SO_4$
+      - $Na_2S$
+      - $NaSO_3$
+    explanation: Pochodzi od $H_2SO_3$. $Na_2SO_4$ to siarczan(VI), a $Na_2S$ to siarczek.
+
+  - id: salts-26
+    level: 2
+    question: Jak nazywa się sól $Mg(NO_3)_2$?
+    answer: azotan(V) magnezu
+    wrong:
+      - azotan(V) manganu
+      - azotek magnezu
+      - azotan(III) magnezu
+    explanation: Reszta $NO_3$ pochodzi od kwasu azotowego(V), a $Mg$ to magnez.
+
+  - id: salts-27
+    level: 1
+    question: Które sole są składnikami nawozów?
+    answer: azotany(V) i fosforany(V)
+    wrong:
+      - chlorki i siarczki srebra
+      - węglany ołowiu
+      - siarczki miedzi i żelaza
+    explanation: Dostarczają roślinom azotu i fosforu.
+
+  - id: salts-28
+    level: 2
+    question: Które równanie opisuje dysocjację chlorku wapnia?
+    answer: $CaCl_2 \rightarrow Ca^{2+} + 2Cl^-$
+    wrong:
+      - $CaCl_2 \rightarrow Ca^{2+} + Cl^-$
+      - $CaCl_2 \rightarrow Ca^+ + 2Cl^-$
+      - $CaCl_2 \rightarrow Ca + Cl_2$
+    explanation: 'Suma ładunków musi być równa zero: jeden jon $2+$ i dwa jony $1-$.'
+
+  - id: salts-29
+    level: 2
+    question: 'Zmieszano roztwory dwóch soli i na dnie powstał osad. Który zapis jonowy skrócony pokazuje, co się stało?'
+    figure:
+      alt: 'Naczynie. Na dnie leżą stykające się jony Ca2+ i CO3 2−, po dwa. Nad nimi pływają osobno cztery jony Na+ i cztery jony Cl−'
+      box: [0, 0, 300, 145]
+      draw:
+        - { line: [[15, 140], [15, 0], [285, 0], [285, 140]] }
+        - { circle: [84, 22, 22], fill: true }
+        - { text: [84, 22], is: 'Ca²⁺' }
+        - { circle: [128, 22, 22] }
+        - { text: [128, 22], is: 'CO₃²⁻' }
+        - { circle: [172, 22, 22], fill: true }
+        - { text: [172, 22], is: 'Ca²⁺' }
+        - { circle: [216, 22, 22] }
+        - { text: [216, 22], is: 'CO₃²⁻' }
+        - { circle: [45, 120, 15] }
+        - { text: [45, 120], is: 'Na⁺' }
+        - { circle: [95, 100, 15] }
+        - { text: [95, 100], is: 'Cl⁻' }
+        - { circle: [150, 122, 15] }
+        - { text: [150, 122], is: 'Na⁺' }
+        - { circle: [200, 98, 15] }
+        - { text: [200, 98], is: 'Cl⁻' }
+        - { circle: [255, 120, 15] }
+        - { text: [255, 120], is: 'Na⁺' }
+        - { circle: [45, 75, 15] }
+        - { text: [45, 75], is: 'Cl⁻' }
+        - { circle: [150, 72, 15] }
+        - { text: [150, 72], is: 'Na⁺' }
+        - { circle: [250, 70, 15] }
+        - { text: [250, 70], is: 'Cl⁻' }
+    answer: '$Ca^{2+} + CO_3^{2-} \rightarrow CaCO_3$'
+    wrong: ['$2Na^+ + CO_3^{2-} \rightarrow Na_2CO_3$', '$Ca^{2+} + 2Cl^- \rightarrow CaCl_2$', '$Na^+ + Cl^- \rightarrow NaCl$']
+    explanation: 'W osadzie są jony $Ca^{2+}$ i $CO_3^{2-}$. Jony $Na^+$ i $Cl^-$ zostały w roztworze i nie biorą udziału w reakcji.'
+
+  - id: salts-30
+    level: 2
+    question: 'Do kwasu solnego dolewano roztworu $NaOH$ i mierzono pH. Po dodaniu ilu cm³ w naczyniu był tylko roztwór soli?'
+    figure:
+      alt: 'Wykres pH od objętości dodanej zasady. pH rośnie powoli od 1, przy 10 cm³ wynosi 2, przy 12 cm³ 7, przy 14 cm³ 12, a na końcu 13'
+      box: [0, 0, 20, 14]
+      ratio: 0.47
+      axes: ['cm³ NaOH', 'pH']
+      step: [2, 2]
+      draw:
+        - { line: [[0, 1], [6, 1.3], [10, 2], [11.4, 3.2], [11.8, 5], [12.2, 9], [12.6, 10.8], [14, 12], [20, 13]], tone: accent }
+    answer: 'po 12 cm³'
+    wrong: ['po 7 cm³', 'po 14 cm³', 'po 20 cm³']
+    explanation: 'Kwas i zasada zobojętniły się w całości tam, gdzie pH wynosi 7, czyli po 12 cm³. Później w roztworze jest nadmiar zasady.'
+
+  - id: salts-31
+    level: 3
+    question: 'Chcesz wytrącić osad fosforanu(V) wapnia. Które dwa roztwory zmieszasz?'
+    answer: '$Ca(NO_3)_2$ i $K_3PO_4$'
+    wrong: ['$CaCO_3$ i $K_3PO_4$', '$Ca(NO_3)_2$ i $KNO_3$', '$CaCl_2$ i $KCl$']
+    explanation: 'Oba składniki muszą być rozpuszczalne: jeden daje jony $Ca^{2+}$, a drugi $PO_4^{3-}$. $CaCO_3$ sam jest nierozpuszczalny.'
+
+  - id: salts-32
+    level: 3
+    question: 'Jaki jest skrócony zapis jonowy reakcji azotanu(V) wapnia z fosforanem(V) potasu?'
+    answer: '$3Ca^{2+} + 2PO_4^{3-} \rightarrow Ca_3(PO_4)_2$'
+    wrong: ['$Ca^{2+} + PO_4^{3-} \rightarrow CaPO_4$', '$2Ca^{2+} + 3PO_4^{3-} \rightarrow Ca_2(PO_4)_3$', '$K^+ + NO_3^- \rightarrow KNO_3$']
+    explanation: 'Ładunki muszą się równoważyć: $3 \cdot 2 = 2 \cdot 3$. Jony $K^+$ i $NO_3^-$ zostają w roztworze.'

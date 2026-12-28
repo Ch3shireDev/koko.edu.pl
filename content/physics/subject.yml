@@ -1,0 +1,41 @@
+title: Fizyka
+color: '#5b4bc4'
+icon: 🧲
+stages:
+  - name: Klasy 7-8
+    topics:
+      - uniform-motion
+      - dynamics
+      - work-energy
+      - heat
+      - density-pressure
+      - electricity
+      - magnetism
+      - waves
+      - optics
+  - name: 'Liceum i technikum: zakres podstawowy'
+    topics:
+      - mechanics
+      - gravitation
+      - oscillations
+      - thermodynamics
+      - electrostatics
+      - circuits
+      - magnetic-induction
+      - waves-and-optics
+      - atomic-physics
+      - nuclear-physics
+  - name: 'Liceum i technikum: rozszerzenie i matura'
+    advanced: true
+    topics:
+      - momentum-inclines
+      - rigid-body
+      - kepler-orbits
+      - harmonic-motion
+      - ideal-gas
+      - electric-potential
+      - circuits-kirchhoff
+      - lorentz-force
+      - wave-optics
+      - hydrogen-atom
+      - relativity-nucleus

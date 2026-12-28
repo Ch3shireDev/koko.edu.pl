@@ -1,0 +1,372 @@
+title: Liczby naturalne
+description: Zapis, porównywanie i zaokrąglanie liczb, cyfry rzymskie.
+icon: 🏛️
+
+examples:
+  - title: Zaokrąglanie
+    for: [natural-numbers-10, natural-numbers-11, rounding-hundreds]
+    problem: Zaokrąglij 47 382 do setek.
+    steps:
+      - Cyfra setek to 3, a zaraz za nią stoi 8.
+      - 8 to co najmniej 5, więc cyfrę setek zwiększamy o 1, a dalej piszemy zera. Wynik to 47 400.
+    try:
+      problem: Zaokrąglij 25 647 do tysięcy.
+      steps:
+        - Cyfra tysięcy to 5, a zaraz za nią stoi 6.
+        - 6 to co najmniej 5, więc wynik to $\boxed{?}$
+      answer: 26 000
+      wrong:
+        - 25 000
+        - 25 600
+        - 30 000
+      explanation: Cyfra tysięcy rośnie z 5 na 6, a na dalszych miejscach stoją zera.
+
+  - title: Cyfry rzymskie
+    for: [natural-numbers-23, natural-numbers-07, natural-numbers-13, roman-read]
+    problem: Zapisz liczbę 1949 cyframi rzymskimi.
+    steps:
+      - 'Rozkładamy: $1949 = 1000 + 900 + 40 + 9$.'
+      - 'Zamieniamy każdą część: 1000 to M, 900 to CM, 40 to XL, 9 to IX.'
+      - 'Zapisujemy po kolei: MCMXLIX.'
+    try:
+      problem: Zapisz liczbę 1494 cyframi rzymskimi.
+      steps:
+        - 'Rozkładamy: $1494 = 1000 + 400 + 90 + 4$.'
+        - 'Składamy M, CD, XC i IV: $\boxed{?}$'
+      answer: MCDXCIV
+      wrong:
+        - MDCXCIV
+        - MCDXCVI
+        - MCDCXIV
+      explanation: 'Mniejsza cyfra przed większą oznacza odejmowanie: CD to 400, a DC to 600.'
+
+tasks:
+  - id: natural-numbers-01
+    level: 1
+    question: Jak zapisać cyframi liczbę „trzy miliony czterdzieści tysięcy siedem”?
+    answer: 3 040 007
+    wrong:
+      - 3 400 007
+      - 3 004 007
+      - 3 040 700
+    explanation: Tysiące to 040, a ostatnia trójka cyfr to 007. Zera pilnują miejsca pozostałych cyfr.
+
+  - id: natural-numbers-02
+    level: 1
+    question: Która z tych liczb jest największa?
+    answer: 90 989
+    wrong:
+      - 90 898
+      - 89 999
+      - 90 899
+    explanation: Porównujemy cyfry od lewej. Trzy liczby zaczynają się od 90 tysięcy, a w nich największą cyfrę setek ma 90 989.
+
+  - id: natural-numbers-03
+    level: 1
+    question: Odcinek osi liczbowej od 0 do 100 podzielono na 5 równych części. Jaka liczba wypada na końcu trzeciej części?
+    answer: '60'
+    wrong:
+      - '30'
+      - '50'
+      - '75'
+    explanation: 'Jedna część ma długość $100 : 5 = 20$, a trzy części to 60.'
+
+  - id: natural-numbers-23
+    level: 1
+    question: 'Który znak rzymski oznacza 50?'
+    answer: 'L'
+    wrong:
+      - 'C'
+      - 'D'
+      - 'X'
+    explanation: 'C to 100, D to 500, a X to 10.'
+
+  - id: natural-numbers-05
+    level: 1
+    question: Bitwa pod Grunwaldem odbyła się w 1410 roku. Który to był wiek?
+    answer: XV
+    wrong:
+      - XIV
+      - XVI
+      - XIII
+    explanation: Wiek XV trwał od 1401 do 1500 roku. Pełnych setek jest 14, ale pierwszy wiek to lata 1-100, więc dodajemy 1.
+
+  - id: natural-numbers-06
+    level: 1
+    question: Czy każda liczba pięciocyfrowa jest większa od każdej liczby czterocyfrowej?
+    answer: true
+    explanation: Najmniejsza pięciocyfrowa to 10 000, a największa czterocyfrowa to 9999.
+
+  - id: natural-numbers-07
+    level: 1
+    question: Czy liczba zapisana większą liczbą cyfr rzymskich jest zawsze większa?
+    answer: false
+    explanation: VIII ma cztery znaki i oznacza 8, a C ma jeden znak i oznacza 100.
+
+  - id: natural-numbers-08
+    level: 2
+    question: W liczbie 58 204 zamieniono miejscami cyfrę setek i cyfrę dziesiątek. Co się stało z liczbą?
+    answer: zmalała o 180
+    wrong:
+      - zmalała o 200
+      - zmalała o 20
+      - wzrosła o 180
+    explanation: Powstała liczba 58 024. Różnica to $204 - 24 = 180$.
+
+  - id: natural-numbers-22
+    level: 2
+    question: 'Na osi zaznaczasz środek odcinka od 300 do 400, a potem środek odcinka od tego punktu do 400. Jaką liczbę wskazuje drugi punkt?'
+    answer: '375'
+    wrong:
+      - '350'
+      - '325'
+      - '380'
+    explanation: 'Pierwszy środek to 350. W połowie między 350 a 400 leży 375.'
+
+  - id: natural-numbers-10
+    level: 2
+    question: Zaokrąglij 2996 do dziesiątek.
+    answer: '3000'
+    wrong:
+      - '2990'
+      - '2900'
+      - 29 100
+    explanation: Za cyfrą dziesiątek stoi 6, więc zaokrąglamy w górę. 299 dziesiątek i jeszcze jedna to 300 dziesiątek.
+
+  - id: natural-numbers-11
+    level: 2
+    question: Ola zaokrągliła 3449 najpierw do dziesiątek, potem do setek, na końcu do tysięcy i otrzymała 4000. Ile wynosi 3449 zaokrąglone od razu do tysięcy?
+    answer: '3000'
+    wrong:
+      - '4000'
+      - '3400'
+      - '3500'
+    explanation: Patrzymy tylko na cyfrę setek, czyli 4, i zaokrąglamy w dół. Zaokrąglanie po kolei daje błędny wynik.
+
+  - id: natural-numbers-12
+    level: 2
+    question: 'Na kamienicy jest data budowy: MCMXXVI. Który to rok?'
+    answer: '1926'
+    wrong:
+      - '1924'
+      - '1916'
+      - '2126'
+    explanation: M to 1000, CM to 900, XX to 20, a VI to 6. Wynik 2126 wychodzi, gdy CM potraktujesz jak $100 + 1000$.
+
+  - id: natural-numbers-13
+    level: 2
+    question: Zamek zbudowano w 1384 roku. Jak zapiszesz tę datę cyframi rzymskimi?
+    answer: MCCCLXXXIV
+    wrong:
+      - MCCCLXXXVI
+      - MCCCXXCIV
+      - MCCCLXXIV
+    explanation: $1384 = 1000 + 300 + 80 + 4$, a 80 to LXXX. Od setki nie odejmuje się dwóch dziesiątek.
+
+  - id: natural-numbers-14
+    level: 2
+    question: W którym przykładzie jest błąd?
+    answer: 99 to IC
+    wrong:
+      - 90 to XC
+      - 400 to CD
+      - 49 to XLIX
+    explanation: I odejmujemy tylko od V i X. Liczba 99 to XCIX, czyli $90 + 9$.
+
+  - id: natural-numbers-15
+    level: 2
+    question: Z cyfr 0, 3, 5 i 8 układasz liczby czterocyfrowe. Każdej cyfry używasz raz. Jaka jest najmniejsza z tych liczb?
+    answer: '3058'
+    wrong:
+      - '3508'
+      - '0358'
+      - '3085'
+    explanation: Zero nie może stać na początku, bo liczba byłaby trzycyfrowa. Najmniejsza możliwa cyfra tysięcy to 3, a potem dajemy 0.
+
+  - id: natural-numbers-16
+    level: 3
+    question: Liczba mieszkańców zaokrąglona do tysięcy to 36 000. Ilu najwięcej może ich być?
+    answer: 36 499
+    wrong:
+      - 36 449
+      - 36 500
+      - 36 999
+    explanation: Przy 36 500 zaokrąglamy już w górę, do 37 000. Dlatego największa możliwa liczba to 36 499.
+
+  - id: natural-numbers-17
+    level: 3
+    question: Ile jest liczb trzycyfrowych, których suma cyfr jest równa 3?
+    answer: '6'
+    wrong:
+      - '4'
+      - '5'
+      - '7'
+    explanation: 'Wypisujemy po kolei: 102, 111, 120, 201, 210 i 300.'
+
+  - id: natural-numbers-18
+    level: 3
+    question: Liczba zaokrąglona do dziesiątek daje 450, a suma jej cyfr to 17. Jaka to liczba?
+    answer: '449'
+    wrong:
+      - '458'
+      - '467'
+      - '448'
+    explanation: Do 450 zaokrąglają się liczby od 445 do 454. Tylko 449 ma sumę cyfr 17.
+
+  - id: natural-numbers-19
+    level: 3
+    question: Na końcu pewnej liczby dopisano 0 i liczba wzrosła o 4059. Jaka to była liczba?
+    answer: '451'
+    wrong:
+      - '405'
+      - '406'
+      - '4510'
+    explanation: 'Dopisanie zera mnoży liczbę przez 10, więc przybywa 9 takich liczb: $4059 : 9 = 451$.'
+
+  - id: natural-numbers-24
+    level: 1
+    question: 'Która z tych liczb leży na osi liczbowej najbliżej 500?'
+    answer: '489'
+    wrong:
+      - '512'
+      - '485'
+      - '520'
+    explanation: 'Odległości od 500 to kolejno 11, 12, 15 i 20.'
+
+  - id: natural-numbers-21
+    level: 3
+    question: 'Na osi podpisano tylko dwie kreski. Jaką liczbę oznacza punkt $P$?'
+    figure:
+      alt: 'Oś z równo rozłożonymi kreskami. Przy trzeciej kresce jest liczba 120, przy szóstej 180, a punkt P leży na pierwszej'
+      box: [-0.5, -1, 7.7, 0.9]
+      draw:
+        - { line: [[-0.5, 0], [7.7, 0]], arrow: true }
+        - { line: [[0, -0.18], [0, 0.18]] }
+        - { line: [[1, -0.18], [1, 0.18]] }
+        - { line: [[2, -0.18], [2, 0.18]] }
+        - { line: [[3, -0.18], [3, 0.18]] }
+        - { line: [[4, -0.18], [4, 0.18]] }
+        - { line: [[5, -0.18], [5, 0.18]] }
+        - { line: [[6, -0.18], [6, 0.18]] }
+        - { line: [[7, -0.18], [7, 0.18]] }
+        - { text: [2, -0.65], is: '120' }
+        - { text: [5, -0.65], is: '180' }
+        - { dot: [0, 0], is: P, tone: accent }
+    answer: '80'
+    wrong: ['60', '100', '90']
+    explanation: 'Od 120 do 180 są 3 odstępy, więc jeden to $60 : 3 = 20$. Punkt $P$ leży 2 odstępy przed 120: $120 - 40 = 80$.'
+
+generators:
+  - id: rounding-hundreds
+    params: { a: [ 11, 98 ], j: [ 0, 9 ] }
+    variants:
+      - { u: '1', d: '0', how: w dół }
+      - { u: '2', d: '0', how: w dół }
+      - { u: '3', d: '0', how: w dół }
+      - { u: '4', d: '0', how: w dół }
+      - { u: '5', d: '1', how: w górę }
+      - { u: '6', d: '1', how: w górę }
+      - { u: '7', d: '1', how: w górę }
+      - { u: '8', d: '1', how: w górę }
+      - { u: '9', d: '1', how: w górę }
+    compute: { t: 100*a + 10*u, n: t + j, w: 100*(a + d) }
+    question: Zaokrąglij liczbę $<n>$ do setek.
+    answer: w
+    wrong: [ 100*(a + 1 - d), t, t + 10, 10*(a + d), w + 100 ]
+    option: $<value>$
+    explanation: Za cyfrą setek stoi $<u>$, więc zaokrąglamy <how>. Od 5 w górę, poniżej 5 w dół.
+
+  - id: roman-read
+    params: {}
+    variants:
+      - { r: XLIV, n: '44', s: '66' }
+      - { r: XLIX, n: '49', s: '71' }
+      - { r: XCIV, n: '94', s: '116' }
+      - { r: XCVI, n: '96', s: '116' }
+      - { r: CXL, n: '140', s: '160' }
+      - { r: CXC, n: '190', s: '210' }
+      - { r: CCXLIX, n: '249', s: '271' }
+      - { r: CCXC, n: '290', s: '310' }
+      - { r: CCXCIV, n: '294', s: '316' }
+      - { r: CCCXLIV, n: '344', s: '366' }
+      - { r: CCCXC, n: '390', s: '410' }
+      - { r: CDIX, n: '409', s: '611' }
+      - { r: CDXL, n: '440', s: '660' }
+      - { r: CDXLIV, n: '444', s: '666' }
+      - { r: CDXC, n: '490', s: '710' }
+      - { r: DCXLIX, n: '649', s: '671' }
+      - { r: DCCXL, n: '740', s: '760' }
+      - { r: CMIV, n: '904', s: '1106' }
+      - { r: CMXL, n: '940', s: '1160' }
+      - { r: CMLX, n: '960', s: '1160' }
+      - { r: MXL, n: '1040', s: '1060' }
+      - { r: MCCXC, n: '1290', s: '1310' }
+      - { r: MCDIX, n: '1409', s: '1611' }
+      - { r: MCDXLIX, n: '1449', s: '1671' }
+      - { r: MDCXC, n: '1690', s: '1710' }
+      - { r: MDCCXCIV, n: '1794', s: '1816' }
+      - { r: MCMXVIII, n: '1918', s: '2118' }
+      - { r: MCMXLV, n: '1945', s: '2165' }
+      - { r: MCMLXXXIX, n: '1989', s: '2191' }
+      - { r: MMIV, n: '2004', s: '2006' }
+      - { r: MMXIX, n: '2019', s: '2021' }
+      - { r: MMXCIV, n: '2094', s: '2116' }
+      - { r: MMCDXL, n: '2440', s: '2660' }
+      - { r: MMCM, n: '2900', s: '3100' }
+    question: Jaką liczbę oznacza zapis **<r>**?
+    answer: n
+    wrong: [ s, n + 10, n - 10, n + 2, n - 2 ]
+    option: $<value>$
+    explanation: Mniejsza cyfra przed większą oznacza odejmowanie, a za większą dodawanie. Razem wychodzi $<n>$.
+
+  - id: number-line-parts
+    params: { s: [ 1, 9 ], i: [ 2, 6 ], m: [ 1, 5 ] }
+    variants:
+      - { d: '10' }
+      - { d: '20' }
+      - { d: '25' }
+      - { d: '50' }
+    compute: { a: 100*s, k: i + m, b: a + k*d, w: a + i*d }
+    question: Odcinek osi liczbowej od $<a>$ do $<b>$ podzielono na równe części. Jest ich $<k>$. Jaka liczba wypada na końcu części numer $<i>$?
+    answer: w
+    wrong: [ i*d, w - d, w + d, a + i, b - i*d ]
+    option: $<value>$
+    explanation: |-
+      Jedna część ma długość $(<b> - <a>) : <k> = <d>$.
+      Zaczynamy od $<a>$: $<a> + <i> \cdot <d> = <w>$.
+
+  - id: natural-numbers-axis-figure
+    params: { p: [0, 9], i: [2, 9] }
+    variants:
+      - { s: 5 }
+      - { s: 10 }
+      - { s: 20 }
+      - { s: 25 }
+      - { s: 50 }
+      - { s: 100 }
+    require: i - 5
+    compute: { b: p*s, e: b + 5*s, d: 5*s, w: b + i*s }
+    question: 'Jaką liczbę oznacza punkt $P$ na osi?'
+    figure:
+      alt: 'Oś z równo rozłożonymi kreskami. Pierwsza kreska to <b>, szósta to <e>, a punkt P jest za pierwszą o tyle kresek: <i>'
+      box: [-0.6, -1.2, 10.8, 1.1]
+      draw:
+        - { line: [[-0.5, 0], [10.8, 0]], arrow: true }
+        - { line: [[0, -0.28], [0, 0.28]] }
+        - { line: [[1, -0.28], [1, 0.28]] }
+        - { line: [[2, -0.28], [2, 0.28]] }
+        - { line: [[3, -0.28], [3, 0.28]] }
+        - { line: [[4, -0.28], [4, 0.28]] }
+        - { line: [[5, -0.28], [5, 0.28]] }
+        - { line: [[6, -0.28], [6, 0.28]] }
+        - { line: [[7, -0.28], [7, 0.28]] }
+        - { line: [[8, -0.28], [8, 0.28]] }
+        - { line: [[9, -0.28], [9, 0.28]] }
+        - { line: [[10, -0.28], [10, 0.28]] }
+        - { text: [0, -0.8], is: '<b>' }
+        - { text: [5, -0.8], is: '<e>' }
+        - { dot: [i, 0], is: P, tone: accent }
+    answer: w
+    wrong: [b + i, w - s, w + s, b + (10 - i)*s]
+    option: '$<value>$'
+    explanation: 'Od $<b>$ do $<e>$ jest 5 odstępów, więc jeden to $<d> : 5 = <s>$. Punkt $P$ to $<b> + <i> \cdot <s> = <w>$.'

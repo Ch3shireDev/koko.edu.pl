@@ -1,0 +1,331 @@
+title: Budowa atomu wodoru
+description: Poziomy energetyczne, fotony i fale de Broglie'a.
+icon: 💫
+requires:
+  - atomic-physics
+
+examples:
+  - title: Energia i długość fali fotonu
+    for: [hydrogen-atom-24, hydrogen-atom-07, hydrogen-atom-09]
+    problem: 'Energia elektronu w atomie wodoru to $E_n = -\frac{13{,}6}{n^2}$ eV. Elektron przechodzi z $n = 3$ na $n = 2$. Jaką długość fali ma foton? Przyjmij $hc = 1240$ eV·nm.'
+    steps:
+      - 'Energie poziomów: $E_3 = -1{,}51$ eV i $E_2 = -3{,}40$ eV.'
+      - 'Foton zabiera różnicę: $3{,}40 - 1{,}51 = 1{,}89$ eV.'
+      - '$\lambda = \frac{hc}{E} = \frac{1240}{1{,}89} \approx 656$ nm. To czerwone światło.'
+    try:
+      problem: Teraz elektron przechodzi z $n = 4$ na $n = 2$. Jaką energię ma foton?
+      steps:
+        - '$E_4 = -\frac{13{,}6}{16} = -0{,}85$ eV, a $E_2 = -3{,}40$ eV.'
+        - 'Różnica energii: $3{,}40 - 0{,}85 = \boxed{?}$'
+      answer: '2,55 eV'
+      wrong:
+        - '0,85 eV'
+        - '3,40 eV'
+        - '4,25 eV'
+      explanation: Odejmujemy energie poziomów. Wynik 4,25 eV wychodzi, gdy dodasz wartości, zamiast je odjąć.
+
+  - title: Długość fali de Broglie'a
+    for: [hydrogen-atom-16, hydrogen-atom-17, hydrogen-atom-19, hydrogen-atom-20]
+    problem: 'Elektron ma prędkość $1 \cdot 10^6$ m/s. Jaka jest długość jego fali? Przyjmij $h = 6{,}6 \cdot 10^{-34}$ J·s i $m = 9{,}1 \cdot 10^{-31}$ kg.'
+    steps:
+      - 'Każda cząstka o pędzie $p$ ma falę o długości $\lambda = \frac{h}{p} = \frac{h}{mv}$.'
+      - '$mv = 9{,}1 \cdot 10^{-31} \cdot 10^6 = 9{,}1 \cdot 10^{-25}$ kg·m/s.'
+      - '$\lambda = \frac{6{,}6 \cdot 10^{-34}}{9{,}1 \cdot 10^{-25}} \approx 7{,}3 \cdot 10^{-10}$ m, czyli 0,73 nm.'
+    try:
+      problem: Inny elektron ma prędkość $5 \cdot 10^6$ m/s. Jaka jest długość jego fali?
+      steps:
+        - Prędkość jest 5 razy większa, więc fala jest 5 razy krótsza.
+        - '$\lambda = 0{,}73 : 5 \approx \boxed{?}$'
+      answer: '0,15 nm'
+      wrong:
+        - '0,03 nm'
+        - '0,73 nm'
+        - '3,65 nm'
+      explanation: Długość fali jest odwrotnie proporcjonalna do pędu. Mnożenie przez 5 dałoby błędne 3,65 nm.
+
+tasks:
+  - id: hydrogen-atom-01
+    level: 1
+    question: Kiedy atom wodoru wysyła foton?
+    answer: gdy elektron przechodzi na niższy poziom energetyczny
+    wrong:
+      - gdy elektron przechodzi na wyższy poziom energetyczny
+      - gdy elektron krąży po orbicie w stanie podstawowym
+      - gdy elektron pochłania energię podczas zderzenia
+    explanation: Energia fotonu jest równa różnicy energii poziomów. Przejście na wyższy poziom wymaga pochłonięcia energii.
+
+  - id: hydrogen-atom-02
+    level: 2
+    question: 'Elektron w atomie wodoru jest na poziomie $n = 2$. Jaka najmniejsza energia zjonizuje ten atom? Przyjmij $E_n = -\frac{13{,}6}{n^2}$ eV.'
+    answer: '3,4 eV'
+    wrong:
+      - '6,8 eV'
+      - '10,2 eV'
+      - '13,6 eV'
+    explanation: '$E_2 = -\frac{13{,}6}{4} = -3{,}4$ eV, więc tyle brakuje do zera. Energia 13,6 eV jest potrzebna w stanie podstawowym.'
+
+  - id: hydrogen-atom-24
+    level: 3
+    question: 'Elektron w atomie wodoru wraca z poziomu 3 na 1 w dwóch krokach, przez poziom 2. Co wiadomo o wysłanych fotonach w porównaniu z fotonem bezpośredniego przejścia z 3 na 1?'
+    answer: 'suma ich energii jest równa jego energii'
+    wrong:
+      - 'suma ich długości fal jest równa jego długości fali'
+      - 'każdy z nich ma taką samą energię jak on'
+      - 'każdy z nich ma krótszą falę niż on'
+    explanation: 'Różnica energii między poziomami 3 i 1 nie zależy od drogi. Długości fal się nie dodają, bo są odwrotnie proporcjonalne do energii.'
+
+  - id: hydrogen-atom-04
+    level: 2
+    question: Atom wodoru w stanie podstawowym (−13,6 eV) pochłonął foton i przeszedł na poziom $n = 3$ (−1,5 eV). Jaką energię miał foton?
+    answer: '12,1 eV'
+    wrong:
+      - '1,5 eV'
+      - '13,6 eV'
+      - '15,1 eV'
+    explanation: 'Foton musi mieć dokładnie energię równą różnicy poziomów: $13{,}6 - 1{,}5 = 12{,}1$ eV.'
+
+  - id: hydrogen-atom-05
+    level: 3
+    question: Elektron o energii 11 eV zderza się z atomem wodoru w stanie podstawowym i wzbudza go na poziom $n = 2$. Energia tego poziomu jest o 10,2 eV wyższa. Co stało się z resztą energii elektronu?
+    answer: zachował ją uderzający elektron
+    wrong:
+      - musiał ją zabrać dodatkowy foton
+      - zjonizowała ona wzbudzony atom
+      - wzbudzenie jest niemożliwe, bo energia nie jest równa 10,2 eV
+    explanation: Swobodny elektron może oddać część energii i lecieć dalej z 0,8 eV. Foton o energii 11 eV nie zostałby pochłonięty, bo może oddać tylko całą energię.
+
+  - id: hydrogen-atom-06
+    level: 1
+    question: Seria Balmera to linie wodoru, z których część widać gołym okiem. Na jakim poziomie kończą się przejścia elektronu w tej serii?
+    answer: '$n = 2$'
+    wrong:
+      - '$n = 1$'
+      - '$n = 3$'
+      - '$n = 4$'
+    explanation: Przejścia na $n = 1$ (seria Lymana) dają ultrafiolet, a na $n = 3$ (seria Paschena) podczerwień.
+
+  - id: hydrogen-atom-07
+    level: 2
+    question: Które przejście w atomie wodoru daje foton o największej długości fali?
+    answer: z $n = 4$ na $n = 3$
+    wrong:
+      - z $n = 3$ na $n = 2$
+      - z $n = 2$ na $n = 1$
+      - z $n = 4$ na $n = 1$
+    explanation: Największa długość fali to najmniejsza energia. Im wyższe poziomy, tym bliżej siebie leżą.
+
+  - id: hydrogen-atom-08
+    level: 1
+    question: W modelu Bohra promień orbity rośnie proporcjonalnie do $n^2$. Ile razy orbita $n = 3$ jest większa od najmniejszej?
+    answer: '9 razy'
+    wrong:
+      - '3 razy'
+      - '6 razy'
+      - '27 razy'
+    explanation: Najmniejsza orbita ma $n = 1$, więc stosunek promieni to $3^2 = 9$.
+
+  - id: hydrogen-atom-09
+    level: 1
+    question: Laser wysyła światło o długości fali 620 nm. Jaką energię ma jeden foton? Przyjmij $hc = 1240$ eV·nm.
+    answer: '2 eV'
+    wrong:
+      - '0,5 eV'
+      - '5 eV'
+      - '20 eV'
+    explanation: '$E = \frac{hc}{\lambda} = \frac{1240}{620} = 2$ eV. Wynik 0,5 wychodzi po odwróceniu ułamka.'
+
+  - id: hydrogen-atom-10
+    level: 2
+    question: 'Laser o mocy 1 mW wysyła fotony o energii $3{,}2 \cdot 10^{-19}$ J. Ile fotonów wysyła w ciągu sekundy?'
+    answer: 'około $3 \cdot 10^{15}$'
+    wrong:
+      - 'około $3 \cdot 10^{12}$'
+      - 'około $3 \cdot 10^{18}$'
+      - 'około $3 \cdot 10^{21}$'
+    explanation: 'W ciągu sekundy laser wysyła $10^{-3}$ J, a $\frac{10^{-3}}{3{,}2 \cdot 10^{-19}} \approx 3 \cdot 10^{15}$. Wynik $10^{18}$ wychodzi, gdy pominiesz przedrostek „mili”.'
+
+  - id: hydrogen-atom-11
+    level: 2
+    question: Foton A ma 2 razy krótszą falę niż foton B. Jak mają się do siebie ich pędy?
+    answer: A ma 2 razy większy pęd
+    wrong:
+      - A ma 2 razy mniejszy pęd
+      - A ma 4 razy większy pęd
+      - oba mają pęd równy zeru
+    explanation: '$p = \frac{h}{\lambda}$, więc krótsza fala oznacza większy pęd. Foton nie ma masy, ale pęd ma.'
+
+  - id: hydrogen-atom-12
+    level: 3
+    question: 'Nieruchomy atom wodoru wysłał foton o energii $1{,}6 \cdot 10^{-18}$ J. Jaką prędkość odrzutu uzyskał? Przyjmij $c = 3 \cdot 10^8$ m/s i masę atomu $1{,}7 \cdot 10^{-27}$ kg.'
+    answer: około 3 m/s
+    wrong:
+      - około 0,3 m/s
+      - około 300 m/s
+      - około 43 km/s
+    explanation: 'Pęd fotonu to $\frac{E}{c} \approx 5{,}3 \cdot 10^{-27}$ kg·m/s, a atom ma taki sam przeciwny pęd, więc $v \approx 3{,}1$ m/s. Wynik 43 km/s wychodzi, gdy całą energię fotonu przypiszesz atomowi.'
+
+  - id: hydrogen-atom-23
+    level: 1
+    question: 'Na metalową płytkę pada światło jednej barwy. Od czego zależy, czy wybije z niej elektrony?'
+    answer: 'od częstotliwości światła'
+    wrong:
+      - 'od natężenia światła'
+      - 'od czasu oświetlania'
+      - 'od powierzchni płytki'
+    explanation: 'Jeden foton musi mieć energię co najmniej równą pracy wyjścia, a jego energia zależy od częstotliwości. Natężenie zmienia tylko liczbę fotonów.'
+
+  - id: hydrogen-atom-14
+    level: 3
+    question: Światło wybija elektrony z metalu. Częstotliwość światła zwiększono 2 razy. Jak zmieniła się największa energia kinetyczna elektronów?
+    answer: wzrosła więcej niż 2 razy
+    wrong:
+      - wzrosła dokładnie 2 razy
+      - wzrosła mniej niż 2 razy
+      - nie zmieniła się
+    explanation: '$2hf - W = 2(hf - W) + W$. Energia fotonu się podwoiła, ale praca wyjścia pozostała taka sama.'
+
+  - id: hydrogen-atom-15
+    level: 2
+    question: Praca wyjścia pewnego metalu to 2,48 eV. Jaka jest największa długość fali światła, które wybija z niego elektrony? Przyjmij $hc = 1240$ eV·nm.
+    answer: '500 nm'
+    wrong:
+      - '200 nm'
+      - '308 nm'
+      - '800 nm'
+    explanation: 'Foton musi mieć co najmniej 2,48 eV, więc $\lambda = \frac{1240}{2{,}48} = 500$ nm. Dłuższe fale mają fotony o mniejszej energii.'
+
+  - id: hydrogen-atom-16
+    level: 2
+    question: Napięcie przyspieszające elektrony w mikroskopie wzrosło 4 razy. Jak zmieniła się długość fali de Broglie'a elektronów? Pomiń efekty relatywistyczne.
+    answer: zmalała 2 razy
+    wrong:
+      - zmalała 4 razy
+      - wzrosła 2 razy
+      - wzrosła 4 razy
+    explanation: 'Pęd $\sqrt{2meU}$ wzrósł 2 razy, a $\lambda = \frac{h}{p}$. Krótsza fala pozwala zobaczyć drobniejsze szczegóły.'
+
+  - id: hydrogen-atom-17
+    level: 2
+    question: Elektron i proton mają taką samą prędkość. Które z nich ma dłuższą falę de Broglie'a?
+    answer: elektron, bo ma mniejszy pęd
+    wrong:
+      - proton, bo ma większą masę
+      - elektron, bo ma ujemny ładunek
+      - mają równe, bo prędkość jest ta sama
+    explanation: '$\lambda = \frac{h}{mv}$. Przy tej samej prędkości proton ma około 1800 razy większy pęd i tyle razy krótszą falę.'
+
+  - id: hydrogen-atom-18
+    level: 1
+    question: Wiązka elektronów po przejściu przez cienki kryształ tworzy na ekranie jasne i ciemne pierścienie. O czym to świadczy?
+    answer: elektrony mają własności falowe
+    wrong:
+      - elektrony mają ładunek ujemny
+      - elektrony rozpadają się na fotony
+      - elektrony mają różne masy
+    explanation: Pierścienie to obraz dyfrakcji i interferencji. Odstępy atomów w krysztale są podobne do długości fali elektronów.
+
+  - id: hydrogen-atom-19
+    level: 2
+    question: 'Piłka o masie 0,1 kg leci z prędkością 10 m/s, a mimo to nie widać jej dyfrakcji. Dlaczego? Przyjmij $h = 6{,}6 \cdot 10^{-34}$ J·s.'
+    answer: 'jej fala ma długość około $10^{-34}$ m, czyli niezmiernie małą'
+    wrong:
+      - 'jej fala ma długość około $10^{34}$ m, czyli ogromną'
+      - fale de Broglie'a mają tylko cząstki naładowane
+      - fale de Broglie'a mają tylko cząstki bez masy
+    explanation: '$\lambda = \frac{h}{mv} = 6{,}6 \cdot 10^{-34}$ m. To dużo mniej niż rozmiar jądra atomowego, więc nie ma szczeliny, na której taka fala by się ugięła.'
+
+  - id: hydrogen-atom-20
+    level: 3
+    question: 'Elektron przyspieszono ze spoczynku napięciem 150 V. Jakiego rzędu jest długość jego fali? Przyjmij $h = 6{,}6 \cdot 10^{-34}$ J·s, $m = 9{,}1 \cdot 10^{-31}$ kg, $e = 1{,}6 \cdot 10^{-19}$ C.'
+    answer: '$10^{-10}$ m'
+    wrong:
+      - '$10^{-7}$ m'
+      - '$10^{-13}$ m'
+      - '$10^{-15}$ m'
+    explanation: 'Pęd to $\sqrt{2meU} \approx 6{,}6 \cdot 10^{-24}$ kg·m/s, więc $\lambda \approx 1 \cdot 10^{-10}$ m. To rozmiar atomu, dlatego elektrony uginają się na kryształach.'
+
+  - id: hydrogen-atom-21
+    level: 2
+    question: 'Strzałki pokazują przejścia w atomie wodoru. Która daje linię serii Balmera o najkrótszej fali?'
+    figure:
+      alt: 'Schemat poziomów energii wodoru od n = 1 do n = 4, bez zachowania skali. Strzałki w dół: 1 z poziomu 2 na 1, 2 z 3 na 2, 3 z 4 na 3, 4 z 4 na 2'
+      box: [0, 0, 30, 14.5]
+      draw:
+        - { line: [[1, 1], [23.5, 1]] }
+        - { text: [26.6, 1], is: 'n = 1' }
+        - { line: [[1, 7], [23.5, 7]] }
+        - { text: [26.6, 7], is: 'n = 2' }
+        - { line: [[1, 10.5], [23.5, 10.5]] }
+        - { text: [26.6, 10.5], is: 'n = 3' }
+        - { line: [[1, 13.5], [23.5, 13.5]] }
+        - { text: [26.6, 13.5], is: 'n = 4' }
+        - { line: [[4, 7], [4, 1]], arrow: true, tone: accent }
+        - { text: [5.6, 4], is: '1' }
+        - { line: [[9, 10.5], [9, 7]], arrow: true, tone: accent }
+        - { text: [10.6, 8.8], is: '2' }
+        - { line: [[14, 13.5], [14, 10.5]], arrow: true, tone: accent }
+        - { text: [15.6, 12], is: '3' }
+        - { line: [[19, 13.5], [19, 7]], arrow: true, tone: accent }
+        - { text: [20.6, 8.8], is: '4' }
+    answer: 'strzałka 4'
+    wrong: ['strzałka 1', 'strzałka 2', 'strzałka 3']
+    explanation: 'Seria Balmera to przejścia na poziom $n = 2$, czyli strzałki 2 i 4. Najkrótszą falę ma foton o większej energii, a dłuższa jest strzałka 4.'
+
+  - id: hydrogen-atom-22
+    level: 3
+    question: 'Prąd fotoelektryczny zmierzono dla dwóch wiązek światła. Czym różni się wiązka A od B?'
+    figure:
+      alt: 'Wykres natężenia prądu od napięcia dla dwóch wiązek. Obie krzywe zaczynają się od zera przy napięciu minus 2 V. Krzywa A dochodzi do 4 μA, a krzywa B do 2 μA'
+      box: [-3, 0, 5, 5]
+      ratio: 0.5
+      axes: ['U [V]', 'I [μA]']
+      draw:
+        - { line: [[-2, 0], [-1.75, 0.81], [-1.5, 1.46], [-1.25, 1.98], [-1, 2.39], [-0.75, 2.72], [-0.5, 2.98], [-0.25, 3.19], [0, 3.35], [0.25, 3.48], [0.5, 3.59], [0.75, 3.67], [1, 3.74], [1.25, 3.79], [1.5, 3.83], [1.75, 3.87], [2, 3.89], [2.25, 3.92], [2.5, 3.93], [2.75, 3.95], [3, 3.96], [3.25, 3.97], [3.5, 3.97], [3.75, 3.98], [4, 3.98]], tone: accent }
+        - { line: [[-2, 0], [-1.75, 0.41], [-1.5, 0.73], [-1.25, 0.99], [-1, 1.19], [-0.75, 1.36], [-0.5, 1.49], [-0.25, 1.59], [0, 1.68], [0.25, 1.74], [0.5, 1.79], [0.75, 1.84], [1, 1.87], [1.25, 1.9], [1.5, 1.92], [1.75, 1.93], [2, 1.95], [2.25, 1.96], [2.5, 1.97], [2.75, 1.97], [3, 1.98], [3.25, 1.98], [3.5, 1.99], [3.75, 1.99], [4, 1.99]] }
+        - { text: [4.5, 4], is: 'A' }
+        - { text: [4.5, 2], is: 'B' }
+    answer: 'ma większe natężenie'
+    wrong: ['ma większą częstotliwość', 'ma większą długość fali', 'pada na inny metal']
+    explanation: 'Napięcie hamowania jest takie samo, 2 V, więc energia fotonów też. Większy prąd oznacza, że w wiązce A jest więcej fotonów.'
+
+  - id: hydrogen-atom-25
+    level: 3
+    question: 'Atom wodoru wysyła foton przy przejściu $4 \to 2$. Jaka jest energia fotonu? Przyjmij $E_n = -\frac{13{,}6}{n^2}$ eV.'
+    answer: '2,55 eV'
+    wrong: ['0,85 eV', '3,40 eV', '6,80 eV']
+    explanation: '$E_4 = -0{,}85$ eV, a $E_2 = -3{,}4$ eV. Różnica to $3{,}4 - 0{,}85 = 2{,}55$ eV.'
+
+generators:
+  - id: hydrogen-atom-photoelectric
+    params: { W: [ 2, 6 ], K: [ 1, 8 ] }
+    compute: { E: W + K }
+    question: Praca wyjścia elektronu z metalu wynosi **<W> eV**. Pada na niego promieniowanie o fotonach **<E> eV**. Jaką największą energię kinetyczną mają wybite elektrony?
+    answer: K
+    wrong: [ E + W, E, K + 1, K + 2 ]
+    option: <value> eV
+    explanation: 'Od energii fotonu odejmujemy pracę wyjścia: $<E> - <W> = <K>$ eV.'
+
+  - id: hydrogen-atom-lines
+    params: { h: [ 2, 7 ] }
+    compute: { n: h + 1, N: h*(h + 1)/2 }
+    question: Wiele atomów wodoru wzbudzono do poziomu $n = <n>$. Ile najwięcej różnych linii widmowych powstanie, gdy wrócą do stanu podstawowego?
+    answer: N
+    wrong: [ n, h, n*h, n*n ]
+    option: '<value>'
+    explanation: 'Każda para poziomów to jedna linia, a par jest $\frac{<n> \cdot <h>}{2} = <N>$.'
+
+  - id: hydrogen-atom-photoelectric-graph
+    params: { W: [1, 5], E: [9, 14] }
+    compute: { k: 8 - W, K: E - W }
+    question: 'Wykres dotyczy elektronów wybijanych z metalu. Jaką największą energię kinetyczną mają, gdy foton ma **<E> eV**?'
+    figure:
+      alt: 'Wykres największej energii kinetycznej elektronów od energii fotonu. Prosta zaczyna się na osi przy <W> eV i dochodzi do <k> eV przy 8 eV'
+      box: [0, 0, 9, 8]
+      ratio: 0.48
+      axes: ['foton [eV]', 'Eₖ [eV]']
+      draw:
+        - { line: [[W, 0], [8, 8 - W]], tone: accent }
+    answer: K
+    wrong: [E, W, 8 - W, E + W, K + 1, K + 2]
+    option: '<value> eV'
+    explanation: 'Linia zaczyna się przy <W> eV, to praca wyjścia. Reszta energii fotonu zostaje elektronowi: $<E> - <W> = <K>$ eV.'

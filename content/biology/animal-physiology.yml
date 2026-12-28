@@ -1,0 +1,459 @@
+title: Funkcjonowanie zwierząt
+description: Porównanie krążenia, oddychania, wydalania i rozwoju u różnych grup.
+icon: 🐋
+
+examples:
+  - title: Tętno a wielkość ciała
+    for: [animal-physiology-19]
+    problem: Serce wieloryba bije 20 razy na minutę, a myszy 600. Ile razy więcej uderzeń wykonuje serce myszy w ciągu minuty?
+    steps:
+      - 'Porównujemy dzieleniem: $600 : 20 = 30$.'
+      - Małe ciało ma dużą powierzchnię względem objętości i szybko traci ciepło, więc potrzebuje szybszego metabolizmu.
+    try:
+      problem: Serce słonia bije 30 razy na minutę, a kolibra 1200. Ile razy szybciej bije serce kolibra?
+      steps:
+        - Porównujemy dzieleniem, a nie odejmowaniem.
+        - '$1200 : 30 = \boxed{?}$'
+      answer: '40'
+      wrong:
+        - '1170'
+        - '4'
+        - '400'
+      explanation: 1170 to różnica, a pytamy, ile razy szybciej.
+
+tasks:
+  - id: animal-physiology-01
+    level: 1
+    question: W skrzelach ryby krew płynie w przeciwnym kierunku niż woda. Co to daje?
+    answer: Tlen przechodzi do krwi na całej długości skrzeli
+    wrong:
+      - Woda płynie przez skrzela znacznie szybciej
+      - Krew nie musi wracać ze skrzeli do serca
+      - Skrzela mogą pobierać tlen także z powietrza
+    explanation: Na całej drodze woda ma więcej tlenu niż mijana krew. Przy zgodnym kierunku stężenia szybko by się wyrównały.
+
+  - id: animal-physiology-02
+    level: 1
+    question: W którym sercu krew utlenowana i odtlenowana są całkowicie rozdzielone?
+    answer: w sercu gołębia
+    wrong:
+      - w sercu żaby
+      - w sercu jaszczurki
+      - w sercu traszki
+    explanation: Ptaki i ssaki mają cztery oddzielne jamy. U żaby i traszki jest jedna komora, a u jaszczurki przegroda komory jest niepełna.
+
+  - id: animal-physiology-03
+    level: 1
+    question: Co wydala jako główny azotowy produkt przemiany materii ptak żyjący na pustyni?
+    answer: kwas moczowy
+    wrong:
+      - amoniak
+      - mocznik
+      - azot cząsteczkowy
+    explanation: Kwas moczowy jest słabo rozpuszczalny i wydalany z małą ilością wody. Amoniak wymaga jej bardzo dużo.
+
+  - id: animal-physiology-04
+    level: 1
+    question: Krew owada wylewa się z serca wprost do jamy ciała i opływa narządy. Jaki to układ krwionośny?
+    answer: otwarty
+    wrong:
+      - zamknięty z jednym obiegiem
+      - zamknięty z dwoma obiegami
+      - limfatyczny
+    explanation: W zamkniętym układzie krew cały czas płynie w naczyniach. Tlen dostarczają owadom tchawki, a nie krew.
+
+  - id: animal-physiology-05
+    level: 1
+    question: Porównujesz rozwój motyla i konika polnego. Który etap występuje tylko u motyla?
+    answer: poczwarka
+    wrong:
+      - jajo
+      - larwa
+      - osobnik dorosły
+    explanation: Motyl przechodzi przeobrażenie zupełne. U konika larwa przypomina dorosłego i stopniowo do niego się upodabnia.
+
+  - id: animal-physiology-06
+    level: 1
+    question: Dżdżownica pełza, choć nie ma kości ani pancerza. Co jest oparciem dla jej mięśni?
+    answer: płyn w jamie ciała
+    wrong:
+      - chitynowy oskórek
+      - struna grzbietowa
+      - powietrze w worku płucnym
+    explanation: To szkielet hydrauliczny. Mięśnie okrężne i podłużne naciskają na płyn, który zmienia kształt ciała.
+
+  - id: animal-physiology-07
+    level: 2
+    question: Ryba kostna morska żyje w wodzie bardziej słonej niż jej płyny ustrojowe. Jak utrzymuje równowagę wodną?
+    answer: pije wodę i usuwa sole przez skrzela
+    wrong:
+      - nie pije i wydala dużo rozcieńczonego moczu
+      - nie pije i pobiera sole przez skrzela
+      - pije wodę i wydala dużo rozcieńczonego moczu
+    explanation: Ryba traci wodę przez osmozę. Pobieranie soli przez skrzela i obfity mocz to problem ryb słodkowodnych.
+
+  - id: animal-physiology-08
+    level: 2
+    question: Łososia przeniesiono z morza do rzeki. Co musi się zmienić w jego nerkach?
+    answer: Zaczną wytwarzać więcej rozcieńczonego moczu
+    wrong:
+      - Zaczną wytwarzać mało bardzo słonego moczu
+      - Zaczną wytwarzać kwas moczowy zamiast amoniaku
+      - Zaczną pobierać sole mineralne z wody
+    explanation: W rzece woda napływa do ciała przez osmozę, więc trzeba usuwać jej nadmiar, a sole oszczędzać.
+
+  - id: animal-physiology-09
+    level: 2
+    question: Ptak podczas wdechu i wydechu przepuszcza świeże powietrze przez płuca w jednym kierunku. Co mu to umożliwia?
+    answer: worki powietrzne
+    wrong:
+      - przepona
+      - pęcherz pławny
+      - płucotchawki
+    explanation: Worki magazynują powietrze i przepychają je przez płuca. To ważne w locie, który zużywa dużo energii.
+
+  - id: animal-physiology-10
+    level: 2
+    question: Żaba nie ma przepony ani klatki piersiowej, która mogłaby się rozszerzać. Jak napełnia płuca?
+    answer: wtłacza powietrze, unosząc dno jamy gębowej
+    wrong:
+      - zasysa powietrze, obniżając dno płuc
+      - przepycha powietrze workami powietrznymi
+      - czeka, aż powietrze wpłynie samo przez dyfuzję
+    explanation: To wentylacja ciśnieniowa. Gady, ptaki i ssaki zasysają powietrze dzięki ruchom klatki piersiowej.
+
+  - id: animal-physiology-11
+    level: 2
+    question: W żołądku krowy żyją mikroorganizmy trawiące celulozę. Gdzie rozkłada celulozę królik, który ma prosty żołądek?
+    answer: w dużym jelicie ślepym
+    wrong:
+      - w jelicie cienkim
+      - w jamie ustnej
+      - w pęcherzyku żółciowym
+    explanation: Mikroorganizmy pracują w kątnicy, za jelitem cienkim. Królik zjada miękkie kałowe grudki, żeby odzyskać z nich składniki.
+
+  - id: animal-physiology-12
+    level: 2
+    question: Stułbia wsuwa dafnię do jamy ciała, wydziela enzymy, a potem jej komórki wchłaniają drobne cząstki i trawią je w sobie. Jakie to trawienie?
+    answer: najpierw zewnątrzkomórkowe, potem wewnątrzkomórkowe
+    wrong:
+      - tylko zewnątrzkomórkowe
+      - tylko wewnątrzkomórkowe
+      - najpierw wewnątrzkomórkowe, potem zewnątrzkomórkowe
+    explanation: Enzymy w jamie działają poza komórkami, a dokończenie trawienia zachodzi w wodniczkach pokarmowych.
+
+  - id: animal-physiology-13
+    level: 2
+    question: Jaszczurkę i mysz umieszczono w 10 °C, a potem w 25 °C. U jaszczurki zużycie tlenu wzrosło, a u myszy spadło. Dlaczego?
+    answer: Mysz w cieple zużywa mniej energii na ogrzewanie
+    wrong:
+      - Mysz w cieple traci ciepło szybciej niż na zimnie
+      - Jaszczurka w cieple wytwarza ciepło, drżąc mięśniami
+      - Jaszczurka ma w cieple niższą temperaturę ciała
+    explanation: Mysz jest endotermiczna. Metabolizm jaszczurki zależy od temperatury otoczenia, dlatego przyspiesza w cieple.
+
+  - id: animal-physiology-14
+    level: 2
+    question: Lis polarny ma małe uszy, a fenek żyjący na pustyni bardzo duże. Jaką korzyść daje to fenkowi?
+    answer: Przez uszy oddaje nadmiar ciepła
+    wrong:
+      - Uszy zatrzymują ciepło blisko głowy
+      - Uszy chłoną z powietrza parę wodną
+      - Uszy osłaniają ciało przed słońcem
+    explanation: Ukrwione, cienkie uszy mają dużą powierzchnię. Na mrozie byłyby źródłem dużych strat ciepła.
+
+  - id: animal-physiology-15
+    level: 2
+    question: W jelicie wilka żyje dorosły tasiemiec. Larwy tego tasiemca rozwijają się w płucach łosia, którego zjada wilk. Kim dla tasiemca jest łoś?
+    answer: żywicielem pośrednim
+    wrong:
+      - żywicielem ostatecznym
+      - drapieżnikiem
+      - konkurentem
+    explanation: Żywiciel ostateczny ma w sobie postać dorosłą, rozmnażającą się płciowo. W żywicielu pośrednim rozwija się larwa.
+
+  - id: animal-physiology-16
+    level: 3
+    question: Krzywa wiązania tlenu przez hemoglobinę lamy żyjącej w Andach leży na lewo od krzywej konia z nizin. Jakie to ma znaczenie?
+    answer: Hemoglobina lamy nasyca się przy niższym ciśnieniu tlenu
+    wrong:
+      - Hemoglobina lamy łatwiej oddaje tlen już w płucach
+      - Lama potrzebuje mniej tlenu w tkankach niż koń
+      - Lama ma we krwi więcej tlenku węgla niż koń
+    explanation: Większe powinowactwo pomaga zebrać tlen z rozrzedzonego powietrza. Koszt to nieco trudniejsze oddawanie tlenu w tkankach.
+
+  - id: animal-physiology-17
+    level: 3
+    question: Podczas biegu mięśnie zakwaszają krew i się rozgrzewają. Jak zmienia się wtedy powinowactwo hemoglobiny do tlenu i co z tego wynika?
+    answer: maleje, więc w mięśniach uwalnia się więcej tlenu
+    wrong:
+      - rośnie, więc w mięśniach uwalnia się więcej tlenu
+      - maleje, więc do mięśni dociera mniej tlenu
+      - rośnie, więc krew zatrzymuje więcej tlenu w płucach
+    explanation: Niskie pH i wyższa temperatura przesuwają krzywą w prawo. To efekt Bohra.
+
+  - id: animal-physiology-18
+    level: 3
+    question: Szczur pustynny ma bardzo długie pętle nefronów. Czego można się spodziewać po jego moczu?
+    answer: bardzo dużego zagęszczenia i małej objętości
+    wrong:
+      - bardzo małego zagęszczenia i dużej objętości
+      - dużej ilości kwasu moczowego w postaci pasty
+      - dużej ilości glukozy, bo nie zdąży się wchłonąć
+    explanation: Długa pętla Henlego buduje duże stężenie soli w rdzeniu nerki, co pozwala odzyskać więcej wody.
+
+  - id: animal-physiology-19
+    level: 3
+    question: Małemu ssakowi i dużemu ssakowi zmierzono zużycie tlenu na gram ciała. U małego było znacznie większe. Jaka jest główna przyczyna?
+    answer: Ma większą powierzchnię ciała względem objętości
+    wrong:
+      - Ma mniejszą powierzchnię ciała względem objętości
+      - Ma niższą temperaturę ciała i musi ją podnosić
+      - Ma mniej mitochondriów w komórkach mięśni
+    explanation: Przez większą względną powierzchnię szybciej ucieka ciepło, więc mały ssak musi szybciej oddychać i więcej jeść.
+
+  - id: animal-physiology-20
+    level: 3
+    question: U krokodyla przegroda dzieli komorę serca całkowicie, ale podczas nurkowania krew omija płuca. Jaką korzyść może to dawać pod wodą?
+    answer: Nie traci się energii na krążenie przez nieużywane płuca
+    wrong:
+      - Krew w płucach pobiera wtedy tlen rozpuszczony w wodzie
+      - Płuca wypełniają się wtedy krwią zamiast powietrzem
+      - Serce może wtedy całkowicie przestać pracować
+    explanation: Bez wentylacji płuca nie dostarczą nowego tlenu. Krew krąży więc głównie do narządów, które go potrzebują.
+
+  - id: animal-physiology-21
+    level: 3
+    question: 'Który krab najlepiej utrzymuje stałe stężenie soli w ciele, gdy trafi do słabo zasolonego ujścia rzeki?'
+    figure:
+      alt: 'Oś pozioma to zasolenie wody, pionowa to stężenie w ciele. Linia A rośnie równo ze stężeniem wody. Linia B jest prawie pozioma w całym zakresie. Linia C przy małym zasoleniu rośnie tak jak A, a przy dużym jest pozioma'
+      box: [0, 0, 40, 40]
+      ratio: 0.42
+      step: [5, 5]
+      axes: [sól w wodzie w g/l, sól w ciele w g/l]
+      draw:
+        - { line: [[2, 2], [38, 38]] }
+        - { line: [[2, 24], [10, 26], [20, 28], [30, 29.5], [38, 31]], tone: accent }
+        - { line: [[2, 3.5], [10, 11.5], [18, 18.5], [24, 20.5], [30, 21], [38, 21.5]], dash: true }
+        - { text: [31, 36], is: A }
+        - { text: [5, 30], is: B }
+        - { text: [33, 16.5], is: C }
+    answer: krab B
+    wrong: [krab A, krab C, wszystkie tak samo]
+    explanation: Linia B także w słabo zasolonej wodzie pozostaje wysoko, więc krab utrzymuje stałe stężenie. U A i C spada ono tam razem z zasoleniem wody.
+
+  - id: animal-physiology-22
+    level: 3
+    question: 'Wykres pokazuje tlen w wodzie i krwi wzdłuż blaszki skrzela, a strzałki kierunek przepływu. Co z niego wynika?'
+    figure:
+      alt: 'Linia wody opada od 100% po lewej do 25% po prawej, woda płynie w prawo. Linia krwi jest wszędzie nieco niżej, od 85% po lewej do 10% po prawej, krew płynie w lewo'
+      box: [-15, 0, 315, 190]
+      draw:
+        - { line: [[40, 10], [40, 185]], arrow: true }
+        - { line: [[40, 10], [298, 10]] }
+        - { line: [[45, 165], [285, 52]], arrow: true, tone: accent }
+        - { line: [[285, 25], [45, 138]], arrow: true, dash: true }
+        - { text: [190, 124], is: woda }
+        - { text: [128, 72], is: krew }
+        - { text: [70, 183], is: tlen }
+        - { text: [14, 165], is: 100% }
+        - { text: [20, 25], is: 10% }
+        - { text: [225, 178], is: wzdłuż blaszki }
+    answer: Woda ma wszędzie więcej tlenu niż krew obok
+    wrong: [Krew ma wszędzie więcej tlenu niż woda obok, W połowie drogi ilości tlenu się wyrównują, Woda i krew płyną w tę samą stronę]
+    explanation: To przeciwprąd. Przez całą długość blaszki trwa różnica stężeń, więc tlen stale przechodzi do krwi.
+
+  - id: animal-physiology-23
+    level: 2
+    material: &rozwielitka
+      text: |-
+        Uczniowie liczyli uderzenia serca rozwielitki, małego skorupiaka o przezroczystym ciele. Tych samych 10 zwierząt trzymali po 15 minut w wodzie o każdej temperaturze. Przykładowe średnie wyniki:
+        ```
+        10 °C: 120 uderzeń na minutę
+        15 °C: 170 uderzeń na minutę
+        20 °C: 240 uderzeń na minutę
+        25 °C: 320 uderzeń na minutę
+        ```
+    question: Jaki problem badawczy sprawdzali uczniowie?
+    answer: Czy temperatura wody wpływa na tętno rozwielitki?
+    wrong:
+      - Tętno rozwielitki rośnie wraz z temperaturą wody.
+      - W 20 °C serce rozwielitki bije 240 razy na minutę.
+      - Czy tętno rozwielitki wpływa na temperaturę wody?
+    explanation: Problem badawczy to pytanie o wpływ tego, co zmieniasz, na to, co mierzysz. „Tętno rośnie wraz z temperaturą” to już hipoteza.
+
+  - id: animal-physiology-24
+    level: 2
+    material: *rozwielitka
+    question: Wodę z rozwielitką ogrzano z 10 do 20 °C. Jak zmieni się zużycie tlenu przez to zwierzę?
+    answer: wzrośnie
+    wrong: [zmaleje]
+    reason:
+      answer: jego metabolizm przyspiesza razem z temperaturą ciała
+      wrong:
+        - musi wytworzyć więcej ciepła, żeby ogrzać swoje ciało
+        - w cieplejszej wodzie rozpuszcza się więcej tlenu
+    explanation: Rozwielitka jest zmiennocieplna, więc w cieple jej reakcje i serce przyspieszają. Tlenu w ciepłej wodzie rozpuszcza się mniej.
+
+  - id: animal-physiology-25
+    level: 3
+    material: *rozwielitka
+    question: Uczniowie zawsze zaczynali od 10 °C, a kończyli na 25 °C. Co oprócz temperatury mogło więc podnosić tętno?
+    answer: Narastający stres zwierząt podczas badania
+    wrong:
+      - Liczenie średniej zamiast jednego wyniku
+      - Zbyt duża liczba badanych zwierząt
+      - Taki sam czas pobytu w każdej temperaturze
+    explanation: Razem z temperaturą rósł czas od początku badania. Lepiej zmieniać kolejność temperatur albo badać osobne grupy.
+
+  - id: animal-physiology-26
+    level: 3
+    material: *rozwielitka
+    question: W 40 °C serca rozwielitek zwolniły i stanęły. Jak to wyjaśnisz?
+    answer: Wysoka temperatura uszkodziła białka
+    wrong:
+      - Zwierzęta zaczęły regulować temperaturę ciała
+      - Metabolizm przyspieszył, więc serce odpoczywa
+      - W cieple tkanki nie potrzebują już tlenu
+    explanation: Tętno rośnie z temperaturą tylko do pewnej granicy. Powyżej niej enzymy i inne białka tracą kształt i przestają działać.
+
+  - id: animal-physiology-27
+    level: 1
+    material: &karas
+      text: Karasie umieszczono w czterech akwariach z wodą o tej samej temperaturze, ale z różną ilością tlenu. Po godzinie policzono ruchy pokryw skrzelowych. Wykres pokazuje przykładowe wyniki.
+      figure:
+        alt: 'Wykres słupkowy ruchów pokryw na minutę. Tlen 2 mg/l: 150, 4 mg/l: 105, 6 mg/l: 75, 8 mg/l: 60'
+        box: [0, 0, 4, 180]
+        ratio: 0.55
+        step: [0, 30]
+        axes: ['', ruchy na minutę]
+        draw:
+          - { bars: { 2 mg/l: 150, 4 mg/l: 105, 6 mg/l: 75, 8 mg/l: 60 } }
+    question: Która hipoteza zgadza się z wynikami?
+    answer: Im mniej tlenu w wodzie, tym częstsze ruchy pokryw
+    wrong:
+      - Im więcej tlenu w wodzie, tym częstsze ruchy pokryw
+      - Im cieplejsza woda, tym częstsze ruchy pokryw
+      - Ilość tlenu w wodzie nie wpływa na ruchy pokryw
+    explanation: Przy 2 mg tlenu w litrze jest 150 ruchów, a przy 8 mg tylko 60. Ryba przepompowuje więcej wody, gdy każdy litr daje mniej tlenu.
+
+  - id: animal-physiology-28
+    level: 2
+    material: *karas
+    question: Po co we wszystkich akwariach utrzymywano tę samą temperaturę?
+    answer: Żeby o różnicach decydował tylko tlen
+    wrong:
+      - Żeby karasie zużywały jak najmniej tlenu
+      - Żeby w każdym akwarium było tyle samo tlenu
+      - Żeby karasie nie musiały ogrzewać ciała
+    explanation: W doświadczeniu zmieniasz jeden czynnik, a resztę utrzymujesz stałą. Inaczej nie wiadomo, co wywołało różnicę.
+
+  - id: animal-physiology-29
+    level: 2
+    material: *karas
+    question: Karasie naturalnie żyją w stawie, w którym jest 8 mg tlenu w litrze. Które akwarium jest próbą kontrolną?
+    answer: to z 8 mg/l, bo ma warunki jak w stawie
+    wrong:
+      - to z 2 mg/l, bo wynik był tam najwyższy
+      - każde, bo wszędzie była ta sama temperatura
+      - żadne, bo w każdym akwarium były ryby
+    explanation: Próba kontrolna pokazuje wynik w zwykłych warunkach. Dopiero z nią porównujesz akwaria, w których tlenu brakuje.
+
+  - id: animal-physiology-30
+    level: 3
+    material: *karas
+    question: Akwarium z 6 mg tlenu w litrze ogrzano o 10 °C, bez dodatkowego napowietrzania. Jak zmieni się częstość ruchów pokryw?
+    answer: wzrośnie
+    wrong: [zmaleje]
+    reason:
+      answer: ryba zużywa więcej tlenu, a w wodzie jest go mniej
+      wrong:
+        - ryba musi utrzymać stałą temperaturę ciała
+        - ryba zużywa mniej tlenu, bo nie musi się ogrzewać
+    explanation: Metabolizm ryby zmiennocieplnej przyspiesza w cieple, a rozpuszczalność tlenu spada. Oba czynniki zmuszają ją do szybszej wentylacji.
+
+  - id: animal-physiology-31
+    level: 2
+    material: &kijanka
+      text: |-
+        Zbadano, w jakiej postaci żaba trawna usuwa azot przed przeobrażeniem i po nim. Przykładowe wyniki:
+        ```
+        kijanka: 80% amoniak, 20% mocznik
+        dorosła żaba: 15% amoniak, 85% mocznik
+        ```
+    question: Co w życiu żaby najlepiej wyjaśnia tę zmianę?
+    answer: Wychodzi na ląd i musi oszczędzać wodę
+    wrong:
+      - Traci ogon i zużywa mniej energii na ruch
+      - Zaczyna jeść owady i trawi więcej białka
+      - Zaczyna oddychać płucami i pobiera więcej azotu
+    explanation: Amoniak jest bardzo trujący i trzeba go mocno rozcieńczyć. Mocznik szkodzi mniej, więc na jego usunięcie wystarczy mniej wody.
+
+  - id: animal-physiology-32
+    level: 3
+    material: *kijanka
+    question: Platana szponiasta to żaba, która także jako dorosła żyje w wodzie. Jaki związek azotu głównie wydala?
+    answer: amoniak
+    wrong: [mocznik]
+    reason:
+      answer: w wodzie łatwo go rozcieńczyć i usunąć
+      wrong:
+        - przez całe życie pozostaje kijanką
+        - na jego wytworzenie zużywa najwięcej energii
+    explanation: O postaci azotu decyduje dostęp do wody. Platana przechodzi przeobrażenie, a więcej energii kosztuje wytworzenie mocznika.
+
+  - id: animal-physiology-33
+    level: 3
+    material: *kijanka
+    question: Kijance usunięto tarczycę. Jakiego wyniku spodziewasz się po kilku miesiącach?
+    answer: nadal głównie amoniak, bo nie będzie przeobrażenia
+    wrong:
+      - głównie mocznik, bo kijanka i tak stanie się żabą
+      - głównie mocznik, bo przeobrażenie przyspieszy
+      - głównie kwas moczowy, bo zmieni się praca wątroby
+    explanation: Przeobrażenie wywołują hormony tarczycy. Bez nich kijanka rośnie, ale nie zmienia się w żabę i nadal wydala jak zwierzę wodne.
+
+generators:
+  - id: animal-physiology-gills
+    params:
+      w:
+        - 2
+        - 12
+      o:
+        - 2
+        - 4
+      i:
+        - 7
+        - 11
+    compute:
+      W: 10*w
+      r: 10*w*(i - o)
+    question: Przez skrzela ryby przepływa w ciągu godziny **<W> l** wody. Woda dopływająca zawiera **<i> mg** tlenu w litrze, a odpływająca **<o> mg**. Ile mg tlenu ryba pobiera w ciągu godziny?
+    answer: r
+    wrong:
+      - W*i
+      - W*o
+      - W*i + W*o
+      - r/2
+      - r/10
+    option: <value> mg
+    explanation: Z każdego litra ryba pobiera $<i> - <o>$ mg, więc razem $<W> \cdot (<i> - <o>) = <r>$ mg.
+
+  - id: animal-physiology-ratio
+    params:
+      a:
+        - 2
+        - 10
+    compute:
+      S: 6*a*a
+      V: a*a*a
+    question: Zwierzę o prostym kształcie przybliżono sześcianem o krawędzi **<a> cm**. Ile cm² powierzchni ma ten sześcian?
+    answer: S
+    wrong:
+      - V
+      - 4*a*a
+      - a*a
+      - 12*a*a
+      - 6*a*a*a
+    option: <value> cm²
+    explanation: Sześcian ma 6 ścian po $<a> \cdot <a>$ cm². Objętość rośnie szybciej niż powierzchnia, dlatego duże zwierzęta wolniej tracą ciepło na gram ciała.

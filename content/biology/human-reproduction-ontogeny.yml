@@ -1,0 +1,275 @@
+title: Rozmnażanie i rozwój
+description: Hormony cyklu, zapłodnienie, łożysko, badania prenatalne i starzenie.
+icon: 🤰
+
+examples:
+  - title: Kiedy jest owulacja
+    problem: 'Cykl trwa 32 dni. Faza po owulacji ma zwykle około 14 dni. W którym dniu wypada owulacja?'
+    steps:
+      - 'Długość cyklu zmienia się głównie w fazie przed owulacją.'
+      - 'Od długości cyklu odejmujemy 14 dni: $32 - 14 = 18$.'
+      - 'Owulacja wypada około 18. dnia. To tylko szacunek, bo cykle bywają nieregularne.'
+    try:
+      problem: 'Cykl trwa 26 dni. W którym dniu przypada wtedy owulacja?'
+      steps:
+        - 'Faza po owulacji trwa około 14 dni.'
+        - '$26 - 14 = \boxed{?}$'
+      answer: około 12. dnia
+      wrong: [około 14. dnia, około 13. dnia, około 26. dnia]
+      explanation: 'Owulacja „zawsze 14. dnia” to mit. Dotyczy tylko cyklu 28-dniowego.'
+
+tasks:
+  - id: human-reproduction-ontogeny-01
+    level: 1
+    question: Co bezpośrednio wywołuje owulację?
+    answer: nagły wzrost stężenia LH
+    wrong:
+      - nagły spadek stężenia LH
+      - wysokie stężenie progesteronu
+      - złuszczenie błony śluzowej macicy
+    explanation: LH wydziela przysadka. Progesteronu przybywa dopiero po owulacji, gdy działa ciałko żółte.
+
+  - id: human-reproduction-ontogeny-02
+    level: 2
+    question: |-
+      Stężenia hormonów w kolejnych fazach cyklu:
+      faza X: estrogeny rosną, progesteron niski
+      faza Y: progesteron wysoki
+
+      Skąd pochodzi progesteron w fazie Y?
+    answer: z ciałka żółtego
+    wrong:
+      - z dojrzewającego pęcherzyka
+      - z przysadki mózgowej
+      - z błony śluzowej macicy
+    explanation: Po owulacji z resztek pęcherzyka powstaje ciałko żółte. Progesteron przygotowuje macicę na przyjęcie zarodka.
+
+  - id: human-reproduction-ontogeny-03
+    level: 2
+    question: Do zapłodnienia nie doszło i ciałko żółte zanikło. Dlaczego po kilku dniach zaczyna się miesiączka?
+    answer: Spadło stężenie progesteronu
+    wrong:
+      - Wzrosło stężenie progesteronu
+      - Wzrosło stężenie hCG
+      - Spadło stężenie testosteronu
+    explanation: Progesteron podtrzymuje błonę śluzową macicy. Gdy go zabraknie, błona się złuszcza.
+
+  - id: human-reproduction-ontogeny-04
+    level: 2
+    question: Tabletki antykoncepcyjne zawierają syntetyczne estrogeny i progesteron. Dlaczego nie dochodzi do owulacji?
+    answer: Hamują wydzielanie FSH i LH
+    wrong:
+      - Pobudzają wydzielanie FSH i LH
+      - Niszczą komórki jajowe
+      - Zatrzymują plemniki w jajowodzie
+    explanation: 'To sprzężenie zwrotne ujemne: przysadka „widzi” dużo hormonów i nie wysyła sygnału. Takie leki dobiera lekarz.'
+
+  - id: human-reproduction-ontogeny-05
+    level: 1
+    question: Kobiecie z powodu choroby usunięto oba jajowody. Jajniki i macica są zdrowe. Co nie może zajść naturalnie?
+    answer: spotkanie komórki jajowej z plemnikiem
+    wrong:
+      - dojrzewanie komórki jajowej w pęcherzyku
+      - wydzielanie estrogenów i progesteronu
+      - złuszczanie się błony śluzowej macicy
+    explanation: Zapłodnienie zachodzi w jajowodzie. Ciąża jest możliwa dzięki zapłodnieniu in vitro, bo macica przyjmie zarodek.
+
+  - id: human-reproduction-ontogeny-06
+    level: 2
+    question: Test ciążowy z moczu wykrywa hormon hCG. Dlaczego wynik dzień po zapłodnieniu nic nie mówi?
+    answer: Zarodek jeszcze się nie zagnieździł
+    wrong:
+      - Zarodek zużywa cały hormon na wzrost
+      - Hormon hCG powstaje tylko w jajnikach
+      - Hormon hCG pojawia się dopiero przy porodzie
+    explanation: hCG wydzielają komórki, z których powstanie łożysko, a zaczynają to robić około tygodnia po zapłodnieniu. Test ma sens w dniu spodziewanej miesiączki lub później.
+
+  - id: human-reproduction-ontogeny-07
+    level: 1
+    question: Krew matki i płodu się nie mieszają, a mimo to tlen dociera do dziecka. Jak?
+    answer: Dyfunduje przez cienką barierę w łożysku
+    wrong:
+      - Rozpuszcza się w płynie owodniowym i jest połykany
+      - Płynie bezpośrednio z tętnic matki do pępowiny
+      - Powstaje w łożysku z dwutlenku węgla
+    explanation: Naczynia płodu leżą w łożysku tuż obok krwi matki. Przez barierę przechodzą też glukoza, przeciwciała, alkohol i niektóre wirusy.
+
+  - id: human-reproduction-ontogeny-08
+    level: 1
+    question: Płód w macicy otacza błona zwana owodnią, wypełniona płynem. Przed czym go chroni?
+    answer: przed wstrząsami i wyschnięciem
+    wrong:
+      - przed alkoholem z krwi matki
+      - przed przeciwciałami matki
+      - przed niedoborem tlenu
+    explanation: Płyn owodniowy amortyzuje uderzenia i pozwala dziecku się poruszać. Tlen i wiele innych substancji przechodzą przez łożysko.
+
+  - id: human-reproduction-ontogeny-09
+    level: 2
+    question: Hemoglobina płodu wiąże tlen silniej niż hemoglobina matki. Co to umożliwia?
+    answer: pobieranie tlenu z krwi matki
+    wrong:
+      - oddawanie tlenu do krwi matki
+      - pobieranie tlenu z płynu owodniowego
+      - pracę płuc przed porodem
+    explanation: Gdyby oba typy wiązały tlen tak samo, przechodziłoby go przez łożysko za mało.
+
+  - id: human-reproduction-ontogeny-10
+    level: 1
+    question: Jaka ilość alkoholu jest bezpieczna w czasie ciąży?
+    answer: żadna
+    wrong:
+      - lampka wina tygodniowo
+      - niewielka, ale tylko w ostatnim miesiącu
+      - niewielka, jeśli matka dobrze się odżywia
+    explanation: Alkohol przechodzi przez łożysko i uszkadza rozwijający się mózg. Może wywołać płodowy zespół alkoholowy (FAS).
+
+  - id: human-reproduction-ontogeny-11
+    level: 3
+    question: Wady serca powstają najczęściej, gdy szkodliwy czynnik działa w 3-8 tygodniu rozwoju, a rzadko po 20. tygodniu. Dlaczego?
+    answer: Narządy kształtują się właśnie na początku
+    wrong:
+      - Łożysko po 20. tygodniu zatrzymuje wszystkie szkodliwe związki
+      - Serce zaczyna powstawać dopiero po porodzie
+      - Zarodek w pierwszych tygodniach nie ma swojego DNA
+    explanation: Gdy narząd się tworzy, zaburzenie zmienia jego budowę. Później czynniki szkodliwe częściej zaburzają wzrost i pracę narządów.
+
+  - id: human-reproduction-ontogeny-12
+    level: 2
+    question: USG i test z krwi matki wskazały zwiększone ryzyko zespołu Downa u płodu. Które badanie to potwierdzi lub wykluczy?
+    answer: kariotyp komórek płodu z amniopunkcji
+    wrong:
+      - powtórne USG w dziewiątym miesiącu
+      - badanie grupy krwi obojga rodziców
+      - pomiar hCG w moczu matki
+    explanation: Badania przesiewowe oceniają tylko ryzyko. W amniopunkcji pobiera się płyn owodniowy z komórkami płodu i liczy chromosomy.
+
+  - id: human-reproduction-ontogeny-13
+    level: 3
+    question: Wykryto wadę serca płodu już w 20. tygodniu ciąży. Co daje rodzicom i lekarzom taka diagnoza?
+    answer: Poród i leczenie można zaplanować wcześniej
+    wrong:
+      - Wada cofnie się po odstawieniu leków
+      - Wada nie będzie miała wpływu na poród
+      - Kariotyp dziecka można wtedy naprawić
+    explanation: Poród może odbyć się w szpitalu, który od razu zoperuje noworodka. Niektóre wady leczy się nawet przed urodzeniem.
+
+  - id: human-reproduction-ontogeny-23
+    level: 2
+    question: 'Podczas porodu oksytocyna wywołuje skurcze macicy, a skurcze zwiększają wydzielanie oksytocyny. Jakie to sprzężenie zwrotne?'
+    answer: 'dodatnie, bo skutek wzmacnia przyczynę'
+    wrong:
+      - 'ujemne, bo skutek osłabia przyczynę'
+      - 'ujemne, bo hormon przywraca stan wyjściowy'
+      - 'dodatnie, bo skurcze hamują wydzielanie hormonu'
+    explanation: 'Każdy skurcz nasila następne, aż do urodzenia dziecka. Większość hormonów działa odwrotnie, w sprzężeniu ujemnym.'
+
+  - id: human-reproduction-ontogeny-15
+    level: 2
+    question: Osiemnastolatek wyczuł w jądrze twardy, niebolesny guzek. Co powinien zrobić?
+    answer: pójść szybko do lekarza
+    wrong:
+      - poczekać na ból
+      - zażyć antybiotyk na zakażenie
+      - uznać to za objaw dojrzewania
+    explanation: Rak jądra dotyczy głównie młodych mężczyzn i często nie boli. Wcześnie wykryty jest prawie zawsze wyleczalny.
+
+  - id: human-reproduction-ontogeny-16
+    level: 3
+    question: Kobieta z nieleczoną chlamydiozą przez lata nie miała objawów, a teraz nie może zajść w ciążę. Jaki jest najbardziej prawdopodobny mechanizm?
+    answer: Zrosty po zapaleniu zatkały jajowody
+    wrong:
+      - Bakterie zużyły zapas progesteronu
+      - Bakterie zmieniły kariotyp komórek jajowych
+      - Wirus zniszczył przysadkę mózgową
+    explanation: Chlamydioza to choroba bakteryjna, uleczalna antybiotykiem. Zwykle przebiega bez objawów, dlatego po ryzykownym kontakcie warto się zbadać.
+
+  - id: human-reproduction-ontogeny-17
+    level: 2
+    question: Która choroba przenoszona drogą płciową nie poddaje się leczeniu antybiotykami?
+    answer: zakażenie HPV
+    wrong:
+      - kiła
+      - rzeżączka
+      - chlamydioza
+    explanation: HPV to wirus. Kiłę, rzeżączkę i chlamydiozę wywołują bakterie, a pomaga tylko pełna kuracja przepisana przez lekarza, zwykle także u partnera.
+
+  - id: human-reproduction-ontogeny-18
+    level: 2
+    question: U kobiety wykryto rzęsistkowicę, którą wywołuje pierwotniak. Jej partner nie ma żadnych objawów. Co powinien zrobić?
+    answer: leczyć się razem z nią
+    wrong:
+      - czekać na pierwsze objawy
+      - zaszczepić się przeciw rzęsistkowi
+      - zażyć lek przeciwwirusowy
+    explanation: Mężczyźni często zakażają się bezobjawowo i ponownie zarażają partnerkę. Szczepionki nie ma, a prezerwatywa zmniejsza ryzyko.
+
+  - id: human-reproduction-ontogeny-19
+    level: 3
+    question: W pewnym kraju średnia długość życia wzrosła z 70 do 82 lat, a liczba urodzeń spadła. Jaki skutek jest najbardziej prawdopodobny?
+    answer: Wzrośnie liczba chorych na alzheimera
+    wrong:
+      - Zmaleje zapotrzebowanie na opiekę medyczną
+      - Wzrośnie udział dzieci w społeczeństwie
+      - Zmaleje średni wiek mieszkańców
+    explanation: Ryzyko chorób neurodegeneracyjnych, nowotworów i chorób serca rośnie z wiekiem. Aktywność i dobra dieta wydłużają życie w zdrowiu.
+
+  - id: human-reproduction-ontogeny-20
+    level: 2
+    question: Rak jajnika często wykrywa się dopiero w zaawansowanym stadium. Dlaczego?
+    answer: Długo nie daje wyraźnych objawów
+    wrong:
+      - Rozwija się tylko w czasie ciąży
+      - Nie można go zobaczyć w badaniu USG
+      - Wywołuje go HPV, a zakażenia nie da się wykryć
+    explanation: Objawy, na przykład wzdęcia, łatwo zlekceważyć. Dlatego ważne są regularne wizyty u ginekologa, szczególnie gdy choroba była w rodzinie.
+
+  - id: human-reproduction-ontogeny-21
+    level: 2
+    question: 'Jedna linia to LH, a druga to progesteron. Która to progesteron?'
+    figure:
+      alt: 'Linia A jest niska przez cały cykl, z bardzo wąskim i wysokim szczytem około dnia 13. Linia B jest niska do dnia 14, potem rośnie, ma szeroki szczyt około dnia 21 i spada do dnia 28'
+      box: [0, 0, 28, 100]
+      ratio: 0.44
+      step: [7, 0]
+      axes: [dzień cyklu, stężenie]
+      draw:
+        - { line: [[0, 14], [10, 16], [12, 30], [13, 90], [14, 60], [15, 22], [17, 14], [28, 12]] }
+        - { line: [[0, 4], [13, 5], [15, 14], [17, 34], [19, 54], [21, 62], [23, 56], [25, 36], [27, 14], [28, 6]], tone: accent }
+        - { text: [10.8, 80], is: A }
+        - { text: [23.5, 70], is: B }
+    answer: B, bo rośnie dopiero po owulacji
+    wrong: ['A, bo gwałtowny szczyt wywołuje owulację', 'A, bo jest wysoki tuż przed owulacją', 'B, bo jego wzrost wywołuje owulację']
+    explanation: Progesteron wydziela ciałko żółte, które powstaje po owulacji. Gwałtowny szczyt A to LH, które owulację wywołuje.
+
+  - id: human-reproduction-ontogeny-22
+    level: 2
+    question: 'Prostokąty pokazują, kiedy narząd najłatwiej uszkodzić. Co było najbardziej zagrożone, jeśli matka piła alkohol tylko w 10. tygodniu?'
+    figure:
+      alt: 'Okresy wrażliwości w tygodniach rozwoju: serce od 3 do 6, kończyny od 4 do 8, podniebienie od 6 do 9, mózg od 3 do 16'
+      box: [0, 0, 16, 10]
+      ratio: 0.42
+      step: [2, 0]
+      axes: [tydzień rozwoju, '']
+      draw:
+        - { area: [[3, 7.8], [6, 7.8], [6, 9.6], [3, 9.6]], tone: accent }
+        - { area: [[4, 5.4], [8, 5.4], [8, 7.2], [4, 7.2]], tone: accent }
+        - { area: [[6, 3], [9, 3], [9, 4.8], [6, 4.8]], tone: accent }
+        - { area: [[3, 0.6], [16, 0.6], [16, 2.4], [3, 2.4]], tone: accent }
+        - { text: [7.4, 8.7], is: serce }
+        - { text: [10.2, 6.3], is: kończyny }
+        - { text: [11.9, 3.9], is: podniebienie }
+        - { text: [9.5, 1.5], is: mózg }
+    answer: mózg
+    wrong: [serce, kończyny, podniebienie]
+    explanation: W 10. tygodniu trwa tylko okres wrażliwości mózgu. Mózg rozwija się przez całą ciążę, więc żaden jej moment nie jest bezpieczny dla alkoholu.
+
+  - id: human-reproduction-ontogeny-24
+    level: 2
+    question: 'Po zapłodnieniu zarodek dzieli się, wędrując jajowodem. Na jakim etapie rozwoju zagnieżdża się w macicy?'
+    answer: 'blastocysty'
+    wrong:
+      - 'zygoty'
+      - 'moruli'
+      - 'gastruli'
+    explanation: 'Zagnieżdża się około tygodnia po zapłodnieniu. Zygota i morula są jeszcze w drodze, a gastrula powstaje już po zagnieżdżeniu.'

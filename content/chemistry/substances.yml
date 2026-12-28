@@ -1,0 +1,460 @@
+title: Substancje i mieszaniny
+description: Właściwości substancji, metale i niemetale, rozdzielanie mieszanin i gęstość.
+icon: 🔬
+
+examples:
+  - title: Masa z gęstości
+    for: [volume-from-density, substances-density-plot]
+    problem: Jaką masę ma 100 cm³ oleju o gęstości 0,92 g/cm³?
+    steps:
+      - Gęstość 0,92 g/cm³ oznacza, że 1 cm³ oleju ma masę 0,92 g.
+      - 'Mnożymy gęstość przez objętość: $0{,}92 \cdot 100 = 92$ g.'
+    try:
+      problem: Jaką masę ma 200 cm³ etanolu o gęstości 0,79 g/cm³?
+      steps:
+        - 1 cm³ etanolu ma masę 0,79 g.
+        - $0{,}79 \cdot 200 = \boxed{?}$
+      answer: 158 g
+      wrong:
+        - 253 g
+        - 79 g
+        - 15,8 g
+      explanation: $0{,}79 \cdot 200 = 158$. Wynik 253 wychodzi, gdy zamiast mnożyć, podzielimy.
+
+  - title: Rozdzielanie mieszanin
+    for: [substances-11, substances-12, substances-13, substances-14]
+    problem: Jak rozdzielić mieszaninę wody, soli i piasku?
+    steps:
+      - 'Szukamy różnic: sól rozpuszcza się w wodzie, a piasek nie.'
+      - 'Sączymy: piasek zostaje na sączku, a przez sączek przechodzi woda z solą.'
+      - 'Odparowujemy wodę: sól krystalizuje i zostaje w naczyniu.'
+    try:
+      problem: Jak najprościej rozdzielić opiłki żelaza i sproszkowaną siarkę?
+      steps:
+        - 'Szukamy różnicy: żelazo przyciąga magnes, a siarka nie.'
+        - Użyjemy więc $\boxed{?}$
+      answer: magnesu
+      wrong:
+        - sączka
+        - rozdzielacza
+        - chłodnicy
+      explanation: Metodę dobieramy do właściwości, którą składniki się różnią. Tutaj jest to przyciąganie przez magnes.
+
+tasks:
+  - id: substances-01
+    level: 1
+    question: Która z tych cech jest właściwością fizyczną substancji?
+    answer: temperatura topnienia
+    wrong:
+      - zdolność do rdzewienia
+      - palność
+      - reakcja z kwasem
+    explanation: Temperaturę topnienia zmierzysz bez zamiany substancji w inną. Palność i rdzewienie to właściwości chemiczne.
+
+  - id: substances-02
+    level: 2
+    question: 'Masz dwa białe proszki: sól i cukier. Jak rozróżnisz je bezpiecznie w pracowni?'
+    answer: 'Ogrzejesz je: cukier się zwęgli'
+    wrong:
+      - Posmakujesz odrobiny każdego
+      - 'Rozpuścisz je: sól się nie rozpuści'
+      - 'Obejrzysz je: sól jest zawsze bielsza'
+    explanation: Obie substancje są białe i rozpuszczają się w wodzie. W pracowni niczego się nie smakuje.
+
+  - id: substances-03
+    level: 1
+    question: Który z tych metali przyciąga magnes?
+    answer: żelazo
+    wrong:
+      - miedź
+      - cynk
+      - glin
+    explanation: Z codziennych metali magnes przyciąga przede wszystkim żelazo i stal.
+
+  - id: substances-04
+    level: 2
+    question: Dlaczego dna niektórych garnków robi się z miedzi?
+    answer: Miedź dobrze przewodzi ciepło
+    wrong:
+      - Miedź ma niską temperaturę topnienia
+      - Miedź jest najlżejszym metalem
+      - Miedź nie przewodzi prądu
+    explanation: Dzięki temu garnek szybko i równomiernie się nagrzewa.
+
+  - id: substances-05
+    level: 1
+    question: 'Na butelce jest piktogram z płomieniem. Substancja jest:'
+    answer: łatwopalna
+    wrong:
+      - wybuchowa
+      - żrąca
+      - trująca
+    explanation: Taką substancję trzymamy z dala od ognia i źródeł iskier.
+
+  - id: substances-06
+    level: 2
+    question: 'Piktogram pokazuje ciecz, która niszczy dłoń i kawałek metalu. Substancja jest:'
+    answer: żrąca
+    wrong:
+      - łatwopalna
+      - trująca
+      - utleniająca
+    explanation: Przy takiej substancji zakładamy rękawice i okulary ochronne.
+
+  - id: substances-07
+    level: 1
+    question: W którym stanie skupienia substancja ma stałą objętość, ale przyjmuje kształt naczynia?
+    answer: ciekłym
+    wrong:
+      - stałym
+      - gazowym
+      - w każdym
+    explanation: Ciało stałe ma własny kształt, a gaz wypełnia całe naczynie.
+
+  - id: substances-08
+    level: 2
+    question: 'Kropla atramentu sama rozchodzi się w szklance wody. To:'
+    answer: dyfuzja
+    wrong:
+      - sublimacja
+      - krystalizacja
+      - parowanie
+    explanation: Cząsteczki są w ciągłym ruchu, więc obie substancje same się mieszają.
+
+  - id: substances-09
+    level: 2
+    question: Atrament szybciej rozchodzi się w ciepłej wodzie niż w zimnej. Dlaczego?
+    answer: Cząsteczki poruszają się szybciej
+    wrong:
+      - Cząsteczki stają się większe
+      - Ciepła woda ma więcej cząsteczek
+      - Ciepła woda rozkłada atrament
+    explanation: Im wyższa temperatura, tym szybszy ruch cząsteczek i szybsza dyfuzja.
+
+  - id: substances-10
+    level: 1
+    question: Która mieszanina jest jednorodna?
+    answer: woda z rozpuszczoną solą
+    wrong:
+      - woda z olejem
+      - woda z piaskiem
+      - woda z kredą w proszku
+    explanation: W mieszaninie jednorodnej nie widać składników, nawet pod lupą.
+
+  - id: substances-11
+    level: 2
+    question: Czego użyjesz, żeby rozdzielić wodę i olej?
+    answer: rozdzielacza
+    wrong:
+      - krystalizatora
+      - sączka
+      - chłodnicy
+    explanation: Te ciecze się nie mieszają. Woda ma większą gęstość, więc zbiera się na dole i można ją spuścić.
+
+  - id: substances-12
+    level: 2
+    question: Jaka różnica między solą i wodą pozwala rozdzielić je przez destylację?
+    answer: temperatura wrzenia
+    wrong:
+      - gęstość
+      - barwa
+      - wielkość ziaren soli
+    explanation: Woda paruje i skrapla się w osobnym naczyniu, a sól zostaje w kolbie.
+
+  - id: substances-13
+    level: 1
+    question: Woda jest mętna od zawieszonej w niej kredy. Jak otrzymać klarowną wodę?
+    answer: Przesączyć ją
+    wrong:
+      - Dolać do niej wody
+      - Mocniej ją zamieszać
+      - Lekko ją podgrzać
+    explanation: Kreda nie rozpuszcza się w wodzie, więc zostanie na sączku.
+
+  - id: substances-14
+    level: 3
+    question: Z wody morskiej chcesz odzyskać i sól, i czystą wodę. Która metoda to umożliwia?
+    answer: destylacja
+    wrong:
+      - sączenie
+      - odparowanie w otwartym naczyniu
+      - rozdzielacz
+    explanation: Odparowanie w otwartym naczyniu daje sól, ale woda ucieka. Sączek nie zatrzyma rozpuszczonej soli.
+
+  - id: substances-15
+    level: 2
+    question: Czym związek chemiczny różni się od mieszaniny?
+    answer: Ma zawsze ten sam skład
+    wrong:
+      - Można go rozdzielić sączeniem
+      - Zachowuje cechy składników
+      - Zawiera tylko jeden pierwiastek
+    explanation: W wodzie na jeden atom tlenu zawsze przypadają dwa atomy wodoru. Mieszaniny można robić w dowolnych proporcjach.
+
+  - id: substances-16
+    level: 3
+    question: Zmieszane opiłki żelaza i siarkę mocno ogrzano. Powstała czarna substancja, której magnes już nie rozdziela. Co powstało?
+    answer: związek chemiczny
+    wrong:
+      - mieszanina jednorodna
+      - nowy pierwiastek
+      - stop żelaza
+    explanation: Żelazo i siarka połączyły się w siarczek żelaza, który ma inne właściwości niż składniki.
+
+  - id: substances-17
+    level: 1
+    question: W którym zestawie są same metale?
+    answer: magnez, żelazo, miedź
+    wrong:
+      - glin, siarka, cynk
+      - sód, węgiel, srebro
+      - wapń, chlor, ołów
+    explanation: Siarka, węgiel i chlor to niemetale.
+
+  - id: substances-18
+    level: 2
+    question: 'Pierwiastek jest błyszczący, przewodzi prąd i daje się wykuć w cienką blachę. Jest to prawdopodobnie:'
+    answer: cynk
+    wrong:
+      - siarka
+      - fosfor
+      - jod
+    explanation: Połysk, kowalność i przewodzenie prądu to cechy metali. Pozostałe pierwiastki to niemetale.
+
+  - id: substances-19
+    level: 1
+    question: Jaki symbol ma potas?
+    answer: K
+    wrong:
+      - P
+      - Po
+      - Pt
+    explanation: Symbol pochodzi od łacińskiej nazwy kalium. P to fosfor.
+
+  - id: substances-20
+    level: 2
+    question: Który pierwiastek ma symbol Ag?
+    answer: srebro
+    wrong:
+      - złoto
+      - glin
+      - magnez
+    explanation: Symbol pochodzi od łacińskiej nazwy argentum. Glin to Al, a złoto to Au.
+
+  - id: substances-21
+    level: 1
+    question: Kiedy cukier rozpuści się najszybciej?
+    answer: drobny w gorącej wodzie
+    wrong:
+      - drobny w zimnej wodzie
+      - w kostce w gorącej wodzie
+      - w kostce w zimnej wodzie
+    explanation: Rozpuszczanie przyspieszają wysoka temperatura, rozdrobnienie i mieszanie.
+
+  - id: substances-26
+    level: 3
+    question: 'Kulka tonie w oleju o gęstości 0,90 g/cm³, a pływa w wodzie o gęstości 1,00 g/cm³. Jaką może mieć gęstość?'
+    answer: '0,95 g/cm³'
+    wrong:
+      - '0,85 g/cm³'
+      - '1,05 g/cm³'
+      - '1,90 g/cm³'
+    explanation: 'Tonie, więc jest gęstsza od oleju. Pływa, więc ma mniejszą gęstość niż woda.'
+
+  - id: substances-23
+    level: 1
+    question: 'Małe i duże kółka to atomy dwóch pierwiastków. W którym naczyniu jest mieszanina dwóch pierwiastków?'
+    figure:
+      alt: 'Cztery naczynia z cząsteczkami. A: pary małych kółek. B: osobne duże kółka i pary małych. C: pary złożone z dużego i małego kółka. D: pary z dużego i małego kółka oraz pary małych kółek'
+      box: [0, 0, 300, 180]
+      draw:
+        - { line: [[0, 95], [145, 95], [145, 180], [0, 180], [0, 95]] }
+        - { text: [12, 167], is: 'A' }
+        - { line: [[155, 95], [300, 95], [300, 180], [155, 180], [155, 95]] }
+        - { text: [167, 167], is: 'B' }
+        - { line: [[0, 0], [145, 0], [145, 85], [0, 85], [0, 0]] }
+        - { text: [12, 72], is: 'C' }
+        - { line: [[155, 0], [300, 0], [300, 85], [155, 85], [155, 0]] }
+        - { text: [167, 72], is: 'D' }
+        - { circle: [38.42, 154.21, 7] }
+        - { circle: [51.58, 158.99, 7] }
+        - { circle: [79.64, 165.5, 7] }
+        - { circle: [90.36, 156.5, 7] }
+        - { circle: [117.61, 141.22, 7] }
+        - { circle: [122.39, 154.38, 7] }
+        - { circle: [23.42, 125.55, 7] }
+        - { circle: [36.58, 120.77, 7] }
+        - { circle: [65.5, 123.08, 7] }
+        - { circle: [74.5, 133.8, 7] }
+        - { circle: [101.11, 113.14, 7] }
+        - { circle: [114.89, 115.58, 7] }
+        - { circle: [193.42, 154.21, 7] }
+        - { circle: [206.58, 158.99, 7] }
+        - { circle: [36.54, 58.52, 11], fill: true }
+        - { circle: [53.46, 64.68, 7] }
+        - { circle: [193.42, 59.21, 7] }
+        - { circle: [206.58, 63.99, 7] }
+        - { circle: [240, 161, 11], fill: true }
+        - { circle: [78.11, 71.79, 11], fill: true }
+        - { circle: [91.89, 60.21, 7] }
+        - { circle: [233.11, 71.79, 11], fill: true }
+        - { circle: [246.89, 60.21, 7] }
+        - { circle: [272.61, 141.22, 7] }
+        - { circle: [277.39, 154.38, 7] }
+        - { circle: [116.92, 44.34, 11], fill: true }
+        - { circle: [123.08, 61.26, 7] }
+        - { circle: [272.61, 46.22, 7] }
+        - { circle: [277.39, 59.38, 7] }
+        - { circle: [185, 123.16, 11], fill: true }
+        - { circle: [21.54, 31.24, 11], fill: true }
+        - { circle: [38.46, 25.08, 7] }
+        - { circle: [176.54, 31.24, 11], fill: true }
+        - { circle: [193.46, 25.08, 7] }
+        - { circle: [220.5, 123.08, 7] }
+        - { circle: [229.5, 133.8, 7] }
+        - { circle: [64.21, 26.55, 11], fill: true }
+        - { circle: [75.79, 40.33, 7] }
+        - { circle: [220.5, 28.08, 7] }
+        - { circle: [229.5, 38.8, 7] }
+        - { circle: [263, 114.36, 11], fill: true }
+        - { circle: [99.14, 17.8, 11], fill: true }
+        - { circle: [116.86, 20.92, 7] }
+        - { circle: [254.14, 17.8, 11], fill: true }
+        - { circle: [271.86, 20.92, 7] }
+    answer: 'w naczyniu B'
+    wrong: ['w naczyniu A', 'w naczyniu C', 'w naczyniu D']
+    explanation: 'W B każdy pierwiastek występuje osobno. W C różne atomy są połączone, więc to związek chemiczny, a w D związek jest zmieszany z pierwiastkiem.'
+
+  - id: substances-24
+    level: 1
+    question: 'Kółka to cząsteczki tej samej substancji. Jaką przemianę pokazuje rysunek?'
+    figure:
+      alt: 'Dwa naczynia. W pierwszym kółka leżą w równych rzędach i kolumnach. W drugim kółka leżą na dnie blisko siebie, ale bez porządku. Strzałka prowadzi od pierwszego do drugiego'
+      box: [0, 0, 300, 110]
+      draw:
+        - { line: [[0, 105], [0, 0], [120, 0], [120, 105]] }
+        - { line: [[180, 105], [180, 0], [300, 0], [300, 105]] }
+        - { line: [[133, 50], [168, 50]], arrow: true }
+        - { circle: [26, 8.5, 8] }
+        - { circle: [26, 25.5, 8] }
+        - { circle: [26, 42.5, 8] }
+        - { circle: [26, 59.5, 8] }
+        - { circle: [43, 8.5, 8] }
+        - { circle: [43, 25.5, 8] }
+        - { circle: [43, 42.5, 8] }
+        - { circle: [43, 59.5, 8] }
+        - { circle: [60, 8.5, 8] }
+        - { circle: [60, 25.5, 8] }
+        - { circle: [60, 42.5, 8] }
+        - { circle: [60, 59.5, 8] }
+        - { circle: [77, 8.5, 8] }
+        - { circle: [77, 25.5, 8] }
+        - { circle: [77, 42.5, 8] }
+        - { circle: [77, 59.5, 8] }
+        - { circle: [94, 8.5, 8] }
+        - { circle: [94, 25.5, 8] }
+        - { circle: [94, 42.5, 8] }
+        - { circle: [94, 59.5, 8] }
+        - { circle: [189, 9, 8] }
+        - { circle: [207, 12, 8] }
+        - { circle: [225, 8.5, 8] }
+        - { circle: [246, 10, 8] }
+        - { circle: [265, 8.5, 8] }
+        - { circle: [283, 11, 8] }
+        - { circle: [195, 27, 8] }
+        - { circle: [214, 31, 8] }
+        - { circle: [234, 25, 8] }
+        - { circle: [253, 28, 8] }
+        - { circle: [274, 26, 8] }
+        - { circle: [290, 30, 8] }
+        - { circle: [190, 46, 8] }
+        - { circle: [207, 49, 8] }
+        - { circle: [226, 43, 8] }
+        - { circle: [245, 46, 8] }
+        - { circle: [264, 44, 8] }
+        - { circle: [283, 48, 8] }
+        - { circle: [236, 61, 8] }
+        - { circle: [274, 62, 8] }
+    answer: 'topnienie'
+    wrong: ['krzepnięcie', 'parowanie', 'sublimację']
+    explanation: 'Uporządkowane cząsteczki ciała stałego tracą porządek, ale nadal leżą blisko siebie, więc powstała ciecz. W gazie byłyby daleko od siebie.'
+
+  - id: substances-25
+    level: 1
+    question: 'Rysunek pokazuje destylację słonej wody. Gdzie na koniec będzie sól?'
+    figure:
+      alt: 'Zestaw do destylacji. Podgrzewana kolba oznaczona A ma u góry termometr D. Z szyjki kolby odchodzi ukośna chłodnica B, a pod jej końcem stoi zlewka C'
+      box: [0, 0, 300, 185]
+      draw:
+        - { circle: [55, 65, 32] }
+        - { area: [[25, 55], [85, 55], [78, 42], [66, 35], [55, 33], [44, 35], [32, 42]] }
+        - { line: [[46, 96], [46, 150]] }
+        - { line: [[64, 96], [64, 122]] }
+        - { line: [[64, 138], [64, 150]] }
+        - { line: [[46, 150], [64, 150]] }
+        - { line: [[55, 115], [55, 162]] }
+        - { text: [55, 176], is: 'D' }
+        - { line: [[64, 138], [215, 83], [215, 62]] }
+        - { line: [[64, 122], [203, 71], [203, 62]] }
+        - { line: [[98, 138], [188, 105], [178, 68], [88, 101], [98, 138]] }
+        - { text: [150, 138], is: 'B' }
+        - { area: [[45, 8], [65, 8], [55, 28]] }
+        - { text: [55, 72], is: 'A' }
+        - { line: [[180, 55], [180, 5], [238, 5], [238, 55]] }
+        - { area: [[180, 5], [238, 5], [238, 20], [180, 20]] }
+        - { text: [209, 34], is: 'C' }
+    answer: 'w miejscu A'
+    wrong: ['w miejscu B', 'w miejscu C', 'w miejscu D']
+    explanation: 'Woda paruje, skrapla się w chłodnicy B i spływa do naczynia C. Sól nie paruje w tej temperaturze, więc zostaje w kolbie.'
+
+  - id: substances-27
+    level: 2
+    question: 'Metalowy pręt o masie 18 g włożono do 50 cm³ wody w cylindrze i poziom podniósł się do 56,7 cm³. Z czego jest pręt?'
+    answer: 'z glinu, 2,7 g/cm³'
+    wrong: ['z cynku, 7,1 g/cm³', 'z żelaza, 7,9 g/cm³', 'z miedzi, 8,9 g/cm³']
+    explanation: 'Pręt wyparł $56{,}7 - 50 = 6{,}7$ cm³ wody, więc ma gęstość $18 : 6{,}7 \approx 2{,}7$ g/cm³.'
+
+  - id: substances-28
+    level: 2
+    question: 'Otwarto probówkę z bromem. Po kilku minutach czerwonobrunatne pary wypełniły cały cylinder, choć nikt nie mieszał powietrza. O czym to świadczy?'
+    answer: 'cząsteczki są w ciągłym ruchu'
+    wrong: ['brom reaguje z powietrzem', 'cząsteczki bromu się przyciągają', 'brom jest lżejszy od powietrza']
+    explanation: 'To dyfuzja: cząsteczki same mieszają się z cząsteczkami powietrza. Brom jest cięższy od powietrza, a mimo to dociera do góry.'
+
+generators:
+  - id: volume-from-density
+    params:
+      d:
+        - 2
+        - 19
+      V:
+        - 2
+        - 20
+    compute:
+      m: d*V
+    question: Kawałek metalu o gęstości **<d> g/cm³** ma masę **<m> g**. Jaką ma objętość?
+    answer: V
+    wrong:
+      - m - d
+      - V + 1
+      - V - 1
+      - V + 2
+    option: <value> cm³
+    explanation: 'Dzielimy masę przez gęstość: $<m> : <d> = <V>$ cm³.'
+
+  - id: substances-density-plot
+    params: { d: [2, 9] }
+    compute: { m: 4*d }
+    question: 'Wykres pokazuje masę kawałków tego samego metalu o różnej objętości. Jaką gęstość ma ten metal?'
+    figure:
+      alt: 'Wykres masy metalu w zależności od objętości: prosta od zera. Kawałek o objętości 4 cm³ ma masę <m> g'
+      box: [0, 0, 10, 10*d]
+      ratio: 0.48
+      axes: ['cm³', 'g']
+      step: [1, 2*d]
+      draw:
+        - { line: [[0, 0], [10, 10*d]], tone: accent }
+    answer: d
+    wrong: [2*d, 4*d, 10*d, d + 1, d + 2]
+    option: '<value> g/cm³'
+    explanation: 'Odczytaj dowolny punkt: 4 cm³ ma masę <m> g. Gęstość to masa podzielona przez objętość: $<m> : 4 = <d>$ g/cm³.'

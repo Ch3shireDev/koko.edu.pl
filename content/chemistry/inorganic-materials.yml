@@ -1,0 +1,257 @@
+title: Związki nieorganiczne wokół nas
+description: Szkło, skały wapienne, gips, nawozy i twardość wody.
+icon: 🏺
+
+examples:
+  - title: Woda w gipsie
+    for: [inorganic-materials-16, inorganic-materials-25]
+    problem: 'Ogrzany gips krystaliczny zamienia się w gips palony: $2(CaSO_4 \cdot 2H_2O) \rightarrow (CaSO_4)_2 \cdot H_2O + 3H_2O$. Ile gramów wody odda 344 g gipsu (172 g/mol)?'
+    steps:
+      - 'Mole gipsu: $344 : 172 = 2$ mol.'
+      - 'Z równania: 2 mol gipsu oddają 3 mol wody.'
+      - 'Masa wody: $3 \cdot 18 = 54$ g.'
+    try:
+      problem: 'Ile moli wody odda 6 mol gipsu krystalicznego, gdy zamieni się w gips palony?'
+      steps:
+        - 'Z 2 mol gipsu wydzielają się 3 mol wody.'
+        - 'Gipsu jest 3 razy więcej, więc wody jest $3 \cdot 3 = \boxed{?}$'
+      answer: 9 mol
+      wrong: ['3 mol', '6 mol', '12 mol']
+      explanation: '12 mol to cała woda z 6 mol hydratu. W gipsie palonym część wody jednak zostaje.'
+
+  - title: Azot w nawozie
+    for: [nitrogen-in-fertilizer]
+    problem: 'Ile procent azotu zawiera saletra amonowa $NH_4NO_3$ (80 g/mol)? Masa molowa N to 14 g/mol.'
+    steps:
+      - 'We wzorze są 2 atomy azotu: $2 \cdot 14 = 28$ g w 80 g nawozu.'
+      - '$\frac{28}{80} = 35\%$'
+    try:
+      problem: 'Ile procent azotu zawiera siarczan(VI) amonu $(NH_4)_2SO_4$ (132 g/mol)?'
+      steps:
+        - 'We wzorze są 2 atomy azotu: $2 \cdot 14 = 28$ g.'
+        - '$\frac{28}{132}$ to około $\boxed{?}$'
+      answer: 21%
+      wrong: ['11%', '28%', '42%']
+      explanation: 'Wynik 11% wychodzi po policzeniu jednego atomu azotu. Indeks 2 za nawiasem dotyczy całej grupy $NH_4$.'
+
+tasks:
+  - id: inorganic-materials-01
+    level: 2
+    question: 'Którego kwasu NIE wolno trzymać w szklanej butelce, bo reaguje z $SiO_2$?'
+    answer: '$HF$'
+    wrong: ['$HCl$', '$HNO_3$', '$H_2SO_4$']
+    explanation: '$SiO_2 + 4HF \rightarrow SiF_4 + 2H_2O$. Tę reakcję wykorzystuje się do matowienia i zdobienia szkła.'
+
+  - id: inorganic-materials-02
+    level: 1
+    question: 'Ametyst, kryształ górski i ziarna piasku to głównie ten sam minerał. Jaki?'
+    answer: kwarc
+    wrong: ['kalcyt', 'gips', 'diament']
+    explanation: 'Kwarc to krystaliczny $SiO_2$. Barwę ametystu powodują niewielkie domieszki.'
+
+  - id: inorganic-materials-03
+    level: 2
+    question: 'Ogrzewane szkło powoli mięknie i nie ma stałej temperatury topnienia. Dlaczego?'
+    answer: Jest ciałem bezpostaciowym
+    wrong: ['Jest kryształem jonowym', 'Jest mieszaniną stopionych metali', 'Zawiera wodę krystalizacyjną']
+    explanation: 'Atomy w szkle nie tworzą regularnej sieci, więc nie rozpada się ona w jednej temperaturze. Dzięki temu szkło można wydmuchiwać.'
+
+  - id: inorganic-materials-04
+    level: 2
+    question: 'Szkło okienne wytapia się z piasku, wapienia i sody $Na_2CO_3$. Po co dodaje się sodę?'
+    answer: Obniża temperaturę topnienia piasku
+    wrong: ['Nadaje szkłu niebieską barwę', 'Zamienia piasek w czysty krzem', 'Chroni szkło przed działaniem wody']
+    explanation: 'Czysty $SiO_2$ topi się w około 1700 °C. Z dodatkiem sody wystarcza niższa temperatura. Barwę dają tlenki metali.'
+
+  - id: inorganic-materials-05
+    level: 2
+    question: 'Zlewki laboratoryjne robi się ze szkła borokrzemowego. Dlaczego nie pękają przy ogrzewaniu?'
+    answer: Mało się rozszerzają
+    wrong: ['Topią się już w 200 °C', 'Są zrobione z metalu i szkła', 'Mają budowę krystaliczną jak kwarc']
+    explanation: 'Zwykłe szkło przy nierównym ogrzaniu rozszerza się nierówno i pęka. Szkło borokrzemowe rozszerza się znacznie słabiej.'
+
+  - id: inorganic-materials-06
+    level: 1
+    question: 'Czym sprawdzisz, czy płytka jest z marmuru, czy z granitu?'
+    answer: kroplą kwasu solnego
+    wrong: ['kroplą wody wapiennej', 'kroplą fenoloftaleiny', 'kroplą roztworu soli']
+    explanation: 'Marmur to $CaCO_3$, więc się pieni: wydziela się $CO_2$. Granit z kwasem solnym nie reaguje w ten sposób.'
+
+  - id: inorganic-materials-07
+    level: 2
+    question: 'Woda z rozpuszczonym $CO_2$ rozpuszcza wapień i drąży jaskinie. Jaki związek wapnia przechodzi do wody?'
+    answer: '$Ca(HCO_3)_2$'
+    wrong: ['$CaO$', '$CaSO_4$', '$Ca(OH)_2$']
+    explanation: '$CaCO_3 + CO_2 + H_2O \rightarrow Ca(HCO_3)_2$. Wodorowęglan, inaczej niż węglan, rozpuszcza się w wodzie.'
+
+  - id: inorganic-materials-08
+    level: 3
+    question: 'Ze stropu jaskini kapie roztwór $Ca(HCO_3)_2$ i rośnie stalaktyt. Co dzieje się w kropli?'
+    answer: 'Ulatnia się $CO_2$ i wytrąca $CaCO_3$'
+    wrong: ['Ulatnia się $O_2$ i wytrąca $CaO$', 'Pochłania $CO_2$ i wytrąca $CaCO_3$', 'Zamarza woda i wytrąca się $CaSO_4$']
+    explanation: 'To odwrócenie rozpuszczania wapienia: $Ca(HCO_3)_2 \rightarrow CaCO_3 + CO_2 + H_2O$.'
+
+  - id: inorganic-materials-09
+    level: 1
+    question: Które jony powodują twardość wody?
+    answer: '$Ca^{2+}$ i $Mg^{2+}$'
+    wrong: ['$Na^+$ i $K^+$', '$H^+$ i $OH^-$', '$Na^+$ i $Cl^-$']
+    explanation: 'Tworzą trudno rozpuszczalne osady, na przykład kamień kotłowy. Sole sodu i potasu dobrze się rozpuszczają.'
+
+  - id: inorganic-materials-10
+    level: 2
+    question: Które równanie opisuje powstawanie kamienia w czajniku?
+    answer: '$Ca(HCO_3)_2 \rightarrow CaCO_3 + CO_2 + H_2O$'
+    wrong: ['$CaCO_3 + CO_2 + H_2O \rightarrow Ca(HCO_3)_2$', '$CaCO_3 \rightarrow CaO + CO_2$', '$CaO + H_2O \rightarrow Ca(OH)_2$']
+    explanation: 'Gotowanie rozkłada wodorowęglany. Jony $Ca^{2+}$ znikają z wody jako osad, więc twardość przemijająca ustępuje.'
+
+  - id: inorganic-materials-11
+    level: 1
+    question: Czym usuniesz kamień z czajnika?
+    answer: octem
+    wrong: ['wodą z mydłem', 'roztworem sody', 'słoną wodą']
+    explanation: 'Kamień to głównie $CaCO_3$, a węglany reagują z kwasami i przechodzą w rozpuszczalne sole.'
+
+  - id: inorganic-materials-12
+    level: 3
+    question: 'W wodzie jest $CaSO_4$, więc gotowanie nie usuwa jej twardości. Co trzeba dodać, żeby wytrącić jony $Ca^{2+}$?'
+    answer: '$Na_2CO_3$'
+    wrong: ['$NaCl$', '$HNO_3$', '$K_2SO_4$']
+    explanation: '$Ca^{2+} + CO_3^{2-} \rightarrow CaCO_3$. Sam $CaSO_4$ podczas gotowania się nie rozkłada: to twardość trwała.'
+
+  - id: inorganic-materials-13
+    level: 2
+    question: Dlaczego mydło słabo pieni się w twardej wodzie?
+    answer: 'Tworzy osad z jonami $Ca^{2+}$ i $Mg^{2+}$'
+    wrong: ['Utlenia się tlenem z wody', 'Zamienia się w mocną zasadę', 'Łączy się z jonami $Na^+$ w osad']
+    explanation: 'Część mydła zużywa się na osad i nie myje. Zwykłe mydło to sól sodowa, więc jony $Na^+$ mu nie szkodzą.'
+
+  - id: inorganic-materials-14
+    level: 1
+    question: Jaki wzór ma gips krystaliczny, czyli skała gipsowa?
+    answer: '$CaSO_4 \cdot 2H_2O$'
+    wrong: ['$(CaSO_4)_2 \cdot H_2O$', '$CaCO_3 \cdot 2H_2O$', '$CaSO_4$']
+    explanation: '$(CaSO_4)_2 \cdot H_2O$ to gips palony, a $CaSO_4$ to anhydryt.'
+
+  - id: inorganic-materials-15
+    level: 2
+    question: 'Proszek gipsowy wymieszany z wodą po kilkunastu minutach jest twardy, także w wilgotnym powietrzu. Dlaczego?'
+    answer: Gips palony wiąże wodę i powstaje hydrat
+    wrong: ['Gips palony traci wodę i powstaje sól bezwodna', 'Gips palony reaguje z tlenem', 'Woda wyparowuje i zostaje suchy proszek']
+    explanation: 'Powstają splątane kryształki $CaSO_4 \cdot 2H_2O$. To reakcja, a nie wysychanie.'
+
+  - id: inorganic-materials-16
+    level: 3
+    question: 'Jaka liczba powinna stać przed $H_2O$ w równaniu twardnienia gipsu? $(CaSO_4)_2 \cdot H_2O + \boxed{?}H_2O \rightarrow 2(CaSO_4 \cdot 2H_2O)$'
+    answer: '3'
+    wrong: ['1', '2', '4']
+    explanation: 'Po prawej są 4 cząsteczki wody, a jedna jest już w gipsie palonym. Brakuje 3.'
+
+  - id: inorganic-materials-17
+    level: 2
+    question: 'Zaprawa z wapna gaszonego $Ca(OH)_2$ twardnieje na powietrzu i powstaje $CaCO_3$. Który składnik powietrza jest potrzebny?'
+    answer: '$CO_2$'
+    wrong: ['$O_2$', '$N_2$', '$H_2O$']
+    explanation: '$Ca(OH)_2 + CO_2 \rightarrow CaCO_3 + H_2O$. Woda jest tu produktem, dlatego świeże mury są wilgotne.'
+
+  - id: inorganic-materials-18
+    level: 1
+    question: Który nawóz dostarcza roślinom i azotu, i potasu?
+    answer: '$KNO_3$'
+    wrong: ['$NH_4NO_3$', '$KCl$', '$Ca(H_2PO_4)_2$']
+    explanation: 'Widać to we wzorze. $NH_4NO_3$ daje tylko azot, $KCl$ potas, a $Ca(H_2PO_4)_2$ fosfor i wapń.'
+
+  - id: inorganic-materials-19
+    level: 2
+    question: 'Na worku nawozu NPK jest napis „5-10-20”. O czym mówi liczba 20?'
+    answer: o zawartości potasu
+    wrong: ['o zawartości azotu', 'o zawartości fosforu', 'o liczbie składników']
+    explanation: 'Kolejność jest stała: azot N, fosfor P, potas K. Potas podaje się w procentach w przeliczeniu na $K_2O$.'
+
+  - id: inorganic-materials-20
+    level: 2
+    question: Gleba jest zbyt kwaśna. Co zmniejszy jej kwasowość?
+    answer: mielony wapień
+    wrong: ['siarczan(VI) amonu', 'chlorek potasu', 'mielony gips']
+    explanation: '$CaCO_3$ zobojętnia jony $H^+$. Sole amonowe glebę jeszcze zakwaszają.'
+
+  - id: inorganic-materials-21
+    level: 3
+    question: 'Dlaczego nawozu z $NH_4NO_3$ nie rozsiewa się razem z wapnem $Ca(OH)_2$?'
+    answer: Powstaje amoniak i azot ucieka
+    wrong: ['Powstaje wodór i grozi wybuch', 'Powstaje chlor i zatruwa rośliny', 'Powstaje kwas i zakwasza glebę']
+    explanation: 'Zasada wypiera amoniak z soli amonowej: $NH_4^+ + OH^- \rightarrow NH_3 + H_2O$. Rośliny tracą azot, za który płaci rolnik.'
+
+  - id: inorganic-materials-22
+    level: 3
+    question: '10 g skały wapiennej zalano nadmiarem kwasu solnego. Zebrano 1,12 dm³ $CO_2$ (warunki normalne, 22,4 dm³/mol). Ile procent skały stanowi $CaCO_3$ (100 g/mol)?'
+    answer: 50%
+    wrong: ['5%', '25%', '11,2%']
+    explanation: '$1{,}12 : 22{,}4 = 0{,}05$ mol, więc $CaCO_3$ było 5 g, czyli połowa z 10 g.'
+
+  - id: inorganic-materials-23
+    level: 1
+    question: Który nawóz jest naturalny?
+    answer: obornik
+    wrong: ['superfosfat', 'saletra amonowa', 'siarczan(VI) amonu']
+    explanation: 'Obornik powstaje z odchodów zwierząt i ściółki. Pozostałe produkuje się w zakładach chemicznych.'
+
+  - id: inorganic-materials-24
+    level: 2
+    question: 'Ogrzewano szkło i kryształy soli. Który wykres dotyczy szkła?'
+    figure:
+      alt: 'Dwa wykresy temperatury od czasu ogrzewania. A rośnie, potem jest poziomy odcinek i znów rośnie. B rośnie cały czas bez przystanku'
+      box: [0, 0, 10, 10]
+      ratio: 0.6
+      axes: ['czas', 'temperatura']
+      step: [0, 0]
+      draw:
+        - { line: [[0, 1], [3, 5.5], [6, 5.5], [9.4, 9.2]], tone: accent }
+        - { line: [[0, 0.4], [3, 3], [6, 4.7], [10, 6.6]], tone: accent }
+        - { text: [4.5, 6.6], is: 'A' }
+        - { text: [8.6, 4.8], is: 'B' }
+    answer: 'B, bo rośnie bez przystanku'
+    wrong: ['A, bo ma poziomy odcinek', 'B, bo rośnie wolniej', 'A, bo rośnie szybciej']
+    explanation: 'Poziomy odcinek A to topnienie kryształu w stałej temperaturze. Szkło nie ma uporządkowanej budowy, więc mięknie stopniowo.'
+
+  - id: inorganic-materials-25
+    level: 2
+    question: 'Ogrzewano 1 mol gipsu $CaSO_4 \cdot 2H_2O$, czyli 172 g. Ile moli wody (18 g/mol) odparowało do 150 °C?'
+    figure:
+      alt: 'Wykres masy od temperatury. 172 g do 110 stopni, 145 g od 130 do 180 stopni, 136 g powyżej 200 stopni'
+      box: [0, 130, 250, 180]
+      ratio: 0.48
+      axes: ['°C', 'g']
+      step: [50, 5]
+      draw:
+        - { line: [[0, 172], [108, 172], [130, 145], [180, 145], [200, 136], [250, 136]], tone: accent }
+    answer: '1,5 mol'
+    wrong: ['0,5 mol', '1 mol', '2 mol']
+    explanation: 'Masa spadła o $172 - 145 = 27$ g, a $27 : 18 = 1{,}5$ mol. Zostało 0,5 mol wody na mol $CaSO_4$, więc powstał gips palony.'
+
+generators:
+  - id: lime-kiln
+    params: { k: [2, 20] }
+    variants:
+      - { F: CaO, p: '56', o: '44' }
+      - { F: CO_2, p: '44', o: '56' }
+    compute: { m: 100*k, w: p*k }
+    question: 'W piecu wapienniczym rozłożono **<m> kg** $CaCO_3$ na $CaO$ i $CO_2$. Ile powstało $<F>$? Masy molowe: $CaCO_3$ 100, $<F>$ <p> g/mol.'
+    answer: w
+    wrong: [m, o*k, p, w + 10]
+    option: <value> kg
+    explanation: 'Z każdych 100 kg $CaCO_3$ powstaje <p> kg $<F>$, więc $<k> \cdot <p> = <w>$ kg.'
+
+  - id: nitrogen-in-fertilizer
+    params: { k: [2, 10] }
+    variants:
+      - { N: saletry amonowej, p: '35' }
+      - { N: mocznika, p: '46' }
+      - { N: siarczanu(VI) amonu, p: '21' }
+      - { N: saletrzaku, p: '27' }
+    compute: { m: 100*k, w: p*k }
+    question: 'Rolnik rozsiał **<m> kg** <N>. Ten nawóz zawiera <p>% azotu. Ile azotu trafiło na pole?'
+    answer: w
+    wrong: [m - w, p, w + 10, w + p, w - 10]
+    option: <value> kg
+    explanation: 'W 100 kg nawozu jest <p> kg azotu, więc w <m> kg jest $<k> \cdot <p> = <w>$ kg.'

@@ -1,0 +1,341 @@
+title: Siły i ruch
+description: Zasady dynamiki Newtona, ciężar, tarcie i siła wypadkowa.
+icon: 🛷
+requires:
+  - uniform-motion
+
+examples:
+  - title: Druga zasada dynamiki
+    for: [dynamics-11, force, acceleration, dynamics-graph]
+    problem: Na ciało o masie 5 kg działa siła wypadkowa 20 N. Jakie ma przyspieszenie?
+    steps:
+      - 'Przyspieszenie to siła podzielona przez masę: $a = \frac{F}{m}$.'
+      - 'Podstawiamy: $a = \frac{20}{5} = 4$ m/s².'
+    try:
+      problem: Ciało o masie 3 kg ma przyspieszenie 6 m/s². Jaka siła wypadkowa na nie działa?
+      steps:
+        - 'Przekształcamy wzór: $F = m \cdot a$.'
+        - $F = 3 \cdot 6 = \boxed{?}$
+      answer: 18 N
+      wrong:
+        - 2 N
+        - 9 N
+        - 36 N
+      explanation: 'Mnożymy masę przez przyspieszenie: $3 \cdot 6 = 18$ N.'
+
+  - title: Siła wypadkowa
+    for: [dynamics-13, net-force, dynamics-arrows]
+    problem: Na wózek działa 30 N w prawo i 12 N w lewo. Jaka jest siła wypadkowa?
+    steps:
+      - 'Zwroty są przeciwne, więc odejmujemy: $30 - 12 = 18$ N.'
+      - 'Zwrot jest taki jak większej siły: w prawo.'
+    try:
+      problem: Na wózek działa 25 N w prawo i 40 N w lewo. Jaka jest siła wypadkowa?
+      steps:
+        - 'Odejmujemy: $40 - 25 = 15$ N.'
+        - Siła wypadkowa to $\boxed{?}$
+      answer: 15 N w lewo
+      wrong:
+        - 15 N w prawo
+        - 65 N w lewo
+        - 65 N w prawo
+      explanation: Większa siła działa w lewo, więc tam jest zwrócona siła wypadkowa.
+
+tasks:
+  - id: dynamics-01
+    level: 2
+    question: 'Siły działające na ciało się równoważą. Ciało wtedy:'
+    answer: spoczywa lub porusza się jednostajnie po prostej
+    wrong:
+      - zawsze się zatrzymuje, nawet gdy było w ruchu
+      - przyspiesza w stronę większej z tych sił
+      - zawsze spoczywa i nie może się poruszać, dopóki siły działają
+    explanation: To pierwsza zasada dynamiki. Do utrzymania stałej prędkości nie potrzeba siły wypadkowej.
+
+  - id: dynamics-02
+    level: 1
+    question: 'Jednostką siły jest:'
+    answer: niuton
+    wrong:
+      - dżul
+      - wat
+      - paskal
+    explanation: Dżul to jednostka energii i pracy, wat mocy, a paskal ciśnienia.
+
+  - id: dynamics-03
+    level: 2
+    question: 'Stoisz i naciskasz na podłogę siłą 500 N. Podłoga działa na ciebie siłą:'
+    answer: 500 N w górę
+    wrong:
+      - 0 N
+      - 500 N w dół
+      - 1000 N w górę
+    explanation: 'To trzecia zasada dynamiki: siły wzajemnego oddziaływania mają równe wartości i przeciwne zwroty.'
+
+  - id: dynamics-04
+    level: 3
+    question: Czy siły akcji i reakcji się równoważą?
+    answer: false
+    explanation: Mają równe wartości i przeciwne zwroty, ale działają na dwa różne ciała, więc się nie równoważą.
+
+  - id: dynamics-05
+    level: 1
+    question: 'Autobus hamuje, a pasażerowie lecą do przodu. Przyczyną jest:'
+    answer: bezwładność
+    wrong:
+      - siła wyporu
+      - tarcie
+      - grawitacja
+    explanation: Ciała dążą do zachowania dotychczasowej prędkości.
+
+  - id: dynamics-06
+    level: 3
+    question: 'Niuton to inaczej:'
+    answer: $\text{kg} \cdot \frac{\text{m}}{\text{s}^2}$
+    wrong:
+      - $\text{kg} \cdot \frac{\text{m}}{\text{s}}$
+      - $\text{kg} \cdot \frac{\text{m}^2}{\text{s}^2}$
+      - $\frac{\text{kg}}{\text{m}^3}$
+    explanation: Z drugiej zasady dynamiki $F = m \cdot a$, czyli kilogram razy metr na sekundę do kwadratu.
+
+  - id: dynamics-07
+    level: 2
+    question: 'Astronauta ma na Ziemi masę 60 kg. Na Księżycu ma masę:'
+    answer: 60 kg
+    wrong:
+      - 10 kg
+      - 360 kg
+      - 0 kg
+    explanation: Masa jest wszędzie taka sama. Na Księżycu mniejszy jest ciężar.
+
+  - id: dynamics-08
+    level: 1
+    question: 'Pchasz skrzynię po podłodze w prawo. Siła tarcia działająca na skrzynię ma zwrot:'
+    answer: w lewo
+    wrong:
+      - w prawo
+      - w górę
+      - w dół
+    explanation: Tarcie działa przeciwnie do kierunku przesuwania skrzyni.
+
+  - id: dynamics-09
+    level: 1
+    question: Jak zmniejszyć tarcie w łańcuchu roweru?
+    answer: Nasmarować go
+    wrong:
+      - Zwiększyć nacisk na zębatki
+      - Mocniej go naciągnąć
+      - Odtłuścić go i osuszyć
+    explanation: Smar rozdziela trące powierzchnie i zmniejsza tarcie.
+
+  - id: dynamics-10
+    level: 2
+    question: Czy w próżni piórko i młotek upuszczone z tej samej wysokości spadną jednocześnie?
+    answer: true
+    explanation: Bez oporu powietrza wszystkie ciała spadają z takim samym przyspieszeniem. Pokazano to na Księżycu podczas misji Apollo 15.
+
+  - id: dynamics-11
+    level: 2
+    question: 'Ta sama siła działa na ciało o 2 razy większej masie. Przyspieszenie jest:'
+    answer: 2 razy mniejsze
+    wrong:
+      - 2 razy większe
+      - takie samo
+      - 4 razy mniejsze
+    explanation: $a = \frac{F}{m}$, więc przy tej samej sile większa masa oznacza mniejsze przyspieszenie.
+
+  - id: dynamics-12
+    level: 3
+    question: 'Spadochroniarz opada ze stałą prędkością. Siła oporu powietrza jest:'
+    answer: równa ciężarowi
+    wrong:
+      - większa od ciężaru
+      - mniejsza od ciężaru
+      - równa zeru
+    explanation: Stała prędkość oznacza, że siły się równoważą.
+
+  - id: dynamics-13
+    level: 1
+    question: 'Trzy klocki jadą w prawo. Strzałki pokazują wszystkie siły poziome, długość odpowiada wartości. Który klocek ma stałą prędkość?'
+    figure:
+      alt: 'Trzy klocki. Klocek A: strzałka w prawo długości 9 i w lewo długości 5. Klocek B: tylko strzałka w prawo długości 6. Klocek C: strzałki w prawo i w lewo długości 7'
+      box: [0, 0, 30, 11]
+      draw:
+        - { area: [[13, 8.4], [17, 8.4], [17, 10.6], [13, 10.6]] }
+        - { text: [15, 9.5], is: 'A' }
+        - { line: [[17, 9.5], [26, 9.5]], arrow: true, tone: accent }
+        - { line: [[13, 9.5], [8, 9.5]], arrow: true, tone: accent }
+        - { area: [[13, 4.4], [17, 4.4], [17, 6.6], [13, 6.6]] }
+        - { text: [15, 5.5], is: 'B' }
+        - { line: [[17, 5.5], [23, 5.5]], arrow: true, tone: accent }
+        - { area: [[13, 0.4], [17, 0.4], [17, 2.6], [13, 2.6]] }
+        - { text: [15, 1.5], is: 'C' }
+        - { line: [[17, 1.5], [24, 1.5]], arrow: true, tone: accent }
+        - { line: [[13, 1.5], [6, 1.5]], arrow: true, tone: accent }
+    answer: 'C'
+    wrong: ['A', 'B', 'żaden']
+    explanation: 'Na C siły się równoważą, więc jedzie jednostajnie. Klocki A i B przyspieszają, bo mają niezerową siłę wypadkową w prawo.'
+
+  - id: dynamics-14
+    level: 2
+    question: 'Ciało porusza się po prostej. Kiedy siły działające na nie się równoważą?'
+    figure:
+      alt: 'Wykres prędkości od czasu: od 0 do 3 s rośnie od 0 do 6 m/s, od 3 s do 7 s jest stała, od 7 s do 9 s maleje do zera'
+      box: [0, 0, 10, 8]
+      ratio: 0.55
+      step: [1, 2]
+      axes: ['t [s]', 'v [m/s]']
+      draw:
+        - { line: [[0, 0], [3, 6], [7, 6], [9, 0]], tone: accent }
+    answer: 'od 3 s do 7 s'
+    wrong: ['od 0 s do 3 s', 'od 7 s do 9 s', 'przez całe 9 s']
+    explanation: 'Siły się równoważą, gdy prędkość jest stała, czyli na poziomym odcinku. Gdy prędkość się zmienia, siła wypadkowa nie jest zerowa.'
+
+  - id: dynamics-15
+    level: 2
+    question: 'Samochód rusza i w 8 s osiąga prędkość 72 km/h. Jakie ma średnie przyspieszenie?'
+    answer: '2,5 m/s²'
+    wrong: ['5 m/s²', '9 m/s²', '20 m/s²']
+    explanation: '$72$ km/h to $20$ m/s, więc $a = 20 : 8 = 2{,}5$ m/s². Bez zamiany jednostek wychodzi błędne 9.'
+
+  - id: dynamics-16
+    level: 2
+    question: 'Staszek ciągnie linę siłą 200 N w lewo, a Zbyszek 300 N w prawo. Jaka trzecia siła zrównoważy działanie obu?'
+    answer: '100 N w lewo'
+    wrong: ['100 N w prawo', '500 N w lewo', '300 N w lewo']
+    explanation: 'Wypadkowa to 100 N w prawo. Siła równoważąca ma tę samą wartość, ale przeciwny zwrot.'
+
+  - id: dynamics-17
+    level: 2
+    question: 'Kapsuła o masie 6 ton opada na spadochronie ze stałą prędkością 30 km/h. Ile wynosi siła wypadkowa, która na nią działa?'
+    answer: '0 N'
+    wrong: ['60 N', '6000 N', '60 000 N']
+    explanation: 'Prędkość jest stała, więc siły się równoważą. 60 000 N to ciężar kapsuły i równy mu opór powietrza.'
+
+  - id: dynamics-18
+    level: 3
+    question: 'Piłka leci pionowo w górę, a powietrze stawia opór. Jaka jest siła wypadkowa w porównaniu z ciężarem piłki?'
+    answer: 'większa od ciężaru'
+    wrong: ['mniejsza od ciężaru', 'równa ciężarowi', 'równa zeru']
+    explanation: 'W górę leci piłka, więc opór działa w dół, tak jak ciężar. Obie siły się dodają. Przy spadaniu opór działa w górę i wypadkowa jest mniejsza.'
+
+  - id: dynamics-19
+    level: 2
+    question: 'Kropla deszczu zaczyna spadać, a opór powietrza rośnie razem z jej prędkością. Jak zmienia się przyspieszenie kropli?'
+    answer: 'maleje'
+    wrong: ['rośnie']
+    reason:
+      answer: 'siła wypadkowa jest coraz mniejsza'
+      wrong: ['ciężar kropli jest coraz mniejszy', 'opór powietrza jest coraz mniejszy']
+    explanation: 'Ciężar się nie zmienia, a opór rośnie, więc wypadkowa maleje aż do zera. Potem kropla opada ze stałą prędkością.'
+
+  - id: dynamics-20
+    level: 2
+    question: 'Ziemia przyciąga człowieka siłą 700 N. Jaką siłą człowiek przyciąga Ziemię?'
+    answer: 'równą 700 N'
+    wrong: ['mniejszą niż 700 N', 'większą niż 700 N', 'w ogóle nie przyciąga']
+    explanation: 'To para sił akcji i reakcji, więc mają równe wartości. Ziemia prawie nie rusza z miejsca, bo ma ogromną masę.'
+
+  - id: dynamics-21
+    level: 2
+    question: 'Wykres pokazuje prędkość wózków A i B o równych masach. Na który działa większa siła wypadkowa i ile razy?'
+    figure:
+      alt: 'Wykres prędkości od czasu. Linia A rośnie od 0 do 6 m/s w 2 sekundy, a linia B od 0 do 2 m/s w 2 sekundy'
+      box: [0, 0, 4, 7]
+      ratio: 0.6
+      axes: ['t [s]', 'v [m/s]']
+      step: [1, 1]
+      draw:
+        - { line: [[0, 0], [2, 6]], tone: 'accent' }
+        - { line: [[0, 0], [4, 4]] }
+        - { text: [1.5, 6.2], is: 'A' }
+        - { text: [3.6, 4.4], is: 'B' }
+    answer: 'na A, 3 razy'
+    wrong: ['na B, 3 razy', 'na A, 6 razy', 'na oba taka sama']
+    explanation: 'Przyspieszenie A to $6 : 2 = 3$ m/s², a B to $2 : 2 = 1$ m/s². Przy równych masach siła jest proporcjonalna do przyspieszenia.'
+
+generators:
+  - id: force
+    params: { m: [ 2, 20 ], a: [ 2, 9 ] }
+    compute: { F: m*a }
+    question: Ciało o masie **<m> kg** porusza się z przyspieszeniem **<a> m/s²**. Jaka siła wypadkowa na nie działa?
+    answer: F
+    wrong: [ m + a, F + m, F + a, F + 10, F + 1 ]
+    option: <value> N
+    explanation: $F = m \cdot a = <m> \cdot <a> = <F>$ N
+
+  - id: acceleration
+    params: { m: [ 2, 20 ], a: [ 2, 9 ] }
+    compute: { F: m*a }
+    question: Na ciało o masie **<m> kg** działa siła wypadkowa **<F> N**. Jakie ma przyspieszenie?
+    answer: a
+    wrong: [ F - m, a + 1, a - 1, a + 2 ]
+    option: <value> m/s²
+    explanation: $a = \frac{F}{m} = \frac{<F>}{<m>} = <a>$ m/s²
+
+  - id: weight
+    params: { m: [ 2, 90 ] }
+    compute: { F: 10*m }
+    question: Jaki ciężar ma na Ziemi ciało o masie **<m> kg**? Przyjmij $g = 10$ N/kg.
+    answer: F
+    wrong: [ m, 100*m, m + 10, 5*m ]
+    option: <value> N
+    explanation: $Q = m \cdot g = <m> \cdot 10 = <F>$ N
+
+  - id: net-force
+    params: { f: [ 2, 20 ], w: [ 2, 20 ] }
+    compute: { F: f + w, s: F + f }
+    question: Na wózek działa siła **<F> N** w prawo i **<f> N** w lewo. Jaka jest siła wypadkowa?
+    answer: w
+    wrong: [ s, F, w + 1, w + 2 ]
+    option: <value> N w prawo
+    explanation: 'Siły mają przeciwne zwroty, więc odejmujemy: $<F> - <f> = <w>$ N, w stronę większej siły.'
+
+  - id: dynamics-arrows
+    params: { r: [2, 6], l: [1, 5] }
+    require: r - l
+    compute: { w: sqrt((r - l)*(r - l)) }
+    question: 'Na klocek działają dwie siły. Jedna działka to **10 N**. Jaka jest siła wypadkowa?'
+    figure:
+      alt: 'Klocek i dwie strzałki sił w przeciwne strony. Strzałka w prawo ma długość <r> działek, a w lewo <l> działek'
+      box: [0, 0, 30, 7]
+      draw:
+        - { area: [[13, 2], [17, 2], [17, 6], [13, 6]] }
+        - { line: [[17, 4], [17 + 2*r, 4]], arrow: true, tone: accent }
+        - { line: [[13, 4], [13 - 2*l, 4]], arrow: true, tone: accent }
+        - { line: [[19, 2.2], [19, 3]] }
+        - { line: [[11, 2.2], [11, 3]] }
+        - { line: [[21, 2.2], [21, 3]] }
+        - { line: [[9, 2.2], [9, 3]] }
+        - { line: [[23, 2.2], [23, 3]] }
+        - { line: [[7, 2.2], [7, 3]] }
+        - { line: [[25, 2.2], [25, 3]] }
+        - { line: [[5, 2.2], [5, 3]] }
+        - { line: [[27, 2.2], [27, 3]] }
+        - { line: [[3, 2.2], [3, 3]] }
+        - { line: [[29, 2.2], [29, 3]] }
+        - { line: [[1, 2.2], [1, 3]] }
+        - { line: [[17, 2.6], [29, 2.6]] }
+        - { line: [[1, 2.6], [13, 2.6]] }
+    answer: 10*w
+    wrong: [10*(r + l), 10*r, 10*l, w, 10*w + 10]
+    option: '<value> N'
+    explanation: 'Siły mają przeciwne zwroty, więc je odejmujesz: długości strzałek różnią się o <w> dz., a każda działka to 10 N.'
+
+  - id: dynamics-graph
+    params: { m: [1, 8], a: [1, 4] }
+    compute: { v: 2*a, F: m*a }
+    question: 'Wykres pokazuje prędkość wózka o masie **<m> kg**. Jaka siła wypadkowa na niego działa?'
+    figure:
+      alt: 'Wykres prędkości od czasu to prosta od zera. Po 2 s prędkość wynosi <v> m/s'
+      box: [0, 0, 5, 20]
+      ratio: 0.55
+      step: [1, 2]
+      axes: ['t [s]', 'v [m/s]']
+      draw:
+        - { line: [[0, 0], [5, 5*a]], tone: accent }
+        - { dot: [2, v], tone: accent }
+    answer: F
+    wrong: [2*F, 10*F, a, m + a, 5*F]
+    option: '<value> N'
+    explanation: 'Prędkość rośnie o <v> m/s w 2 s, czyli $a = <a>$ m/s². Siła to $<m> \cdot <a> = <F>$ N.'

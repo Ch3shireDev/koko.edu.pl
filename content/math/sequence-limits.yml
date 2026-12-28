@@ -1,0 +1,280 @@
+title: Granice ciągów
+description: Granice i zbieżny szereg geometryczny.
+icon: ♾️
+requires: [sequences]
+
+examples:
+  - title: Granica ilorazu
+    for: [sequence-limits-03, sequence-limits-07, sequence-limits-08, sequence-limits-ratio]
+    problem: 'Oblicz $\lim\limits_{n \to \infty} \frac{6n^2 + n}{2n^2 - 5}$.'
+    steps:
+      - 'Dzielimy licznik i mianownik przez najwyższą potęgę z mianownika, czyli $n^2$: $\frac{6 + \frac{1}{n}}{2 - \frac{5}{n^2}}$.'
+      - 'Ułamki $\frac{1}{n}$ i $\frac{5}{n^2}$ dążą do 0.'
+      - 'Zostaje $\frac{6}{2} = 3$.'
+    try:
+      problem: 'Oblicz $\lim\limits_{n \to \infty} \frac{10n - 3}{5n + 1}$.'
+      steps:
+        - 'Po podzieleniu przez $n$: $\frac{10 - \frac{3}{n}}{5 + \frac{1}{n}}$.'
+        - 'Granica to $\boxed{?}$'
+      answer: '$2$'
+      wrong: ['$10$', '$-3$', '$0$']
+      explanation: 'Liczą się współczynniki przy najwyższej potędze: $10 : 5 = 2$.'
+
+  - title: Suma szeregu geometrycznego
+    for: [sequence-limits-04, sequence-limits-24, sequence-limits-10, sequence-limits-11, sequence-limits-geometric, sequence-limits-zigzag-length]
+    problem: 'Oblicz sumę $12 + 4 + \frac{4}{3} + \ldots$'
+    steps:
+      - 'Iloraz to $q = \frac{4}{12} = \frac{1}{3}$.'
+      - '$|q| < 1$, więc szereg jest zbieżny i ma sumę $\frac{a_1}{1 - q}$.'
+      - '$12 : \left(1 - \frac{1}{3}\right) = 12 : \frac{2}{3} = 18$'
+    try:
+      problem: 'Oblicz sumę $20 + 10 + 5 + \ldots$'
+      steps:
+        - 'Iloraz to $q = \frac{1}{2}$, więc $1 - q = \frac{1}{2}$.'
+        - '$20 : \frac{1}{2} = \boxed{?}$'
+      answer: '$40$'
+      wrong: ['$10$', '$35$', '$30$']
+      explanation: 'Dzielenie przez $\frac{1}{2}$ to mnożenie przez 2. Suma to 40.'
+
+tasks:
+  - id: sequence-limits-23
+    level: 1
+    question: 'Jaką granicę ma ciąg $a_n = (-1)^n$?'
+    answer: 'nie ma granicy'
+    wrong:
+      - '$0$'
+      - '$1$'
+      - '$-1$'
+    explanation: 'Wyrazy na przemian są równe $-1$ i $1$, więc nie zbliżają się do jednej liczby.'
+
+  - id: sequence-limits-02
+    level: 1
+    question: 'Oblicz $\lim\limits_{n \to \infty} \left(\frac{2}{3}\right)^n$.'
+    answer: '$0$'
+    wrong: ['$\frac{2}{3}$', '$1$', '$\infty$']
+    explanation: 'Każde mnożenie przez $\frac{2}{3}$ zmniejsza liczbę. Gdy $|q| < 1$, to $q^n$ dąży do 0.'
+
+  - id: sequence-limits-03
+    level: 1
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{2n^2 - n}{5n^2 + 3}$.'
+    answer: '$\frac{2}{5}$'
+    wrong: ['$\frac{1}{5}$', '$-\frac{1}{3}$', '$0$']
+    explanation: 'Dzielimy przez $n^2$. Zostaje iloraz współczynników przy $n^2$.'
+
+  - id: sequence-limits-04
+    level: 1
+    question: 'Który szereg geometryczny jest zbieżny?'
+    answer: '$8 + 4 + 2 + 1 + \ldots$'
+    wrong: ['$1 + 2 + 4 + 8 + \ldots$', '$3 - 3 + 3 - 3 + \ldots$', '$1 + \frac{3}{2} + \frac{9}{4} + \ldots$']
+    explanation: 'Potrzebne jest $|q| < 1$. Tutaj ilorazy to kolejno $\frac{1}{2}$, 2, $-1$ i $\frac{3}{2}$.'
+
+  - id: sequence-limits-24
+    level: 1
+    question: 'Pierwszy wyraz nieskończonego szeregu geometrycznego to 6, a jego suma to 12. Jaki jest iloraz?'
+    answer: '$\frac{1}{2}$'
+    wrong:
+      - '$2$'
+      - '$\frac{1}{3}$'
+      - '$-\frac{1}{2}$'
+    explanation: 'Z równania $\frac{6}{1 - q} = 12$ mamy $1 - q = \frac{1}{2}$.'
+
+  - id: sequence-limits-06
+    level: 1
+    question: 'Ciąg $(a_n)$ ma granicę 4, a ciąg $(b_n)$ granicę $-2$. Jaka jest granica ciągu $a_n b_n + \frac{a_n}{b_n}$?'
+    answer: '$-10$'
+    wrong: ['$-6$', '$10$', '$-16$']
+    explanation: 'Granice można mnożyć, dzielić i dodawać: $4 \cdot (-2) + \frac{4}{-2} = -8 - 2 = -10$.'
+
+  - id: sequence-limits-07
+    level: 2
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{n + 4}{n^2 + 1}$.'
+    answer: '$0$'
+    wrong: ['$1$', '$4$', '$\infty$']
+    explanation: 'Mianownik rośnie szybciej niż licznik. Po podzieleniu przez $n^2$ licznik dąży do 0.'
+
+  - id: sequence-limits-08
+    level: 2
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{n^2 - 3n}{n + 1}$.'
+    answer: '$\infty$'
+    wrong: ['$1$', '$-3$', '$0$']
+    explanation: 'Po podzieleniu przez $n$ licznik to $n - 3$ i rośnie bez ograniczeń, a mianownik dąży do 1.'
+
+  - id: sequence-limits-09
+    level: 2
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{2^n + 3^n}{3^n + 1}$.'
+    answer: '$1$'
+    wrong: ['$\frac{2}{3}$', '$\frac{5}{3}$', '$2$']
+    explanation: 'Dzielimy przez $3^n$: licznik to $\left(\frac{2}{3}\right)^n + 1$, a mianownik $1 + \frac{1}{3^n}$.'
+
+  - id: sequence-limits-10
+    level: 2
+    question: 'Oblicz sumę szeregu geometrycznego $6 - 2 + \frac{2}{3} - \ldots$'
+    answer: '$\frac{9}{2}$'
+    wrong: ['$9$', '$4$', '$\frac{14}{3}$']
+    explanation: '$q = -\frac{1}{3}$, więc suma to $6 : \frac{4}{3} = \frac{9}{2}$. Wynik 9 wychodzi po zgubieniu minusa.'
+
+  - id: sequence-limits-11
+    level: 2
+    question: 'Który ułamek jest równy $0{,}(45) = 0{,}454545\ldots$?'
+    answer: '$\frac{5}{11}$'
+    wrong: ['$\frac{9}{20}$', '$\frac{4}{9}$', '$\frac{1}{2}$']
+    explanation: 'To szereg o pierwszym wyrazie $\frac{45}{100}$ i ilorazie $\frac{1}{100}$. Suma to $\frac{45}{99} = \frac{5}{11}$.'
+
+  - id: sequence-limits-12
+    level: 2
+    question: 'Dla jakich $x$ szereg $1 + (x - 1) + (x - 1)^2 + \ldots$ jest zbieżny?'
+    answer: '$(0, 2)$'
+    wrong: ['$(-1, 1)$', '$(1, 2)$', '$\langle 0, 2\rangle$']
+    explanation: '$|x - 1| < 1$, czyli $0 < x < 2$. Na końcach iloraz to $-1$ lub 1 i szereg nie jest zbieżny.'
+
+  - id: sequence-limits-13
+    level: 2
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{2n + \sin n}{n}$.'
+    answer: '$2$'
+    wrong: ['$3$', '$\infty$', 'nie istnieje']
+    explanation: '$2 - \frac{1}{n} \le 2 + \frac{\sin n}{n} \le 2 + \frac{1}{n}$. Oba skrajne ciągi dążą do 2, więc środkowy też.'
+
+  - id: sequence-limits-14
+    level: 2
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{(n + 1)^2 - n^2}{n}$.'
+    answer: '$2$'
+    wrong: ['$0$', '$1$', '$\infty$']
+    explanation: '$(n + 1)^2 - n^2 = 2n + 1$, a $\frac{2n + 1}{n}$ dąży do 2.'
+
+  - id: sequence-limits-15
+    level: 2
+    question: 'Ktoś zapisał: $1 + 2 + 4 + \ldots = \frac{1}{1 - 2} = -1$. Na czym polega błąd?'
+    answer: 'Wzór na sumę działa tylko dla $|q| < 1$.'
+    wrong: ['W mianowniku wzoru powinno być $1 + q$.', 'Iloraz tego ciągu to $\frac{1}{2}$, a nie 2.', 'W liczniku wzoru powinno być $q$, a nie $a_1$.']
+    explanation: 'Tutaj $q = 2$, więc sumy częściowe rosną bez ograniczeń, a szereg nie ma skończonej sumy.'
+
+  - id: sequence-limits-25
+    level: 3
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{(n + 1)!}{n \cdot n!}$.'
+    answer: '$1$'
+    wrong:
+      - '$0$'
+      - '$2$'
+      - '$\infty$'
+    explanation: '$(n + 1)! = (n + 1) \cdot n!$, więc zostaje $\frac{n + 1}{n}$, a to dąży do 1.'
+
+  - id: sequence-limits-17
+    level: 3
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{1 + 2 + 3 + \ldots + n}{n^2}$.'
+    answer: '$\frac{1}{2}$'
+    wrong: ['$0$', '$1$', '$\infty$']
+    explanation: 'Licznik to suma ciągu arytmetycznego $\frac{n(n + 1)}{2}$. Liczba składników rośnie, więc nie wolno brać granicy każdego osobno.'
+
+  - id: sequence-limits-18
+    level: 3
+    question: 'Rozwiąż równanie: $1 + x + x^2 + x^3 + \ldots = 4$'
+    answer: '$x = \frac{3}{4}$'
+    wrong: ['$x = \frac{1}{4}$', '$x = \frac{4}{5}$', '$x = -\frac{3}{4}$']
+    explanation: 'Dla $|x| < 1$ mamy $\frac{1}{1 - x} = 4$, więc $1 - x = \frac{1}{4}$. Wynik spełnia warunek $|x| < 1$.'
+
+  - id: sequence-limits-19
+    level: 3
+    question: 'Kwadrat ma bok 4. Łączymy środki jego boków i dostajemy kolejny kwadrat, potem robimy to samo bez końca. Ile wynosi suma pól wszystkich kwadratów?'
+    answer: '$32$'
+    wrong: ['$24$', '$64$', '$\frac{64}{3}$']
+    explanation: 'Każdy kolejny kwadrat ma dwa razy mniejsze pole. Suma to $\frac{16}{1 - \frac{1}{2}} = 32$.'
+
+  - id: sequence-limits-20
+    level: 3
+    question: 'Piłka spada z 10 m i po każdym odbiciu wznosi się na $\frac{3}{5}$ poprzedniej wysokości. Jaką łączną drogę pokona w pionie?'
+    answer: '40 m'
+    wrong: ['25 m', '50 m', '30 m']
+    explanation: 'Po pierwszym spadku każdą wysokość pokonuje dwa razy: $10 + 2 \cdot \frac{6}{1 - \frac{3}{5}} = 10 + 30$.'
+
+  - id: sequence-limits-21
+    level: 2
+    question: 'Na rysunku jest początek wykresu ciągu i jego granica. Który wzór może opisywać ten ciąg?'
+    figure:
+      alt: 'Kolejne punkty mają wysokości 4, 3, około 2,7, 2,5, 2,4 i 2,3. Zbliżają się z góry do poziomej przerywanej linii na wysokości 2'
+      box: [0, 0, 7, 5]
+      axes: [n, a]
+      draw:
+        - { dot: [1, 4], tone: accent }
+        - { dot: [2, 3], tone: accent }
+        - { dot: [3, 2.67], tone: accent }
+        - { dot: [4, 2.5], tone: accent }
+        - { dot: [5, 2.4], tone: accent }
+        - { dot: [6, 2.33], tone: accent }
+        - { line: [[0, 2], [7, 2]], tone: muted, dash: true }
+    answer: '$a_n = \frac{2n + 2}{n}$'
+    wrong: ['$a_n = \frac{2n - 2}{n}$', '$a_n = \frac{n + 3}{n}$', '$a_n = \frac{4}{n}$']
+    explanation: '$a_n = 2 + \frac{2}{n}$ daje 4, 3 i dąży do 2. Ciąg $\frac{n + 3}{n}$ też zaczyna od 4, ale ma granicę 1.'
+
+  - id: sequence-limits-22
+    level: 2
+    question: 'Każdy kolejny kwadrat ma bok dwa razy krótszy, i tak bez końca. Ile wynosi suma pól wszystkich kwadratów?'
+    figure:
+      alt: 'Kwadraty ustawione w rzędzie. Pierwsze trzy mają boki 4, 2 i 1'
+      box: [0, -0.8, 8, 4]
+      draw:
+        - { line: [[0, 0], [4, 0], [4, 4], [0, 4], [0, 0]] }
+        - { line: [[4, 0], [6, 0], [6, 2], [4, 2], [4, 0]] }
+        - { line: [[6, 0], [7, 0], [7, 1], [6, 1], [6, 0]] }
+        - { line: [[7, 0], [7.5, 0], [7.5, 0.5], [7, 0.5], [7, 0]] }
+        - { line: [[7.5, 0], [7.75, 0], [7.75, 0.25], [7.5, 0.25], [7.5, 0]] }
+        - { line: [[7.75, 0], [7.88, 0], [7.88, 0.12], [7.75, 0.12], [7.75, 0]] }
+        - { text: [2, -0.5], is: '4' }
+        - { text: [5, -0.5], is: '2' }
+        - { text: [6.5, -0.5], is: '1' }
+    answer: '$\frac{64}{3}$'
+    wrong: ['$32$', '$21$', '$\frac{32}{3}$']
+    explanation: 'Pola to $16, 4, 1, \ldots$, czyli $q = \frac{1}{4}$, a suma to $16 : \frac{3}{4} = \frac{64}{3}$. Wynik 32 daje błędne $q = \frac{1}{2}$.'
+
+  - id: sequence-limits-26
+    level: 3
+    question: 'Szereg geometryczny jest zbieżny i ma sumę 8, a jego dwa pierwsze wyrazy mają sumę 6. Ile może wynosić iloraz $q$?'
+    answer: '$\frac{1}{2}$ lub $-\frac{1}{2}$'
+    wrong: ['$\frac{1}{4}$ lub $-\frac{1}{4}$', 'tylko $\frac{1}{2}$', 'tylko $\frac{1}{4}$']
+    explanation: '$a_1 = 8(1 - q)$, więc $8(1 - q)(1 + q) = 6$ i $q^2 = \frac{1}{4}$. Oba ilorazy spełniają $|q| < 1$.'
+
+generators:
+  - id: sequence-limits-ratio
+    params: { k: [2, 7], c: [2, 6], b: [1, 9], d: [1, 9] }
+    compute: { a: k*c }
+    question: 'Oblicz $\lim\limits_{n \to \infty} \frac{<a>n + <b>}{<c>n + <d>}$.'
+    answer: k
+    wrong: [a, k + 1, k - 1, c, b]
+    option: '$<value>$'
+    explanation: 'Po podzieleniu przez $n$ wyrazy wolne dążą do 0. Zostaje $\frac{<a>}{<c>} = <k>$.'
+
+  - id: sequence-limits-geometric
+    params: { m: [2, 7], k: [1, 12] }
+    compute: { l: m - 1, a: l*k, s: m*k }
+    question: 'Pierwszy wyraz nieskończonego ciągu geometrycznego to $<a>$, a iloraz $\frac{1}{<m>}$. Ile wynosi suma wszystkich wyrazów?'
+    answer: s
+    wrong: [a*m, a, s + 1, 2*a, s + m]
+    option: '$<value>$'
+    explanation: '$1 - \frac{1}{<m>} = \frac{<l>}{<m>}$, więc suma to $<a> : \frac{<l>}{<m>} = <s>$.'
+
+  - id: sequence-limits-root
+    params: { k: [2, 15] }
+    compute: { b: 2*k }
+    question: 'Oblicz $\lim\limits_{n \to \infty} \left(\sqrt{n^2 + <b>n} - n\right)$.'
+    answer: k
+    wrong: [b, '0', k + 1, 2*b]
+    option: '$<value>$'
+    explanation: 'Po pomnożeniu przez sprzężenie: $\frac{<b>n}{\sqrt{n^2 + <b>n} + n}$. Mianownik zachowuje się jak $2n$, więc granica to $\frac{<b>}{2} = <k>$.'
+
+  - id: sequence-limits-zigzag-length
+    variants:
+      - { p: 2, q: 3 }
+      - { p: 3, q: 4 }
+      - { p: 4, q: 5 }
+    params: { k: [1, 6] }
+    compute: { c: p/q, r: q - p, a: k*q*r, w: k*q*q }
+    question: 'Każdy kolejny odcinek łamanej ma długość $\frac{<p>}{<q>}$ poprzedniego, i tak bez końca. Jaką długość ma cała łamana?'
+    figure:
+      alt: 'Spirala z odcinków, które skręcają pod kątem prostym i są coraz krótsze. Pierwszy odcinek ma długość <a>'
+      box: [-0.12, -0.2*c, 1.12, c + 0.1]
+      draw:
+        - { line: [[0, 0], [1, 0], [1, c], [1 - c*c, c], [1 - c*c, c - c*c*c], [1 - c*c + c*c*c*c, c - c*c*c], [1 - c*c + c*c*c*c, c - c*c*c + c*c*c*c*c], [1 - c*c + c*c*c*c - c*c*c*c*c*c, c - c*c*c + c*c*c*c*c], [1 - c*c + c*c*c*c - c*c*c*c*c*c, c - c*c*c + c*c*c*c*c - c*c*c*c*c*c*c]], tone: accent }
+        - { text: [0.5, -0.13*c], is: '<a>' }
+    answer: w
+    wrong: [a + a*c, w + a, w - a, w - k, a*q]
+    option: '$<value>$'
+    explanation: 'To szereg geometryczny: $a_1 = <a>$, $q = \frac{<p>}{<q>}$. Suma to $<a> : \frac{<r>}{<q>} = <w>$.'

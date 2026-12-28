@@ -1,0 +1,376 @@
+title: Relatywistyka i jądro atomowe
+description: Masa i energia, energia wiązania oraz reakcje jądrowe.
+icon: ⚛️
+requires:
+  - nuclear-physics
+
+examples:
+  - title: Energia wiązania z deficytu masy
+    for: [relativity-nucleus-06, relativity-nucleus-07]
+    problem: Jądro helu ma masę 4,0015 u. Proton ma 1,0073 u, a neutron 1,0087 u. Jaka jest energia wiązania? Przyjmij, że 1 u odpowiada 931 MeV.
+    steps:
+      - 'Osobno dwa protony i dwa neutrony mają $2 \cdot 1{,}0073 + 2 \cdot 1{,}0087 = 4{,}0320$ u.'
+      - 'Deficyt masy: $4{,}0320 - 4{,}0015 = 0{,}0305$ u.'
+      - 'Energia wiązania: $0{,}0305 \cdot 931 \approx 28{,}4$ MeV.'
+    try:
+      problem: Jądro deuteru (proton i neutron) ma masę 2,0136 u. Jaka jest jego energia wiązania?
+      steps:
+        - 'Deficyt masy: $1{,}0073 + 1{,}0087 - 2{,}0136 = 0{,}0024$ u.'
+        - '$0{,}0024 \cdot 931 \approx \boxed{?}$'
+      answer: '2,2 MeV'
+      wrong:
+        - '0,22 MeV'
+        - '1,1 MeV'
+        - '22 MeV'
+      explanation: Wynik 1,1 MeV to energia wiązania na jeden nukleon.
+
+  - title: Rozpad po dowolnym czasie
+    for: [relativity-nucleus-19]
+    problem: Czas połowicznego rozpadu izotopu wynosi 8 dni. Jaka część jąder zostanie po 4 dniach?
+    steps:
+      - 'Prawo rozpadu: $\frac{N}{N_0} = \left(\frac{1}{2}\right)^{\frac{t}{T}}$.'
+      - 'Wykładnik to $\frac{4}{8} = 0{,}5$, czyli pierwiastek.'
+      - '$\sqrt{0{,}5} \approx 0{,}71$, więc zostanie około 71% jąder.'
+    try:
+      problem: Czas połowicznego rozpadu innego izotopu to 6 godzin. Jaka część jąder zostanie po 9 godzinach?
+      steps:
+        - 'Wykładnik: $\frac{9}{6} = 1{,}5$.'
+        - '$\left(\frac{1}{2}\right)^{1{,}5} = 0{,}5 \cdot 0{,}71 \approx \boxed{?}$'
+      answer: '35%'
+      wrong:
+        - '25%'
+        - '38%'
+        - '65%'
+      explanation: Rozpad nie jest liniowy, więc 38%, czyli środek między 50% a 25%, to błąd. Około 65% jąder się rozpadło.
+
+tasks:
+  - id: relativity-nucleus-01
+    level: 1
+    question: 'Rakieta leci w stronę Ziemi z prędkością $0{,}5c$ i wysyła przed siebie błysk światła. Jaką prędkość błysku zmierzy obserwator na Ziemi?'
+    answer: '$c$'
+    wrong:
+      - '$0{,}5c$'
+      - '$1{,}25c$'
+      - '$1{,}5c$'
+    explanation: Prędkość światła w próżni jest taka sama dla każdego obserwatora i nie zależy od ruchu źródła. Zwykłe dodawanie prędkości tu nie działa.
+
+  - id: relativity-nucleus-02
+    level: 1
+    question: 'Jaką energię spoczynkową ma cząstka pyłu o masie $10^{-9}$ kg? Przyjmij $c = 3 \cdot 10^8$ m/s.'
+    answer: '$9 \cdot 10^7$ J'
+    wrong:
+      - '$3 \cdot 10^{-1}$ J'
+      - '$4{,}5 \cdot 10^7$ J'
+      - '$9 \cdot 10^{16}$ J'
+    explanation: '$E_0 = mc^2 = 10^{-9} \cdot 9 \cdot 10^{16} = 9 \cdot 10^7$ J. Wynik o połowę mniejszy pochodzi z pomylenia ze wzorem na energię kinetyczną.'
+
+  - id: relativity-nucleus-03
+    level: 2
+    question: 'Cząstka o masie $m$ porusza się z prędkością $0{,}6c$, więc jej energia całkowita wynosi $\frac{mc^2}{\sqrt{1 - 0{,}6^2}}$. Jaką ma energię kinetyczną?'
+    answer: '$0{,}25mc^2$'
+    wrong:
+      - '$0{,}18mc^2$'
+      - '$0{,}6mc^2$'
+      - '$1{,}25mc^2$'
+    explanation: 'Energia całkowita to $\frac{mc^2}{0{,}8} = 1{,}25mc^2$, a po odjęciu spoczynkowej zostaje $0{,}25mc^2$. Wzór $\frac{mv^2}{2}$ daje $0{,}18mc^2$ i przy takiej prędkości zawodzi.'
+
+  - id: relativity-nucleus-04
+    level: 3
+    question: Energia całkowita protonu w akceleratorze jest 2 razy większa od jego energii spoczynkowej. Jaką ma prędkość?
+    answer: 'około $0{,}87c$'
+    wrong:
+      - 'około $0{,}50c$'
+      - 'około $0{,}71c$'
+      - 'około $0{,}75c$'
+    explanation: '$\sqrt{1 - \frac{v^2}{c^2}} = \frac{1}{2}$, więc $\frac{v^2}{c^2} = \frac{3}{4}$, a $v \approx 0{,}87c$. Liczba 0,75 to kwadrat stosunku prędkości.'
+
+  - id: relativity-nucleus-05
+    level: 2
+    question: Dlaczego żaden akcelerator nie rozpędzi elektronu do prędkości światła?
+    answer: energia elektronu rosłaby bez ograniczeń
+    wrong:
+      - elektron zamieniłby się wtedy w foton
+      - opór powietrza rośnie z prędkością elektronu
+      - elektron traci ładunek przy dużej prędkości
+    explanation: 'Gdy $v$ zbliża się do $c$, mianownik wzoru $E = \frac{mc^2}{\sqrt{1 - \frac{v^2}{c^2}}}$ dąży do zera. Potrzeba byłoby nieskończonej energii.'
+
+  - id: relativity-nucleus-06
+    level: 1
+    question: Deficyt masy pewnego jądra wynosi 0,1 u. Jaka jest jego energia wiązania, jeśli 1 u odpowiada 931 MeV?
+    answer: około 93 MeV
+    wrong:
+      - około 9,3 MeV
+      - około 931 MeV
+      - około 9310 MeV
+    explanation: 'Mnożymy deficyt masy przez energię odpowiadającą 1 u: $0{,}1 \cdot 931 \approx 93$ MeV.'
+
+  - id: relativity-nucleus-07
+    level: 1
+    question: 'Energia wiązania jądra $^{4}_{2}He$ wynosi około 28 MeV. Ile przypada na jeden nukleon?'
+    answer: '7 MeV'
+    wrong:
+      - '4,7 MeV'
+      - '14 MeV'
+      - '112 MeV'
+    explanation: 'Jądro ma 4 nukleony: 2 protony i 2 neutrony, więc $28 : 4 = 7$ MeV.'
+
+  - id: relativity-nucleus-08
+    level: 1
+    question: Które jądra mają największą energię wiązania na jeden nukleon?
+    answer: o liczbie masowej około 60, na przykład żelaza
+    wrong:
+      - najcięższe, na przykład uranu
+      - najlżejsze, na przykład wodoru i helu
+      - wszystkie mają prawie taką samą
+    explanation: Jądra w pobliżu żelaza są związane najmocniej. Dla uranu to około 7,6 MeV, a dla żelaza 8,8 MeV na nukleon.
+
+  - id: relativity-nucleus-09
+    level: 2
+    question: Energia wydziela się i przy rozszczepieniu uranu, i przy syntezie helu. Co łączy te reakcje?
+    answer: produkty mają większą energię wiązania na nukleon niż substraty
+    wrong:
+      - produkty mają mniejszą energię wiązania na nukleon niż substraty
+      - w obu maleje całkowita liczba nukleonów, a z nią masa
+      - w obu z lekkich jąder powstają jądra cięższe
+    explanation: Silniej związane nukleony mają łącznie mniejszą masę, a różnica to wydzielona energia. Liczba nukleonów się nie zmienia.
+
+  - id: relativity-nucleus-26
+    level: 2
+    question: 'Mion żyje średnio 2,2 μs. Pędzący mion z górnych warstw atmosfery dociera jednak do powierzchni Ziemi, choć leci tam dłużej. Jak wyjaśnia to obserwator na Ziemi?'
+    answer: 'Czas mionu płynie wolniej, więc żyje on dłużej'
+    wrong:
+      - 'Czas mionu płynie szybciej, więc żyje on dłużej'
+      - 'Mion leci szybciej niż światło w próżni'
+      - 'Atmosfera zatrzymuje rozpad mionu'
+    explanation: 'To dylatacja czasu. W układzie samego mionu czas życia jest zwykły, ale droga do Ziemi jest skrócona.'
+
+  - id: relativity-nucleus-11
+    level: 2
+    question: Jądro ulega rozpadowi alfa, a potem rozpadowi beta minus. Jak zmieniają się liczba masowa $A$ i liczba atomowa $Z$?
+    answer: '$A$ maleje o 4, $Z$ maleje o 1'
+    wrong:
+      - '$A$ maleje o 4, $Z$ maleje o 2'
+      - '$A$ maleje o 4, $Z$ maleje o 3'
+      - '$A$ maleje o 5, $Z$ maleje o 1'
+    explanation: Rozpad alfa zmniejsza $A$ o 4 i $Z$ o 2, a beta minus zwiększa $Z$ o 1 i nie zmienia $A$.
+
+  - id: relativity-nucleus-12
+    level: 3
+    question: 'Uran $^{238}_{92}U$ po serii rozpadów alfa i beta minus zamienia się w ołów $^{206}_{82}Pb$. Ile jest rozpadów każdego rodzaju?'
+    answer: '8 alfa i 6 beta minus'
+    wrong:
+      - '8 alfa i 10 beta minus'
+      - '6 alfa i 8 beta minus'
+      - '8 alfa i 16 beta minus'
+    explanation: Liczba masowa maleje o 32, więc jest 8 rozpadów alfa. Obniżają one $Z$ o 16, czyli do 76, a 6 rozpadów beta podnosi $Z$ do 82.
+
+  - id: relativity-nucleus-13
+    level: 2
+    question: Spoczywające elektron i pozyton anihilują w próżni. Dlaczego nie może powstać tylko jeden foton?
+    answer: nie byłby zachowany pęd
+    wrong:
+      - nie byłby zachowany ładunek
+      - jeden foton miałby za małą energię
+      - nie byłaby zachowana liczba nukleonów
+    explanation: Początkowy pęd jest równy zeru, a każdy foton ma pęd. Dwa fotony lecą w przeciwne strony i ich pędy się znoszą.
+
+  - id: relativity-nucleus-14
+    level: 2
+    question: Energia spoczynkowa elektronu to 0,511 MeV. Jaką najmniejszą energię musi mieć foton, żeby w pobliżu jądra powstała para elektron i pozyton?
+    answer: około 1,02 MeV
+    wrong:
+      - około 0,26 MeV
+      - około 0,51 MeV
+      - około 2,04 MeV
+    explanation: 'Elektron i pozyton mają równe masy, więc potrzeba $2 \cdot 0{,}511$ MeV. Nadwyżka energii staje się energią kinetyczną.'
+
+  - id: relativity-nucleus-15
+    level: 3
+    question: 'Słońce wysyła w ciągu sekundy $3{,}8 \cdot 10^{26}$ J energii. O ile maleje przez to jego masa w każdej sekundzie? Przyjmij $c = 3 \cdot 10^8$ m/s.'
+    answer: o około 4 mln ton
+    wrong:
+      - o około 4 tys. ton
+      - o około 4 mld ton
+      - o około 4 bln ton
+    explanation: '$\Delta m = \frac{E}{c^2} = \frac{3{,}8 \cdot 10^{26}}{9 \cdot 10^{16}} \approx 4{,}2 \cdot 10^9$ kg, czyli 4,2 mln ton. Dla Słońca to znikomy ułamek masy.'
+
+  - id: relativity-nucleus-16
+    level: 2
+    question: W jądrach masywnych gwiazd synteza daje energię, dopóki powstają pierwiastki nie cięższe od żelaza. Dlaczego dalej już nie?
+    answer: nukleony w jądrach żelaza są związane najsilniej
+    wrong:
+      - jądra żelaza nie mają już neutronów
+      - żelazo jest zbyt ciężkie i opada do środka gwiazdy
+      - jądra żelaza są nietrwałe i od razu się rozpadają
+    explanation: Tworzenie jąder cięższych od żelaza pochłania energię. Gdy jej źródło znika, jądro gwiazdy się zapada i może dojść do wybuchu supernowej.
+
+  - id: relativity-nucleus-17
+    level: 1
+    question: Masywna gwiazda wybuchła jako supernowa. Co może zostać po jej jądrze?
+    answer: gwiazda neutronowa lub czarna dziura
+    wrong:
+      - czerwony olbrzym lub biały karzeł
+      - żółty karzeł taki jak Słońce
+      - planeta skalista z żelaznym rdzeniem
+    explanation: O wyniku decyduje masa zapadającego się jądra. Biały karzeł zostaje po gwiazdach o mniejszej masie, takich jak Słońce.
+
+  - id: relativity-nucleus-18
+    level: 3
+    question: 'Spoczywające jądro radu $^{226}Ra$ rozpada się na radon $^{222}Rn$ i cząstkę α. Jaką część uwolnionej energii kinetycznej unosi cząstka α?'
+    answer: około 98%
+    wrong:
+      - około 2%
+      - około 50%
+      - około 87%
+    explanation: 'Pędy produktów są równe, a $E_k = \frac{p^2}{2m}$, więc energia dzieli się odwrotnie do mas. Cząstka α dostaje $\frac{222}{226} \approx 0{,}98$.'
+
+  - id: relativity-nucleus-19
+    level: 3
+    question: 'W próbce drewna zostało 80% początkowej ilości węgla $^{14}C$. Czas połowicznego rozpadu to 5700 lat. Ile lat ma drewno? Skorzystaj z $\log_2 1{,}25 \approx 0{,}32$.'
+    answer: około 1800
+    wrong:
+      - około 1100
+      - około 2300
+      - około 4600
+    explanation: '$0{,}8 = \left(\frac{1}{2}\right)^{\frac{t}{T}}$, więc $\frac{t}{T} = \log_2 1{,}25 \approx 0{,}32$ i $t \approx 1800$ lat. Rozpad nie jest liniowy, więc proporcja z 50% zawodzi.'
+
+  - id: relativity-nucleus-20
+    level: 2
+    question: Pojedyncze jądro przetrwało już trzy czasy połowicznego rozpadu. Jaka jest szansa, że rozpadnie się w ciągu następnego takiego czasu?
+    answer: '50%'
+    wrong:
+      - '12,5%'
+      - '87,5%'
+      - '93,75%'
+    explanation: 'Jądro się nie starzeje: szansa rozpadu nie zależy od tego, jak długo już istnieje. Wynik 93,75% to szansa liczona od początku dla czterech okresów.'
+
+  - id: relativity-nucleus-21
+    level: 2
+    question: Jądro ulega rozpadowi beta plus. Co dzieje się w jego wnętrzu?
+    answer: proton zamienia się w neutron
+    wrong:
+      - neutron zamienia się w proton
+      - proton opuszcza jądro jako jon wodoru
+      - elektron z powłoki łączy się z protonem
+    explanation: Jądro wysyła przy tym pozyton i neutrino. Liczba masowa się nie zmienia, a liczba atomowa maleje o 1.
+
+  - id: relativity-nucleus-22
+    level: 3
+    question: 'Rozszczepienie 1 kg uranu $^{235}U$ daje około $8 \cdot 10^{13}$ J, a spalenie 1 kg węgla $3 \cdot 10^7$ J. Ile węgla daje tyle energii co 1 kg uranu?'
+    answer: około 2700 ton
+    wrong:
+      - około 2,7 tony
+      - około 270 ton
+      - około 27 000 ton
+    explanation: '$\frac{8 \cdot 10^{13}}{3 \cdot 10^7} \approx 2{,}7 \cdot 10^6$ kg, czyli 2700 ton. To kilkadziesiąt wagonów węgla.'
+
+  - id: relativity-nucleus-23
+    level: 2
+    question: 'Kropka to jądro przed rozpadem. Która strzałka pokazuje rozpad beta minus?'
+    figure:
+      alt: 'Siatka, na osi poziomej liczba neutronów N, na pionowej liczba protonów Z. Z punktu N = 6, Z = 5 strzałka 1 biegnie do N = 5, Z = 6, strzałka 2 do N = 7, Z = 4, strzałka 3 do N = 4, Z = 3, strzałka 4 do N = 5, Z = 5'
+      box: [0, 0, 10, 8]
+      ratio: 0.58
+      axes: ['N', 'Z']
+      draw:
+        - { line: [[6, 5], [5, 6]], arrow: true, tone: accent }
+        - { text: [4.7, 6.5], is: '1' }
+        - { line: [[6, 5], [7, 4]], arrow: true, tone: accent }
+        - { text: [7.35, 3.5], is: '2' }
+        - { line: [[6, 5], [4, 3]], arrow: true, tone: accent }
+        - { text: [3.65, 2.5], is: '3' }
+        - { line: [[6, 5], [5, 5]], arrow: true, tone: accent }
+        - { text: [4.6, 4.75], is: '4' }
+        - { dot: [6, 5] }
+    answer: 'strzałka 1'
+    wrong: ['strzałka 2', 'strzałka 3', 'strzałka 4']
+    explanation: 'Neutron zamienia się w proton, więc $N$ maleje o 1, a $Z$ rośnie o 1. Strzałka 2 to beta plus, a 3 to rozpad alfa.'
+
+  - id: relativity-nucleus-24
+    level: 3
+    question: 'Jądro o liczbie masowej 240 rozszczepia się na dwa jednakowe. Ile energii się wydzieli?'
+    figure:
+      alt: 'Wykres energii wiązania na nukleon od liczby masowej. Krzywa szybko rośnie, ma maksimum około 8,8 MeV przy A = 56 i powoli opada. Dla A = 120 jest 8,5 MeV, a dla A = 240 jest 7,6 MeV'
+      box: [0, 0, 260, 10]
+      ratio: 0.48
+      step: [40, 2]
+      axes: ['A', 'E na nukleon [MeV]']
+      draw:
+        - { line: [[2, 1.1], [4, 7.07], [12, 7.68], [16, 7.98], [24, 8.26], [40, 8.55], [56, 8.79], [75, 8.7], [100, 8.6], [120, 8.5], [150, 8.25], [180, 8], [208, 7.87], [240, 7.6]], tone: accent }
+        - { dot: [120, 8.5] }
+        - { text: [120, 7.2], is: '8,5' }
+        - { dot: [240, 7.6] }
+        - { text: [240, 6.3], is: '7,6' }
+    answer: 'około 216 MeV'
+    wrong: ['około 0,9 MeV', 'około 108 MeV', 'około 1824 MeV']
+    explanation: 'Każdy z 240 nukleonów zyskuje $8{,}5 - 7{,}6 = 0{,}9$ MeV wiązania. Razem to $240 \cdot 0{,}9 = 216$ MeV.'
+
+  - id: relativity-nucleus-25
+    level: 2
+    question: 'Która krzywa pokazuje energię kinetyczną cząstki według teorii względności?'
+    figure:
+      alt: 'Wykres energii kinetycznej od prędkości w jednostkach c. Krzywa 1 rośnie bez ograniczeń, gdy prędkość zbliża się do 1. Krzywa 2 to parabola, która przecina prędkość 1 i biegnie dalej. Krzywa 3 to prosta od zera'
+      box: [0, 0, 1.5, 3]
+      ratio: 0.58
+      step: [1, 1]
+      axes: ['v/c', 'E']
+      draw:
+        - { line: [[0.000, 0.000], [0.100, 0.005], [0.200, 0.021], [0.300, 0.048], [0.400, 0.091], [0.500, 0.155], [0.600, 0.250], [0.700, 0.400], [0.750, 0.512], [0.800, 0.667], [0.850, 0.898], [0.880, 1.105], [0.900, 1.294], [0.920, 1.552], [0.932, 1.759], [0.943, 2.005], [0.952, 2.267], [0.960, 2.571], [0.967, 2.925]], tone: accent }
+        - { line: [[0, 0], [0.05, 0], [0.1, 0.01], [0.15, 0.01], [0.2, 0.02], [0.25, 0.03], [0.3, 0.04], [0.35, 0.06], [0.4, 0.08], [0.45, 0.1], [0.5, 0.12], [0.55, 0.15], [0.6, 0.18], [0.65, 0.21], [0.7, 0.24], [0.75, 0.28], [0.8, 0.32], [0.85, 0.36], [0.9, 0.41], [0.95, 0.45], [1, 0.5], [1.05, 0.55], [1.1, 0.61], [1.15, 0.66], [1.2, 0.72], [1.25, 0.78], [1.3, 0.85], [1.35, 0.91], [1.4, 0.98]] }
+        - { line: [[0, 0], [1.4, 1.9]], tone: muted }
+        - { line: [[1, 0], [1, 3]], tone: muted, dash: true }
+        - { text: [0.85, 2.4], is: '1' }
+        - { text: [1.45, 0.95], is: '2' }
+        - { text: [1.45, 1.95], is: '3' }
+    answer: 'krzywa 1'
+    wrong: ['krzywa 2', 'krzywa 3', 'żadna z nich']
+    explanation: 'Energia rośnie bez ograniczeń, gdy prędkość zbliża się do $c$, więc tej granicy nie da się przekroczyć. Krzywa 2 to klasyczny wzór $\frac{mv^2}{2}$.'
+
+  - id: relativity-nucleus-27
+    level: 3
+    question: 'Cząstka beta ma energię kinetyczną 0,511 MeV, taką samą jak energia spoczynkowa elektronu. Jaką ma prędkość?'
+    answer: '$0{,}87c$'
+    wrong: ['$0{,}50c$', '$0{,}75c$', '$1{,}00c$']
+    explanation: 'Energia całkowita to $2mc^2$, więc $\gamma = 2$. $v = c\sqrt{1 - \frac{1}{4}} \approx 0{,}87c$.'
+
+  - id: relativity-nucleus-28
+    level: 3
+    question: 'Spoczywające jądro rozpada się na cząstkę α i jądro 50 razy cięższe od niej. Ile razy większą energię kinetyczną ma cząstka α?'
+    answer: '50 razy'
+    wrong: ['7 razy', '25 razy', '2500 razy']
+    explanation: 'Pędy są równe i przeciwne, a $E = \frac{p^2}{2m}$. Przy równych pędach energia jest odwrotnie proporcjonalna do masy.'
+
+  - id: relativity-nucleus-29
+    level: 3
+    question: 'W rozpadzie $\beta^-$ jądro neonu $^{23}_{10}Ne$ zamienia się w inne. Co powstaje oprócz elektronu i antyneutrina?'
+    answer: '$^{23}_{11}Na$'
+    wrong: ['$^{23}_{9}F$', '$^{22}_{10}Ne$', '$^{24}_{11}Na$']
+    explanation: 'Neutron zamienia się w proton, więc liczba atomowa rośnie o 1, a masowa zostaje. Pierwiastek numer 11 to sód.'
+
+generators:
+  - id: relativity-nucleus-chain
+    params: { Z: [ 84, 92 ], a: [ 1, 4 ], b: [ 1, 4 ] }
+    compute: { X: Z - 2*a + b, d: 2*a }
+    question: 'Jądro ma liczbę atomową **<Z>**. Ulega kolejnym rozpadom. Liczba rozpadów alfa: **<a>**, beta minus: **<b>**. Jaka jest końcowa liczba atomowa?'
+    answer: X
+    wrong: [ Z - 2*a - b, Z - 2*a, Z + b, Z - 4*a + b ]
+    option: '<value>'
+    explanation: 'Każdy rozpad alfa zmniejsza $Z$ o 2, a beta minus zwiększa o 1: $<Z> - <d> + <b> = <X>$.'
+
+  - id: relativity-nucleus-released
+    params: { s: [ 10, 90 ], q: [ 3, 40 ] }
+    compute: { P: s + q }
+    question: Suma energii wiązania jąder przed reakcją wynosi **<s> MeV**, a po reakcji **<P> MeV**. Ile energii się wydzieliło?
+    answer: q
+    wrong: [ P + s, P, q + 1, q + 2 ]
+    option: <value> MeV
+    explanation: 'Wydziela się przyrost energii wiązania: $<P> - <s> = <q>$ MeV.'
+
+  - id: relativity-nucleus-fission
+    params: { A: [ 135, 145 ], x: [ 2, 4 ] }
+    compute: { B: 236 - A - x, S: 236 - x }
+    question: Jądro $^{235}U$ pochłania neutron i rozszczepia się na dwa jądra o liczbach masowych **<A>** i **<B>**. Ile swobodnych neutronów przy tym powstaje?
+    answer: x
+    wrong: [ x - 1, x + 1, x + 2, x + 3 ]
+    option: '<value>'
+    explanation: 'Razem jest $235 + 1 = 236$ nukleonów, a w jądrach $<A> + <B> = <S>$, więc zostaje $236 - <S> = <x>$.'

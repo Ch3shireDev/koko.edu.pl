@@ -1,0 +1,335 @@
+title: Woda i roztwory
+description: Rozpuszczalność i stężenie procentowe.
+icon: 💧
+requires:
+  - substances
+
+examples:
+  - title: Stężenie procentowe
+    for: [solutions-11, solutions-12, solutions-13, solutions-22, solute-mass, solvent-mass, percent-concentration]
+    problem: W 170 g wody rozpuszczono 30 g cukru. Jakie jest stężenie procentowe roztworu?
+    steps:
+      - 'Masa roztworu to woda i cukier razem: $170 + 30 = 200$ g.'
+      - 'Dzielimy masę cukru przez masę roztworu: $\frac{30}{200} \cdot 100\% = 15\%$.'
+    try:
+      problem: W 40 g wody rozpuszczono 10 g soli. Jakie jest stężenie procentowe roztworu?
+      steps:
+        - 'Masa roztworu: $40 + 10 = 50$ g.'
+        - '$\frac{10}{50} \cdot 100\% = \boxed{?}$'
+      answer: '20%'
+      wrong: ['25%', '10%', '40%']
+      explanation: Dzielimy przez masę całego roztworu. Wynik 25% wychodzi, gdy podzielimy przez masę samej wody.
+
+  - title: Rozpuszczalność
+    for: [solutions-08, solutions-23, solubility-mass, solutions-crystallization-plot]
+    problem: W 20 °C w 100 g wody rozpuszcza się najwyżej 36 g chlorku sodu. Ile rozpuści się w 250 g wody?
+    steps:
+      - '250 g wody to $250 : 100 = 2{,}5$ raza więcej niż 100 g.'
+      - 'Mnożymy: $2{,}5 \cdot 36 = 90$ g.'
+    try:
+      problem: W 20 °C w 100 g wody rozpuszcza się najwyżej 34 g chlorku potasu. Ile rozpuści się w 50 g wody?
+      steps:
+        - 50 g wody to połowa ze 100 g.
+        - '$34 : 2 = \boxed{?}$'
+      answer: '17 g'
+      wrong: ['34 g', '68 g', '50 g']
+      explanation: W mniejszej ilości wody rozpuści się proporcjonalnie mniej substancji.
+
+tasks:
+  - id: solutions-01
+    level: 1
+    question: Co po wymieszaniu z wodą utworzy zawiesinę?
+    answer: kreda w proszku
+    wrong: [sól kuchenna, cukier, ocet spirytusowy]
+    explanation: Ziarna kredy nie rozpuszczają się i po chwili opadają na dno. Pozostałe substancje tworzą roztwory właściwe.
+
+  - id: solutions-02
+    level: 2
+    question: Co tworzy z wodą koloid?
+    answer: żelatyna
+    wrong: [cukier, sól kuchenna, piasek]
+    explanation: Cząstki żelatyny są większe niż w roztworze soli, ale nie opadają na dno jak piasek w zawiesinie.
+
+  - id: solutions-03
+    level: 3
+    question: Dlaczego cząsteczka wody jest polarna, czyli ma dwa bieguny?
+    answer: Tlen silniej przyciąga wspólne elektrony
+    wrong:
+      - Wodór silniej przyciąga wspólne elektrony
+      - Cząsteczka składa się z jonów wodoru i tlenu
+      - Atomy wodoru i tlenu leżą w jednej linii
+    explanation: Przy tlenie gromadzi się ładunek ujemny, a przy atomach wodoru dodatni. Cząsteczka jest zgięta, więc bieguny się nie znoszą.
+
+  - id: solutions-04
+    level: 1
+    question: W 20 °C długo mieszasz sól z wodą, a część soli wciąż leży na dnie. Jaki jest roztwór nad solą?
+    answer: nasycony
+    wrong: [nienasycony, rozcieńczony, koloidalny]
+    explanation: W tej temperaturze nie rozpuści się już więcej soli.
+
+  - id: solutions-05
+    level: 2
+    question: Klarowny roztwór azotanu(V) potasu jest nasycony w 20 °C. Co się stanie, gdy go podgrzejesz?
+    answer: Stanie się roztworem nienasyconym
+    wrong:
+      - Pozostanie nasycony
+      - Wydzielą się z niego kryształy
+      - Wyraźnie wzrośnie jego stężenie
+    explanation: Rozpuszczalność tej soli rośnie z temperaturą, więc w cieplejszej wodzie zmieściłoby się jej więcej.
+
+  - id: solutions-26
+    level: 2
+    question: 'Chcesz otrzymać z gorącego, nasyconego roztworu jeden duży kryształ. Co zrobisz?'
+    answer: 'Zawiesisz mały kryształek i ochłodzisz roztwór powoli'
+    wrong:
+      - 'Wstawisz roztwór do zamrażarki, żeby ostygł szybko'
+      - 'Będziesz stale mieszać roztwór podczas chłodzenia'
+      - 'Dolejesz ciepłej wody i ochłodzisz roztwór powoli'
+    explanation: 'Przy szybkim chłodzeniu i mieszaniu powstaje naraz wiele drobnych kryształów. Dolana woda sprawi, że roztwór nie będzie nasycony.'
+
+  - id: solutions-07
+    level: 3
+    question: W 20 °C w 100 g wody rozpuszcza się najwyżej 36 g chlorku sodu. Jakie jest w przybliżeniu stężenie roztworu nasyconego?
+    answer: '26%'
+    wrong: ['36%', '56%', '64%']
+    explanation: 'Masa roztworu to 136 g, a $\frac{36}{136} \cdot 100\% \approx 26\%$. Rozpuszczalność i stężenie to nie to samo.'
+
+  - id: solutions-08
+    level: 2
+    question: W 20 °C w 100 g wody rozpuszcza się najwyżej 36 g chlorku sodu. Do 200 g wody wsypano 80 g tej soli. Ile się nie rozpuści?
+    answer: '8 g'
+    wrong: ['36 g', '44 g', '72 g']
+    explanation: 'W 200 g wody rozpuści się $2 \cdot 36 = 72$ g, więc na dnie zostanie $80 - 72 = 8$ g.'
+
+  - id: solutions-09
+    level: 2
+    question: Słodzisz herbatę i ją mieszasz. Na co wpływa mieszanie?
+    answer: tylko na to, jak szybko cukier się rozpuści
+    wrong:
+      - na rozpuszczalność cukru w herbacie
+      - na masę powstałego roztworu
+      - na końcowe stężenie cukru
+    explanation: Mieszanie przyspiesza rozpuszczanie. Rozpuszczalność cukru zależy od temperatury.
+
+  - id: solutions-10
+    level: 2
+    question: Dlaczego ciepła woda gazowana szybciej traci bąbelki niż zimna?
+    answer: Gaz gorzej rozpuszcza się w ciepłej wodzie
+    wrong:
+      - Gaz lepiej rozpuszcza się w ciepłej wodzie
+      - W ciepłej wodzie powstaje więcej gazu
+      - W ciepłej wodzie gaz zamienia się w parę
+    explanation: Rozpuszczalność gazów maleje ze wzrostem temperatury, odwrotnie niż większości ciał stałych.
+
+  - id: solutions-11
+    level: 1
+    question: Co zawiera 100 g roztworu soli o stężeniu 5%?
+    answer: 5 g soli i 95 g wody
+    wrong:
+      - 5 g soli i 100 g wody
+      - 95 g soli i 5 g wody
+      - 5 g soli i 105 g wody
+    explanation: Stężenie mówi, ile gramów substancji jest w 100 g całego roztworu, a nie w 100 g wody.
+
+  - id: solutions-12
+    level: 2
+    question: Do 100 g roztworu cukru o stężeniu 20% dolano 100 g wody. Jakie jest teraz stężenie?
+    answer: '10%'
+    wrong: ['5%', '15%', '20%']
+    explanation: 'Cukru nadal jest 20 g, a roztworu już 200 g: $\frac{20}{200} \cdot 100\% = 10\%$.'
+
+  - id: solutions-13
+    level: 3
+    question: Z 200 g roztworu soli o stężeniu 10% odparowano 100 g wody. Jakie jest teraz stężenie?
+    answer: '20%'
+    wrong: ['5%', '10%', '30%']
+    explanation: 'Soli nadal jest 20 g, a roztworu zostało 100 g. Sól nie paruje razem z wodą.'
+
+  - id: solutions-14
+    level: 3
+    question: Zmieszano 100 g roztworu soli o stężeniu 10% i 300 g roztworu o stężeniu 20%. Jakie jest stężenie mieszaniny?
+    answer: '17,5%'
+    wrong: ['15%', '12,5%', '30%']
+    explanation: 'Soli jest $10 + 60 = 70$ g w 400 g roztworu, czyli 17,5%. Średnia 15% byłaby dobra tylko dla równych mas.'
+
+  - id: solutions-15
+    level: 3
+    question: Roztwór o stężeniu 10% ma gęstość 1,1 g/cm³. Ile substancji jest w 200 cm³ tego roztworu?
+    answer: '22 g'
+    wrong: ['2,2 g', '18 g', '20 g']
+    explanation: 'Masa roztworu to $200 \cdot 1{,}1 = 220$ g, a 10% z niej to 22 g. Wynik 20 wychodzi, gdy pominiemy gęstość.'
+
+  - id: solutions-16
+    level: 1
+    question: Co zmniejszy stężenie roztworu soli?
+    answer: dolanie wody
+    wrong: [dosypanie soli, odparowanie części wody, odlanie połowy roztworu]
+    explanation: Tej samej soli jest wtedy w większej masie roztworu. Odlanie połowy nic nie zmienia, bo ubywa i soli, i wody.
+
+  - id: solutions-17
+    level: 2
+    question: Woda morska zawiera średnio 3,5% soli. Ile soli zostanie po odparowaniu 2 kg takiej wody?
+    answer: '70 g'
+    wrong: ['7 g', '35 g', '57 g']
+    explanation: 'Liczymy 3,5% z 2000 g: $0{,}035 \cdot 2000 = 70$ g.'
+
+  - id: solutions-18
+    level: 1
+    question: Litr wody mineralnej A zawiera 200 mg rozpuszczonych soli, a litr wody B 2000 mg. Odparowano po litrze każdej. Ile osadu dała woda B?
+    answer: 10 razy więcej niż A
+    wrong: [10 razy mniej niż A, 100 razy więcej niż A, tyle samo co A]
+    explanation: 'Rozpuszczone sole nie parują: $2000 : 200 = 10$. Podobny osad widać w czajniku.'
+
+  - id: solutions-19
+    level: 3
+    question: Czy każdy roztwór nasycony ma duże stężenie?
+    answer: false
+    explanation: Nasycony znaczy tylko, że więcej się nie rozpuści. Nasycona woda wapienna zawiera mniej niż 0,2% wodorotlenku wapnia.
+
+  - id: solutions-20
+    level: 2
+    question: 'Rozpuszczalność azotanu(V) potasu w 100 g wody: 32 g w 20 °C, 64 g w 40 °C i 110 g w 60 °C. Jaka jest najniższa z tych temperatur, w której 120 g soli rozpuści się w 200 g wody?'
+    answer: '40 °C'
+    wrong: ['20 °C', '60 °C', 'żadna z nich']
+    explanation: 'Na 100 g wody przypada 60 g soli. W 20 °C to za dużo, a w 40 °C rozpuszcza się aż 64 g.'
+
+  - id: solutions-21
+    level: 1
+    question: Która ciecz nie miesza się z wodą?
+    answer: benzyna
+    wrong: [ocet, etanol, sok z cytryny]
+    explanation: Benzyna jest niepolarna, a woda polarna. Benzyna pływa po wodzie jako osobna warstwa.
+
+  - id: solutions-22
+    level: 3
+    question: W 90 g wody rozpuszczono 10 g cukru, a potem jeszcze 10 g. Jakie jest w przybliżeniu stężenie roztworu?
+    answer: '18%'
+    wrong: ['11%', '20%', '22%']
+    explanation: 'Cukru jest 20 g, a roztworu $90 + 20 = 110$ g: $\frac{20}{110} \cdot 100\% \approx 18\%$. Dosypany cukier zwiększa też masę roztworu.'
+
+  - id: solutions-23
+    level: 1
+    question: Wykres pokazuje, ile gramów soli rozpuści się w 100 g wody. Ile azotanu(V) potasu rozpuści się w 40 °C?
+    figure:
+      alt: 'Rozpuszczalność w 100 g wody. Azotan potasu: 32 g w 20 stopniach, 64 g w 40, 110 g w 60. Chlorek sodu: około 37 g w każdej temperaturze'
+      box: [0, 0, 80, 180]
+      ratio: 0.8
+      step: [20, 20]
+      axes: [°C, g]
+      draw:
+        - { line: [[0, 13], [10, 21], [20, 32], [30, 46], [40, 64], [50, 85], [60, 110], [70, 138], [80, 169]], tone: accent }
+        - { line: [[0, 36], [40, 37], [80, 38]] }
+        - { text: [52, 130], is: KNO₃ }
+        - { text: [70, 52], is: NaCl }
+    answer: około 64 g
+    wrong: [około 37 g, około 110 g, około 32 g]
+    explanation: Od 40 na osi temperatury idziesz w górę do krzywej $KNO_3$. Około 37 g to rozpuszczalność $NaCl$.
+
+  - id: solutions-24
+    level: 2
+    question: Wykres pokazuje, ile gramów soli rozpuści się w 100 g wody. W jakiej temperaturze obie sole rozpuszczają się tak samo?
+    figure:
+      alt: 'Rozpuszczalność w 100 g wody. Azotan potasu: 32 g w 20 stopniach, 64 g w 40, 110 g w 60. Chlorek sodu: około 37 g w każdej temperaturze'
+      box: [0, 0, 80, 180]
+      ratio: 0.8
+      step: [20, 20]
+      axes: [°C, g]
+      draw:
+        - { line: [[0, 13], [10, 21], [20, 32], [30, 46], [40, 64], [50, 85], [60, 110], [70, 138], [80, 169]], tone: accent }
+        - { line: [[0, 36], [40, 37], [80, 38]] }
+        - { text: [52, 130], is: KNO₃ }
+        - { text: [70, 52], is: NaCl }
+    answer: około 23 °C
+    wrong: [około 37 °C, około 45 °C, około 60 °C]
+    explanation: Szukasz miejsca, w którym krzywe się przecinają. Liczba 37 to rozpuszczalność w gramach, a nie temperatura.
+
+  - id: solutions-25
+    level: 2
+    question: 'Krzywa to rozpuszczalność soli w 100 g wody, a punkty to ilość dodanej soli. Gdzie roztwór jest nienasycony?'
+    figure:
+      alt: 'Krzywa rozpuszczalności azotanu potasu, rosnąca. Punkty A w 30 stopniach i B w 60 stopniach leżą na krzywej, punkt C w 60 stopniach leży pod nią, a punkt D w 30 stopniach nad nią'
+      box: [0, 0, 80, 180]
+      ratio: 0.5
+      axes: ['°C', 'g']
+      step: [20, 20]
+      draw:
+        - { line: [[0, 13], [10, 21], [20, 32], [30, 46], [40, 64], [50, 85], [60, 110], [70, 138], [80, 169]], tone: accent }
+        - { dot: [30, 46], is: 'A' }
+        - { dot: [60, 110], is: 'B' }
+        - { dot: [60, 50], is: 'C' }
+        - { dot: [30, 90], is: 'D' }
+    answer: 'w punkcie C'
+    wrong: ['w punkcie A', 'w punkcie B', 'w punkcie D']
+    explanation: 'Pod krzywą soli jest mniej, niż może się rozpuścić. Na krzywej roztwór jest nasycony, a nad nią część soli leży na dnie.'
+
+  - id: solutions-27
+    level: 3
+    question: 'Z 600 g roztworu kwasu o stężeniu 8% odparowano wodę, aż stężenie wzrosło do 12%. Ile wody odparowano? Kwas nie paruje.'
+    answer: '200 g'
+    wrong: ['24 g', '48 g', '400 g']
+    explanation: 'Kwasu jest $0{,}08 \cdot 600 = 48$ g i ta masa się nie zmienia. Końcowy roztwór ma $48 : 0{,}12 = 400$ g, więc ubyło 200 g wody.'
+
+  - id: solutions-28
+    level: 2
+    question: 'Do 100 cm³ czystej wody wlano 100 cm³ roztworu o pH 3. Jaki odczyn ma mieszanina?'
+    answer: 'kwasowy, ale pH jest większe niż 3'
+    wrong: ['obojętny, bo pH jest równe 7', 'kwasowy, a pH jest mniejsze niż 3', 'kwasowy, a pH jest równe dokładnie 5']
+    explanation: 'Woda nie zobojętnia kwasu, tylko go rozcieńcza. Jonów $H^+$ jest tyle samo, ale w dwa razy większej objętości, więc pH rośnie do około 3,3.'
+
+generators:
+  - id: solute-mass
+    params: { p: [2, 30], n: [2, 9] }
+    compute: { m: 100*n, s: p*n, w: m - s }
+    question: Ile soli jest w **<m> g** roztworu o stężeniu **<p>%**?
+    answer: s
+    wrong: [p, w, 10*s, s + 5, s + 10]
+    option: <value> g
+    explanation: 'W każdych 100 g roztworu jest $<p>$ g soli, a takich setek jest $<n>$: $<n> \cdot <p> = <s>$ g.'
+
+  - id: solvent-mass
+    params: { p: [2, 30], n: [2, 9] }
+    compute: { m: 100*n, s: p*n, w: m - s }
+    question: Chcesz przygotować **<m> g** roztworu cukru o stężeniu **<p>%**. Ile wody potrzebujesz?
+    answer: w
+    wrong: [m, s, m + s, m - p, w + 10]
+    option: <value> g
+    explanation: 'Cukru trzeba $<n> \cdot <p> = <s>$ g, a wody $<m> - <s> = <w>$ g.'
+
+  - id: solubility-mass
+    variants:
+      - { S: chlorku sodu, R: 36 }
+      - { S: chlorku potasu, R: 34 }
+      - { S: azotanu(V) potasu, R: 32 }
+    params: { k: [1, 12] }
+    compute: { m: 50*k, w: R*k/2 }
+    question: W 20 °C w 100 g wody rozpuszcza się najwyżej **<R> g** <S>. Ile rozpuści się w **<m> g** wody?
+    answer: w
+    wrong: [R, R*k, m, w + 10, w + 4]
+    option: <value> g
+    explanation: 'Układamy proporcję: $\frac{<m>}{100} \cdot <R> = <w>$ g.'
+
+  - id: percent-concentration
+    params: { e: [1, 8], j: [1, 15] }
+    compute: { c: 5*e, m: 20*j, s: e*j, w: m - s }
+    question: W **<w> g** wody rozpuszczono **<s> g** soli. Jakie jest stężenie procentowe roztworu?
+    answer: c
+    wrong: [100 - c, c + 5, 2*c, c + 10, c + 2]
+    option: <value>%
+    explanation: 'Masa roztworu to $<w> + <s> = <m>$ g, a $\frac{<s>}{<m>} \cdot 100\% = <c>\%$.'
+
+  - id: solutions-crystallization-plot
+    params: { p: [2, 5], d: [1, 4] }
+    compute: { q: p + d, r: 10*p, s: 10*q, w: 10*d }
+    question: 'Nasycony roztwór soli w 100 g wody ochłodzono z 60 °C do 20 °C. Ile soli się wydzieliło?'
+    figure:
+      alt: 'Wykres rozpuszczalności w 100 g wody: prosta rosnąca. W 20 stopniach <r> g, w 60 stopniach <s> g'
+      box: [0, 0, 80, 120]
+      ratio: 0.5
+      axes: ['°C', 'g']
+      step: [20, 20]
+      draw:
+        - { line: [[0, 15*p - 5*q], [80, 15*q - 5*p]], tone: accent }
+    answer: 10*d
+    wrong: [s, r, s + r, 10*d + 10, 10*d + 5, 10*d + 20]
+    option: '<value> g'
+    explanation: 'W 60 °C rozpuszcza się <s> g, a w 20 °C <r> g. Reszta wypada z roztworu: $<s> - <r> = <w>$ g.'

@@ -1,0 +1,11 @@
+title: 'Pierwiastki: trudne'
+description: Cała reszta układu okresowego, z lantanowcami i aktynowcami.
+icon: 🛸
+requires:
+  - elements-medium
+
+# Lantanowce, aktynowce i pierwiastki sztuczne przychodzą na końcu (src/content.ts).
+elements: [Sc, V, Ga, Ge, Se, Y, Zr, Nb, Mo, Tc, Ru, Rh, Pd, In, Sb, Te, Hf, Ta, Re, Os, Ir, Tl, Bi, Po, At, Fr,
+  La, Ce, Pr, Nd, Pm, Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, Lu, Ac, Th, Pa, Np, Pu, Am, Cm, Bk, Cf, Es, Fm, Md, No, Lr,
+  Rf, Db, Sg, Bh, Hs, Mt, Ds, Rg, Cn, Nh, Fl, Mc, Lv, Ts, Og]
+cards: [nazwa, miejsce]

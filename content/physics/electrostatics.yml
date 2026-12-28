@@ -1,0 +1,380 @@
+title: Elektrostatyka
+description: Prawo Coulomba, pole elektryczne i kondensator.
+icon: 🎈
+
+examples:
+  - title: Wspólny ładunek
+    for: [electrostatics-02, electrostatics-contact]
+    problem: Dwie jednakowe metalowe kulki mają ładunki +6 nC i −2 nC. Stykasz je i rozsuwasz. Jaki ładunek ma każda?
+    steps:
+      - 'Całkowity ładunek się nie zmienia: $6 + (-2) = 4$ nC.'
+      - 'Kulki są jednakowe, więc dzielą go po równo: $4 : 2 = 2$ nC.'
+    try:
+      problem: Dwie jednakowe metalowe kulki mają ładunki +8 nC i −2 nC. Stykasz je i rozsuwasz. Jaki ładunek ma każda?
+      steps:
+        - 'Całkowity ładunek: $8 + (-2) = 6$ nC.'
+        - 'Każda kulka dostaje połowę: $\boxed{?}$'
+      answer: +3 nC
+      wrong:
+        - +5 nC
+        - +6 nC
+        - −3 nC
+      explanation: Ładunek ujemny odejmujemy od dodatniego. Wynik +5 nC to błąd znaku.
+
+  - title: Prawo Coulomba
+    for: [electrostatics-04, electrostatics-charges-change, electrostatics-coulomb, electrostatics-distance]
+    problem: Ładunki 2 μC i 3 μC są w odległości 0,3 m. Jaką siłą się odpychają? Przyjmij $k = 9 \cdot 10^9$ N·m²/C².
+    steps:
+      - 'Wzór: $F = k\frac{q_1 q_2}{r^2}$, gdzie 1 μC to $10^{-6}$ C.'
+      - 'Licznik: $9 \cdot 10^9 \cdot 2 \cdot 10^{-6} \cdot 3 \cdot 10^{-6} = 0{,}054$.'
+      - 'Mianownik: $0{,}3^2 = 0{,}09$. Siła: $0{,}054 : 0{,}09 = 0{,}6$ N.'
+    try:
+      problem: Ładunki 4 μC i 1 μC są w odległości 0,2 m. Jaką siłą się odpychają?
+      steps:
+        - 'Licznik: $9 \cdot 10^9 \cdot 4 \cdot 10^{-6} \cdot 1 \cdot 10^{-6} = 0{,}036$.'
+        - 'Mianownik to kwadrat odległości: $0{,}2^2 = 0{,}04$.'
+        - '$0{,}036 : 0{,}04 = \boxed{?}$'
+      answer: 0,9 N
+      wrong:
+        - 0,18 N
+        - 0,036 N
+        - 9 N
+      explanation: Wynik 0,18 N wychodzi, gdy zapomnisz podnieść odległość do kwadratu.
+
+tasks:
+  - id: electrostatics-01
+    level: 1
+    question: Pocierasz szklaną laskę jedwabiem. Laska ma teraz ładunek +5 nC. Jaki ładunek ma jedwab, jeśli na początku oba ciała były obojętne?
+    answer: −5 nC
+    wrong:
+      - +5 nC
+      - 0 nC
+      - −10 nC
+    explanation: Całkowity ładunek był zerem i nadal jest zerem. Elektrony przeszły ze szkła na jedwab.
+
+  - id: electrostatics-02
+    level: 2
+    question: Dotykasz obojętną metalową kulką drugiej, naelektryzowanej dodatnio. Co się dzieje?
+    answer: Elektrony przechodzą na kulkę naelektryzowaną
+    wrong:
+      - Protony przechodzą na kulkę obojętną
+      - Elektrony przechodzą na kulkę obojętną
+      - Protony przechodzą na kulkę naelektryzowaną
+    explanation: W metalu poruszają się tylko elektrony, a dodatnia kulka je przyciąga. Obie kulki są potem dodatnie.
+
+  - id: electrostatics-23
+    level: 2
+    question: 'Zbliżasz do elektroskopu naelektryzowaną pałeczkę, ale go nie dotykasz. Listki się rozchylają. Co się stanie, gdy odsuniesz pałeczkę?'
+    answer: 'listki opadną'
+    wrong:
+      - 'listki pozostaną rozchylone'
+      - 'listki rozchylą się mocniej'
+      - 'listki skleją się na stałe'
+    explanation: 'Ładunki w elektroskopie tylko się przesunęły, a jego całkowity ładunek nadal wynosi zero. Bez pałeczki wracają na miejsca.'
+
+  - id: electrostatics-04
+    level: 3
+    question: 'Odległość między dwoma ładunkami zmalała 2 razy i jeden z ładunków też zmalał 2 razy. Siła między nimi:'
+    answer: wzrosła 2 razy
+    wrong:
+      - wzrosła 4 razy
+      - zmalała 2 razy
+      - nie zmieniła się
+    explanation: Mniejsza odległość zwiększa siłę 4 razy, a mniejszy ładunek zmniejsza ją 2 razy.
+
+  - id: electrostatics-05
+    level: 2
+    question: Obok siebie są ładunki 1 μC i 10 μC. Na który działa większa siła elektryczna?
+    answer: na oba działa siła o tej samej wartości
+    wrong:
+      - na mniejszy, siła jest 10 razy większa
+      - na większy, siła jest 10 razy większa
+      - na mniejszy, siła jest 100 razy większa
+    explanation: Prawo Coulomba daje jedną wartość siły dla obu ładunków. To także trzecia zasada dynamiki.
+
+  - id: electrostatics-06
+    level: 1
+    question: Jak wyglądają linie pola elektrycznego wokół samotnej dodatniej kulki?
+    answer: proste biegnące od kulki
+    wrong:
+      - proste biegnące do kulki
+      - okręgi ze środkiem w kulce
+      - proste równoległe do siebie
+    explanation: Linie pokazują kierunek siły działającej na ładunek dodatni, a kulka taki ładunek odpycha.
+
+  - id: electrostatics-07
+    level: 2
+    question: 'Elektron znalazł się w polu elektrycznym, którego linie biegną w prawo. Siła elektryczna działa na niego:'
+    answer: w lewo
+    wrong:
+      - w prawo
+      - prostopadle do linii pola
+      - tylko wtedy, gdy elektron się porusza
+    explanation: Linie pola wskazują siłę na ładunek dodatni. Elektron ma ładunek ujemny, więc siła jest odwrotna.
+
+  - id: electrostatics-08
+    level: 1
+    question: Gdzie pole elektryczne jest prawie jednorodne?
+    answer: między równoległymi płytami +Q i −Q
+    wrong:
+      - wokół małej naelektryzowanej kulki
+      - w pobliżu ostrza naelektryzowanej igły
+      - między dwiema małymi kulkami +Q i −Q
+    explanation: Między dużymi płytami linie pola są równoległe i jednakowo gęste, więc siła jest wszędzie taka sama.
+
+  - id: electrostatics-09
+    level: 1
+    question: Na rysunku pola elektrycznego w miejscu A linie są gęste, a w miejscu B rzadkie. Co z tego wynika?
+    answer: w A pole jest silniejsze niż w B
+    wrong:
+      - w A pole jest słabsze niż w B
+      - w A ładunek jest ujemny, a w B dodatni
+      - w A i B pole jest jednakowe
+    explanation: Gęstość linii pokazuje, jak silne jest pole. O znaku ładunku mówi zwrot linii.
+
+  - id: electrostatics-10
+    level: 3
+    question: 'Mały ładunek przesuwasz od jednej płyty naładowanego kondensatora płaskiego do drugiej. Siła, którą działa na niego pole między płytami:'
+    answer: cały czas ma tę samą wartość
+    wrong:
+      - maleje, bo oddala się od pierwszej płyty
+      - rośnie, bo zbliża się do drugiej płyty
+      - w połowie drogi jest równa zeru
+    explanation: Pole między płytami jest jednorodne. Osłabienie wpływu jednej płyty wyrównuje bliskość drugiej.
+
+  - id: electrostatics-11
+    level: 2
+    question: Podczas burzy siedzisz w samochodzie z metalową karoserią i zamkniętymi oknami. Co cię chroni?
+    answer: Metalowa karoseria, po której spływa ładunek
+    wrong:
+      - Gumowe opony, które izolują auto od ziemi
+      - Szyby, które nie przewodzą prądu
+      - Lakier, który odpycha pioruny
+    explanation: Ładunek płynie po zewnętrznej stronie metalu, a do środka pole prawie nie wnika. Opony nie zatrzymają pioruna.
+
+  - id: electrostatics-12
+    level: 1
+    question: Kondensator jest naładowany. Jakie ładunki mają jego okładki?
+    answer: $+Q$ i $-Q$
+    wrong:
+      - $+Q$ i $+Q$
+      - $+2Q$ i $-Q$
+      - $+Q$ i $0$
+    explanation: Okładki mają ładunki o równych wartościach i przeciwnych znakach, więc cały kondensator jest obojętny.
+
+  - id: electrostatics-13
+    level: 2
+    question: Po co w lampie błyskowej aparatu jest kondensator?
+    answer: Szybko oddaje energię zebraną wcześniej z baterii
+    wrong:
+      - Zwiększa całkowitą energię pobraną z baterii
+      - Zamienia prąd stały z baterii na przemienny
+      - Ogranicza prąd, żeby lampa się nie przegrzała
+    explanation: Bateria ładuje go kilka sekund, a rozładowanie trwa ułamek milisekundy, więc moc błysku jest bardzo duża.
+
+  - id: electrostatics-14
+    level: 3
+    question: Kondensator oddał 10 J energii w ciągu 0,002 s. Jaka była średnia moc?
+    answer: 5000 W
+    wrong:
+      - 0,02 W
+      - 200 W
+      - 500 W
+    explanation: $P = \frac{E}{t} = \frac{10}{0{,}002} = 5000$ W. Niewielka energia oddana bardzo szybko daje dużą moc.
+
+  - id: electrostatics-15
+    level: 3
+    question: Naelektryzowany balon przyciąga skrawki papieru, które są obojętne elektrycznie. Dlaczego?
+    answer: Ładunki w papierze lekko się przesuwają
+    wrong:
+      - Papier zawsze ma niewielki ładunek ujemny
+      - Balon na odległość oddaje papierowi elektrony
+      - Papier pobiera z powietrza ładunek tego samego znaku
+    explanation: Bliżej balonu gromadzi się ładunek przeciwnego znaku, więc przyciąganie przeważa nad odpychaniem.
+
+  - id: electrostatics-16
+    level: 3
+    question: Kulka ma ładunek +1,6 nC. Ile elektronów straciła? Ładunek elementarny to $1{,}6 \cdot 10^{-19}$ C.
+    answer: $10^{10}$
+    wrong:
+      - $10^{9}$
+      - $10^{19}$
+      - $10^{28}$
+    explanation: $\frac{1{,}6 \cdot 10^{-9}}{1{,}6 \cdot 10^{-19}} = 10^{10}$, bo $-9 - (-19) = 10$.
+
+  - id: electrostatics-17
+    level: 2
+    question: Czy linie pola elektrycznego dwóch ładunków mogą się przecinać?
+    answer: false
+    explanation: W punkcie przecięcia siła miałaby dwa kierunki naraz, a wypadkowa ma zawsze jeden.
+
+  - id: electrostatics-18
+    level: 1
+    question: Cysternę z benzyną uziemia się przed przepompowaniem paliwa. Po co?
+    answer: żeby ładunek spłynął do ziemi
+    wrong:
+      - żeby benzyna nie nagrzewała się od tarcia o rury
+      - żeby cysterna naelektryzowała się równomiernie
+      - żeby zwiększyć opór elektryczny cysterny
+    explanation: Płynące paliwo elektryzuje się przez tarcie. Iskra mogłaby zapalić opary benzyny.
+
+  - id: electrostatics-19
+    level: 2
+    question: Podłączasz żarówkę do naładowanego kondensatora. Jak świeci?
+    answer: coraz słabiej, aż zgaśnie
+    wrong:
+      - cały czas tak samo jasno
+      - coraz jaśniej, aż do rozładowania
+      - wcale, bo kondensator to przerwa w obwodzie
+    explanation: Kondensator oddaje ładunek, więc napięcie na nim i prąd stopniowo maleją do zera.
+
+  - id: electrostatics-20
+    level: 2
+    question: 'Rysunek pokazuje linie pola elektrycznego dwóch ładunków. Jakie mają znaki?'
+    figure:
+      alt: 'Dwa ładunki, X po lewej i Y po prawej. Linie pola ze strzałkami wychodzą z Y i dochodzą do X'
+      box: [0, 0, 30, 15]
+      draw:
+        - { line: [[20.07, 7.5], [19.95, 7.5], [19.45, 7.5], [18.95, 7.5], [18.45, 7.5], [17.95, 7.5], [17.45, 7.5], [16.95, 7.5], [16.45, 7.5], [15.95, 7.5], [15.45, 7.5], [14.95, 7.5], [14.45, 7.5]], arrow: true, tone: accent }
+        - { line: [[14.45, 7.5], [13.95, 7.5], [13.45, 7.5], [12.95, 7.5], [12.45, 7.5], [11.95, 7.5], [11.45, 7.5], [10.95, 7.5], [10.45, 7.5], [9.95, 7.5]], tone: accent }
+        - { line: [[20.23, 8.04], [20.2, 8.07], [19.78, 8.35], [19.37, 8.63], [18.95, 8.9], [18.52, 9.16], [18.08, 9.4], [17.64, 9.62], [17.18, 9.82], [16.71, 9.99], [16.22, 10.12], [15.73, 10.21], [15.23, 10.25], [14.73, 10.25]], arrow: true, tone: accent }
+        - { line: [[14.73, 10.25], [14.24, 10.2], [13.75, 10.11], [13.27, 9.97], [12.8, 9.8], [12.34, 9.6], [11.89, 9.38], [11.45, 9.14], [11.03, 8.88], [10.61, 8.61], [10.19, 8.33], [9.78, 8.04]], tone: accent }
+        - { line: [[20.23, 6.96], [20.2, 6.93], [19.78, 6.65], [19.37, 6.37], [18.95, 6.1], [18.52, 5.84], [18.08, 5.6], [17.64, 5.38], [17.18, 5.18], [16.71, 5.01], [16.22, 4.88], [15.73, 4.79], [15.23, 4.75], [14.73, 4.75]], arrow: true, tone: accent }
+        - { line: [[14.73, 4.75], [14.24, 4.8], [13.75, 4.89], [13.27, 5.03], [12.8, 5.2], [12.34, 5.4], [11.89, 5.62], [11.45, 5.86], [11.03, 6.12], [10.61, 6.39], [10.19, 6.67], [9.78, 6.96]], tone: accent }
+        - { line: [[20.68, 8.39], [20.57, 8.69], [20.39, 9.15], [20.2, 9.62], [20, 10.08], [19.79, 10.53], [19.55, 10.97], [19.3, 11.4], [19.02, 11.81], [18.72, 12.21], [18.39, 12.59], [18.03, 12.94], [17.64, 13.25], [17.23, 13.53], [16.79, 13.77], [16.32, 13.96], [15.84, 14.09], [15.35, 14.16], [14.85, 14.17], [14.35, 14.12]], arrow: true, tone: accent }
+        - { line: [[14.35, 14.12], [13.86, 14.01], [13.39, 13.84], [12.94, 13.62], [12.52, 13.36], [12.12, 13.05], [11.76, 12.72], [11.42, 12.35], [11.1, 11.96], [10.82, 11.55], [10.55, 11.13], [10.31, 10.69], [10.09, 10.24], [9.88, 9.79], [9.69, 9.33], [9.5, 8.86], [9.32, 8.39]], tone: accent }
+        - { line: [[20.68, 6.61], [20.57, 6.31], [20.39, 5.85], [20.2, 5.38], [20, 4.92], [19.79, 4.47], [19.55, 4.03], [19.3, 3.6], [19.02, 3.19], [18.72, 2.79], [18.39, 2.41], [18.03, 2.06], [17.64, 1.75], [17.23, 1.47], [16.79, 1.23], [16.32, 1.04], [15.84, 0.91], [15.35, 0.84], [14.85, 0.83], [14.35, 0.88]], arrow: true, tone: accent }
+        - { line: [[14.35, 0.88], [13.86, 0.99], [13.39, 1.16], [12.94, 1.38], [12.52, 1.64], [12.12, 1.95], [11.76, 2.28], [11.42, 2.65], [11.1, 3.04], [10.82, 3.45], [10.55, 3.87], [10.31, 4.31], [10.09, 4.76], [9.88, 5.21], [9.69, 5.67], [9.5, 6.14], [9.32, 6.61]], tone: accent }
+        - { circle: [9, 7.5, 0.95] }
+        - { text: [9, 7.5], is: 'X' }
+        - { circle: [21, 7.5, 0.95] }
+        - { text: [21, 7.5], is: 'Y' }
+    answer: 'X ujemny, Y dodatni'
+    wrong: ['X dodatni, Y ujemny', 'oba dodatnie', 'oba ujemne']
+    explanation: 'Linie pola wychodzą z ładunku dodatniego i kończą się na ujemnym. Tu strzałki prowadzą od Y do X.'
+
+  - id: electrostatics-21
+    level: 2
+    question: 'Ładunki A, B i C są dodatnie. A i B mają tę samą wartość. W którą stronę działa wypadkowa siła na C?'
+    figure:
+      alt: 'Trzy ładunki dodatnie na jednej prostej. A jest po lewej, C trzy razy dalej od A niż od B, a B po prawej'
+      box: [0, 0, 30, 7]
+      draw:
+        - { line: [[1, 3.5], [29, 3.5]], tone: muted, dash: true }
+        - { circle: [3, 3.5, 1.1], fill: true }
+        - { text: [3, 3.5], is: '+' }
+        - { text: [3, 5.7], is: 'A' }
+        - { circle: [21, 3.5, 1.1], fill: true }
+        - { text: [21, 3.5], is: '+' }
+        - { text: [21, 5.7], is: 'C' }
+        - { circle: [27, 3.5, 1.1], fill: true }
+        - { text: [27, 3.5], is: '+' }
+        - { text: [27, 5.7], is: 'B' }
+    answer: 'w lewo, w stronę A'
+    wrong: ['w prawo, w stronę B', 'siła jest równa zeru', 'w górę rysunku']
+    explanation: 'Oba ładunki odpychają C, ale B jest 3 razy bliżej, więc odpycha 9 razy mocniej. C jest wypychany w lewo.'
+
+  - id: electrostatics-22
+    level: 2
+    question: 'Elektron wpada poziomo między naładowane płytki. Którym torem poleci?'
+    figure:
+      alt: 'Dwie poziome płytki: górna dodatnia, dolna ujemna. Cząstka wlatuje z lewej strony pośrodku. Tor 1 zakrzywia się w górę, tor 2 jest prosty, tor 3 zakrzywia się w dół'
+      box: [0, 0, 30, 13]
+      draw:
+        - { line: [[7, 1.5], [24, 1.5]] }
+        - { line: [[7, 11.5], [24, 11.5]] }
+        - { text: [8, 12.6], is: '+' }
+        - { text: [11, 12.6], is: '+' }
+        - { text: [14, 12.6], is: '+' }
+        - { text: [17, 12.6], is: '+' }
+        - { text: [20, 12.6], is: '+' }
+        - { text: [23, 12.6], is: '+' }
+        - { text: [8, 0.4], is: '−' }
+        - { text: [11, 0.4], is: '−' }
+        - { text: [14, 0.4], is: '−' }
+        - { text: [17, 0.4], is: '−' }
+        - { text: [20, 0.4], is: '−' }
+        - { text: [23, 0.4], is: '−' }
+        - { line: [[1, 6.5], [5, 6.5]], arrow: true }
+        - { dot: [1, 6.5] }
+        - { text: [3.4, 8], is: 'elektron' }
+        - { line: [[5, 6.5], [7, 6.5]] }
+        - { line: [[7, 6.5], [8.7, 6.54], [10.4, 6.67], [12.1, 6.88], [13.8, 7.17], [15.5, 7.55], [17.2, 8.01], [18.9, 8.55], [20.6, 9.18], [22.3, 9.89], [24, 10.69]], tone: accent }
+        - { text: [25.2, 10.7], is: '1' }
+        - { line: [[7, 6.5], [8.7, 6.5], [10.4, 6.5], [12.1, 6.5], [13.8, 6.5], [15.5, 6.5], [17.2, 6.5], [18.9, 6.5], [20.6, 6.5], [22.3, 6.5], [24, 6.5]], tone: accent }
+        - { text: [25.2, 6.5], is: '2' }
+        - { line: [[7, 6.5], [8.7, 6.46], [10.4, 6.33], [12.1, 6.12], [13.8, 5.83], [15.5, 5.45], [17.2, 4.99], [18.9, 4.45], [20.6, 3.82], [22.3, 3.11], [24, 2.31]], tone: accent }
+        - { text: [25.2, 2.3], is: '3' }
+    answer: 'torem 1'
+    wrong: ['torem 2', 'torem 3', 'zawróci']
+    explanation: 'Elektron jest ujemny, więc przyciąga go dodatnia, górna płytka. Tor 3 pasowałby do cząstki dodatniej.'
+
+  - id: electrostatics-24
+    level: 3
+    question: 'W trzech wierzchołkach kwadratu są jednakowe ładunki dodatnie. W którą stronę jest zwrócone pole elektryczne w pustym wierzchołku?'
+    answer: 'po przekątnej, na zewnątrz kwadratu'
+    wrong: ['po przekątnej, do środka kwadratu', 'wzdłuż jednego z boków, na zewnątrz', 'nie ma tam pola, bo ładunki się równoważą']
+    explanation: 'Pola dwóch sąsiednich ładunków dają razem wektor po przekątnej, na zewnątrz. Trzeci ładunek z przeciwległego rogu działa w tę samą stronę.'
+
+generators:
+  - id: electrostatics-contact
+    params: { s: [ 1, 12 ], b: [ 1, 10 ] }
+    compute: { c: 2*s, a: 2*s + b }
+    question: Jednakowe metalowe kulki mają ładunki **+<a> nC** i **−<b> nC**. Stykasz je i rozsuwasz. Jaki ładunek ma każda?
+    answer: s
+    wrong: [ a + b, c, s + b, a ]
+    option: +<value> nC
+    explanation: 'Razem: $<a> - <b> = <c>$ nC. Każda kulka ma połowę: $<c> : 2 = <s>$ nC.'
+
+  - id: electrostatics-charges-change
+    params: { n: [ 2, 9 ], m: [ 2, 9 ] }
+    compute: { k: n*m }
+    question: Jeden ładunek zwiększasz **<n> razy**, a drugi **<m> razy**. Odległość się nie zmienia. Ile razy wzrośnie siła między nimi?
+    answer: k
+    wrong: [ n + m, 2*n*m, n*n*m*m, n, m, k + 1 ]
+    option: <value> razy
+    explanation: 'Siła jest proporcjonalna do iloczynu ładunków: $<n> \cdot <m> = <k>$.'
+
+  - id: electrostatics-coulomb
+    params: { a: [ 1, 12 ], b: [ 1, 12 ] }
+    compute: { k: a*b }
+    question: Ładunki **<a> μC** i **<b> μC** są w odległości **3 m**. Jaką siłą się odpychają? Przyjmij $k = 9 \cdot 10^9$ N·m²/C².
+    answer: k
+    wrong: [ 3*k, 9*k, 2*k, a + b ]
+    option: <value> mN
+    explanation: '$F = \frac{9 \cdot 10^9 \cdot <a> \cdot 10^{-6} \cdot <b> \cdot 10^{-6}}{3^2} = <k> \cdot 10^{-3}$ N, czyli $<k>$ mN.'
+
+  - id: electrostatics-distance
+    params: { f: [1, 6], k: [2, 4], d: [2, 3] }
+    compute: { e: d*k, g: k*k, F: f*k*k }
+    question: 'Ładunki A i B odpychają się siłą **<F> mN**. Ładunek B przesunięto do miejsca B′. Jaka jest teraz siła?'
+    figure:
+      alt: 'Dwa dodatnie ładunki na osi z podziałką. B jest <d> działek od A, a miejsce B′ <e> działek od A'
+      box: [0, 0, 30, 7.5]
+      draw:
+        - { line: [[2, 2.5], [29, 2.5]] }
+        - { line: [[3, 2], [3, 3]] }
+        - { line: [[5, 2], [5, 3]] }
+        - { line: [[7, 2], [7, 3]] }
+        - { line: [[9, 2], [9, 3]] }
+        - { line: [[11, 2], [11, 3]] }
+        - { line: [[13, 2], [13, 3]] }
+        - { line: [[15, 2], [15, 3]] }
+        - { line: [[17, 2], [17, 3]] }
+        - { line: [[19, 2], [19, 3]] }
+        - { line: [[21, 2], [21, 3]] }
+        - { line: [[23, 2], [23, 3]] }
+        - { line: [[25, 2], [25, 3]] }
+        - { line: [[27, 2], [27, 3]] }
+        - { circle: [3, 2.5, 1.1], fill: true }
+        - { text: [3, 2.5], is: '+' }
+        - { text: [3, 4.8], is: 'A' }
+        - { circle: [3 + 2*d, 2.5, 1.1], fill: true }
+        - { text: [3 + 2*d, 2.5], is: '+' }
+        - { text: [3 + 2*d, 4.8], is: 'B' }
+        - { circle: [3 + 2*e, 2.5, 1.1], dash: true }
+        - { text: [3 + 2*e, 4.8], is: 'B′' }
+    answer: f
+    wrong: [f*k, F, F*k, 2*f, f + k]
+    option: '<value> mN'
+    explanation: 'Odległość wzrosła z <d> do <e> działek, czyli <k> razy, więc siła zmalała $<k>^2 = <g>$ razy.'

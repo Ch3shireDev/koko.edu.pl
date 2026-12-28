@@ -1,0 +1,428 @@
+title: Programowanie i aplikacje
+description: Funkcje, robotyka, dokumenty, arkusze, bazy i strony WWW.
+icon: 🤖
+requires: [programming]
+
+examples:
+  - title: Funkcja z parametrami
+    for: [programming-apps-04]
+    problem: |-
+      Co wypisze program?
+      ```
+      def cena(n, c):
+        return n * c + 5
+      print(cena(3, 10))
+      ```
+    steps:
+      - Za n wstawiamy 3, a za c wstawiamy 10.
+      - Funkcja liczy $3 \cdot 10 + 5 = 35$ i zwraca wynik.
+      - Program wypisze 35.
+    try:
+      problem: |-
+        Co wypisze program?
+        ```
+        def cena(n, c):
+          return n * c + 5
+        print(cena(2, 4) + 1)
+        ```
+      steps:
+        - Dla n = 2 i c = 4 funkcja zwraca $2 \cdot 4 + 5 = 13$.
+        - Do wyniku dodajemy 1 i mamy $\boxed{?}$
+      answer: '14'
+      wrong:
+        - '13'
+        - '15'
+        - '9'
+      explanation: Najpierw obliczamy wartość funkcji, a dopiero potem dodajemy 1 poza funkcją.
+
+tasks:
+  - id: programming-apps-01
+    level: 1
+    question: |-
+      Czujnik robota pokazuje kolejno 35, 20 i 12 cm. Kiedy robot się zatrzyma?
+      ```
+      while True:
+        d = odleglosc()
+        if d < 20: stop()
+        else: jedz()
+      ```
+    answer: przy 12 cm
+    wrong:
+      - przy 20 cm
+      - przy 35 cm
+      - nigdy
+    explanation: Warunek d < 20 nie jest spełniony dla równych 20 cm. Żeby je uwzględnić, trzeba napisać d <= 20.
+
+  - id: programming-apps-02
+    level: 2
+    question: Robot ma dwa koła napędowe, lewe i prawe. Oba kręcą się do przodu, ale lewe szybciej. Jak pojedzie?
+    answer: skręci w prawo
+    wrong:
+      - skręci w lewo
+      - prosto, ale wolniej
+      - będzie stał w miejscu
+    explanation: Lewa strona pokonuje dłuższą drogę, więc robot zakręca w stronę wolniejszego koła.
+
+  - id: programming-apps-03
+    level: 2
+    question: Robot jedzie wzdłuż czarnej linii. Powyżej 50 jednostek jasności widzi biel, poniżej czerń. W ciemniejszej sali traci linię. Co najpierw zrobić?
+    answer: zmierzyć jasność i dobrać nowy próg
+    wrong:
+      - zwiększyć prędkość obu silników
+      - zamienić miejscami koła robota
+      - narysować linię białą farbą na białym tle
+    explanation: W ciemnej sali biel też może dać mniej niż 50. Czujnik trzeba skalibrować w nowych warunkach.
+
+  - id: programming-apps-04
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      def rabat(c, p):
+        return c - c * p // 100
+      print(rabat(200, 10))
+      ```
+    answer: '180'
+    wrong:
+      - '190'
+      - '20'
+      - '210'
+    explanation: 10% z 200 to 20, a 200 - 20 = 180. Liczba 20 to sam rabat, a nie cena po rabacie.
+
+  - id: programming-apps-05
+    level: 1
+    question: |-
+      Ile gwiazdek łącznie wypisze program?
+      ```
+      for i in range(1, 4):
+        print('*' * i)
+      ```
+    answer: '6'
+    wrong:
+      - '3'
+      - '4'
+      - '10'
+    explanation: Kolejne wiersze mają 1, 2 i 3 gwiazdki. Wiersza z czterema nie ma, bo range kończy się przed 4.
+
+  - id: programming-apps-06
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      x = 1
+      def f():
+        x = 5
+      f()
+      print(x)
+      ```
+    answer: '1'
+    wrong:
+      - '5'
+      - '6'
+      - None
+    explanation: Zmienna x wewnątrz funkcji jest lokalna. To inna zmienna niż x na zewnątrz, która nadal ma wartość 1.
+
+  - id: programming-apps-07
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      s = 'klawiatura'
+      print(s[0] + s[-1])
+      ```
+    answer: ka
+    wrong:
+      - kr
+      - la
+      - kl
+    explanation: Indeks 0 to pierwsza litera, a -1 ostatnia. Dodawanie tekstów je skleja.
+
+  - id: programming-apps-08
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      a = [1, 2]
+      b = a
+      b.append(3)
+      print(len(a))
+      ```
+    answer: '3'
+    wrong:
+      - '2'
+      - '1'
+      - '5'
+    explanation: Instrukcja b = a nie robi kopii, więc a i b to ta sama lista. Kopię da b = a[:].
+
+  - id: programming-apps-09
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      n, k = 100, 0
+      while n > 1:
+        n = n // 2
+        k = k + 1
+      print(k)
+      ```
+    answer: '6'
+    wrong:
+      - '7'
+      - '50'
+      - '5'
+    explanation: Kolejne wartości n to 50, 25, 12, 6, 3, 1. To sześć dzieleń.
+
+  - id: programming-apps-10
+    level: 2
+    question: Robisz zrzut ekranu z drobnym tekstem. W którym formacie litery zostaną ostre, a plik będzie nieduży?
+    answer: PNG
+    wrong:
+      - JPG
+      - BMP
+      - MP3
+    explanation: PNG kompresuje bez strat. JPG rozmywa brzegi liter, a BMP zwykle nie kompresuje i zajmuje dużo miejsca.
+
+  - id: programming-apps-11
+    level: 1
+    question: Zaprojektowany kubek ma trafić do programu, który przygotuje go do druku 3D. Który format opisuje jego bryłę?
+    answer: STL
+    wrong:
+      - SVG
+      - PNG
+      - TIFF
+    explanation: STL zapisuje powierzchnię bryły jako siatkę trójkątów. Pozostałe formaty opisują płaskie obrazy.
+
+  - id: programming-apps-12
+    level: 1
+    question: Dopisujesz rozdział w środku pracy, a spis treści nadal pokazuje stare numery stron. Co zrobisz?
+    answer: zaktualizujesz spis
+    wrong:
+      - przepiszesz numery ręcznie
+      - usuniesz numery stron
+      - zmienisz marginesy dokumentu
+    explanation: Automatyczny spis czyta nagłówki, ale odświeża się dopiero po aktualizacji. Ręczne poprawki znikną przy następnej.
+
+  - id: programming-apps-13
+    level: 1
+    question: Masz przygotować 200 dyplomów, które różnią się tylko nazwiskiem i wynikiem. Czego użyjesz?
+    answer: korespondencji seryjnej
+    wrong:
+      - śledzenia zmian
+      - spisu ilustracji
+      - tabeli przestawnej
+    explanation: Korespondencja seryjna wstawia dane z tabeli do jednego wzoru dokumentu.
+
+  - id: programming-apps-14
+    level: 2
+    question: Dwie osoby poprawiają twój tekst, a ty chcesz każdą poprawkę osobno przyjąć albo odrzucić. Co mają włączyć?
+    answer: śledzenie zmian
+    wrong:
+      - sprawdzanie pisowni
+      - ochronę hasłem
+      - podgląd wydruku
+    explanation: W trybie recenzji poprawki są zaznaczone w tekście i czekają na decyzję.
+
+  - id: programming-apps-15
+    level: 2
+    question: W dokumencie pionowym jedna strona z szeroką tabelą ma być pozioma. Jak to zrobić?
+    answer: umieścić tabelę w osobnej sekcji
+    wrong:
+      - wstawić przed tabelą kilka pustych akapitów
+      - obrócić cały dokument, a potem tekst
+      - zapisać tabelę w dwóch kolumnach
+    explanation: Orientacja strony dotyczy całej sekcji. Podział sekcji przed tabelą i po niej oddziela ją od reszty.
+
+  - id: programming-apps-16
+    level: 2
+    question: 'Lista ma 3000 sprzedaży: data, sklep, produkt, kwota. Chcesz zobaczyć sumę kwot dla każdego sklepu i miesiąca. Co zrobi to najszybciej?'
+    answer: tabela przestawna
+    wrong:
+      - sortowanie według kwoty
+      - wykres kołowy wszystkich wierszy
+      - filtr z jednym sklepem
+    explanation: Tabela przestawna sama grupuje wiersze i sumuje. Filtr trzeba by ustawiać osobno dla każdej pary.
+
+  - id: programming-apps-17
+    level: 2
+    question: |-
+      W kolumnie A są klasy, a w B punkty:
+      2a, 5
+      2b, 7
+      2a, 4
+      2c, 6
+      Co pokaże formuła?
+      =SUMA.JEŻELI(A1:A4;"2a";B1:B4)
+    answer: '9'
+    wrong:
+      - '2'
+      - '22'
+      - '5'
+    explanation: Sumujemy tylko punkty z wierszy klasy 2a, czyli 5 + 4. Liczbę 2 dałaby funkcja LICZ.JEŻELI.
+
+  - id: programming-apps-18
+    level: 2
+    question: Baza biblioteki ma tabelę uczniów i tabelę wypożyczeń. W wypożyczeniach jest tylko numer ucznia, a nie jego nazwisko i adres. Po co?
+    answer: zmianę adresu wpisuje się tylko raz
+    wrong:
+      - baza nie wymaga wtedy kopii zapasowej
+      - można wypożyczyć książkę bez numeru ucznia
+      - wypożyczenia sortują się same według nazwisk
+    explanation: Dane ucznia są w jednym miejscu, więc nie powstaną sprzeczne wersje. Tabele łączy relacja przez numer.
+
+  - id: programming-apps-19
+    level: 3
+    question: |-
+      Strona ma w arkuszu stylów reguły:
+      ```
+      p { color: red; }
+      .wazne { color: blue; }
+      ```
+      Jaki kolor ma ten tekst?
+      ```
+      <p class="wazne">Uwaga</p>
+      ```
+    answer: niebieski
+    wrong:
+      - czerwony
+      - fioletowy
+      - czarny
+    explanation: Reguła dla klasy jest bardziej szczegółowa niż reguła dla znacznika, więc wygrywa. Kolory się nie mieszają.
+
+  - id: programming-apps-20
+    level: 1
+    question: |-
+      Ile wierszy i kolumn ma tabela?
+      ```
+      <table>
+      <tr><td>1</td><td>2</td><td>3</td></tr>
+      <tr><td>4</td><td>5</td><td>6</td></tr>
+      </table>
+      ```
+    answer: 2 wiersze i 3 kolumny
+    wrong:
+      - 3 wiersze i 2 kolumny
+      - 2 wiersze i 6 kolumn
+      - 6 wierszy i 1 kolumna
+    explanation: Znacznik tr to wiersz, a td to komórka w wierszu.
+
+  - id: programming-apps-21
+    level: 2
+    question: Witryna ma 30 podstron. Kiedy zmiana koloru wszystkich nagłówków wymaga poprawy tylko jednego pliku?
+    answer: gdy strony mają wspólny plik CSS
+    wrong:
+      - gdy nagłówki mają ten sam rozmiar
+      - gdy każda strona ma własne style
+      - gdy wszystkie strony leżą w jednym folderze
+    explanation: Każda strona wczytuje ten sam arkusz stylów, więc zmiana w nim działa wszędzie.
+
+  - id: programming-apps-22
+    level: 3
+    question: Pliki strony są na serwerze, ale pod adresem example.com widać błąd. Działa dopiero example.com/start.html. Co zwykle wystarczy zrobić?
+    answer: zmienić nazwę start.html na index.html
+    wrong:
+      - zmienić rozszerzenie pliku na .txt
+      - przenieść plik start.html do nowego folderu
+      - dodać w pliku drugi znacznik title
+    explanation: Gdy adres nie zawiera nazwy pliku, serwer zwykle szuka index.html.
+
+  - id: programming-apps-23
+    level: 2
+    question: Szukasz raportów o smogu, ale tylko na stronach rządowych. Co wpiszesz w wyszukiwarkę?
+    answer: smog raport site:gov.pl
+    wrong:
+      - smog raport gov.pl strona rządowa
+      - '"smog raport" -gov.pl'
+      - smog OR raport OR gov.pl
+    explanation: Operator site ogranicza wyniki do podanej domeny. Znak minus wyklucza słowo z wyników.
+
+  - id: programming-apps-24
+    level: 3
+    question: |-
+      Strona ma taką budowę, a w arkuszu stylów jest reguła:
+      ```
+      div p { color: red; }
+      ```
+      Które akapity będą czerwone?
+    figure:
+      alt: 'Drzewo strony. W body są: akapit p A oraz div. W div są: akapit p B oraz section. W section jest akapit p C'
+      box: [0, 0, 10, 5.2]
+      draw:
+        - { line: [[4, 4.62], [1.6, 3.78]] }
+        - { line: [[4, 4.62], [6.2, 3.78]] }
+        - { line: [[6.2, 3.02], [4.2, 2.18]] }
+        - { line: [[6.2, 3.02], [8, 2.18]] }
+        - { line: [[8, 1.42], [8, 0.58]] }
+        - { text: [4, 5], is: body }
+        - { text: [1.6, 3.4], is: p (A) }
+        - { text: [6.2, 3.4], is: div }
+        - { text: [4.2, 1.8], is: p (B) }
+        - { text: [8, 1.8], is: section }
+        - { text: [8, 0.2], is: p (C) }
+    answer: B i C
+    wrong: [tylko B, A i B, 'A, B i C']
+    explanation: 'Reguła działa na każdy akapit wewnątrz div, także głębiej, więc na B i C. Tylko bezpośrednie dziecko wskazuje zapis div > p.'
+
+  - id: programming-apps-25
+    level: 2
+    question: 'Czujnik robota mierzy jasność podłogi. Poniżej progu 50 robot jest nad czarną linią. Ile razy wjechał na nią w czasie tego przejazdu?'
+    figure:
+      alt: 'Wykres jasności. W kolejnych sekundach od 0: 80, 70, 30, 75, 60, 20, 25, 80, 40, 85, 60. Kreskowana linia to próg 50'
+      box: [0, 0, 10, 100]
+      ratio: 0.55
+      axes: [s, jasność]
+      step: [1, 10]
+      draw:
+        - { line: [[0, 80], [1, 70], [2, 30], [3, 75], [4, 60], [5, 20], [6, 25], [7, 80], [8, 40], [9, 85], [10, 60]], tone: accent }
+        - { line: [[0, 50], [10, 50]], dash: true }
+    answer: '3'
+    wrong: ['4', '6', '2']
+    explanation: 'Wykres schodzi pod próg trzy razy: około 2., 5. i 8. sekundy. Liczba 6 to wszystkie przejścia przez próg, razem ze zjazdami z linii.'
+
+generators:
+  - id: programming-apps-robot-wheel
+    params: {c: [10, 30], k: [2, 9]}
+    compute: {s: c*k, w: 360*k}
+    question: Obwód koła robota to <c> cm. O ile stopni musi obrócić się koło, żeby robot przejechał prosto <s> cm?
+    answer: w
+    wrong: [180*k, 360*(k + 1), 360*(k - 1), s, 90*k]
+    option: '<value>°'
+    explanation: '<s> : <c> = <k>, więc koło robi tyle pełnych obrotów: <k>. Każdy ma 360°, razem <w>°.'
+
+  - id: programming-apps-nested-loops
+    params: {a: [2, 8], b: [2, 8], k: [1, 9]}
+    compute: {p: a*b, w: k + a*b}
+    question: |-
+      Co wypisze program?
+      ```
+      k = <k>
+      for i in range(<a>):
+        for j in range(<b>):
+          k = k + 1
+      print(k)
+      ```
+    answer: w
+    wrong: [a*b, k + a + b, w + 1, w - 1, k + (a + 1)*(b + 1), k + (a - 1)*(b - 1)]
+    option: <value>
+    explanation: 'Dla każdej wartości i pętla wewnętrzna wykonuje się od nowa. Razem to <a> · <b> = <p> powtórzeń, a startujemy od <k>.'
+
+  - id: programming-apps-sensor
+    params: {s: [6, 10], k: [1, 4]}
+    compute: {p: 10*k, z: 10*s, w: s - k}
+    question: |-
+      Wykres pokazuje odległość d robota od ściany. Po ilu sekundach program go zatrzyma?
+      ```
+      if d <= <p>:
+          stop()
+      ```
+    figure:
+      alt: 'Wykres odległości od ściany w centymetrach. Na starcie jest <z> cm, a linia prosta spada co sekundę o 10 cm'
+      box: [0, 0, 10, 100]
+      ratio: 0.6
+      axes: [s, cm]
+      step: [1, 10]
+      draw:
+        - { line: [[0, z], [s, 0]], tone: accent }
+    answer: w
+    wrong: [k, s, w + 1, w - 1, p]
+    option: '<value>'
+    explanation: 'Szukasz wartości <p> na osi pionowej. Linia dochodzi do niej w sekundzie <w>. Zero na osi pionowej to już ściana.'

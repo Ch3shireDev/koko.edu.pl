@@ -1,0 +1,375 @@
+title: Prawa Keplera
+description: Prawa Keplera, prędkości kosmiczne i prawo Hubble'a.
+icon: 🪐
+requires:
+  - gravitation
+
+examples:
+  - title: Trzecie prawo Keplera
+    for: [kepler-orbits-04, kepler-orbits-26, kepler-orbits-20, kepler-orbits-period, kepler-orbits-ellipse]
+    problem: Planetoida krąży wokół Słońca w średniej odległości 4 razy większej niż Ziemia. Ile lat trwa jej obieg?
+    steps:
+      - 'Dla ciał krążących wokół Słońca $\frac{T^2}{a^3}$ jest takie samo.'
+      - W latach i jednostkach astronomicznych dla Ziemi wychodzi 1, więc $T^2 = a^3$.
+      - '$T^2 = 4^3 = 64$, czyli $T = 8$ lat.'
+    try:
+      problem: Inne ciało krąży w średniej odległości 9 jednostek astronomicznych od Słońca. Ile lat trwa jego obieg?
+      steps:
+        - 'Podstawiamy: $T^2 = 9^3 = 729$.'
+        - 'Wyciągamy pierwiastek: $T = \boxed{?}$'
+      answer: '27 lat'
+      wrong:
+        - '9 lat'
+        - '18 lat'
+        - '81 lat'
+      explanation: '$27^2 = 729$. Wynik 9 lat wychodzi, gdy uznasz okres za proporcjonalny do odległości.'
+
+  - title: Prawo Hubble'a
+    for: [kepler-orbits-16, kepler-orbits-17, kepler-orbits-hubble]
+    problem: Galaktyka jest 100 Mpc od nas. Stała Hubble'a wynosi około 70 km/s na każdy megaparsek. Jak szybko się oddala?
+    steps:
+      - 'Prawo Hubble''a mówi, że prędkość jest proporcjonalna do odległości: $v = Hd$.'
+      - '$v = 70 \cdot 100 = 7000$ km/s.'
+    try:
+      problem: Inna galaktyka oddala się z prędkością 2100 km/s. Jak daleko jest, jeśli $H = 70$ km/s na Mpc?
+      steps:
+        - 'Przekształcamy wzór: $d = \frac{v}{H}$.'
+        - '$d = \frac{2100}{70} = \boxed{?}$'
+      answer: '30 Mpc'
+      wrong:
+        - '3 Mpc'
+        - '300 Mpc'
+        - '147 000 Mpc'
+      explanation: Dzielimy prędkość przez stałą Hubble'a. Mnożenie dałoby absurdalnie dużą odległość.
+
+tasks:
+  - id: kepler-orbits-01
+    level: 1
+    question: Kometa krąży wokół Słońca po wydłużonej elipsie. Gdzie porusza się najszybciej?
+    answer: najbliżej Słońca
+    wrong:
+      - najdalej od Słońca
+      - w połowie drogi między tymi punktami
+      - wszędzie ma taką samą prędkość
+    explanation: Według drugiego prawa Keplera promień wodzący zakreśla w równych czasach równe pola. Gdy jest krótki, kometa musi przebyć dłuższy łuk.
+
+  - id: kepler-orbits-02
+    level: 2
+    question: Siła grawitacji Słońca jest zawsze skierowana ku Słońcu, więc nie daje momentu siły względem niego. Która zasada zachowania prowadzi stąd do drugiego prawa Keplera?
+    answer: zachowania momentu pędu
+    wrong:
+      - zachowania pędu
+      - zachowania energii kinetycznej
+      - zachowania ładunku
+    explanation: Prędkość zakreślania pola jest proporcjonalna do momentu pędu planety. Pęd planety zmienia się cały czas, bo działa na nią siła.
+
+  - id: kepler-orbits-03
+    level: 2
+    question: W peryhelium kometa jest 1 au od Słońca i ma prędkość 38 km/s. W aphelium jest 4 au od Słońca. Jaką ma tam prędkość?
+    answer: '9,5 km/s'
+    wrong:
+      - '2,4 km/s'
+      - '19 km/s'
+      - '152 km/s'
+    explanation: 'W obu punktach prędkość jest prostopadła do promienia, więc $r_1 v_1 = r_2 v_2$. Przy 4 razy większej odległości $38 : 4 = 9{,}5$ km/s.'
+
+  - id: kepler-orbits-04
+    level: 2
+    question: Satelitę przeniesiono na orbitę kołową o 4 razy większym promieniu. Jak zmienił się okres obiegu?
+    answer: wzrósł 8 razy
+    wrong:
+      - wzrósł 2 razy
+      - wzrósł 4 razy
+      - wzrósł 16 razy
+    explanation: '$T^2$ jest proporcjonalne do $r^3$, więc okres rośnie $\sqrt{4^3} = 8$ razy. Droga jest 4 razy dłuższa, a prędkość 2 razy mniejsza.'
+
+  - id: kepler-orbits-05
+    level: 1
+    question: Która z tych planet ma największą prędkość na orbicie?
+    answer: Merkury
+    wrong:
+      - Ziemia
+      - Jowisz
+      - Neptun
+    explanation: 'Prędkość orbitalna $v = \sqrt{\frac{GM}{r}}$ maleje z odległością od Słońca. Masa planety nie ma znaczenia.'
+
+  - id: kepler-orbits-25
+    level: 2
+    question: 'Statek leci za stacją po tej samej orbicie kołowej. Żeby ją dogonić, na chwilę włącza silniki hamujące. Dlaczego to pomaga?'
+    answer: 'Schodzi na niższą orbitę, na której obieg trwa krócej'
+    wrong:
+      - 'Przechodzi na wyższą orbitę, na której obieg trwa krócej'
+      - 'Zostaje na tej samej orbicie, ale stacja też zwalnia'
+      - 'Schodzi na niższą orbitę, na której obieg trwa dłużej'
+    explanation: 'Im mniejsza orbita, tym krótszy okres. Statek po zejściu niżej wyprzedza stację kątowo, a potem wraca na jej wysokość.'
+
+  - id: kepler-orbits-07
+    level: 1
+    question: Dwa satelity krążą po tej samej orbicie kołowej. Drugi ma 3 razy większą masę. Jaką ma prędkość w porównaniu z pierwszym?
+    answer: taką samą
+    wrong:
+      - '3 razy większą'
+      - '3 razy mniejszą'
+      - '9 razy mniejszą'
+    explanation: Większa masa to większa siła grawitacji, ale też większa bezwładność. Masa satelity się skraca.
+
+  - id: kepler-orbits-08
+    level: 2
+    question: Pocisk wystrzelono poziomo tuż nad powierzchnią Ziemi z prędkością 9 km/s. Pomiń opór powietrza. Jak będzie się poruszał?
+    answer: po elipsie wokół Ziemi
+    wrong:
+      - po okręgu tuż nad powierzchnią
+      - odleci i nigdy nie wróci
+      - spadnie na powierzchnię Ziemi
+    explanation: To więcej niż pierwsza prędkość kosmiczna (7,9 km/s), a mniej niż druga (11,2 km/s). Pocisk pozostaje związany z Ziemią, ale oddala się bardziej niż na orbicie kołowej.
+
+  - id: kepler-orbits-09
+    level: 1
+    question: Jaką najmniejszą prędkość trzeba nadać ciału na powierzchni Ziemi, żeby bez dalszego napędu oddaliło się od niej dowolnie daleko? Pomiń opór powietrza.
+    answer: '11,2 km/s'
+    wrong:
+      - '3,1 km/s'
+      - '7,9 km/s'
+      - '9,8 km/s'
+    explanation: To druga prędkość kosmiczna. Pierwsza, 7,9 km/s, wystarcza tylko do krążenia tuż nad powierzchnią.
+
+  - id: kepler-orbits-10
+    level: 3
+    question: Planeta ma 8 razy większą masę i 2 razy większy promień niż Ziemia. Ile wynosi jej druga prędkość kosmiczna w porównaniu z ziemską?
+    answer: jest 2 razy większa
+    wrong:
+      - jest 4 razy większa
+      - jest 8 razy większa
+      - jest taka sama
+    explanation: '$v = \sqrt{\frac{2GM}{R}}$, więc prędkość rośnie $\sqrt{8 : 2} = 2$ razy. Wynik 4 to stosunek mas i promieni bez pierwiastka.'
+
+  - id: kepler-orbits-11
+    level: 2
+    question: Ile razy druga prędkość kosmiczna jest większa od pierwszej dla tej samej planety?
+    answer: '$\sqrt{2}$ razy'
+    wrong:
+      - '2 razy'
+      - '$\sqrt{3}$ razy'
+      - '4 razy'
+    explanation: Do ucieczki potrzeba 2 razy większej energii kinetycznej niż na niskiej orbicie, a energia zależy od kwadratu prędkości.
+
+  - id: kepler-orbits-12
+    level: 3
+    question: Satelita na orbicie kołowej ma energię kinetyczną 3 GJ. Ile wynosi jego całkowita energia mechaniczna, jeśli w nieskończoności energia potencjalna jest równa zeru?
+    answer: '−3 GJ'
+    wrong:
+      - '−6 GJ'
+      - '3 GJ'
+      - '9 GJ'
+    explanation: 'Na orbicie kołowej $E_k = \frac{GMm}{2r}$, a $E_p = -\frac{GMm}{r} = -6$ GJ. Suma to $-3$ GJ, bo satelita jest związany z planetą.'
+
+  - id: kepler-orbits-13
+    level: 3
+    question: Księżyc krąży 384 tys. km od środka Ziemi z okresem około 27 dni. W jakiej odległości od środka Ziemi krąży satelita o okresie 1 dnia?
+    answer: około 43 tys. km
+    wrong:
+      - około 14 tys. km
+      - około 74 tys. km
+      - około 128 tys. km
+    explanation: 'Okres jest 27 razy krótszy, więc promień jest $\sqrt[3]{27^2} = 9$ razy mniejszy: $384 : 9 \approx 43$. To orbita geostacjonarna.'
+
+  - id: kepler-orbits-14
+    level: 2
+    question: Satelitę przeniesiono na wyższą orbitę kołową. Jak zmieniły się jego energie?
+    answer: potencjalna wzrosła, a kinetyczna zmalała
+    wrong:
+      - potencjalna zmalała, a kinetyczna wzrosła
+      - obie wzrosły, bo silnik wykonał pracę
+      - obie zmalały, bo grawitacja jest tam słabsza
+    explanation: Dalej od Ziemi satelita krąży wolniej. Energia potencjalna rośnie o więcej, niż maleje kinetyczna, dlatego potrzebna jest praca silnika.
+
+  - id: kepler-orbits-15
+    level: 1
+    question: Planeta ma taki sam promień jak Ziemia, ale 4 razy większą masę. Jaka jest jej pierwsza prędkość kosmiczna w porównaniu z ziemską?
+    answer: '2 razy większa'
+    wrong:
+      - '4 razy większa'
+      - '2 razy mniejsza'
+      - '16 razy większa'
+    explanation: '$v = \sqrt{\frac{GM}{R}}$, więc prędkość rośnie jak pierwiastek z masy planety.'
+
+  - id: kepler-orbits-16
+    level: 2
+    question: Prawie wszystkie odległe galaktyki oddalają się od nas. Czy to znaczy, że jesteśmy w środku Wszechświata?
+    answer: nie, bo z każdej innej galaktyki widać to samo
+    wrong:
+      - nie, bo środek leży w miejscu Wielkiego Wybuchu
+      - tak, bo prędkości rosną z odległością od nas
+      - tak, bo wszystkie galaktyki wyleciały z naszej okolicy
+    explanation: Rozszerza się cała przestrzeń i nie ma ona wyróżnionego środka. Wielki Wybuch nie był wybuchem w jednym punkcie istniejącej przestrzeni.
+
+  - id: kepler-orbits-17
+    level: 3
+    question: 'Wiek Wszechświata można oszacować jako $\frac{1}{H}$. Przyjmij $H = 70$ km/s na Mpc, $1\ \text{Mpc} = 3{,}1 \cdot 10^{19}$ km i $1\ \text{rok} = 3{,}2 \cdot 10^7$ s. Ile lat wychodzi?'
+    answer: około 14 mld lat
+    wrong:
+      - około 1,4 mld lat
+      - około 4,4 mld lat
+      - około 140 mld lat
+    explanation: '$\frac{1}{H} = \frac{3{,}1 \cdot 10^{19}}{70} \approx 4{,}4 \cdot 10^{17}$ s, a po podzieleniu przez liczbę sekund w roku $1{,}4 \cdot 10^{10}$ lat.'
+
+  - id: kepler-orbits-18
+    level: 3
+    question: 'Planeta krąży wokół gwiazdy po okręgu o promieniu $1{,}5 \cdot 10^{11}$ m z prędkością $3 \cdot 10^4$ m/s. Jaką masę ma gwiazda? Przyjmij $G = 6{,}7 \cdot 10^{-11}$ N·m²/kg².'
+    answer: '$2 \cdot 10^{30}$ kg'
+    wrong:
+      - '$2 \cdot 10^{27}$ kg'
+      - '$7 \cdot 10^{25}$ kg'
+      - '$4 \cdot 10^{30}$ kg'
+    explanation: '$M = \frac{v^2 r}{G} = \frac{9 \cdot 10^8 \cdot 1{,}5 \cdot 10^{11}}{6{,}7 \cdot 10^{-11}} \approx 2 \cdot 10^{30}$ kg. Wynik $7 \cdot 10^{25}$ wychodzi, gdy zapomnisz o kwadracie prędkości.'
+
+  - id: kepler-orbits-26
+    level: 3
+    question: 'Kometa obiega Słońce raz na 27 lat, a w peryhelium zbliża się do niego na 1 au. Jak daleko od Słońca jest w aphelium?'
+    answer: '17 au'
+    wrong:
+      - '9 au'
+      - '18 au'
+      - '26 au'
+    explanation: 'Z trzeciego prawa Keplera $a^3 = 27^2 = 729$, więc $a = 9$ au. Cała oś ma 18 au, a $18 - 1 = 17$.'
+
+  - id: kepler-orbits-20
+    level: 2
+    question: 'Liczysz $\frac{T^2}{a^3}$ dla Ziemi na orbicie wokół Słońca i dla Księżyca na orbicie wokół Ziemi. Co otrzymasz?'
+    answer: różne wartości, bo ciała centralne mają różne masy
+    wrong:
+      - różne wartości, bo Księżyc ma mniejszą masę niż Ziemia
+      - tę samą wartość, bo grawitacja działa wszędzie tak samo
+      - tę samą wartość, bo obie orbity są prawie kołowe
+    explanation: '$\frac{T^2}{a^3} = \frac{4\pi^2}{GM}$, gdzie $M$ to masa ciała w środku. Masa ciała krążącego się skraca.'
+
+  - id: kepler-orbits-21
+    level: 1
+    question: Gdzie względem eliptycznej orbity planety znajduje się Słońce?
+    answer: w jednym z dwóch ognisk elipsy
+    wrong:
+      - w geometrycznym środku elipsy
+      - na końcu krótszej osi elipsy
+      - na końcu dłuższej osi elipsy
+    explanation: To pierwsze prawo Keplera. Dlatego odległość planety od Słońca zmienia się w czasie obiegu.
+
+  - id: kepler-orbits-22
+    level: 2
+    question: Sonda opuszcza powierzchnię planety dokładnie z drugą prędkością kosmiczną i wyłącza silniki. Do jakiej wartości dąży jej prędkość bardzo daleko od planety?
+    answer: do zera
+    wrong:
+      - do pierwszej prędkości kosmicznej
+      - do połowy prędkości początkowej
+      - nie zmienia się, bo nie ma oporu
+    explanation: Całkowita energia sondy jest równa zeru. Gdy energia potencjalna dąży do zera, kinetyczna też.
+
+  - id: kepler-orbits-23
+    level: 2
+    question: 'Oba zamalowane pola są równe. Na którym odcinku orbity planeta spędza więcej czasu?'
+    figure:
+      alt: 'Eliptyczna orbita ze Słońcem w lewym ognisku. Zamalowane są dwa wycinki o wierzchołku w Słońcu: szeroki od A do B blisko Słońca i wąski od C do D daleko od niego'
+      box: [0, 0, 30, 19.84]
+      draw:
+        - { line: [[4.1, 9.92], [4.23, 11.28], [4.63, 12.61], [5.29, 13.88], [6.18, 15.05], [7.29, 16.09], [8.59, 16.97], [10.05, 17.69], [11.63, 18.21], [13.29, 18.53], [15, 18.64], [16.71, 18.53], [18.37, 18.21], [19.95, 17.69], [21.41, 16.97], [22.71, 16.09], [23.82, 15.05], [24.71, 13.88], [25.37, 12.61], [25.77, 11.28], [25.9, 9.92], [25.77, 8.56], [25.37, 7.23], [24.71, 5.96], [23.82, 4.79], [22.71, 3.75], [21.41, 2.87], [19.95, 2.15], [18.37, 1.63], [16.71, 1.31], [15, 1.2], [13.29, 1.31], [11.63, 1.63], [10.05, 2.15], [8.59, 2.87], [7.29, 3.75], [6.18, 4.79], [5.29, 5.96], [4.63, 7.23], [4.23, 8.56], [4.1, 9.92]] }
+        - { area: [[8.46, 9.92], [8.09, 3.18], [6.68, 4.28], [5.41, 5.78], [4.46, 7.69], [4.1, 9.92], [4.46, 12.15], [5.41, 14.06], [6.68, 15.56], [8.09, 16.66]] }
+        - { area: [[8.46, 9.92], [25.52, 12.19], [25.69, 11.63], [25.81, 11.06], [25.88, 10.49], [25.9, 9.92], [25.88, 9.35], [25.81, 8.78], [25.69, 8.21], [25.52, 7.65]] }
+        - { dot: [8.46, 9.92], tone: accent }
+        - { text: [12.86, 12.62], is: 'Słońce' }
+        - { text: [7.19, 17.76], is: 'A' }
+        - { text: [7.19, 2.08], is: 'B' }
+        - { text: [26.72, 6.75], is: 'C' }
+        - { text: [26.72, 13.09], is: 'D' }
+    answer: 'na obu tyle samo'
+    wrong: ['od A do B, bo jest dłuższy', 'od C do D, bo jest dalej', 'zależy od masy planety']
+    explanation: 'Drugie prawo Keplera: w równych czasach promień wodzący zakreśla równe pola. Dłuższy łuk AB planeta pokonuje po prostu szybciej.'
+
+  - id: kepler-orbits-24
+    level: 3
+    question: 'Wykres dotyczy planet dwóch gwiazd, A i B. Która gwiazda ma większą masę?'
+    figure:
+      alt: 'Wykres kwadratu okresu od sześcianu promienia orbity, dwie proste od zera. Prosta A jest 3 razy bardziej stroma niż prosta B'
+      box: [0, 0, 10, 10]
+      ratio: 0.5
+      step: [3, 3]
+      axes: ['r³', 'T²']
+      draw:
+        - { line: [[0, 0], [9, 9]], tone: accent }
+        - { line: [[0, 0], [9, 3]] }
+        - { text: [9.5, 9], is: 'A' }
+        - { text: [9.5, 3], is: 'B' }
+    answer: 'B, 3 razy większą'
+    wrong: ['A, 3 razy większą', 'B, 9 razy większą', 'A, 9 razy większą']
+    explanation: 'Nachylenie prostej to $\frac{4\pi^2}{GM}$, więc im bardziej stroma linia, tym mniejsza masa. Dla tego samego $r$ planety gwiazdy B krążą szybciej.'
+
+  - id: kepler-orbits-27
+    level: 3
+    question: 'Planetoida ma peryhelium 0,8 au, a aphelium 7,2 au od Słońca. Ile lat trwa jej obieg?'
+    answer: '8'
+    wrong: ['4', '19', '64']
+    explanation: 'Półoś wielka: $\frac{0{,}8 + 7{,}2}{2} = 4$ au. Z trzeciego prawa Keplera $T^2 = 4^3 = 64$, więc $T = 8$ lat.'
+
+  - id: kepler-orbits-28
+    level: 3
+    question: 'Orbita komety przecina orbitę Ziemi. W punkcie przecięcia kometa jest 1 au od Słońca. Jakie ma tam przyspieszenie w porównaniu z Ziemią?'
+    answer: 'takie samo jak Ziemia'
+    wrong: ['większe niż Ziemia']
+    reason:
+      answer: 'zależy ono tylko od odległości od Słońca'
+      wrong: ['kometa porusza się tam szybciej niż Ziemia', 'Ziemia ma tam większą masę niż kometa']
+    explanation: '$a = \frac{GM}{r^2}$. Liczy się tylko odległość od Słońca, bo masa komety się skraca.'
+
+generators:
+  - id: kepler-orbits-period
+    params: { n: [ 2, 9 ] }
+    compute: { a: n*n, T: n*n*n, s: n*n*n*n*n*n }
+    question: Planetoida krąży wokół gwiazdy takiej jak Słońce w średniej odległości **<a> au**. Ile lat ziemskich trwa jej obieg?
+    answer: T
+    wrong: [ a, a*a, 3*a, T - n, T + n ]
+    option: <value>
+    explanation: $T^2 = a^3 = <a>^3 = <s>$, więc $T = <T>$. Okres rośnie szybciej niż odległość, ale wolniej niż jej kwadrat.
+
+  - id: kepler-orbits-hubble
+    params: { k: [ 2, 90 ] }
+    compute: { d: 10*k, v: 700*k }
+    question: Galaktyka jest **<d> Mpc** od nas. Jak szybko się oddala, jeśli stała Hubble'a wynosi 70 km/s na Mpc?
+    answer: v
+    wrong: [ 70*k, 7000*k, d + 70, v + 700 ]
+    option: <value> km/s
+    explanation: $v = Hd = 70 \cdot <d> = <v>$ km/s
+
+  - id: kepler-orbits-speed
+    params: { n: [ 2, 4 ], v: [ 2, 9 ] }
+    compute: { u: n*v, k: n*n }
+    question: Satelita krąży wokół planety z prędkością **<u> km/s**. Drugi krąży po orbicie o **<k> razy** większym promieniu. Jaką ma prędkość?
+    answer: v
+    wrong: [ u, u*n, v + 1, v + 2, v + 3 ]
+    option: <value> km/s
+    explanation: '$v = \sqrt{\frac{GM}{r}}$, więc prędkość jest $\sqrt{<k>} = <n>$ razy mniejsza: $<u> : <n> = <v>$ km/s.'
+
+  - id: kepler-orbits-ellipse
+    params: {  }
+    variants:
+      - { p: 1, r: 7, a: 4, b: 2.65, k: 2.75, T: 8 }
+      - { p: 2, r: 6, a: 4, b: 3.46, k: 2.05, T: 8 }
+      - { p: 2, r: 16, a: 9, b: 5.66, k: 1.25, T: 27 }
+      - { p: 4, r: 14, a: 9, b: 7.48, k: 0.94, T: 27 }
+      - { p: 3, r: 15, a: 9, b: 6.71, k: 1.05, T: 27 }
+    question: 'Planetoida okrąża Słońce po orbicie z rysunku. Jaki jest okres jej obiegu w latach?'
+    figure:
+      alt: 'Eliptyczna orbita ze Słońcem w ognisku. Najmniejsza odległość od Słońca to <p> au, a największa <r> au'
+      box: [0, 0, 30, 2*b*k + 5]
+      draw:
+        - { line: [[15 - a*k*1.0000, b*k + 4 + b*k*0.0000], [15 - a*k*0.9877, b*k + 4 + b*k*0.1564], [15 - a*k*0.9511, b*k + 4 + b*k*0.3090], [15 - a*k*0.8910, b*k + 4 + b*k*0.4540], [15 - a*k*0.8090, b*k + 4 + b*k*0.5878], [15 - a*k*0.7071, b*k + 4 + b*k*0.7071], [15 - a*k*0.5878, b*k + 4 + b*k*0.8090], [15 - a*k*0.4540, b*k + 4 + b*k*0.8910], [15 - a*k*0.3090, b*k + 4 + b*k*0.9511], [15 - a*k*0.1564, b*k + 4 + b*k*0.9877], [15 - a*k*0.0000, b*k + 4 + b*k*1.0000], [15 - a*k*-0.1564, b*k + 4 + b*k*0.9877], [15 - a*k*-0.3090, b*k + 4 + b*k*0.9511], [15 - a*k*-0.4540, b*k + 4 + b*k*0.8910], [15 - a*k*-0.5878, b*k + 4 + b*k*0.8090], [15 - a*k*-0.7071, b*k + 4 + b*k*0.7071], [15 - a*k*-0.8090, b*k + 4 + b*k*0.5878], [15 - a*k*-0.8910, b*k + 4 + b*k*0.4540], [15 - a*k*-0.9511, b*k + 4 + b*k*0.3090], [15 - a*k*-0.9877, b*k + 4 + b*k*0.1564], [15 - a*k*-1.0000, b*k + 4 + b*k*0.0000], [15 - a*k*-0.9877, b*k + 4 + b*k*-0.1564], [15 - a*k*-0.9511, b*k + 4 + b*k*-0.3090], [15 - a*k*-0.8910, b*k + 4 + b*k*-0.4540], [15 - a*k*-0.8090, b*k + 4 + b*k*-0.5878], [15 - a*k*-0.7071, b*k + 4 + b*k*-0.7071], [15 - a*k*-0.5878, b*k + 4 + b*k*-0.8090], [15 - a*k*-0.4540, b*k + 4 + b*k*-0.8910], [15 - a*k*-0.3090, b*k + 4 + b*k*-0.9511], [15 - a*k*-0.1564, b*k + 4 + b*k*-0.9877], [15 - a*k*-0.0000, b*k + 4 + b*k*-1.0000], [15 - a*k*0.1564, b*k + 4 + b*k*-0.9877], [15 - a*k*0.3090, b*k + 4 + b*k*-0.9511], [15 - a*k*0.4540, b*k + 4 + b*k*-0.8910], [15 - a*k*0.5878, b*k + 4 + b*k*-0.8090], [15 - a*k*0.7071, b*k + 4 + b*k*-0.7071], [15 - a*k*0.8090, b*k + 4 + b*k*-0.5878], [15 - a*k*0.8910, b*k + 4 + b*k*-0.4540], [15 - a*k*0.9511, b*k + 4 + b*k*-0.3090], [15 - a*k*0.9877, b*k + 4 + b*k*-0.1564], [15 - a*k*1.0000, b*k + 4 + b*k*-0.0000]], tone: accent }
+        - { dot: [15 - a*k + p*k, b*k + 4] }
+        - { text: [16.8 - a*k + p*k, b*k + 5.5], is: 'Słońce' }
+        - { line: [[15 - a*k, b*k + 4], [15 + a*k, b*k + 4]], tone: muted, dash: true }
+        - { line: [[15 - a*k, 2], [15 + a*k, 2]] }
+        - { line: [[15 - a*k, 1.4], [15 - a*k, 2.6]] }
+        - { line: [[15 + a*k, 1.4], [15 + a*k, 2.6]] }
+        - { line: [[15 - a*k + p*k, 1.4], [15 - a*k + p*k, 2.6]] }
+        - { text: [15 - a*k + p*k/2, 0.4], is: '<p> au' }
+        - { text: [15 - a*k + p*k + r*k/2, 0.4], is: '<r> au' }
+    answer: T
+    wrong: [a, r, a*a, p + r, T + p, 3*a]
+    option: '<value>'
+    explanation: 'Półoś wielka to połowa sumy obu odległości: $a = <a>$ au. Trzecie prawo Keplera: $T^2 = a^3$, więc $T = <T>$ lat.'

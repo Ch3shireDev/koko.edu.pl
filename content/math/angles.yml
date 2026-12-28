@@ -1,0 +1,393 @@
+title: Kąty
+description: Mierzenie, rodzaje kątów, kąty przyległe i wierzchołkowe.
+icon: ✂️
+requires:
+  - lines-segments
+
+examples:
+  - title: Kąty przyległe
+    for: [angles-08, angles-15, angles-16, angle-adjacent]
+    problem: Jeden z dwóch kątów przyległych ma 130°. Ile ma drugi?
+    steps:
+      - Kąty przyległe tworzą razem kąt półpełny, czyli 180°.
+      - 'Odejmujemy: $180 - 130 = 50$, więc drugi kąt ma 50°.'
+    try:
+      problem: Jeden z dwóch kątów przyległych ma 65°. Ile ma drugi?
+      steps:
+        - Razem mają 180°.
+        - $180 - 65 = \boxed{?}$
+      answer: 115°
+      wrong:
+        - 25°
+        - 65°
+        - 125°
+      explanation: Wynik 25° wychodzi, gdy odejmiesz od 90° zamiast od 180°.
+
+  - title: Dwie przecinające się proste
+    for: [angles-03, angles-14, angles-18, angles-three-lines-figure]
+    problem: Dwie proste przecinają się i jeden z kątów ma 40°. Jakie są pozostałe?
+    steps:
+      - Kąt wierzchołkowy leży naprzeciwko i jest taki sam. Też ma 40°.
+      - Dwa kąty przyległe mają po $180 - 40 = 140$ stopni.
+    try:
+      problem: Dwie proste przecinają się i jeden z kątów ma 75°. Ile stopni ma największy z czterech kątów?
+      steps:
+        - Kąt wierzchołkowy też ma 75°.
+        - Kąty przyległe mają po $180 - 75 = \boxed{?}$
+      answer: 105°
+      wrong:
+        - 15°
+        - 75°
+        - 285°
+      explanation: Cztery kąty to 75°, 105°, 75° i 105°. Razem dają 360°.
+
+tasks:
+  - id: angles-01
+    level: 1
+    question: Kąt ma 97°. Jaki to kąt?
+    answer: rozwarty
+    wrong:
+      - ostry
+      - prosty
+      - półpełny
+    explanation: Kąt rozwarty ma więcej niż 90°, ale mniej niż 180°.
+
+  - id: angles-02
+    level: 1
+    question: Jaki kąt tworzą wskazówki zegara dokładnie o 15:00?
+    answer: 90°
+    wrong:
+      - 45°
+      - 60°
+      - 120°
+    explanation: 'Między sąsiednimi godzinami jest $360 : 12 = 30$ stopni, a od 12 do 3 są trzy takie kąty.'
+
+  - id: angles-03
+    level: 1
+    question: Jeden z kątów wierzchołkowych ma 48°. Ile ma drugi?
+    answer: 48°
+    wrong:
+      - 42°
+      - 96°
+      - 132°
+    explanation: Kąty wierzchołkowe są równe. Kąt 132° to kąt przyległy.
+
+  - id: angles-04
+    level: 1
+    question: Który z tych kątów jest największy?
+    answer: półpełny
+    wrong:
+      - rozwarty
+      - prosty
+      - ostry
+    explanation: Kąt półpełny ma 180°, a każdy rozwarty jest od niego mniejszy.
+
+  - id: angles-05
+    level: 1
+    question: Narysowano kąt 30°, a potem przedłużono oba jego ramiona dwa razy. Co się stało z miarą kąta?
+    answer: nie zmieniła się
+    wrong:
+      - wzrosła do 60°
+      - zmalała do 15°
+      - wzrosła do 120°
+    explanation: Miara zależy od rozwarcia ramion, a nie od ich długości.
+
+  - id: angles-06
+    level: 1
+    question: Czy dwa kąty proste mogą być przyległe?
+    answer: true
+    explanation: Kąty przyległe dają razem 180°, a $90 + 90 = 180$.
+
+  - id: angles-21
+    level: 2
+    question: 'O ile stopni obraca się wskazówka **godzinowa** w ciągu jednej godziny?'
+    answer: '30°'
+    wrong:
+      - '6°'
+      - '60°'
+      - '360°'
+    explanation: 'Cały obrót trwa 12 godzin, więc $360° : 12 = 30°$. O 360° obraca się w tym czasie wskazówka minutowa.'
+
+  - id: angles-08
+    level: 2
+    question: Jaki jest zawsze kąt przyległy do kąta ostrego?
+    answer: rozwarty
+    wrong:
+      - ostry
+      - prosty
+      - półpełny
+    explanation: Od 180° odejmujemy mniej niż 90°, więc zostaje więcej niż 90°.
+
+  - id: angles-09
+    level: 2
+    question: Kąt ma wierzchołek $L$ i zapisujemy go $\angle KLM$. Które półproste są jego ramionami?
+    answer: $LK$ i $LM$
+    wrong:
+      - $KL$ i $KM$
+      - $ML$ i $MK$
+      - $KM$ i $LM$
+    explanation: Oba ramiona zaczynają się w wierzchołku. W zapisie kąta wierzchołek jest środkową literą.
+
+  - id: angles-10
+    level: 2
+    question: Mierzysz kąt ostry kątomierzem i odczytujesz 110°. To pomylona skala. Ile stopni ma ten kąt?
+    answer: 70°
+    wrong:
+      - 20°
+      - 80°
+      - 55°
+    explanation: Dwie skale kątomierza dają razem 180°, więc $180 - 110 = 70$. Kąt ostry nie może mieć 110°.
+
+  - id: angles-11
+    level: 2
+    question: Kąt prosty podzielono na dwa kąty. Jeden ma 35°. Ile ma drugi?
+    answer: 55°
+    wrong:
+      - 45°
+      - 65°
+      - 145°
+    explanation: Kąt prosty ma 90°, więc $90 - 35 = 55$. Wynik 145° wychodzi, gdy odejmiesz od 180°.
+
+  - id: angles-12
+    level: 2
+    question: Czy dwa kąty ostre mogą być przyległe?
+    answer: false
+    explanation: Dwa kąty mniejsze niż 90° dają razem mniej niż 180°, a przyległe muszą dać równo 180°.
+
+  - id: angles-13
+    level: 2
+    question: Stoisz twarzą na północ. Obracasz się w prawo o 90°, a potem jeszcze w prawo o 180°. W którą stronę patrzysz?
+    answer: na zachód
+    wrong:
+      - na wschód
+      - na południe
+      - na północ
+    explanation: Po obrocie o 90° patrzysz na wschód, a obrót o 180° zmienia kierunek na przeciwny.
+
+  - id: angles-14
+    level: 2
+    question: Dwie proste przecinają się. Suma dwóch kątów wierzchołkowych to 80°. Ile ma każdy z nich?
+    answer: 40°
+    wrong:
+      - 80°
+      - 50°
+      - 100°
+    explanation: 'Kąty wierzchołkowe są równe, więc $80 : 2 = 40$.'
+
+  - id: angles-15
+    level: 3
+    question: Z dwóch kątów przyległych jeden jest 3 razy większy od drugiego. Ile ma mniejszy?
+    answer: 45°
+    wrong:
+      - 30°
+      - 60°
+      - 135°
+    explanation: 'Mniejszy to 1 część, większy to 3 części, razem 4 części: $180 : 4 = 45$. Dzielenie przez 3 daje błędne 60°.'
+
+  - id: angles-16
+    level: 3
+    question: Z dwóch kątów przyległych jeden jest o 40° większy od drugiego. Ile ma większy?
+    answer: 110°
+    wrong:
+      - 70°
+      - 100°
+      - 140°
+    explanation: Bez nadwyżki zostaje $180 - 40 = 140$, czyli po 70°. Większy ma $70 + 40 = 110$ stopni.
+
+  - id: angles-17
+    level: 3
+    question: Cztery kąty o wspólnym wierzchołku tworzą razem kąt pełny. Trzy z nich mają 80°, 95° i 110°. Ile ma czwarty?
+    answer: 75°
+    wrong:
+      - 65°
+      - 85°
+      - 95°
+    explanation: Kąt pełny ma 360°, a $80 + 95 + 110 = 285$. Zostaje $360 - 285 = 75$ stopni.
+
+  - id: angles-18
+    level: 3
+    question: Dwie proste przecinają się i tworzą cztery kąty. Suma trzech z nich to 290°. Ile ma najmniejszy kąt?
+    answer: 70°
+    wrong:
+      - 35°
+      - 80°
+      - 110°
+    explanation: Czwarty kąt ma $360 - 290 = 70$ stopni. Pozostałe to 70°, 110° i 110°.
+
+  - id: angles-19
+    level: 1
+    question: 'Które dwa kąty są wierzchołkowe?'
+    figure:
+      alt: 'Dwie przecinające się proste tworzą cztery kąty. Idąc w lewo od prawej strony, są to kolejno alfa, beta, gamma i delta'
+      box: [0, 0.3, 10, 5.3]
+      draw:
+        - { line: [[0.1, 2.8], [9.9, 2.8]] }
+        - { line: [[7.675, 5.209], [2.325, 0.391]] }
+        - { angle: [[9.9, 2.8], [5, 2.8], [7.675, 5.209]], is: α }
+        - { angle: [[7.675, 5.209], [5, 2.8], [0.1, 2.8]], is: β, tone: muted }
+        - { angle: [[0.1, 2.8], [5, 2.8], [2.325, 0.391]], is: γ }
+        - { angle: [[2.325, 0.391], [5, 2.8], [9.9, 2.8]], is: δ, tone: muted }
+    answer: '$\alpha$ i $\gamma$'
+    wrong: ['$\alpha$ i $\beta$', '$\beta$ i $\gamma$', '$\alpha$ i $\delta$']
+    explanation: 'Kąty wierzchołkowe leżą naprzeciwko siebie, a ich ramiona się przedłużają. Kąty obok siebie, np. $\alpha$ i $\beta$, są przyległe.'
+
+  - id: angles-20
+    level: 3
+    question: 'Z rogu prostokąta biegną dwa odcinki. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Prostokąt. Z lewego dolnego rogu biegną dwa odcinki do środka. Od dolnego boku kolejne kąty to 25 stopni, alfa i 35 stopni przy lewym boku'
+      box: [0, 0, 8, 5]
+      draw:
+        - { line: [[0, 0], [8, 0], [8, 5], [0, 5], [0, 0]] }
+        - { line: [[0, 0], [8, 3.7305]] }
+        - { line: [[0, 0], [3.501, 5]] }
+        - { text: [2.343, 0.519], is: 25° }
+        - { angle: [[8, 3.7305], [0, 0], [3.501, 5]], is: α }
+        - { text: [0.662, 2.098], is: 35° }
+    answer: 30°
+    wrong: [60°, 35°, 25°]
+    explanation: 'W rogu prostokąta jest kąt prosty, więc $90° - 25° - 35° = 30°$.'
+
+generators:
+  - id: angle-adjacent
+    params: { a: [ 20, 160 ] }
+    require: a - 90
+    compute: { w: 180 - a }
+    question: Jeden z dwóch kątów przyległych ma <a>°. Ile ma drugi?
+    answer: w
+    wrong: [ a, 360 - a, w + 10, w - 10, w + 20 ]
+    option: <value>°
+    explanation: Kąty przyległe mają razem 180°, więc $180 - <a> = <w>$.
+
+  - id: angle-straight-parts
+    params: { a: [ 20, 80 ], b: [ 20, 80 ] }
+    compute: { s: a + b, w: 180 - s }
+    question: Dwie półproste dzielą kąt półpełny na trzy kąty. Dwa z nich mają <a>° i <b>°. Ile ma trzeci?
+    answer: w
+    wrong: [ s, 360 - s, 180 - a, 180 - b, w + 10 ]
+    option: <value>°
+    explanation: Trzy kąty mają razem 180°. Dwa z nich dają $<a> + <b> = <s>$, więc zostaje $180 - <s> = <w>$.
+
+  - id: angle-minute-hand
+    params: { m: [ 2, 55 ] }
+    compute: { w: 6*m }
+    question: Wskazówka minutowa zegara przesunęła się o $<m>$ min. O ile stopni się obróciła?
+    answer: w
+    wrong: [ m, 5*m, 10*m, 12*m, w + 6 ]
+    option: <value>°
+    explanation: W 60 minut wskazówka obraca się o 360°, czyli w minutę o 6°. $<m> \cdot 6 = <w>$.
+
+  - id: angles-adjacent-figure
+    params: { a: [35, 145] }
+    require: a - 90
+    compute: { w: 180 - a }
+    question: Ile stopni ma kąt $\alpha$ z rysunku?
+    figure:
+      alt: Z punktu na prostej wychodzi półprosta. Po prawej stronie tworzy z prostą kąt <a> stopni, a po lewej kąt alfa
+      box: [0, 0, 10, 5]
+      draw:
+        - { line: [[0, 0], [10, 0]] }
+        - { line: [[5, 0], ['5 + 4.6*sin((a + 90)*3.14159/180)', '4.6*sin(a*3.14159/180)']] }
+        - { angle: [[10, 0], [5, 0], ['5 + 4.6*sin((a + 90)*3.14159/180)', '4.6*sin(a*3.14159/180)']], is: <a>° }
+        - { angle: [['5 + 4.6*sin((a + 90)*3.14159/180)', '4.6*sin(a*3.14159/180)'], [5, 0], [0, 0]], is: α, tone: muted }
+    answer: w
+    wrong: [a, 360 - a, w + 10, w - 10, w + 5]
+    option: $<value>°$
+    explanation: 'Kąty przyległe mają razem 180°: $180° - <a>° = <w>°$.'
+
+  - id: angles-three-lines-figure
+    params: { a: [35, 70], b: [35, 70] }
+    compute: { w: 180 - a - b }
+    question: 'Trzy proste przecinają się w jednym punkcie. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Trzy proste przez jeden punkt. Nad poziomą prostą, od prawej, leży kąt <a> stopni, potem kąt bez podpisu i kąt alfa. Naprzeciwko kąta bez podpisu jest kąt <b> stopni'
+      box: [0, 0, 10, 7]
+      draw:
+        - { line: [[0.2, 3.5], [9.8, 3.5]] }
+        - { line: [[5 + 3.4*sin((a + 90)*3.14159/180), 3.5 + 3.4*sin((a)*3.14159/180)], [5 + 3.4*sin((a + 180 + 90)*3.14159/180), 3.5 + 3.4*sin((a + 180)*3.14159/180)]] }
+        - { line: [[5 + 3.4*sin((a + b + 90)*3.14159/180), 3.5 + 3.4*sin((a + b)*3.14159/180)], [5 + 3.4*sin((a + b + 180 + 90)*3.14159/180), 3.5 + 3.4*sin((a + b + 180)*3.14159/180)]] }
+        - { angle: [[9, 3.5], [5, 3.5], [5 + 3.4*sin((a + 90)*3.14159/180), 3.5 + 3.4*sin((a)*3.14159/180)]], is: '<a>°' }
+        - { angle: [[5 + 3.4*sin((a + 180 + 90)*3.14159/180), 3.5 + 3.4*sin((a + 180)*3.14159/180)], [5, 3.5], [5 + 3.4*sin((a + b + 180 + 90)*3.14159/180), 3.5 + 3.4*sin((a + b + 180)*3.14159/180)]], is: '<b>°' }
+        - { angle: [[5 + 3.4*sin((a + b + 90)*3.14159/180), 3.5 + 3.4*sin((a + b)*3.14159/180)], [5, 3.5], [1, 3.5]], is: α }
+    answer: w
+    wrong: [180 - a, 180 - b, a + b, w + 10, w - 10]
+    option: '$<value>°$'
+    explanation: 'Kąt naprzeciwko $<b>°$ też ma $<b>°$. Z kątem $<a>°$ i $\alpha$ tworzy kąt półpełny: $180° - <a>° - <b>° = <w>°$.'
+
+  - id: angles-clock-figure
+    params: { h: [1, 5], m: [0, 1] }
+    compute: { t: h + m*(12 - 2*h), w: 30*h }
+    question: 'Jaki mniejszy kąt tworzą wskazówki zegara?'
+    figure:
+      alt: 'Tarcza zegara z kreskami godzin. Długa wskazówka pokazuje 12, a krótka <t>'
+      box: [-7, -5, 7, 5]
+      ratio: 0.7143
+      draw:
+        - { circle: [0, 0, 5] }
+        - { line: [[0, 4.5], [0, 5]] }
+        - { line: [[2.25, 3.897], [2.5, 4.33]] }
+        - { line: [[3.897, 2.25], [4.33, 2.5]] }
+        - { line: [[4.5, 0], [5, 0]] }
+        - { line: [[3.897, -2.25], [4.33, -2.5]] }
+        - { line: [[2.25, -3.897], [2.5, -4.33]] }
+        - { line: [[0, -4.5], [0, -5]] }
+        - { line: [[-2.25, -3.897], [-2.5, -4.33]] }
+        - { line: [[-3.897, -2.25], [-4.33, -2.5]] }
+        - { line: [[-4.5, 0], [-5, 0]] }
+        - { line: [[-3.897, 2.25], [-4.33, 2.5]] }
+        - { line: [[-2.25, 3.897], [-2.5, 4.33]] }
+        - { text: [0, 3.8], is: '12' }
+        - { text: [3.9, 0], is: '3' }
+        - { text: [0, -3.8], is: '6' }
+        - { text: [-3.9, 0], is: '9' }
+        - { line: [[0, 0], [0, 3]], tone: accent }
+        - { line: [[0, 0], [0 + 2*sin((90 - 30*t + 90)*3.14159/180), 0 + 2*sin((90 - 30*t)*3.14159/180)]], tone: accent }
+        - { dot: [0, 0], tone: accent }
+    answer: w
+    wrong: [w + 30, w - 15, 5*h, 360 - w, w + 15]
+    option: '$<value>°$'
+    explanation: 'Tarcza ma 12 części po $360° : 12 = 30°$. Między wskazówkami jest ich $<h>$, czyli $<h> \cdot 30° = <w>°$.'
+
+  - id: angles-protractor-figure
+    params: { c: [3, 15] }
+    require: c - 9
+    compute: { a: 10*c, w: 180 - a }
+    question: 'Ile stopni ma kąt $\alpha$ mierzony tym kątomierzem?'
+    figure:
+      alt: 'Kątomierz ze skalą od 0 po prawej do 180 po lewej. Ruchome ramię wskazuje <a>, a kąt alfa leży między nim a lewym ramieniem'
+      box: [-6.6, -0.1, 6.6, 5.9]
+      draw:
+        - { line: [[-5, 0], [5, 0]] }
+        - { line: [[5, 0], [4.981, 0.436], [4.924, 0.868], [4.83, 1.294], [4.698, 1.71], [4.532, 2.113], [4.33, 2.5], [4.096, 2.868], [3.83, 3.214], [3.536, 3.536], [3.214, 3.83], [2.868, 4.096], [2.5, 4.33], [2.113, 4.532], [1.71, 4.698], [1.294, 4.83], [0.868, 4.924], [0.436, 4.981], [0, 5], [-0.436, 4.981], [-0.868, 4.924], [-1.294, 4.83], [-1.71, 4.698], [-2.113, 4.532], [-2.5, 4.33], [-2.868, 4.096], [-3.214, 3.83], [-3.536, 3.536], [-3.83, 3.214], [-4.096, 2.868], [-4.33, 2.5], [-4.532, 2.113], [-4.698, 1.71], [-4.83, 1.294], [-4.924, 0.868], [-4.981, 0.436], [-5, 0]], tone: accent }
+        - { line: [[4.35, 0], [5, 0]] }
+        - { line: [[4.53, 0.799], [4.924, 0.868]] }
+        - { line: [[4.323, 1.573], [4.698, 1.71]] }
+        - { line: [[3.767, 2.175], [4.33, 2.5]] }
+        - { line: [[3.524, 2.957], [3.83, 3.214]] }
+        - { line: [[2.957, 3.524], [3.214, 3.83]] }
+        - { line: [[2.175, 3.767], [2.5, 4.33]] }
+        - { line: [[1.573, 4.323], [1.71, 4.698]] }
+        - { line: [[0.799, 4.53], [0.868, 4.924]] }
+        - { line: [[0, 4.35], [0, 5]] }
+        - { line: [[-0.799, 4.53], [-0.868, 4.924]] }
+        - { line: [[-1.573, 4.323], [-1.71, 4.698]] }
+        - { line: [[-2.175, 3.767], [-2.5, 4.33]] }
+        - { line: [[-2.957, 3.524], [-3.214, 3.83]] }
+        - { line: [[-3.524, 2.957], [-3.83, 3.214]] }
+        - { line: [[-3.767, 2.175], [-4.33, 2.5]] }
+        - { line: [[-4.323, 1.573], [-4.698, 1.71]] }
+        - { line: [[-4.53, 0.799], [-4.924, 0.868]] }
+        - { line: [[-4.35, 0], [-5, 0]] }
+        - { text: [4.98, 2.875], is: '30' }
+        - { text: [2.875, 4.98], is: '60' }
+        - { text: [0, 5.75], is: '90' }
+        - { text: [-2.875, 4.98], is: '120' }
+        - { text: [-4.98, 2.875], is: '150' }
+        - { text: [5.45, 0.25], is: '0' }
+        - { text: [-5.75, 0.25], is: '180' }
+        - { line: [[0, 0], [0 + 4.9*sin((a + 90)*3.14159/180), 0 + 4.9*sin((a)*3.14159/180)]], tone: accent }
+        - { angle: [[0 + 4.9*sin((a + 90)*3.14159/180), 0 + 4.9*sin((a)*3.14159/180)], [0, 0], [-5, 0]], is: α }
+    answer: w
+    wrong: [a, w + 10, w - 10, w + 20, w - 20]
+    option: '$<value>°$'
+    explanation: 'Zero skali jest po prawej, a kąt $\alpha$ zaczyna się po lewej, przy 180. Dlatego odejmujemy: $180° - <a>° = <w>°$.'

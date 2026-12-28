@@ -1,0 +1,361 @@
+title: Własności figur na płaszczyźnie
+description: Kąty przy prostych, przystawanie trójkątów, dowody.
+icon: 🔺
+requires:
+  - linear-equations
+
+examples:
+  - title: Kąty przy prostych równoległych
+    for: [plane-geometry-04, plane-geometry-05, parallel-lines-angles, plane-geometry-parallel-figure, plane-geometry-zigzag-figure]
+    problem: Prosta przecina dwie proste równoległe. Jeden z kątów ma 70°. Jakie miary mają pozostałe kąty?
+    steps:
+      - Kąt wierzchołkowy też ma 70°, a kąty przyległe mają $180° - 70° = 110°$.
+      - Przy drugiej prostej kąty odpowiadające są takie same.
+      - Wszystkie kąty mają więc 70° albo 110°.
+    try:
+      problem: Prosta przecina dwie proste równoległe. Jeden z kątów ma 125°. Ile ma kąt przyległy do kąta, który mu odpowiada?
+      steps:
+        - Kąt odpowiadający ma tyle samo, czyli 125°.
+        - 'Kąt przyległy do niego: $180° - 125° = \boxed{?}$'
+      answer: '55°'
+      wrong: ['125°', '35°', '65°']
+      explanation: Kąty odpowiadające są równe, a przyległe dają razem 180°.
+
+  - title: Kąty w trójkącie równoramiennym
+    for: [plane-geometry-12, plane-geometry-13, isosceles-apex-angle]
+    problem: Kąt między ramionami trójkąta równoramiennego ma 40°. Ile mają kąty przy podstawie?
+    steps:
+      - 'Na dwa kąty przy podstawie zostaje $180° - 40° = 140°$.'
+      - 'Te kąty są równe: $140° : 2 = 70°$.'
+    try:
+      problem: Kąt przy podstawie trójkąta równoramiennego ma 65°. Ile ma kąt między ramionami?
+      steps:
+        - 'Kąty przy podstawie mają razem $2 \cdot 65° = 130°$.'
+        - 'Kąt między ramionami: $180° - 130° = \boxed{?}$'
+      answer: '50°'
+      wrong: ['65°', '115°', '57,5°']
+      explanation: Oba kąty przy podstawie mają po 65°. Wynik 115° wychodzi, gdy odejmiemy tylko jeden z nich.
+
+tasks:
+  - id: plane-geometry-01
+    level: 1
+    question: Dwie proste się przecinają. Jeden z powstałych kątów ma 35°. Ile ma kąt wierzchołkowy do niego?
+    answer: '35°'
+    wrong: ['145°', '55°', '325°']
+    explanation: Kąty wierzchołkowe są równe. 145° ma kąt przyległy.
+
+  - id: plane-geometry-02
+    level: 1
+    question: Ile ma kąt przyległy do kąta 112°?
+    answer: '68°'
+    wrong: ['78°', '112°', '248°']
+    explanation: 'Kąty przyległe dają razem 180°: $180° - 112° = 68°$.'
+
+  - id: plane-geometry-03
+    level: 2
+    question: Dwie proste się przecinają. Pewne dwa z czterech powstałych kątów mają razem 100°. Ile ma największy z tych czterech kątów?
+    answer: '130°'
+    wrong: ['80°', '100°', '50°']
+    explanation: 'Kąty przyległe mają razem 180°, więc te dwa są wierzchołkowe i mają po 50°. Większy kąt to $180° - 50° = 130°$.'
+
+  - id: plane-geometry-04
+    level: 1
+    question: Dwie proste równoległe przecięto trzecią prostą. Jeden z kątów ma 48°. Ile ma kąt naprzemianległy do niego?
+    answer: '48°'
+    wrong: ['132°', '42°', '96°']
+    explanation: Przy prostych równoległych kąty naprzemianległe są równe.
+
+  - id: plane-geometry-05
+    level: 2
+    question: Dwie proste równoległe przecięto trzecią prostą i powstało 8 kątów. Jeden z nich ma 110°. Ile z tych 8 kątów ma po 70°?
+    answer: '4'
+    wrong: ['1', '2', '6']
+    explanation: Przy każdym przecięciu są dwa kąty po 110° i dwa po 70°. Przecięcia są dwa.
+
+  - id: plane-geometry-06
+    level: 2
+    question: Prosta przecina proste $k$ i $l$. Kąty odpowiadające mają 72° i 74°. Co wiadomo o prostych $k$ i $l$?
+    answer: Przecinają się
+    wrong: [Są równoległe, Są prostopadłe, Pokrywają się]
+    explanation: Gdyby były równoległe, kąty odpowiadające byłyby równe. Nawet mała różnica oznacza, że gdzieś się przetną.
+
+  - id: plane-geometry-07
+    level: 1
+    question: Na płaszczyźnie dwie różne proste $k$ i $l$ są prostopadłe do prostej $m$. Jak leżą względem siebie proste $k$ i $l$?
+    answer: są równoległe
+    wrong: [są prostopadłe, przecinają się pod kątem 45°, zależy to od prostej $m$]
+    explanation: Kąty odpowiadające mają po 90°, więc proste są równoległe.
+
+  - id: plane-geometry-09
+    level: 2
+    question: Dwa boki trójkąta mają 5 cm i 9 cm. Którą długość może mieć trzeci bok?
+    answer: '13 cm'
+    wrong: ['4 cm', '14 cm', '3 cm']
+    explanation: 'Trzeci bok musi być dłuższy niż $9 - 5 = 4$ i krótszy niż $9 + 5 = 14$.'
+
+  - id: plane-geometry-10
+    level: 2
+    question: 'Wiadomo, że $|AB| = 7$, $|BC| = 4$ i $|AC| = 11$. Co wynika z tych długości?'
+    answer: $B$ leży na odcinku $AC$
+    wrong:
+      - $A$ leży na odcinku $BC$
+      - $C$ leży na odcinku $AB$
+      - $A$, $B$, $C$ tworzą trójkąt
+    explanation: '$7 + 4 = 11$, więc droga przez $B$ jest tak samo długa jak odcinek $AC$. Punkty leżą na jednej prostej.'
+
+  - id: plane-geometry-11
+    level: 1
+    question: Jeden z kątów ostrych trójkąta prostokątnego ma 28°. Ile ma drugi kąt ostry?
+    answer: '62°'
+    wrong: ['72°', '152°', '56°']
+    explanation: 'Kąty ostre trójkąta prostokątnego mają razem 90°: $90° - 28° = 62°$.'
+
+  - id: plane-geometry-12
+    level: 2
+    question: Jeden z kątów trójkąta równoramiennego ma 100°. Jakie miary mają dwa pozostałe?
+    answer: 40° i 40°
+    wrong: [100° i 40°, 50° i 50°, 80° i 80°]
+    explanation: 'Dwa kąty po 100° się nie zmieszczą, więc 100° ma kąt między ramionami. Pozostałe mają po $80° : 2 = 40°$.'
+
+  - id: plane-geometry-13
+    level: 3
+    question: Jeden z kątów trójkąta równoramiennego ma 50°. Które miary kątów są możliwe?
+    answer: 50°, 65°, 65°
+    wrong:
+      - 50°, 60°, 70°
+      - 50°, 50°, 70°
+      - 50°, 80°, 80°
+    explanation: Dwa kąty muszą być równe, a suma to 180°. Drugi możliwy trójkąt ma kąty 50°, 50° i 80°.
+
+  - id: plane-geometry-14
+    level: 2
+    question: 'W trójkątach $ABC$ i $KLM$ jest $|AB| = |KL|$, $|BC| = |LM|$ oraz $\angle ABC = \angle KLM$. Z której cechy wynika, że są przystające?'
+    answer: bok, kąt, bok
+    wrong: ['bok, bok, bok', 'kąt, bok, kąt', 'kąt, kąt, kąt']
+    explanation: Równe są dwa boki i kąt między nimi. Zestaw kąt, kąt, kąt w ogóle nie jest cechą przystawania.
+
+  - id: plane-geometry-15
+    level: 2
+    question: Dwa trójkąty mają kąty 50°, 60° i 70°. Czy te trójkąty muszą być przystające?
+    answer: false
+    explanation: Mogą mieć ten sam kształt, ale różną wielkość. Potrzebny jest jeszcze choć jeden równy bok.
+
+  - id: plane-geometry-16
+    level: 3
+    question: Które dane wystarczą, żeby każde dwa trójkąty o tych danych były przystające?
+    answer: bok 6 cm i kąty przy nim 40° i 70°
+    wrong:
+      - boki 6 cm i 8 cm oraz jeden kąt ostry
+      - bok 6 cm i pole równe 24 cm²
+      - trzy kąty o miarach 40°, 70° i 70°
+    explanation: To cecha kąt, bok, kąt. Przy pozostałych danych można narysować różne trójkąty.
+
+  - id: plane-geometry-17
+    level: 3
+    question: 'W ostrokątnym trójkącie $ABC$ jest $|AC| = |BC|$, a kąt $ACB$ ma miarę $\gamma$. Odcinek $AD$ to wysokość opuszczona na bok $BC$. Jaką miarę ma kąt $BAD$?'
+    answer: '$\frac{\gamma}{2}$'
+    wrong: ['$90° - \gamma$', '$90° - \frac{\gamma}{2}$', '$2\gamma$']
+    explanation: 'Kąt przy podstawie ma $90° - \frac{\gamma}{2}$. W trójkącie prostokątnym $ABD$ drugi kąt ostry to $90° - \left(90° - \frac{\gamma}{2}\right) = \frac{\gamma}{2}$.'
+
+  - id: plane-geometry-18
+    level: 3
+    question: Na boku $BC$ prostokąta $ABCD$ zbudowano na zewnątrz trójkąt równoboczny $BCE$. Ile ma kąt $ABE$?
+    answer: '150°'
+    wrong: ['120°', '135°', '60°']
+    explanation: 'Kąt prostokąta i kąt trójkąta równobocznego leżą obok siebie: $90° + 60° = 150°$.'
+
+  - id: plane-geometry-19
+    level: 2
+    question: Kąt przy dłuższej podstawie trapezu ma 65°. Ile ma drugi kąt przy tym samym ramieniu?
+    answer: '115°'
+    wrong: ['65°', '25°', '125°']
+    explanation: 'Podstawy są równoległe, więc kąty przy jednym ramieniu mają razem 180°: $180° - 65° = 115°$.'
+
+  - id: plane-geometry-20
+    level: 2
+    question: Romb ma kąt 60°. Dlaczego nie jest wielokątem foremnym?
+    answer: Ma nierówne kąty
+    wrong: [Ma nierówne boki, Ma za mało boków, Nie ma osi symetrii]
+    explanation: Wielokąt foremny ma równe wszystkie boki i wszystkie kąty. Ten romb ma kąty 60° i 120°.
+
+  - id: plane-geometry-21
+    level: 1
+    question: Dwa kąty trójkąta mają po 45°. Jaki to trójkąt?
+    answer: prostokątny równoramienny
+    wrong: [ostrokątny równoramienny, rozwartokątny równoramienny, prostokątny różnoboczny]
+    explanation: 'Trzeci kąt ma $180° - 90° = 90°$, a równe kąty leżą naprzeciw równych boków.'
+
+  - id: plane-geometry-22
+    level: 3
+    question: Drugi kąt trójkąta jest o 20° większy od pierwszego, a trzeci jest 2 razy większy od pierwszego. Ile ma największy kąt?
+    answer: '80°'
+    wrong: ['40°', '60°', '100°']
+    explanation: 'Z równania $x + (x + 20°) + 2x = 180°$ mamy $x = 40°$. Kąty to 40°, 60° i 80°.'
+
+  - id: plane-geometry-23
+    level: 2
+    question: 'W trójkącie $ABC$ odcinki $AD$ i $BD$ są równe. Ile stopni ma kąt $CAB$?'
+    figure:
+      alt: 'Trójkąt ABC. Punkt D leży na boku BC. Kąt ADC ma 110 stopni, a kąt przy wierzchołku C ma 30 stopni'
+      box: [-0.9, -1, 12.9, 6.1]
+      draw:
+        - { area: [[0, 0], [11.954, 0], [3.441, 4.915]] }
+        - { line: [[0, 0], [11.954, 0], [3.441, 4.915], [0, 0]] }
+        - { line: [[3.441, 4.915], [5.23, 0]] }
+        - { angle: [[11.954, 0], [5.23, 0], [3.441, 4.915]], is: '110°' }
+        - { angle: [[3.441, 4.915], [11.954, 0], [0, 0]], is: '30°' }
+        - { text: [-0.45, -0.45], is: 'B' }
+        - { text: [12.4, -0.45], is: 'C' }
+        - { text: [3.441, 5.55], is: 'A' }
+        - { text: [5.23, -0.55], is: 'D' }
+    answer: '95°'
+    wrong: ['55°', '85°', '100°']
+    explanation: '$\angle ADB = 180° - 110° = 70°$, więc kąty przy podstawie $AB$ mają po 55°. $\angle DAC = 180° - 110° - 30° = 40°$. Razem $55° + 40° = 95°$.'
+
+  - id: plane-geometry-24
+    level: 3
+    question: 'W trójkącie ostrokątnym $ABC$ wysokości poprowadzone z $A$ i z $C$ przecinają się pod kątem rozwartym 125°. Ile stopni ma kąt przy wierzchołku $B$?'
+    answer: '55°'
+    wrong: ['35°', '62°', '65°']
+    explanation: 'Dwie wysokości i dwa boki wychodzące z $B$ tworzą czworokąt z dwoma kątami prostymi. $360° - 90° - 90° - 125° = 55°$.'
+
+  - id: plane-geometry-25
+    level: 2
+    question: 'Odcinek $CE$ dzieli trapez $ABCD$ na równoległobok $AECD$ i trójkąt $EBC$. Ile stopni ma kąt $ADC$?'
+    figure:
+      alt: 'Trapez ABCD z odcinkiem CE równoległym do AD. Kąt EBC ma 50 stopni, a kąt BCE ma 60 stopni'
+      box: [-0.8, -1, 10.9, 6]
+      draw:
+        - { area: [[0, 0], [10.015, 0], [5.82, 5], [1.82, 5]] }
+        - { line: [[0, 0], [10.015, 0], [5.82, 5], [1.82, 5], [0, 0]] }
+        - { line: [[4, 0], [5.82, 5]] }
+        - { angle: [[5.82, 5], [10.015, 0], [4, 0]], is: '50°' }
+        - { angle: [[4, 0], [5.82, 5], [10.015, 0]], is: '60°' }
+        - { text: [-0.35, -0.5], is: 'A' }
+        - { text: [4, -0.6], is: 'E' }
+        - { text: [10.4, -0.5], is: 'B' }
+        - { text: [6.1, 5.5], is: 'C' }
+        - { text: [1.6, 5.5], is: 'D' }
+    answer: '110°'
+    wrong: ['70°', '120°', '130°']
+    explanation: '$\angle CEB = 180° - 50° - 60° = 70°$, więc $\angle AEC = 110°$. Przeciwległe kąty równoległoboku są równe, dlatego $\angle ADC = 110°$.'
+
+  - id: plane-geometry-26
+    level: 2
+    question: 'W czworokącie kąt $\beta$ jest o 40° większy od $\alpha$, kąt $\gamma$ jest 2 razy większy od $\alpha$, a kąt $\delta$ ma 100°. Ile stopni ma największy kąt?'
+    answer: '110°'
+    wrong: ['95°', '100°', '130°']
+    explanation: '$\alpha + (\alpha + 40) + 2\alpha + 100 = 360$, więc $4\alpha = 220$ i $\alpha = 55°$. Kąty mają 55°, 95°, 110° i 100°.'
+
+  - id: plane-geometry-27
+    level: 2
+    question: 'Który wniosek o trójkątach jest **fałszywy**?'
+    answer: 'Trójkąt rozwartokątny nigdy nie jest równoramienny.'
+    wrong: ['Trójkąt nie może mieć dwóch kątów prostych.', 'Gdy jeden kąt jest rozwarty, dwa pozostałe są ostre.', 'Gdy dwa kąty mają razem 100°, trzeci jest ostry.']
+    explanation: 'Trójkąt o kątach 100°, 40° i 40° jest i rozwartokątny, i równoramienny. Pozostałe wnioski wynikają z sumy 180°.'
+
+  - id: plane-geometry-28
+    level: 2
+    question: 'W trójkącie $\alpha + \beta = 125°$ oraz $\alpha + \gamma = 115°$. Ile ma kąt $\alpha$?'
+    answer: '60°'
+    wrong: ['55°', '65°', '120°']
+    explanation: 'Z sumy 180°: $\gamma = 55°$ i $\beta = 65°$, więc $\alpha = 180° - 55° - 65° = 60°$.'
+
+  - id: plane-geometry-29
+    level: 3
+    question: 'Jeden trójkąt ma bok 8 cm między kątami 50° i 60°. Drugi ma bok 8 cm między kątami 60° i 70°. Czy te trójkąty są przystające?'
+    answer: 'nie'
+    wrong: ['tak']
+    reason:
+      answer: 'bok 8 cm leży w nich naprzeciw różnych kątów'
+      wrong: ['kąty jednego są inne niż kąty drugiego', 'oba mają takie same kąty i po jednym boku 8 cm']
+    explanation: 'Oba trójkąty mają kąty 50°, 60° i 70°. W pierwszym bok 8 cm leży naprzeciw kąta 70°, a w drugim naprzeciw 50°, więc są tylko podobne.'
+
+generators:
+  - id: triangle-exterior-angle
+    params: { a: [20, 80], b: [25, 75] }
+    compute: { s: a + b, c: 180 - s }
+    question: Dwa kąty trójkąta mają **<a>°** i **<b>°**. Ile ma kąt przyległy do trzeciego kąta tego trójkąta?
+    answer: s
+    wrong: [c, s + 10, s - 10, 180 - a, 180 - b]
+    option: <value>°
+    explanation: 'Trzeci kąt ma $180° - <a>° - <b>° = <c>°$. Przyległy do niego ma $180° - <c>° = <s>°$, czyli tyle, ile dwa pierwsze razem.'
+
+  - id: isosceles-apex-angle
+    params: { p: [20, 80] }
+    compute: { d: 2*p, w: 180 - d }
+    question: Kąt przy podstawie trójkąta równoramiennego ma **<p>°**. Ile ma kąt między ramionami?
+    answer: w
+    wrong: [180 - p, p, w + 10, w - 10, 90 - p]
+    option: <value>°
+    explanation: 'Kąty przy podstawie są równe: $180° - 2 \cdot <p>° = <w>°$.'
+
+  - id: parallel-lines-angles
+    params: { a: [20, 80] }
+    compute: { r: 180 - a, w: r - a }
+    question: Dwie proste równoległe przecięto trzecią prostą. Kąt ostry ma **<a>°**. O ile stopni większy jest kąt rozwarty?
+    answer: w
+    wrong: [r, a, 90 - a, w + 10, w + 5]
+    option: <value>°
+    explanation: 'Kąt rozwarty jest przyległy do kąta ostrego: $180° - <a>° = <r>°$. Różnica to $<r>° - <a>° = <w>°$.'
+
+  - id: plane-geometry-parallel-figure
+    params: { a: [40, 140] }
+    require: (a - 90)*(a - 85)*(a - 95)
+    compute: { w: 180 - a, c: 4*sin((a + 90)*3.14159/180)/sin((a)*3.14159/180) }
+    question: 'Proste $k$ i $l$ są równoległe. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Dwie poziome proste równoległe k i l przecięte trzecią prostą. Przy dolnej prostej, nad nią i po prawej stronie przecięcia, jest kąt <a> stopni. Przy górnej, nad nią i po lewej, jest kąt alfa'
+      box: [-7, -1.6, 7, 5.8]
+      draw:
+        - { line: [[-6.8, 0], [6.2, 0]] }
+        - { line: [[-6.8, 4], [6.2, 4]] }
+        - { text: [6.7, 0], is: l }
+        - { text: [6.7, 4], is: k }
+        - { line: [['-0.8625*c', -1.45], [0.8625*c, 5.45]] }
+        - { angle: [[6, 0], ['-0.5*c', 0], [0.5*c, 4]], is: '<a>°' }
+        - { angle: [[0.8625*c, 5.45], [0.5*c, 4], [-6, 4]], is: α }
+    answer: w
+    wrong: [a, w + 10, w - 10, w + 5]
+    option: '$<value>°$'
+    explanation: 'Przy obu prostych powstają takie same kąty, więc obok $\alpha$ leży kąt $<a>°$. To kąty przyległe: $180° - <a>° = <w>°$.'
+
+  - id: plane-geometry-exterior-figure
+    params: { a: [35, 65], c: [40, 75] }
+    compute: { e: a + c, b: 180 - e, x: 10*sin((b)*3.14159/180)/sin((c)*3.14159/180), X: x*sin((a + 90)*3.14159/180), Y: x*sin((a)*3.14159/180) }
+    question: 'Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Trójkąt z podstawą przedłużoną w prawo. Kąt przy górnym wierzchołku ma <c> stopni, kąt między prawym bokiem a przedłużeniem podstawy <e> stopni, a kąt przy lewym końcu podstawy to alfa'
+      box: [-0.3, -0.2, 15, Y + 0.2]
+      draw:
+        - { area: [[0, 0], [10, 0], [X, 'Y']] }
+        - { line: [[10, 0], [14.8, 0]] }
+        - { angle: [[10, 0], [0, 0], [X, 'Y']], is: α }
+        - { angle: [[0, 0], [X, 'Y'], [10, 0]], is: '<c>°' }
+        - { angle: [[X, 'Y'], [10, 0], [14.8, 0]], is: '<e>°' }
+    answer: a
+    wrong: [b, c, a + 10, a - 10, 180 - c]
+    option: '$<value>°$'
+    explanation: 'Obok $<e>°$ leży kąt trójkąta $180° - <e>° = <b>°$. Zostaje $180° - <b>° - <c>° = <a>°$.'
+
+  - id: plane-geometry-zigzag-figure
+    params: { a: [30, 60], b: [30, 60] }
+    require: a + b - 90
+    compute: { w: a + b, s: sin((a)*3.14159/180)/sin((a + 90)*3.14159/180), z: sin((b)*3.14159/180)/sin((b + 90)*3.14159/180), x: 6*s/(s + z), m: x/s }
+    question: 'Proste $k$ i $l$ są równoległe. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Dwie poziome proste równoległe k i l. Łamana biegnie od górnej prostej w prawo do punktu między nimi i wraca w lewo do dolnej. Z górną prostą tworzy kąt <a> stopni, z dolną <b> stopni, a w punkcie załamania kąt alfa'
+      box: [-3, -0.4, 14, 6.4]
+      draw:
+        - { line: [[-2, 6], [12.8, 6]] }
+        - { line: [[-2, 0], [12.8, 0]] }
+        - { text: [13.5, 6], is: k }
+        - { text: [13.5, 0], is: l }
+        - { line: [[0, 6], [m, 6 - x], [0, 0]] }
+        - { angle: [[10, 6], [0, 6], [m, 6 - x]], is: '<a>°' }
+        - { angle: [[10, 0], [0, 0], [m, 6 - x]], is: '<b>°' }
+        - { angle: [[0, 6], [m, 6 - x], [0, 0]], is: α }
+    answer: w
+    wrong: [180 - w, 180 - a, 180 - b, w + 10, w - 10]
+    option: '$<value>°$'
+    explanation: 'Prosta równoległa przez wierzchołek kąta $\alpha$ dzieli go na dwa kąty naprzemianległe do podanych: $<a>° + <b>° = <w>°$.'

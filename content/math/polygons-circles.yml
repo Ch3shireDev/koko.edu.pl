@@ -1,0 +1,352 @@
+title: Wielokąty, koła i okręgi
+description: Rodzaje trójkątów i czworokątów, promień i średnica.
+icon: 🔷
+requires:
+  - angles
+
+examples:
+  - title: Kąty trójkąta równoramiennego
+    for: [polygons-circles-11, polygons-circles-17, isosceles-base-angle]
+    problem: W trójkącie równoramiennym kąt między ramionami ma 40°. Ile mają kąty przy podstawie?
+    steps:
+      - Suma kątów trójkąta to 180°. Na dwa kąty przy podstawie zostaje $180 - 40 = 140$ stopni.
+      - 'Te kąty są równe: $140 : 2 = 70$. Każdy ma 70°.'
+    try:
+      problem: W trójkącie równoramiennym kąt między ramionami ma 50°. Ile ma kąt przy podstawie?
+      steps:
+        - Na dwa kąty przy podstawie zostaje $180 - 50 = 130$ stopni.
+        - '$130 : 2 = \boxed{?}$'
+      answer: 65°
+      wrong:
+        - 50°
+        - 80°
+        - 130°
+      explanation: 130° to suma obu kątów przy podstawie, więc trzeba ją podzielić na 2.
+
+  - title: Czy powstanie trójkąt?
+    for: [polygons-circles-01]
+    problem: Czy z odcinków 3 cm, 4 cm i 8 cm da się zbudować trójkąt?
+    steps:
+      - 'Dodajemy dwa krótsze odcinki: $3 + 4 = 7$.'
+      - 7 to mniej niż 8, więc krótsze odcinki się nie spotkają. Trójkąt nie powstanie.
+    try:
+      problem: Dwa boki trójkąta mają 5 cm i 9 cm. Długość trzeciego to liczba całkowita centymetrów. Ile może mieć najwięcej?
+      steps:
+        - Trzeci bok musi być krótszy niż $5 + 9 = 14$.
+        - Największa liczba całkowita mniejsza od 14 to $\boxed{?}$
+      answer: 13 cm
+      wrong:
+        - 4 cm
+        - 14 cm
+        - 15 cm
+      explanation: Przy 14 cm boki 5 cm i 9 cm położyłyby się płasko na trzecim boku.
+
+tasks:
+  - id: polygons-circles-01
+    level: 1
+    question: Z których odcinków da się zbudować trójkąt?
+    answer: 4 cm, 5 cm, 6 cm
+    wrong:
+      - 2 cm, 3 cm, 5 cm
+      - 3 cm, 3 cm, 7 cm
+      - 1 cm, 6 cm, 8 cm
+    explanation: 'Suma dwóch krótszych boków musi być większa od najdłuższego: $4 + 5 = 9$, a 9 to więcej niż 6.'
+
+  - id: polygons-circles-02
+    level: 1
+    question: Średnica koła ma 14 cm. Ile ma promień?
+    answer: 7 cm
+    wrong:
+      - 14 cm
+      - 28 cm
+      - 42 cm
+    explanation: 'Promień to połowa średnicy: $14 : 2 = 7$. Wynik 28 wychodzi, gdy pomnożysz zamiast podzielić.'
+
+  - id: polygons-circles-03
+    level: 1
+    question: Który czworokąt zawsze ma wszystkie boki równe?
+    answer: romb
+    wrong:
+      - prostokąt
+      - równoległobok
+      - trapez równoramienny
+    explanation: W prostokącie i równoległoboku równe muszą być tylko boki przeciwległe.
+
+  - id: polygons-circles-04
+    level: 1
+    question: Ile osi symetrii ma trójkąt równoboczny?
+    answer: '3'
+    wrong:
+      - '1'
+      - '2'
+      - '6'
+    explanation: Każda oś przechodzi przez wierzchołek i środek przeciwległego boku. Jedną oś ma zwykły trójkąt równoramienny.
+
+  - id: polygons-circles-05
+    level: 1
+    question: Obwód rombu to 36 cm. Ile ma jeden bok?
+    answer: 9 cm
+    wrong:
+      - 6 cm
+      - 12 cm
+      - 18 cm
+    explanation: 'Romb ma cztery równe boki: $36 : 4 = 9$ cm.'
+
+  - id: polygons-circles-06
+    level: 1
+    question: Czy każdy kwadrat jest rombem?
+    answer: true
+    explanation: Romb to czworokąt o czterech równych bokach, a kwadrat ma taką własność.
+
+  - id: polygons-circles-07
+    level: 1
+    question: Czy trójkąt może mieć dwa kąty rozwarte?
+    answer: false
+    explanation: Dwa kąty większe niż 90° dałyby razem ponad 180°, a tyle ma cały trójkąt.
+
+  - id: polygons-circles-08
+    level: 2
+    question: Dwa kąty trójkąta mają 35° i 55°. Jaki to trójkąt?
+    answer: prostokątny
+    wrong:
+      - ostrokątny
+      - rozwartokątny
+      - równoramienny
+    explanation: Trzeci kąt ma $180 - 35 - 55 = 90$ stopni. Zanim nazwiesz trójkąt, policz wszystkie kąty.
+
+  - id: polygons-circles-09
+    level: 2
+    question: W którym czworokącie przekątne są zawsze równej długości?
+    answer: w prostokącie
+    wrong:
+      - w równoległoboku
+      - w rombie
+      - w trapezie
+    explanation: W rombie przekątne są zawsze prostopadłe, ale zwykle mają różne długości.
+
+  - id: polygons-circles-10
+    level: 2
+    question: Ile osi symetrii ma prostokąt, który nie jest kwadratem?
+    answer: '2'
+    wrong:
+      - '0'
+      - '1'
+      - '4'
+    explanation: Osie przechodzą przez środki przeciwległych boków. Przekątne nie są osiami, bo po złożeniu rogi się nie pokryją.
+
+  - id: polygons-circles-11
+    level: 2
+    question: W trójkącie równoramiennym kąt przy podstawie ma 40°. Ile ma kąt między ramionami?
+    answer: 100°
+    wrong:
+      - 40°
+      - 70°
+      - 140°
+    explanation: Drugi kąt przy podstawie też ma 40°, więc zostaje $180 - 80 = 100$ stopni.
+
+  - id: polygons-circles-12
+    level: 2
+    question: Okrąg ma promień 5 cm. Której długości nie może mieć jego cięciwa?
+    answer: 12 cm
+    wrong:
+      - 1 cm
+      - 5 cm
+      - 10 cm
+    explanation: Najdłuższą cięciwą jest średnica, a ta ma $2 \cdot 5 = 10$ cm.
+
+  - id: polygons-circles-13
+    level: 2
+    question: Jeden kąt równoległoboku ma 70°. Ile ma kąt przy sąsiednim wierzchołku?
+    answer: 110°
+    wrong:
+      - 20°
+      - 70°
+      - 290°
+    explanation: Kąty przy jednym boku równoległoboku dają razem 180°. Kąt 70° leży też naprzeciwko.
+
+  - id: polygons-circles-14
+    level: 2
+    question: Konstruujesz trójkąt o bokach 6 cm, 5 cm i 4 cm. Odcinek 6 cm jest już narysowany. Co robisz cyrklem?
+    answer: Z jednego końca łuk 5 cm, z drugiego 4 cm
+    wrong:
+      - Z jednego końca dwa łuki, 5 cm i 4 cm
+      - Ze środka odcinka dwa łuki, 5 cm i 4 cm
+      - Z obu końców po jednym łuku 6 cm
+    explanation: Punkt przecięcia łuków leży 5 cm od jednego końca i 4 cm od drugiego. To trzeci wierzchołek.
+
+  - id: polygons-circles-15
+    level: 2
+    question: W kole narysowano 3 różne średnice. Ile promieni powstało?
+    answer: '6'
+    wrong:
+      - '3'
+      - '5'
+      - '9'
+    explanation: 'Każda średnica składa się z dwóch promieni, bo przechodzi przez środek koła: $3 \cdot 2 = 6$.'
+
+  - id: polygons-circles-16
+    level: 3
+    question: Trójkąt równoramienny ma obwód 22 cm, a jeden z jego boków ma 10 cm. Jakie są dwa pozostałe boki?
+    answer: 6 cm i 6 cm albo 10 cm i 2 cm
+    wrong:
+      - mogą mieć tylko 6 cm i 6 cm
+      - mogą mieć tylko 10 cm i 2 cm
+      - 12 cm i 12 cm albo 10 cm i 2 cm
+    explanation: 'Bok 10 cm może być podstawą: $(22 - 10) : 2 = 6$, albo ramieniem: $22 - 20 = 2$. Oba trójkąty da się zbudować.'
+
+  - id: polygons-circles-17
+    level: 3
+    question: Jeden z kątów trójkąta równoramiennego ma 100°. Ile mają dwa pozostałe?
+    answer: 40° i 40°
+    wrong:
+      - 80° i 80°
+      - 100° i 20°
+      - 50° i 30°
+    explanation: Dwa kąty po 100° się nie zmieszczą, więc 100° leży między ramionami. Na resztę zostaje 80°, czyli po 40°.
+
+  - id: polygons-circles-18
+    level: 3
+    question: Punkty $A$ i $B$ leżą na okręgu o środku $S$, ale $AB$ nie jest średnicą. Jaki zawsze jest trójkąt $ABS$?
+    answer: równoramienny
+    wrong:
+      - równoboczny
+      - prostokątny
+      - rozwartokątny
+    explanation: $SA$ i $SB$ to promienie, więc są równe. Równoboczny jest tylko wtedy, gdy cięciwa $AB$ też ma długość promienia.
+
+  - id: polygons-circles-19
+    level: 3
+    question: Drugi kąt trójkąta jest 2 razy większy od pierwszego, a trzeci 3 razy większy od pierwszego. Ile ma pierwszy kąt?
+    answer: 30°
+    wrong:
+      - 36°
+      - 45°
+      - 60°
+    explanation: 'Razem to $1 + 2 + 3 = 6$ równych części: $180 : 6 = 30$. Kąty mają 30°, 60° i 90°.'
+
+  - id: polygons-circles-20
+    level: 1
+    question: 'Który odcinek jest cięciwą, ale **nie** jest średnicą?'
+    figure:
+      alt: Okrąg o środku S. Odcinek AB przechodzi przez S. Odcinek CD łączy dwa punkty okręgu z dala od środka. Odcinek SE łączy środek z okręgiem
+      box: [-7, -5, 7, 5]
+      draw:
+        - { circle: [0, 0, 4] }
+        - { line: [[-4, 0], [4, 0]] }
+        - { line: [[-3.464, 2], [2, 3.464]] }
+        - { line: [[0, 0], [2, -3.464]] }
+        - { dot: [0, 0], tone: accent }
+        - { text: [0, 0.65], is: S }
+        - { text: [-4.65, 0], is: A }
+        - { text: [4.65, 0], is: B }
+        - { text: [-4.027, 2.325], is: C }
+        - { text: [2.325, 4.027], is: D }
+        - { text: [2.325, -4.027], is: E }
+    answer: '$CD$'
+    wrong: ['$AB$', '$SE$', '$SB$']
+    explanation: 'Cięciwa łączy dwa punkty okręgu. $AB$ też nią jest, ale przechodzi przez środek, więc to średnica. $SE$ i $SB$ to promienie.'
+
+  - id: polygons-circles-21
+    level: 2
+    question: 'Który czworokąt jest rombem, ale **nie** jest kwadratem?'
+    figure:
+      alt: 'Cztery figury. Pierwsza ma równe boki i kąty proste. Druga ma dwie pary boków równoległych, dłuższe i krótsze. Trzecia ma wszystkie boki równe i kąty ukośne. Czwarta ma dwie pary równych boków sąsiednich'
+      box: [0, 0, 13, 8.4]
+      draw:
+        - { area: [[0.5, 5], [3.5, 5], [3.5, 8], [0.5, 8]] }
+        - { text: [2, 6.5], is: '1' }
+        - { area: [[5, 5], [10.5, 5], [12.5, 8], [7, 8]] }
+        - { text: [8.75, 6.5], is: '2' }
+        - { area: [[0.2, 2.2], [3, 0.2], [5.8, 2.2], [3, 4.2]] }
+        - { text: [3, 2.2], is: '3' }
+        - { area: [[6.5, 2.2], [8.2, 0.2], [12.5, 2.2], [8.2, 4.2]] }
+        - { text: [8.9, 2.2], is: '4' }
+    answer: '3'
+    wrong: ['1', '2', '4']
+    explanation: 'Romb ma cztery równe boki. Figura 1 to kwadrat, 2 to równoległobok o nierównych bokach, a 4 to deltoid.'
+
+generators:
+  - id: triangle-third-angle
+    params: { a: [ 20, 80 ], b: [ 20, 80 ] }
+    compute: { s: a + b, w: 180 - s }
+    question: Dwa kąty trójkąta mają <a>° i <b>°. Ile ma trzeci?
+    answer: w
+    wrong: [ s, 360 - s, 180 - a, 180 - b, w + 10 ]
+    option: <value>°
+    explanation: Suma kątów trójkąta to 180°. $<a> + <b> = <s>$, a $180 - <s> = <w>$.
+
+  - id: isosceles-base-angle
+    params: { k: [ 25, 85 ] }
+    compute: { d: 2*k, t: 180 - d }
+    question: W trójkącie równoramiennym kąt między ramionami ma <t>°. Ile ma każdy z kątów przy podstawie?
+    answer: k
+    wrong: [ d, t, 180 - k, k + 10, k - 10 ]
+    option: <value>°
+    explanation: 'Na dwa równe kąty zostaje $180 - <t> = <d>$, a połowa z tego to $<d> : 2 = <k>$.'
+
+  - id: isosceles-side
+    params: { r: [ 6, 20 ], p: [ 2, 11 ] }
+    compute: { d: 2*r, o: d + p }
+    question: Trójkąt równoramienny ma obwód **<o> cm** i podstawę **<p> cm**. Jakiej długości jest jego ramię?
+    answer: r
+    wrong: [ d, r + p, d - p, r + 1, r - 1 ]
+    option: <value> cm
+    explanation: 'Na dwa ramiona zostaje $<o> - <p> = <d>$ cm, więc jedno ma $<d> : 2 = <r>$ cm.'
+
+  - id: polygons-circles-triangle-figure
+    params: { a: [40, 65], b: [35, 60] }
+    compute: { s: a + b, w: 180 - s, h: '10*sin(a*3.14159/180)*sin(b*3.14159/180)/sin(s*3.14159/180)', x: '10*sin((a + 90)*3.14159/180)*sin(b*3.14159/180)/sin(s*3.14159/180)' }
+    question: Ile stopni ma kąt $\gamma$ w trójkącie z rysunku?
+    figure:
+      alt: Trójkąt, w którym kąty przy podstawie mają <a> i <b> stopni, a kąt u góry to gamma
+      box: [0, 0, 10, h]
+      draw:
+        - { area: [[0, 0], [10, 0], [x, h]] }
+        - { angle: [[10, 0], [0, 0], [x, h]], is: <a>° }
+        - { angle: [[x, h], [10, 0], [0, 0]], is: <b>° }
+        - { angle: [[0, 0], [x, h], [10, 0]], is: γ }
+    answer: w
+    wrong: [s, 180 - a, 180 - b, w + 10, w - 10]
+    option: $<value>°$
+    explanation: 'Suma kątów trójkąta to 180°: $180° - <a>° - <b>° = <w>°$.'
+
+  - id: polygons-circles-circle-triangle-figure
+    params: { m: [28, 65] }
+    compute: { a: 2*m, w: 90 - m, d: 180 - a }
+    question: 'Punkt $S$ jest środkiem okręgu. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Okrąg o środku S i trójkąt z wierzchołkami w S oraz w dwóch punktach okręgu. Kąt przy S ma <a> stopni, a kąt przy okręgu to alfa'
+      box: [-7, -5, 7, 5]
+      draw:
+        - { circle: [0, 0, 4.8] }
+        - { area: [[0, 0], [0 + 4.8*sin((270 - m + 90)*3.14159/180), 0 + 4.8*sin((270 - m)*3.14159/180)], [0 + 4.8*sin((270 + m + 90)*3.14159/180), 0 + 4.8*sin((270 + m)*3.14159/180)]] }
+        - { angle: [[0 + 4.8*sin((270 - m + 90)*3.14159/180), 0 + 4.8*sin((270 - m)*3.14159/180)], [0, 0], [0 + 4.8*sin((270 + m + 90)*3.14159/180), 0 + 4.8*sin((270 + m)*3.14159/180)]], is: '<a>°' }
+        - { angle: [[0, 0], [0 + 4.8*sin((270 - m + 90)*3.14159/180), 0 + 4.8*sin((270 - m)*3.14159/180)], [0 + 4.8*sin((270 + m + 90)*3.14159/180), 0 + 4.8*sin((270 + m)*3.14159/180)]], is: α }
+        - { text: [0, 0.7], is: S }
+        - { dot: [0, 0], tone: accent }
+    answer: w
+    wrong: [a, d, m, w + 10, w - 10]
+    option: '$<value>°$'
+    explanation: 'Dwa boki to promienie, więc trójkąt jest równoramienny. Kąty przy okręgu są równe: $(180° - <a>°) : 2 = <w>°$.'
+
+  - id: polygons-circles-tangent-circles-figure
+    params: { a: [2, 6], b: [2, 6] }
+    require: a - b
+    compute: { d: 2*a, w: a + b }
+    question: 'Okręgi stykają się w jednym punkcie. Jaka jest odległość między ich środkami?'
+    figure:
+      alt: 'Dwa stykające się okręgi. W lewym zaznaczono średnicę <d> cm, a w prawym promień <b> cm'
+      box: ['-a', '-((a + b + sqrt((a - b)*(a - b)))/2)', a + 2*b, (a + b + sqrt((a - b)*(a - b)))/2]
+      draw:
+        - { circle: [0, 0, a] }
+        - { circle: [a + b, 0, b] }
+        - { line: [['-a', 0], [a, 0]], tone: accent }
+        - { line: [[a + b, 0], [a + b, b]], tone: accent }
+        - { dot: [0, 0], tone: accent }
+        - { dot: [a + b, 0], tone: accent }
+        - { text: [0, '-0.12*(a + b)'], is: '<d> cm' }
+        - { text: [a + b - 0.17*(a + b), b/2], is: '<b> cm' }
+    answer: w
+    wrong: [d + b, w + b, 2*w, w + 1, w - 1]
+    option: '<value> cm'
+    explanation: 'Odległość środków to suma promieni. Lewy okrąg ma średnicę <d> cm, więc jego promień to <a> cm: $<a> + <b> = <w>$ cm.'

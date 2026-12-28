@@ -1,0 +1,310 @@
+title: Grzyby i protisty
+description: Czynności życiowe, cykle rozwojowe, choroby i znaczenie.
+icon: 🍄
+
+examples:
+  - title: Fazy jądrowe w cyklu glonu
+    for: [fungi-protists-17, fungi-protists-21, fungi-protists-phase]
+    problem: Dorosły glon ma komórki $n$ i wytwarza gamety. Gamety łączą się w zygotę. Jej pierwszy podział to mejoza. Która faza cyklu jest diploidalna?
+    steps:
+      - 'Dorosły glon ma pojedynczy zestaw chromosomów: $n$.'
+      - Gamety też mają $n$, więc powstają przez mitozę.
+      - Zygota ma $n + n = 2n$. Zaraz dzieli się mejotycznie, więc tylko ona jest diploidalna.
+    try:
+      problem: Dorosły okrzemek ma komórki $2n$ i wytwarza gamety $n$. Jaki podział prowadzi do powstania gamet?
+      steps:
+        - Liczba chromosomów maleje z $2n$ do $n$.
+        - Taką zmianę powoduje $\boxed{?}$
+      answer: mejoza
+      wrong:
+        - mitoza
+        - zapłodnienie
+        - pączkowanie
+      explanation: Mitoza zachowuje liczbę chromosomów, a zapłodnienie ją podwaja.
+
+tasks:
+  - id: fungi-protists-01
+    level: 1
+    question: Do kolby wlano roztwór glukozy z drożdżami i odcięto dostęp powietrza. Wydzielający się gaz przepuszczono przez wodę wapienną. Co zobaczysz?
+    answer: Woda wapienna zmętnieje od $CO_2$
+    wrong:
+      - Woda wapienna zmętnieje od tlenu
+      - Woda wapienna zabarwi się na niebiesko
+      - Woda wapienna się nie zmieni
+    explanation: Drożdże prowadzą fermentację alkoholową. $CO_2$ tworzy z wodą wapienną biały osad węglanu wapnia.
+
+  - id: fungi-protists-02
+    level: 1
+    question: Badasz, czy to żywe drożdże wytwarzają $CO_2$ z glukozy. Co będzie najlepszą próbą kontrolną?
+    answer: ten sam roztwór glukozy z zabitymi drożdżami
+    wrong:
+      - żywe drożdże w roztworze sacharozy
+      - żywe drożdże i glukoza w wyższej temperaturze
+      - ten sam roztwór glukozy z podwójną ilością drożdży
+    explanation: Próba kontrolna różni się tylko badanym czynnikiem, czyli tym, czy drożdże żyją.
+
+  - id: fungi-protists-03
+    level: 1
+    question: Pantofelka przeniesiono z wody słodkiej do lekko zasolonej. Jego wodniczki tętniące zaczęły kurczyć się rzadziej. Dlaczego?
+    answer: Do komórki napływa mniej wody
+    wrong:
+      - Do komórki napływa więcej wody
+      - Sól uszkodziła błony wodniczek
+      - Komórka przestała wytwarzać mocz
+    explanation: Wodniczki tętniące usuwają nadmiar wody. Im mniejsza różnica stężeń, tym wolniej woda wnika przez osmozę.
+
+  - id: fungi-protists-04
+    level: 1
+    question: Jak najłatwiej zarazić się pierwotniakiem wywołującym toksoplazmozę?
+    answer: przez surowe mięso lub kontakt z odchodami kota
+    wrong:
+      - przez ukłucie komara widliszka w tropikach
+      - przez wspólny grzebień lub używany ręcznik
+      - przez wdychanie zarodników pleśni ze ścian
+    explanation: Dlatego kobiety w ciąży powinny jeść mięso dobrze wysmażone i unikać czyszczenia kuwety.
+
+  - id: fungi-protists-05
+    level: 1
+    question: Z czego zbudowana jest ściana komórkowa grzybów?
+    answer: głównie z chityny
+    wrong:
+      - głównie z celulozy
+      - głównie z mureiny
+      - głównie z ligniny
+    explanation: Celuloza występuje u roślin, a mureina u bakterii. Chitynę mają też pancerze stawonogów.
+
+  - id: fungi-protists-23
+    level: 1
+    question: 'Pieczarki rosną w ciemnej piwnicy, a pietruszka w niej marnieje. Dlaczego pieczarkom nie brakuje światła?'
+    answer: 'Pobierają gotowe związki organiczne z podłoża'
+    wrong:
+      - 'Prowadzą fotosyntezę przy bardzo słabym świetle'
+      - 'Wytwarzają związki organiczne z wody i soli'
+      - 'Nie potrzebują energii, bo rosną bardzo powoli'
+    explanation: 'Grzyby są cudzożywne: wydzielają enzymy do podłoża i wchłaniają strawione związki. Światło jest potrzebne pietruszce do fotosyntezy.'
+
+  - id: fungi-protists-07
+    level: 2
+    question: W strzępkach grzyba po połączeniu się dwóch osobników każda komórka ma dwa jądra haploidalne. Jak zapiszesz tę fazę jądrową?
+    answer: $n + n$
+    wrong:
+      - $2n$
+      - $n$
+      - $4n$
+    explanation: To dikarion. Diploidalne jądro $2n$ powstanie dopiero po kariogamii.
+
+  - id: fungi-protists-08
+    level: 2
+    question: Między połączeniem cytoplazmy a połączeniem jąder w cyklu borowika mija długi czas. Z jakich strzępek zbudowany jest jej owocnik?
+    answer: z dwujądrowych $n + n$
+    wrong:
+      - z diploidalnych $2n$
+      - z haploidalnych $n$
+      - z triploidalnych $3n$
+    explanation: Jądra łączą się dopiero w podstawkach. Zaraz potem zachodzi tam mejoza i powstają haploidalne zarodniki.
+
+  - id: fungi-protists-09
+    level: 2
+    question: Na malarię choruje człowiek, a komar przenosi zarodźca. W człowieku pasożyt rozmnaża się bezpłciowo, a zapłodnienie zachodzi w jelicie komara. Kim dla zarodźca jest komar?
+    answer: żywicielem ostatecznym
+    wrong:
+      - żywicielem pośrednim
+      - biernym przenosicielem
+      - organizmem saprobiontycznym
+    explanation: W żywicielu ostatecznym zachodzi rozmnażanie płciowe pasożyta. Człowiek jest tu żywicielem pośrednim.
+
+  - id: fungi-protists-10
+    level: 2
+    question: Pewien antybiotyk wiąże się z ergosterolem, składnikiem błon grzybów. Dlaczego nie leczy anginy wywołanej przez paciorkowce?
+    answer: Błony bakterii nie zawierają ergosterolu
+    wrong:
+      - Paciorkowce rozkładają ergosterol na cukry
+      - Bakterie mają go w jądrze komórkowym
+      - Błony bakterii mają za dużo ergosterolu
+    explanation: Lek działa tylko na komórki, które mają cel jego działania. Dlatego grzybicę i anginę leczy się inaczej.
+
+  - id: fungi-protists-11
+    level: 2
+    question: Dwa pantofelki połączyły się, wymieniły jądra i rozeszły. Co zmieniło się po koniugacji?
+    answer: zestaw genów, ale nie liczba osobników
+    wrong:
+      - liczba osobników, ale nie zestaw genów
+      - liczba osobników i ich zestaw genów
+      - tylko kształt i wielkość osobników
+    explanation: Koniugacja to proces płciowy zwiększający zmienność. Liczbę pantofelków zwiększa podział poprzeczny.
+
+  - id: fungi-protists-12
+    level: 2
+    question: Euglenę zieloną trzymano długo w ciemności w wodzie ze związkami organicznymi. Przeżyła. Dlaczego?
+    answer: Potrafi odżywiać się także cudzożywnie
+    wrong:
+      - Może prowadzić fotosyntezę bez światła
+      - Przeszła na chemosyntezę jak bakterie
+      - Oddychała, wykorzystując zapas światła
+    explanation: Euglena jest miksotrofem. W świetle prowadzi fotosyntezę, a w ciemności pobiera związki organiczne.
+
+  - id: fungi-protists-13
+    level: 2
+    question: Grzyb i zielenica tworzą porost. Zielenicę wyizolowano i hodowano osobno z dodatkiem wody i soli mineralnych. Rosła. Grzyb w takich samych warunkach nie rósł. Dlaczego?
+    answer: Zabrakło mu związków organicznych od glonu
+    wrong:
+      - Zabrakło mu tlenu wydzielanego przez glon
+      - Zabrakło mu światła do fotosyntezy
+      - Zabrakło mu barwników chroniących przed UV
+    explanation: Grzyb jest heterotrofem. W poroście dostaje cukry, a sam daje glonowi ochronę oraz wodę z solami.
+
+  - id: fungi-protists-14
+    level: 2
+    question: Mikoryzowe sadzonki sosny rosną na ubogiej glebie szybciej niż sadzonki bez grzyba. Co grzyb głównie daje drzewu?
+    answer: większą powierzchnię chłonięcia wody i soli
+    wrong:
+      - cukry powstałe w procesie fotosyntezy
+      - tlen potrzebny liściom do oddychania
+      - azot cząsteczkowy związany z powietrza
+    explanation: Strzępki sięgają dalej niż włośniki. Cukry płyną w odwrotnym kierunku, od drzewa do grzyba.
+
+  - id: fungi-protists-15
+    level: 2
+    question: Turysta pił w górach nieprzegotowaną wodę ze strumienia i dostał długotrwałej biegunki. W kale znaleziono cysty pierwotniaka, który w jelicie porusza się wiciami. Na co prawdopodobnie choruje?
+    answer: na lambliozę
+    wrong:
+      - na malarię
+      - na toksoplazmozę
+      - na rzęsistkowicę
+    explanation: Cysty lamblii trafiają do organizmu z wodą, żywnością lub przez brudne ręce. Rzęsistkowica przenosi się głównie drogą płciową.
+
+  - id: fungi-protists-16
+    level: 3
+    question: Zarodziec malarii atakuje erytrocyty. Gorączka wraca co 48 godzin. Co się wtedy dzieje?
+    answer: Pasożyty jednocześnie rozrywają erytrocyty
+    wrong:
+      - Komar wprowadza do krwi nowe pasożyty
+      - Pasożyty łączą się w zygoty w erytrocytach
+      - Erytrocyty dzielą się i uwalniają pasożyty
+    explanation: Bezpłciowy rozwój w krwinkach jest zsynchronizowany. Po ich pęknięciu do krwi trafiają pasożyty i toksyczne produkty.
+
+  - id: fungi-protists-17
+    level: 3
+    question: Pewien glon ma pokolenie płciowe (gametofit) i bezpłciowe (sporofit) o tym samym wyglądzie. Komórki plechy osobnika X mają 20 chromosomów, a osobnika Y 10. Co wytwarza osobnik X i przez jaki podział?
+    answer: zarodniki przez mejozę
+    wrong:
+      - zarodniki przez mitozę
+      - gamety przez mejozę
+      - gamety przez mitozę
+    explanation: X ma $2n = 20$, więc jest sporofitem i wytwarza zarodniki $n = 10$ w mejozie. Gametofit Y tworzy gamety mitotycznie.
+
+  - id: fungi-protists-18
+    level: 3
+    question: Do hodowli pantofelków w wodzie dodano truciznę blokującą syntezę ATP. Komórki spęczniały i pękły. Jakie jest wyjaśnienie?
+    answer: Wodniczki tętniące przestały usuwać wodę
+    wrong:
+      - Sole zaczęły gwałtownie wypływać z komórek
+      - Woda zaczęła napływać dzięki transportowi aktywnemu
+      - Wodniczki pokarmowe strawiły błonę komórkową
+    explanation: Usuwanie wody zużywa energię. Osmoza jej nie potrzebuje, więc woda napływa dalej.
+
+  - id: fungi-protists-19
+    level: 3
+    question: 'Drożdże z glukozą trzymano w dwóch kolbach: A z ciągłym napowietrzaniem, B bez powietrza. Po dobie glukozy ubyło w obu. Gdzie przybyło więcej masy drożdży i dlaczego?'
+    answer: W A, bo z glukozy powstało więcej ATP
+    wrong:
+      - W B, bo fermentacja daje więcej ATP
+      - W A, bo powstało tam więcej etanolu
+      - W B, bo drożdże nie traciły węgla w $CO_2$
+    explanation: Oddychanie tlenowe daje wielokrotnie więcej ATP z glukozy, więc więcej cukru może posłużyć do budowy komórek.
+
+  - id: fungi-protists-20
+    level: 3
+    question: Woda jeziora obficie zasilona fosforanami zakwitła. Nocą ryby zaczęły się dusić, choć w dzień glony wydzielały dużo tlenu. Co się stało?
+    answer: Nocą glony i bakterie zużywały tlen
+    wrong:
+      - Nocą glony zamieniały tlen w azot
+      - Fosforany wypierają tlen z wody nocą
+      - Nocą glony wydzielały tlenek węgla
+    explanation: Bez światła ustaje fotosynteza, ale wszystkie organizmy dalej oddychają. Tlen pochłania też rozkład martwych glonów.
+
+  - id: fungi-protists-21
+    level: 3
+    question: To cykl życiowy zielenicy. Które przejście jest mejozą?
+    figure:
+      alt: 'Cykl: glon (n), strzałka A do gamet (n), strzałka B do zygoty (2n), strzałka C do zarodników (n), strzałka D do glonu (n)'
+      box: [0, 0, 300, 200]
+      draw:
+        - { text: [150, 186], is: glon (n) }
+        - { text: [246, 100], is: gamety (n) }
+        - { text: [150, 14], is: zygota (2n) }
+        - { text: [56, 100], is: zarodniki (n) }
+        - { line: [[188, 174], [236, 118]], arrow: true, tone: accent }
+        - { line: [[236, 82], [188, 28]], arrow: true, tone: accent }
+        - { line: [[112, 28], [66, 82]], arrow: true, tone: accent }
+        - { line: [[66, 118], [112, 174]], arrow: true, tone: accent }
+        - { text: [230, 154], is: A }
+        - { text: [230, 46], is: B }
+        - { text: [72, 46], is: C }
+        - { text: [72, 154], is: D }
+    answer: przejście C
+    wrong: [przejście A, przejście B, przejście D]
+    explanation: Tylko w C liczba chromosomów spada z 2n do n. Gamety tego glonu powstają w mitozie, bo glon jest już haploidalny.
+
+  - id: fungi-protists-22
+    level: 2
+    question: Drożdże z glukozą zamknięto w kolbie z powietrzem. Kiedy zaczęło w niej brakować tlenu?
+    figure:
+      alt: 'Linia ciągła, liczba drożdży: szybko rośnie od 0 do 8 godziny, potem wolno do 20 godziny i dalej jest stała. Linia przerywana, etanol: zero do 8 godziny, potem równomiernie rośnie do 20 godziny i dalej jest stała'
+      box: [0, 0, 24, 100]
+      ratio: 0.57
+      step: [4, 0]
+      axes: [godziny, ilość]
+      draw:
+        - { line: [[0, 5], [2, 10], [4, 24], [6, 45], [8, 60], [12, 70], [16, 77], [20, 81], [24, 81]], tone: accent }
+        - { line: [[0, 0], [8, 0], [12, 20], [16, 41], [20, 56], [24, 56]], dash: true }
+        - { text: [8, 82], is: drożdże }
+        - { text: [18.4, 32], is: etanol }
+    answer: około 8. godziny
+    wrong: [około 4. godziny, około 20. godziny, od razu na początku]
+    explanation: Od 8. godziny przybywa etanolu, więc drożdże przeszły na fermentację i rosną wolniej. Około 20. godziny skończyła się glukoza.
+
+  - id: fungi-protists-24
+    level: 2
+    question: 'Na łące rośnie krąg grzybów, który co roku jest szerszy. Dlaczego się powiększa?'
+    answer: 'Grzybnia rozrasta się od środka na zewnątrz'
+    wrong:
+      - 'Owocniki co roku przesuwają się po trawie'
+      - 'Zarodniki padają zawsze w tej samej odległości'
+      - 'Trawa odpycha grzybnię od środka kręgu'
+    explanation: 'Pod ziemią strzępki rosną na boki, a w środku kręgu brakuje już pokarmu i grzybnia zamiera. Owocniki wyrastają na jej brzegu.'
+
+generators:
+  - id: fungi-protists-asci
+    params:
+      n:
+        - 3
+        - 60
+    question: W worku grzyba zygota przechodzi mejozę, a każde z powstałych jąder dzieli się jeszcze raz mitotycznie. Wokół każdego jądra powstaje jeden zarodnik. Ile zarodników dadzą worki, których liczba to **<n>**?
+    answer: 8*n
+    wrong:
+      - 4*n
+      - 2*n
+      - 16*n
+      - 6*n
+      - n
+    option: <value>
+    explanation: Mejoza daje 4 jądra, a mitoza podwaja je do 8. Razem $8 \cdot <n>$.
+
+  - id: fungi-protists-phase
+    params:
+      n:
+        - 6
+        - 40
+    compute:
+      d: 2*n
+    question: Zygota zielenicy ma **<d>** chromosomów. Jej pierwszy podział to mejoza, a z zarodników wyrastają dorosłe glony. Ile chromosomów ma komórka dorosłego glonu?
+    answer: n
+    wrong:
+      - 2*n
+      - 4*n
+      - 3*n
+      - n + 2
+      - n - 2
+    option: <value>
+    explanation: 'Mejoza zmniejsza liczbę chromosomów o połowę: $<d> : 2 = <n>$. Glon wyrasta przez mitozy, które jej już nie zmieniają.'

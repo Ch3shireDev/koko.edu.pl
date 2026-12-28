@@ -1,0 +1,270 @@
+title: Izotopy i reakcje jądrowe
+description: Masa atomowa, rozpady promieniotwórcze, wydajność reakcji i równanie Clapeyrona.
+icon: ☢️
+requires: [atomic-structure, reactions]
+
+examples:
+  - title: Średnia masa atomowa
+    for: [isotopes-nuclear-07, isotopes-nuclear-18, isotopes-nuclear-19, isotopes-nuclear-21, isotopes-nuclear-mean-mass]
+    problem: 'Chlor to w przybliżeniu 75% izotopu $^{35}Cl$ i 25% izotopu $^{37}Cl$. Jaką ma masę atomową?'
+    steps:
+      - 'Każdą masę mnożymy przez udział izotopu: $35 \cdot 0{,}75 = 26{,}25$ oraz $37 \cdot 0{,}25 = 9{,}25$.'
+      - 'Dodajemy: $26{,}25 + 9{,}25 = 35{,}5$ u.'
+      - Wynik leży bliżej 35, bo tego izotopu jest więcej.
+    try:
+      problem: 'Miedź to w przybliżeniu 70% izotopu $^{63}Cu$ i 30% izotopu $^{65}Cu$. Jaką ma masę atomową?'
+      steps:
+        - 'Pierwszy izotop: $63 \cdot 0{,}7 = 44{,}1$.'
+        - 'Drugi izotop: $65 \cdot 0{,}3 = 19{,}5$.'
+        - 'Razem: $44{,}1 + 19{,}5 = \boxed{?}$'
+      answer: 63,6 u
+      wrong: ['64,0 u', '64,4 u', '63,3 u']
+      explanation: 'Wynik 64,0 to zwykła średnia, a 64,4 wychodzi po zamianie procentów miejscami.'
+
+  - title: Wydajność reakcji
+    for: [isotopes-nuclear-15, isotopes-nuclear-16, isotopes-nuclear-17, isotopes-nuclear-yield]
+    problem: 'Z 28 g azotu (28 g/mol) i nadmiaru wodoru otrzymano 8,5 g amoniaku (17 g/mol). Jaka była wydajność? $N_2 + 3H_2 \rightarrow 2NH_3$'
+    steps:
+      - 'Azotu jest 1 mol, więc może powstać 2 mol amoniaku.'
+      - 'To $2 \cdot 17 = 34$ g. Tyle wyszłoby przy wydajności 100%.'
+      - 'Wydajność: $\frac{8{,}5}{34} \cdot 100\% = 25\%$.'
+    try:
+      problem: 'Z 50 g $CaCO_3$ (100 g/mol) otrzymano 21 g $CaO$ (56 g/mol). Jaka była wydajność? $CaCO_3 \rightarrow CaO + CO_2$'
+      steps:
+        - 'Węglanu jest 0,5 mol, więc może powstać 0,5 mol $CaO$, czyli 28 g.'
+        - '$\frac{21}{28} \cdot 100\% = \boxed{?}$'
+      answer: '75%'
+      wrong: ['42%', '38%', '133%']
+      explanation: 'Porównujemy masę produktu z jego masą teoretyczną. Wynik 42% wychodzi, gdy dzielisz przez masę substratu.'
+
+tasks:
+  - id: isotopes-nuclear-01
+    level: 1
+    question: 'Jądro $^{226}_{88}Ra$ ulega rozpadowi $\alpha$. Jakie jądro powstaje?'
+    answer: '$^{222}_{86}Rn$'
+    wrong: ['$^{222}_{84}Po$', '$^{224}_{86}Rn$', '$^{226}_{89}Ac$']
+    explanation: 'Cząstka $\alpha$ to $^{4}_{2}He$: liczba masowa maleje o 4, a atomowa o 2.'
+
+  - id: isotopes-nuclear-02
+    level: 1
+    question: 'Jądro $^{14}_{6}C$ ulega rozpadowi $\beta^-$. Jakie jądro powstaje?'
+    answer: '$^{14}_{7}N$'
+    wrong: ['$^{14}_{5}B$', '$^{13}_{6}C$', '$^{10}_{4}Be$']
+    explanation: 'W rozpadzie $\beta^-$ liczba masowa się nie zmienia, a atomowa rośnie o 1.'
+
+  - id: isotopes-nuclear-03
+    level: 2
+    question: 'W jądrze nie ma elektronów. Skąd więc bierze się elektron emitowany w rozpadzie $\beta^-$?'
+    answer: z przemiany neutronu w proton
+    wrong: [z przemiany protonu w neutron, z powłoki walencyjnej atomu, z powłoki najbliższej jądru]
+    explanation: 'Neutron zmienia się w proton i elektron. Dlatego liczba atomowa rośnie o 1.'
+
+  - id: isotopes-nuclear-04
+    level: 2
+    question: 'Czym jest X w reakcji $^{14}_{7}N + {}^{4}_{2}He \rightarrow X + {}^{1}_{1}H$?'
+    answer: '$^{17}_{8}O$'
+    wrong: ['$^{18}_{9}F$', '$^{17}_{9}F$', '$^{16}_{8}O$']
+    explanation: 'Sumy po obu stronach są równe: $14 + 4 - 1 = 17$ oraz $7 + 2 - 1 = 8$.'
+
+  - id: isotopes-nuclear-05
+    level: 3
+    question: 'Jądro $^{238}_{92}U$ po serii rozpadów zmienia się w $^{206}_{82}Pb$. Ile było rozpadów $\alpha$, a ile $\beta^-$?'
+    answer: '8 $\alpha$ i 6 $\beta^-$'
+    wrong: ['8 $\alpha$ i 10 $\beta^-$', '6 $\alpha$ i 8 $\beta^-$', '8 $\alpha$ i 4 $\beta^-$']
+    explanation: 'Liczba masowa spada o 32, czyli 8 rozpadów $\alpha$. Liczba atomowa spadłaby do $92 - 16 = 76$, a ma być 82, stąd 6 rozpadów $\beta^-$.'
+
+  - id: isotopes-nuclear-23
+    level: 1
+    question: 'Okres półtrwania izotopu wynosi 3 dni. Ile zostanie po 9 dniach z próbki, która zawierała go 8 g?'
+    answer: '1 g'
+    wrong:
+      - '2 g'
+      - '4 g'
+      - '0 g'
+    explanation: 'Mijają trzy okresy półtrwania: z 8 g zostają 4 g, potem 2 g i 1 g.'
+
+  - id: isotopes-nuclear-07
+    level: 3
+    question: 'Gal ma dwa izotopy: $^{69}Ga$ i $^{71}Ga$, a jego masa atomowa to w przybliżeniu 69,8 u. Ile procent atomów to $^{69}Ga$?'
+    answer: '60%'
+    wrong: ['40%', '80%', '20%']
+    explanation: 'Z równania $69x + 71(1 - x) = 69{,}8$ wychodzi $x = 0{,}6$. Wynik 40% to udział $^{71}Ga$.'
+
+  - id: isotopes-nuclear-08
+    level: 1
+    question: 'Jakiej cząstki brakuje? $^{9}_{4}Be + {}^{4}_{2}He \rightarrow {}^{12}_{6}C + \boxed{?}$'
+    answer: 'neutronu $^{1}_{0}n$'
+    wrong: ['protonu $^{1}_{1}H$', 'elektronu $^{\ \ 0}_{-1}e$', 'deuteru $^{2}_{1}H$']
+    explanation: 'Liczby masowe: $9 + 4 - 12 = 1$. Atomowe: $4 + 2 - 6 = 0$.'
+
+  - id: isotopes-nuclear-09
+    level: 2
+    question: 'Ile neutronów powstaje w tej reakcji? $^{235}_{92}U + {}^{1}_{0}n \rightarrow {}^{141}_{56}Ba + {}^{92}_{36}Kr + \boxed{?}\,{}^{1}_{0}n$'
+    answer: '3'
+    wrong: ['1', '2', '4']
+    explanation: 'Po lewej liczby masowe dają 236, a jądra po prawej $141 + 92 = 233$. Kto pominie neutron po lewej, dostanie 2.'
+
+  - id: isotopes-nuclear-10
+    level: 1
+    question: 'Obliczasz objętość gazu w 27 °C ze wzoru $pV = nRT$. Jaką wartość podstawisz za $T$?'
+    answer: 300 K
+    wrong: ['27 K', '246 K', '273 K']
+    explanation: 'Temperatura musi być w kelwinach: $27 + 273 = 300$ K.'
+
+  - id: isotopes-nuclear-25
+    level: 2
+    question: 'Zamknięty stalowy zbiornik z gazem ogrzano z 300 K do 600 K. Jak zmieniło się ciśnienie gazu?'
+    answer: 'wzrosło 2 razy'
+    wrong:
+      - 'wzrosło 4 razy'
+      - 'zmalało 2 razy'
+      - 'nie zmieniło się'
+    explanation: 'Przy stałej objętości i liczbie moli ciśnienie jest proporcjonalne do temperatury w kelwinach: $pV = nRT$.'
+
+  - id: isotopes-nuclear-12
+    level: 3
+    question: '1,6 g pewnego gazu zajmuje 1,25 dm³ w temperaturze 300 K pod ciśnieniem 1000 hPa. Który to gaz? $R = 83{,}1$ hPa·dm³/(mol·K); masy molowe w g/mol: N 14, O 16, C 12, S 32'
+    answer: '$O_2$'
+    wrong: ['$N_2$', '$CO_2$', '$SO_2$']
+    explanation: '$n = \frac{1000 \cdot 1{,}25}{83{,}1 \cdot 300} \approx 0{,}05$ mol, więc $M = 1{,}6 : 0{,}05 = 32$ g/mol.'
+
+  - id: isotopes-nuclear-24
+    level: 2
+    question: 'Zważono osad po przesączeniu i wydajność reakcji wyszła 108%. Jaka jest najbardziej prawdopodobna przyczyna?'
+    answer: 'Osad nie był wysuszony'
+    wrong:
+      - 'Część osadu została w zlewce'
+      - 'Reakcja nie przebiegła do końca'
+      - 'Osad częściowo rozpuścił się w wodzie'
+    explanation: 'Woda zwiększyła masę osadu. Pozostałe błędy dałyby wynik za mały, a z substratów nie powstanie więcej, niż wynika z równania.'
+
+  - id: isotopes-nuclear-14
+    level: 2
+    question: 'Zmieszano 2 mol $H_2$ i 2 mol $O_2$, po czym zapalono mieszaninę. Co jest w naczyniu po reakcji? $2H_2 + O_2 \rightarrow 2H_2O$'
+    answer: 2 mol wody i 1 mol tlenu
+    wrong: [4 mol wody i nic więcej, 2 mol wody i 1 mol wodoru, 1 mol wody i 1 mol tlenu]
+    explanation: '2 mol wodoru zużywają tylko 1 mol tlenu. Drugi mol tlenu zostaje.'
+
+  - id: isotopes-nuclear-15
+    level: 3
+    question: Synteza ma dwa kolejne etapy o wydajności 80% i 50%. Jaka jest wydajność całej syntezy?
+    answer: '40%'
+    wrong: ['65%', '50%', '30%']
+    explanation: 'Drugi etap daje połowę z tego, co przetrwało pierwszy: $0{,}8 \cdot 0{,}5 = 0{,}4$. Średnia 65% to typowy błąd.'
+
+  - id: isotopes-nuclear-16
+    level: 3
+    question: 'Ogrzano 28 g żelaza (56 g/mol) z 20 g siarki (32 g/mol). Ile gramów $FeS$ powstało, jeśli wydajność wyniosła 100%? $Fe + S \rightarrow FeS$'
+    answer: 44 g
+    wrong: ['48 g', '55 g', '40 g']
+    explanation: 'Żelaza jest 0,5 mol, a siarki 0,625 mol. Żelazo kończy się pierwsze: $0{,}5 \cdot 88 = 44$ g, a 4 g siarki zostają.'
+
+  - id: isotopes-nuclear-17
+    level: 1
+    question: Reakcja przebiegła z wydajnością 60%. Co to znaczy?
+    answer: Powstało 60% masy możliwej do uzyskania
+    wrong: [Masa produktu to 60% masy substratów, 60% masy produktu to zanieczyszczenia, Reakcja trwała 60% planowanego czasu]
+    explanation: 'Wydajność porównuje masę otrzymaną z masą obliczoną z równania.'
+
+  - id: isotopes-nuclear-18
+    level: 2
+    question: 'Masa atomowa chloru to 35,45 u, choć żaden atom chloru tyle nie waży. Dlaczego?'
+    answer: To średnia ważona mas izotopów
+    wrong: ['Elektrony dodają do masy 0,45 u', 'To średnia masa atomów w cząsteczce $Cl_2$', To masa jonu po przyjęciu elektronu]
+    explanation: 'Naturalny chlor to mieszanina $^{35}Cl$ i $^{37}Cl$. Masa elektronów jest prawie bez znaczenia.'
+
+  - id: isotopes-nuclear-19
+    level: 2
+    question: 'Brom ma izotopy $^{79}Br$ i $^{81}Br$, a jego masa atomowa to 79,9 u. Co z tego wynika?'
+    answer: 'Nieco więcej jest $^{79}Br$'
+    wrong: ['Nieco więcej jest $^{81}Br$', 'Obu jest dokładnie tyle samo', 'Prawie wszystko to $^{79}Br$']
+    explanation: 'Przy równych ilościach masa wyniosłaby 80,0 u. Wynik jest tylko trochę mniejszy.'
+
+  - id: isotopes-nuclear-20
+    level: 3
+    question: 'Jądro $^{238}_{92}U$ ulega kolejno rozpadom $\alpha$, $\beta^-$ i $\beta^-$. Co powstaje?'
+    answer: '$^{234}_{92}U$'
+    wrong: ['$^{234}_{90}Th$', '$^{234}_{88}Ra$', '$^{236}_{92}U$']
+    explanation: 'Rozpad $\alpha$ zmniejsza liczbę atomową o 2, a dwa rozpady $\beta^-$ zwiększają ją o 2. Powstaje inny izotop tego samego pierwiastka.'
+
+  - id: isotopes-nuclear-21
+    level: 2
+    question: 'Słupki pokazują skład izotopowy magnezu. Ile wynosi jego masa atomowa?'
+    figure:
+      alt: 'Słupki: izotop o masie 24 u stanowi 79%, 25 u 10%, a 26 u 11%'
+      box: [0, 0, 3, 100]
+      ratio: 0.55
+      axes: ['', '%']
+      step: [1, 20]
+      draw:
+        - { bars: { '24 u': 79, '25 u': 10, '26 u': 11 } }
+    answer: '24,3 u'
+    wrong: ['24,0 u', '24,7 u', '25,0 u']
+    explanation: 'Liczysz średnią ważoną: $0{,}79 \cdot 24 + 0{,}10 \cdot 25 + 0{,}11 \cdot 26 \approx 24{,}3$ u. Zwykła średnia dałaby 25.'
+
+  - id: isotopes-nuclear-22
+    level: 2
+    question: 'Punkt to jądro promieniotwórcze. Która strzałka pokazuje rozpad $\beta^-$?'
+    figure:
+      alt: 'Układ współrzędnych: liczba atomowa Z i liczba masowa A. Z punktu Z = 87, A = 219 wychodzą strzałki. A: do Z = 85, A = 215. B: do Z = 88, A = 219. C: do Z = 86, A = 219. D: do Z = 87, A = 215'
+      box: [83, 213, 91, 221]
+      ratio: 0.54
+      axes: ['liczba atomowa', 'liczba masowa']
+      step: [1, 1]
+      draw:
+        - { line: [[87, 219], [85, 215]], arrow: true, tone: accent }
+        - { text: [84.7, 214.4], is: 'A' }
+        - { line: [[87, 219], [88, 219]], arrow: true, tone: accent }
+        - { text: [88.4, 219], is: 'B' }
+        - { line: [[87, 219], [86, 219]], arrow: true, tone: accent }
+        - { text: [85.6, 219], is: 'C' }
+        - { line: [[87, 219], [87, 215]], arrow: true, tone: accent }
+        - { text: [87, 214.3], is: 'D' }
+        - { dot: [87, 219] }
+    answer: 'strzałka B'
+    wrong: ['strzałka A', 'strzałka C', 'strzałka D']
+    explanation: 'Neutron zmienia się w proton, więc $Z$ rośnie o 1, a $A$ się nie zmienia. Strzałka A to rozpad $\alpha$.'
+
+  - id: isotopes-nuclear-26
+    level: 3
+    question: 'Jądro $^{239}_{94}Pu$ pochłania neutron i rozszczepia się na $^{144}_{56}Ba$, drugie jądro i 2 neutrony. Jakie jest drugie jądro?'
+    answer: '$^{94}_{38}Sr$'
+    wrong: ['$^{95}_{38}Sr$', '$^{96}_{38}Sr$', '$^{94}_{36}Kr$']
+    explanation: 'Liczby masowe: $239 + 1 = 144 + A + 2$, więc $A = 94$. Ładunki: $94 = 56 + Z$, więc $Z = 38$.'
+
+generators:
+  - id: isotopes-nuclear-decay-chain
+    params: { Z: [84, 92], a: [1, 5], b: [1, 4] }
+    compute: { w: Z - 2*a + b, x: 2*a }
+    question: 'Jądro o liczbie atomowej **<Z>** uległo serii rozpadów. Liczba rozpadów $\alpha$: **<a>**, a rozpadów $\beta^-$: **<b>**. Jaką liczbę atomową ma jądro końcowe?'
+    answer: w
+    wrong: [Z - 2*a - b, Z - 2*a, Z + 2*a + b, Z - 4*a + b]
+    option: '<value>'
+    explanation: 'Rozpad $\alpha$ zmniejsza liczbę atomową o 2, a $\beta^-$ zwiększa ją o 1: $<Z> - <x> + <b> = <w>$.'
+
+  - id: isotopes-nuclear-mean-mass
+    params: { M: [20, 80], p: [1, 4] }
+    compute: { N: M + 2, h: 10*p, l: 100 - 10*p, w: 2*p }
+    question: 'Pierwiastek składa się w **<l>%** z izotopu o masie **<M> u** i w **<h>%** z izotopu o masie **<N> u**. Jaką ma masę atomową?'
+    answer: w
+    wrong: [p, 10 - 2*p, 2*p + 1, '5']
+    option: '<M>,<value> u'
+    explanation: 'Od masy <M> u odchodzimy o $2 \cdot <h>\%$, czyli o $0{,}<w>$ u. To średnia ważona, a nie zwykła.'
+
+  - id: isotopes-nuclear-yield
+    params: { k: [1, 10], y: [3, 9] }
+    compute: { a: 24*k, t: 40*k, m: 4*k*y, w: 10*y }
+    question: 'Spalono **<a> g** magnezu (24 g/mol) w nadmiarze tlenu i otrzymano **<m> g** $MgO$ (40 g/mol). Jaka była wydajność? $2Mg + O_2 \rightarrow 2MgO$'
+    answer: w
+    wrong: [100 - w, 6*y, w + 5, w - 10, 4*y]
+    option: '<value>%'
+    explanation: 'Z <a> g magnezu może powstać <t> g $MgO$. $<m> : <t> \cdot 100\% = <w>\%$.'
+
+  - id: isotopes-nuclear-clapeyron
+    params: { n: [1, 6], t: [3, 6] }
+    compute: { T: 100*t, V: 10*n*t }
+    question: 'Jaką objętość zajmuje **<n> mol** gazu w temperaturze **<T> K** pod ciśnieniem 831 hPa? $R = 83{,}1$ hPa·dm³/(mol·K)'
+    answer: V
+    wrong: [10*n, 10*(n + t), 22*n, V + 10, V/2]
+    option: <value> dm³
+    explanation: 'Z równania Clapeyrona: $V = \frac{nRT}{p} = \frac{<n> \cdot 83{,}1 \cdot <T>}{831} = <V>$ dm³.'

@@ -1,0 +1,241 @@
+title: Rozdzielanie i analiza
+description: Ekstrakcja, chromatografia i elektroforeza.
+icon: 🔍
+requires: [substances]
+
+examples:
+  - title: Współczynnik Rf w chromatografii
+    for: [separation-analysis-16, separation-analysis-17, separation-analysis-rf, separation-analysis-rf-ruler]
+    problem: 'Eluent (rozpuszczalnik) przeszedł od linii startu 10 cm, a plama barwnika 3 cm. Ile wynosi współczynnik $R_f$?'
+    steps:
+      - '$R_f$ to droga plamy podzielona przez drogę eluentu.'
+      - '$R_f = \frac{3}{10} = 0{,}3$. Wynik jest zawsze między 0 a 1.'
+    try:
+      problem: 'Eluent przeszedł 8 cm, a plama 4,8 cm. Ile wynosi $R_f$?'
+      steps:
+        - 'Dzielimy drogę plamy przez drogę eluentu.'
+        - '$\frac{4{,}8}{8} = \boxed{?}$'
+      answer: '0,6'
+      wrong: ['0,4', '1,7', '3,2']
+      explanation: 'Wynik 1,7 to odwrócony ułamek, a 3,2 to różnica dróg.'
+
+  - title: Ekstrakcja w kilku porcjach
+    for: [separation-analysis-10, separation-analysis-partition]
+    problem: Każda porcja heksanu wyciąga z wody 80% rozpuszczonego jodu. Ile procent jodu zostaje w wodzie po dwóch porcjach?
+    steps:
+      - 'Po pierwszej porcji zostaje 20% jodu.'
+      - 'Druga wyciąga 80% z tej reszty, więc zostaje 20% z 20%: $0{,}2 \cdot 0{,}2 = 0{,}04$, czyli 4%.'
+    try:
+      problem: Każda porcja heksanu wyciąga 70% jodu. Ile procent zostaje w wodzie po dwóch porcjach?
+      steps:
+        - Po pierwszej porcji zostaje 30%.
+        - '$0{,}3 \cdot 0{,}3 = \boxed{?}$'
+      answer: '9%'
+      wrong: ['15%', '21%', '6%']
+      explanation: 'Mnożymy to, co zostaje. Wynik 21% to jod wyciągnięty przez drugą porcję, a nie reszta w wodzie.'
+
+tasks:
+  - id: separation-analysis-01
+    level: 1
+    question: Masz kroplę soku z liści i chcesz sprawdzić, ile różnych barwników zawiera. Której metody użyjesz?
+    answer: chromatografii
+    wrong: [destylacji, dekantacji, sączenia]
+    explanation: Chromatografia rozdziela nawet śladowe ilości substancji, które różnie wiążą się z bibułą. Rozpuszczonych barwników sączek nie zatrzyma.
+
+  - id: separation-analysis-02
+    level: 1
+    question: Chcesz wyekstrahować barwnik z wody. Którego rozpuszczalnika możesz użyć?
+    answer: heksanu
+    wrong: [etanolu, acetonu, metanolu]
+    explanation: Rozpuszczalnik musi tworzyć z wodą osobną warstwę. Pozostałe trzy mieszają się z wodą bez ograniczeń.
+
+  - id: separation-analysis-03
+    level: 1
+    question: Wodę wytrząśnięto z dichlorometanem, który się z nią nie miesza i ma gęstość 1,33 g/cm³. Gdzie zbierze się dichlorometan?
+    answer: na dnie, pod wodą
+    wrong: ['na górze, nad wodą', w całej objętości wody, na ściankach naczynia]
+    explanation: Ciecz o większej gęstości tworzy dolną warstwę. Woda ma gęstość 1 g/cm³.
+
+  - id: separation-analysis-04
+    level: 2
+    question: W chromatografii bibułowej jedna z plam zawędrowała najdalej. Co to mówi o tej substancji?
+    answer: Najsłabiej wiąże się z bibułą
+    wrong: [Najmocniej wiąże się z bibułą, Jest jej w próbce najwięcej, Najgorzej rozpuszcza się w eluencie]
+    explanation: Substancja słabo zatrzymywana przez bibułę dłużej płynie z eluentem.
+
+  - id: separation-analysis-05
+    level: 1
+    question: Badany barwnik dał na bibule jedną plamę, a po zmianie eluentu na inny dwie plamy. Co z tego wynika?
+    answer: Próbka zawiera co najmniej dwa składniki
+    wrong: [Próbka jest na pewno czystą substancją, Drugi eluent zmienił barwnik w pierwiastki, 'Dwie plamy to ta sama substancja']
+    explanation: W pierwszym eluencie oba składniki wędrowały tak samo szybko. Jedna plama nie dowodzi więc czystości.
+
+  - id: separation-analysis-06
+    level: 1
+    question: Dlaczego linię startu na bibule rysuje się ołówkiem, a nie długopisem?
+    answer: Grafit nie rozpuści się w eluencie
+    wrong: [Grafit przyspiesza ruch eluentu, Grafit zatrzymuje badane substancje, Długopis zatrzymałby ruch eluentu]
+    explanation: Tusz długopisu też jest mieszaniną barwników i popłynąłby razem z próbką.
+
+  - id: separation-analysis-07
+    level: 2
+    question: Ktoś wstawił bibułę tak, że kropka próbki znalazła się pod powierzchnią eluentu. Co się stanie?
+    answer: Próbka wypłucze się do naczynia
+    wrong: [Plamy zawędrują dwa razy dalej, Wszystkie plamy będą miały jedną barwę, Eluent przestanie wsiąkać w bibułę]
+    explanation: Linia startu musi być nad powierzchnią eluentu, żeby próbkę zabrał dopiero wsiąkający rozpuszczalnik.
+
+  - id: separation-analysis-08
+    level: 1
+    question: W elektroforezie cząstka ma ładunek ujemny. Dokąd się przesunie?
+    answer: do elektrody dodatniej
+    wrong: [do elektrody ujemnej, do cieplejszej elektrody, zostanie na starcie]
+    explanation: Ładunki różnych znaków się przyciągają. Cząstki obojętne zostałyby na starcie.
+
+  - id: separation-analysis-09
+    level: 2
+    question: 'Fragmenty DNA mają ładunek ujemny i przeciskają się przez pory żelu. Który zajdzie najdalej?'
+    answer: najkrótszy, w stronę elektrody dodatniej
+    wrong: ['najdłuższy, w stronę elektrody dodatniej', 'najkrótszy, w stronę elektrody ujemnej', 'najdłuższy, w stronę elektrody ujemnej']
+    explanation: Krótkie fragmenty łatwiej mieszczą się w porach żelu. Dlatego elektroforeza sortuje DNA według długości.
+
+  - id: separation-analysis-10
+    level: 2
+    question: Masz 100 cm³ heksanu do ekstrakcji jodu z wody. Jak wyciągniesz najwięcej jodu?
+    answer: dwiema porcjami po 50 cm³
+    wrong: [jedną porcją 100 cm³, tylko jedną porcją 50 cm³, każdy sposób da tyle samo]
+    explanation: Druga świeża porcja wyciąga część tego, co zostało po pierwszej. Kilka małych porcji działa lepiej niż jedna duża.
+
+  - id: separation-analysis-22
+    level: 3
+    question: 'W kolumnie z polarnym żelem krzemionkowym heksan nie rusza polarnego barwnika z miejsca. Co zrobisz, żeby go wymyć?'
+    answer: 'użyjesz bardziej polarnego eluentu'
+    wrong:
+      - 'użyjesz mniej polarnego eluentu'
+      - 'użyjesz dłuższej kolumny z żelem'
+      - 'dodasz na kolumnę więcej barwnika'
+    explanation: 'Polarny eluent mocniej konkuruje o miejsca na żelu i lepiej rozpuszcza polarny barwnik.'
+
+  - id: separation-analysis-12
+    level: 3
+    question: 'W 100 cm³ wody jest 1 g substancji. Użyto 50 cm³ heksanu, a jej stężenie w heksanie jest po wytrząśnięciu 6 razy większe niż w wodzie. Ile substancji zostało w wodzie?'
+    answer: 0,25 g
+    wrong: ['0,14 g', '0,17 g', '0,75 g']
+    explanation: 'Heksanu jest o połowę mniej, więc masa jest w nim tylko 3 razy większa. $x + 3x = 1$, czyli $x = 0{,}25$ g.'
+
+  - id: separation-analysis-13
+    level: 3
+    question: 'W eterze, który nie miesza się z wodą, rozpuszczono kwas benzoesowy $C_6H_5COOH$ i naftalen $C_{10}H_8$. Jak najlepiej oddzielisz kwas?'
+    answer: 'wytrząśniesz eter z roztworem $NaOH$'
+    wrong: ['wytrząśniesz eter z roztworem $HCl$', 'wytrząśniesz eter z roztworem $NaCl$', odsączysz kwas na twardym sączku]
+    explanation: 'Kwas zmienia się w sól $C_6H_5COONa$, która przechodzi do wody. Naftalen nie reaguje i zostaje w eterze.'
+
+  - id: separation-analysis-14
+    level: 3
+    question: Kolumna jest wypełniona polarnym żelem krzemionkowym, a eluentem jest heksan. Która substancja wypłynie pierwsza?
+    answer: najmniej polarna
+    wrong: [najbardziej polarna, tworząca wiązania wodorowe, występująca w największej ilości]
+    explanation: Polarne cząsteczki trzymają się polarnego wypełnienia. Niepolarne wolą heksan i szybko płyną z nim w dół.
+
+  - id: separation-analysis-15
+    level: 1
+    question: Po wytrząsaniu w rozdzielaczu widać dwie warstwy cieczy. Jak je rozdzielisz?
+    answer: spuścisz dolną warstwę przez kran
+    wrong: [przesączysz obie warstwy przez bibułę, spuścisz górną warstwę przez kran, odparujesz obie warstwy do sucha]
+    explanation: Kran zakręcasz, gdy granica warstw dojdzie do wylotu. Górną warstwę wylewasz potem górą.
+
+  - id: separation-analysis-16
+    level: 2
+    question: 'Plama nieznanej substancji przeszła 3,6 cm, a eluent 8 cm. W tych samych warunkach wzorce mają $R_f$: A 0,36, B 0,45, C 0,55, D 0,80. Co to za substancja?'
+    answer: B
+    wrong: [A, C, D]
+    explanation: '$R_f = 3{,}6 : 8 = 0{,}45$. Porównywać wolno tylko wyniki z tego samego eluentu i tej samej bibuły.'
+
+  - id: separation-analysis-17
+    level: 2
+    question: Gdy eluent przeszedł 8 cm, plama była 3 cm od startu. Gdzie będzie plama, gdy eluent przejdzie 16 cm?
+    answer: 6 cm od startu
+    wrong: [3 cm od startu, 8 cm od startu, 11 cm od startu]
+    explanation: '$R_f$ się nie zmienia, więc obie drogi rosną tyle samo razy. Dodanie 8 cm daje błędne 11 cm.'
+
+  - id: separation-analysis-18
+    level: 2
+    question: Z płatków kwiatów wyekstrahowano olejek zapachowy za pomocą heksanu. Jak otrzymasz sam olejek?
+    answer: odparujesz heksan
+    wrong: [odsączysz heksan, dolejesz więcej heksanu, oddzielisz heksan magnesem]
+    explanation: Heksan wrze w niskiej temperaturze, więc łatwo go usunąć. Sączek nie zatrzyma niczego, co jest rozpuszczone.
+
+  - id: separation-analysis-19
+    level: 2
+    question: 'W pewnym pH cząsteczki aminokwasu mają tyle samo ładunków dodatnich co ujemnych. Co stanie się z nimi podczas elektroforezy?'
+    answer: zostaną na linii startu
+    wrong: [powędrują do elektrody dodatniej, powędrują do elektrody ujemnej, rozdzielą się na dwie plamy]
+    explanation: Ładunek całkowity wynosi zero, więc pole elektryczne nie przesuwa cząsteczki. To pH nazywamy punktem izoelektrycznym.
+
+  - id: separation-analysis-20
+    level: 3
+    question: 'Punkty izoelektryczne: kwas asparaginowy 2,8, glicyna 6,0, lizyna 9,7. Elektroforezę prowadzono w pH 6,0. Co powędruje do elektrody dodatniej?'
+    answer: kwas asparaginowy
+    wrong: [glicyna, lizyna, glicyna i lizyna]
+    explanation: 'Gdy pH jest wyższe od punktu izoelektrycznego, aminokwas traci protony i ma ładunek ujemny. Lizyna będzie kationem.'
+
+  - id: separation-analysis-21
+    level: 2
+    question: 'X to mieszanina, a 1, 2 i 3 to czyste barwniki. Które z nich są w mieszaninie?'
+    figure:
+      alt: 'Chromatogram z linią startu na dole i czterema pasami. W pasie X są dwie plamy: niżej i wyżej. Plama barwnika 1 jest na wysokości niższej plamy X, barwnika 3 na wysokości wyższej, a barwnika 2 pomiędzy nimi'
+      box: [0, 0, 300, 170]
+      draw:
+        - { line: [[20, 0], [280, 0], [280, 170], [20, 170], [20, 0]] }
+        - { line: [[30, 32], [270, 32]], dash: true }
+        - { text: [60, 15], is: 'X' }
+        - { text: [120, 15], is: '1' }
+        - { text: [180, 15], is: '2' }
+        - { text: [240, 15], is: '3' }
+        - { circle: [60, 65, 9], fill: true }
+        - { circle: [60, 135, 9], fill: true }
+        - { circle: [120, 65, 9], fill: true }
+        - { circle: [180, 100, 9], fill: true }
+        - { circle: [240, 135, 9], fill: true }
+    answer: '1 i 3'
+    wrong: ['1 i 2', '2 i 3', '1, 2 i 3']
+    explanation: 'Ten sam barwnik wędruje w tych samych warunkach na tę samą wysokość. Na wysokości plamy 2 w pasie X nic nie ma.'
+
+generators:
+  - id: separation-analysis-rf
+    params: { s: [3, 18] }
+    compute: { w: 5*s }
+    question: 'Eluent przeszedł od linii startu **20 cm**, a plama **<s> cm**. Ile wynosi współczynnik $R_f$?'
+    answer: w
+    wrong: [100 - w, w + 5, w - 5, 4*s]
+    option: '0,<value>'
+    explanation: '$R_f = \frac{<s>}{20} = 0{,}<w>$. Dzielimy drogę plamy przez drogę eluentu.'
+
+  - id: separation-analysis-partition
+    params: { k: [2, 9], r: [2, 12] }
+    compute: { m: (k + 1)*r, q: k + 1, o: k*r }
+    question: 'W wodzie jest **<m> mg** substancji. Dodano tyle samo heksanu, ile jest wody. Po wytrząśnięciu stężenie w heksanie jest **<k> razy** większe niż w wodzie. Ile substancji zostało w wodzie?'
+    answer: r
+    wrong: [k*r, r + k, r + 1, r + 2, m]
+    option: <value> mg
+    explanation: 'Na 1 część w wodzie przypada <k> części w heksanie, razem <q>. W wodzie zostało $<m> : <q> = <r>$ mg, a w heksanie jest <o> mg.'
+
+  - id: separation-analysis-rf-ruler
+    params: { s: [2, 7] }
+    compute: { p: s + 1 }
+    question: 'Chromatogram leży przy linijce. Ile wynosi współczynnik $R_f$ plamy?'
+    figure:
+      alt: 'Pasek bibuły przy linijce w centymetrach. Linia startu jest na 1 cm, czoło eluentu na 11 cm, a plama na <p> cm'
+      box: [0, 0, 10, 12]
+      ratio: 0.65
+      axes: ['', 'cm']
+      step: [0, 1]
+      draw:
+        - { line: [[1, 1], [6, 1]] }
+        - { line: [[1, 11], [6, 11]], dash: true }
+        - { circle: [3.5, s + 1, 0.3], fill: true }
+        - { text: [7.4, 1], is: 'start' }
+        - { text: [8, 11], is: 'czoło' }
+    answer: s
+    wrong: [s + 1, 10 - s, s - 1, s + 2]
+    option: '0,<value>'
+    explanation: 'Obie drogi mierzysz od linii startu: plama $<p> - 1 = <s>$ cm, eluent $11 - 1 = 10$ cm. Stąd $R_f = <s> : 10 = 0{,}<s>$.'

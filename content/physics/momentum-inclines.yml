@@ -1,0 +1,392 @@
+title: 'Mechanika: rozszerzenie'
+description: Pęd, zderzenia, równia pochyła i układy nieinercjalne.
+icon: 🎱
+requires:
+  - mechanics
+
+examples:
+  - title: Zderzenie, po którym wózki jadą razem
+    for: [momentum-inclines-06, momentum-inclines-08, momentum-inclines-sticking]
+    problem: Wózek o masie 2 kg jedzie z prędkością 6 m/s. Uderza w stojący wózek o masie 4 kg i dalej jadą złączone. Z jaką prędkością?
+    steps:
+      - 'Pęd przed zderzeniem ma tylko pierwszy wózek: $2 \cdot 6 = 12$ kg·m/s.'
+      - 'Po zderzeniu porusza się łączna masa: $2 + 4 = 6$ kg.'
+      - 'Pęd się nie zmienił, więc $v = \frac{12}{6} = 2$ m/s.'
+    try:
+      problem: Wózek o masie 3 kg i prędkości 8 m/s uderza w stojący wózek o masie 5 kg. Dalej jadą złączone. Z jaką prędkością?
+      steps:
+        - 'Pęd przed zderzeniem: $3 \cdot 8 = 24$ kg·m/s.'
+        - 'Dzielimy przez łączną masę: $v = \frac{24}{3 + 5} = \boxed{?}$'
+      answer: '3 m/s'
+      wrong:
+        - '4,8 m/s'
+        - '5 m/s'
+        - '8 m/s'
+      explanation: Po zderzeniu porusza się 8 kg. Wynik 4,8 m/s wychodzi, gdy pominiesz masę pierwszego wózka.
+
+  - title: Zjazd z równi z tarciem
+    for: [momentum-inclines-09, momentum-inclines-10, momentum-inclines-11, momentum-inclines-incline]
+    problem: 'Klocek zsuwa się z równi, dla której $\sin\alpha = 0{,}8$ i $\cos\alpha = 0{,}6$. Współczynnik tarcia wynosi 0,5. Jakie jest przyspieszenie? Przyjmij $g = 10$ m/s².'
+    steps:
+      - Wzdłuż równi działa składowa ciężaru $mg\sin\alpha$, a przeciwnie tarcie $\mu mg\cos\alpha$.
+      - 'Masa się skraca: $a = g(\sin\alpha - \mu\cos\alpha)$.'
+      - '$a = 10 \cdot (0{,}8 - 0{,}5 \cdot 0{,}6) = 5$ m/s².'
+    try:
+      problem: 'Teraz $\sin\alpha = 0{,}6$, $\cos\alpha = 0{,}8$, a współczynnik tarcia wynosi 0,5. Jakie jest przyspieszenie? Przyjmij $g = 10$ m/s².'
+      steps:
+        - 'Wzór jest ten sam: $a = g(\sin\alpha - \mu\cos\alpha)$.'
+        - '$a = 10 \cdot (0{,}6 - 0{,}5 \cdot 0{,}8) = \boxed{?}$'
+      answer: '2 m/s²'
+      wrong:
+        - '1 m/s²'
+        - '5 m/s²'
+        - '6 m/s²'
+      explanation: Od 0,6 odejmujemy 0,4. Bez tarcia byłoby 6 m/s², a po zamianie sinusa z cosinusem 5 m/s².
+
+tasks:
+  - id: momentum-inclines-01
+    level: 1
+    question: Jaki pęd ma piłka o masie 0,5 kg lecąca z prędkością 8 m/s?
+    answer: '4 kg·m/s'
+    wrong:
+      - '2 kg·m/s'
+      - '16 kg·m/s'
+      - '32 kg·m/s'
+    explanation: '$p = mv = 0{,}5 \cdot 8 = 4$ kg·m/s. Liczba 16 to energia kinetyczna w dżulach.'
+
+  - id: momentum-inclines-02
+    level: 1
+    question: Dlaczego poduszka powietrzna zmniejsza siłę działającą na głowę kierowcy?
+    answer: wydłuża czas hamowania głowy
+    wrong:
+      - zmniejsza zmianę pędu głowy
+      - skraca czas hamowania głowy
+      - zwiększa zmianę pędu głowy
+    explanation: 'Zmiana pędu jest taka sama, bo głowa i tak się zatrzymuje. Z $F = \frac{\Delta p}{\Delta t}$ dłuższy czas daje mniejszą siłę.'
+
+  - id: momentum-inclines-03
+    level: 1
+    question: Dwoje łyżwiarzy o masach 40 kg i 80 kg stoi na lodzie i odpycha się od siebie. Jaką prędkość uzyska lżejsza osoba w porównaniu z cięższą?
+    answer: '2 razy większą'
+    wrong:
+      - '2 razy mniejszą'
+      - '4 razy większą'
+      - taką samą
+    explanation: Początkowy pęd był równy zeru, więc pędy obu osób mają równe wartości. Przy 2 razy mniejszej masie prędkość jest 2 razy większa.
+
+  - id: momentum-inclines-04
+    level: 2
+    question: Piłka o masie 0,2 kg uderza prostopadle w ścianę z prędkością 10 m/s i odbija się z taką samą szybkością. Jaką wartość ma zmiana pędu piłki?
+    answer: '4 kg·m/s'
+    wrong:
+      - '0 kg·m/s'
+      - '2 kg·m/s'
+      - '20 kg·m/s'
+    explanation: Pęd zmienia zwrot, więc zmiana to $2 - (-2) = 4$ kg·m/s. Wynik 0 wychodzi, gdy pominiesz zwrot wektora.
+
+  - id: momentum-inclines-05
+    level: 2
+    question: Na stojący wózek o masie 2 kg przez 0,4 s działa siła wypadkowa 50 N. Jaką prędkość uzyska wózek?
+    answer: '10 m/s'
+    wrong:
+      - '20 m/s'
+      - '25 m/s'
+      - '40 m/s'
+    explanation: 'Zmiana pędu to $F \Delta t = 50 \cdot 0{,}4 = 20$ kg·m/s, a $v = 20 : 2 = 10$ m/s.'
+
+  - id: momentum-inclines-06
+    level: 2
+    question: Dwie kulki z plasteliny zderzają się i sklejają. Układ jest izolowany. Co jest takie samo przed zderzeniem i po nim?
+    answer: całkowity pęd, ale nie energia kinetyczna
+    wrong:
+      - energia kinetyczna, ale nie całkowity pęd
+      - zarówno pęd, jak i energia kinetyczna
+      - ani całkowity pęd, ani energia kinetyczna
+    explanation: W układzie izolowanym pęd jest zachowany zawsze. Część energii kinetycznej idzie na odkształcenie i ogrzanie plasteliny.
+
+  - id: momentum-inclines-07
+    level: 3
+    question: Kula uderza centralnie i sprężyście w stojącą kulę o tej samej masie. Co dzieje się po zderzeniu?
+    answer: Pierwsza kula staje, a druga przejmuje całą prędkość
+    wrong:
+      - Obie kule jadą w tę samą stronę z połową prędkości
+      - Pierwsza kula odbija się wstecz, a druga nadal stoi
+      - Kule rozjeżdżają się w przeciwne strony z połową prędkości
+    explanation: Tylko wymiana prędkości zachowuje naraz pęd i energię kinetyczną. Ruch obu kul z połową prędkości to zderzenie całkowicie niesprężyste.
+
+  - id: momentum-inclines-08
+    level: 3
+    question: Wózek o masie 1 kg i prędkości 6 m/s uderza w stojący wózek o masie 2 kg. Dalej jadą złączone. Ile energii kinetycznej ubyło?
+    answer: '12 J'
+    wrong:
+      - '0 J'
+      - '6 J'
+      - '18 J'
+    explanation: 'Wspólna prędkość to 2 m/s. Energia maleje z 18 J do $\frac{1}{2} \cdot 3 \cdot 2^2 = 6$ J, więc ubyło 12 J.'
+
+  - id: momentum-inclines-09
+    level: 1
+    question: Ciało o masie $m$ leży na równi nachylonej do poziomu pod kątem $\alpha$. Jaka składowa ciężaru ściąga je w dół równi?
+    answer: '$mg\sin\alpha$'
+    wrong:
+      - '$mg\cos\alpha$'
+      - '$\frac{mg}{\sin\alpha}$'
+      - '$\frac{mg}{\cos\alpha}$'
+    explanation: Dla kąta 0° siła ściągająca musi być równa zeru, a to daje tylko sinus w liczniku. Składowa $mg\cos\alpha$ dociska ciało do równi.
+
+  - id: momentum-inclines-10
+    level: 2
+    question: Zwiększasz kąt nachylenia deski, na której spoczywa klocek. Jak zmieniają się nacisk klocka na deskę i składowa ciężaru wzdłuż deski?
+    answer: nacisk maleje, składowa wzdłuż deski rośnie
+    wrong:
+      - nacisk rośnie, składowa wzdłuż deski maleje
+      - nacisk nie zmienia się, składowa wzdłuż deski rośnie
+      - nacisk i składowa wzdłuż deski rosną
+    explanation: Nacisk to $mg\cos\alpha$, a składowa wzdłuż deski $mg\sin\alpha$. Gdy kąt rośnie, cosinus maleje, a sinus rośnie.
+
+  - id: momentum-inclines-11
+    level: 2
+    question: 'Powoli unosisz koniec deski. Klocek rusza, gdy $\operatorname{tg}\alpha = 0{,}4$. Ile wynosi współczynnik tarcia statycznego?'
+    answer: '0,4'
+    wrong:
+      - '0,2'
+      - '0,6'
+      - '2,5'
+    explanation: 'W chwili ruszenia $mg\sin\alpha = \mu mg\cos\alpha$, więc $\mu = \operatorname{tg}\alpha$. Masa klocka nie jest potrzebna.'
+
+  - id: momentum-inclines-12
+    level: 2
+    question: Osoba o masie 60 kg stoi w windzie na wadze, która wskazuje siłę 480 N. Jakie jest przyspieszenie windy? Przyjmij $g = 10$ m/s².
+    answer: '2 m/s² w dół'
+    wrong:
+      - '2 m/s² w górę'
+      - '8 m/s² w dół'
+      - '8 m/s² w górę'
+    explanation: 'Siła wypadkowa to $600 - 480 = 120$ N w dół, a $120 : 60 = 2$ m/s². Winda może ruszać w dół albo hamować, jadąc w górę.'
+
+  - id: momentum-inclines-13
+    level: 2
+    question: Pociąg hamuje, a piłka leżąca na podłodze toczy się do przodu. Jak wyjaśni to obserwator w układzie odniesienia pociągu?
+    answer: na piłkę działa siła bezwładności zwrócona do przodu
+    wrong:
+      - na piłkę działa siła bezwładności zwrócona do tyłu
+      - na piłkę działa siła tarcia o podłogę zwrócona do przodu
+      - na piłkę działa siła hamowania pociągu zwrócona do przodu
+    explanation: Hamujący pociąg jest układem nieinercjalnym. Siła bezwładności ma zwrot przeciwny do przyspieszenia pociągu.
+
+  - id: momentum-inclines-14
+    level: 1
+    question: Z tej samej wysokości jedną kulkę upuszczasz, a drugą rzucasz poziomo. Oporu powietrza nie ma. Która szybciej spadnie na ziemię?
+    answer: obie naraz, bo w pionie ruszają tak samo
+    wrong:
+      - upuszczona, bo ma krótszą drogę
+      - rzucona, bo ma większą prędkość
+      - cięższa, bez względu na sposób rzutu
+    explanation: Ruch w pionie jest w obu przypadkach taki sam. Prędkość pozioma nie wpływa na czas spadania.
+
+  - id: momentum-inclines-24
+    level: 2
+    question: 'Z tego samego dachu rzucono poziomo dwie piłki: A z prędkością 5 m/s, a B z prędkością 10 m/s. Pomiń opór powietrza. Czym różnią się ich loty?'
+    answer: 'B leci tak samo długo i spada 2 razy dalej'
+    wrong:
+      - 'B leci 2 razy dłużej i spada 2 razy dalej'
+      - 'B leci 2 razy krócej i spada w tym samym miejscu'
+      - 'B leci tak samo długo i spada 4 razy dalej'
+    explanation: 'Czas spadania zależy tylko od wysokości. W tym samym czasie piłka B pokonuje w poziomie drogę 2 razy dłuższą.'
+
+  - id: momentum-inclines-16
+    level: 3
+    question: Kamień rzucono poziomo z prędkością 15 m/s. Jaką szybkość ma po 2 s lotu? Przyjmij $g = 10$ m/s² i pomiń opór powietrza.
+    answer: '25 m/s'
+    wrong:
+      - '5 m/s'
+      - '20 m/s'
+      - '35 m/s'
+    explanation: 'Prędkość pionowa to 20 m/s. Składowe są prostopadłe, więc $\sqrt{15^2 + 20^2} = 25$ m/s, a nie suma 35 m/s.'
+
+  - id: momentum-inclines-17
+    level: 2
+    question: Dwie osoby siedzą na obracającej się karuzeli. Ania jest 2 razy dalej od osi niż Bartek. Jakie jest przyspieszenie dośrodkowe Ani w porównaniu z Bartkiem?
+    answer: '2 razy większe'
+    wrong:
+      - '2 razy mniejsze'
+      - '4 razy większe'
+      - takie samo
+    explanation: 'Prędkość kątowa jest wspólna, a $a = \omega^2 r$. Wzór $\frac{v^2}{r}$ też działa, ale Ania ma 2 razy większą prędkość liniową.'
+
+  - id: momentum-inclines-18
+    level: 3
+    question: Wózek jedzie po wewnętrznej stronie pionowej pętli o promieniu 2,5 m. Jaką najmniejszą prędkość musi mieć w najwyższym punkcie, żeby nie odpaść? Przyjmij $g = 10$ m/s².
+    answer: '5 m/s'
+    wrong:
+      - '2,5 m/s'
+      - '10 m/s'
+      - '25 m/s'
+    explanation: 'W granicznym przypadku siłą dośrodkową jest sam ciężar: $\frac{mv^2}{r} = mg$, więc $v = \sqrt{gr} = \sqrt{25} = 5$ m/s.'
+
+  - id: momentum-inclines-19
+    level: 3
+    question: Kulka o ciężarze $mg$ wisi na nici. Odchylasz nić do poziomu i puszczasz kulkę. Jaka jest siła napięcia nici w najniższym punkcie toru?
+    answer: '$3mg$'
+    wrong:
+      - '$mg$'
+      - '$2mg$'
+      - '$5mg$'
+    explanation: 'Z zachowania energii $mv^2 = 2mgr$, więc siła dośrodkowa to $2mg$. Nić musi jeszcze zrównoważyć ciężar: razem $3mg$.'
+
+  - id: momentum-inclines-20
+    level: 3
+    question: Samochód jedzie z prędkością 20 m/s i hamuje z zablokowanymi kołami. Współczynnik tarcia wynosi 0,5. Jaka jest droga hamowania? Przyjmij $g = 10$ m/s².
+    answer: '40 m'
+    wrong:
+      - '4 m'
+      - '20 m'
+      - '80 m'
+    explanation: 'Opóźnienie to $\mu g = 5$ m/s², a $s = \frac{v^2}{2a} = \frac{400}{10} = 40$ m. Masa samochodu się skraca.'
+
+  - id: momentum-inclines-21
+    level: 2
+    question: Statek płynie jednostajnie po spokojnym morzu. Ze szczytu pionowego masztu spada młotek. Gdzie uderzy w pokład, jeśli pominiesz opór powietrza?
+    answer: u podstawy masztu
+    wrong:
+      - za masztem, w stronę rufy
+      - przed masztem, w stronę dziobu
+      - za masztem, tym dalej, im szybszy jest statek
+    explanation: Młotek zachowuje poziomą prędkość statku. W każdym układzie inercjalnym zjawiska mechaniczne przebiegają tak samo.
+
+  - id: momentum-inclines-22
+    level: 2
+    question: Moc silnika rośnie równomiernie od 0 do 400 W w ciągu 10 s. Jaką pracę wykona w tym czasie?
+    answer: '2000 J'
+    wrong:
+      - '40 J'
+      - '800 J'
+      - '4000 J'
+    explanation: 'Praca to pole pod wykresem mocy od czasu, czyli pole trójkąta: $\frac{10 \cdot 400}{2} = 2000$ J.'
+
+  - id: momentum-inclines-23
+    level: 1
+    question: 'Piłka leci po rzucie ukośnym bez oporu powietrza. Która strzałka pokazuje jej przyspieszenie w najwyższym punkcie?'
+    figure:
+      alt: 'Tor piłki w kształcie paraboli. W najwyższym punkcie narysowano cztery strzałki: 1 w górę, 2 w prawo, wzdłuż toru, 3 w dół, 4 w lewo'
+      box: [0, 0, 30, 14.5]
+      draw:
+        - { line: [[3, 0], [4, 1.51], [5, 2.9], [6, 4.15], [7, 5.28], [8, 6.27], [9, 7.12], [10, 7.85], [11, 8.44], [12, 8.91], [13, 9.24], [14, 9.43], [15, 9.5], [16, 9.43], [17, 9.24], [18, 8.91], [19, 8.44], [20, 7.85], [21, 7.12], [22, 6.27], [23, 5.28], [24, 4.15], [25, 2.9], [26, 1.51], [27, 0]], tone: muted }
+        - { dot: [15, 9.5] }
+        - { line: [[15, 9.5], [15, 13.5]], arrow: true, tone: accent }
+        - { text: [16.4, 13.2], is: '1' }
+        - { line: [[15, 9.5], [20, 9.5]], arrow: true, tone: accent }
+        - { text: [21.4, 9.7], is: '2' }
+        - { line: [[15, 9.5], [15, 4.5]], arrow: true, tone: accent }
+        - { text: [16.4, 5], is: '3' }
+        - { line: [[15, 9.5], [10, 9.5]], arrow: true, tone: accent }
+        - { text: [8.6, 9.7], is: '4' }
+    answer: 'strzałka 3'
+    wrong: ['strzałka 1', 'strzałka 2', 'strzałka 4']
+    explanation: 'Działa tylko ciężar, więc przyspieszenie cały czas jest zwrócone pionowo w dół. Strzałka 2 to kierunek prędkości.'
+
+  - id: momentum-inclines-25
+    level: 3
+    question: 'Kulkę wyrzucono pionowo w górę z wysokości $h_0$. Najwyżej była po 1 s, a na ziemię spadła 3 s po wyrzuceniu. Ile wynosi $h_0$? Przyjmij $g = 10$ m/s² i pomiń opór powietrza.'
+    answer: '15 m'
+    wrong: ['5 m', '20 m', '45 m']
+    explanation: 'Prędkość początkowa to 10 m/s, więc kulka wzniosła się o 5 m. Potem spadała 2 s, czyli $\frac{10 \cdot 2^2}{2} = 20$ m. $h_0 = 20 - 5 = 15$ m.'
+
+  - id: momentum-inclines-26
+    level: 3
+    question: 'Z punktu $(0, 20)$ rzucono poziomo kulkę z prędkością 10 m/s, a z punktu $(10, 0)$ w tej samej chwili drugą pionowo w górę. Zderzyły się w powietrzu. Jaką prędkość początkową miała druga? Współrzędne są w metrach, oporu nie ma.'
+    answer: '20 m/s'
+    wrong: ['10 m/s', '15 m/s', '25 m/s']
+    explanation: 'Pierwsza dolatuje do $x = 10$ m po 1 s. Obie tracą wysokość $\frac{gt^2}{2}$ tak samo, więc druga musi nadrobić całe 20 m: $v \cdot 1 = 20$.'
+
+  - id: momentum-inclines-27
+    level: 3
+    question: 'Ciało na nici krąży po pionowym okręgu. Na górze nić jest napięta siłą równą ciężarowi $mg$. Jaka siła napina ją na dole?'
+    answer: '$7mg$'
+    wrong: ['$3mg$', '$5mg$', '$6mg$']
+    explanation: 'Góra: $\frac{mv^2}{r} = 2mg$. Z zasady zachowania energii na dole $\frac{mv^2}{r}$ jest większe o $4mg$, czyli równe $6mg$. Nić trzyma jeszcze ciężar: $7mg$.'
+
+generators:
+  - id: momentum-inclines-sticking
+    params: { m: [ 1, 6 ], n: [ 1, 4 ], v: [ 2, 8 ] }
+    compute: { M: n*m, u: v*(n + 1), s: m + n*m, p: m*v*(n + 1) }
+    question: Wózek o masie **<m> kg** i prędkości **<u> m/s** uderza w stojący wózek o masie **<M> kg**. Dalej jadą złączone. Z jaką prędkością?
+    answer: v
+    wrong: [ u, v + 1, v + 2, v + 3, n*v ]
+    option: <value> m/s
+    explanation: 'Pęd $<m> \cdot <u> = <p>$ kg·m/s dzielimy przez łączną masę $<s>$ kg: $<p> : <s> = <v>$ m/s.'
+
+  - id: momentum-inclines-force
+    params: { m: [ 2, 10 ], a: [ 2, 6 ], t: [ 2, 6 ], u: [ 1, 6 ] }
+    compute: { v: u + a*t, d: a*t, p: m*a*t, F: m*a }
+    question: Ciało o masie **<m> kg** w ciągu **<t> s** zwiększa prędkość z **<u> m/s** do **<v> m/s**. Jaka stała siła wypadkowa na nie działa?
+    answer: F
+    wrong: [ m*v, p, F + m, F - m ]
+    option: <value> N
+    explanation: 'Zmiana pędu to $<m> \cdot (<v> - <u>) = <p>$ kg·m/s, a siła $<p> : <t> = <F>$ N.'
+
+  - id: momentum-inclines-throw
+    params: { t: [ 1, 6 ], v: [ 3, 30 ] }
+    compute: { h: 5*t*t, x: v*t }
+    question: Z wysokości **<h> m** rzucono kamień poziomo z prędkością **<v> m/s**. Jak daleko w poziomie doleci? Przyjmij $g = 10$ m/s² i pomiń opór powietrza.
+    answer: x
+    wrong: [ v*h, h, x + v, x + 5, x + 10 ]
+    option: <value> m
+    explanation: 'Z $h = \frac{gt^2}{2}$ kamień spada <t> s, a w poziomie leci stale z prędkością <v> m/s: $<v> \cdot <t> = <x>$ m.'
+
+  - id: momentum-inclines-impulse
+    params: { h: [1, 5], n: [1, 9] }
+    compute: { F: 2*n, t: 2*h, p: 2*n*h }
+    question: 'Wykres pokazuje siłę działającą na nieruchomy wózek podczas uderzenia. Jaki pęd uzyskał wózek?'
+    figure:
+      alt: 'Wykres siły od czasu to trójkąt. Siła rośnie od zera do <F> N, a potem maleje do zera po <t> s'
+      box: [0, 0, 10, 20]
+      ratio: 0.48
+      step: [1, 2]
+      axes: ['t [s]', 'F [N]']
+      draw:
+        - { line: [[0, 0], [h, F], [t, 0]], tone: accent }
+    answer: p
+    wrong: [2*p, F, t, F + t, 4*p, n*h]
+    option: '<value> N·s'
+    explanation: 'Zmiana pędu to pole pod wykresem siły, czyli trójkąta: $\frac{1}{2} \cdot <t> \cdot <F> = <p>$ N·s.'
+
+  - id: momentum-inclines-incline
+    params: { m: [1, 20] }
+    variants:
+      - { s: 3, c: 4 }
+      - { s: 4, c: 3 }
+    compute: { k: 2*m*s, w: 10*m }
+    question: 'Klocek o masie **<m> kg** leży na równi. Jaka składowa ciężaru ściąga go wzdłuż równi? Przyjmij $g = 10$ m/s².'
+    figure:
+      alt: 'Równia pochyła, trójkąt prostokątny. Wysokość ma <s> m, podstawa <c> m, a pochylnia 5 m. Na pochylni leży klocek'
+      box: [0, 0, 30, 15]
+      draw:
+        - { line: [[4, 2], [4 + 3*c, 2], [4 + 3*c, 2 + 3*s], [4, 2]] }
+        - { angle: [[4, 2], [4 + 3*c, 2], [4 + 3*c, 2 + 3*s]] }
+        - { area: [[4 + 3*c*0.52 - 0*s/5, 2 + 3*s*0.52 + 0*c/5], [4 + 3*c*0.72 - 0*s/5, 2 + 3*s*0.72 + 0*c/5], [4 + 3*c*0.72 - 2.2*s/5, 2 + 3*s*0.72 + 2.2*c/5], [4 + 3*c*0.52 - 2.2*s/5, 2 + 3*s*0.52 + 2.2*c/5]] }
+        - { text: [4 + 1.5*c, 0.6], is: '<c> m' }
+        - { text: [6.2 + 3*c, 2 + 1.5*s], is: '<s> m' }
+        - { text: [4 + 0.75*c - 0.36*s, 2 + 0.75*s + 0.36*c], is: '5 m' }
+    answer: k
+    wrong: [2*m*c, 10*m, 2*m*(s + c), 2*m, m*s, k + 10]
+    option: '<value> N'
+    explanation: 'Składowa wzdłuż równi to $mg\sin\alpha$, a sinus to wysokość przez długość pochylni: $<w> \cdot \frac{<s>}{5} = <k>$ N.'
+
+  - id: momentum-inclines-trajectory
+    params: { w: [2, 4], t: [2, 3] }
+    compute: { v: 5*w, D: 5*w*t, H: 5*t*t }
+    question: 'Rysunek pokazuje tor kamienia rzuconego poziomo. Z jaką prędkością go rzucono? Przyjmij $g = 10$ m/s².'
+    figure:
+      alt: 'Tor kamienia. Zaczyna się na wysokości <H> m nad ziemią i kończy na ziemi <D> m dalej'
+      box: [0, 0, 60, 50]
+      ratio: 0.46
+      step: [5, 5]
+      axes: ['x [m]', 'h [m]']
+      draw:
+        - { line: [[D*0, H*1], [D*0.1, H*0.99], [D*0.2, H*0.96], [D*0.3, H*0.91], [D*0.4, H*0.84], [D*0.5, H*0.75], [D*0.6, H*0.64], [D*0.7, H*0.51], [D*0.8, H*0.36], [D*0.9, H*0.19], [D*1, H*0]], tone: accent }
+        - { dot: [0, H] }
+    answer: v
+    wrong: [D, H, 2*v, 10*t, v + 5, 5*v]
+    option: '<value> m/s'
+    explanation: 'Z $h = \frac{gt^2}{2}$ kamień spadał <t> s, a w poziomie leci jednostajnie: $<D> : <t> = <v>$ m/s.'

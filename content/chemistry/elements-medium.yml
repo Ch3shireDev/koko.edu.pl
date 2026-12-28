@@ -1,0 +1,8 @@
+title: 'Pierwiastki: średnie'
+description: Metale z fabryk, fluorowce i pierwiastki z wiadomości.
+icon: 🔩
+requires:
+  - elements-easy
+
+elements: [Be, B, Ti, Cr, Mn, Co, Ni, As, Br, Kr, Rb, Sr, Cd, Sn, I, Xe, Cs, Ba, W, Pt, Hg, Rn, Ra, U]
+cards: [nazwa, liczba, masa, miejsce]

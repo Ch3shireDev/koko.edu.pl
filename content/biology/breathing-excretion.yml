@@ -1,0 +1,336 @@
+title: Oddychanie i wydalanie
+description: Drogi oddechowe, wymiana gazowa, nerki, badanie moczu i ochrona zdrowia.
+icon: 🫁
+
+examples:
+  - title: Ile powietrza wdychasz w minutę?
+    for: [lung-ventilation]
+    problem: Uczeń wykonuje 16 wdechów na minutę, a każdy wdech to 500 ml powietrza. Ile litrów powietrza wdycha w minutę?
+    steps:
+      - 'Mnożymy liczbę wdechów przez objętość: $16 \cdot 500 = 8000$ ml.'
+      - 'Zamieniamy na litry: $8000 : 1000 = 8$ l.'
+    try:
+      problem: Dorosły wykonuje 20 wdechów na minutę po 600 ml. Ile litrów powietrza wdycha w minutę?
+      steps:
+        - 'Mnożymy: $20 \cdot 600 = 12000$ ml.'
+        - 'Zamieniamy: $12000 : 1000 = \boxed{?}$ l'
+      answer: 12 l
+      wrong:
+        - 120 l
+        - 1,2 l
+        - 30 l
+      explanation: Litr to 1000 ml, więc wynik w mililitrach dzielimy przez 1000.
+
+tasks:
+  - id: breathing-excretion-01
+    level: 1
+    question: Jaką drogą powietrze trafia do płuc?
+    answer: nos, gardło, krtań, tchawica, oskrzela
+    wrong:
+      - nos, gardło, tchawica, krtań, oskrzela
+      - nos, krtań, gardło, oskrzela, tchawica
+      - nos, gardło, krtań, oskrzela, tchawica
+    explanation: Krtań leży nad tchawicą, a tchawica rozdziela się na dwa oskrzela.
+
+  - id: breathing-excretion-02
+    level: 1
+    question: Dlaczego zimą lepiej oddychać nosem niż ustami?
+    answer: Nos ogrzewa i oczyszcza powietrze
+    wrong:
+      - Nos osusza powietrze i dodaje do niego tlen
+      - Przez nos wpada do płuc więcej powietrza
+      - Nos zatrzymuje dwutlenek węgla z powietrza
+    explanation: Krew w naczyniach nosa ogrzewa powietrze, a włoski i śluz zatrzymują pył i zarazki.
+
+  - id: breathing-excretion-03
+    level: 2
+    question: Co dzieje się podczas wdechu?
+    answer: Przepona się obniża, a klatka piersiowa powiększa
+    wrong:
+      - Przepona się unosi, a klatka piersiowa powiększa
+      - Przepona się obniża, a klatka piersiowa zmniejsza
+      - Przepona się unosi, a klatka piersiowa zmniejsza
+    explanation: Kurcząca się przepona przesuwa się w dół. Miejsca w klatce piersiowej jest więcej i powietrze wpływa do płuc.
+
+  - id: breathing-excretion-04
+    level: 3
+    question: U wieloletniego palacza pękają ściany pęcherzyków płucnych i z wielu małych robi się kilka dużych. Dlaczego trudniej mu oddychać?
+    answer: Zmalała powierzchnia wymiany gazowej
+    wrong:
+      - Wzrosła powierzchnia wymiany gazowej
+      - Przepona nie może się już kurczyć
+      - Powietrze omija krtań i tchawicę
+    explanation: Wiele małych pęcherzyków ma razem ogromną powierzchnię, około 100 metrów kwadratowych. Kilka dużych ma jej znacznie mniej.
+
+  - id: breathing-excretion-05
+    level: 2
+    question: W ścianie tchawicy są chrząstki. Co by się działo, gdyby ich nie było?
+    answer: Tchawica zapadałaby się podczas wdechu
+    wrong:
+      - Tchawica nie pobierałaby tlenu z powietrza
+      - Do tchawicy przy każdym łyku wpadałby pokarm
+      - Tchawica nie wytwarzałaby dźwięków
+    explanation: Chrząstki utrzymują drożność tchawicy. Przed pokarmem chroni nagłośnia, a głos powstaje w krtani.
+
+  - id: breathing-excretion-06
+    level: 2
+    question: Śmiejesz się podczas jedzenia i nagle się krztusisz. Co się stało?
+    answer: Nagłośnia nie zamknęła na czas krtani
+    wrong:
+      - Nagłośnia zamknęła na chwilę przełyk
+      - Przepona wypchnęła pokarm z żołądka
+      - Pokarm utknął w pęcherzykach płucnych
+    explanation: Przy połykaniu nagłośnia zasłania wejście do krtani. Gdy mówisz lub się śmiejesz, pokarm może tam wpaść.
+
+  - id: breathing-excretion-07
+    level: 1
+    question: Dmuchasz przez słomkę do wody wapiennej i woda mętnieje. Jaki gaz wykrywasz?
+    answer: dwutlenek węgla
+    wrong:
+      - parę wodną
+      - tlen
+      - azot
+    explanation: Woda wapienna mętnieje od dwutlenku węgla. W wydychanym powietrzu jest go około 100 razy więcej niż w zwykłym.
+
+  - id: breathing-excretion-08
+    level: 1
+    question: Chuchasz na zimne lusterko i pojawia się na nim mgiełka. Co wykrywa to doświadczenie?
+    answer: parę wodną
+    wrong:
+      - dwutlenek węgla
+      - tlen
+      - azot
+    explanation: Para wodna z wydychanego powietrza skrapla się na zimnej powierzchni.
+
+  - id: breathing-excretion-09
+    level: 2
+    question: Powietrze wdychane ma 21% tlenu i 0,04% dwutlenku węgla, a wydychane 17% tlenu i 4% dwutlenku węgla. Jaki to daje wniosek?
+    answer: Organizm zużywa tylko część wdychanego tlenu
+    wrong:
+      - Organizm zużywa cały wdychany tlen
+      - Organizm zużywa dwutlenek węgla
+      - Organizm wytwarza tlen z dwutlenku węgla
+    explanation: W wydychanym powietrzu nadal jest dużo tlenu. Dlatego sztuczne oddychanie metodą usta-usta działa.
+
+  - id: breathing-excretion-10
+    level: 3
+    question: Dmuchanie przez słomkę zmąciło wodę wapienną. Jak sprawdzić, że nie zrobiło tego zwykłe powietrze?
+    answer: przepompować przez taką samą wodę powietrze z pokoju
+    wrong:
+      - dmuchać przez słomkę w czystą wodę z kranu
+      - dmuchać przez słomkę dłużej i mocniej
+      - powtórzyć to samo z większą ilością wody wapiennej
+    explanation: 'W próbie kontrolnej zmieniamy tylko jedno: rodzaj powietrza. Pompka do roweru albo piłki wystarczy.'
+
+  - id: breathing-excretion-11
+    level: 2
+    question: Krew dopływa do pracującego mięśnia. W którą stronę przenikają gazy?
+    answer: tlen do mięśnia, dwutlenek węgla do krwi
+    wrong:
+      - tlen do krwi, dwutlenek węgla do mięśnia
+      - tlen i dwutlenek węgla do mięśnia
+      - tlen i dwutlenek węgla do krwi
+    explanation: 'Mięsień zużywa tlen i wytwarza dwutlenek węgla. W płucach gazy przenikają odwrotnie: tlen do krwi, a dwutlenek węgla z krwi.'
+
+  - id: breathing-excretion-28
+    level: 1
+    question: 'W modelu płuc balonik w butelce bez dna to płuco, a gumowa błona naciągnięta od dołu to przepona. Co się stanie, gdy pociągniesz błonę w dół?'
+    answer: 'Balonik napełni się powietrzem'
+    wrong:
+      - 'Balonik się zapadnie i opróżni'
+      - 'Balonik nie zmieni wielkości'
+      - 'Balonik wypchnie powietrze z butelki'
+    explanation: 'W butelce robi się więcej miejsca i ciśnienie spada, więc powietrze wpływa do balonika. Tak samo działa obniżenie przepony przy wdechu.'
+
+  - id: breathing-excretion-13
+    level: 2
+    question: Dym papierosowy niszczy rzęski w drogach oddechowych. Skąd bierze się potem kaszel palacza?
+    answer: Śluz z brudem zalega, bo nic go nie przesuwa
+    wrong:
+      - Śluz znika i drogi oddechowe wysychają
+      - Rzęski odpadają i zatykają pęcherzyki płucne
+      - Przepona sztywnieje i kurczy się gwałtownie
+    explanation: Rzęski przesuwają śluz z pyłem i zarazkami w stronę gardła. Bez nich zostaje tylko odkaszliwanie.
+
+  - id: breathing-excretion-14
+    level: 3
+    question: W dymie papierosowym jest tlenek węgla(II). Jak szkodzi organizmowi?
+    answer: Zajmuje w krwinkach miejsce tlenu
+    wrong:
+      - Osadza się w płucach jako czarna smoła
+      - Zamienia tlen w dwutlenek węgla
+      - Uzależnia mózg od palenia papierosów
+    explanation: Tlenek węgla(II) łączy się z hemoglobiną dużo mocniej niż tlen, więc krew przenosi go mniej. Uzależnia nikotyna.
+
+  - id: breathing-excretion-15
+    level: 1
+    question: Trwa alarm smogowy, a masz zaplanowany bieg w parku. Co będzie najlepsze dla zdrowia?
+    answer: trening w sali z zamkniętymi oknami
+    wrong:
+      - bieg w parku z szalikiem na ustach
+      - krótszy, ale szybszy bieg w parku
+      - bieg w parku z oddychaniem przez usta
+    explanation: Przy wysiłku wdychasz dużo więcej powietrza, a z nim pyłów. Szalik ich nie zatrzymuje.
+
+  - id: breathing-excretion-16
+    level: 2
+    question: Masz wysoką gorączkę, silny ból gardła i ropny nalot na migdałkach. Co zrobić?
+    answer: iść do lekarza, bo to może być angina bakteryjna
+    wrong:
+      - wziąć antybiotyk, który został w domu po bracie
+      - brać podwójną dawkę witaminy C i iść na trening
+      - poczekać dwa tygodnie, bo to na pewno przeziębienie
+    explanation: Anginę bakteryjną leczy się antybiotykiem, ale rodzaj i dawkę dobiera lekarz.
+
+  - id: breathing-excretion-17
+    level: 1
+    question: Czy osoba, która nigdy nie paliła, może zachorować od cudzego dymu?
+    answer: true
+    explanation: Bierne palenie też zwiększa ryzyko raka płuca i chorób serca. Szczególnie szkodzi dzieciom.
+
+  - id: breathing-excretion-18
+    level: 2
+    question: Ktoś zaczął jeść bardzo dużo białka. Ilość którego związku wzrośnie w jego moczu?
+    answer: mocznika
+    wrong:
+      - glukozy
+      - skrobi
+      - tłuszczu
+    explanation: Mocznik powstaje w wątrobie po rozkładzie białek, a usuwają go nerki. Zdrowa osoba nie ma w moczu glukozy.
+
+  - id: breathing-excretion-19
+    level: 1
+    question: Jaką drogą mocz opuszcza organizm?
+    answer: nerka, moczowód, pęcherz moczowy, cewka moczowa
+    wrong:
+      - nerka, cewka moczowa, pęcherz moczowy, moczowód
+      - pęcherz moczowy, moczowód, nerka, cewka moczowa
+      - moczowód, nerka, pęcherz moczowy, cewka moczowa
+    explanation: Mocz powstaje w nerkach i moczowodami spływa do pęcherza. Na zewnątrz wypływa cewką moczową.
+
+  - id: breathing-excretion-20
+    level: 2
+    question: W upalny dzień mocno się pocisz i mało pijesz. Jaki będzie twój mocz?
+    answer: będzie go mało i będzie ciemny
+    wrong:
+      - będzie go dużo i będzie ciemny
+      - będzie go mało i będzie jasny
+      - będzie go dużo i będzie jasny
+    explanation: Nerki oszczędzają wodę, więc mocz jest bardziej stężony. Ciemny kolor to znak, że trzeba się napić.
+
+  - id: breathing-excretion-21
+    level: 2
+    question: W moczu pacjenta wykryto glukozę. Na jaką chorobę może to wskazywać?
+    answer: na cukrzycę
+    wrong:
+      - na kamicę nerkową
+      - na zakażenie pęcherza
+      - na zapalenie wątroby
+    explanation: Gdy we krwi jest za dużo glukozy, część przechodzi do moczu. Potrzebne jest wtedy badanie krwi.
+
+  - id: breathing-excretion-22
+    level: 3
+    question: W moczu pacjentki jest dużo bakterii i białych krwinek, a nie ma glukozy ani kryształków. Co podejrzewa lekarz?
+    answer: zakażenie dróg moczowych
+    wrong:
+      - kamicę nerkową
+      - cukrzycę
+      - niewydolność nerek
+    explanation: Białe krwinki zwalczają bakterie, więc ich obecność świadczy o zakażeniu. Kryształki pasowałyby do kamicy.
+
+  - id: breathing-excretion-23
+    level: 2
+    question: Co pomaga zapobiegać kamicy nerkowej?
+    answer: picie dużej ilości wody
+    wrong:
+      - ograniczenie picia wody
+      - jedzenie słonych przekąsek
+      - rzadkie oddawanie moczu
+    explanation: W rozcieńczonym moczu trudniej powstają kryształy, z których rosną kamienie. Nadmiar soli sprzyja kamicy.
+
+  - id: breathing-excretion-24
+    level: 3
+    question: Wydalanie to usuwanie zbędnych produktów przemian zachodzących w komórkach. Co więc **nie jest** wydalaniem?
+    answer: usuwanie kału
+    wrong:
+      - usuwanie mocznika z moczem
+      - usuwanie dwutlenku węgla z płuc
+      - usuwanie wody i soli z potem
+    explanation: Kał to głównie niestrawione resztki, które nigdy nie weszły do komórek. Ich usuwanie to defekacja.
+
+  - id: breathing-excretion-25
+    level: 3
+    question: Ola pije tyle samo wody w mroźny i w upalny dzień. W mroźny dzień oddaje więcej moczu. Dlaczego?
+    answer: Traci mniej wody z potem
+    wrong:
+      - Traci mniej wody z kałem
+      - Jej nerki przestają oczyszczać krew
+      - Jej krew zawiera w mrozie mniej wody
+    explanation: Organizm utrzymuje stałą ilość wody. Gdy mniej jej ucieka przez skórę, nadmiar usuwają nerki.
+
+  - id: breathing-excretion-26
+    level: 2
+    question: 'To ilość powietrza w płucach przy spokojnym oddychaniu. Ile powietrza wchodzi do nich przy jednym wdechu?'
+    figure:
+      alt: 'Objętość powietrza w płucach w czasie 12 sekund zmienia się falą: najmniej 2,5 litra, najwięcej 3 litry, jeden pełny oddech trwa 4 sekundy'
+      box: [0, 0, 12, 4]
+      ratio: 0.48
+      step: [2, 0.5]
+      axes: [czas w s, litry]
+      draw:
+        - { plot: '2.75 + 0.25*sin(1.5708*x - 1.5708)' }
+    answer: 0,5 litra
+    wrong: ['3 litry', '2,5 litra', '5,5 litra']
+    explanation: Objętość rośnie od 2,5 do 3 litrów, więc wchodzi 0,5 litra. Reszta powietrza zostaje w płucach także po wydechu.
+
+  - id: breathing-excretion-27
+    level: 2
+    question: Kamień zatkał drogę moczu w miejscu X. Co się stanie?
+    figure:
+      alt: 'Schemat układu moczowego. Od dwóch nerek schodzą dwa moczowody do jednego pęcherza, a od niego cewka w dół. X leży na lewym moczowodzie rysunku, między nerką a pęcherzem'
+      box: [0, 0, 300, 210]
+      draw:
+        - { area: [[62, 200], [84, 196], [96, 180], [90, 166], [96, 150], [84, 134], [62, 130], [46, 146], [42, 166], [46, 186]], tone: accent }
+        - { area: [[238, 200], [216, 196], [204, 180], [210, 166], [204, 150], [216, 134], [238, 130], [254, 146], [258, 166], [254, 186]], tone: accent }
+        - { line: [[92, 166], [112, 145], [120, 100], [135, 72]] }
+        - { line: [[208, 166], [188, 145], [180, 100], [165, 72]] }
+        - { area: [[125, 70], [175, 70], [188, 52], [180, 32], [155, 22], [145, 22], [120, 32], [112, 52]], tone: accent }
+        - { line: [[150, 22], [150, 2]] }
+        - { dot: [117, 118] }
+        - { text: [98, 112], is: X }
+        - { text: [68, 118], is: nerka }
+        - { text: [232, 118], is: nerka }
+        - { text: [222, 48], is: pęcherz }
+    answer: mocz zalega w jednej nerce
+    wrong: [mocz zalega w obu nerkach, mocz zalega w pęcherzu, mocz nie powstaje w obu nerkach]
+    explanation: X leży na jednym moczowodzie. Druga nerka ma wolną drogę do pęcherza i dalej usuwa mocz.
+
+  - id: breathing-excretion-29
+    level: 1
+    question: 'Dorosły leży nieprzytomny i nie oddycha. Pogotowie już jedzie. Co robisz do jego przyjazdu?'
+    answer: 'Uciskasz mocno środek klatki piersiowej'
+    wrong:
+      - 'Układasz go na boku i czekasz'
+      - 'Podnosisz mu nogi i okrywasz go kocem'
+      - 'Próbujesz podać mu wodę do picia'
+    explanation: 'Uciskaj 100-120 razy na minutę: krew nadal niesie wtedy tlen do mózgu. Pozycja boczna jest dla osoby, która oddycha.'
+
+generators:
+  - id: lung-ventilation
+    params: { b: [ 11, 30 ] }
+    variants: [ { v: '400' }, { v: '500' }, { v: '600' } ]
+    compute: { V: b*v }
+    question: 'Liczba wdechów na minutę: **<b>**. Objętość jednego wdechu: **<v> ml**. Ile powietrza trafia do płuc w ciągu minuty?'
+    answer: V
+    wrong: [ V/10, 10*V, b + v, 2*V, V + v, 60*v ]
+    option: <value> ml
+    explanation: 'Mnożymy liczbę wdechów przez objętość: $<b> \cdot <v> = <V>$ ml.'
+
+  - id: water-balance
+    params: { m: [ 10, 18 ], p: [ 4, 9 ], o: [ 3, 5 ] }
+    compute: { M: 100*m, P: 100*p, O: 100*o, W: M + P + O }
+    question: Organizm stracił w ciągu doby **<M> ml** wody z moczem, **<P> ml** z potem i **<O> ml** z oddechem. Ile wody trzeba dostarczyć, aby wyrównać te straty?
+    answer: W
+    wrong: [ M, M + P, M + O, P + O, W - 2*O, W + O ]
+    option: <value> ml
+    explanation: 'Dodajemy wszystkie straty: $<M> + <P> + <O> = <W>$ ml.'

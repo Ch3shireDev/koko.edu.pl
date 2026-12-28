@@ -1,0 +1,420 @@
+title: Optyka
+description: Odbicie, załamanie światła, soczewki i barwy.
+icon: 🌈
+requires:
+  - waves
+
+examples:
+  - title: Kąt odbicia
+    for: [optics-23, reflection-angle, optics-mirror]
+    problem: Promień światła tworzy z powierzchnią zwierciadła kąt 30°. Ile ma kąt odbicia?
+    steps:
+      - 'Kąt padania mierzymy od prostej prostopadłej do zwierciadła: $90° - 30° = 60°$.'
+      - Kąt odbicia jest równy kątowi padania, więc też ma 60°.
+    try:
+      problem: Promień światła tworzy z powierzchnią zwierciadła kąt 25°. Ile ma kąt odbicia?
+      steps:
+        - 'Kąt padania: $90° - 25° = 65°$.'
+        - Kąt odbicia ma $\boxed{?}$
+      answer: '65°'
+      wrong: ['25°', '50°', '130°']
+      explanation: Kąty liczymy od prostej prostopadłej, a nie od powierzchni zwierciadła.
+
+  - title: Obraz w płaskim lustrze
+    for: [optics-05, mirror-distance]
+    problem: Stoisz 2 m przed płaskim lustrem. Jak daleko jest od ciebie twój obraz?
+    steps:
+      - Obraz powstaje tak samo daleko za lustrem, czyli 2 m za nim.
+      - 'Dodajemy obie odległości: $2 + 2 = 4$ m.'
+    try:
+      problem: Stoisz 3 m przed lustrem i podchodzisz do niego o 1 m. Jak daleko jest od ciebie twój obraz?
+      steps:
+        - 'Od lustra dzieli cię teraz $3 - 1 = 2$ m.'
+        - '$2 + 2 = \boxed{?}$'
+      answer: '4 m'
+      wrong: ['2 m', '5 m', '6 m']
+      explanation: Obraz też zbliżył się do lustra o 1 m. Wynik 5 m wychodzi, gdy przesuniemy tylko jedną stronę.
+
+tasks:
+  - id: optics-01
+    level: 1
+    question: Dlaczego za nieprzezroczystym przedmiotem powstaje cień?
+    answer: Światło biegnie po liniach prostych
+    wrong:
+      - Światło załamuje się na krawędziach
+      - Światło omija przedmiot po łuku
+      - Światło rozprasza się w powietrzu
+    explanation: Promienie nie skręcają za przeszkodę, więc za nią jest obszar, do którego nie docierają.
+
+  - id: optics-02
+    level: 2
+    question: Duża lampa oświetla piłkę. Na ścianie widać cień otoczony półcieniem. Co wyróżnia półcień?
+    answer: Dociera tam światło z części lampy
+    wrong:
+      - Nie dociera tam żadne światło lampy
+      - Dociera tam światło z całej lampy
+      - Dociera tam tylko światło załamane
+    explanation: Z miejsca w półcieniu widać tylko fragment lampy, a resztę zasłania piłka.
+
+  - id: optics-03
+    level: 2
+    question: Jak leżą ciała niebieskie podczas zaćmienia Słońca?
+    answer: Księżyc jest dokładnie między Słońcem a Ziemią
+    wrong:
+      - Ziemia jest między Słońcem a Księżycem
+      - Słońce jest między Ziemią a Księżycem
+      - Księżyc jest w całości w cieniu Ziemi
+    explanation: Cień Księżyca pada wtedy na Ziemię. Gdy Ziemia jest w środku, mamy zaćmienie Księżyca.
+
+  - id: optics-04
+    level: 2
+    question: Biała kartka odbija dużo światła, a jednak nie widać w niej twojego odbicia. Dlaczego?
+    answer: Chropowata kartka rozprasza światło
+    wrong:
+      - Chropowata kartka pochłania całe światło
+      - Kartka odbija tylko światło białe
+      - Kartka załamuje światło do wnętrza
+    explanation: Każdy fragment nierównej powierzchni odbija promienie w inną stronę, więc nie tworzy się obraz.
+
+  - id: optics-05
+    level: 2
+    question: Jaki obraz daje płaskie lustro?
+    answer: pozorny, prosty, tej samej wielkości
+    wrong:
+      - rzeczywisty, odwrócony, tej samej wielkości
+      - pozorny, prosty, wyraźnie pomniejszony
+      - rzeczywisty, prosty, tej samej wielkości
+    explanation: Obraz jest pozorny, bo powstaje na przedłużeniach promieni za lustrem. Światło tam nie dociera.
+
+  - id: optics-06
+    level: 1
+    question: Na zwierciadło wklęsłe pada wiązka równoległa do jego osi. Co się z nią stanie po odbiciu?
+    answer: Skupi się w jego ognisku
+    wrong:
+      - Rozbiegnie się na boki
+      - Pozostanie równoległa
+      - Rozszczepi się na barwy
+    explanation: Tak działa kuchenka słoneczna. Wiązkę rozbieżną dałoby zwierciadło wypukłe.
+
+  - id: optics-07
+    level: 2
+    question: Dlaczego na niebezpiecznych zakrętach stawia się lustra wypukłe?
+    answer: Pokazują większy obszar drogi
+    wrong:
+      - Pokazują samochody powiększone
+      - Skupiają światło reflektorów
+      - Pokazują drogę do góry nogami
+    explanation: Wypukłe lustro zbiera promienie z szerokiego kąta. Obraz jest za to pomniejszony, więc auta wydają się dalsze.
+
+  - id: optics-08
+    level: 3
+    question: Żarówka reflektora jest w ognisku zwierciadła wklęsłego. Jak biegnie światło odbite od tego zwierciadła?
+    answer: równolegle do osi
+    wrong:
+      - z powrotem do ogniska
+      - we wszystkie strony
+      - do środka zwierciadła
+    explanation: To odwrotność skupiania wiązki równoległej w ognisku. Dlatego reflektor świeci daleko.
+
+  - id: optics-09
+    level: 2
+    question: Promień światła wpada ukośnie z powietrza do wody, w której biegnie wolniej. W którą stronę się załamie?
+    answer: ku prostej prostopadłej do wody
+    wrong:
+      - ku powierzchni wody
+      - wcale nie zmieni kierunku
+      - z powrotem w stronę powietrza
+    explanation: Gdy światło zwalnia, kąt załamania jest mniejszy od kąta padania.
+
+  - id: optics-10
+    level: 3
+    question: Promień przechodzi ukośnie ze szkła do powietrza, w którym biegnie szybciej. Jaki jest kąt załamania?
+    answer: większy od kąta padania
+    wrong:
+      - mniejszy od kąta padania
+      - równy kątowi padania
+      - zawsze równy 90°
+    explanation: Gdy światło przyspiesza, promień odchyla się od prostej prostopadłej do powierzchni.
+
+  - id: optics-11
+    level: 1
+    question: Łyżeczka w szklance wody wygląda jak złamana. Które zjawisko to powoduje?
+    answer: załamanie światła
+    wrong: [odbicie światła, rozproszenie światła, rozszczepienie światła]
+    explanation: Promienie zmieniają kierunek, gdy wychodzą z wody do powietrza.
+
+  - id: optics-12
+    level: 2
+    question: Wiązka równoległa do osi przeszła przez soczewkę rozpraszającą. Jak biegną teraz promienie?
+    answer: Rozbiegają się, jakby wyszły z ogniska
+    wrong:
+      - Przecinają się w ognisku za soczewką
+      - Dalej biegną równolegle do osi soczewki
+      - Odbijają się i wracają do ogniska
+    explanation: W ognisku przecinają się tylko przedłużenia promieni. Prawdziwe promienie skupia soczewka skupiająca.
+
+  - id: optics-13
+    level: 2
+    question: Lupą skupiasz światło Słońca na ekranie. Plamka jest najmniejsza, gdy ekran jest 12 cm od lupy. Co to znaczy?
+    answer: Ognisko jest 12 cm od lupy
+    wrong:
+      - Ognisko jest 6 cm od lupy
+      - Ognisko jest 24 cm od lupy
+      - Lupa to soczewka rozpraszająca
+    explanation: Promienie ze Słońca są prawie równoległe, więc soczewka skupia je w ognisku.
+
+  - id: optics-14
+    level: 2
+    question: Ktoś wyraźnie widzi książkę, ale tablicę widzi nieostro. Jaka to wada i jakie soczewki pomogą?
+    answer: krótkowzroczność, rozpraszające
+    wrong:
+      - krótkowzroczność, skupiające
+      - dalekowzroczność, rozpraszające
+      - dalekowzroczność, skupiające
+    explanation: Krótkowidz dobrze widzi z bliska. Soczewka rozpraszająca przesuwa obraz dalej, na siatkówkę.
+
+  - id: optics-15
+    level: 3
+    question: Gdzie w oku dalekowidza bez okularów skupia się światło od bliskiego przedmiotu?
+    answer: za siatkówką
+    wrong: [przed siatkówką, na siatkówce, na źrenicy]
+    explanation: Oko za słabo skupia światło, dlatego pomaga soczewka skupiająca. Przed siatkówką skupia się u krótkowidza.
+
+  - id: optics-16
+    level: 2
+    question: Dlaczego pryzmat zamienia białe światło w kolorowy pas?
+    answer: Każda barwa załamuje się pod trochę innym kątem
+    wrong:
+      - Szkło barwi białe światło na różne kolory
+      - Szkło pochłania białą barwę światła
+      - Każda barwa odbija się od innej ściany
+    explanation: Białe światło jest mieszaniną barw. Pryzmat ich nie tworzy, tylko je rozdziela.
+
+  - id: optics-17
+    level: 2
+    question: Na pryzmat pada ukośnie czerwone światło lasera. Co zobaczysz na ekranie za pryzmatem?
+    answer: jedną czerwoną plamkę
+    wrong:
+      - pas wszystkich barw tęczy
+      - jedną białą plamkę
+      - pas od czerwieni do żółci
+    explanation: Światło lasera jest jednobarwne. Załamie się, ale nie ma się na co rozszczepić.
+
+  - id: optics-18
+    level: 3
+    question: Która barwa białego światła najmocniej załamuje się w szklanym pryzmacie?
+    answer: fioletowa
+    wrong: [zielona, żółta, czerwona]
+    explanation: Fiolet biegnie w szkle najwolniej z tych barw, więc odchyla się najbardziej. Czerwień odchyla się najmniej.
+
+  - id: optics-19
+    level: 1
+    question: Które fale wysyła zwykły pilot do telewizora i rejestruje kamera termowizyjna?
+    answer: podczerwone
+    wrong: [nadfioletowe, rentgenowskie, radiowe]
+    explanation: Podczerwień wysyłają też wszystkie ciepłe ciała, dlatego kamera widzi ludzi w ciemności.
+
+  - id: optics-20
+    level: 1
+    question: Które promieniowanie ze Słońca powoduje opalanie, a z lampy służy do odkażania?
+    answer: nadfioletowe
+    wrong: [podczerwone, mikrofalowe, rentgenowskie]
+    explanation: Nadfiolet niszczy komórki, także bakterie. Dlatego latem chronimy przed nim skórę i oczy.
+
+  - id: optics-21
+    level: 3
+    question: Promieniowanie rentgenowskie przechodzi przez ciało. Dlaczego na zdjęciu widać kości?
+    answer: Kości pochłaniają je znacznie mocniej niż mięśnie
+    wrong:
+      - Mięśnie pochłaniają je mocniej niż kości
+      - Kości odbijają je jak płaskie zwierciadło
+      - Kości po naświetleniu same je wysyłają
+    explanation: Za kośćmi na kliszę lub czujnik trafia mniej promieniowania, więc powstaje tam jaśniejszy cień.
+
+  - id: optics-22
+    level: 1
+    question: Między latarką a ścianą trzymasz rękę. Co stanie się z cieniem, gdy zbliżysz rękę do latarki?
+    answer: Powiększy się
+    wrong: [Zmniejszy się, Nie zmieni się, Zamieni się w półcień]
+    explanation: Ręka blisko latarki zasłania promienie rozchodzące się w szerszym kącie.
+
+  - id: optics-23
+    level: 2
+    question: Promień światła pada na płaskie zwierciadło. Ile stopni ma kąt odbicia $\alpha$?
+    figure:
+      alt: Promień pada na zwierciadło i tworzy z jego powierzchnią kąt 35 stopni. Kąt alfa leży między promieniem odbitym a prostą prostopadłą do zwierciadła
+      box: [0, -0.3, 10, 5]
+      draw:
+        - { line: [[0, 0], [10, 0]] }
+        - { line: [[5, 0], [5, 5]], dash: true, tone: muted }
+        - { line: [[0, 3.5], [2.5, 1.75]], arrow: true, tone: accent }
+        - { line: [[2.5, 1.75], [5, 0]], tone: accent }
+        - { line: [[5, 0], [9.6, 3.22]], arrow: true, tone: accent }
+        - { angle: [[0, 3.5], [5, 0], [0, 0]], is: 35° }
+        - { angle: [[5, 5], [5, 0], [10, 3.5]], is: α }
+    answer: 55°
+    wrong: [35°, 70°, 145°]
+    explanation: Kąty padania i odbicia mierzymy od prostej prostopadłej do zwierciadła, więc oba mają $90° - 35° = 55°$.
+
+  - id: optics-24
+    level: 2
+    question: 'Światło wpada z powietrza do wody, w której biegnie wolniej. Który promień w wodzie narysowano poprawnie?'
+    figure:
+      alt: 'Promień z lewej strony pada z góry na wodę pod kątem 45 stopni do prostej prostopadłej do jej powierzchni. W wodzie są cztery możliwe promienie: 1 po tej samej stronie prostej co promień padający, 2 po drugiej stronie, 32 stopnie od niej, 3 na przedłużeniu promienia padającego, 4 jeszcze dalej od prostej'
+      box: [0, 0, 30, 15]
+      draw:
+        - { area: [[1, 9.6], [29, 9.6], [29, 0], [1, 0]], tone: accent }
+        - { line: [[15, 15], [15, 0]], tone: muted, dash: true }
+        - { line: [[9.6, 15], [12, 12.6]], arrow: true, tone: accent }
+        - { line: [[12, 12.6], [15, 9.6]], tone: accent }
+        - { line: [[15, 9.6], [10.44, 2.31]], arrow: true }
+        - { text: [9.81, 1.29], is: '1' }
+        - { line: [[15, 9.6], [19.56, 2.31]], arrow: true }
+        - { text: [20.19, 1.29], is: '2' }
+        - { line: [[15, 9.6], [21.08, 3.52]], arrow: true }
+        - { text: [21.93, 2.67], is: '3' }
+        - { line: [[15, 9.6], [22.86, 6.1]], arrow: true }
+        - { text: [23.95, 5.61], is: '4' }
+        - { text: [5, 11], is: 'powietrze' }
+        - { text: [4, 8], is: 'woda' }
+    answer: 'promień 2'
+    wrong: ['promień 1', 'promień 3', 'promień 4']
+    explanation: 'W wodzie światło zwalnia, więc promień załamuje się ku prostej prostopadłej, ale zostaje po jej drugiej stronie. Promień 3 w ogóle się nie załamał.'
+
+  - id: optics-25
+    level: 2
+    question: 'Na soczewkę skupiającą pada promień równoległy do osi. Którędy pobiegnie dalej? F to ognisko.'
+    figure:
+      alt: 'Soczewka skupiająca z zaznaczoną osią i ogniskami F po obu stronach. Promień równoległy do osi trafia w soczewkę nad osią. Dalej są trzy drogi: 1 równolegle do osi, 2 przecina oś w ognisku, 3 przecina oś dwa razy dalej niż ognisko'
+      box: [0, 0, 30, 14]
+      draw:
+        - { line: [[1, 6], [29, 6]], tone: muted }
+        - { line: [[12, 6], [12, 12]], arrow: true }
+        - { line: [[12, 6], [12, 0]], arrow: true }
+        - { line: [[1, 10], [7, 10]], arrow: true, tone: accent }
+        - { line: [[7, 10], [12, 10]], tone: accent }
+        - { line: [[12, 10], [26, 10]], arrow: true }
+        - { text: [27.3, 10], is: '1' }
+        - { line: [[12, 10], [24.25, 3]], arrow: true }
+        - { text: [25.4, 2.3], is: '2' }
+        - { line: [[12, 10], [27, 5.71]], arrow: true }
+        - { text: [28.3, 5], is: '3' }
+        - { dot: [5, 6] }
+        - { text: [5, 4.5], is: 'F' }
+        - { dot: [19, 6] }
+        - { text: [18, 4.5], is: 'F' }
+    answer: 'drogą 2'
+    wrong: ['drogą 1', 'drogą 3', 'żadną z nich']
+    explanation: 'Soczewka skupiająca kieruje promienie równoległe do osi przez ognisko. Równolegle biegłby tylko promień, który się nie załamał.'
+
+  - id: optics-26
+    level: 2
+    question: 'Dwa płaskie lustra stoją pod kątem prostym do siebie. Promień odbija się od jednego, a potem od drugiego. Jak wraca?'
+    answer: 'równolegle do promienia padającego'
+    wrong:
+      - 'prostopadle do promienia padającego'
+      - 'wzdłuż pierwszego lustra'
+      - 'wzdłuż drugiego lustra'
+    explanation: 'Oba odbicia razem obracają promień o 180°, niezależnie od kąta padania. Tak działają odblaski rowerowe.'
+
+  - id: optics-27
+    level: 2
+    question: 'Kąt między promieniem padającym na płaskie lustro a odbitym to 90°. Jaki jest kąt padania?'
+    answer: '45°'
+    wrong: ['0°', '30°', '90°']
+    explanation: 'Kąt padania i kąt odbicia są równe, a razem mają 90°. Mierzymy je od prostopadłej do lustra.'
+
+  - id: optics-28
+    level: 1
+    question: 'Zwierciadło wklęsłe jest częścią kuli o promieniu 80 cm. Jaką ma ogniskową?'
+    answer: '40 cm'
+    wrong: ['20 cm', '80 cm', '160 cm']
+    explanation: 'Ognisko leży w połowie drogi między zwierciadłem a środkiem kuli: $f = 80 : 2 = 40$ cm.'
+
+  - id: optics-29
+    level: 2
+    question: 'Świeca o wysokości 3 cm stoi 30 cm od soczewki skupiającej, a ostry obraz powstaje na ekranie 60 cm od niej. Jaką wysokość ma obraz?'
+    answer: '6 cm'
+    wrong: ['1,5 cm', '2 cm', '9 cm']
+    explanation: 'Powiększenie to stosunek odległości: $\frac{60}{30} = 2$, więc obraz ma $2 \cdot 3 = 6$ cm.'
+
+  - id: optics-30
+    level: 3
+    question: 'Zapaloną świecę odsuwasz od soczewki skupiającej na odległość większą niż dwie ogniskowe. Jaki obraz złapiesz na ekranie?'
+    answer: 'pomniejszony i odwrócony'
+    wrong: ['powiększony i odwrócony', 'pomniejszony i prosty', 'powiększony i prosty']
+    explanation: 'Tak działa aparat fotograficzny. Obrazy na ekranie są zawsze odwrócone, a za dwiema ogniskowymi są pomniejszone.'
+
+  - id: optics-31
+    level: 2
+    question: 'Kto podczas zaćmienia Słońca widzi je jako **całkowite**?'
+    answer: 'osoba w cieniu Księżyca'
+    wrong: ['osoba w półcieniu Księżyca', 'każdy na dziennej stronie Ziemi', 'każdy na nocnej stronie Ziemi']
+    explanation: 'W cieniu Księżyc zasłania całą tarczę Słońca. W półcieniu zasłania tylko część, więc zaćmienie jest częściowe.'
+
+generators:
+  - id: reflection-angle
+    params: { a: [10, 80] }
+    compute: { w: 90 - a }
+    question: Promień światła tworzy z powierzchnią płaskiego lustra kąt **<a>°**. Ile ma kąt odbicia?
+    answer: w
+    wrong: [a, 180 - a, 2*a, w + 5, 180 - 2*a]
+    option: <value>°
+    explanation: 'Kąt padania mierzymy od prostej prostopadłej: $90° - <a>° = <w>°$. Kąt odbicia jest taki sam.'
+
+  - id: mirror-distance
+    params: { r: [1, 10], x: [1, 6] }
+    compute: { d: r + x, w: 2*r }
+    question: Stoisz **<d> m** przed płaskim lustrem i podchodzisz do niego o **<x> m**. Jak daleko jest teraz od ciebie twój obraz?
+    answer: w
+    wrong: [2*d - x, 2*d, r, w + 1, d]
+    option: <value> m
+    explanation: 'Od lustra dzieli cię $<d> - <x> = <r>$ m, a obraz jest tak samo daleko za nim: $2 \cdot <r> = <w>$ m.'
+
+  - id: optics-mirror
+    params: { a: [20, 70] }
+    require: (a - 45)*(a - 60)*(a - 30)*(a - 36)
+    compute: { w: 180 - 2*a }
+    question: 'Promień odbija się od płaskiego lustra. Jaki jest kąt między promieniem padającym a odbitym?'
+    figure:
+      alt: 'Promień pada na poziome lustro i odbija się od niego. Między promieniem padającym a lustrem jest kąt <a> stopni'
+      box: [0, 0, 30, 13]
+      draw:
+        - { line: [[1, 1], [29, 1]] }
+        - { line: [[15, 1], [15, 13]], tone: muted, dash: true }
+        - { line: [[15 - 12*sin((90 - a)*0.0174533), 1 + 12*sin((a)*0.0174533)], [15 - 6*sin((90 - a)*0.0174533), 1 + 6*sin((a)*0.0174533)]], arrow: true, tone: accent }
+        - { line: [[15 - 6*sin((90 - a)*0.0174533), 1 + 6*sin((a)*0.0174533)], [15, 1]], tone: accent }
+        - { line: [[15, 1], [15 + 12*sin((90 - a)*0.0174533), 1 + 12*sin((a)*0.0174533)]], arrow: true, tone: accent }
+        - { angle: [[15 - 12*sin((90 - a)*0.0174533), 1 + 12*sin((a)*0.0174533)], [15, 1], [1, 1]], is: '<a>°' }
+    answer: w
+    wrong: [a, 90 - a, 2*a, 180 - a, 90 + a]
+    option: '<value>°'
+    explanation: 'Odbity promień tworzy z lustrem taki sam kąt. Zostaje $180° - 2 \cdot <a>° = <w>°$.'
+
+  - id: optics-shadow
+    params: { h: [1, 3], k: [2, 4], d: [1, 3] }
+    compute: { p: 10*h, D: k*d, w: 10*h*k }
+    question: 'Mała lampka oświetla patyk o wysokości **<p> cm**. Jaką wysokość ma jego cień na ekranie?'
+    figure:
+      alt: 'Lampka, patyk i ekran na jednej linii. Patyk jest <d> m od lampki, a ekran <D> m od lampki. Promień od lampki przechodzi nad czubkiem patyka i dochodzi do ekranu'
+      box: [0, 0, 30, 14.5]
+      draw:
+        - { line: [[1, 5], [29, 5]] }
+        - { dot: [2, 5], tone: accent }
+        - { line: [[2, 5], [28, 5 + 0.75*h*k]], tone: accent, dash: true }
+        - { line: [[2 + 26/k, 5], [2 + 26/k, 5 + 0.75*h]] }
+        - { line: [[28, 5], [28, 14.4]] }
+        - { line: [[2, 2.9], [2 + 13/k - 1.9, 2.9]] }
+        - { line: [[2 + 13/k + 1.9, 2.9], [2 + 26/k, 2.9]] }
+        - { line: [[2, 2.4], [2, 3.4]] }
+        - { line: [[2 + 26/k, 2.4], [2 + 26/k, 3.4]] }
+        - { text: [2 + 13/k, 2.9], is: '<d> m' }
+        - { line: [[2, 0.7], [12.9, 0.7]] }
+        - { line: [[17.1, 0.7], [28, 0.7]] }
+        - { line: [[2, 0.2], [2, 1.2]] }
+        - { line: [[28, 0.2], [28, 1.2]] }
+        - { text: [15, 0.7], is: '<D> m' }
+    answer: w
+    wrong: [p, p*(k - 1), w + p, w + 10, p + 10*k, 5*w]
+    option: '<value> cm'
+    explanation: 'Ekran jest $<D> : <d> = <k>$ razy dalej od lampki niż patyk, więc cień jest <k> razy wyższy: <w> cm.'

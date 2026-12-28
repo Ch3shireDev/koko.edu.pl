@@ -1,0 +1,293 @@
+title: Węglowodory
+description: Alkany, alkeny, alkiny, spalanie i ropa naftowa.
+icon: ⛽
+requires:
+  - reactions
+
+examples:
+  - title: Wzór alkanu
+    for: [hydrocarbons-01, hydrocarbons-03, hydrocarbons-19, alkane-hydrogen]
+    problem: Jaki wzór sumaryczny ma alkan o 6 atomach węgla?
+    steps:
+      - 'Alkany mają wzór ogólny $C_nH_{2n+2}$.'
+      - 'Dla $n = 6$ atomów wodoru jest $2 \cdot 6 + 2 = 14$.'
+      - 'Wzór to $C_6H_{14}$.'
+    try:
+      problem: Ile atomów wodoru ma cząsteczka alkanu o 8 atomach węgla?
+      steps:
+        - 'Podstawiamy $n = 8$ do $2n + 2$.'
+        - '$2 \cdot 8 + 2 = \boxed{?}$'
+      answer: '18'
+      wrong: ['16', '14', '10']
+      explanation: 16 atomów wodoru miałby alken, a 14 alkin o tej samej liczbie atomów węgla.
+
+  - title: Spalanie całkowite
+    for: [hydrocarbons-08, hydrocarbons-20, alkane-combustion]
+    problem: 'Uzgodnij równanie spalania propanu: $C_3H_8 + O_2 \rightarrow CO_2 + H_2O$'
+    steps:
+      - '3 atomy węgla dają $3CO_2$, a 8 atomów wodoru daje $4H_2O$.'
+      - 'Po prawej jest $3 \cdot 2 + 4 = 10$ atomów tlenu, czyli $5O_2$.'
+      - '$C_3H_8 + 5O_2 \rightarrow 3CO_2 + 4H_2O$'
+    try:
+      problem: 'Jaka liczba powinna stać przed $O_2$? $C_5H_{12} + \boxed{?}O_2 \rightarrow 5CO_2 + 6H_2O$'
+      steps:
+        - 'Po prawej jest $5 \cdot 2 + 6 = 16$ atomów tlenu.'
+        - 'Cząsteczka $O_2$ ma 2 atomy: $16 : 2 = \boxed{?}$'
+      answer: '8'
+      wrong: ['16', '11', '5']
+      explanation: Wynik 16 to liczba atomów tlenu, a nie cząsteczek $O_2$.
+
+tasks:
+  - id: hydrocarbons-01
+    level: 1
+    question: Który węglowodór jest nasycony?
+    answer: '$C_3H_8$'
+    wrong: ['$C_3H_6$', '$C_2H_4$', '$C_2H_2$']
+    explanation: 'Nasycone są alkany o wzorze $C_nH_{2n+2}$. Dla $n = 3$ daje to 8 atomów wodoru.'
+
+  - id: hydrocarbons-02
+    level: 1
+    question: Jak nazywa się węglowodór o wzorze $C_2H_2$?
+    answer: etyn
+    wrong: [etan, eten, metan]
+    explanation: Dwa atomy węgla to rdzeń „et”. Wzór pasuje do $C_nH_{2n-2}$, czyli do alkinów, stąd końcówka „yn”.
+
+  - id: hydrocarbons-03
+    level: 2
+    question: Który wzór przedstawia butan?
+    answer: '$CH_3-CH_2-CH_2-CH_3$'
+    wrong:
+      - '$CH_3-CH_2-CH_3$'
+      - '$CH_2=CH-CH_2-CH_3$'
+      - '$CH_3-CH_2-CH_2-CH_2-CH_3$'
+    explanation: Butan ma 4 atomy węgla i tylko wiązania pojedyncze. Podwójne wiązanie miałby buten.
+
+  - id: hydrocarbons-04
+    level: 1
+    question: Jakie wiązanie łączy atomy węgla w cząsteczce etynu?
+    answer: potrójne
+    wrong: [pojedyncze, podwójne, jonowe]
+    explanation: Alkiny mają wiązanie potrójne, alkeny podwójne, a alkany tylko pojedyncze.
+
+  - id: hydrocarbons-05
+    level: 1
+    question: Który gaz odbarwi wodę bromową?
+    answer: eten
+    wrong: [etan, metan, propan]
+    explanation: Brom przyłącza się do wiązania podwójnego. Alkany go nie mają, więc woda bromowa pozostaje brunatna.
+
+  - id: hydrocarbons-25
+    level: 2
+    question: 'Metan nie ma zapachu, a gaz z kuchenki wyraźnie czuć. Dlaczego?'
+    answer: 'Dodaje się do niego substancję zapachową'
+    wrong:
+      - 'Metan rozkłada się w rurach'
+      - 'Zapach mają produkty jego spalania'
+      - 'Zapach daje mu domieszka wodoru'
+    explanation: 'Dzięki temu szybko zauważysz wyciek, zanim gazu będzie tyle, że może wybuchnąć.'
+
+  - id: hydrocarbons-07
+    level: 2
+    question: Płomień kuchenki gazowej zrobił się żółty i osmala garnki. Co jest przyczyną?
+    answer: Do gazu dociera za mało tlenu
+    wrong:
+      - Do gazu dociera za dużo tlenu
+      - W powietrzu jest za dużo azotu
+      - Gaz spala się całkowicie
+    explanation: Przy małym dostępie tlenu powstaje sadza, a także trujący czad. Trzeba wezwać serwisanta i wietrzyć kuchnię.
+
+  - id: hydrocarbons-08
+    level: 3
+    question: Które równanie opisuje spalanie metanu do tlenku węgla(II)?
+    answer: '$2CH_4 + 3O_2 \rightarrow 2CO + 4H_2O$'
+    wrong:
+      - '$CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O$'
+      - '$CH_4 + O_2 \rightarrow C + 2H_2O$'
+      - '$2CH_4 + 2O_2 \rightarrow 2CO + 4H_2O$'
+    explanation: 'Po prawej są $2 + 4 = 6$ atomów tlenu, czyli $3O_2$. Równanie z $CO_2$ opisuje spalanie całkowite.'
+
+  - id: hydrocarbons-09
+    level: 1
+    question: Który z tych alkanów ma najwyższą temperaturę wrzenia?
+    answer: heksan
+    wrong: [metan, propan, butan]
+    explanation: Im dłuższy łańcuch węglowy, tym wyższa temperatura wrzenia. Heksan jest cieczą, a pozostałe to gazy.
+
+  - id: hydrocarbons-10
+    level: 3
+    question: Propan wrze w temperaturze −42 °C, a butan w −0,5 °C. Który gaz w butli wybierzesz na biwak przy mrozie −15 °C?
+    answer: propan, bo nadal będzie parował
+    wrong:
+      - butan, bo nadal będzie parował
+      - propan, bo w butli zamarznie
+      - butan, bo ma dłuższy łańcuch
+    explanation: Przy −15 °C butan pozostaje cieczą i nie wydostaje się do palnika. Propan wrze już w −42 °C.
+
+  - id: hydrocarbons-11
+    level: 3
+    question: Co powstaje, gdy eten reaguje z bromem?
+    answer: '$CH_2Br-CH_2Br$'
+    wrong: ['$CH_3-CHBr_2$', '$CHBr=CHBr$', '$CH_2=CHBr$']
+    explanation: Wiązanie podwójne pęka i do każdego atomu węgla przyłącza się jeden atom bromu.
+
+  - id: hydrocarbons-12
+    level: 1
+    question: Z którego gazu otrzymuje się polietylen?
+    answer: z etenu
+    wrong: [z etanu, z etynu, z metanu]
+    explanation: Cząsteczki etenu łączą się w bardzo długie łańcuchy. Ta reakcja to polimeryzacja.
+
+  - id: hydrocarbons-13
+    level: 2
+    question: Eten można spolimeryzować, a etanu nie. Dlaczego?
+    answer: Etan nie ma wiązania podwójnego
+    wrong:
+      - Etan ma za mało atomów wodoru
+      - Etan jest gazem, a eten cieczą
+      - Etan ma krótszy łańcuch węglowy
+    explanation: Podczas polimeryzacji pękają wiązania podwójne i dzięki temu cząsteczki łączą się w łańcuch.
+
+  - id: hydrocarbons-14
+    level: 2
+    question: Dlaczego foliowe torebki z polietylenu są groźne dla środowiska?
+    answer: Rozkładają się przez setki lat
+    wrong:
+      - Rozpuszczają się w wodzie deszczowej
+      - Szybko utleniają się do metanu
+      - Reagują z wodą i tworzą kwasy
+    explanation: Polietylen jest bardzo odporny chemicznie. To zaleta w użyciu, ale wada, gdy trafi do lasu lub oceanu.
+
+  - id: hydrocarbons-15
+    level: 1
+    question: Dzięki różnicy jakiej właściwości ropę naftową rozdziela się w wieży na benzynę, naftę i olej?
+    answer: temperatury wrzenia
+    wrong: [rozpuszczalności w wodzie, zawartości tlenu, przewodnictwa prądu]
+    explanation: To destylacja frakcjonowana. Frakcje o niższej temperaturze wrzenia skraplają się wyżej w wieży.
+
+  - id: hydrocarbons-16
+    level: 2
+    question: Który produkt przerobu ropy naftowej zawiera węglowodory o najdłuższych łańcuchach?
+    answer: asfalt
+    wrong: [benzyna, nafta, olej napędowy]
+    explanation: Najdłuższe łańcuchy mają najwyższą temperaturę wrzenia, dlatego asfalt zostaje na samym dole jako gęsta pozostałość.
+
+  - id: hydrocarbons-17
+    level: 1
+    question: Spalanie ropy i węgla ociepla klimat. Ilość jakiego gazu w atmosferze przez to rośnie?
+    answer: tlenku węgla(IV)
+    wrong: [tlenku azotu(II), azotu, ozonu]
+    explanation: Tlenek węgla(IV) zatrzymuje ciepło przy Ziemi. Powstaje przy spalaniu każdego paliwa kopalnego.
+
+  - id: hydrocarbons-18
+    level: 2
+    question: Cząsteczka pewnego alkenu ma 10 atomów wodoru. Ile ma atomów węgla?
+    answer: '5'
+    wrong: ['4', '6', '10']
+    explanation: 'Alkeny mają wzór $C_nH_{2n}$, więc $n = 10 : 2 = 5$. Alkan z 10 atomami wodoru miałby 4 atomy węgla.'
+
+  - id: hydrocarbons-19
+    level: 3
+    question: 'Masa cząsteczkowa pewnego alkanu to 44 u. Który to alkan? (C: 12 u, H: 1 u)'
+    answer: propan
+    wrong: [etan, butan, pentan]
+    explanation: 'Dla propanu $C_3H_8$: $3 \cdot 12 + 8 \cdot 1 = 44$ u. Etan ma 30 u, a butan 58 u.'
+
+  - id: hydrocarbons-20
+    level: 3
+    question: 'Jaka liczba powinna stać przed $O_2$? $2C_2H_2 + \boxed{?}O_2 \rightarrow 4CO_2 + 2H_2O$'
+    answer: '5'
+    wrong: ['3', '4', '10']
+    explanation: 'Po prawej jest $4 \cdot 2 + 2 = 10$ atomów tlenu, czyli 5 cząsteczek $O_2$.'
+
+  - id: hydrocarbons-21
+    level: 2
+    question: Czy palącą się benzynę można bezpiecznie gasić wodą?
+    answer: false
+    explanation: Benzyna ma mniejszą gęstość niż woda i się z nią nie miesza. Wypłynie na wierzch i ogień się rozprzestrzeni.
+
+  - id: hydrocarbons-22
+    level: 2
+    question: Palnik daje bardzo gorący płomień, którym spawa się metale. Który węglowodór się w nim spala?
+    answer: etyn
+    wrong: [heksan, metan, eten]
+    explanation: Etyn, zwany acetylenem, spala się w czystym tlenie w temperaturze około 3000 °C.
+
+  - id: hydrocarbons-23
+    level: 1
+    question: 'Jak nazywa się węglowodór z rysunku?'
+    figure:
+      alt: 'Wzór strukturalny. Trzy atomy węgla w łańcuchu. Między pierwszym i drugim są dwie kreski, między drugim i trzecim jedna. Pierwszy ma 2 atomy wodoru, drugi 1, a trzeci 3'
+      box: [0, 0, 300, 110]
+      draw:
+        - { line: [[103.5, 57.8], [141.5, 57.8]] }
+        - { line: [[103.5, 52.2], [141.5, 52.2]] }
+        - { line: [[158.5, 55], [196.5, 55]] }
+        - { line: [[86.9, 63.1], [68.1, 81.9]] }
+        - { line: [[86.9, 46.9], [68.1, 28.1]] }
+        - { line: [[150, 65], [150, 90]] }
+        - { line: [[205, 65], [205, 90]] }
+        - { line: [[205, 45], [205, 20]] }
+        - { line: [[213.5, 55], [241.5, 55]] }
+        - { text: [95, 55], is: 'C' }
+        - { text: [150, 55], is: 'C' }
+        - { text: [205, 55], is: 'C' }
+        - { text: [60, 90], is: 'H' }
+        - { text: [60, 20], is: 'H' }
+        - { text: [150, 100], is: 'H' }
+        - { text: [205, 100], is: 'H' }
+        - { text: [205, 10], is: 'H' }
+        - { text: [250, 55], is: 'H' }
+    answer: 'propen'
+    wrong: ['propan', 'propyn', 'eten']
+    explanation: 'Trzy atomy węgla dają początek nazwy „prop”, a wiązanie podwójne końcówkę „en”.'
+
+  - id: hydrocarbons-24
+    level: 2
+    question: 'Wykres pokazuje temperatury wrzenia alkanów. Które z nich są gazami w temperaturze 20 °C?'
+    figure:
+      alt: 'Temperatury wrzenia alkanów według liczby atomów węgla: 1: −162, 2: −89, 3: −42, 4: około 0, 5: 36, 6: 69, 7: 98, 8: 126 stopni'
+      box: [0, -180, 8.5, 140]
+      ratio: 0.63
+      axes: ['atomy C', '°C']
+      step: [1, 40]
+      draw:
+        - { line: [[1, -162], [2, -89], [3, -42], [4, 0], [5, 36], [6, 69], [7, 98], [8, 126]], tone: accent }
+        - { dot: [1, -162] }
+        - { dot: [2, -89] }
+        - { dot: [3, -42] }
+        - { dot: [4, 0] }
+        - { dot: [5, 36] }
+        - { dot: [6, 69] }
+        - { dot: [7, 98] }
+        - { dot: [8, 126] }
+    answer: 'o 1-4 atomach węgla'
+    wrong: ['o 1-3 atomach węgla', 'o 5-8 atomach węgla', 'o 1-5 atomach węgla']
+    explanation: 'Gazem jest alkan, który wrze poniżej 20 °C. Pentan wrze dopiero w 36 °C, więc jest cieczą.'
+
+generators:
+  - id: alkane-hydrogen
+    params: { n: [2, 20] }
+    compute: { h: 2*n + 2 }
+    question: Ile atomów wodoru ma cząsteczka alkanu o **<n>** atomach węgla?
+    answer: h
+    wrong: [2*n, 2*n - 2, n + 2, 2*n + 4, 2*n + 1]
+    option: '<value>'
+    explanation: 'Wzór ogólny alkanów to $C_nH_{2n+2}$: $2 \cdot <n> + 2 = <h>$.'
+
+  - id: alkyne-hydrogen
+    params: { n: [3, 20] }
+    compute: { h: 2*n - 2 }
+    question: Ile atomów wodoru ma cząsteczka alkinu o **<n>** atomach węgla?
+    answer: h
+    wrong: [2*n, 2*n + 2, n, 2*n - 1, n + 2]
+    option: '<value>'
+    explanation: 'Wzór ogólny alkinów to $C_nH_{2n-2}$: $2 \cdot <n> - 2 = <h>$.'
+
+  - id: alkane-combustion
+    params: { k: [1, 7] }
+    compute: { n: 2*k + 1, h: 2*n + 2, v: n + 1, t: 3*n + 1, w: 3*k + 2 }
+    question: 'Jaka liczba powinna stać przed $O_2$? $C_{<n>}H_{<h>} + \boxed{?}O_2 \rightarrow <n>CO_2 + <v>H_2O$'
+    answer: w
+    wrong: [t, n + v, n, w + 1, w - 1]
+    option: '<value>'
+    explanation: 'Po prawej jest $2 \cdot <n> + <v> = <t>$ atomów tlenu, a w $O_2$ są 2 atomy: $<t> : 2 = <w>$.'

@@ -1,0 +1,394 @@
+title: Bryły i siatki
+description: Graniastosłupy, ostrosłupy, walce, stożki i kule.
+icon: 🧊
+requires:
+  - polygons-circles
+
+examples:
+  - title: Liczenie krawędzi
+    for: [solids-nets-10, prism-edges]
+    problem: Ile krawędzi ma graniastosłup pięciokątny?
+    steps:
+      - 'Każda z dwóch podstaw to pięciokąt: $2 \cdot 5 = 10$ krawędzi.'
+      - Podstawy łączy jeszcze 5 krawędzi bocznych.
+      - 'Razem: $10 + 5 = 15$.'
+    try:
+      problem: Ile krawędzi ma ostrosłup sześciokątny?
+      steps:
+        - Ostrosłup ma jedną podstawę, a w niej 6 krawędzi.
+        - 'Od jej wierzchołków biegnie w górę 6 krawędzi bocznych: $6 + 6 = \boxed{?}$'
+      answer: '12'
+      wrong:
+        - '6'
+        - '7'
+        - '18'
+      explanation: Ostrosłup ma 7 wierzchołków i 7 ścian. 18 krawędzi ma graniastosłup sześciokątny.
+
+  - title: Suma krawędzi
+    for: [solids-nets-11, cuboid-edges-sum, cuboid-missing-edge]
+    problem: Prostopadłościan ma krawędzie 5 cm, 3 cm i 2 cm. Ile drutu potrzeba na jego szkielet?
+    steps:
+      - Prostopadłościan ma 12 krawędzi. Każda z trzech długości powtarza się 4 razy.
+      - $4 \cdot (5 + 3 + 2) = 4 \cdot 10 = 40$ cm.
+    try:
+      problem: Suma długości wszystkich krawędzi sześcianu to 60 cm. Ile ma jedna krawędź?
+      steps:
+        - Sześcian ma 12 równych krawędzi.
+        - '$60 : 12 = \boxed{?}$'
+      answer: 5 cm
+      wrong:
+        - 6 cm
+        - 10 cm
+        - 15 cm
+      explanation: Dzielenie przez 6 daje 10, ale 6 to liczba ścian, a nie krawędzi.
+
+tasks:
+  - id: solids-nets-01
+    level: 1
+    question: Który przedmiot ma kształt najbardziej podobny do walca?
+    answer: puszka fasoli
+    wrong:
+      - piłka do tenisa
+      - rożek do lodów
+      - pudełko po butach
+    explanation: Walec ma dwie podstawy w kształcie jednakowych kół. Rożek przypomina stożek, a pudełko prostopadłościan.
+
+  - id: solids-nets-02
+    level: 1
+    question: Bryła ma dwie podstawy w kształcie trójkątów i trzy ściany boczne w kształcie prostokątów. Co to za bryła?
+    answer: graniastosłup trójkątny
+    wrong:
+      - ostrosłup trójkątny
+      - graniastosłup czworokątny
+      - ostrosłup czworokątny
+    explanation: Dwie podstawy i prostokątne ściany boczne to cechy graniastosłupa prostego. Nazwa pochodzi od podstawy.
+
+  - id: solids-nets-03
+    level: 1
+    question: Siatka składa się z kwadratu i czterech trójkątów. Jaka bryła z niej powstanie?
+    answer: ostrosłup czworokątny
+    wrong:
+      - ostrosłup trójkątny
+      - graniastosłup czworokątny
+      - graniastosłup trójkątny
+    explanation: Kwadrat to jedyna podstawa, a cztery trójkąty spotykają się w jednym wierzchołku.
+
+  - id: solids-nets-04
+    level: 1
+    question: Ile ścian ma każdy prostopadłościan?
+    answer: '6'
+    wrong:
+      - '4'
+      - '8'
+      - '12'
+    explanation: 8 to liczba wierzchołków, a 12 to liczba krawędzi.
+
+  - id: solids-nets-05
+    level: 1
+    question: Czy każdy sześcian jest prostopadłościanem?
+    answer: true
+    explanation: Wszystkie ściany sześcianu to kwadraty, a kwadrat też jest prostokątem.
+
+  - id: solids-nets-06
+    level: 1
+    question: Czy stożek ma dwie podstawy?
+    answer: false
+    explanation: Stożek ma jedną podstawę w kształcie koła i wierzchołek. Dwie podstawy ma walec.
+
+  - id: solids-nets-07
+    level: 1
+    question: Która bryła nie ma ani krawędzi, ani wierzchołka, ani płaskiej ściany?
+    answer: kula
+    wrong:
+      - stożek
+      - walec
+      - ostrosłup
+    explanation: Stożek i walec mają płaskie podstawy, a ostrosłup składa się z samych płaskich ścian.
+
+  - id: solids-nets-08
+    level: 1
+    question: Ile krawędzi spotyka się w jednym wierzchołku prostopadłościanu?
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '6'
+    explanation: Spotykają się długość, szerokość i wysokość. Spójrz na róg pokoju.
+
+  - id: solids-nets-09
+    level: 2
+    question: Siatka bryły składa się z dwóch sześciokątów i sześciu prostokątów. Ile wierzchołków ma ta bryła?
+    answer: '12'
+    wrong:
+      - '6'
+      - '8'
+      - '18'
+    explanation: To graniastosłup sześciokątny. W każdej z dwóch podstaw jest 6 wierzchołków.
+
+  - id: solids-nets-10
+    level: 2
+    question: Graniastosłup ma 18 krawędzi. Jaka figura jest jego podstawą?
+    answer: sześciokąt
+    wrong:
+      - dziewięciokąt
+      - ośmiokąt
+      - trójkąt
+    explanation: 'Krawędzi jest 3 razy tyle, ile boków ma podstawa: $18 : 3 = 6$. Dzielenie przez 2 daje błędny dziewięciokąt.'
+
+  - id: solids-nets-11
+    level: 2
+    question: Masz 1 m drutu i robisz szkielet sześcianu o krawędzi 8 cm. Ile drutu zostanie?
+    answer: 4 cm
+    wrong:
+      - 36 cm
+      - 52 cm
+      - 68 cm
+    explanation: 'Sześcian ma 12 krawędzi: $12 \cdot 8 = 96$, a $100 - 96 = 4$ cm.'
+
+  - id: solids-nets-12
+    level: 2
+    question: Etykietę z puszki w kształcie walca rozcięto prosto z góry na dół i rozłożono na stole. Jaki ma kształt?
+    answer: prostokąta
+    wrong:
+      - koła
+      - trójkąta
+      - trapezu
+    explanation: Jeden bok to wysokość puszki, a drugi to obwód jej podstawy.
+
+  - id: solids-nets-13
+    level: 2
+    question: Prostopadłościan ma krawędzie 4 cm, 4 cm i 7 cm. Ile jego ścian to kwadraty?
+    answer: '2'
+    wrong:
+      - '1'
+      - '4'
+      - '6'
+    explanation: Kwadratowe są tylko dwie podstawy 4 na 4. Cztery ściany boczne to prostokąty 4 na 7.
+
+  - id: solids-nets-14
+    level: 2
+    question: Kuba mówi, że prostopadłościan o krawędziach 5 cm, 5 cm i 6 cm to sześcian. Dlaczego się myli?
+    answer: Nie wszystkie krawędzie są równe
+    wrong:
+      - Nie wszystkie kąty ścian są proste
+      - Ma mniej ścian niż sześcian
+      - Ma więcej wierzchołków niż sześcian
+    explanation: Każdy prostopadłościan ma 6 ścian i 8 wierzchołków. Sześcian ma do tego wszystkie krawędzie równe.
+
+  - id: solids-nets-15
+    level: 2
+    question: Prostopadłościan ma krawędzie 2 cm, 3 cm i 5 cm. Jakie prostokąty są w jego siatce?
+    answer: 'po dwa: 2 na 3, 2 na 5 i 3 na 5'
+    wrong:
+      - 'po trzy: 2 na 3 i 3 na 5'
+      - dwa 2 na 3 i cztery 3 na 5
+      - dwa 2 na 3 i cztery 2 na 5
+    explanation: Przeciwległe ściany są jednakowe, więc mamy trzy pary prostokątów.
+
+  - id: solids-nets-16
+    level: 3
+    question: Ostrosłup ma 8 wierzchołków. Ile ma krawędzi?
+    answer: '14'
+    wrong:
+      - '7'
+      - '12'
+      - '16'
+    explanation: Jeden wierzchołek jest na górze, więc podstawa ma ich 7. Krawędzi jest $7 + 7 = 14$. 12 krawędzi i 8 wierzchołków ma prostopadłościan.
+
+  - id: solids-nets-17
+    level: 3
+    question: Który układ sześciu jednakowych kwadratów nie złoży się w sześcian?
+    answer: wszystkie w jednym rzędzie
+    wrong:
+      - 4 w rzędzie, 1 nad pierwszym i 1 pod ostatnim
+      - 4 w rzędzie, 1 nad drugim i 1 pod drugim
+      - 4 w rzędzie, 1 nad pierwszym i 1 pod drugim
+    explanation: Cztery kwadraty w rzędzie owijają bryłę dookoła, a piąty nachodzi na pierwszy. Brakuje góry i dołu.
+
+  - id: solids-nets-18
+    level: 3
+    question: Sześcian ułożony z 27 małych kostek pomalowano z zewnątrz. Ile małych kostek ma dokładnie 3 pomalowane ściany?
+    answer: '8'
+    wrong:
+      - '6'
+      - '12'
+      - '26'
+    explanation: To kostki w rogach, a sześcian ma 8 wierzchołków. Kostki w środku krawędzi mają po 2 pomalowane ściany.
+
+  - id: solids-nets-19
+    level: 3
+    question: Graniastosłup ma 9 ścian. Ile ma wierzchołków?
+    answer: '14'
+    wrong:
+      - '9'
+      - '16'
+      - '18'
+    explanation: Dwie ściany to podstawy, więc bocznych jest 7 i podstawa to siedmiokąt. Wierzchołków jest $2 \cdot 7 = 14$.
+
+  - id: solids-nets-20
+    level: 2
+    question: Z tej siatki składasz sześcian. Która ściana będzie naprzeciwko ściany A?
+    figure:
+      alt: 'Siatka sześcianu: kwadraty A, B, C i D stoją w rzędzie, E jest nad B, a F pod B'
+      box: [0, 0, 4, 3]
+      draw:
+        - { area: [[0, 1], [1, 1], [1, 2], [0, 2]] }
+        - { text: [0.5, 1.5], is: A }
+        - { area: [[1, 1], [2, 1], [2, 2], [1, 2]] }
+        - { text: [1.5, 1.5], is: B }
+        - { area: [[2, 1], [3, 1], [3, 2], [2, 2]] }
+        - { text: [2.5, 1.5], is: C }
+        - { area: [[3, 1], [4, 1], [4, 2], [3, 2]] }
+        - { text: [3.5, 1.5], is: D }
+        - { area: [[1, 2], [2, 2], [2, 3], [1, 3]] }
+        - { text: [1.5, 2.5], is: E }
+        - { area: [[1, 0], [2, 0], [2, 1], [1, 1]] }
+        - { text: [1.5, 0.5], is: F }
+    answer: C
+    wrong: [B, D, E]
+    explanation: W rzędzie naprzeciwko siebie leżą co drugie ściany, czyli A i C oraz B i D. Ściany E i F też są naprzeciwko siebie.
+
+  - id: solids-nets-21
+    level: 1
+    question: Jaka bryła powstanie z tej siatki?
+    figure:
+      alt: Siatka z trzech prostokątów w rzędzie i dwóch trójkątów, po jednym nad i pod środkowym prostokątem
+      box: [0, 0, 6, 6.6]
+      ratio: 0.75
+      draw:
+        - { area: [[0, 1.8], [2, 1.8], [2, 4.8], [0, 4.8]] }
+        - { area: [[2, 1.8], [4, 1.8], [4, 4.8], [2, 4.8]] }
+        - { area: [[4, 1.8], [6, 1.8], [6, 4.8], [4, 4.8]] }
+        - { area: [[2, 4.8], [4, 4.8], [3, 6.5]] }
+        - { area: [[2, 1.8], [4, 1.8], [3, 0.1]] }
+    answer: graniastosłup trójkątny
+    wrong: [ostrosłup trójkątny, graniastosłup czworokątny, ostrosłup czworokątny]
+    explanation: Dwa trójkąty to podstawy, a prostokąty to ściany boczne. Ostrosłup miałby jedną podstawę i trójkątne ściany boczne.
+
+  - id: solids-nets-22
+    level: 1
+    question: 'Jaka bryła powstanie z tej siatki?'
+    figure:
+      alt: 'Siatka z prostokąta i dwóch jednakowych kół. Jedno koło przylega do górnego boku prostokąta, a drugie do dolnego'
+      box: [-2, -2, 8.28, 4.5]
+      draw:
+        - { area: [[0, 0], [6.28, 0], [6.28, 2.5], [0, 2.5]] }
+        - { circle: [3.14, 3.5, 1], fill: true }
+        - { circle: [3.14, -1, 1], fill: true }
+    answer: walec
+    wrong: [stożek, kula, prostopadłościan]
+    explanation: 'Dwa koła to podstawy, a prostokąt zwija się w powierzchnię boczną. Stożek ma tylko jedną podstawę.'
+
+  - id: solids-nets-23
+    level: 2
+    question: 'Na sześcianie stoi ostrosłup o takiej samej podstawie. Ile krawędzi ma cała bryła?'
+    figure:
+      alt: 'Bryła podobna do domku: sześcian, a na jego górnej ścianie ostrosłup czworokątny. Niewidoczne krawędzie są przerywane'
+      box: [-3, 0, 9, 8]
+      draw:
+        - { line: [[0, 0], [1.6, 1.2]], tone: muted, dash: true }
+        - { line: [[1.6, 1.2], [5.6, 1.2]], tone: muted, dash: true }
+        - { line: [[1.6, 1.2], [1.6, 5.2]], tone: muted, dash: true }
+        - { line: [[0, 4], [1.6, 5.2]], tone: muted, dash: true }
+        - { line: [[1.6, 5.2], [5.6, 5.2]], tone: muted, dash: true }
+        - { line: [[1.6, 5.2], [2.8, 7.8]], tone: muted, dash: true }
+        - { line: [[0, 0], [4, 0]] }
+        - { line: [[4, 0], [5.6, 1.2]] }
+        - { line: [[0, 0], [0, 4]] }
+        - { line: [[4, 0], [4, 4]] }
+        - { line: [[5.6, 1.2], [5.6, 5.2]] }
+        - { line: [[0, 4], [4, 4]] }
+        - { line: [[4, 4], [5.6, 5.2]] }
+        - { line: [[0, 4], [2.8, 7.8]] }
+        - { line: [[4, 4], [2.8, 7.8]] }
+        - { line: [[5.6, 5.2], [2.8, 7.8]] }
+    answer: '16'
+    wrong: ['20', '12', '17']
+    explanation: 'Sześcian ma 12 krawędzi, a ostrosłup dokłada 4 boczne. Krawędzie wspólnej podstawy liczymy raz, więc nie $12 + 8 = 20$.'
+
+  - id: solids-nets-24
+    level: 2
+    question: 'Schodki ułożono z jednakowych kostek, bez pustych miejsc. Ile jest kostek?'
+    figure:
+      alt: 'Schodki z kostek. Pierwsza kolumna od lewej ma wysokość 3 kostek, druga 2, trzecia 1. Całość ma 2 kostki głębokości'
+      box: [-1.5, 0, 5.5, 4.2]
+      draw:
+        - { area: [[0, 0], [1, 0], [1, 1], [0, 1]] }
+        - { area: [[0, 1], [1, 1], [1, 2], [0, 2]] }
+        - { area: [[0, 2], [1, 2], [1, 3], [0, 3]] }
+        - { area: [[1, 0], [2, 0], [2, 1], [1, 1]] }
+        - { area: [[1, 1], [2, 1], [2, 2], [1, 2]] }
+        - { area: [[2, 0], [3, 0], [3, 1], [2, 1]] }
+        - { area: [[0, 3], [1, 3], [1.5, 3.4], [0.5, 3.4]] }
+        - { area: [[1, 2], [1.5, 2.4], [1.5, 3.4], [1, 3]] }
+        - { area: [[0.5, 3.4], [1.5, 3.4], [2, 3.8], [1, 3.8]] }
+        - { area: [[1.5, 2.4], [2, 2.8], [2, 3.8], [1.5, 3.4]] }
+        - { area: [[1, 2], [2, 2], [2.5, 2.4], [1.5, 2.4]] }
+        - { area: [[2, 1], [2.5, 1.4], [2.5, 2.4], [2, 2]] }
+        - { area: [[1.5, 2.4], [2.5, 2.4], [3, 2.8], [2, 2.8]] }
+        - { area: [[2.5, 1.4], [3, 1.8], [3, 2.8], [2.5, 2.4]] }
+        - { area: [[2, 1], [3, 1], [3.5, 1.4], [2.5, 1.4]] }
+        - { area: [[3, 0], [3.5, 0.4], [3.5, 1.4], [3, 1]] }
+        - { area: [[2.5, 1.4], [3.5, 1.4], [4, 1.8], [3, 1.8]] }
+        - { area: [[3.5, 0.4], [4, 0.8], [4, 1.8], [3.5, 1.4]] }
+    answer: '12'
+    wrong: ['6', '10', '18']
+    explanation: 'Z przodu widać 6 kostek: $3 + 2 + 1$. Schodki mają 2 kostki głębokości, więc razem jest ich $2 \cdot 6 = 12$.'
+
+generators:
+  - id: prism-edges
+    params: { n: [ 3, 20 ] }
+    compute: { d: 2*n, w: 3*n }
+    question: Podstawą graniastosłupa jest wielokąt o $<n>$ bokach. Ile krawędzi ma ta bryła?
+    answer: w
+    wrong: [ d, n, n + 2, 4*n, w + 2 ]
+    option: $<value>$
+    explanation: Krawędzi w obu podstawach jest $2 \cdot <n> = <d>$, a bocznych $<n>$. Razem $<w>$.
+
+  - id: pyramid-edges
+    params: { n: [ 3, 20 ] }
+    compute: { w: 2*n }
+    question: Podstawą ostrosłupa jest wielokąt o $<n>$ bokach. Ile krawędzi ma ta bryła?
+    answer: w
+    wrong: [ 3*n, n, n + 1, w + 1, w + 2 ]
+    option: $<value>$
+    explanation: 'Krawędzi podstawy jest $<n>$, a bocznych tyle samo: $2 \cdot <n> = <w>$.'
+
+  - id: cuboid-edges-sum
+    params: { a: [ 2, 10 ], b: [ 2, 10 ], c: [ 2, 10 ] }
+    compute: { s: a + b + c, w: 4*s }
+    question: Ile centymetrów drutu potrzeba na szkielet prostopadłościanu o krawędziach <a> cm, <b> cm i <c> cm?
+    answer: w
+    wrong: [ s, 2*s, 3*s, a*b*c, w + 4 ]
+    option: <value> cm
+    explanation: 'Każda z trzech długości powtarza się 4 razy: $4 \cdot (<a> + <b> + <c>) = 4 \cdot <s> = <w>$ cm.'
+
+  - id: cuboid-missing-edge
+    params: { a: [ 2, 10 ], b: [ 2, 10 ], c: [ 2, 10 ] }
+    compute: { s: a + b + c, o: 4*s, p: a + b }
+    question: Suma długości wszystkich krawędzi prostopadłościanu to <o> cm. Dwie jego krawędzie mają <a> cm i <b> cm. Ile ma trzecia, która wychodzi z tego samego wierzchołka?
+    answer: c
+    wrong: [ o - p, 2*s - p, 4*c, c + 1, c - 1 ]
+    option: <value> cm
+    explanation: 'Trzy krawędzie z jednego wierzchołka mają razem $<o> : 4 = <s>$ cm. Trzecia ma $<s> - <p> = <c>$ cm.'
+
+  - id: solids-nets-open-box-figure
+    params: { k: [2, 5], m: [3, 12] }
+    compute: { n: m + 2*k }
+    question: 'Wycinasz cztery zamalowane rogi i zaginasz boki do góry. Jaką długość ma bok dna pudełka?'
+    figure:
+      alt: Kwadratowy karton o boku <n> cm. W każdym rogu zaznaczono kwadrat o boku <k> cm do wycięcia
+      box: ['-0.55*n', '-0.17*n', 1.45*n, 1.12*n]
+      draw:
+        - { line: [[0, 0], ['n', 0], ['n', 'n'], [0, 'n'], [0, 0]] }
+        - { area: [[0, 0], [0 + k, 0], [0 + k, 0 + k], [0, 0 + k]], tone: muted }
+        - { area: [[n - k, 0], [n - k + k, 0], [n - k + k, 0 + k], [n - k, 0 + k]], tone: muted }
+        - { area: [[0, n - k], [0 + k, n - k], [0 + k, n - k + k], [0, n - k + k]], tone: muted }
+        - { area: [[n - k, n - k], [n - k + k, n - k], [n - k + k, n - k + k], [n - k, n - k + k]], tone: muted }
+        - { line: [[k, k], [n - k, k], [n - k, n - k], [k, n - k], [k, k]], dash: true }
+        - { text: [n/2, '-0.09*n'], is: '<n> cm' }
+        - { text: [n + 0.17*n, k/2], is: '<k> cm' }
+    answer: m
+    wrong: [m + k, 'n', m + 1, m - 1, 2*k]
+    option: '<value> cm'
+    explanation: 'Z boku kartonu znikają dwa rogi, z lewej i z prawej: $<n> - 2 \cdot <k> = <m>$ cm.'

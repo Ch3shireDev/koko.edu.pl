@@ -1,0 +1,384 @@
+title: Pogoda
+description: Składniki pogody, pomiary, zjawiska i bezpieczeństwo.
+icon: 🌦️
+
+examples:
+  - title: Odczyt z termometru
+    problem: Między 0 °C a 10 °C na termometrze jest 5 równych odstępów. Słupek kończy się na trzeciej kresce nad zerem. Jaka jest temperatura?
+    steps:
+      - 'Obliczasz, ile stopni ma jeden odstęp: $10 : 5 = 2$.'
+      - 'Liczysz odstępy od zera do końca słupka: są 3.'
+      - 'Mnożysz: $3 \cdot 2 = 6$. Termometr pokazuje 6 °C.'
+      - Gdy słupek kończy się poniżej zera, dopisujesz minus.
+    try:
+      problem: Jeden odstęp na termometrze to 2 °C. Słupek kończy się na czwartej kresce poniżej zera. Jaka jest temperatura?
+      steps:
+        - 'Obliczasz liczbę stopni: $4 \cdot 2 = 8$.'
+        - Słupek jest poniżej zera, więc temperatura wynosi $\boxed{?}$
+      answer: −8 °C
+      wrong:
+        - 8 °C
+        - −4 °C
+        - −6 °C
+      explanation: Cztery odstępy po 2 °C to 8 °C, a poniżej zera piszemy minus. Wynik −4 °C wychodzi, gdy liczysz same kreski.
+
+tasks:
+  - id: weather-01
+    level: 1
+    question: Chcesz sprawdzić, czy zmienia się ciśnienie powietrza. Którego przyrządu użyjesz?
+    answer: barometru
+    wrong:
+      - termometru
+      - deszczomierza
+      - wiatromierza
+    explanation: Barometr mierzy ciśnienie. Deszczomierz mierzy ilość opadów, a wiatromierz prędkość wiatru.
+
+  - id: weather-02
+    level: 1
+    question: W jakich jednostkach podaje się ilość deszczu, który spadł?
+    answer: w milimetrach
+    wrong:
+      - w hektopaskalach
+      - w stopniach Celsjusza
+      - w metrach na sekundę
+    explanation: Milimetry mówią, jak gruba byłaby warstwa wody. W hektopaskalach podaje się ciśnienie.
+
+  - id: weather-03
+    level: 1
+    question: 'W prognozie słyszysz: „1015 hektopaskali”. O czym mowa?'
+    answer: o ciśnieniu powietrza
+    wrong:
+      - o ilości opadów
+      - o prędkości wiatru
+      - o temperaturze powietrza
+    explanation: Hektopaskal, w skrócie hPa, to jednostka ciśnienia.
+
+  - id: weather-04
+    level: 2
+    question: Wieje wiatr północny. W którą stronę leci dym z komina?
+    answer: na południe
+    wrong:
+      - na północ
+      - na wschód
+      - na zachód
+    explanation: Nazwa mówi, skąd wieje wiatr. Północny wieje z północy, więc niesie dym na południe.
+
+  - id: weather-05
+    level: 2
+    question: Gdzie zawiesisz termometr, żeby dobrze zmierzyć temperaturę powietrza?
+    answer: w cieniu, z dala od ściany domu
+    wrong:
+      - w słońcu, z dala od ściany domu
+      - w słońcu, na ścianie domu
+      - w cieniu, przy oknie kuchni
+    explanation: Słońce, nagrzana ściana i ciepłe powietrze z domu zawyżają wynik.
+
+  - id: weather-06
+    level: 1
+    question: Który z tych opadów jest cieczą?
+    answer: mżawka
+    wrong:
+      - śnieg
+      - grad
+      - krupa śnieżna
+    explanation: Mżawka to bardzo drobne krople wody. Pozostałe opady są w stanie stałym.
+
+  - id: weather-07
+    level: 2
+    question: W ciepły letni poranek trawa jest mokra, choć w nocy nie padało. Co to jest?
+    answer: rosa
+    wrong:
+      - szron
+      - szadź
+      - mżawka
+    explanation: Para wodna z powietrza skropliła się na chłodnej trawie. Mżawka to opad, czyli pada z chmur.
+
+  - id: weather-08
+    level: 2
+    question: Po bezchmurnej, mroźnej nocy trawę pokrywają drobne kryształki lodu. Co to jest?
+    answer: szron
+    wrong:
+      - rosa
+      - gołoledź
+      - krupa śnieżna
+    explanation: Szron powstaje, gdy para wodna osiada na zimnej trawie od razu jako lód. Nie spada z chmur.
+
+  - id: weather-09
+    level: 2
+    question: Deszcz pada na zmarznięty chodnik i zamienia się w gładką warstwę lodu. Jak nazwiesz to zjawisko?
+    answer: gołoledź
+    wrong:
+      - szron
+      - szadź
+      - grad
+    explanation: Gołoledź jest bardzo śliska i słabo widoczna. Idź wtedy powoli i małymi krokami.
+
+  - id: weather-10
+    level: 1
+    question: Kąpiesz się w jeziorze i słyszysz grzmot. Co robisz?
+    answer: Wychodzisz i szukasz schronienia w budynku
+    wrong:
+      - Zostajesz, dopóki nie zacznie padać
+      - Pływasz dalej, ale blisko brzegu
+      - Wychodzisz i stajesz pod drzewem
+    explanation: Woda i samotne drzewa to groźne miejsca w czasie burzy. Budynek dobrze chroni przed piorunem.
+
+  - id: weather-11
+    level: 2
+    question: Burza zaskakuje cię na środku łąki. Do budynku jest daleko. Co robisz?
+    answer: Kucasz w zagłębieniu ze złączonymi stopami
+    wrong:
+      - Chowasz się pod samotnym drzewem
+      - Kładziesz się płasko na ziemi
+      - Stajesz na najwyższym pagórku
+    explanation: Piorun często trafia w wysokie obiekty. Kuc sprawia, że nie wystajesz, a stopy razem zmniejszają ryzyko porażenia przez ziemię.
+
+  - id: weather-12
+    level: 2
+    question: Podczas burzy odstęp między błyskiem a grzmotem robi się coraz krótszy. Co to znaczy?
+    answer: Burza się do ciebie zbliża
+    wrong:
+      - Burza się od ciebie oddala
+      - Burza stoi w miejscu
+      - Burza zaraz się skończy
+    explanation: Im bliżej uderza piorun, tym szybciej po błysku dociera do ciebie grzmot.
+
+  - id: weather-13
+    level: 2
+    question: Nadchodzi bardzo silny wiatr, a ty jesteś w domu. Co robisz?
+    answer: Zamykasz okna i odsuwasz się od nich
+    wrong:
+      - Otwierasz okna, żeby wyrównać ciśnienie
+      - Wychodzisz, żeby schować rower
+      - Stajesz przy szybie i obserwujesz drzewa
+    explanation: Wiatr może wybić szybę lub nieść ciężkie przedmioty. Rzeczy z podwórka chowa się przed wichurą.
+
+  - id: weather-14
+    level: 1
+    question: Zapowiadają zamieć śnieżną, a ty masz w planach wycieczkę w góry. Co robisz?
+    answer: Przekładasz wycieczkę
+    wrong:
+      - Idziesz, ale krótszym szlakiem
+      - Idziesz, ale po śladach innych osób
+      - Idziesz szybciej, żeby się rozgrzać
+    explanation: W zamieci prawie nic nie widać, a wiatr zasypuje ślady. Łatwo zabłądzić i się wychłodzić.
+
+  - id: weather-15
+    level: 1
+    question: Kiedy masz szansę zobaczyć tęczę?
+    answer: Pada deszcz i świeci Słońce
+    wrong:
+      - Pada deszcz, a całe niebo jest w chmurach
+      - Świeci Słońce, a powietrze jest suche
+      - Jest gęsta mgła i nie widać Słońca
+    explanation: Tęcza powstaje, gdy światło Słońca przechodzi przez krople wody. Potrzebne są obie rzeczy naraz.
+
+  - id: weather-16
+    level: 3
+    question: Po południu Słońce świeci na zachodzie, a wokół pada przelotny deszcz. Gdzie szukasz tęczy?
+    answer: na wschodzie
+    wrong:
+      - na zachodzie
+      - na południu
+      - tuż obok Słońca
+    explanation: Tęcza jest po przeciwnej stronie nieba niż Słońce. Stań plecami do Słońca.
+
+  - id: weather-17
+    level: 2
+    question: Po krótkiej ulewie ulice miasta są zalane, a w parku stoi tylko kilka kałuż. Dlaczego?
+    answer: Woda nie wsiąka w asfalt
+    wrong:
+      - Asfalt jest chłodniejszy od gleby
+      - Na ulice spada więcej deszczu
+      - Asfalt wchłania wodę i ją oddaje
+    explanation: W parku woda wsiąka w glebę. Z asfaltu musi spłynąć do studzienek, a one nie nadążają.
+
+  - id: weather-18
+    level: 2
+    question: Zachmurzenie zapisujesz w ósmych częściach nieba. Chmury zakrywają połowę nieba. Jaką liczbę zapiszesz?
+    answer: '4'
+    wrong:
+      - '2'
+      - '6'
+      - '8'
+    explanation: Połowa z ośmiu części to 4. Liczba 8 oznacza niebo całe w chmurach.
+
+  - id: weather-19
+    level: 2
+    question: Masz zmierzyć gorączkę. Termometr z jaką skalą wybierzesz?
+    answer: od 35 °C do 42 °C
+    wrong:
+      - od 0 °C do 30 °C
+      - od −30 °C do 50 °C
+      - od 50 °C do 250 °C
+    explanation: Zdrowe ciało ma około 36,6 °C, a gorączka to ponad 38 °C. Taka skala daje dokładny odczyt.
+
+  - id: weather-20
+    level: 1
+    question: Rano zmierzono temperaturę w czterech miastach. Która jest najniższa?
+    answer: −7 °C
+    wrong:
+      - −2 °C
+      - 0 °C
+      - 3 °C
+    explanation: Poniżej zera większa liczba po minusie oznacza większy mróz.
+
+  - id: weather-21
+    level: 3
+    question: |-
+      Zapisy z trzech dni:
+      poniedziałek: 1022 hPa, bezchmurnie
+      wtorek: 1012 hPa, dużo chmur
+      środa: 998 hPa, deszcz
+
+      Jaki związek widać?
+    answer: Ciśnienie spadało, a chmur przybywało
+    wrong:
+      - Ciśnienie rosło, a chmur przybywało
+      - Ciśnienie spadało, a chmur ubywało
+      - Ciśnienie rosło, a chmur ubywało
+    explanation: Ciśnienie zmalało z 1022 do 998 hPa i pogoda się pogorszyła. Tak bywa często, ale nie zawsze.
+
+  - id: weather-22
+    level: 3
+    question: Rękaw na lotnisku jest zawieszony na maszcie. Wiatr go wypełnia, a jego wolny koniec wskazuje wschód. Jaki wieje wiatr?
+    answer: zachodni
+    wrong:
+      - wschodni
+      - północny
+      - południowy
+    explanation: Wolny koniec pokazuje, dokąd wieje wiatr. Nazwa wiatru mówi, skąd wieje, więc jest to wiatr zachodni.
+
+  - id: weather-23
+    level: 2
+    question: Czy grad może padać w Polsce latem?
+    answer: true
+    explanation: Bryłki lodu powstają wysoko w chmurach burzowych, gdzie jest mróz. Burz jest najwięcej właśnie latem.
+
+  - id: weather-24
+    level: 3
+    question: Zimowy dzień jest słoneczny, a mimo to zimny. Dlaczego Słońce grzeje wtedy słabiej niż latem?
+    answer: Jest nisko nad widnokręgiem
+    wrong:
+      - Jest dalej niż latem
+      - Ma wtedy niższą temperaturę
+      - Jest przez cały dzień za chmurami
+    explanation: Nisko położone Słońce grzeje słabiej, a dzień jest krótki. Ziemia jest zimą nawet trochę bliżej Słońca.
+
+  - id: weather-25
+    level: 2
+    question: 'O ile stopni różniła się najwyższa temperatura od najniższej?'
+    figure:
+      alt: 'Temperatura w ciągu doby: o 0:00 5 °C, o 4:00 2 °C, o 8:00 6 °C, o 12:00 12 °C, o 16:00 14 °C, o 20:00 9 °C, o 24:00 5 °C'
+      box: [0, 0, 24, 16]
+      ratio: 0.57
+      step: [4, 2]
+      axes: [godzina, °C]
+      draw:
+        - { line: [[0, 5], [4, 2], [8, 6], [12, 12], [16, 14], [20, 9], [24, 5]], tone: accent }
+    answer: o 12 °C
+    wrong: [o 14 °C, o 9 °C, o 16 °C]
+    explanation: Najwyższa temperatura to 14 °C, a najniższa 2 °C. Różnica wynosi 12 °C, a samo 14 °C to tylko najwyższy odczyt.
+
+  - id: weather-26
+    level: 1
+    question: W którym miesiącu spadło dwa razy więcej deszczu niż w marcu?
+    figure:
+      alt: 'Suma opadów: marzec 30 mm, kwiecień 40 mm, maj 60 mm, czerwiec 80 mm, lipiec 90 mm'
+      box: [0, 0, 5, 100]
+      ratio: 0.6
+      step: [1, 10]
+      axes: ['', opad w mm]
+      draw:
+        - { bars: { mar.: 30, kwi.: 40, maj: 60, cze.: 80, lip.: 90 }, tone: accent }
+    answer: w maju
+    wrong: [w kwietniu, w czerwcu, w lipcu]
+    explanation: 'W marcu było 30 mm, a dwa razy więcej to 60 mm, czyli słupek maja. W lipcu spadło trzy razy więcej niż w marcu.'
+
+  - id: weather-27
+    level: 2
+    question: Kreskowana strzałka pokazuje, dokąd leci dym. Jaki wiatr wieje?
+    figure:
+      alt: 'Róża kierunków z północą u góry. Strzałka dymu biegnie od lewej strony w prawo'
+      box: [0, 0, 300, 200]
+      draw:
+        - { line: [[85, 35], [85, 165]] }
+        - { line: [[20, 100], [150, 100]] }
+        - { text: [85, 182], is: N }
+        - { text: [85, 18], is: S }
+        - { text: [165, 100], is: E }
+        - { text: [6, 100], is: W }
+        - { line: [[195, 130], [290, 130]], arrow: true, dash: true, tone: accent }
+        - { text: [240, 150], is: dym }
+    answer: zachodni
+    wrong: [wschodni, północny, południowy]
+    explanation: Dym leci na wschód, więc wiatr wieje z zachodu. Nazwa wiatru mówi, skąd on wieje, a nie dokąd.
+
+generators:
+  - id: temperature-rise
+    params:
+      a:
+        - 1
+        - 15
+      b:
+        - 1
+        - 12
+    compute:
+      w: a + b
+    question: Rano termometr pokazywał **−<a> °C**, a w południe **<b> °C**. O ile stopni wzrosła temperatura?
+    answer: w
+    wrong:
+      - a
+      - b
+      - w + 1
+      - w - 1
+      - w + 2
+      - w + 10
+    option: o <value> °C
+    explanation: 'Do zera brakowało <a> °C, a potem przybyło jeszcze <b> °C: $<a> + <b> = <w>$.'
+
+  - id: rainfall-sum
+    params:
+      a:
+        - 2
+        - 20
+      b:
+        - 1
+        - 15
+      c:
+        - 3
+        - 18
+    compute:
+      w: a + b + c
+    question: Deszczomierz pokazał w piątek **<a> mm**, w sobotę **<b> mm**, a w niedzielę **<c> mm** opadu. Ile deszczu spadło przez te trzy dni?
+    answer: w
+    wrong:
+      - a + b
+      - b + c
+      - a + c
+      - w + 10
+      - w - 1
+      - w + 1
+    option: <value> mm
+    explanation: 'Dodajemy wszystkie trzy pomiary: $<a> + <b> + <c> = <w>$ mm.'
+
+  - id: weather-chart-rise
+    params: { a: [1, 6], b: [2, 8] }
+    question: O ile stopni wzrosła temperatura między godziną 6 a 14?
+    figure:
+      alt: 'Wykres temperatury: o 6:00 −<a> °C, o 14:00 <b> °C, a o 22:00 0 °C'
+      box: [4, -8, 24, 9]
+      ratio: 0.63
+      step: [0, 2]
+      axes: [godzina, °C]
+      draw:
+        - { line: [[6, 0 - a], [14, b], [22, 0]], tone: accent }
+        - { dot: [6, 0 - a], tone: accent }
+        - { dot: [14, b], tone: accent }
+        - { text: [6.4, -7.6], is: '6:00' }
+        - { text: [14, -7.6], is: '14:00' }
+        - { text: [22, -7.6], is: '22:00' }
+    answer: a + b
+    wrong: [b, a, a + b + 2, a + b + 1]
+    option: 'o <value> °C'
+    explanation: 'Od $-<a>$ do zera jest $<a>$, a od zera do $<b>$ jeszcze $<b>$. Razem $<a> + <b>$ stopni.'

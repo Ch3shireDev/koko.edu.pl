@@ -1,0 +1,296 @@
+title: Biotechnologia
+description: Fermentacje w przemyśle, PCR, elektroforeza, GMO i terapia genowa.
+icon: 🧪
+requires:
+  - gene-expression
+
+examples:
+  - title: Ile kopii daje PCR
+    for: [gene-technology-pcr-copies]
+    problem: 'Na początku jest 1 cząsteczka DNA. Ile kopii będzie po 5 cyklach PCR?'
+    steps:
+      - 'W każdym cyklu liczba cząsteczek się podwaja.'
+      - 'Po kolejnych cyklach jest ich 2, 4, 8, 16, 32.'
+      - 'Po 5 cyklach: $2^5 = 32$.'
+    try:
+      problem: 'Na początku są 3 cząsteczki DNA. Ile będzie ich po 4 cyklach PCR?'
+      steps:
+        - 'Z jednej cząsteczki po 4 cyklach powstaje $2^4 = 16$.'
+        - 'Z trzech: $3 \cdot 16 = \boxed{?}$'
+      answer: '48'
+      wrong: ['24', '12', '96']
+      explanation: 'Liczba kopii rośnie wykładniczo, a nie o stałą wartość.'
+
+tasks:
+  - id: gene-technology-01
+    level: 1
+    question: Który przykład należy do biotechnologii tradycyjnej?
+    answer: otrzymywanie jogurtu z użyciem bakterii mlekowych
+    wrong:
+      - otrzymywanie insuliny z bakterii z ludzkim genem
+      - powielanie DNA ze śladu krwi metodą PCR
+      - tworzenie kukurydzy z genem bakterii
+    explanation: Tradycyjna korzysta z naturalnych organizmów, a molekularna zmienia lub bada ich DNA.
+
+  - id: gene-technology-02
+    level: 1
+    question: W oczyszczalni ścieków do zbiorników z osadem czynnym stale wtłacza się powietrze. Po co?
+    answer: Bakterie tlenowe szybciej rozkładają zanieczyszczenia
+    wrong:
+      - Tlen zabija wszystkie bakterie w ściekach
+      - Bakterie potrzebują powietrza do fotosyntezy
+      - Powietrze schładza ścieki i wytrąca metale ciężkie
+    explanation: Mikroorganizmy utleniają związki organiczne do dwutlenku węgla i wody. To biologiczny etap oczyszczania.
+
+  - id: gene-technology-03
+    level: 2
+    question: Pleśń z rodzaju pędzlak wytwarza penicylinę dopiero wtedy, gdy hodowla starzeje się i brakuje jej cukru. Jak najlepiej prowadzić produkcję?
+    answer: rozmnożyć grzyb, a potem ograniczyć cukier
+    wrong:
+      - stale dodawać jak najwięcej cukru
+      - od początku hodować grzyb bez cukru
+      - zebrać lek zaraz po dodaniu cukru
+    explanation: Najpierw potrzeba dużo grzybni, a potem warunków, w których wytwarza ona antybiotyk.
+
+  - id: gene-technology-04
+    level: 2
+    question: W PCR mieszaninę ogrzewa się na chwilę do około 95 °C. Co się wtedy dzieje?
+    answer: Nici DNA się rozdzielają
+    wrong:
+      - Startery łączą się z matrycą
+      - Polimeraza dobudowuje nowe nici
+      - DNA rozpada się na nukleotydy
+    explanation: Wysoka temperatura zrywa wiązania wodorowe. Startery przyłączają się w około 55 °C, a polimeraza wydłuża nici w około 72 °C.
+
+  - id: gene-technology-05
+    level: 3
+    question: Dlaczego w PCR używa się polimerazy z bakterii żyjących w gorących źródłach?
+    answer: Nie traci aktywności po ogrzaniu do 95 °C
+    wrong:
+      - Działa bez nukleotydów i starterów
+      - Rozdziela nici DNA bez podgrzewania
+      - Kopiuje DNA wyłącznie w niskiej temperaturze
+    explanation: Polimeraza człowieka uległaby denaturacji w pierwszym cyklu. Enzym Taq znosi dziesiątki cykli.
+
+  - id: gene-technology-06
+    level: 3
+    question: Aby powielić jeden gen metodą PCR, trzeba dobrać startery. O czym one decydują?
+    answer: który odcinek DNA będzie kopiowany
+    wrong:
+      - ile cykli wykona aparat
+      - jaka jest temperatura rozdzielania nici
+      - czy powstanie DNA, czy białko
+    explanation: Startery łączą się z sekwencjami po obu stronach odcinka. Dlatego PCR może wykryć materiał konkretnego wirusa.
+
+  - id: gene-technology-07
+    level: 2
+    question: W elektroforezie DNA wędruje w żelu do elektrody dodatniej. Dlaczego?
+    answer: Ma ujemny ładunek
+    wrong:
+      - Ma dodatni ładunek
+      - Jest cięższe od żelu
+      - Zawiera wiązania wodorowe
+    explanation: Ujemny ładunek nadają mu reszty fosforanowe.
+
+  - id: gene-technology-22
+    level: 2
+    question: 'Jaka jest kolejność etapów w jednym cyklu PCR?'
+    answer: 'rozdzielenie nici, przyłączenie starterów, synteza nici'
+    wrong:
+      - 'przyłączenie starterów, rozdzielenie nici, synteza nici'
+      - 'rozdzielenie nici, synteza nici, przyłączenie starterów'
+      - 'synteza nici, rozdzielenie nici, przyłączenie starterów'
+    explanation: 'Startery mają się do czego przyłączyć dopiero po rozdzieleniu nici, a polimeraza zaczyna syntezę od startera.'
+
+  - id: gene-technology-09
+    level: 3
+    question: |-
+      Wzór prążków DNA (umowne długości):
+      ślad z miejsca zdarzenia: 3, 5, 8, 12
+      osoba A: 3, 6, 8, 12
+      osoba B: 3, 5, 8, 12
+      osoba C: 2, 5, 9, 12
+
+      Co można stwierdzić?
+    answer: Ślad może pochodzić od B, a na pewno nie od A i C
+    wrong:
+      - Ślad pochodzi od A, bo zgadza się większość prążków
+      - Ślad jest mieszaniną DNA osób A i C
+      - Nie da się wykluczyć żadnej z tych osób
+    explanation: Do wykluczenia wystarczy jedna niezgodność. Pełna zgodność to mocny dowód, ale podaje się przy niej prawdopodobieństwo.
+
+  - id: gene-technology-21
+    level: 3
+    question: 'Do kukurydzy wstawiono gen odporności na owady. PCR wykrył go w DNA, a gąsienice nadal zjadają liście. Co sprawdzisz w następnej kolejności?'
+    answer: 'czy w liściach jest białko z tego genu'
+    wrong:
+      - 'czy gen jest też w DNA sąsiednich roślin'
+      - 'czy startery pasują do innego genu'
+      - 'czy gąsienice mają ten sam gen w DNA'
+    explanation: 'Sam gen nie wystarczy. Gąsienicom szkodzi dopiero białko, a gen może być w roślinie, ale nie działać.'
+
+  - id: gene-technology-11
+    level: 1
+    question: Czym jest organizm transgeniczny?
+    answer: zawiera gen z organizmu innego gatunku
+    wrong:
+      - powstał z krzyżowania dwóch odmian
+      - ma podwojoną liczbę własnych chromosomów
+      - powstał z komórki bez jądra
+    explanation: 'Każdy organizm transgeniczny to GMO, ale nie odwrotnie: GMO może mieć tylko wyłączony lub powielony własny gen.'
+
+  - id: gene-technology-12
+    level: 2
+    question: Bakteria z genem ludzkiej insuliny wytwarza ten hormon. Jaka jest jego przewaga nad insuliną ze świń?
+    answer: Ma dokładnie taką samą budowę jak ludzka
+    wrong:
+      - Działa bez łączenia się z receptorem
+      - Nie jest białkiem, więc można ją połykać
+      - Zawiera więcej aminokwasów niż ludzka
+    explanation: Insulina świńska różni się od ludzkiej jednym aminokwasem i czasem uczulała. Obie są białkami, więc trawienie by je zniszczyło.
+
+  - id: gene-technology-13
+    level: 2
+    question: Kukurydza Bt wytwarza białko trujące dla gąsienic. Jaki problem może się pojawić po wielu latach upraw?
+    answer: gąsienice odporne na to białko
+    wrong:
+      - gąsienice zamieniające białko w DNA
+      - rośliny niezdolne do fotosyntezy
+      - ludzie odporni na białka roślinne
+    explanation: Trujące białko przetrwają nieliczne odporne gąsienice i przekażą tę cechę potomstwu. Dlatego sadzi się też pasy zwykłej kukurydzy.
+
+  - id: gene-technology-14
+    level: 1
+    question: Złoty ryż zawiera geny, dzięki którym w ziarnie powstaje beta-karoten. Komu może pomóc?
+    answer: osobom z niedoborem witaminy A
+    wrong:
+      - osobom z niedoborem jodu
+      - osobom chorym na celiakię
+      - osobom z nietolerancją laktozy
+    explanation: Beta-karoten to prowitamina A. Jej brak u dzieci żywiących się głównie ryżem prowadzi do ślepoty.
+
+  - id: gene-technology-15
+    level: 2
+    question: Na czym polega terapia genowa choroby wywołanej brakiem działającego genu?
+    answer: na wprowadzeniu do komórek prawidłowej kopii genu
+    wrong:
+      - na podawaniu białka zamiast genu przez całe życie
+      - na usunięciu z organizmu wszystkich chorych komórek
+      - na zmianie genów rodziców przed poczęciem dziecka
+    explanation: Gen dostarcza się często w unieszkodliwionym wirusie. Skutki dotyczą leczonych komórek, a zwykle nie przechodzą na dzieci.
+
+  - id: gene-technology-16
+    level: 3
+    question: Pacjent z chorobą krwi dostał prawidłowy gen do dojrzałych krwinek białych. Po kilku miesiącach objawy wróciły. Co mogłoby dać trwalszy efekt?
+    answer: wprowadzenie genu do komórek macierzystych szpiku
+    wrong:
+      - wprowadzenie genu do krwinek czerwonych
+      - podanie jednorazowo prawidłowego białka
+      - wprowadzenie genu do komórek naskórka
+    explanation: Dojrzałe krwinki żyją krótko. Komórki macierzyste dzielą się i stale wytwarzają nowe krwinki z poprawionym genem.
+
+  - id: gene-technology-17
+    level: 1
+    question: Kto najbardziej skorzysta z poradnictwa genetycznego?
+    answer: para, której dziecko ma chorobę dziedziczną
+    wrong:
+      - osoba, która zaraziła się żółtaczką typu A
+      - para, w której oboje przechodzili ospę
+      - osoba, która często miewa katar sienny
+    explanation: Poradnia określa ryzyko w kolejnych ciążach i dobiera badania. Warto ją odwiedzić także przy powtarzających się poronieniach.
+
+  - id: gene-technology-18
+    level: 2
+    question: Firma ubezpieczeniowa chce znać wyniki testów DNA klientów. Który problem etyczny się tu pojawia?
+    answer: nierówne traktowanie z powodu genów
+    wrong:
+      - utrata części genów po badaniu
+      - przenoszenie genów na innych klientów
+      - zmiana kariotypu przez sam test
+    explanation: Test nie zmienia DNA, ale wynik ujawnia ryzyko chorób. Dlatego dane genetyczne są szczególnie chronione.
+
+  - id: gene-technology-19
+    level: 2
+    question: Na żelu są prążki DNA matki, dziecka i trzech mężczyzn. Który z nich może być ojcem dziecka?
+    figure:
+      alt: 'Żel, prążki na poziomach od 1 na górze do 6 na dole. Matka: 1 i 4. Dziecko: 4 i 5. Mężczyzna A: 1 i 6. Mężczyzna B: 2 i 4. Mężczyzna C: 3 i 5'
+      box: [-2, 0, 302, 200]
+      draw:
+        - { area: [[4, 5], [296, 5], [296, 175], [4, 175]], tone: muted }
+        - { text: [38, 188], is: matka }
+        - { text: [100, 188], is: dziecko }
+        - { text: [160, 188], is: A }
+        - { text: [215, 188], is: B }
+        - { text: [268, 188], is: C }
+        - { line: [[18, 155], [58, 155]] }
+        - { line: [[18, 77], [58, 77]] }
+        - { line: [[80, 77], [120, 77]] }
+        - { line: [[80, 51], [120, 51]] }
+        - { line: [[140, 155], [180, 155]] }
+        - { line: [[140, 25], [180, 25]] }
+        - { line: [[195, 129], [235, 129]] }
+        - { line: [[195, 77], [235, 77]] }
+        - { line: [[248, 103], [288, 103]] }
+        - { line: [[248, 51], [288, 51]] }
+    answer: mężczyzna C
+    wrong: [mężczyzna A, mężczyzna B, żaden z nich]
+    explanation: Jeden prążek dziecka jest wspólny z matką, więc drugi, niższy, musi pochodzić od ojca. Ma go tylko C. Mężczyzna B dzieli z dzieckiem prążek, który dała już matka.
+
+  - id: gene-technology-20
+    level: 1
+    question: DNA naniesiono na górze żelu i włączono prąd. Który prążek zawiera najkrótsze fragmenty?
+    figure:
+      alt: 'Żel z czterema prążkami w jednej kolumnie. Na górze studzienka i znak minus, na dole znak plus. Od góry: prążek A gruby, B, C, a najniżej D cienki'
+      box: [-2, 0, 302, 200]
+      draw:
+        - { area: [[90, 8], [210, 8], [210, 192], [90, 192]], tone: muted }
+        - { area: [[125, 176], [175, 176], [175, 184], [125, 184]] }
+        - { line: [[125, 142], [175, 142]], tone: accent }
+        - { line: [[125, 137], [175, 137]], tone: accent }
+        - { line: [[125, 110], [175, 110]], tone: accent }
+        - { line: [[125, 72], [175, 72]], tone: accent }
+        - { line: [[125, 28], [175, 28]], tone: accent }
+        - { text: [195, 140], is: A }
+        - { text: [195, 110], is: B }
+        - { text: [195, 72], is: C }
+        - { text: [195, 28], is: D }
+        - { text: [70, 180], is: '−' }
+        - { text: [70, 20], is: '+' }
+        - { text: [257, 180], is: studzienka }
+        - { line: [[55, 160], [55, 50]], arrow: true }
+    answer: prążek D
+    wrong: [prążek A, prążek B, prążek C]
+    explanation: Krótkie fragmenty łatwiej przeciskają się przez żel, więc w tym samym czasie wędrują najdalej. Grubość prążka mówi o ilości DNA, a nie o długości.
+
+generators:
+  - id: gene-technology-pcr-copies
+    params:
+      a: [2, 60]
+    variants:
+      - { n: 3, k: 8, h: 6 }
+      - { n: 4, k: 16, h: 8 }
+      - { n: 5, k: 32, h: 10 }
+    compute:
+      W: a*k
+    question: 'Liczba cząsteczek DNA na początku reakcji PCR: **<a>**. Ile będzie ich po **<n>** cyklach, jeśli każdy podwaja ich liczbę?'
+    answer: W
+    wrong: [a*h, W/2, 2*W, a + k]
+    option: <value>
+    explanation: 'Mnożymy przez $2^<n> = <k>$: $<a> \cdot <k> = <W>$. Częsty błąd to $<a> \cdot 2 \cdot <n>$.'
+
+  - id: gene-technology-plasmid-fragments
+    params:
+      a: [5, 20]
+      b: [2, 18]
+      c: [1, 9]
+    compute:
+      A: 100*a
+      B: 100*b
+      C: 100*c
+      N: 100*a + 100*b + 100*c
+    question: 'Kolisty plazmid przecięto enzymem w 3 miejscach. Na żelu widać fragmenty **<A>**, **<B>** i **<C>** par zasad. Jaką długość miał plazmid?'
+    require: (a - b)*(b - c)*(a - c)
+    answer: N
+    wrong: [A + B, A, N - B, 3*A, N + C]
+    option: <value> par zasad
+    explanation: 'Fragmenty składają się na cały plazmid: $<A> + <B> + <C> = <N>$. Kolista cząsteczka cięta 3 razy daje 3 fragmenty.'

@@ -1,0 +1,371 @@
+title: Obliczenia w geometrii
+description: Obwody, pola, objętość prostopadłościanu, jednostki.
+icon: 🏡
+requires:
+  - polygons-circles
+
+examples:
+  - title: Pole przez uzupełnianie
+    for: [geometry-calculations-12, area-with-cut]
+    problem: Z prostokąta 10 m na 8 m wycięto w rogu prostokąt 4 m na 3 m. Jakie pole ma reszta?
+    steps:
+      - 'Pole dużego prostokąta: $10 \cdot 8 = 80$ m².'
+      - 'Pole wyciętej części: $4 \cdot 3 = 12$ m².'
+      - 'Odejmujemy: $80 - 12 = 68$ m².'
+    try:
+      problem: Z prostokąta 9 cm na 6 cm wycięto w rogu prostokąt 5 cm na 2 cm. Jakie pole ma reszta?
+      steps:
+        - 'Duży prostokąt: $9 \cdot 6 = 54$ cm². Wycięty: $5 \cdot 2 = 10$ cm².'
+        - $54 - 10 = \boxed{?}$
+      answer: 44 cm²
+      wrong:
+        - 47 cm²
+        - 54 cm²
+        - 64 cm²
+      explanation: Odejmujemy pole wyciętej części, czyli 10, a nie sumę jej boków, czyli 7.
+
+  - title: Ile litrów się zmieści?
+    for: [geometry-calculations-03, geometry-calculations-06, geometry-calculations-10, geometry-calculations-19]
+    problem: Akwarium ma wymiary 50 cm, 30 cm i 20 cm. Ile litrów wody się w nim zmieści?
+    steps:
+      - 'Objętość: $50 \cdot 30 \cdot 20 = 30\,000$ cm³.'
+      - 1 litr to 1 dm³, czyli 1000 cm³.
+      - '$30\,000 : 1000 = 30$ litrów.'
+    try:
+      problem: Pudełko ma wymiary 40 cm, 20 cm i 30 cm. Ile litrów ma jego pojemność?
+      steps:
+        - 'Objętość: $40 \cdot 20 \cdot 30 = 24\,000$ cm³.'
+        - '$24\,000 : 1000 = \boxed{?}$'
+      answer: 24 l
+      wrong:
+        - 2,4 l
+        - 90 l
+        - 240 l
+      explanation: Dzielimy przez 1000, bo tyle centymetrów sześciennych ma litr.
+
+tasks:
+  - id: geometry-calculations-01
+    level: 1
+    question: Kwadrat ma bok 9 cm. Jakie ma pole?
+    answer: 81 cm²
+    wrong:
+      - 18 cm²
+      - 36 cm²
+      - 27 cm²
+    explanation: Pole to $9 \cdot 9 = 81$. Liczba 36 to obwód w centymetrach.
+
+  - id: geometry-calculations-02
+    level: 1
+    question: Ogród w kształcie prostokąta ma wymiary 12 m i 7 m. Ile metrów siatki potrzeba na całe ogrodzenie?
+    answer: 38 m
+    wrong:
+      - 19 m
+      - 48 m
+      - 84 m
+    explanation: 'Ogrodzenie to obwód: $2 \cdot (12 + 7) = 38$ m. Liczba 84 to pole ogrodu w m².'
+
+  - id: geometry-calculations-03
+    level: 1
+    question: Która objętość to dokładnie 1 litr?
+    answer: 1 dm³
+    wrong:
+      - 1 cm³
+      - 1 m³
+      - 10 dm³
+    explanation: Litr zmieści się w sześcianie o krawędzi 1 dm. W 1 cm³ mieści się tylko 1 mililitr.
+
+  - id: geometry-calculations-04
+    level: 1
+    question: Sześcian ma krawędź 3 cm. Jaka jest jego objętość?
+    answer: 27 cm³
+    wrong:
+      - 9 cm³
+      - 36 cm³
+      - 54 cm³
+    explanation: Objętość to $3 \cdot 3 \cdot 3 = 27$. Liczba 54 to pole powierzchni, a 36 to suma krawędzi.
+
+  - id: geometry-calculations-05
+    level: 1
+    question: Równoległobok rozcięto wzdłuż przekątnej na dwa trójkąty. Czy mają one równe pola?
+    answer: true
+    explanation: Trójkąty są jednakowe, dlatego pole trójkąta to połowa pola równoległoboku.
+
+  - id: geometry-calculations-06
+    level: 1
+    question: Czy do butelki o pojemności 500 ml zmieści się 1 dm³ wody?
+    answer: false
+    explanation: 1 dm³ to 1 litr, czyli 1000 ml. To dwa razy więcej, niż mieści butelka.
+
+  - id: geometry-calculations-07
+    level: 1
+    question: Pięciokąt ma wszystkie boki po 6 cm. Jaki ma obwód?
+    answer: 30 cm
+    wrong:
+      - 11 cm
+      - 24 cm
+      - 36 cm
+    explanation: 'Dodajemy pięć jednakowych boków: $5 \cdot 6 = 30$ cm.'
+
+  - id: geometry-calculations-08
+    level: 2
+    question: Trójkąt prostokątny ma boki 6 cm, 8 cm i 10 cm. Jakie ma pole?
+    answer: 24 cm²
+    wrong:
+      - 40 cm²
+      - 48 cm²
+      - 30 cm²
+    explanation: 'Najdłuższy bok leży naprzeciw kąta prostego. Podstawą i wysokością są dwa krótsze: $6 \cdot 8 : 2 = 24$.'
+
+  - id: geometry-calculations-09
+    level: 2
+    question: Romb ma bok 7 cm i wysokość 4 cm. Jakie ma pole?
+    answer: 28 cm²
+    wrong:
+      - 14 cm²
+      - 22 cm²
+      - 49 cm²
+    explanation: 'Romb to równoległobok, więc mnożymy bok przez wysokość: $7 \cdot 4 = 28$. Połowę bierzemy tylko przy przekątnych.'
+
+  - id: geometry-calculations-10
+    level: 2
+    question: Ile litrów wody mieści się w zbiorniku o objętości 1 m³?
+    answer: '1000'
+    wrong:
+      - '10'
+      - '100'
+      - 10 000
+    explanation: 1 m to 10 dm, więc 1 m³ to $10 \cdot 10 \cdot 10 = 1000$ dm³, a 1 dm³ to 1 litr.
+
+  - id: geometry-calculations-11
+    level: 2
+    question: Sześcian ma krawędź 4 cm. Jakie jest pole całej jego powierzchni?
+    answer: 96 cm²
+    wrong:
+      - 16 cm²
+      - 48 cm²
+      - 64 cm²
+    explanation: Jedna ściana ma $4 \cdot 4 = 16$ cm², a ścian jest 6. Liczba 64 to objętość w cm³.
+
+  - id: geometry-calculations-12
+    level: 2
+    question: Ściana ma 5 m długości i 3 m wysokości. Jest w niej okno 2 m na 1 m. Ile metrów kwadratowych trzeba pomalować?
+    answer: '13'
+    wrong:
+      - '12'
+      - '15'
+      - '17'
+    explanation: 'Od pola ściany odejmujemy pole okna: $15 - 2 = 13$.'
+
+  - id: geometry-calculations-13
+    level: 2
+    question: Działka ma wymiary 30 m i 20 m. Ile to arów? (1 ar to 100 m²)
+    answer: '6'
+    wrong:
+      - 0,6
+      - '60'
+      - '600'
+    explanation: '$30 \cdot 20 = 600$ m², a $600 : 100 = 6$ arów.'
+
+  - id: geometry-calculations-14
+    level: 2
+    question: Dwa kwadraty o boku 5 cm złączono całym bokiem i powstał prostokąt. Jaki ma obwód?
+    answer: 30 cm
+    wrong:
+      - 20 cm
+      - 35 cm
+      - 40 cm
+    explanation: Prostokąt ma wymiary 10 cm i 5 cm. Wspólny bok jest w środku, więc od $20 + 20$ odpada $2 \cdot 5$.
+
+  - id: geometry-calculations-15
+    level: 2
+    question: Równoległobok ma pole 40 cm² i bok 8 cm. Jaka wysokość opada na ten bok?
+    answer: 5 cm
+    wrong:
+      - 10 cm
+      - 32 cm
+      - 20 cm
+    explanation: 'Pole to bok razy wysokość, więc $40 : 8 = 5$ cm. Wynik 10 pasowałby do trójkąta.'
+
+  - id: geometry-calculations-16
+    level: 3
+    question: Pasek folii ma długość 1 km i szerokość 1 cm. Jakie ma pole?
+    answer: 10 m²
+    wrong:
+      - 1 m²
+      - 100 m²
+      - 1000 m²
+    explanation: 'Zamieniamy na metry: $1000 \cdot 0{,}01 = 10$. Możesz też pociąć pasek na 100 kawałków po 10 m i ułożyć je obok siebie.'
+
+  - id: geometry-calculations-17
+    level: 3
+    question: Krawędź sześcianu zwiększono 2 razy. Ile razy wzrosła jego objętość?
+    answer: 8 razy
+    wrong:
+      - 2 razy
+      - 4 razy
+      - 6 razy
+    explanation: 'Każdy z trzech wymiarów rośnie 2 razy: $2 \cdot 2 \cdot 2 = 8$. Cztery razy rośnie pole ściany.'
+
+  - id: geometry-calculations-18
+    level: 3
+    question: Podłoga ma wymiary 4 m i 3 m. Kładziesz kwadratowe płytki o boku 20 cm. Ile płytek potrzebujesz?
+    answer: '300'
+    wrong:
+      - '30'
+      - '60'
+      - '600'
+    explanation: 'Wzdłuż 4 m mieści się $400 : 20 = 20$ płytek, a wzdłuż 3 m mieści się 15. Razem $20 \cdot 15 = 300$.'
+
+  - id: geometry-calculations-19
+    level: 3
+    question: Dno akwarium ma wymiary 50 cm i 40 cm. Dolewasz 10 litrów wody. O ile centymetrów podniesie się jej poziom?
+    answer: '5'
+    wrong:
+      - '2'
+      - '10'
+      - '20'
+    explanation: '10 litrów to $10\,000$ cm³, a dno ma $2000$ cm². $10\,000 : 2000 = 5$ cm.'
+
+  - id: geometry-calculations-20
+    level: 2
+    question: 'Prostopadłościan o objętości 48 cm³ ma wymiary jak na rysunku. Ile centymetrów ma krawędź $x$?'
+    figure:
+      alt: 'Prostopadłościan. Krawędź z przodu ma 6 cm, krawędź w głąb 2 cm, a wysokość to x'
+      box: [-2.6, -1, 9.6, 5]
+      draw:
+        - { line: [[0, 0], [1.1, 0.8]], tone: muted, dash: true }
+        - { line: [[1.1, 0.8], [7.1, 0.8]], tone: muted, dash: true }
+        - { line: [[1.1, 0.8], [1.1, 4.8]], tone: muted, dash: true }
+        - { area: [[0, 0], [6, 0], [6, 4], [0, 4]] }
+        - { line: [[0, 4], [1.1, 4.8], [7.1, 4.8], [6, 4]] }
+        - { line: [[7.1, 4.8], [7.1, 0.8], [6, 0]] }
+        - { text: [3, -0.6], is: 6 cm }
+        - { text: [7.4, 0.1], is: 2 cm }
+        - { text: [-0.5, 2], is: x }
+    answer: '4'
+    wrong: ['8', '12', '6']
+    explanation: 'Pole podstawy to $6 \cdot 2 = 12$ cm², więc $x = 48 : 12 = 4$. Wynik 8 bierze pod uwagę tylko krawędź 6 cm.'
+
+  - id: geometry-calculations-21
+    level: 2
+    question: 'Działka to trapez o podstawach 40 m i 30 m i wysokości 20 m. Ile ma arów?'
+    answer: '7'
+    wrong: ['14', '70', '700']
+    explanation: '$\frac{(40 + 30) \cdot 20}{2} = 700$ m². Ar to 100 m², więc działka ma 7 arów.'
+
+  - id: geometry-calculations-22
+    level: 2
+    question: 'Kwadrat o boku 10 cm rozcięto jednym cięciem, równoległym do boku, na dwa prostokąty. Ile wynosi suma ich obwodów?'
+    answer: '60 cm'
+    wrong: ['40 cm', '50 cm', '80 cm']
+    explanation: 'Obwód kwadratu to 40 cm. Cięcie dodaje dwa razy po 10 cm, po jednym boku w każdej części. Miejsce cięcia nie ma znaczenia.'
+
+  - id: geometry-calculations-23
+    level: 3
+    question: 'Na środku kwadratowej ściany prostopadłościanu o krawędziach 6 cm, 6 cm i 8 cm przyklejono sześcian o krawędzi 3 cm. Jakie jest pole powierzchni tej bryły?'
+    answer: '300 cm²'
+    wrong: ['264 cm²', '309 cm²', '318 cm²']
+    explanation: 'Prostopadłościan: $2 \cdot (36 + 48 + 48) = 264$ cm². Sześcian dokłada 4 ściany boczne po 9 cm². Jego wierzch zastępuje zasłonięty kawałek.'
+
+  - id: geometry-calculations-24
+    level: 2
+    question: 'Działka ma wymiary 20 m i 15 m. Trawnik zajmuje na niej prostokąt 12 m na 15 m, warzywnik 8 m na 5 m, a resztę sad. Jaką częścią działki jest sad?'
+    answer: '$\frac{4}{15}$'
+    wrong: ['$\frac{2}{5}$', '$\frac{2}{15}$', '$\frac{11}{15}$']
+    explanation: 'Działka ma 300 m², a sad $300 - 180 - 40 = 80$ m². $\frac{80}{300} = \frac{4}{15}$.'
+
+generators:
+  - id: cuboid-volume
+    params: { a: [ 2, 10 ], b: [ 2, 10 ], c: [ 2, 10 ] }
+    compute: { p: a*b, w: p*c }
+    question: Prostopadłościan ma krawędzie <a> cm, <b> cm i <c> cm. Jaką ma objętość?
+    answer: w
+    wrong: [ 2*(a*b + b*c + a*c), a + b + c, 4*(a + b + c), p, w + p ]
+    option: <value> cm³
+    explanation: 'Mnożymy trzy wymiary: $<a> \cdot <b> \cdot <c> = <p> \cdot <c> = <w>$ cm³.'
+
+  - id: cuboid-surface
+    params: { a: [ 2, 10 ], b: [ 2, 10 ], c: [ 2, 10 ] }
+    compute: { x: a*b, y: a*c, z: b*c, s: x + y + z, w: 2*s }
+    question: Prostopadłościan ma krawędzie <a> cm, <b> cm i <c> cm. Jakie jest pole całej jego powierzchni?
+    answer: w
+    wrong: [ s, a*b*c, 4*(a + b + c), 2*(x + y), w + x ]
+    option: <value> cm²
+    explanation: 'Są trzy pary jednakowych ścian: $2 \cdot (<x> + <y> + <z>) = 2 \cdot <s> = <w>$ cm².'
+
+  - id: area-with-cut
+    params: { c: [ 2, 6 ], d: [ 2, 6 ], p: [ 2, 6 ], q: [ 2, 6 ] }
+    compute: { a: c + p, b: d + q, m: a*b, k: c*d, w: m - k }
+    question: Z prostokąta <a> cm na <b> cm wycięto w rogu prostokąt <c> cm na <d> cm. Jakie pole ma reszta?
+    answer: w
+    wrong: [ m, m + k, p*q, 2*(a + b), m - c - d ]
+    option: <value> cm²
+    explanation: 'Od dużego pola odejmujemy wyciętą część: $<a> \cdot <b> - <c> \cdot <d> = <m> - <k> = <w>$ cm².'
+
+  - id: geometry-calculations-cubes-figure
+    params: { a: [2, 5], b: [2, 4], c: [2, 4] }
+    compute: { w: a*b*c, f: a*c, s: 2*(a*b + a*c + b*c), v: a*b + a*c + b*c }
+    question: 'Klocek ułożono z kostek o krawędzi 1 cm, bez pustych miejsc. Jaką ma objętość?'
+    figure:
+      alt: 'Prostopadłościan z kostek. Liczba kostek wzdłuż krawędzi: szerokość <a>, wysokość <c>, głębokość <b>'
+      box: [a/2 - 2.6, 0, a/2 + 4.6, c + 0.4*b]
+      draw:
+        - { area: [[0, 0], [a, 0], [a, c], [0, c]] }
+        - { area: [[0, c], [a, c], [a + 0.5*b, c + 0.4*b], [0.5*b, c + 0.4*b]] }
+        - { area: [[a, 0], [a + 0.5*b, 0.4*b], [a + 0.5*b, c + 0.4*b], [a, c]] }
+        - { line: [[1, 0], [1, c], [1 + 0.5*b, c + 0.4*b]] }
+        - { line: [[2, 0], [2, c], [2 + 0.5*b, c + 0.4*b]] }
+        - { line: [[(3 + a - sqrt((3 - a)*(3 - a)))/2, 0], [(3 + a - sqrt((3 - a)*(3 - a)))/2, c], [(3 + a - sqrt((3 - a)*(3 - a)))/2 + 0.5*b, c + 0.4*b]] }
+        - { line: [[(4 + a - sqrt((4 - a)*(4 - a)))/2, 0], [(4 + a - sqrt((4 - a)*(4 - a)))/2, c], [(4 + a - sqrt((4 - a)*(4 - a)))/2 + 0.5*b, c + 0.4*b]] }
+        - { line: [[0, 1], [a, 1], [a + 0.5*b, 1 + 0.4*b]] }
+        - { line: [[0, 2], [a, 2], [a + 0.5*b, 2 + 0.4*b]] }
+        - { line: [[0, (3 + c - sqrt((3 - c)*(3 - c)))/2], [a, (3 + c - sqrt((3 - c)*(3 - c)))/2], [a + 0.5*b, (3 + c - sqrt((3 - c)*(3 - c)))/2 + 0.4*b]] }
+        - { line: [[0.5*1, c + 0.4*1], [a + 0.5*1, c + 0.4*1], [a + 0.5*1, 0.4*1]] }
+        - { line: [[0.5*2, c + 0.4*2], [a + 0.5*2, c + 0.4*2], [a + 0.5*2, 0.4*2]] }
+        - { line: [[0.5*((3 + b - sqrt((3 - b)*(3 - b)))/2), c + 0.4*((3 + b - sqrt((3 - b)*(3 - b)))/2)], [a + 0.5*((3 + b - sqrt((3 - b)*(3 - b)))/2), c + 0.4*((3 + b - sqrt((3 - b)*(3 - b)))/2)], [a + 0.5*((3 + b - sqrt((3 - b)*(3 - b)))/2), 0.4*((3 + b - sqrt((3 - b)*(3 - b)))/2)]] }
+    answer: w
+    wrong: [f, s, v, w - f, w + f]
+    option: '<value> cm³'
+    explanation: 'Liczba kostek z przodu to $<a> \cdot <c> = <f>$, a takich warstw w głąb jest <b>: $<f> \cdot <b> = <w>$ cm³.'
+
+  - id: geometry-calculations-l-perimeter-figure
+    params: { a: [9, 15], b: [5, 8], c: [2, 5], d: [2, 3] }
+    compute: { p: a - c, q: b - d, w: 2*a + 2*b, s: a*b - c*d }
+    question: 'Jaki obwód ma ta figura?'
+    figure:
+      alt: 'Prostokąt z wyciętym prawym górnym rogiem. Dół ma <a> cm, lewy bok <b> cm, góra <p> cm, a prawy bok <q> cm'
+      box: ['-0.2*a', '-0.17*a', 1.2*a, b + 0.12*a]
+      draw:
+        - { area: [[0, 0], [a, 0], [a, q], [p, q], [p, b], [0, b]] }
+        - { text: [a/2, '-0.08*a'], is: '<a> cm' }
+        - { text: ['-0.12*a', b/2], is: '<b> cm' }
+        - { text: [p/2, b + 0.08*a], is: '<p> cm' }
+        - { text: [1.12*a, q/2], is: '<q> cm' }
+    answer: w
+    wrong: [w - c - d, s, w + c + d, w - 2*c, a*b]
+    option: '<value> cm'
+    explanation: 'Brakujące boki to $<a> - <p> = <c>$ i $<b> - <q> = <d>$ cm. Razem wychodzi tyle, ile w całym prostokącie: $2 \cdot <a> + 2 \cdot <b> = <w>$ cm.'
+
+  - id: geometry-calculations-parallelogram-figure
+    params: { a: [6, 15] }
+    variants:
+      - { o: 3, h: 4, s: 5 }
+      - { o: 4, h: 3, s: 5 }
+      - { o: 6, h: 8, s: 10 }
+      - { o: 8, h: 6, s: 10 }
+    compute: { w: a*h, u: 2*a + 2*s }
+    question: 'Jakie pole ma równoległobok?'
+    figure:
+      alt: Równoległobok o podstawie <a> cm i skośnym boku <s> cm. Wysokość opuszczona na podstawę ma <h> cm
+      box: ['-0.05*(a + o)', '-0.13*(a + o)', 1.05*(a + o), h + 0.03*a]
+      draw:
+        - { area: [[0, 0], [a, 0], [a + o, h], [o, h]] }
+        - { line: [[o, h], [o, 0]], dash: true }
+        - { angle: [[0, 0], [o, 0], [o, h]], tone: muted }
+        - { text: [a/2, '-0.09*(a + o)'], is: '<a> cm' }
+        - { text: [o + 0.1*(a + o), h/2], is: '<h> cm' }
+        - { text: [a + o/2 + 0.1*(a + o), 0.4*h], is: '<s> cm' }
+    answer: w
+    wrong: [a*s, u, h*s, w + h, a + h]
+    option: '<value> cm²'
+    explanation: 'Mnożymy podstawę przez wysokość, a nie przez skośny bok: $<a> \cdot <h> = <w>$ cm².'

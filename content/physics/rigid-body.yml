@@ -1,0 +1,365 @@
+title: Bryła sztywna
+description: Moment siły, moment bezwładności i moment pędu.
+icon: ⛸️
+requires:
+  - momentum-inclines
+
+examples:
+  - title: Równowaga huśtawki
+    for: [rigid-body-04, rigid-body-16, rigid-body-lever, rigid-body-beam]
+    problem: Na huśtawce siedzi dziecko o masie 30 kg, 2 m od osi. Gdzie po drugiej stronie ma usiąść osoba o masie 40 kg, żeby była równowaga?
+    steps:
+      - 'Momenty sił po obu stronach muszą być równe: $m_1 g r_1 = m_2 g r_2$.'
+      - 'Przyspieszenie $g$ się skraca: $30 \cdot 2 = 40 \cdot r_2$.'
+      - '$r_2 = \frac{60}{40} = 1{,}5$ m od osi.'
+    try:
+      problem: Po jednej stronie, 2,4 m od osi, siedzi dziecko o masie 25 kg. Gdzie po drugiej stronie ma usiąść dziecko o masie 20 kg?
+      steps:
+        - 'Porównujemy momenty: $25 \cdot 2{,}4 = 20 \cdot r_2$.'
+        - '$r_2 = \frac{60}{20} = \boxed{?}$'
+      answer: '3 m od osi'
+      wrong:
+        - '1,9 m od osi'
+        - '2,4 m od osi'
+        - '3,6 m od osi'
+      explanation: Lżejsze dziecko siada dalej od osi. Wynik 1,9 m wychodzi po odwróceniu stosunku mas.
+
+  - title: Rozpędzanie walca
+    for: [rigid-body-18, rigid-body-19, rigid-body-graph-torque]
+    problem: 'Walec o masie 4 kg i promieniu 0,5 m ma nieruchomą oś i moment bezwładności $I = \frac{1}{2}mr^2$. Na obwodzie, stycznie, działa siła 3 N. Jakie jest przyspieszenie kątowe?'
+    steps:
+      - 'Moment bezwładności: $I = \frac{1}{2} \cdot 4 \cdot 0{,}5^2 = 0{,}5$ kg·m².'
+      - 'Moment siły: $M = Fr = 3 \cdot 0{,}5 = 1{,}5$ N·m.'
+      - 'Z drugiej zasady dynamiki dla obrotów $\varepsilon = \frac{M}{I} = \frac{1{,}5}{0{,}5} = 3$ rad/s².'
+    try:
+      problem: Walec ma masę 2 kg i promień 1 m, a styczna siła na obwodzie wynosi 5 N. Jakie jest przyspieszenie kątowe?
+      steps:
+        - 'Moment bezwładności: $I = \frac{1}{2} \cdot 2 \cdot 1^2 = 1$ kg·m².'
+        - 'Moment siły to $5 \cdot 1 = 5$ N·m, więc $\varepsilon = \boxed{?}$'
+      answer: '5 rad/s²'
+      wrong:
+        - '1 rad/s²'
+        - '2,5 rad/s²'
+        - '10 rad/s²'
+      explanation: '$5 : 1 = 5$ rad/s². Wynik 2,5 wychodzi, gdy zgubisz $\frac{1}{2}$ we wzorze na moment bezwładności.'
+
+tasks:
+  - id: rigid-body-01
+    level: 1
+    question: Dlaczego trudno otworzyć drzwi, pchając je tuż przy zawiasach?
+    answer: ramię siły jest tam małe, więc jej moment też
+    wrong:
+      - moment bezwładności drzwi jest tam większy
+      - ciężar drzwi skupia się przy zawiasach
+      - siła tarcia w zawiasach rośnie wraz z ramieniem
+    explanation: Moment siły to iloczyn siły i jej ramienia. Moment bezwładności drzwi względem zawiasów nie zależy od miejsca, w którym pchasz.
+
+  - id: rigid-body-02
+    level: 1
+    question: Na koniec klucza o długości 0,3 m działasz prostopadle siłą 20 N. Jaki moment siły dokręca śrubę?
+    answer: '6 N·m'
+    wrong:
+      - '0,6 N·m'
+      - '60 N·m'
+      - '67 N·m'
+    explanation: '$M = Fr = 20 \cdot 0{,}3 = 6$ N·m.'
+
+  - id: rigid-body-03
+    level: 2
+    question: Na koniec klucza o długości 0,3 m działasz siłą 20 N, ale pod kątem 30° do klucza. Jaki jest moment siły?
+    answer: '3 N·m'
+    wrong:
+      - '0 N·m'
+      - '5,2 N·m'
+      - '6 N·m'
+    explanation: '$M = Fr\sin\alpha = 20 \cdot 0{,}3 \cdot 0{,}5 = 3$ N·m. Wynik 5,2 wychodzi, gdy zamiast sinusa użyjesz cosinusa.'
+
+  - id: rigid-body-04
+    level: 1
+    question: Małe kule o masach 1 kg i 3 kg łączy lekki pręt o długości 4 m. Gdzie leży środek masy?
+    answer: '1 m od cięższej kuli'
+    wrong:
+      - '1 m od lżejszej kuli'
+      - '1,3 m od cięższej kuli'
+      - '2 m od cięższej kuli'
+    explanation: 'Odległości są odwrotnie proporcjonalne do mas: $3 \cdot 1 = 1 \cdot 3$. Środek masy leży bliżej cięższej kuli.'
+
+  - id: rigid-body-05
+    level: 1
+    question: Łyżwiarka w piruecie przyciąga ręce i zaczyna obracać się szybciej. Dlaczego?
+    answer: moment bezwładności maleje, a moment pędu się nie zmienia
+    wrong:
+      - moment pędu rośnie, a moment bezwładności się nie zmienia
+      - moment siły rośnie, a moment bezwładności się nie zmienia
+      - moment bezwładności rośnie, a moment pędu się nie zmienia
+    explanation: Lód prawie nie daje momentu siły, więc $I\omega$ jest stałe. Mniejsze $I$ oznacza większe $\omega$.
+
+  - id: rigid-body-06
+    level: 2
+    question: Łyżwiarka w piruecie przyciąga ręce. Co dzieje się z jej energią kinetyczną?
+    answer: rośnie, bo mięśnie wykonują pracę nad rękami
+    wrong:
+      - maleje, bo maleje moment bezwładności
+      - nie zmienia się, bo moment pędu jest stały
+      - nie zmienia się, bo nikt jej nie popycha
+    explanation: '$E = \frac{L^2}{2I}$, więc przy stałym $L$ mniejsze $I$ daje większą energię. Dostarczają jej mięśnie przyciągające ręce.'
+
+  - id: rigid-body-07
+    level: 2
+    question: Moment bezwładności skoczka w powietrzu maleje z 4 kg·m² do 1,6 kg·m². Na początku obracał się z częstotliwością 2 obroty na sekundę. Jaka jest końcowa?
+    answer: '5 obrotów na sekundę'
+    wrong:
+      - '0,8 obrotu na sekundę'
+      - '2 obroty na sekundę'
+      - '12,5 obrotu na sekundę'
+    explanation: 'Moment pędu jest stały: $4 \cdot 2 = 1{,}6 \cdot f$, więc $f = 5$ obrotów na sekundę.'
+
+  - id: rigid-body-08
+    level: 2
+    question: Z równi bez poślizgu staczają się pełna kula, pełny walec i cienka obręcz. Mają takie same masy i promienie i ruszają razem. Co dotrze na dół pierwsze?
+    answer: kula
+    wrong:
+      - walec
+      - obręcz
+      - wszystkie naraz
+    explanation: Kula ma najmniejszy moment bezwładności, więc najmniejsza część energii idzie na obrót, a najwięcej na ruch postępowy.
+
+  - id: rigid-body-09
+    level: 2
+    question: 'Z równi bez poślizgu staczają się dwie pełne, jednorodne kule: mała aluminiowa i duża stalowa. Ruszają razem z tej samej wysokości. Która pierwsza przebędzie tę samą drogę?'
+    answer: obie dotrą jednocześnie
+    wrong:
+      - stalowa, bo ma większą masę
+      - aluminiowa, bo jest lżejsza
+      - stalowa, bo ma większy promień
+    explanation: 'W równaniu energii masa i promień się skracają. Liczy się tylko ułamek $\frac{2}{5}$ ze wzoru $I = \frac{2}{5}mr^2$, wspólny dla pełnych kul.'
+
+  - id: rigid-body-10
+    level: 3
+    question: 'Pełna kula ($I = \frac{2}{5}mr^2$) stacza się bez poślizgu z wysokości 0,63 m. Jaką prędkość ma jej środek na dole? Przyjmij $g = 10$ m/s².'
+    answer: '3 m/s'
+    wrong:
+      - '2 m/s'
+      - '3,5 m/s'
+      - '9 m/s'
+    explanation: 'Z energii $mgh = \frac{1}{2}mv^2 + \frac{1}{5}mv^2 = \frac{7}{10}mv^2$, więc $v^2 = 9$. Wynik 3,5 m/s pomija energię obrotu.'
+
+  - id: rigid-body-11
+    level: 3
+    question: 'Pełny walec ($I = \frac{1}{2}mr^2$) toczy się bez poślizgu. Jaka część jego energii kinetycznej to energia ruchu obrotowego?'
+    answer: '$\frac{1}{3}$'
+    wrong:
+      - '$\frac{1}{2}$'
+      - '$\frac{1}{4}$'
+      - '$\frac{2}{3}$'
+    explanation: 'Energia obrotu to $\frac{1}{4}mv^2$, a postępu $\frac{1}{2}mv^2$. Razem $\frac{3}{4}mv^2$, więc obrót stanowi jedną trzecią.'
+
+  - id: rigid-body-12
+    level: 2
+    question: Na końcach lekkiego pręta o długości 2 m są małe kule po 1 kg. Oś obrotu przechodzi prostopadle przez środek pręta. Jaki jest moment bezwładności?
+    answer: '2 kg·m²'
+    wrong:
+      - '1 kg·m²'
+      - '4 kg·m²'
+      - '8 kg·m²'
+    explanation: 'Każda kula jest 1 m od osi: $I = 1 \cdot 1^2 + 1 \cdot 1^2 = 2$ kg·m². Do wzoru wchodzi odległość od osi, a nie długość pręta.'
+
+  - id: rigid-body-13
+    level: 2
+    question: Dwie jednakowe małe kule łączy lekki pręt. Oś przeniesiono ze środka pręta do jednej z kul. Jak zmienił się moment bezwładności?
+    answer: wzrósł 2 razy
+    wrong:
+      - wzrósł 4 razy
+      - zmalał 2 razy
+      - nie zmienił się
+    explanation: 'Było $2 \cdot m\left(\frac{l}{2}\right)^2 = \frac{ml^2}{2}$, a jest $ml^2$. Jedna kula leży na osi i nic nie wnosi, ale druga jest 2 razy dalej.'
+
+  - id: rigid-body-14
+    level: 1
+    question: W ruchu postępowym masa mówi, jak trudno zmienić prędkość ciała. Co pełni tę rolę w ruchu obrotowym?
+    answer: moment bezwładności
+    wrong:
+      - moment pędu
+      - moment siły
+      - prędkość kątowa
+    explanation: W drugiej zasadzie dynamiki dla obrotów $M = I\varepsilon$ moment siły zastępuje siłę, a moment bezwładności masę.
+
+  - id: rigid-body-23
+    level: 2
+    question: 'Cienka obręcz i pełny krążek mają równe masy, promienie i prędkości kątowe. Co ma większą energię ruchu obrotowego?'
+    answer: 'obręcz, bo jej masa leży dalej od osi'
+    wrong:
+      - 'krążek, bo jego masa leży bliżej osi'
+      - 'krążek, bo jest wypełniony w środku'
+      - 'nic, bo masy i promienie są równe'
+    explanation: 'Energia to $\frac{1}{2}I\omega^2$, a moment bezwładności rośnie, gdy masa jest dalej od osi.'
+
+  - id: rigid-body-16
+    level: 3
+    question: Jednorodna belka ma masę 10 kg i długość 4 m. Podparto ją 1 m od lewego końca. Jaką masę trzeba położyć na lewym końcu, żeby była równowaga?
+    answer: '10 kg'
+    wrong:
+      - '5 kg'
+      - '20 kg'
+      - '30 kg'
+    explanation: Ciężar belki działa w jej środku, czyli 1 m od podpory. Ramiona są równe, więc masy też. Wynik 30 kg pomija to, że lewa część belki też waży.
+
+  - id: rigid-body-17
+    level: 3
+    question: Drabina o masie 20 kg opiera się o gładką ścianę. Jej góra jest 4 m nad ziemią, a dół 3 m od ściany. Jaką siłą naciska na ścianę? Przyjmij $g = 10$ m/s² i ścianę bez tarcia.
+    answer: '75 N'
+    wrong:
+      - '100 N'
+      - '150 N'
+      - '200 N'
+    explanation: 'Momenty względem dołu drabiny: $F \cdot 4 = 200 \cdot 1{,}5$, więc $F = 75$ N. Ciężar działa w połowie drabiny, a więc 1,5 m w poziomie od jej dołu.'
+
+  - id: rigid-body-18
+    level: 2
+    question: Na koło o momencie bezwładności 2 kg·m² działa stały moment siły 6 N·m. Koło rusza ze spoczynku. Jaką prędkość kątową ma po 4 s?
+    answer: '12 rad/s'
+    wrong:
+      - '3 rad/s'
+      - '24 rad/s'
+      - '48 rad/s'
+    explanation: 'Przyspieszenie kątowe to $6 : 2 = 3$ rad/s², a po 4 s $\omega = 3 \cdot 4 = 12$ rad/s.'
+
+  - id: rigid-body-19
+    level: 3
+    question: 'Na bloczku w kształcie walca o masie 2 kg ($I = \frac{1}{2}mr^2$) nawinięto nić. Wisi na niej ciężarek o masie 1 kg. Z jakim przyspieszeniem opada? Przyjmij $g = 10$ m/s².'
+    answer: '5 m/s²'
+    wrong:
+      - '3,3 m/s²'
+      - '6,7 m/s²'
+      - '10 m/s²'
+    explanation: 'Bloczek zachowuje się jak dodatkowa masa $\frac{I}{r^2} = 1$ kg. Zatem $a = \frac{10}{1 + 1} = 5$ m/s².'
+
+  - id: rigid-body-20
+    level: 1
+    question: Linoskoczek niesie długi drążek. Jak drążek pomaga mu utrzymać równowagę?
+    answer: zwiększa moment bezwładności, więc przechylanie jest wolniejsze
+    wrong:
+      - zmniejsza moment bezwładności, więc przechylanie jest szybsze
+      - zmniejsza ciężar, więc lina mniej się ugina pod stopami linoskoczka
+      - zwiększa tarcie o linę, więc stopy linoskoczka się z niej nie ześlizgują
+    explanation: Masa daleko od osi daje duży moment bezwładności. Linoskoczek ma więcej czasu na poprawienie pozycji.
+
+  - id: rigid-body-21
+    level: 2
+    question: Siedzisz nieruchomo na krześle obrotowym i trzymasz wirujące koło o pionowej osi. Odwracasz koło do góry nogami. Co się stanie?
+    answer: krzesło zacznie obracać się w stronę, w którą koło wirowało na początku
+    wrong:
+      - krzesło pozostanie w spoczynku, bo siły wewnętrzne nie dają ruchu
+      - krzesło zacznie obracać się w stronę, w którą koło wiruje po odwróceniu
+      - krzesło drgnie w bok, ale nie zacznie się obracać
+    explanation: Całkowity moment pędu jest stały. Moment pędu koła zmienił znak, więc ty z krzesłem przejmujesz podwojony początkowy.
+
+  - id: rigid-body-22
+    level: 2
+    question: 'Widzisz drzwi z góry, zawias jest po lewej. Trzy siły mają równe wartości. Która ma największy moment względem zawiasu?'
+    figure:
+      alt: 'Drzwi widziane z góry, zawias na lewym końcu. Siła A działa na prawym końcu wzdłuż drzwi. Siła B działa prostopadle do drzwi w 75 setnych ich długości. Siła C działa na prawym końcu pod kątem 30 stopni do drzwi'
+      box: [0, 0, 30, 9.5]
+      draw:
+        - { line: [[3, 3], [23, 3]] }
+        - { dot: [3, 3], is: 'zawias' }
+        - { line: [[23, 3], [28.5, 3]], arrow: true, tone: accent }
+        - { text: [27.5, 1.6], is: 'A' }
+        - { line: [[18, 3], [18, 8.5]], arrow: true, tone: accent }
+        - { text: [16.5, 8], is: 'B' }
+        - { line: [[23, 3], [27.76, 5.75]], arrow: true, tone: accent }
+        - { text: [28.9, 6.6], is: 'C' }
+    answer: 'siła B'
+    wrong: ['siła A', 'siła C', 'żadna, momenty są równe']
+    explanation: 'Moment siły to siła razy ramię. Ramię A jest zerowe, ramię C to połowa szerokości drzwi, bo $\sin 30° = 0{,}5$, a ramię B to 0,75 szerokości.'
+
+  - id: rigid-body-24
+    level: 3
+    question: 'Walec pełny i walec wydrążony mają równe masy i promienie. Staczają się bez poślizgu z tej samej wysokości. Co jest dla nich równe na dole?'
+    answer: 'całkowite energie kinetyczne'
+    wrong: ['prędkości ruchu postępowego', 'energie ruchu obrotowego', 'czasy staczania']
+    explanation: 'Oba zamieniły tę samą energię potencjalną. Wydrążony ma większy moment bezwładności, więc więcej energii idzie na obrót i toczy się wolniej.'
+
+  - id: rigid-body-25
+    level: 3
+    question: 'Walec pełny ($I = \frac{1}{2}mr^2$) o masie 10 kg ciągniesz poziomo za oś siłą 30 N. Toczy się bez poślizgu. Jakie ma przyspieszenie?'
+    answer: '2 m/s²'
+    wrong: ['1 m/s²', '3 m/s²', '4,5 m/s²']
+    explanation: 'Do rozpędzenia obrotów potrzeba jeszcze połowy masy: $F = \left(m + \frac{I}{r^2}\right)a = 15a$, więc $a = 2$ m/s². Wynik 3 pomija obrót.'
+
+generators:
+  - id: rigid-body-lever
+    params: { p: [ 5, 9 ], u: [ 2, 6 ], w: [ 2, 6 ], k: [ 5, 9 ] }
+    require: u - w
+    compute: { F: p*u, G: p*w, r: w*k, x: u*k, M: p*u*w*k }
+    question: Na dźwignię **<r> cm** od osi działa prostopadle siła **<F> N**. Jak daleko od osi po drugiej stronie trzeba przyłożyć siłę **<G> N**, żeby była równowaga?
+    answer: x
+    wrong: [ r, x + k, x + 10, x - 1 ]
+    option: <value> cm
+    explanation: 'Momenty sił są równe: $<F> \cdot <r> = <M>$ N·cm, a $<M> : <G> = <x>$ cm.'
+
+  - id: rigid-body-spin
+    params: { n: [ 2, 5 ], w: [ 10, 60 ] }
+    compute: { W: n*w }
+    question: Zawodnik w piruecie obraca się z częstotliwością **<w> obr./min**. Przyciąga ręce i jego moment bezwładności maleje **<n> razy**. Jaka jest nowa częstotliwość?
+    answer: W
+    wrong: [ w, n*n*w, w*(n + 1), W + 5 ]
+    option: <value> obr./min
+    explanation: 'Moment pędu $I\omega$ jest stały, więc obroty rosną tyle razy, ile razy zmalał moment bezwładności: $<w> \cdot <n> = <W>$.'
+
+  - id: rigid-body-energy
+    params: { i: [ 1, 10 ], w: [ 2, 10 ] }
+    compute: { I: 2*i, E: i*w*w }
+    question: Koło o momencie bezwładności **<I> kg·m²** obraca się z prędkością kątową **<w> rad/s**. Jaką ma energię kinetyczną?
+    answer: E
+    wrong: [ 2*E, I*w, i*w, E + w ]
+    option: <value> J
+    explanation: $E = \frac{1}{2}I\omega^2 = \frac{1}{2} \cdot <I> \cdot <w>^2 = <E>$ J
+
+  - id: rigid-body-beam
+    params: { p: [1, 3], q: [1, 3], a: [3, 4], b: [1, 2], c: [2, 3] }
+    require: a - b - 1
+    compute: { P: 10*c*p, Q: 10*c*q, F: 10*(p*a + q*b) }
+    question: 'Lekka belka jest w równowadze. Jedna działka to 1 m. Jaka siła działa po prawej?'
+    figure:
+      alt: 'Belka z podziałką oparta na podporze. Po lewej wiszą ciężary: <P> N w odległości <a> m i <Q> N w odległości <b> m od podpory. Po prawej, <c> m od podpory, działa w dół nieznana siła'
+      box: [0, 0, 30, 11]
+      draw:
+        - { line: [[1, 8], [29, 8]] }
+        - { area: [[16, 8], [14.4, 5], [17.6, 5]] }
+        - { line: [[1.6, 7.6], [1.6, 8.6]] }
+        - { line: [[5.2, 7.6], [5.2, 8.6]] }
+        - { line: [[8.8, 7.6], [8.8, 8.6]] }
+        - { line: [[12.4, 7.6], [12.4, 8.6]] }
+        - { line: [[16, 7.6], [16, 8.6]] }
+        - { line: [[19.6, 7.6], [19.6, 8.6]] }
+        - { line: [[23.2, 7.6], [23.2, 8.6]] }
+        - { line: [[26.8, 7.6], [26.8, 8.6]] }
+        - { line: [[16 - 3.6*a, 8], [16 - 3.6*a, 3]], arrow: true, tone: accent }
+        - { line: [[16 - 3.6*b, 8], [16 - 3.6*b, 3]], arrow: true, tone: accent }
+        - { line: [[16 + 3.6*c, 8], [16 + 3.6*c, 3]], arrow: true, tone: accent }
+        - { text: [16 - 3.6*a, 1.5], is: '<P> N' }
+        - { text: [16 - 3.6*b, 1.5], is: '<Q> N' }
+        - { text: [16 + 3.6*c, 1.5], is: '?' }
+    answer: F
+    wrong: [P + Q, 10*p*a, 10*q*b, F + 10, 10*(p*a + q*b)*c, F + P]
+    option: '<value> N'
+    explanation: 'Momenty po obu stronach są równe: $<P> \cdot <a> + <Q> \cdot <b> = <F> \cdot <c>$. Samo dodanie ciężarów pomija ramiona.'
+
+  - id: rigid-body-graph-torque
+    params: { I: [1, 8], e: [1, 4] }
+    compute: { w: 2*e, M: I*e }
+    question: 'Koło ma moment bezwładności **<I> kg·m²**. Jaki stały moment siły je rozpędza?'
+    figure:
+      alt: 'Wykres prędkości kątowej od czasu to prosta od zera. Po 2 s prędkość kątowa wynosi <w> rad/s'
+      box: [0, 0, 5, 20]
+      ratio: 0.55
+      step: [1, 2]
+      axes: ['t [s]', 'ω [rad/s]']
+      draw:
+        - { line: [[0, 0], [5, 5*e]], tone: accent }
+        - { dot: [2, w], tone: accent }
+    answer: M
+    wrong: [2*M, 5*M, e, I + e, 10*M, I + w]
+    option: '<value> N·m'
+    explanation: 'Przyspieszenie kątowe to $<w> : 2 = <e>$ rad/s². Moment siły: $<I> \cdot <e> = <M>$ N·m.'

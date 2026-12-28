@@ -1,0 +1,285 @@
+title: 'Kombinatoryka: rozszerzenie'
+description: Permutacje, wariacje, kombinacje i symbol Newtona.
+icon: 🎰
+requires: [combinatorics]
+
+examples:
+  - title: Czy kolejność ma znaczenie
+    for: [permutations-combinations-02, permutations-combinations-04, permutations-combinations-15, permutations-combinations-pairs, permutations-combinations-podium]
+    problem: 'W klubie jest 6 osób. Na ile sposobów można wybrać 2 osoby do sprzątania, a na ile prezesa i zastępcę?'
+    steps:
+      - 'Prezes i zastępca: kolejność ma znaczenie, więc $6 \cdot 5 = 30$.'
+      - 'Sprzątanie: para (Ala, Olek) to ta sama para co (Olek, Ala), więc każdą liczymy dwa razy.'
+      - 'Kombinacje: $\binom{6}{2} = \frac{6 \cdot 5}{2} = 15$.'
+    try:
+      problem: 'Na ile sposobów można wybrać 3 osoby z 6 do jednej drużyny?'
+      steps:
+        - 'Z kolejnością byłoby $6 \cdot 5 \cdot 4 = 120$.'
+        - 'Trzy osoby można ustawić na $3! = 6$ sposobów: $120 : 6 = \boxed{?}$'
+      answer: '$20$'
+      wrong: ['$120$', '$40$', '$18$']
+      explanation: '$\binom{6}{3} = 20$. Dzielimy przez $3! = 6$, a nie przez 3.'
+
+  - title: Co najmniej jeden
+    for: [permutations-combinations-11]
+    problem: 'Z 4 chłopców i 3 dziewczyn wybieramy 2 osoby. W ilu wyborach jest co najmniej jedna dziewczyna?'
+    steps:
+      - 'Wszystkich wyborów jest $\binom{7}{2} = 21$.'
+      - 'Bez dziewczyn, czyli z samych chłopców: $\binom{4}{2} = 6$.'
+      - 'Odejmujemy: $21 - 6 = 15$.'
+    try:
+      problem: 'Z 5 chłopców i 3 dziewczyn wybieramy 2 osoby. W ilu wyborach jest co najmniej jedna dziewczyna?'
+      steps:
+        - 'Wszystkie wybory: $\binom{8}{2} = 28$. Sami chłopcy: $\binom{5}{2} = 10$.'
+        - '$28 - 10 = \boxed{?}$'
+      answer: '$18$'
+      wrong: ['$15$', '$21$', '$25$']
+      explanation: '15 to wybory z dokładnie jedną dziewczyną. Są jeszcze 3 wybory z dwiema.'
+
+tasks:
+  - id: permutations-combinations-01
+    level: 1
+    question: 'Oblicz $\frac{8!}{6!}$.'
+    answer: '$56$'
+    wrong: ['$2$', '$14$', '$48$']
+    explanation: '$8! = 8 \cdot 7 \cdot 6!$, więc po skróceniu zostaje $8 \cdot 7 = 56$. Silni nie skracamy jak zwykłych liczb.'
+
+  - id: permutations-combinations-02
+    level: 1
+    question: 'Z 7 osób wybieramy dwie do dyżuru. Ile jest możliwości?'
+    answer: '$21$'
+    wrong: ['$42$', '$14$', '$49$']
+    explanation: '$\binom{7}{2} = \frac{7 \cdot 6}{2} = 21$. Wynik 42 liczy każdą parę dwa razy.'
+
+  - id: permutations-combinations-24
+    level: 1
+    question: 'Ile różnych trzyliterowych haseł ułożysz z liter A, B, C, D, jeśli litery mogą się powtarzać?'
+    answer: '$64$'
+    wrong:
+      - '$24$'
+      - '$12$'
+      - '$81$'
+    explanation: 'Na każdym z trzech miejsc są 4 możliwości: $4^3 = 64$. Bez powtórzeń byłyby 24.'
+
+  - id: permutations-combinations-04
+    level: 1
+    question: 'Na które pytanie „na ile sposobów?” odpowiada liczba $\binom{12}{3}$?'
+    answer: 'wybór 3 osób z 12 do jednej drużyny'
+    wrong: ['ustawienie 3 osób z 12 w kolejce', 'rozdanie 3 różnych nagród 12 osobom', 'wybór prezesa, zastępcy i skarbnika z 12 osób']
+    explanation: 'Kombinacje liczą wybory bez kolejności. W kolejce i przy różnych funkcjach ważne jest, kto jest który.'
+
+  - id: permutations-combinations-05
+    level: 1
+    question: 'Ile wynosi $\binom{8}{6}$?'
+    answer: '$28$'
+    wrong: ['$48$', '$56$', '$14$']
+    explanation: 'Wybór 6 z 8 to to samo co wskazanie 2 pominiętych: $\binom{8}{6} = \binom{8}{2} = 28$.'
+
+  - id: permutations-combinations-06
+    level: 1
+    question: 'Ile podzbiorów ma zbiór sześcioelementowy?'
+    answer: '$64$'
+    wrong: ['$36$', '$12$', '$720$']
+    explanation: 'Każdy element należy do podzbioru lub nie, więc jest $2^6 = 64$ możliwości, razem ze zbiorem pustym.'
+
+  - id: permutations-combinations-07
+    level: 2
+    question: 'W kole teatralnym jest 6 dziewczyn i 5 chłopców. Na ile sposobów można wybrać do sztuki 3 dziewczyny i 2 chłopców?'
+    answer: '$200$'
+    wrong: ['$30$', '$462$', '$2400$']
+    explanation: '$\binom{6}{3} \cdot \binom{5}{2} = 20 \cdot 10 = 200$. Wybieramy jedno i drugie, więc mnożymy, a nie dodajemy.'
+
+  - id: permutations-combinations-08
+    level: 2
+    question: 'Ile różnych napisów powstanie z przestawiania liter słowa MATMA?'
+    answer: '$30$'
+    wrong: ['$120$', '$60$', '$20$']
+    explanation: 'M i A występują po dwa razy, więc $\frac{5!}{2! \cdot 2!} = 30$. Zamiana dwóch liter M nic nie zmienia.'
+
+  - id: permutations-combinations-09
+    level: 2
+    question: 'Spośród 5 małżeństw wybieramy 3 osoby tak, żeby nie było wśród nich żadnej pary małżonków. Ile jest możliwości?'
+    answer: '$80$'
+    wrong: ['$120$', '$60$', '$10$']
+    explanation: 'Wybieramy 3 małżeństwa z 5, a z każdego jedną z 2 osób: $\binom{5}{3} \cdot 2^3 = 10 \cdot 8 = 80$.'
+
+  - id: permutations-combinations-10
+    level: 2
+    question: 'Ile przekątnych ma dziesięciokąt wypukły?'
+    answer: '$35$'
+    wrong: ['$45$', '$70$', '$90$']
+    explanation: 'Par wierzchołków jest $\binom{10}{2} = 45$, ale 10 z nich to boki.'
+
+  - id: permutations-combinations-11
+    level: 2
+    question: 'Z 5 kobiet i 4 mężczyzn wybieramy 3 osoby. W ilu wyborach jest co najmniej jeden mężczyzna?'
+    answer: '$74$'
+    wrong: ['$112$', '$84$', '$40$']
+    explanation: '$\binom{9}{3} - \binom{5}{3} = 84 - 10 = 74$. Wynik $4 \cdot \binom{8}{2} = 112$ liczy niektóre trójki wiele razy.'
+
+  - id: permutations-combinations-12
+    level: 2
+    question: 'Dla jakiego $n$ zachodzi $\binom{n}{2} = 36$?'
+    answer: '$n = 9$'
+    wrong: ['$n = 8$', '$n = 18$', '$n = 6$']
+    explanation: '$n(n - 1) = 72 = 9 \cdot 8$.'
+
+  - id: permutations-combinations-13
+    level: 2
+    question: 'Sześć osób, w tym Ola i Jan, ustawia się w rzędzie. W ilu ustawieniach Ola i Jan nie stoją obok siebie?'
+    answer: '$480$'
+    wrong: ['$240$', '$600$', '$360$']
+    explanation: 'Od $6! = 720$ odejmujemy ustawienia, w których stoją obok siebie: $2 \cdot 5! = 240$.'
+
+  - id: permutations-combinations-14
+    level: 2
+    question: 'Robot idzie po kratkach z rogu do rogu: 4 razy w prawo i 3 razy w górę, w dowolnej kolejności. Ile ma różnych tras?'
+    answer: '$35$'
+    wrong: ['$12$', '$128$', '$210$']
+    explanation: 'Z 7 ruchów wybieramy 3, które będą w górę: $\binom{7}{3} = 35$.'
+
+  - id: permutations-combinations-15
+    level: 2
+    question: 'Ktoś liczy trzyosobowe delegacje z 10 osób i zapisuje $10 \cdot 9 \cdot 8$. Jak to poprawić?'
+    answer: 'podzielić wynik przez $3!$'
+    wrong: ['podzielić wynik przez $3$', 'pomnożyć wynik przez $3!$', 'zastąpić iloczyn przez $10^3$']
+    explanation: 'W delegacji kolejność nie ma znaczenia, a każda trójka została policzona $3! = 6$ razy.'
+
+  - id: permutations-combinations-16
+    level: 2
+    question: 'Z talii 52 kart losujemy 5. W ilu wynikach są dokładnie dwa króle?'
+    answer: '$\binom{4}{2} \cdot \binom{48}{3}$'
+    wrong: ['$\binom{4}{2} \cdot \binom{50}{3}$', '$\binom{4}{2} + \binom{48}{3}$', '$\binom{4}{2} \cdot \binom{52}{3}$']
+    explanation: 'Dwa z 4 króli i trzy z 48 pozostałych kart. Przy 50 kartach mógłby się trafić trzeci król.'
+
+  - id: permutations-combinations-17
+    level: 2
+    question: 'Z cyfr 1, 2, 3, 4, 5 układamy liczby pięciocyfrowe bez powtórzeń. Ile z nich jest większych od 30 000?'
+    answer: '$72$'
+    wrong: ['$48$', '$60$', '$24$']
+    explanation: 'Pierwsza cyfra to 3, 4 lub 5, a pozostałe ustawiamy dowolnie: $3 \cdot 4! = 72$.'
+
+  - id: permutations-combinations-18
+    level: 3
+    question: 'Ile jest liczb czterocyfrowych parzystych o różnych cyfrach?'
+    answer: '$2296$'
+    wrong: ['$2240$', '$2520$', '$2268$']
+    explanation: 'Z zerem na końcu: $9 \cdot 8 \cdot 7 = 504$. Z 2, 4, 6 lub 8 na końcu: $4 \cdot 8 \cdot 8 \cdot 7 = 1792$, bo pierwsza cyfra nie może być zerem.'
+
+  - id: permutations-combinations-19
+    level: 3
+    question: 'W ilu liczbach czterocyfrowych cyfra 7 występuje dokładnie dwa razy?'
+    answer: '$459$'
+    wrong: ['$486$', '$432$', '$243$']
+    explanation: 'Z 7 na początku: $3 \cdot 9 \cdot 9 = 243$. Bez 7 na początku: $8 \cdot 3 \cdot 9 = 216$. Wynik 486 nie uwzględnia zakazu zera na początku.'
+
+  - id: permutations-combinations-20
+    level: 3
+    question: 'Na ile sposobów można rozdać 5 różnych nagród trzem osobom, tak aby każda dostała co najmniej jedną?'
+    answer: '$150$'
+    wrong: ['$243$', '$60$', '$147$']
+    explanation: 'Od $3^5 = 243$ odejmujemy $3 \cdot 2^5 = 96$ i dodajemy 3, bo rozdania wszystkiego jednej osobie odjęliśmy dwa razy.'
+
+  - id: permutations-combinations-21
+    level: 3
+    question: 'Ile jest liczb trzycyfrowych, w których każda kolejna cyfra jest większa od poprzedniej?'
+    answer: '$84$'
+    wrong: ['$120$', '$504$', '$165$']
+    explanation: 'Wystarczy wybrać 3 cyfry z 9, bo rosnąca kolejność jest tylko jedna. Zero odpada, bo musiałoby stać na początku.'
+
+  - id: permutations-combinations-22
+    level: 3
+    question: 'Osiem osób dzieli się na dwie czteroosobowe drużyny do meczu. Ile jest różnych podziałów?'
+    answer: '$35$'
+    wrong: ['$70$', '$1680$', '$140$']
+    explanation: '$\binom{8}{4} = 70$ liczy każdy podział dwa razy, bo wybór jednej czwórki wyznacza też drugą.'
+
+  - id: permutations-combinations-23
+    level: 2
+    question: 'Ile różnych trójkątów ma wierzchołki w punktach z rysunku?'
+    figure:
+      alt: 'Na dolnej prostej leżą 4 punkty, a na równoległej do niej górnej 3 punkty'
+      box: [0, 0, 8, 3.6]
+      draw:
+        - { line: [[0.2, 0.6], [7.8, 0.6]] }
+        - { line: [[0.2, 3], [7.8, 3]] }
+        - { dot: [1.2, 0.6], tone: accent }
+        - { dot: [3, 0.6], tone: accent }
+        - { dot: [4.6, 0.6], tone: accent }
+        - { dot: [6.8, 0.6], tone: accent }
+        - { dot: [1.8, 3], tone: accent }
+        - { dot: [4, 3], tone: accent }
+        - { dot: [6, 3], tone: accent }
+    answer: '$30$'
+    wrong: ['$35$', '$18$', '$12$']
+    explanation: 'Dwa punkty z jednej prostej i jeden z drugiej: $\binom{4}{2} \cdot 3 + \binom{3}{2} \cdot 4 = 30$. W $\binom{7}{3} = 35$ są też trójki na jednej prostej.'
+
+generators:
+  - id: permutations-combinations-pairs
+    params: { n: [4, 20] }
+    compute: { p: n - 1, d: n*p, w: d/2 }
+    question: 'W turnieju każda drużyna gra z każdą inną jeden raz. Liczba drużyn to <n>. Ile meczów trzeba rozegrać?'
+    answer: w
+    wrong: [d, n*n, w + n, 2*n, p]
+    option: '$<value>$'
+    explanation: 'Mecz to para drużyn: $\binom{<n>}{2} = \frac{<n> \cdot <p>}{2} = <w>$.'
+
+  - id: permutations-combinations-podium
+    params: { n: [5, 15] }
+    compute: { p: n - 1, q: n - 2, w: n*p*q }
+    question: 'W konkursie startuje <n> osób. Na ile sposobów można obsadzić pierwsze, drugie i trzecie miejsce?'
+    answer: w
+    wrong: [w/6, n*n*n, n*p, 3*n, w/3]
+    option: '$<value>$'
+    explanation: 'Kolejność ma znaczenie, a nikt nie zajmuje dwóch miejsc: $<n> \cdot <p> \cdot <q> = <w>$.'
+
+  - id: permutations-combinations-team
+    params: { a: [4, 9], b: [3, 9] }
+    compute: { p: a - 1, c: a*p/2, w: c*b }
+    question: 'W pudełku są ponumerowane kule: <a> białych i <b> czarnych. Na ile sposobów można wybrać 2 białe i 1 czarną?'
+    answer: w
+    wrong: [2*w, c + b, a*b, w + a, w + b]
+    option: '$<value>$'
+    explanation: 'Białe: $\binom{<a>}{2} = <c>$, czarna: $<b>$. Wybieramy jedne i drugą, więc mnożymy: $<c> \cdot <b> = <w>$.'
+
+  - id: permutations-combinations-grid-through-point
+    variants:
+      - { u: 1, v: 1, c: 2, m: 1 }
+      - { u: 1, v: 1, c: 2, m: 2 }
+      - { u: 1, v: 1, c: 2, m: 3 }
+      - { u: 2, v: 1, c: 3, m: 1 }
+      - { u: 2, v: 1, c: 3, m: 2 }
+      - { u: 2, v: 1, c: 3, m: 3 }
+      - { u: 1, v: 2, c: 3, m: 1 }
+      - { u: 1, v: 2, c: 3, m: 2 }
+      - { u: 1, v: 2, c: 3, m: 3 }
+      - { u: 2, v: 2, c: 6, m: 1 }
+      - { u: 2, v: 2, c: 6, m: 2 }
+      - { u: 2, v: 2, c: 6, m: 3 }
+      - { u: 3, v: 1, c: 4, m: 1 }
+      - { u: 3, v: 1, c: 4, m: 2 }
+    params: { n: [1, 2] }
+    compute: { k: (m + 1)*(2 + (n - 1)*m)/2, w: c*k, s: u + v, z: m + n, t: s + z }
+    question: 'Po liniach siatki idziesz z $A$ do $B$ przez $P$, zawsze w prawo lub w górę. Ile jest takich dróg?'
+    figure:
+      alt: 'Siatka kwadratów. Z A do P jest <u> w prawo i <v> w górę, a z P do B jeszcze <m> w prawo i <n> w górę'
+      box: [(u + m)/2 - 3.4, -0.6, (u + m)/2 + 3.4, v + n + 0.6]
+      draw:
+        - { line: [[0, 0], [u + m, 0], [u + m, v + n], [0, v + n], [0, 0]] }
+        - { line: [[u, 0], [u, v + n]] }
+        - { line: [[0, v], [u + m, v]] }
+        - { line: [[1, 0], [1, v + n]] }
+        - { line: [[u + m - 1, 0], [u + m - 1, v + n]] }
+        - { line: [[u + 1, 0], [u + 1, v + n]] }
+        - { line: [[0, 1], [u + m, 1]] }
+        - { line: [[0, v + n - 1], [u + m, v + n - 1]] }
+        - { dot: [0, 0] }
+        - { dot: [u + m, v + n] }
+        - { dot: [u, v], tone: accent }
+        - { text: [-0.35, -0.3], is: 'A' }
+        - { text: [u + m + 0.35, v + n + 0.3], is: 'B' }
+        - { text: [u - 0.3, v + 0.3], is: 'P' }
+    answer: w
+    wrong: [c + k, t, 2*w, w + c, c*(m + n), w + k, w - 1]
+    option: '$<value>$'
+    explanation: 'Liczba dróg z $A$ do $P$ to $\binom{<s>}{<v>} = <c>$, a z $P$ do $B$ $\binom{<z>}{<n>} = <k>$. Każdą łączymy z każdą: $<c> \cdot <k> = <w>$.'

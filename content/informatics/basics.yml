@@ -1,0 +1,313 @@
+title: Podstawy Informatyki
+description: Architektura komputera, pamięć RAM, CPU, sieci, protokoły, bazy danych i systemy operacyjne.
+icon: 💻
+results:
+  perfect:
+    emoji: 🚀
+    title: Senior Architekt!
+    text: Bezbłędnie! Architektura systemów i kod nie mają przed Tobą tajemnic.
+  great:
+    emoji: 💻
+    title: Mid Developer
+    text: Świetny wynik, posiadasz szeroką wiedzę o technologiach i sprzęcie.
+  good:
+    emoji: ⌨️
+    title: Junior Developer
+    text: Dobre podstawy, ale warto jeszcze trochę poćwiczyć i zgłębić teorię.
+  poor:
+    emoji: 🐛
+    title: Znaleziono bugi (Stażysta)
+    text: W Twojej wiedzy wystąpiło kilka błędów (bugów). Przeczytaj wyjaśnienia i zrób debugowanie wiedzy w kolejnym podejściu.
+
+examples:
+  - title: Liczba dwójkowa
+    for: [informatics-basics-06, informatics-basics-23]
+    problem: Ile to jest dwójkowe $1011$ w systemie dziesiętnym?
+    steps:
+      - Pozycje od prawej mają wartości 1, 2, 4 i 8.
+      - 'Dodajemy wartości tam, gdzie stoi jedynka: $8 + 2 + 1 = 11$.'
+    try:
+      problem: Ile to jest dwójkowe $1101$ w systemie dziesiętnym?
+      steps:
+        - Jedynki stoją na pozycjach 8, 4 i 1.
+        - $8 + 4 + 1 = \boxed{?}$
+      answer: '13'
+      wrong:
+        - '11'
+        - '3'
+        - '14'
+      explanation: $8 + 4 + 1 = 13$. Pozycja o wartości 2 ma zero, więc jej nie dodajemy.
+
+tasks:
+  - id: informatics-basics-01
+    level: 1
+    question: Czym jest algorytm?
+    answer: Ciągiem kroków rozwiązujących dany problem
+    wrong:
+      - Programem zapisanym w języku maszynowym
+      - Zbiorem danych wejściowych do programu
+      - Językiem do zapisywania programów
+    explanation: Algorytm to ściśle określony zestaw instrukcji lub kroków, które należy wykonać, aby rozwiązać konkretne zadanie lub problem logiczny.
+
+  - id: informatics-basics-02
+    level: 1
+    question: Z ilu bitów składa się jeden bajt?
+    answer: '8'
+    wrong:
+      - '4'
+      - '16'
+      - '32'
+    explanation: Powszechnie przyjętym standardem w informatyce jest to, że 1 bajt (B) równa się 8 bitom (b). Pozwala to na zakodowanie 256 różnych wartości.
+
+  - id: informatics-basics-03
+    level: 1
+    question: Co oznacza skrót RAM?
+    answer: Random Access Memory
+    wrong:
+      - Read Access Memory
+      - Run Application Memory
+      - Real Action Memory
+    explanation: Random Access Memory (Pamięć o swobodnym dostępie) to pamięć operacyjna komputera, używana do przechowywania danych aktualnie wykonywanych programów. Kasuje się po wyłączeniu zasilania.
+
+  - id: informatics-basics-04
+    level: 2
+    question: Który język służy przede wszystkim do nadawania wyglądu stronom WWW?
+    answer: CSS
+    wrong:
+      - HTML
+      - Python
+      - Java
+    explanation: CSS (Cascading Style Sheets) to język arkuszy stylów, który odpowiada za układ, kolory, fonty i ogólny wygląd elementów strukturalnych stworzonych w HTML.
+
+  - id: informatics-basics-05
+    level: 1
+    question: Co to jest adres IP?
+    answer: Numer urządzenia w sieci
+    wrong:
+      - Nazwa strony wpisywana w przeglądarce
+      - Fabryczny numer karty sieciowej
+      - Hasło do sieci Wi-Fi
+    explanation: Adres IP (Internet Protocol) to unikalny numer przypisywany urządzeniom w sieci komputerowej, służący do ich identyfikacji i komunikacji między nimi.
+
+  - id: informatics-basics-06
+    level: 1
+    question: 'System binarny (dwójkowy) opiera się wyłącznie na cyfrach:'
+    answer: 0 i 1
+    wrong:
+      - 1 i 2
+      - 0 do 9
+      - 0 do 7
+    explanation: System binarny wykorzystuje tylko cyfry 0 i 1. Jest to podstawa działania elektroniki cyfrowej, gdzie stany te odpowiadają brakowi lub obecności napięcia.
+
+  - id: informatics-basics-07
+    level: 2
+    question: Jakie jest główne zadanie kompilatora?
+    answer: Tłumaczy kod źródłowy na język maszynowy
+    wrong:
+      - Wykonuje kod linijka po linijce
+      - Znajduje i poprawia błędy logiczne w kodzie
+      - Łączy program z bazą danych
+    explanation: Kompilator to program, który analizuje kod napisany w języku wysokiego poziomu (np. C++) i tłumaczy go w całości na kod zrozumiały dla procesora (język maszynowy).
+
+  - id: informatics-basics-08
+    level: 1
+    question: Co kryje się pod skrótem CPU?
+    answer: Central Processing Unit
+    wrong:
+      - Computer Personal Unit
+      - Control Program Utility
+      - Central Power Unit
+    explanation: Central Processing Unit to jednostka centralna, potocznie nazywana procesorem. Jest to 'mózg' komputera, wykonujący operacje arytmetyczne i logiczne.
+
+  - id: informatics-basics-09
+    level: 3
+    question: Jaki port sieciowy jest domyślnie wykorzystywany przez protokół HTTPS?
+    answer: '443'
+    wrong:
+      - '21'
+      - '80'
+      - '8080'
+    explanation: HTTPS (szyfrowana wersja HTTP) standardowo komunikuje się na porcie 443. Port 80 jest zarezerwowany dla nieszyfrowanego połączenia HTTP.
+
+  - id: informatics-basics-10
+    level: 3
+    question: W jakiej strukturze danych elementy działają zgodnie z zasadą LIFO (Last In, First Out)?
+    answer: Stos
+    wrong:
+      - Kolejka
+      - Drzewo
+      - Lista wiązana
+    explanation: Stos (Stack) to struktura, w której ostatni dodany element jest zdejmowany jako pierwszy (jak stos talerzy). Kolejka z kolei działa na zasadzie FIFO (First In, First Out).
+
+  - id: informatics-basics-11
+    level: 2
+    question: Do czego służy język SQL?
+    answer: Do pracy z relacyjnymi bazami danych
+    wrong:
+      - Do opisu wyglądu stron internetowych
+      - Do przesyłania plików między serwerami
+      - Do tworzenia arkuszy kalkulacyjnych
+    explanation: SQL (Structured Query Language) to standaryzowany język używany do pobierania, wstawiania, modyfikowania i usuwania danych w relacyjnych bazach danych (np. MySQL, PostgreSQL).
+
+  - id: informatics-basics-12
+    level: 3
+    question: Który protokół służy do dynamicznego i automatycznego przydzielania adresów IP urządzeniom w sieci?
+    answer: DHCP
+    wrong:
+      - DNS
+      - FTP
+      - SMTP
+    explanation: DHCP (Dynamic Host Configuration Protocol) automatycznie konfiguruje parametry sieciowe urządzeń, przydzielając im m.in. adres IP, maskę podsieci czy adres bramy domyślnej.
+
+  - id: informatics-basics-13
+    level: 1
+    question: Który z poniższych systemów operacyjnych posiada w pełni otwarty kod źródłowy (open source)?
+    answer: Linux
+    wrong:
+      - Windows 11
+      - macOS
+      - iOS
+    explanation: Linux to darmowy, otwartoźródłowy system operacyjny. Jego jądro jest rozwijane przez społeczność programistów na całym świecie, co odróżnia go od zamkniętych systemów komercyjnych.
+
+  - id: informatics-basics-14
+    level: 2
+    question: 'Typ danych przyjmujący wyłącznie wartości Prawda (True) lub Fałsz (False) to:'
+    answer: Boolean
+    wrong:
+      - Integer
+      - String
+      - Float
+    explanation: Typ logiczny (Boolean) to podstawowy typ danych w informatyce i algebrze Boole'a. Posiada tylko dwa możliwe stany.
+
+  - id: informatics-basics-15
+    level: 2
+    question: 'Podstawowym znacznikiem HTML używanym do wstawienia hiperłącza (linku) jest:'
+    answer: <a>
+    wrong:
+      - <link>
+      - <href>
+      - <url>
+    explanation: Znacznik <a> (od 'anchor') służy do definiowania odnośników w dokumencie HTML. Atrybut 'href' wewnątrz tego znacznika określa docelowy adres URL.
+
+  - id: informatics-basics-16
+    level: 3
+    question: Które pojęcie jest integralną częścią programowania obiektowego (OOP)?
+    answer: Polimorfizm
+    wrong:
+      - Rekurencja
+      - Wskaźnik instrukcji
+      - Pętla while
+    explanation: Polimorfizm, dziedziczenie, hermetyzacja i abstrakcja to cztery główne filary programowania zorientowanego obiektowo.
+
+  - id: informatics-basics-17
+    level: 3
+    question: Jaka jest złożoność obliczeniowa wyszukiwania binarnego w posortowanej tablicy?
+    answer: $O(\log n)$
+    wrong:
+      - $O(1)$
+      - $O(n)$
+      - $O(n^2)$
+    explanation: Wyszukiwanie binarne w każdym kroku dzieli przeszukiwany zbiór o połowę. Dlatego jego czas działania rośnie logarytmicznie w stosunku do liczby elementów.
+
+  - id: informatics-basics-18
+    level: 1
+    question: Czym jest atak typu 'Phishing'?
+    answer: Wyłudzeniem danych przez podszycie się pod kogoś
+    wrong:
+      - Zablokowaniem serwera tysiącami żądań
+      - Zaszyfrowaniem plików i żądaniem okupu
+      - Odgadywaniem hasła przez próbowanie kombinacji
+    explanation: Phishing polega najczęściej na wysyłaniu fałszywych e-maili (np. przypominających wiadomość z banku), które skłaniają użytkownika do wpisania loginu i hasła na spreparowanej stronie.
+
+  - id: informatics-basics-19
+    level: 1
+    question: Gdzie przeglądarka internetowa zapisuje małe porcje danych (np. o logowaniu lub koszyku) po stronie klienta?
+    answer: W plikach cookies (ciasteczkach)
+    wrong:
+      - W pamięci podręcznej procesora
+      - W tabeli na serwerze DNS
+      - W plikach konfiguracyjnych systemu
+    explanation: Ciasteczka (cookies) oraz pamięć lokalna (Local Storage) to mechanizmy pozwalające stronom WWW 'zapamiętywać' informacje o użytkowniku i jego sesji w obrębie przeglądarki.
+
+  - id: informatics-basics-20
+    level: 3
+    question: Jak nazywa się struktura danych w kształcie drzewa, w której każdy węzeł ma co najwyżej dwóch potomków?
+    answer: Drzewo binarne
+    wrong:
+      - Graf skierowany
+      - Drzewo rozpinające
+      - Lista dwukierunkowa
+    explanation: 'Drzewo binarne (Binary Tree) to struktura, w której wyróżniamy korzeń, a z każdego elementu mogą wychodzić maksymalnie dwa odgałęzienia: lewe i prawe dziecko.'
+
+  - id: informatics-basics-21
+    level: 2
+    question: 'Program zdejmuje ze stosu dwa elementy, a potem kładzie na niego element E. Co leży teraz bezpośrednio pod E?'
+    figure:
+      alt: 'Stos z czterech pudełek. Od dołu leżą: A, B, C i na samym wierzchu D'
+      box: [0, 0, 8, 4.9]
+      draw:
+        - { line: [[2.8, 0], [5.2, 0], [5.2, 0.95], [2.8, 0.95], [2.8, 0]] }
+        - { text: [4, 0.47], is: A }
+        - { line: [[2.8, 0.95], [5.2, 0.95], [5.2, 1.9], [2.8, 1.9], [2.8, 0.95]] }
+        - { text: [4, 1.42], is: B }
+        - { line: [[2.8, 1.9], [5.2, 1.9], [5.2, 2.85], [2.8, 2.85], [2.8, 1.9]] }
+        - { text: [4, 2.38], is: C }
+        - { line: [[2.8, 2.85], [5.2, 2.85], [5.2, 3.8], [2.8, 3.8], [2.8, 2.85]] }
+        - { text: [4, 3.32], is: D }
+        - { text: [1.2, 3.32], is: wierzch }
+        - { line: [[2, 3.32], [2.7, 3.32]], arrow: true }
+    answer: B
+    wrong: [C, D, A]
+    explanation: 'Ze stosu zdejmujesz zawsze od góry, czyli D i C. Element E trafia więc na B.'
+
+  - id: informatics-basics-22
+    level: 2
+    question: 'Dlaczego to nie jest drzewo binarne?'
+    figure:
+      alt: 'Drzewo z korzeniem A. Pod A są B i C. Pod B są D, E i F. Pod C jest tylko G'
+      box: [0, 0.3, 10, 5.7]
+      draw:
+        - { line: [[4.57, 4.66], [2.93, 3.34]] }
+        - { line: [[5.43, 4.66], [7.07, 3.34]] }
+        - { line: [[2.14, 2.58], [1.16, 1.42]] }
+        - { line: [[2.5, 2.45], [2.5, 1.55]] }
+        - { line: [[2.86, 2.58], [3.84, 1.42]] }
+        - { line: [[7.5, 2.45], [7.5, 1.55]] }
+        - { circle: [5, 5, 0.55] }
+        - { text: [5, 5], is: A }
+        - { circle: [2.5, 3, 0.55] }
+        - { text: [2.5, 3], is: B }
+        - { circle: [7.5, 3, 0.55] }
+        - { text: [7.5, 3], is: C }
+        - { circle: [0.8, 1, 0.55] }
+        - { text: [0.8, 1], is: D }
+        - { circle: [2.5, 1, 0.55] }
+        - { text: [2.5, 1], is: E }
+        - { circle: [4.2, 1, 0.55] }
+        - { text: [4.2, 1], is: F }
+        - { circle: [7.5, 1, 0.55] }
+        - { text: [7.5, 1], is: G }
+    answer: Z węzła B wychodzą trzy gałęzie
+    wrong: [Z węzła C wychodzi tylko jedna gałąź, Liczba węzłów jest nieparzysta, Z węzła D nie wychodzi żadna gałąź]
+    explanation: W drzewie binarnym każdy węzeł ma najwyżej dwóch bezpośrednich potomków. Jeden albo żaden też jest dozwolony.
+
+  - id: informatics-basics-23
+    level: 1
+    question: 'Świecąca lampka (z kółkiem w środku) to 1, a zgaszona to 0. Jaką liczbę dziesiętną pokazują lampki?'
+    figure:
+      alt: 'Cztery lampki z podpisami 8, 4, 2 i 1. Świecą lampki 8 i 2, pozostałe są zgaszone'
+      box: [0, 0.1, 7.1, 2.2]
+      draw:
+        - { circle: [1, 0.8, 0.55] }
+        - { circle: [1, 0.8, 0.3], fill: true }
+        - { text: [1, 1.8], is: '8' }
+        - { circle: [2.7, 0.8, 0.55] }
+        - { text: [2.7, 1.8], is: '4' }
+        - { circle: [4.4, 0.8, 0.55] }
+        - { circle: [4.4, 0.8, 0.3], fill: true }
+        - { text: [4.4, 1.8], is: '2' }
+        - { circle: [6.1, 0.8, 0.55] }
+        - { text: [6.1, 1.8], is: '1' }
+    answer: '10'
+    wrong: ['5', '2', '12']
+    explanation: 'Dodajesz podpisy świecących lampek: 8 + 2 = 10. W systemie dwójkowym to 1010.'

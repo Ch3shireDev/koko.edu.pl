@@ -1,0 +1,413 @@
+title: Działania na liczbach naturalnych
+description: Rachunki pamięciowe i pisemne, podzielność, NWD i NWW.
+icon: ➗
+requires:
+  - natural-numbers
+
+examples:
+  - title: Kolejność działań
+    for: [natural-operations-23, natural-operations-09, order-of-operations]
+    problem: 'Oblicz: $40 - 4 \cdot (2 + 5)$'
+    steps:
+      - 'Najpierw nawias: $2 + 5 = 7$.'
+      - 'Potem mnożenie: $4 \cdot 7 = 28$.'
+      - 'Na końcu odejmowanie: $40 - 28 = 12$.'
+    try:
+      problem: 'Oblicz: $30 - 18 : (1 + 5)$'
+      steps:
+        - 'Najpierw nawias: $1 + 5 = 6$.'
+        - 'Potem dzielenie: $18 : 6 = 3$.'
+        - $30 - 3 = \boxed{?}$
+      answer: '27'
+      wrong:
+        - '2'
+        - '17'
+        - '33'
+      explanation: Wynik 2 wychodzi, gdy odejmiesz przed dzieleniem. Dzielenie ma pierwszeństwo.
+
+  - title: NWD i NWW
+    for: [natural-operations-13, natural-operations-17, gcd, lcm]
+    problem: Znajdź NWD i NWW liczb 24 i 36.
+    steps:
+      - 'Rozkładamy na czynniki pierwsze: $24 = 2 \cdot 2 \cdot 2 \cdot 3$ oraz $36 = 2 \cdot 2 \cdot 3 \cdot 3$.'
+      - 'NWD to iloczyn wspólnych czynników: $2 \cdot 2 \cdot 3 = 12$.'
+      - 'NWW to NWD razy czynniki, które zostały: $12 \cdot 2 \cdot 3 = 72$.'
+    try:
+      problem: Znajdź NWW liczb 12 i 18.
+      steps:
+        - 'Rozkładamy: $12 = 2 \cdot 2 \cdot 3$ oraz $18 = 2 \cdot 3 \cdot 3$. Wspólne czynniki to 2 i 3.'
+        - 'NWD to 6, a zostały czynniki 2 i 3: $6 \cdot 2 \cdot 3 = \boxed{?}$'
+      answer: '36'
+      wrong:
+        - '6'
+        - '72'
+        - '216'
+      explanation: Liczba 6 to NWD, a 216 to iloczyn obu liczb. Najmniejsza wspólna wielokrotność to 36.
+
+tasks:
+  - id: natural-operations-01
+    level: 1
+    question: 'Oblicz sprytnie: $4 \cdot 17 \cdot 25$'
+    answer: '1700'
+    wrong:
+      - '170'
+      - '680'
+      - '425'
+    explanation: Najpierw $4 \cdot 25 = 100$, a potem $100 \cdot 17 = 1700$. Czynniki wolno przestawiać.
+
+  - id: natural-operations-02
+    level: 1
+    question: Która z tych liczb dzieli się przez 9?
+    answer: '4563'
+    wrong:
+      - '3679'
+      - '2939'
+      - '9019'
+    explanation: Suma cyfr $4 + 5 + 6 + 3 = 18$ dzieli się przez 9. Same dziewiątki w zapisie nie wystarczą.
+
+  - id: natural-operations-03
+    level: 1
+    question: Która z tych liczb jest pierwsza?
+    answer: '53'
+    wrong:
+      - '51'
+      - '57'
+      - '91'
+    explanation: $51 = 3 \cdot 17$, $57 = 3 \cdot 19$, a $91 = 7 \cdot 13$. Liczba 53 dzieli się tylko przez 1 i przez siebie.
+
+  - id: natural-operations-23
+    level: 1
+    question: 'Gdzie wstawisz nawias w $2 \cdot 3 + 4$, żeby wynik był równy 14?'
+    answer: '$2 \cdot (3 + 4)$'
+    wrong:
+      - '$(2 \cdot 3) + 4$'
+      - '$(2 \cdot 3 + 4)$'
+      - 'nie da się'
+    explanation: '$2 \cdot 7 = 14$. Pozostałe zapisy dają 10, tak jak bez nawiasu.'
+
+  - id: natural-operations-05
+    level: 1
+    question: Ola ma 45 naklejek, a Kuba 9. Ile razy więcej naklejek ma Ola?
+    answer: '5'
+    wrong:
+      - '36'
+      - '54'
+      - '6'
+    explanation: '„Ile razy” oznacza iloraz: $45 : 9 = 5$. Różnica 36 mówi, o ile więcej.'
+
+  - id: natural-operations-06
+    level: 1
+    question: Który sposób daje poprawny wynik mnożenia $7 \cdot 98$?
+    answer: $7 \cdot 100 - 7 \cdot 2$
+    wrong:
+      - $7 \cdot 100 - 2$
+      - $7 \cdot 90 + 8$
+      - $7 \cdot 100 + 7 \cdot 2$
+    explanation: '$98 = 100 - 2$, więc odejmujemy 7 dwójek, a nie jedną: $700 - 14 = 686$.'
+
+  - id: natural-operations-07
+    level: 2
+    question: W liczbie 7□5 brakuje cyfry dziesiątek. Którą cyfrę można tam wpisać, żeby liczba dzieliła się i przez 3, i przez 5?
+    answer: '6'
+    wrong:
+      - '2'
+      - '5'
+      - '7'
+    explanation: Na końcu jest 5, więc podzielność przez 5 już mamy. Suma $7 + 6 + 5 = 18$ dzieli się przez 3.
+
+  - id: natural-operations-08
+    level: 2
+    question: Układasz duży sześcian z małych kostek, po 5 kostek wzdłuż każdej krawędzi. Ile kostek potrzebujesz?
+    answer: '125'
+    wrong:
+      - '25'
+      - '15'
+      - '150'
+    explanation: 'Jedna warstwa to $5 \cdot 5 = 25$ kostek, a warstw jest 5: $5^3 = 125$.'
+
+  - id: natural-operations-09
+    level: 2
+    question: 'Oblicz: $48 : 4 \cdot 3$'
+    answer: '36'
+    wrong:
+      - '4'
+      - '16'
+      - '9'
+    explanation: 'Dzielenie i mnożenie wykonujemy od lewej do prawej: $12 \cdot 3 = 36$. Wynik 4 wychodzi, gdy najpierw pomnożysz.'
+
+  - id: natural-operations-10
+    level: 2
+    question: Na wycieczkę jedzie 130 osób. W jednym autokarze mieści się 48 osób. Ile autokarów trzeba zamówić?
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '34'
+    explanation: $130 = 2 \cdot 48 + 34$. Dla 34 osób, które się nie zmieściły, potrzebny jest trzeci autokar.
+
+  - id: natural-operations-11
+    level: 2
+    question: Pewna liczba przy dzieleniu przez 7 daje iloraz 12 i resztę 5. Jaka to liczba?
+    answer: '89'
+    wrong:
+      - '84'
+      - '67'
+      - '24'
+    explanation: 'Mnożymy dzielnik przez iloraz i dodajemy resztę: $7 \cdot 12 + 5 = 89$.'
+
+  - id: natural-operations-12
+    level: 2
+    question: Nie licz dokładnie. Której liczbie najbliższy jest wynik mnożenia $398 \cdot 21$?
+    answer: '8000'
+    wrong:
+      - '800'
+      - '6000'
+      - 80 000
+    explanation: 'Szacujemy: $400 \cdot 20 = 8000$. Dokładny wynik to 8358.'
+
+  - id: natural-operations-13
+    level: 2
+    question: Dwa autobusy ruszają z przystanku o tej samej godzinie. Jeden odjeżdża co 15 minut, a drugi co 20 minut. Po ilu minutach pierwszy raz znowu odjadą razem?
+    answer: '60'
+    wrong:
+      - '35'
+      - '5'
+      - '300'
+    explanation: Szukamy najmniejszej wspólnej wielokrotności liczb 15 i 20. To 60.
+
+  - id: natural-operations-14
+    level: 2
+    question: Który zapis to rozkład liczby 90 na czynniki pierwsze?
+    answer: $2 \cdot 3 \cdot 3 \cdot 5$
+    wrong:
+      - $2 \cdot 5 \cdot 9$
+      - $1 \cdot 2 \cdot 5 \cdot 9$
+      - $2 \cdot 3 \cdot 5 \cdot 5$
+    explanation: '$90 = 9 \cdot 10$, ale 9 i 10 rozkładają się dalej: $3 \cdot 3$ oraz $2 \cdot 5$. Liczby 1 i 9 nie są pierwsze.'
+
+  - id: natural-operations-15
+    level: 2
+    question: 'Kuba obliczył, że $3618 : 6 = 63$. Szacowanie mówi, że to za mało. Jaki jest poprawny wynik?'
+    answer: '603'
+    wrong:
+      - '613'
+      - '630'
+      - '6003'
+    explanation: '$36 : 6 = 6$, w cyfrze 1 szóstka mieści się 0 razy, a $18 : 6 = 3$. Kuba zgubił zero w środku.'
+
+  - id: natural-operations-16
+    level: 2
+    question: Czy każda liczba podzielna przez 2 i przez 4 dzieli się też przez 8?
+    answer: false
+    explanation: Liczba 12 dzieli się przez 2 i przez 4, a przez 8 nie. Każda liczba podzielna przez 4 i tak dzieli się przez 2.
+
+  - id: natural-operations-17
+    level: 3
+    question: Z 84 tulipanów i 60 róż układasz jednakowe bukiety i zużywasz wszystkie kwiaty. Ile najwięcej bukietów powstanie?
+    answer: '12'
+    wrong:
+      - '6'
+      - '24'
+      - '420'
+    explanation: 'To NWD: $84 = 12 \cdot 7$ oraz $60 = 12 \cdot 5$. W każdym bukiecie jest 7 tulipanów i 5 róż.'
+
+  - id: natural-operations-18
+    level: 3
+    question: Ile liczb pierwszych leży między 20 a 40?
+    answer: '4'
+    wrong:
+      - '3'
+      - '5'
+      - '6'
+    explanation: To 23, 29, 31 i 37. Pułapki to $21 = 3 \cdot 7$, $27 = 3 \cdot 9$, $33 = 3 \cdot 11$ i $39 = 3 \cdot 13$.
+
+  - id: natural-operations-19
+    level: 3
+    question: Czy suma dwóch liczb pierwszych może być liczbą pierwszą?
+    answer: true
+    explanation: Na przykład $2 + 3 = 5$. Jedną z nich musi być 2, bo suma dwóch nieparzystych jest parzysta.
+
+  - id: natural-operations-20
+    level: 3
+    question: Który zapis ma wartość 23?
+    answer: '$24 - 8 : (4 + 4)$'
+    wrong:
+      - '$(24 - 8) : 4 + 4$'
+      - '$24 - (8 : 4 + 4)$'
+      - '$(24 - 8 : 4) + 4$'
+    explanation: '$24 - 8 : 8 = 24 - 1 = 23$. Pozostałe zapisy dają 8, 18 i 26.'
+
+  - id: natural-operations-21
+    level: 1
+    question: 'Które działanie daje pole całego prostokąta?'
+    figure:
+      alt: Prostokąt o wysokości 6 podzielony pionową linią na części o szerokości 20 i 3
+      box: [-1.6, -1.6, 23.5, 6.3]
+      draw:
+        - { area: [[0, 0], [20, 0], [20, 6], [0, 6]] }
+        - { area: [[20, 0], [23, 0], [23, 6], [20, 6]], tone: accent }
+        - { text: [10, -1.2], is: '20' }
+        - { text: [21.5, -1.2], is: '3' }
+        - { text: [-1.2, 3], is: '6' }
+    answer: '$6 \cdot 20 + 6 \cdot 3$'
+    wrong: ['$6 \cdot 20 + 3$', '$6 + 20 \cdot 3$', '$6 \cdot 20 \cdot 3$']
+    explanation: 'Prostokąt składa się z dwóch części: $6 \cdot 20$ i $6 \cdot 3$. Razem to $6 \cdot 23 = 138$.'
+
+  - id: natural-operations-22
+    level: 2
+    question: 'Których obliczeń **nie** można użyć do policzenia wszystkich kropek?'
+    figure:
+      alt: 'Trzy dolne rzędy mają po 6 kropek, a dwa górne tylko po 3 kropki z lewej strony'
+      box: [-2.5, -0.4, 7.5, 4.4]
+      draw:
+        - { dot: [0, 0], tone: accent }
+        - { dot: [1, 0], tone: accent }
+        - { dot: [2, 0], tone: accent }
+        - { dot: [3, 0], tone: accent }
+        - { dot: [4, 0], tone: accent }
+        - { dot: [5, 0], tone: accent }
+        - { dot: [0, 1], tone: accent }
+        - { dot: [1, 1], tone: accent }
+        - { dot: [2, 1], tone: accent }
+        - { dot: [3, 1], tone: accent }
+        - { dot: [4, 1], tone: accent }
+        - { dot: [5, 1], tone: accent }
+        - { dot: [0, 2], tone: accent }
+        - { dot: [1, 2], tone: accent }
+        - { dot: [2, 2], tone: accent }
+        - { dot: [3, 2], tone: accent }
+        - { dot: [4, 2], tone: accent }
+        - { dot: [5, 2], tone: accent }
+        - { dot: [0, 3], tone: accent }
+        - { dot: [1, 3], tone: accent }
+        - { dot: [2, 3], tone: accent }
+        - { dot: [0, 4], tone: accent }
+        - { dot: [1, 4], tone: accent }
+        - { dot: [2, 4], tone: accent }
+    answer: '$5 \cdot 6 - 2 \cdot 2$'
+    wrong: ['$3 \cdot 6 + 2 \cdot 3$', '$5 \cdot 3 + 3 \cdot 3$', '$5 \cdot 6 - 2 \cdot 3$']
+    explanation: 'Kropek jest 24, a w rogu brakuje 2 rzędów po 3, czyli 6. Działanie $5 \cdot 6 - 2 \cdot 2$ daje 26.'
+
+  - id: natural-operations-24
+    level: 1
+    question: 'Czy liczba 41 512 dzieli się przez 3?'
+    answer: 'nie'
+    wrong: ['tak']
+    reason:
+      answer: 'suma jej cyfr to 13'
+      wrong: ['jej ostatnia cyfra to 2', 'jej dwie ostatnie cyfry to 12']
+    explanation: '$4 + 1 + 5 + 1 + 2 = 13$, a 13 nie dzieli się przez 3. Końcówka liczby mówi tylko o podzielności przez 2, 4, 5 lub 10.'
+
+  - id: natural-operations-25
+    level: 2
+    question: 'Weź największą i najmniejszą liczbę trzycyfrową o sumie cyfr równej 5. Ile wynosi ich suma?'
+    answer: '604'
+    wrong: ['500', '605', '613']
+    explanation: 'Największa to 500, a najmniejsza 104. $500 + 104 = 604$. Liczba 113 też ma sumę cyfr 5, ale jest większa od 104.'
+
+  - id: natural-operations-26
+    level: 2
+    question: 'Na listwie o długości 60 cm zaznaczasz miejsca cięcia: czerwone co 4 cm i zielone co 6 cm. Na końcach listwy nie ma znaków. Ile razy kolory trafią w to samo miejsce?'
+    answer: '4'
+    wrong: ['3', '5', '6']
+    explanation: 'NWW liczb 4 i 6 to 12, więc wspólne miejsca to 12, 24, 36 i 48 cm. Na 60 cm listwa się kończy.'
+
+  - id: natural-operations-27
+    level: 2
+    question: 'Czy iloczyn trzech kolejnych liczb naturalnych zawsze dzieli się przez 6?'
+    answer: 'tak'
+    wrong: ['nie']
+    reason:
+      answer: 'jest wśród nich liczba parzysta i liczba podzielna przez 3'
+      wrong: ['jest wśród nich zawsze liczba podzielna przez 6', 'ich suma dzieli się zawsze przez 3 i przez 2']
+    explanation: 'Co druga liczba jest parzysta, a co trzecia dzieli się przez 3. Wśród trzech kolejnych jest więc i jedna, i druga, np. $7 \cdot 8 \cdot 9$.'
+
+  - id: natural-operations-28
+    level: 2
+    question: 'Kod do szafki ma postać $XYYX$. $X$ to NWD liczb 16 i 24, a $Y$ to NWW liczb 2 i 3. Jaki to kod?'
+    answer: '8668'
+    wrong: ['6886', '4664', '2662']
+    explanation: 'NWD liczb 16 i 24 to 8, a NWW liczb 2 i 3 to 6. Kod to 8, 6, 6, 8.'
+
+  - id: natural-operations-29
+    level: 3
+    question: 'W pudełku były kule z numerami od 1 do 9. Wyjęto 4 kule. Suma każdych dwóch kul, które zostały, jest parzysta. Ile wynosi suma numerów wyjętych kul?'
+    answer: '20'
+    wrong: ['18', '24', '25']
+    explanation: 'Zostały kule tego samego rodzaju. Pięć jest tylko nieparzystych, więc wyjęto $2 + 4 + 6 + 8 = 20$.'
+
+generators:
+  - id: order-of-operations
+    params: { a: [ 2, 20 ], b: [ 2, 9 ], c: [ 2, 9 ] }
+    compute: { m: b*c, w: a + m }
+    question: 'Oblicz: $<a> + <b> \cdot <c>$'
+    answer: w
+    wrong: [ (a + b)*c, a*b + c, a + b + c, w + c, w - b, w + 10 ]
+    option: $<value>$
+    explanation: 'Najpierw mnożenie: $<b> \cdot <c> = <m>$. Potem dodawanie: $<a> + <m> = <w>$.'
+
+  - id: division-remainder
+    params: { q: [ 5, 40 ], r: [ 1, 5 ], m: [ 2, 4 ] }
+    compute: { b: r + m, p: b*q, n: p + r }
+    question: Jaka jest reszta z dzielenia $<n>$ przez $<b>$?
+    answer: r
+    wrong: [ m, q, r + 1, r - 1, b ]
+    option: $<value>$
+    explanation: $<b> \cdot <q> = <p>$, a do $<n>$ brakuje jeszcze $<r>$. Reszta jest zawsze mniejsza od dzielnika.
+
+  - id: gcd
+    params: { k: [ 2, 15 ] }
+    variants:
+      - { p: '2', q: '3' }
+      - { p: '3', q: '4' }
+      - { p: '2', q: '5' }
+      - { p: '3', q: '5' }
+      - { p: '4', q: '5' }
+      - { p: '5', q: '6' }
+      - { p: '4', q: '7' }
+      - { p: '3', q: '8' }
+    compute: { a: k*p, b: k*q, w: k*p*q }
+    question: Jaki jest największy wspólny dzielnik (NWD) liczb $<a>$ i $<b>$?
+    answer: k
+    wrong: [ 2*k, w, a, b - a, '1', p*q ]
+    option: $<value>$
+    explanation: $<a> = <k> \cdot <p>$ oraz $<b> = <k> \cdot <q>$, a liczby $<p>$ i $<q>$ nie mają już wspólnego dzielnika większego od 1.
+
+  - id: lcm
+    params: { k: [ 2, 12 ] }
+    variants:
+      - { p: '2', q: '3' }
+      - { p: '3', q: '4' }
+      - { p: '2', q: '5' }
+      - { p: '3', q: '5' }
+      - { p: '4', q: '5' }
+      - { p: '5', q: '6' }
+    compute: { a: k*p, b: k*q, w: k*p*q }
+    question: Jaka jest najmniejsza wspólna wielokrotność (NWW) liczb $<a>$ i $<b>$?
+    answer: w
+    wrong: [ k, a*b, a + b, 2*w, w + b ]
+    option: $<value>$
+    explanation: 'To najmniejsza liczba, która dzieli się przez obie: $<a> \cdot <q> = <w>$ oraz $<b> \cdot <p> = <w>$.'
+
+  - id: natural-operations-machine-figure
+    params: { x: [3, 15], a: [2, 6], b: [2, 20] }
+    compute: { m: a*x, r: m + b, q: r - b }
+    question: 'Jaka liczba weszła do pierwszego pola?'
+    figure:
+      alt: 'Trzy pola w rzędzie. Liczba z pierwszego jest pomnożona przez <a>, wynik trafia do drugiego, tam dodaje się <b> i w trzecim jest <r>'
+      box: [0, -0.1, 10, 2.2]
+      draw:
+        - { area: [[0, 0], [1.8, 0], [1.8, 1.4], [0, 1.4]] }
+        - { text: [0.9, 0.7], is: '?' }
+        - { area: [[4.1, 0], [5.9, 0], [5.9, 1.4], [4.1, 1.4]] }
+        - { text: [5, 0.7], is: '…' }
+        - { area: [[8.2, 0], [10, 0], [10, 1.4], [8.2, 1.4]] }
+        - { text: [9.1, 0.7], is: '<r>' }
+        - { line: [[1.9, 0.7], [4, 0.7]], arrow: true }
+        - { line: [[6, 0.7], [8.1, 0.7]], arrow: true }
+        - { text: [2.9, 1.4], is: '· <a>' }
+        - { text: [7, 1.4], is: '+ <b>' }
+    answer: x
+    wrong: [m, (r + b)*a, r*a - b, x + b, x + 1, x - 1]
+    option: '$<value>$'
+    explanation: 'Idziemy od końca i odwracamy działania: $<r> - <b> = <q>$, a potem $<q> : <a> = <x>$.'

@@ -1,0 +1,420 @@
+title: 'Węglowodory: reakcje'
+description: Podstawianie, przyłączanie, polimery, benzen i przeróbka ropy.
+icon: ⛽
+requires:
+  - organic-intro
+
+examples:
+  - title: Spalanie całkowite
+    for: [hydrocarbon-reactions-23, alkane-combustion-oxygen]
+    problem: 'Uzgodnij równanie: $C_3H_8 + O_2 \rightarrow CO_2 + H_2O$'
+    steps:
+      - 'Węgiel: 3 atomy, więc przed $CO_2$ wpisujesz 3.'
+      - 'Wodór: 8 atomów, więc przed $H_2O$ wpisujesz 4.'
+      - 'Tlen po prawej: $3 \cdot 2 + 4 = 10$ atomów, czyli 5 cząsteczek $O_2$.'
+      - 'Wynik: $C_3H_8 + 5O_2 \rightarrow 3CO_2 + 4H_2O$.'
+    try:
+      problem: 'Ile cząsteczek tlenu potrzeba do całkowitego spalenia jednej cząsteczki etenu $C_2H_4$?'
+      steps:
+        - 'Powstają 2 cząsteczki $CO_2$ i 2 cząsteczki $H_2O$.'
+        - 'Tlen po prawej: $2 \cdot 2 + 2 = 6$ atomów.'
+        - 'Cząsteczek $O_2$ potrzeba $\boxed{?}$'
+      answer: '3'
+      wrong:
+        - '6'
+        - '2'
+        - '4'
+      explanation: 'Sześć atomów tlenu to 3 cząsteczki: $C_2H_4 + 3O_2 \rightarrow 2CO_2 + 2H_2O$.'
+
+  - title: Od polimeru do monomeru
+    for: [hydrocarbon-reactions-12, hydrocarbon-reactions-13, hydrocarbon-reactions-14, hydrocarbon-reactions-25, degree-of-polymerisation]
+    problem: 'Fragment polimeru to $-CH_2-CHCl-CH_2-CHCl-$. Z jakiego monomeru powstał?'
+    steps:
+      - 'Szukasz najmniejszego powtarzającego się fragmentu: $-CH_2-CHCl-$.'
+      - Między tymi dwoma atomami węgla monomer miał wiązanie podwójne.
+      - 'Monomer to $CH_2=CHCl$, czyli chloroeten.'
+    try:
+      problem: 'Z jakiego monomeru powstał polimer $-CH_2-CH(CH_3)-CH_2-CH(CH_3)-$?'
+      steps:
+        - 'Powtarza się fragment $-CH_2-CH(CH_3)-$.'
+        - 'Wstawiasz wiązanie podwójne i otrzymujesz $\boxed{?}$'
+      answer: $CH_2=CHCH_3$
+      wrong:
+        - $CH_2=CH_2$
+        - $CH_3CH_2CH_3$
+        - $CH_3CH=CHCH_3$
+      explanation: To propen. Grupa metylowa nie wchodzi do łańcucha głównego, tylko zostaje z boku.
+
+tasks:
+  - id: hydrocarbon-reactions-01
+    level: 1
+    question: Mieszanina metanu i chloru stoi w ciemności i nic się nie dzieje. Co uruchomi reakcję?
+    answer: naświetlenie mieszaniny
+    wrong:
+      - dodanie wody bromowej
+      - ochłodzenie mieszaniny
+      - dodanie wodoru
+    explanation: Światło rozrywa cząsteczki $Cl_2$ na bardzo aktywne atomy, które zaczynają podstawianie.
+
+  - id: hydrocarbon-reactions-02
+    level: 2
+    question: Metan reaguje z chlorem na świetle. Co powstaje, gdy podstawi się jeden atom wodoru?
+    answer: $CH_3Cl + HCl$
+    wrong:
+      - $CH_3Cl + H_2$
+      - $CH_2Cl_2 + H_2$
+      - $CH_3Cl + 2HCl$
+    explanation: 'Jeden atom z cząsteczki $Cl_2$ trafia do metanu, a drugi zabiera wodór: $CH_4 + Cl_2 \rightarrow CH_3Cl + HCl$.'
+
+  - id: hydrocarbon-reactions-03
+    level: 2
+    question: Ile różnych związków może powstać, gdy jeden atom wodoru w propanie zastąpi chlor?
+    answer: '2'
+    wrong:
+      - '1'
+      - '3'
+      - '8'
+    explanation: Chlor może trafić na koniec łańcucha (1-chloropropan) lub do środka (2-chloropropan). Oba końce są takie same.
+
+  - id: hydrocarbon-reactions-04
+    level: 1
+    question: Eten reaguje z wodą w obecności kwasu siarkowego(VI). Co powstaje?
+    answer: etanol
+    wrong:
+      - etanal
+      - etan
+      - kwas etanowy
+    explanation: 'Woda przyłącza się do wiązania podwójnego: $CH_2=CH_2 + H_2O \rightarrow CH_3CH_2OH$.'
+
+  - id: hydrocarbon-reactions-05
+    level: 2
+    question: Co powstaje, gdy eten przyłączy chlorowodór?
+    answer: chloroetan
+    wrong:
+      - chloroeten
+      - 1,2-dichloroetan
+      - etan i chlor
+    explanation: Do jednego atomu węgla trafia wodór, a do drugiego chlor. 1,2-dichloroetan powstałby z $Cl_2$.
+
+  - id: hydrocarbon-reactions-06
+    level: 3
+    question: Propen przyłącza $HCl$. Jakie organiczne produkty mogą powstać?
+    answer: 1-chloropropan i 2-chloropropan
+    wrong:
+      - tylko 1,2-dichloropropan
+      - 1-chloropropan i 3-chloropropan
+      - 1,1-dichloropropan i 2,2-dichloropropan
+    explanation: Propen jest niesymetryczny, więc chlor może trafić do atomu nr 1 lub 2. 3-chloropropan to błędna nazwa 1-chloropropanu.
+
+  - id: hydrocarbon-reactions-07
+    level: 3
+    question: Który alken po przyłączeniu wody daje tylko jeden alkohol?
+    answer: but-2-en
+    wrong:
+      - but-1-en
+      - propen
+      - pent-1-en
+    explanation: But-2-en jest symetryczny i zawsze daje butan-2-ol. Pozostałe mogą dać alkohol z grupą $-OH$ przy atomie nr 1 lub 2.
+
+  - id: hydrocarbon-reactions-08
+    level: 1
+    question: Ciekły węglowodór odbarwia wodę bromową i roztwór $KMnO_4$. Co to może być?
+    answer: heks-1-en
+    wrong:
+      - heksan
+      - benzen
+      - oktan
+    explanation: Odbarwia je wiązanie podwójne lub potrójne. Alkany i benzen w tych warunkach nie reagują.
+
+  - id: hydrocarbon-reactions-09
+    level: 2
+    question: Etyn przyłącza brom, którego jest pod dostatkiem. Jaki jest końcowy produkt?
+    answer: $CHBr_2CHBr_2$
+    wrong:
+      - $CHBr=CHBr$
+      - $CH_2BrCH_2Br$
+      - $CBr_3CBr_3$
+    explanation: Wiązanie potrójne przyłącza dwie cząsteczki $Br_2$. $CHBr=CHBr$ to produkt przejściowy po pierwszej z nich.
+
+  - id: hydrocarbon-reactions-10
+    level: 3
+    question: Etyn reaguje z wodą w obecności soli rtęci(II) i kwasu. Co jest końcowym produktem?
+    answer: etanal
+    wrong:
+      - etanol
+      - etano-1,2-diol
+      - kwas etanowy
+    explanation: Powstający najpierw alkohol z wiązaniem podwójnym jest nietrwały i zmienia się w $CH_3CHO$. Etanol powstałby z etenu.
+
+  - id: hydrocarbon-reactions-11
+    level: 2
+    question: Ile moli wodoru potrzeba, żeby zamienić 0,5 mola propynu w propan?
+    answer: 1 mol
+    wrong:
+      - 0,5 mola
+      - 2 mole
+      - 1,5 mola
+    explanation: Wiązanie potrójne przyłącza 2 cząsteczki $H_2$, więc potrzeba $2 \cdot 0{,}5 = 1$ mol.
+
+  - id: hydrocarbon-reactions-12
+    level: 1
+    question: Który związek może ulec polimeryzacji?
+    answer: $CH_2=CHCl$
+    wrong:
+      - $CH_3CH_2Cl$
+      - $CH_2ClCH_2Cl$
+      - $CH_3CH_2CH_3$
+    explanation: Potrzebne jest wiązanie wielokrotne, które pęka i łączy cząsteczki w łańcuch. Z chloroetenu powstaje PVC.
+
+  - id: hydrocarbon-reactions-13
+    level: 2
+    question: Powłoka patelni ma budowę $-CF_2-CF_2-CF_2-CF_2-$. Jaki był monomer?
+    answer: $CF_2=CF_2$
+    wrong:
+      - $CF_3CF_3$
+      - $CHF=CHF$
+      - $CF_2=CH_2$
+    explanation: To teflon. W polimerze nie ma wodoru, więc nie mogło go być w monomerze.
+
+  - id: hydrocarbon-reactions-14
+    level: 3
+    question: Który fragment łańcucha powstaje podczas polimeryzacji but-2-enu?
+    answer: $-CH(CH_3)-CH(CH_3)-$
+    wrong:
+      - $-CH_2-CH_2-CH_2-CH_2-$
+      - $-CH_2-CH(C_2H_5)-$
+      - $-CH_2-C(CH_3)_2-$
+    explanation: W $CH_3CH=CHCH_3$ łańcuch tworzą tylko dwa atomy węgla z wiązania podwójnego. Grupy $CH_3$ zostają z boku.
+
+  - id: hydrocarbon-reactions-15
+    level: 2
+    question: Dlaczego spalanie odpadów z PVC w domowym piecu jest szczególnie groźne?
+    answer: Powstają chlorowodór i inne trujące związki chloru
+    wrong:
+      - Powstają trujące tlenki azotu zawartego w tym tworzywie
+      - Powstaje siarkowodór o zapachu zgniłych jaj
+      - Powstają fluorowodór i inne związki fluoru
+    explanation: PVC to poli(chlorek winylu). Zawiera chlor, który podczas spalania tworzy żrący $HCl$.
+
+  - id: hydrocarbon-reactions-16
+    level: 2
+    question: Dlaczego benzen nie odbarwia wody bromowej, choć ma mało wodoru?
+    answer: Część jego elektronów jest zdelokalizowana w pierścieniu
+    wrong:
+      - Ma w pierścieniu tylko zwykłe wiązania pojedyncze
+      - Ma trzy wiązania podwójne słabsze niż w etenie
+      - Nie miesza się z wodą, więc nie styka się z bromem
+    explanation: Elektrony rozłożone na cały pierścień czynią go trwałym. Nie ma w nim zwykłych wiązań podwójnych, które łatwo przyłączają brom.
+
+  - id: hydrocarbon-reactions-17
+    level: 3
+    question: Jakie są długości wiązań między atomami węgla w benzenie?
+    answer: jednakowe, pośrednie między etanem i etenem
+    wrong:
+      - trzy krótsze i trzy dłuższe, na przemian
+      - jednakowe, takie jak w cząsteczce etanu
+      - jednakowe, takie jak w cząsteczce etynu
+    explanation: Zdelokalizowane elektrony są rozłożone równo, więc żadne wiązanie nie jest ani zwykłym pojedynczym, ani podwójnym.
+
+  - id: hydrocarbon-reactions-18
+    level: 1
+    question: Podczas destylacji ropy benzyna skrapla się wyżej w kolumnie niż olej napędowy. Dlaczego?
+    answer: Ma niższą temperaturę wrzenia
+    wrong:
+      - Ma większą gęstość
+      - Ma dłuższe cząsteczki
+      - Ma wyższą temperaturę wrzenia
+    explanation: Na górze kolumny jest chłodniej, więc skraplają się tam związki o krótszych cząsteczkach i niższej temperaturze wrzenia.
+
+  - id: hydrocarbon-reactions-19
+    level: 2
+    question: Rafineria ma za dużo ciężkich frakcji o długich łańcuchach, a za mało benzyny. Który proces pomoże?
+    answer: kraking
+    wrong:
+      - polimeryzacja
+      - ponowna destylacja
+      - uwodornienie benzenu
+    explanation: Kraking rozrywa długie cząsteczki na krótsze. Destylacja tylko rozdziela to, co już jest w mieszaninie.
+
+  - id: hydrocarbon-reactions-20
+    level: 3
+    question: 'Z heptanu otrzymano toluen, żeby zwiększyć liczbę oktanową: $C_7H_{16} \rightarrow C_7H_8 + 4H_2$. Jaki to proces?'
+    answer: reforming
+    wrong:
+      - kraking
+      - polimeryzacja
+      - addycja wodoru
+    explanation: Reforming zmienia łańcuchy proste w pierścienie i rozgałęzienia bez skracania cząsteczek. W krakingu produkty miałyby mniej atomów węgla.
+
+  - id: hydrocarbon-reactions-21
+    level: 2
+    question: Co oznacza liczba oktanowa 95?
+    answer: Benzyna spala się jak mieszanina 95% izooktanu i 5% heptanu
+    wrong:
+      - Benzyna zawiera 95% oktanu i 5% innych węglowodorów
+      - Benzyna zawiera 95% węglowodorów i 5% etanolu
+      - Benzyna spala się w 95%, a 5% zostaje jako sadza
+    explanation: Liczba oktanowa mówi o odporności na spalanie stukowe, a nie o składzie paliwa.
+
+  - id: hydrocarbon-reactions-22
+    level: 2
+    question: Węgiel kamienny ogrzewa się mocno bez dostępu powietrza. Jaki stały produkt zostaje w piecu?
+    answer: koks
+    wrong:
+      - asfalt
+      - smoła węglowa
+      - parafina
+    explanation: Piroliza węgla daje koks, a oprócz niego gaz koksowniczy, smołę i wodę pogazową. Asfalt i parafina pochodzą z ropy.
+
+  - id: hydrocarbon-reactions-23
+    level: 3
+    question: Jaka liczba powinna stać przed $O_2$? $2C_2H_6 + \boxed{?}O_2 \rightarrow 4CO + 6H_2O$
+    answer: '5'
+    wrong:
+      - '7'
+      - '10'
+      - '4'
+    explanation: Po prawej jest $4 + 6 = 10$ atomów tlenu, czyli 5 cząsteczek $O_2$. Liczba 7 pasuje do spalania całkowitego, w którym powstaje $CO_2$.
+
+  - id: hydrocarbon-reactions-24
+    level: 2
+    question: 'Ile moli $H_2$ może przyłączyć 1 mol tego węglowodoru?'
+    figure:
+      alt: 'Wzór: CH2, dwie kreski, CH, jedna kreska, CH2, jedna kreska, C, trzy kreski, CH'
+      box: [0, 0, 300, 30]
+      draw:
+        - { line: [[39, 17.8], [74, 17.8]] }
+        - { line: [[39, 12.2], [74, 12.2]] }
+        - { line: [[102, 15], [135, 15]] }
+        - { line: [[169, 15], [205.5, 15]] }
+        - { line: [[222.5, 15], [260, 15]] }
+        - { line: [[222.5, 19.8], [260, 19.8]] }
+        - { line: [[222.5, 10.2], [260, 10.2]] }
+        - { text: [22, 15], is: 'CH₂' }
+        - { text: [88, 15], is: 'CH' }
+        - { text: [152, 15], is: 'CH₂' }
+        - { text: [214, 15], is: 'C' }
+        - { text: [274, 15], is: 'CH' }
+    answer: '3 mol'
+    wrong: ['2 mol', '4 mol', '5 mol']
+    explanation: 'Wiązanie podwójne przyłącza jedną cząsteczkę $H_2$, a potrójne dwie. Liczba 2 to liczba wiązań wielokrotnych, a nie moli wodoru.'
+
+  - id: hydrocarbon-reactions-25
+    level: 2
+    question: 'Z jakiego związku powstał ten polimer?'
+    figure:
+      alt: 'Fragment długiego łańcucha: CH2, CH, CH2, CH, na końcach dalsze wiązania. Do każdego CH dołączona jest grupa CH3'
+      box: [0, 0, 300, 75]
+      draw:
+        - { line: [[67, 55], [101, 55]] }
+        - { line: [[129, 55], [163, 55]] }
+        - { line: [[197, 55], [231, 55]] }
+        - { line: [[115, 45], [115, 20]] }
+        - { line: [[245, 45], [245, 20]] }
+        - { text: [50, 55], is: 'CH₂' }
+        - { text: [115, 55], is: 'CH' }
+        - { text: [180, 55], is: 'CH₂' }
+        - { text: [245, 55], is: 'CH' }
+        - { text: [115, 10], is: 'CH₃' }
+        - { text: [245, 10], is: 'CH₃' }
+        - { line: [[5, 55], [32, 55]] }
+        - { line: [[262, 55], [295, 55]] }
+    answer: 'z propenu'
+    wrong: ['z etenu', 'z but-1-enu', 'z but-2-enu']
+    explanation: 'Powtarza się fragment $-CH_2-CH(CH_3)-$. Ma 3 atomy węgla: dwa z wiązania podwójnego i jeden w grupie bocznej.'
+
+  - id: hydrocarbon-reactions-26
+    level: 1
+    question: 'Którędy z kolumny do destylacji ropy wypływa frakcja o najdłuższych łańcuchach?'
+    figure:
+      alt: 'Wysoka kolumna. U dołu z lewej wpływa gorąca ropa. Z prawej strony odchodzą cztery rury: A na samej górze, B i C niżej, D przy dnie'
+      box: [0, 0, 300, 180]
+      draw:
+        - { line: [[110, 0], [180, 0], [180, 180], [110, 180], [110, 0]] }
+        - { line: [[40, 25], [108, 25]], arrow: true }
+        - { text: [66, 45], is: 'gorąca' }
+        - { text: [66, 8], is: 'ropa' }
+        - { line: [[180, 168], [235, 168]], arrow: true }
+        - { text: [250, 168], is: 'A' }
+        - { line: [[180, 120], [235, 120]], arrow: true }
+        - { text: [250, 120], is: 'B' }
+        - { line: [[180, 72], [235, 72]], arrow: true }
+        - { text: [250, 72], is: 'C' }
+        - { line: [[180, 12], [235, 12]], arrow: true }
+        - { text: [250, 12], is: 'D' }
+        - { line: [[110, 145], [160, 145]], tone: muted }
+        - { line: [[110, 96], [160, 96]], tone: muted }
+        - { line: [[110, 48], [160, 48]], tone: muted }
+    answer: 'rurą D'
+    wrong: ['rurą A', 'rurą B', 'rurą C']
+    explanation: 'Długie łańcuchy wrą w najwyższej temperaturze, więc skraplają się na samym dole. Na górę docierają gazy i benzyna.'
+
+generators:
+  - id: alkane-combustion-oxygen
+    params:
+      k:
+        - 1
+        - 6
+      m:
+        - 1
+        - 6
+    compute:
+      n: 2*k + 1
+      h: 4*k + 4
+      w: k*2 + 2
+      s: 3*k + 2
+      x: m*s
+    question: 'Spalasz całkowicie alkan $C_{<n>}H_{<h>}$ w ilości **<m> mol**. Ile moli tlenu $O_2$ potrzeba?'
+    answer: x
+    wrong:
+      - 2*x
+      - m*n
+      - m*(n + w)
+      - x + m
+      - x + 1
+    option: <value> mol
+    explanation: 'Z 1 mola powstaje <n> mol $CO_2$ i <w> mol $H_2O$, więc potrzeba $(2 \cdot <n> + <w>) : 2 = <s>$ mol $O_2$. Razem $<m> \cdot <s> = <x>$ mol.'
+
+  - id: degree-of-polymerisation
+    params:
+      k:
+        - 2
+        - 40
+    variants:
+      - { polimer: Polietylen, monomer: etenu, u: 28 }
+      - { polimer: Polipropylen, monomer: propenu, u: 42 }
+      - { polimer: Teflon, monomer: tetrafluoroetenu, u: 100 }
+      - { polimer: Polistyren, monomer: styrenu, u: 104 }
+    compute:
+      p: 50*k
+      M: p*u
+    question: '<polimer> ma masę cząsteczkową **<M> u**, a cząsteczka <monomer> **<u> u**. Z ilu cząsteczek monomeru powstał łańcuch?'
+    answer: p
+    wrong:
+      - 2*p
+      - 25*k
+      - p + 50
+      - p - 50
+      - p + u
+    option: <value>
+    explanation: 'Dzielisz masę polimeru przez masę monomeru: $<M> : <u> = <p>$. W polimeryzacji nic się nie odszczepia.'
+
+  - id: alkane-molar-mass
+    params:
+      n:
+        - 2
+        - 12
+    compute:
+      h: 2*n + 2
+      c: 12*n
+      M: 14*n + 2
+    question: 'Cząsteczka alkanu ma tyle atomów węgla: **<n>**. Jaka jest jego masa molowa (C: 12, H: 1)?'
+    answer: M
+    wrong:
+      - 14*n
+      - 14*n - 2
+      - 12*n + 2
+      - 13*n
+      - 26*n
+    option: <value> g/mol
+    explanation: 'Wzór to $C_{<n>}H_{<h>}$, więc masa molowa wynosi $<c> + <h> = <M>$ g/mol.'

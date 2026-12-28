@@ -1,0 +1,385 @@
+title: Obwody złożone
+description: Opór właściwy, siła elektromotoryczna i drugie prawo Kirchhoffa.
+icon: 🔋
+requires:
+  - circuits
+
+examples:
+  - title: Bateria z oporem wewnętrznym
+    for: [circuits-kirchhoff-10, circuits-kirchhoff-11, circuits-kirchhoff-12, circuits-kirchhoff-current, circuits-kirchhoff-terminals, circuits-kirchhoff-emf-graph]
+    problem: Bateria ma siłę elektromotoryczną 12 V i opór wewnętrzny 1 Ω. Zasila opornik 5 Ω. Jakie napięcie jest na jej zaciskach?
+    steps:
+      - 'Prąd płynie przez oba opory: $I = \frac{\mathcal{E}}{R + r} = \frac{12}{5 + 1} = 2$ A.'
+      - Na oporze wewnętrznym tracimy $I \cdot r = 2 \cdot 1 = 2$ V.
+      - Na zaciskach zostaje $U = 12 - 2 = 10$ V.
+    try:
+      problem: Bateria o sile elektromotorycznej 9 V i oporze wewnętrznym 1 Ω zasila opornik 2 Ω. Jakie napięcie jest na jej zaciskach?
+      steps:
+        - 'Natężenie prądu: $I = \frac{9}{2 + 1} = 3$ A.'
+        - 'Napięcie na zaciskach: $U = 9 - 3 \cdot 1 = \boxed{?}$'
+      answer: '6 V'
+      wrong:
+        - '3 V'
+        - '8 V'
+        - '9 V'
+      explanation: Od 9 V odejmujemy spadek 3 V na oporze wewnętrznym. Wynik 9 V byłby tylko przy otwartym obwodzie.
+
+  - title: Opór zastępczy układu mieszanego
+    for: [circuits-kirchhoff-13, circuits-kirchhoff-parallel, circuits-kirchhoff-mixed]
+    problem: Oporniki 6 Ω i 3 Ω połączono równolegle, a z nimi szeregowo opornik 4 Ω. Jaki jest opór zastępczy?
+    steps:
+      - 'Najpierw część równoległa: $\frac{1}{R} = \frac{1}{6} + \frac{1}{3} = \frac{1}{2}$, więc $R = 2$ Ω.'
+      - 'Potem dodajemy opornik szeregowy: $2 + 4 = 6$ Ω.'
+    try:
+      problem: Oporniki 12 Ω i 4 Ω połączono równolegle, a z nimi szeregowo opornik 5 Ω. Jaki jest opór zastępczy?
+      steps:
+        - 'Część równoległa: $\frac{1}{R} = \frac{1}{12} + \frac{1}{4} = \frac{1}{3}$, więc $R = 3$ Ω.'
+        - 'Dodajemy opornik szeregowy: $3 + 5 = \boxed{?}$'
+      answer: '8 Ω'
+      wrong:
+        - '3 Ω'
+        - '13 Ω'
+        - '21 Ω'
+      explanation: Opór połączenia równoległego (3 Ω) jest mniejszy od każdego z jego oporników. Suma 21 Ω byłaby dla trzech oporników połączonych szeregowo.
+
+tasks:
+  - id: circuits-kirchhoff-01
+    level: 1
+    question: Przewód zamieniono na 2 razy dłuższy, z tego samego materiału i o tym samym przekroju. Jak zmienił się opór?
+    answer: wzrósł 2 razy
+    wrong:
+      - zmalał 2 razy
+      - wzrósł 4 razy
+      - nie zmienił się
+    explanation: '$R = \rho\frac{l}{S}$, więc opór jest proporcjonalny do długości.'
+
+  - id: circuits-kirchhoff-02
+    level: 2
+    question: Przewód zamieniono na taki sam, ale o 2 razy mniejszej średnicy. Jak zmienił się opór?
+    answer: wzrósł 4 razy
+    wrong:
+      - wzrósł 2 razy
+      - zmalał 2 razy
+      - zmalał 4 razy
+    explanation: Pole przekroju zależy od kwadratu średnicy, więc zmalało 4 razy. Opór jest do niego odwrotnie proporcjonalny.
+
+  - id: circuits-kirchhoff-03
+    level: 3
+    question: Drut rozciągnięto tak, że stał się 2 razy dłuższy. Jego objętość się nie zmieniła. Jak zmienił się opór?
+    answer: wzrósł 4 razy
+    wrong:
+      - wzrósł 2 razy
+      - wzrósł 8 razy
+      - nie zmienił się
+    explanation: 'Długość wzrosła 2 razy, a przekrój zmalał 2 razy, bo objętość jest stała. Oba czynniki zwiększają opór: $2 \cdot 2 = 4$.'
+
+  - id: circuits-kirchhoff-04
+    level: 2
+    question: 'Jaki opór ma miedziany przewód o długości 100 m i przekroju 1 mm²? Opór właściwy miedzi wynosi $1{,}7 \cdot 10^{-8}$ Ω·m.'
+    answer: '1,7 Ω'
+    wrong:
+      - '0,17 Ω'
+      - '17 Ω'
+      - '170 Ω'
+    explanation: '$R = \rho\frac{l}{S} = 1{,}7 \cdot 10^{-8} \cdot \frac{100}{10^{-6}} = 1{,}7$ Ω. Trzeba pamiętać, że 1 mm² to $10^{-6}$ m².'
+
+  - id: circuits-kirchhoff-05
+    level: 1
+    question: Dwa przewody mają takie same długości i przekroje, ale opór właściwy drugiego jest 3 razy większy. Połączono je szeregowo. Jakie jest napięcie na drugim w porównaniu z pierwszym?
+    answer: '3 razy większe'
+    wrong:
+      - '3 razy mniejsze'
+      - '9 razy większe'
+      - takie samo
+    explanation: Przez oba płynie ten sam prąd, a opór drugiego jest 3 razy większy, więc $U = IR$ też.
+
+  - id: circuits-kirchhoff-06
+    level: 1
+    question: Do idealnego źródła 9 V podłączono szeregowo dwa oporniki. Na pierwszym jest napięcie 4 V. Jakie jest na drugim?
+    answer: '5 V'
+    wrong:
+      - '4 V'
+      - '9 V'
+      - '13 V'
+    explanation: 'Z drugiego prawa Kirchhoffa suma napięć na opornikach równa się napięciu źródła: $9 - 4 = 5$ V.'
+
+  - id: circuits-kirchhoff-07
+    level: 2
+    question: Dwa źródła, 12 V i 9 V, połączono szeregowo, ale biegunami przeciwnie. Całkowity opór obwodu to 6 Ω. Jaki płynie prąd?
+    answer: '0,5 A'
+    wrong:
+      - '1,5 A'
+      - '2 A'
+      - '3,5 A'
+    explanation: 'Źródła działają przeciwko sobie, więc $I = \frac{12 - 9}{6} = 0{,}5$ A. Wynik 3,5 A byłby przy zgodnym połączeniu.'
+
+  - id: circuits-kirchhoff-08
+    level: 1
+    question: Idealny woltomierz podłączasz do baterii, do której nie jest podłączone nic więcej. Co wskazuje?
+    answer: siłę elektromotoryczną baterii
+    wrong:
+      - spadek napięcia na oporze wewnętrznym
+      - zero, bo nie płynie prąd
+      - połowę siły elektromotorycznej baterii
+    explanation: Bez prądu nie ma spadku napięcia na oporze wewnętrznym, więc na zaciskach jest cała siła elektromotoryczna.
+
+  - id: circuits-kirchhoff-09
+    level: 2
+    question: Do baterii z oporem wewnętrznym podłączona jest żarówka. Dołączasz drugą równolegle. Co dzieje się z napięciem na zaciskach baterii?
+    answer: maleje, bo rośnie spadek napięcia na oporze wewnętrznym
+    wrong:
+      - rośnie, bo dwie żarówki mają mniejszy opór niż jedna
+      - maleje, bo napięcie dzieli się po równo na dwie żarówki
+      - nie zmienia się, bo zależy tylko od rodzaju baterii
+    explanation: 'Mniejszy opór zewnętrzny oznacza większy prąd. Rośnie więc $Ir$, a na zaciskach zostaje $\mathcal{E} - Ir$.'
+
+  - id: circuits-kirchhoff-10
+    level: 3
+    question: Gdy z baterii płynie prąd 1 A, napięcie na zaciskach wynosi 8 V. Przy prądzie 3 A jest to 6 V. Jaka jest siła elektromotoryczna baterii?
+    answer: '9 V'
+    wrong:
+      - '7 V'
+      - '10 V'
+      - '14 V'
+    explanation: Wzrost prądu o 2 A obniżył napięcie o 2 V, więc $r = 1$ Ω. Przy zerowym prądzie napięcie wynosi $8 + 1 \cdot 1 = 9$ V.
+
+  - id: circuits-kirchhoff-11
+    level: 2
+    question: Bateria o sile elektromotorycznej 1,5 V i oporze wewnętrznym 0,5 Ω została zwarta przewodem o znikomym oporze. Jaki popłynie prąd?
+    answer: '3 A'
+    wrong:
+      - '0,3 A'
+      - '0,75 A'
+      - '2 A'
+    explanation: 'Prąd ogranicza tylko opór wewnętrzny: $I = \frac{1{,}5}{0{,}5} = 3$ A. Wynik 0,75 wychodzi, gdy pomnożysz zamiast podzielić.'
+
+  - id: circuits-kirchhoff-12
+    level: 3
+    question: Bateria o sile elektromotorycznej 12 V i oporze wewnętrznym 2 Ω zasila opornik o oporze zmienianym suwakiem. Jaką największą moc może wydzielić się na tym oporniku?
+    answer: '18 W'
+    wrong:
+      - '6 W'
+      - '36 W'
+      - '72 W'
+    explanation: Moc jest największa, gdy $R = r = 2$ Ω. Wtedy $I = 3$ A, a $P = 3^2 \cdot 2 = 18$ W. Wynik 72 W to moc wydzielana w samej baterii przy zwarciu.
+
+  - id: circuits-kirchhoff-13
+    level: 1
+    question: Trzy oporniki po 30 Ω połączono równolegle. Jaki jest opór zastępczy?
+    answer: '10 Ω'
+    wrong:
+      - '15 Ω'
+      - '30 Ω'
+      - '90 Ω'
+    explanation: Prąd ma trzy jednakowe drogi, więc opór jest 3 razy mniejszy. Wynik 90 Ω pasuje do połączenia szeregowego.
+
+  - id: circuits-kirchhoff-14
+    level: 3
+    question: Żarówki 230 V, 60 W i 230 V, 100 W połączono szeregowo i podłączono do gniazdka. Która świeci jaśniej?
+    answer: żarówka 60 W
+    wrong:
+      - żarówka 100 W
+      - obie świecą jednakowo
+      - żadna, bo prąd nie popłynie
+    explanation: Przez obie płynie ten sam prąd, a $P = I^2R$. Żarówka 60 W ma większy opór, bo przy pełnym napięciu pobiera mniejszy prąd.
+
+  - id: circuits-kirchhoff-15
+    level: 2
+    question: Dwie jednakowe grzałki łączysz raz szeregowo, a raz równolegle i podłączasz do tego samego napięcia. Ile razy większa jest łączna moc w połączeniu równoległym?
+    answer: '4 razy'
+    wrong:
+      - '2 razy'
+      - '8 razy'
+      - '16 razy'
+    explanation: 'Opór szeregowy to $2R$, a równoległy $\frac{R}{2}$, czyli 4 razy mniejszy. Moc $\frac{U^2}{R}$ jest więc 4 razy większa.'
+
+  - id: circuits-kirchhoff-16
+    level: 2
+    question: Na wykresie prądu od napięcia linia dla żarówki robi się coraz mniej stroma. Co z tego wynika?
+    answer: opór żarówki rośnie, bo włókno się nagrzewa
+    wrong:
+      - opór żarówki maleje, bo włókno się nagrzewa
+      - opór żarówki jest stały, a maleje jej moc
+      - opór żarówki maleje, bo płynie coraz większy prąd
+    explanation: 'Opór to $\frac{U}{I}$. Prąd rośnie wolniej niż napięcie, więc ten stosunek się zwiększa.'
+
+  - id: circuits-kirchhoff-17
+    level: 1
+    question: Amperomierz przez pomyłkę podłączono równolegle do żarówki. Co się stanie?
+    answer: przez amperomierz popłynie bardzo duży prąd
+    wrong:
+      - amperomierz wskaże napięcie na żarówce
+      - przez amperomierz nie popłynie żaden prąd
+      - żarówka zaświeci znacznie jaśniej niż zwykle
+    explanation: Amperomierz ma bardzo mały opór, więc tworzy zwarcie. Prąd omija żarówkę, a miernik może się uszkodzić.
+
+  - id: circuits-kirchhoff-18
+    level: 3
+    question: Dwie jednakowe baterie, każda o sile elektromotorycznej 6 V i oporze wewnętrznym 2 Ω, połączono równolegle zgodnymi biegunami. Zasilają opornik 5 Ω. Jaki prąd przez niego płynie?
+    answer: '1 A'
+    wrong:
+      - '0,67 A'
+      - '0,86 A'
+      - '1,3 A'
+    explanation: 'Siła elektromotoryczna to nadal 6 V, a opory wewnętrzne równolegle dają 1 Ω. Zatem $I = \frac{6}{5 + 1} = 1$ A. Jedna bateria dałaby 0,86 A.'
+
+  - id: circuits-kirchhoff-19
+    level: 2
+    question: Do idealnego źródła 12 V podłączono szeregowo oporniki 1 Ω, 2 Ω i 3 Ω. Jakie napięcie jest na oporniku 3 Ω?
+    answer: '6 V'
+    wrong:
+      - '2 V'
+      - '4 V'
+      - '12 V'
+    explanation: '$I = \frac{12}{1 + 2 + 3} = 2$ A, a $U = 2 \cdot 3 = 6$ V. Napięcie dzieli się proporcjonalnie do oporów, a nie po równo.'
+
+  - id: circuits-kirchhoff-20
+    level: 1
+    question: Jakie cząstki przenoszą ładunek w roztworze soli kuchennej, gdy płynie w nim prąd?
+    answer: jony dodatnie i ujemne
+    wrong:
+      - swobodne elektrony i dziury
+      - jony dodatnie i swobodne elektrony
+      - same jony ujemne
+    explanation: Jony sodu i chloru płyną w przeciwne strony. Swobodne elektrony przewodzą prąd w metalach, a elektrony i dziury w półprzewodnikach.
+
+  - id: circuits-kirchhoff-21
+    level: 3
+    question: Dwa oporniki po 10 kΩ połączono szeregowo z idealnym źródłem 12 V. Napięcie na jednym z nich mierzy woltomierz o oporze 10 kΩ. Co wskaże?
+    answer: '4 V'
+    wrong:
+      - '3 V'
+      - '6 V'
+      - '8 V'
+    explanation: 'Opornik z woltomierzem równolegle ma 5 kΩ, więc $U = 12 \cdot \frac{5}{10 + 5} = 4$ V. Bez miernika było 6 V: słaby woltomierz zmienia obwód.'
+
+  - id: circuits-kirchhoff-22
+    level: 2
+    question: Źródło o oporze wewnętrznym 1 Ω zasila opornik 4 Ω. Jaka część mocy źródła wydziela się na oporniku?
+    answer: '80%'
+    wrong:
+      - '20%'
+      - '25%'
+      - '75%'
+    explanation: 'Prąd jest wspólny, więc moc dzieli się jak opory: $\frac{4}{4 + 1} = 0{,}8$. Pozostałe 20% ogrzewa samo źródło.'
+
+  - id: circuits-kirchhoff-23
+    level: 3
+    question: 'Trzy jednakowe oporniki: R1 i R2 szeregowo, a R3 równolegle do nich. Gdy R1 się przepalił, prąd z idealnego źródła zmalał. Do jakiej części początkowej wartości?'
+    answer: 'do $\frac{2}{3}$'
+    wrong: ['do $\frac{1}{3}$', 'do $\frac{1}{2}$', 'do $\frac{3}{4}$']
+    explanation: 'Najpierw $I = \frac{U}{2R} + \frac{U}{R} = \frac{3U}{2R}$, a potem tylko $\frac{U}{R}$. Stosunek to $\frac{2}{3}$.'
+
+generators:
+  - id: circuits-kirchhoff-current
+    params: { I: [ 1, 6 ], R: [ 2, 12 ], r: [ 1, 3 ] }
+    compute: { E: I*(R + r), s: R + r }
+    question: Bateria o sile elektromotorycznej **<E> V** i oporze wewnętrznym **<r> Ω** zasila opornik **<R> Ω**. Jaki płynie prąd?
+    answer: I
+    wrong: [ I + 1, I + 2, I + 3, E ]
+    option: <value> A
+    explanation: $I = \frac{\mathcal{E}}{R + r} = \frac{<E>}{<R> + <r>} = \frac{<E>}{<s>} = <I>$ A
+
+  - id: circuits-kirchhoff-terminals
+    params: { I: [ 1, 5 ], r: [ 1, 4 ], u: [ 4, 20 ] }
+    compute: { d: I*r, E: u + I*r }
+    question: Źródło ma siłę elektromotoryczną **<E> V** i opór wewnętrzny **<r> Ω**. Płynie z niego prąd **<I> A**. Jakie napięcie jest na zaciskach?
+    answer: u
+    wrong: [ E, E + d, u + 1, u + 2, u + 3 ]
+    option: <value> V
+    explanation: 'Na oporze wewnętrznym tracimy $<I> \cdot <r> = <d>$ V, więc zostaje $<E> - <d> = <u>$ V.'
+
+  - id: circuits-kirchhoff-parallel
+    params: { n: [ 2, 4 ], k: [ 1, 10 ] }
+    compute: { A: (n + 1)*k, B: n*(n + 1)*k, R: n*k, L: A*B, S: A + B }
+    question: Oporniki **<A> Ω** i **<B> Ω** połączono równolegle. Jaki jest opór zastępczy?
+    answer: R
+    wrong: [ A + B, B - A, A, R + 1, R + 2 ]
+    option: <value> Ω
+    explanation: '$R = \frac{<A> \cdot <B>}{<A> + <B>} = \frac{<L>}{<S>} = <R>$ Ω. Wynik jest mniejszy od każdego z oporów.'
+
+  - id: circuits-kirchhoff-mixed
+    params: { a: [1, 15] }
+    variants:
+      - { b: 6, c: 3, p: 2 }
+      - { b: 3, c: 6, p: 2 }
+      - { b: 4, c: 4, p: 2 }
+      - { b: 6, c: 12, p: 4 }
+      - { b: 12, c: 4, p: 3 }
+      - { b: 10, c: 10, p: 5 }
+      - { b: 6, c: 6, p: 3 }
+      - { b: 20, c: 5, p: 4 }
+    compute: { R: a + p }
+    question: 'Jaki jest opór zastępczy całego układu między X i Y?'
+    figure:
+      alt: 'Opornik <a> Ω połączony szeregowo z układem dwóch oporników równoległych: <b> Ω i <c> Ω'
+      box: [0, 0, 30, 12]
+      draw:
+        - { dot: [1.5, 6] }
+        - { text: [1.5, 7.6], is: 'X' }
+        - { line: [[1.5, 6], [4.5, 6]] }
+        - { area: [[4.5, 6.8], [8.5, 6.8], [8.5, 5.2], [4.5, 5.2]] }
+        - { text: [6.5, 8], is: '<a> Ω' }
+        - { line: [[8.5, 6], [12, 6]] }
+        - { line: [[12, 2.5], [12, 9.5]] }
+        - { line: [[12, 9.5], [17, 9.5]] }
+        - { area: [[17, 10.3], [21, 10.3], [21, 8.7], [17, 8.7]] }
+        - { text: [19, 11.3], is: '<b> Ω' }
+        - { line: [[21, 9.5], [26, 9.5]] }
+        - { line: [[12, 2.5], [17, 2.5]] }
+        - { area: [[17, 3.3], [21, 3.3], [21, 1.7], [17, 1.7]] }
+        - { text: [19, 4.3], is: '<c> Ω' }
+        - { line: [[21, 2.5], [26, 2.5]] }
+        - { line: [[26, 2.5], [26, 9.5]] }
+        - { line: [[26, 6], [28.5, 6]] }
+        - { dot: [12, 6] }
+        - { dot: [26, 6] }
+        - { dot: [28.5, 6] }
+        - { text: [28.5, 7.6], is: 'Y' }
+    answer: R
+    wrong: [a + b + c, p, a + b, b + c, R + 1]
+    option: '<value> Ω'
+    explanation: 'Najpierw układ równoległy: $\frac{<b> \cdot <c>}{<b> + <c>} = <p>$ Ω. Potem dodajesz opornik w szeregu: $<a> + <p> = <R>$ Ω.'
+
+  - id: circuits-kirchhoff-emf-graph
+    params: { E: [9, 12], r: [1, 2] }
+    compute: { u: E - r, w: E - 4*r }
+    question: 'Wykres pokazuje napięcie na zaciskach baterii w zależności od pobieranego prądu. Jaka jest jej siła elektromotoryczna?'
+    figure:
+      alt: 'Wykres napięcia od prądu to odcinek prostej opadającej. Zaczyna się w punkcie 1 A i <u> V, a kończy w punkcie 4 A i <w> V'
+      box: [0, 0, 5, 12]
+      ratio: 0.48
+      step: [1, 1]
+      axes: ['I [A]', 'U [V]']
+      draw:
+        - { line: [[1, E - r], [4, E - 4*r]], tone: accent }
+        - { dot: [1, E - r], tone: accent }
+        - { dot: [4, E - 4*r], tone: accent }
+    answer: E
+    wrong: [u, w, u + w, E + r, r]
+    option: '<value> V'
+    explanation: 'Siła elektromotoryczna to napięcie przy prądzie równym zeru. Linia opada o <r> V na każdy 1 A, więc przedłużona do osi daje $<u> + <r> = <E>$ V.'
+
+  - id: circuits-kirchhoff-node
+    params: { a: [2, 9], b: [2, 9], c: [1, 3] }
+    compute: { d: a + b - c }
+    question: 'Rysunek pokazuje prądy w węźle. Jaka jest wartość prądu I, który z niego wypływa?'
+    figure:
+      alt: 'Węzeł z czterema przewodami. Do węzła wpływają prądy <a> A i <b> A. Wypływają prądy <c> A oraz nieznany I'
+      box: [0, 0, 30, 14]
+      draw:
+        - { line: [[4, 12], [9.5, 9.5]], arrow: true, tone: accent }
+        - { line: [[9.5, 9.5], [15, 7]], tone: accent }
+        - { text: [6, 13.2], is: '<a> A' }
+        - { line: [[4, 2], [9.5, 4.5]], arrow: true, tone: accent }
+        - { line: [[9.5, 4.5], [15, 7]], tone: accent }
+        - { text: [6, 0.8], is: '<b> A' }
+        - { line: [[15, 7], [26, 12]], arrow: true }
+        - { text: [24, 13.2], is: '<c> A' }
+        - { line: [[15, 7], [26, 2]], arrow: true }
+        - { text: [24, 0.8], is: 'I' }
+        - { dot: [15, 7] }
+    answer: d
+    wrong: [a + b + c, a + b, a + c, b + c, d + 1, d + 3]
+    option: '<value> A'
+    explanation: 'Do węzła wpływa tyle, ile wypływa: $<a> + <b> = <c> + I$, więc $I = <d>$ A.'

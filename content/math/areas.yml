@@ -1,0 +1,360 @@
+title: Pola i obwody
+description: Pola i obwody wielokątów oraz koła, zamiana jednostek.
+icon: 📏
+requires:
+  - powers
+
+examples:
+  - title: Pole trapezu
+    for: [area-trapezoid, areas-trapezoid-figure]
+    problem: Trapez ma podstawy 8 cm i 4 cm oraz wysokość 5 cm. Jakie ma pole?
+    steps:
+      - 'Dodajemy podstawy: $8 + 4 = 12$.'
+      - 'Mnożymy przez wysokość i dzielimy przez 2: $\frac{12 \cdot 5}{2} = 30$ cm².'
+    try:
+      problem: Trapez ma podstawy 9 cm i 5 cm oraz wysokość 4 cm. Jakie ma pole?
+      steps:
+        - 'Suma podstaw: $9 + 5 = 14$.'
+        - $\frac{14 \cdot 4}{2} = \boxed{?}$
+      answer: 28 cm²
+      wrong:
+        - 56 cm²
+        - 180 cm²
+        - 36 cm²
+      explanation: $14 \cdot 4 = 56$, a połowa z tego to 28.
+
+  - title: Koło i okrąg
+    for: [areas-06, areas-13, area-circle]
+    problem: Koło ma promień 3 cm. Jakie ma pole i obwód?
+    steps:
+      - 'Pole to $\pi r^2$: $3^2 \cdot \pi = 9\pi$ cm².'
+      - 'Obwód to $2\pi r$: $2 \cdot 3 \cdot \pi = 6\pi$ cm.'
+    try:
+      problem: Koło ma promień 7 cm. Jakie ma pole?
+      steps:
+        - 'Podnosimy promień do kwadratu: $7^2 = 49$.'
+        - Pole to $\boxed{?}$
+      answer: $49\pi$ cm²
+      wrong:
+        - $14\pi$ cm²
+        - $7\pi$ cm²
+        - $98\pi$ cm²
+      explanation: $14\pi$ cm to obwód. Pole to $\pi r^2 = 49\pi$ cm².
+
+tasks:
+  - id: areas-14
+    level: 2
+    question: 'Prostokąt i trójkąt mają takie same podstawy i takie same wysokości. Pole prostokąta to 24 cm². Jakie pole ma trójkąt?'
+    answer: '12 cm²'
+    wrong:
+      - '8 cm²'
+      - '24 cm²'
+      - '48 cm²'
+    explanation: 'Pole trójkąta to połowa iloczynu podstawy i wysokości, czyli połowa pola takiego prostokąta.'
+
+  - id: areas-02
+    level: 2
+    question: 'Kwadrat ma pole 49 cm². Jego obwód to:'
+    answer: 28 cm
+    wrong:
+      - 14 cm
+      - 49 cm
+      - 196 cm
+    explanation: Bok ma $\sqrt{49} = 7$ cm, a obwód $4 \cdot 7 = 28$ cm.
+
+  - id: areas-03
+    level: 2
+    question: '1 m² to:'
+    answer: 10 000 cm²
+    wrong:
+      - 100 cm²
+      - 1000 cm²
+      - 1 000 000 cm²
+    explanation: 1 m to 100 cm, więc 1 m² to $100 \cdot 100 = 10\,000$ cm².
+
+  - id: areas-04
+    level: 1
+    question: '1 hektar to:'
+    answer: 10 000 m²
+    wrong:
+      - 100 m²
+      - 1000 m²
+      - 100 000 m²
+    explanation: Hektar to pole kwadratu o boku 100 m.
+
+  - id: areas-05
+    level: 3
+    question: 'Bok kwadratu zwiększono 3 razy. Jego pole wzrosło:'
+    answer: 9 razy
+    wrong:
+      - 3 razy
+      - 6 razy
+      - 12 razy
+    explanation: 'Pole zależy od kwadratu boku: $3^2 = 9$.'
+
+  - id: areas-06
+    level: 1
+    question: 'Okrąg ma promień 5 cm. Jego długość to:'
+    answer: $10\pi$ cm
+    wrong:
+      - $25\pi$ cm
+      - $5\pi$ cm
+      - $20\pi$ cm
+    explanation: Długość okręgu to $2\pi r = 2 \cdot 5 \cdot \pi = 10\pi$ cm.
+
+  - id: areas-07
+    level: 2
+    question: 'Równoległobok ma boki 8 cm i 6 cm. Wysokość opuszczona na bok 8 cm ma 5 cm. Pole to:'
+    answer: 40 cm²
+    wrong:
+      - 48 cm²
+      - 30 cm²
+      - 28 cm²
+    explanation: 'Mnożymy bok przez wysokość opuszczoną na ten bok: $8 \cdot 5 = 40$.'
+
+  - id: areas-08
+    level: 1
+    question: 'Suma kątów wewnętrznych czworokąta to:'
+    answer: 360°
+    wrong:
+      - 180°
+      - 270°
+      - 540°
+    explanation: 'Przekątna dzieli czworokąt na dwa trójkąty: $2 \cdot 180° = 360°$.'
+
+  - id: areas-09
+    level: 2
+    question: Czy dwa prostokąty o równych obwodach mają zawsze równe pola?
+    answer: false
+    explanation: Prostokąty $1 \times 5$ i $3 \times 3$ mają obwód 12, ale pola 5 i 9.
+
+  - id: areas-10
+    level: 3
+    question: 'Trójkąt równoboczny o boku 4 ma pole:'
+    answer: $4\sqrt{3}$
+    wrong:
+      - $8\sqrt{3}$
+      - $16$
+      - $8$
+    explanation: $\frac{a^2\sqrt{3}}{4} = \frac{16\sqrt{3}}{4} = 4\sqrt{3}$.
+
+  - id: areas-11
+    level: 1
+    question: Jakie pole ma figura z rysunku?
+    figure:
+      alt: 'Figura w kształcie litery L. Boki po kolei: dół 8 cm, prawy 3 cm, potem 4 cm w lewo, 3 cm w górę, góra 4 cm i lewy 6 cm'
+      box: [-1.4, -1, 9.4, 7]
+      draw:
+        - { area: [[0, 0], [8, 0], [8, 3], [4, 3], [4, 6], [0, 6]] }
+        - { text: [4, -0.6], is: 8 cm }
+        - { text: [8.8, 1.5], is: 3 cm }
+        - { text: [2, 6.5], is: 4 cm }
+        - { text: [-0.8, 3], is: 6 cm }
+    answer: 36 cm²
+    wrong: [48 cm², 28 cm², 24 cm²]
+    explanation: 'Dzielisz ją na prostokąty: $8 \cdot 3 + 4 \cdot 3 = 36$. Wynik 48 to cały prostokąt 8 na 6, bez wycięcia.'
+
+  - id: areas-12
+    level: 2
+    question: Jakie pole ma zamalowany trójkąt?
+    figure:
+      alt: Trójkąt rozwartokątny o podstawie 6 cm i jednym boku 5 cm. Wysokość 4 cm leży poza trójkątem, 3 cm za końcem podstawy
+      box: [-0.5, -1, 10.5, 4.2]
+      draw:
+        - { area: [[0, 0], [6, 0], [9, 4]] }
+        - { line: [[6, 0], [9, 0], [9, 4]], dash: true, tone: muted }
+        - { angle: [[6, 0], [9, 0], [9, 4]], tone: muted }
+        - { text: [3, -0.6], is: 6 cm }
+        - { text: [9.8, 2], is: 4 cm }
+        - { text: [6.4, 2], is: 5 cm }
+    answer: 12 cm²
+    wrong: [15 cm², 24 cm², 18 cm²]
+    explanation: 'Wysokość opuszczona na bok 6 cm ma 4 cm: $6 \cdot 4 : 2 = 12$. Bok 5 cm jest pochylony, więc nie jest wysokością.'
+
+  - id: areas-13
+    level: 2
+    question: 'Koło dotyka wszystkich boków kwadratu. Jakie pole ma zamalowana część?'
+    figure:
+      alt: Kwadrat o boku 10 cm z wpisanym kołem. Zamalowane są cztery rogi między kołem a bokami kwadratu
+      box: [-6, -1.7, 16, 10.2]
+      draw:
+        - { area: [[0, 0], [0, 5], [0.043, 4.347], [0.17, 3.706], [0.381, 3.087], [0.67, 2.5], [1.033, 1.956], [1.464, 1.464], [1.956, 1.033], [2.5, 0.67], [3.087, 0.381], [3.706, 0.17], [4.347, 0.043], [5, 0]] }
+        - { area: [[10, 0], [5, 0], [5.653, 0.043], [6.294, 0.17], [6.913, 0.381], [7.5, 0.67], [8.044, 1.033], [8.536, 1.464], [8.967, 1.956], [9.33, 2.5], [9.619, 3.087], [9.83, 3.706], [9.957, 4.347], [10, 5]] }
+        - { area: [[10, 10], [10, 5], [9.957, 5.653], [9.83, 6.294], [9.619, 6.913], [9.33, 7.5], [8.967, 8.044], [8.536, 8.536], [8.044, 8.967], [7.5, 9.33], [6.913, 9.619], [6.294, 9.83], [5.653, 9.957], [5, 10]] }
+        - { area: [[0, 10], [5, 10], [4.347, 9.957], [3.706, 9.83], [3.087, 9.619], [2.5, 9.33], [1.956, 8.967], [1.464, 8.536], [1.033, 8.044], [0.67, 7.5], [0.381, 6.913], [0.17, 6.294], [0.043, 5.653], [0, 5]] }
+        - { text: [5, -1.1], is: 10 cm }
+    answer: '$100 - 25\pi$ cm²'
+    wrong: ['$100 - 10\pi$ cm²', '$100 - 100\pi$ cm²', '$40 - 10\pi$ cm²']
+    explanation: 'Pole kwadratu to 100 cm², a koło ma promień 5 cm i pole $25\pi$ cm². Promień to połowa boku.'
+
+  - id: areas-15
+    level: 3
+    question: 'Przekątne rombu mają 12 cm i 8 cm. Kwadrat ma takie samo pole. Jaki bok ma kwadrat?'
+    answer: '$4\sqrt{3}$ cm'
+    wrong: ['$4\sqrt{6}$ cm', '$12$ cm', '$2\sqrt{5}$ cm']
+    explanation: 'Pole rombu: $\frac{12 \cdot 8}{2} = 48$. Bok kwadratu: $\sqrt{48} = 4\sqrt{3}$.'
+
+  - id: areas-16
+    level: 2
+    question: 'Kwadrat rozcięto trzema równoległymi cięciami na 4 jednakowe prostokąty. Każdy ma obwód 40 cm. Jaki obwód miał kwadrat?'
+    answer: '64 cm'
+    wrong: ['40 cm', '80 cm', '160 cm']
+    explanation: 'Prostokąt ma boki $s$ i $\frac{1}{4}s$: $2 \cdot \frac{5}{4}s = 40$, więc $s = 16$. Obwód kwadratu: $4 \cdot 16 = 64$ cm.'
+
+  - id: areas-17
+    level: 2
+    question: 'Okrąg ma długość $18\pi$ cm. Jakie pole ma koło o tym samym promieniu?'
+    answer: '$81\pi$ cm²'
+    wrong: ['$18\pi$ cm²', '$36\pi$ cm²', '$324\pi$ cm²']
+    explanation: '$2\pi r = 18\pi$, więc $r = 9$ cm. Pole: $\pi \cdot 9^2 = 81\pi$.'
+
+  - id: areas-18
+    level: 3
+    question: 'Kwadrat ma bok 12 cm. Jakie pole ma zamalowany czworokąt?'
+    figure:
+      alt: 'Kwadrat o boku 12. Z lewego dolnego rogu biegną odcinki do punktu na prawym boku, 4 cm nad dołem, i do punktu na górnym boku, 8 cm od lewej. Zamalowano czworokąt między nimi'
+      box: [-5, -0.8, 17, 13.8]
+      draw:
+        - { area: [[0, 0], [12, 4], [12, 12], [8, 12]], tone: 'accent' }
+        - { line: [[0, 0], [12, 0], [12, 12], [0, 12], [0, 0]] }
+        - { text: [13.1, 2], is: '4' }
+        - { text: [4, 12.9], is: '8' }
+    answer: '72 cm²'
+    wrong: ['48 cm²', '84 cm²', '96 cm²']
+    explanation: 'Od pola kwadratu odejmujemy dwa trójkąty prostokątne: $144 - \frac{12 \cdot 4}{2} - \frac{12 \cdot 8}{2} = 144 - 24 - 48 = 72$.'
+
+  - id: areas-19
+    level: 2
+    question: 'Czworokąt ma pole 60 cm². Przekątna długości 10 cm dzieli go na dwa trójkąty. Wysokość jednego z nich, opuszczona na tę przekątną, ma 5 cm. Ile ma taka wysokość drugiego?'
+    answer: '7 cm'
+    wrong: ['3,5 cm', '5 cm', '12 cm']
+    explanation: 'Pierwszy trójkąt: $\frac{10 \cdot 5}{2} = 25$ cm². Na drugi zostaje 35 cm², więc $h = 2 \cdot 35 : 10 = 7$ cm.'
+
+  - id: areas-20
+    level: 2
+    question: 'Na planie w skali 1 : 50 kwadratowy dywan ma bok 4 cm. Jakie pole ma prawdziwy dywan?'
+    answer: '4 m²'
+    wrong: ['2 m²', '8 m²', '16 m²']
+    explanation: 'Bok w rzeczywistości: $4 \cdot 50 = 200$ cm, czyli 2 m. Pole: $2 \cdot 2 = 4$ m². Najpierw przeliczamy bok, potem liczymy pole.'
+
+  - id: areas-21
+    level: 2
+    question: 'Ogród to trapez o podstawach 14 m i 10 m i wysokości 8 m. Paczka nasion za 15 zł wystarcza na 20 m². Ile zapłacisz za nasiona na cały ogród?'
+    answer: '75 zł'
+    wrong: ['60 zł', '72 zł', '90 zł']
+    explanation: 'Pole: $\frac{(14 + 10) \cdot 8}{2} = 96$ m². $96 : 20 = 4{,}8$, więc trzeba kupić 5 całych paczek: $5 \cdot 15 = 75$ zł.'
+
+  - id: areas-22
+    level: 2
+    question: 'Trójkąt ma pole 30 cm² i wysokość 6 cm. Bok, na który ona opada, jest też bokiem kwadratu. Jakie pole ma kwadrat?'
+    answer: '100 cm²'
+    wrong: ['25 cm²', '36 cm²', '60 cm²']
+    explanation: '$\frac{a \cdot 6}{2} = 30$, więc $a = 10$ cm. Pole kwadratu to $10^2 = 100$ cm².'
+
+  - id: areas-23
+    level: 3
+    question: 'Od prostokąta 4 cm na 10 cm odcięto trójkąt prostokątny równoramienny o krótszych bokach po 4 cm. Dostawiono go z drugiej strony i powstał równoległobok. Jaki ma obwód?'
+    answer: '$20 + 8\sqrt{2}$ cm'
+    wrong: ['$28$ cm', '$28 + 8\sqrt{2}$ cm', '$12 + 8\sqrt{2}$ cm']
+    explanation: 'Dłuższe boki nadal mają po 10 cm. Krótsze to teraz linia cięcia, czyli $\sqrt{4^2 + 4^2} = 4\sqrt{2}$. Pole się nie zmieniło, ale obwód wzrósł.'
+
+generators:
+  - id: area-triangle
+    params: { a: [ 3, 15 ], m: [ 2, 8 ] }
+    compute: { h: 2*m, w: a*m, d: a*h }
+    question: Trójkąt ma podstawę **<a> cm** i wysokość **<h> cm**. Jakie ma pole?
+    answer: w
+    wrong: [ d, w + a, a + h, w + 1 ]
+    option: <value> cm²
+    explanation: 'Pole to połowa iloczynu podstawy i wysokości: $\frac{<a> \cdot <h>}{2} = <w>$ cm².'
+
+  - id: area-trapezoid
+    params: { b: [ 2, 9 ], d: [ 1, 5 ], h: [ 2, 9 ] }
+    compute: { a: b + 2*d, s: a + b, w: s*h/2 }
+    question: Trapez ma podstawy **<a> cm** i **<b> cm** oraz wysokość **<h> cm**. Jakie ma pole?
+    answer: w
+    wrong: [ s*h, a*h, b*h, s + h, w + 1 ]
+    option: <value> cm²
+    explanation: 'Pole to połowa sumy podstaw razy wysokość: $\frac{(<a> + <b>) \cdot <h>}{2} = <w>$ cm².'
+
+  - id: area-from-perimeter
+    params: { a: [ 2, 12 ], b: [ 2, 12 ] }
+    compute: { o: 2*a + 2*b, s: a + b, w: a*b }
+    question: Prostokąt ma obwód **<o> cm**, a jeden bok ma **<a> cm**. Jakie ma pole?
+    answer: w
+    wrong: [ a*(o - a), a*s, w + a, w + b, w + 1 ]
+    option: <value> cm²
+    explanation: |-
+      Połowa obwodu to $<s>$ cm, więc drugi bok ma $<s> - <a> = <b>$ cm.
+      Pole: $<a> \cdot <b> = <w>$ cm².
+
+  - id: area-circle
+    params: { r: [ 2, 12 ] }
+    compute: { w: r*r }
+    question: Koło ma promień **<r> cm**. Jakie ma pole?
+    answer: w
+    wrong: [ 2*r, 2*w, 4*w, w + r ]
+    option: $<value>\pi$ cm²
+    explanation: Pole koła to $\pi r^2 = <r>^2 \cdot \pi = <w>\pi$ cm².
+
+  - id: areas-grid-triangle-figure
+    params: { b: [3, 6], m: [1, 3], x: [0, 8] }
+    require: x - 1
+    compute: { h: 2*m, w: b*m, d: b*h }
+    question: 'Kratka ma bok 1 cm. Jakie pole ma trójkąt?'
+    figure:
+      alt: 'Trójkąt na kratce. Pozioma podstawa ma <b> cm, a trzeci wierzchołek leży <h> cm wyżej'
+      box: [0, 0, 10, 7]
+      axes: ['', '']
+      step: [1, 1]
+      draw:
+        - { area: [[1, 0], [1 + b, 0], [1 + x, h]], tone: accent }
+    answer: w
+    wrong: [d, b + h, w + 1, w + b, w - 1]
+    option: '<value> cm²'
+    explanation: 'Podstawa ma <b> cm, a wysokość <h> cm: $<b> \cdot <h> : 2 = <w>$ cm².'
+
+  - id: areas-trapezoid-figure
+    params: { b: [3, 10] }
+    variants:
+      - { o: 3, h: 4, s: 5 }
+      - { o: 4, h: 3, s: 5 }
+      - { o: 6, h: 8, s: 10 }
+      - { o: 8, h: 6, s: 10 }
+      - { o: 12, h: 5, s: 13 }
+    compute: { a: b + o, v: a + b, w: v*h/2 }
+    question: 'Jakie pole ma trapez?'
+    figure:
+      alt: 'Trapez prostokątny o podstawach <a> cm i <b> cm. Bok prostopadły do podstaw ma <h> cm, a skośny <s> cm'
+      box: ['-0.25*a', '-0.19*a', 1.15*a, h + 0.18*a]
+      draw:
+        - { area: [[0, 0], [a, 0], [b, h], [0, h]] }
+        - { angle: [[a, 0], [0, 0], [0, h]], tone: muted }
+        - { text: [a/2, '-0.1*a'], is: '<a> cm' }
+        - { text: [b/2, h + 0.09*a], is: '<b> cm' }
+        - { text: ['-0.13*a', h/2], is: '<h> cm' }
+        - { text: [b + o/2 + 0.13*a, h/2 + 0.07*a], is: '<s> cm' }
+    answer: w
+    wrong: [v*h, a*h, b*h, a + b + h + s]
+    option: '<value> cm²'
+    explanation: 'Wysokość to bok prostopadły do podstaw, a nie skośny: $(<a> + <b>) \cdot <h> : 2 = <w>$ cm².'
+
+  - id: areas-rhombus-figure
+    params: { p: [5, 8], q: [3, 6] }
+    require: (p - q + sqrt((p - q)*(p - q)))*(p - q)
+    compute: { w: 2*p*q, e: 2*p, f: 2*q }
+    question: 'Jakie pole ma romb?'
+    figure:
+      alt: 'Romb z zaznaczonymi przekątnymi. Od punktu ich przecięcia do prawego wierzchołka jest <p> cm, a do górnego <q> cm'
+      box: ['-1.15*p', '-q - 0.02*p', 1.15*p, q + 0.02*p]
+      draw:
+        - { area: [['-p', 0], [0, '-q'], [p, 0], [0, q]] }
+        - { line: [['-p', 0], [p, 0]] }
+        - { line: [[0, '-q'], [0, q]] }
+        - { angle: [['-p', 0], [0, 0], [0, '-q']], tone: muted }
+        - { text: [0.4*p, '-0.11*p'], is: '<p> cm' }
+        - { text: ['-0.19*p', 0.37*q], is: '<q> cm' }
+    answer: w
+    wrong: [p*q, 4*p*q, 2*p + 2*q, w + p, w - q]
+    option: '<value> cm²'
+    explanation: 'Podane są połowy przekątnych. Całe mają $<e>$ cm i $<f>$ cm: $<e> \cdot <f> : 2 = <w>$ cm².'

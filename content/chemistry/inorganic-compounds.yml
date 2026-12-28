@@ -1,0 +1,261 @@
+title: Związki nieorganiczne
+description: Tlenki, wodorki, wodorotlenki, kwasy, sole, wodorosole i hydraty.
+icon: 🧫
+
+examples:
+  - title: Wzór wodorosoli
+    for: [inorganic-compounds-01, inorganic-compounds-03]
+    problem: Jaki wzór ma wodorowęglan wapnia?
+    steps:
+      - 'Kwas węglowy to $H_2CO_3$. Wodorowęglan zachował jeden wodór: $HCO_3^-$.'
+      - 'Wapń tworzy jon $Ca^{2+}$, więc potrzebne są dwa aniony.'
+      - 'Wzór to $Ca(HCO_3)_2$.'
+    try:
+      problem: Jaki wzór ma diwodorofosforan(V) wapnia?
+      steps:
+        - 'Z $H_3PO_4$ zostały dwa wodory: $H_2PO_4^-$.'
+        - 'Jon $Ca^{2+}$ potrzebuje dwóch takich anionów, więc wzór to $\boxed{?}$'
+      answer: '$Ca(H_2PO_4)_2$'
+      wrong: ['$CaHPO_4$', '$CaH_2PO_4$', '$Ca_3(PO_4)_2$']
+      explanation: '$CaHPO_4$ to wodorofosforan(V), a $Ca_3(PO_4)_2$ to fosforan(V) bez wodoru.'
+
+  - title: Charakter tlenku z doświadczenia
+    for: [inorganic-compounds-06, inorganic-compounds-12, inorganic-compounds-21]
+    problem: 'Tlenek glinu nie reaguje z wodą, ale reaguje i z kwasem solnym, i ze stężonym $NaOH$. Jaki ma charakter?'
+    steps:
+      - 'Reakcja z kwasem pokazuje właściwości zasadowe.'
+      - 'Reakcja z zasadą pokazuje właściwości kwasowe.'
+      - 'Tlenek ma jedne i drugie, więc jest amfoteryczny.'
+    try:
+      problem: 'Tlenek magnezu reaguje z kwasem solnym, a z $NaOH$ nie reaguje. Jaki ma charakter?'
+      steps:
+        - 'Z kwasem reaguje, więc ma właściwości zasadowe.'
+        - 'Z zasadą nie reaguje, więc jego charakter jest $\boxed{?}$'
+      answer: zasadowy
+      wrong: ['kwasowy', 'obojętny', 'amfoteryczny']
+      explanation: 'Tlenek obojętny nie reagowałby ani z kwasem, ani z zasadą.'
+
+tasks:
+  - id: inorganic-compounds-01
+    level: 1
+    question: 'Do której grupy związków należy $NaHSO_4$?'
+    answer: do wodorosoli
+    wrong: ['do kwasów', 'do hydratów', 'do wodorotlenków']
+    explanation: 'Metal zastąpił tylko jeden z dwóch atomów wodoru kwasu siarkowego(VI).'
+
+  - id: inorganic-compounds-02
+    level: 2
+    question: 'Niebieskie kryształy $CuSO_4 \cdot 5H_2O$ po ogrzaniu bieleją, a na ściankach probówki osadzają się krople. Co się stało?'
+    answer: Hydrat stracił wodę
+    wrong: ['Miedź się utleniła', 'Sól się stopiła', 'Wydzieliła się czysta miedź']
+    explanation: 'Powstał bezwodny, biały $CuSO_4$. Po dodaniu wody barwa wraca.'
+
+  - id: inorganic-compounds-03
+    level: 2
+    question: 'Jak nazywa się $KH_2PO_4$?'
+    answer: diwodorofosforan(V) potasu
+    wrong: ['wodorofosforan(V) potasu', 'diwodorofosforan(III) potasu', 'wodorotlenek fosforu i potasu']
+    explanation: 'W anionie $H_2PO_4^-$ są dwa wodory, a fosfor ma stopień utlenienia V, jak w $H_3PO_4$.'
+
+  - id: inorganic-compounds-04
+    level: 2
+    question: 'Kwas chlorowy(VII) ma wzór $HClO_4$. Jaki wzór ma chloran(VII) magnezu?'
+    answer: '$Mg(ClO_4)_2$'
+    wrong: ['$MgClO_4$', '$Mg_2ClO_4$', '$Mg(ClO_3)_2$']
+    explanation: 'Anion $ClO_4^-$ ma ładunek $1-$, a magnez $2+$. $ClO_3^-$ to chloran(V).'
+
+  - id: inorganic-compounds-05
+    level: 1
+    question: Który tlenek ma charakter obojętny?
+    answer: '$CO$'
+    wrong: ['$CO_2$', '$SO_2$', '$CaO$']
+    explanation: 'Tlenek węgla(II) nie reaguje z wodą, kwasami ani zasadami. $CO_2$ i $SO_2$ są kwasowe, a $CaO$ zasadowy.'
+
+  - id: inorganic-compounds-06
+    level: 2
+    question: 'Który zestaw zawiera kolejno tlenek zasadowy, amfoteryczny i kwasowy?'
+    answer: '$MgO$, $Al_2O_3$, $SO_3$'
+    wrong: ['$Al_2O_3$, $MgO$, $SO_3$', '$MgO$, $SO_3$, $Al_2O_3$', '$SO_3$, $Al_2O_3$, $MgO$']
+    explanation: 'Tlenki aktywnych metali są zasadowe, niemetali zwykle kwasowe, a tlenek glinu reaguje i z kwasami, i z zasadami.'
+
+  - id: inorganic-compounds-07
+    level: 1
+    question: 'Do wody z papierkiem uniwersalnym dodano tlenek i papierek zmienił barwę na niebieską. Który to tlenek?'
+    answer: '$K_2O$'
+    wrong: ['$SO_3$', '$SiO_2$', '$N_2O_5$']
+    explanation: '$K_2O + H_2O \rightarrow 2KOH$. $SO_3$ i $N_2O_5$ tworzą kwasy, a $SiO_2$ z wodą nie reaguje.'
+
+  - id: inorganic-compounds-08
+    level: 1
+    question: 'Który wodorek nie zmienia odczynu wody, bo ma charakter obojętny?'
+    answer: '$CH_4$'
+    wrong: ['$NH_3$', '$H_2S$', '$HBr$']
+    explanation: 'Metan nie reaguje z wodą, kwasami ani zasadami. Amoniak jest zasadowy, a $H_2S$ i $HBr$ kwasowe.'
+
+  - id: inorganic-compounds-09
+    level: 2
+    question: 'Nad otwartymi butelkami stężonego kwasu solnego i stężonego roztworu amoniaku pojawia się biały dym. Co powstało?'
+    answer: '$NH_4Cl$'
+    wrong: ['$NH_2Cl$', '$NCl_3$', '$NH_4OH$']
+    explanation: '$NH_3 + HCl \rightarrow NH_4Cl$. Zasadowy wodorek łączy się z kwasowym i powstaje sól.'
+
+  - id: inorganic-compounds-10
+    level: 2
+    question: 'Niebieski osad $Cu(OH)_2$ po ogrzaniu czernieje. Co powstaje?'
+    answer: '$CuO$ i $H_2O$'
+    wrong: ['$CuO$ i $H_2$', '$Cu$ i $H_2O_2$', '$Cu_2O$ i $H_2O$']
+    explanation: 'Nierozpuszczalne wodorotlenki rozkładają się na tlenek i wodę. Czarny jest tlenek miedzi(II).'
+
+  - id: inorganic-compounds-11
+    level: 2
+    question: 'Jak otrzymasz wodorotlenek żelaza(III)?'
+    answer: '$FeCl_3 + NaOH$'
+    wrong: ['$Fe_2O_3 + H_2O$', '$Fe + NaOH$', '$FeCl_2 + H_2O$']
+    explanation: 'Do soli żelaza(III) dodajemy zasadę i strąca się osad. Tlenek żelaza(III) nie reaguje z wodą.'
+
+  - id: inorganic-compounds-12
+    level: 2
+    question: 'Osad wodorotlenku podzielono na dwie części. Jedna rozpuściła się w kwasie solnym, a druga w nadmiarze $NaOH$. Który to wodorotlenek?'
+    answer: '$Al(OH)_3$'
+    wrong: ['$Mg(OH)_2$', '$Fe(OH)_3$', '$Fe(OH)_2$']
+    explanation: 'Jest amfoteryczny. Pozostałe reagują z kwasem, ale w roztworze $NaOH$ się nie rozpuszczają.'
+
+  - id: inorganic-compounds-13
+    level: 3
+    question: '$Al(OH)_3$ rozpuszcza się w nadmiarze $NaOH$ i powstaje jeden związek, tetrahydroksoglinian sodu. Jaki ma wzór?'
+    answer: '$Na[Al(OH)_4]$'
+    wrong: ['$Na[Al(OH)_3]$', '$Na_3[Al(OH)_4]$', '$Na_2[Al(OH)_4]$']
+    explanation: '$Al(OH)_3 + NaOH \rightarrow Na[Al(OH)_4]$. Anion ma ładunek $3 - 4 = -1$, więc wystarczy jeden jon sodu.'
+
+  - id: inorganic-compounds-14
+    level: 2
+    question: 'Do octanu sodu dodano kwasu solnego i pojawił się zapach octu. Dlaczego?'
+    answer: Mocniejszy kwas wyparł słabszy
+    wrong: ['Słabszy kwas wyparł mocniejszy', 'Kwas solny zmienił się w ocet', 'Octan sodu się utlenił']
+    explanation: '$CH_3COONa + HCl \rightarrow CH_3COOH + NaCl$. Kwas solny jest mocny, a octowy słaby.'
+
+  - id: inorganic-compounds-15
+    level: 3
+    question: Która para substancji reaguje ze sobą w roztworze wodnym?
+    answer: '$K_2SO_3$ i $HCl$'
+    wrong: ['$KCl$ i $CH_3COOH$', '$K_2SO_4$ i $H_2S$', '$KNO_3$ i $H_2CO_3$']
+    explanation: 'Mocny kwas wypiera słaby i nietrwały: wydziela się $SO_2$. W pozostałych parach słaby kwas miałby wyprzeć mocny.'
+
+  - id: inorganic-compounds-16
+    level: 2
+    question: 'Stały $NH_4Cl$ ogrzano z roztworem $NaOH$. Wilgotny papierek uniwersalny nad probówką zniebieszczał. Jaki gaz się wydzielił?'
+    answer: '$NH_3$'
+    wrong: ['$HCl$', '$Cl_2$', '$H_2$']
+    explanation: '$NH_4Cl + NaOH \rightarrow NaCl + NH_3 + H_2O$. Tylko amoniak ma odczyn zasadowy. Tak wykrywa się sole amonowe.'
+
+  - id: inorganic-compounds-17
+    level: 3
+    question: W którym zestawie są same mocne kwasy?
+    answer: '$HCl$, $HNO_3$, $H_2SO_4$'
+    wrong: ['$HF$, $HCl$, $HBr$', '$H_2S$, $HNO_3$, $HI$', '$H_2SO_4$, $H_2CO_3$, $HCl$']
+    explanation: 'Słabe są $HF$, $H_2S$ i $H_2CO_3$. Fluorowodór to wyjątek wśród kwasów fluorowców.'
+
+  - id: inorganic-compounds-18
+    level: 3
+    question: 'Z którą substancją kwas azotowy(V) NIE utworzy azotanu(V) cynku?'
+    answer: '$ZnSO_4$'
+    wrong: ['$ZnO$', '$Zn(OH)_2$', '$ZnCO_3$']
+    explanation: 'Z siarczanem(VI) nie powstaje osad, gaz ani słaby kwas. Tlenek, wodorotlenek i węglan reagują z kwasem.'
+
+  - id: inorganic-compounds-19
+    level: 2
+    question: 'Co powstaje w reakcji $SO_2 + Ca(OH)_2$?'
+    answer: '$CaSO_3$ i $H_2O$'
+    wrong: ['$CaSO_4$ i $H_2O$', '$CaSO_3$ i $H_2$', '$CaS$ i $H_2O$']
+    explanation: 'Tlenek siarki(IV) daje siarczan(IV). Stopień utlenienia siarki się nie zmienia.'
+
+  - id: inorganic-compounds-20
+    level: 3
+    question: 'Jaka liczba powinna stać przed $H_2O$? $P_4O_{10} + \boxed{?}H_2O \rightarrow 4H_3PO_4$'
+    answer: '6'
+    wrong: ['3', '4', '12']
+    explanation: 'Po prawej jest $4 \cdot 3 = 12$ atomów wodoru, czyli 6 cząsteczek wody. Tlenu jest po 16 z obu stron.'
+
+  - id: inorganic-compounds-21
+    level: 3
+    question: 'Tlenek nie reaguje z wodą ani z kwasem solnym, ale reaguje ze stopionym $NaOH$ i daje krzemian sodu. Jaki ma charakter?'
+    answer: kwasowy
+    wrong: ['obojętny', 'zasadowy', 'amfoteryczny']
+    explanation: 'To $SiO_2$. Brak reakcji z wodą nie znaczy, że tlenek jest obojętny: rozstrzyga reakcja z zasadą.'
+
+  - id: inorganic-compounds-22
+    level: 1
+    question: Jaki wzór ma siarczek glinu?
+    answer: '$Al_2S_3$'
+    wrong: ['$AlS$', '$Al_3S_2$', '$Al_2(SO_3)_3$']
+    explanation: 'Jony $Al^{3+}$ i $S^{2-}$ łączą się w stosunku 2 do 3. $Al_2(SO_3)_3$ to siarczan(IV).'
+
+  - id: inorganic-compounds-23
+    level: 1
+    question: 'Jaką substancją jest Y na tym schemacie?'
+    figure:
+      alt: 'Schemat trzech przemian w trójkącie. CaCO3 po ogrzaniu daje X. X z wodą daje Y. Y z dwutlenkiem węgla daje z powrotem CaCO3'
+      box: [0, 0, 300, 130]
+      draw:
+        - { text: [150, 118], is: 'CaCO₃' }
+        - { text: [35, 20], is: 'X' }
+        - { text: [265, 20], is: 'Y' }
+        - { line: [[122, 106], [46, 33]], arrow: true }
+        - { line: [[52, 20], [248, 20]], arrow: true }
+        - { line: [[254, 33], [178, 106]], arrow: true }
+        - { text: [32, 80], is: 'ogrzewanie' }
+        - { text: [150, 36], is: '+ H₂O' }
+        - { text: [248, 78], is: '+ CO₂' }
+    answer: '$Ca(OH)_2$'
+    wrong: ['$CaO$', '$Ca(HCO_3)_2$', '$CaCl_2$']
+    explanation: 'Po ogrzaniu $CaCO_3$ zostaje $CaO$, czyli X. Tlenek wapnia z wodą daje wodorotlenek, a ten z $CO_2$ znów tworzy węglan.'
+
+  - id: inorganic-compounds-24
+    level: 2
+    question: 'Ogrzewano 1 mol $CuSO_4 \cdot 5H_2O$. Co jest w tyglu w 150 °C? Woda ma 18 g/mol.'
+    figure:
+      alt: 'Wykres masy od temperatury, trzy schodki w dół. 250 g do 55 stopni, 214 g około 90 stopni, 178 g od 120 do 205 stopni i 160 g powyżej 235 stopni'
+      box: [0, 140, 300, 260]
+      ratio: 0.52
+      axes: ['°C', 'g']
+      step: [50, 20]
+      draw:
+        - { line: [[0, 250], [55, 250], [78, 214], [97, 214], [120, 178], [205, 178], [235, 160], [300, 160]], tone: accent }
+    answer: '$CuSO_4 \cdot H_2O$'
+    wrong: ['$CuSO_4 \cdot 2H_2O$', '$CuSO_4 \cdot 3H_2O$', '$CuSO_4 \cdot 4H_2O$']
+    explanation: 'Masa spadła o $250 - 178 = 72$ g, a $72 : 18 = 4$, więc z 5 moli wody został 1. Ostatni znika powyżej 200 °C.'
+
+generators:
+  - id: hydrate-molar-mass
+    params: {}
+    variants:
+      - { F: CuSO_4, M: '160', n: '5' }
+      - { F: MgSO_4, M: '120', n: '7' }
+      - { F: Na_2CO_3, M: '106', n: '10' }
+      - { F: CaCl_2, M: '111', n: '6' }
+      - { F: CaSO_4, M: '136', n: '2' }
+      - { F: FeSO_4, M: '152', n: '7' }
+      - { F: ZnSO_4, M: '161', n: '7' }
+      - { F: BaCl_2, M: '208', n: '2' }
+      - { F: Na_2SO_4, M: '142', n: '10' }
+    compute: { d: 18*n, w: M + d }
+    question: 'Bezwodna sól $<F>$ ma masę molową <M> g/mol, a woda 18 g/mol. Jaka jest masa molowa hydratu $<F> \cdot <n>H_2O$?'
+    answer: w
+    wrong: [M + 18, M + n, w - 18, w + 18, d]
+    option: <value> g/mol
+    explanation: 'Dodajemy masę <n> moli wody: $<M> + <n> \cdot 18 = <w>$ g/mol. Kropka we wzorze nie oznacza mnożenia.'
+
+  - id: hydrate-water-mass
+    params: { k: [2, 6] }
+    variants:
+      - { F: CuSO_4, n: '5' }
+      - { F: MgSO_4, n: '7' }
+      - { F: CaCl_2, n: '6' }
+      - { F: Na_2CO_3, n: '10' }
+      - { F: BaCl_2, n: '2' }
+    compute: { s: n*k, w: 18*s }
+    question: 'Ile gramów wody odda **<k> mol** hydratu $<F> \cdot <n>H_2O$ po całkowitym odwodnieniu? Masa molowa wody to 18 g/mol.'
+    answer: w
+    wrong: [18*n, 18*k, s, w + 18]
+    option: <value> g
+    explanation: 'Wody jest $<k> \cdot <n> = <s>$ mol, czyli $<s> \cdot 18 = <w>$ g.'

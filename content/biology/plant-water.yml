@@ -1,0 +1,303 @@
+title: 'Rośliny: budowa i gospodarka wodna'
+description: Tkanki, transpiracja, aparaty szparkowe i transport.
+icon: 💧
+
+examples:
+  - title: Dokąd popłynie woda
+    for: [plant-water-10, plant-water-22]
+    problem: Woda płynie w stronę niższego potencjału wody. W glebie wynosi on −0,3 MPa, a w komórce włośnika −0,6 MPa. Dokąd popłynie woda?
+    steps:
+      - 'Porównujemy liczby ujemne: $-0{,}6 < -0{,}3$.'
+      - Niższy potencjał ma włośnik, więc woda wpływa z gleby do korzenia.
+    try:
+      problem: Po posoleniu chodnika potencjał wody w glebie spadł do −1,2 MPa, a we włośniku wynosi −0,7 MPa. Dokąd popłynie woda?
+      steps:
+        - 'Porównujemy: $-1{,}2 < -0{,}7$, więc niższy potencjał ma gleba.'
+        - Woda popłynie $\boxed{?}$
+      answer: z włośnika do gleby
+      wrong:
+        - z gleby do włośnika
+        - po równo w obie strony
+        - z włośnika do liści
+      explanation: 'To susza fizjologiczna: gleba jest mokra, a korzeń i tak traci wodę.'
+
+tasks:
+  - id: plant-water-01
+    level: 1
+    question: Biały kwiat goździka wstawiono do wody z niebieskim barwnikiem i po kilku godzinach płatki zniebieszczały. Która tkanka przeniosła barwnik?
+    answer: drewno
+    wrong:
+      - łyko
+      - miękisz
+      - kolenchyma
+    explanation: Woda z rozpuszczonymi substancjami płynie w górę drewnem (ksylemem).
+
+  - id: plant-water-02
+    level: 1
+    question: Z łodygi usunięto pierścień kory razem z łykiem. Po kilku tygodniach tuż nad raną łodyga zgrubiała. Co się tam nagromadziło?
+    answer: cukry płynące z liści
+    wrong:
+      - woda płynąca z korzeni
+      - sole mineralne z gleby
+      - tlen z przetchlinek
+    explanation: Łyko rozprowadza asymilaty. Przecięte łyko zatrzymuje je nad raną, a woda nadal płynie drewnem.
+
+  - id: plant-water-03
+    level: 1
+    question: Cztery takie same gałązki stoją w wodzie z warstwą oleju. Która straci najwięcej wody przez transpirację?
+    answer: w ciepłym pokoju obok włączonego wentylatora
+    wrong:
+      - w ciepłym pokoju pod foliowym workiem
+      - w chłodnym pokoju bez ruchu powietrza
+      - w chłodnym pokoju pod foliowym workiem
+    explanation: Wyższa temperatura i wiatr przyspieszają parowanie. Worek zatrzymuje wilgoć wokół liści.
+
+  - id: plant-water-04
+    level: 1
+    question: Po co w doświadczeniu z transpiracją na powierzchnię wody w probówce nalewa się olej?
+    answer: żeby woda nie parowała wprost z probówki
+    wrong:
+      - żeby gałązka szybciej pobierała wodę
+      - żeby do wody nie docierało światło
+      - żeby zatkać wiązki przewodzące w łodydze
+    explanation: Dzięki temu ubytek wody zależy tylko od pobierania jej przez roślinę.
+
+  - id: plant-water-05
+    level: 1
+    question: Które komórki rosnącej łodygi mogą się jeszcze dzielić?
+    answer: komórki kambium
+    wrong:
+      - komórki sklerenchymy
+      - człony naczyń drewna
+      - komórki korka
+    explanation: Kambium to tkanka twórcza, która odpowiada za przyrost na grubość. Pozostałe z tych tkanek są w dojrzałej postaci martwe.
+
+  - id: plant-water-06
+    level: 1
+    question: Dolne liście pomidora żółkną, a górne pozostają zielone. Którego pierwiastka brakuje, jeśli wchodzi on w skład chlorofilu, a roślina przenosi go do młodych liści?
+    answer: magnezu
+    wrong:
+      - potasu
+      - siarki
+      - fosforu
+    explanation: Magnez jest w centrum cząsteczki chlorofilu i łatwo się przemieszcza, więc niedobór widać najpierw na starszych liściach.
+
+  - id: plant-water-07
+    level: 2
+    question: Do komórek szparkowych napływają jony $K^+$. Co stanie się potem?
+    answer: Woda wpłynie do nich i szparka się otworzy
+    wrong:
+      - Woda wypłynie z nich i szparka się otworzy
+      - Woda wpłynie do nich i szparka się zamknie
+      - Woda wypłynie z nich i szparka się zamknie
+    explanation: Jony obniżają potencjał wody w komórkach. Napływ wody zwiększa turgor, a nierówno zgrubiałe ściany rozchylają szparkę.
+
+  - id: plant-water-08
+    level: 2
+    question: Rano ucięto łodygę silnie podlanej rośliny. Z pieńka jeszcze długo wypływał sok. Co go wypycha?
+    answer: parcie korzeniowe
+    wrong:
+      - siła ssąca liści
+      - ciśnienie w łyku
+      - kurczenie się kambium
+    explanation: To płacz roślin. Liści już nie ma, więc transpiracja nie może ciągnąć wody.
+
+  - id: plant-water-09
+    level: 2
+    question: Po wilgotnej, chłodnej nocy na brzegach liści truskawki wiszą krople wody, choć nie padało. Dlaczego powstały?
+    answer: Woda jest wypychana, a transpiracja prawie ustała
+    wrong:
+      - Transpiracja była szybka, a para skropliła się w powietrzu
+      - Liście wchłonęły rosę, a potem oddały jej nadmiar
+      - Szparki zamknęły się i zaczęły wydzielać sok z łyka
+    explanation: To gutacja. Parcie korzeniowe wypycha wodę przez hydatody, gdy wilgotne powietrze hamuje parowanie.
+
+  - id: plant-water-10
+    level: 2
+    question: Zimą chodnik posypywano solą. Wiosną żywopłot przy nim usychał, choć gleba była mokra. Dlaczego?
+    answer: Potencjał wody w glebie był niższy niż w korzeniu
+    wrong:
+      - Potencjał wody w glebie był wyższy niż w korzeniu
+      - Sól zatkała aparaty szparkowe na liściach
+      - Sól pobudziła wzrost włośników w głąb gleby
+    explanation: To susza fizjologiczna. Woda jest w glebie, ale korzeń nie może jej pobrać.
+
+  - id: plant-water-11
+    level: 2
+    question: Dolną stronę liścia pokryto wazeliną, w drugim liściu górną. Pierwszy tracił dużo mniej wody niż drugi. Jaki to daje wniosek?
+    answer: Większość szparek jest na dolnej stronie
+    wrong:
+      - Większość szparek jest na górnej stronie
+      - Górna strona nie ma w ogóle kutykuli
+      - Wazelina przyspiesza parowanie wody
+    explanation: Zatkanie strony z większą liczbą szparek silniej ogranicza transpirację.
+
+  - id: plant-water-12
+    level: 2
+    question: Roślina ma szparki tylko na górnej stronie liścia, cienką kutykulę i duże przestwory powietrzne. Gdzie rośnie?
+    answer: na powierzchni wody
+    wrong:
+      - na suchej wydmie
+      - całkowicie zanurzona w wodzie
+      - na skale w górach
+    explanation: Tak zbudowany jest np. liść grzybienia. Dolna strona dotyka wody, a przestwory unoszą liść i przewietrzają roślinę.
+
+  - id: plant-water-13
+    level: 2
+    question: Które cechy liścia ograniczają utratę wody na suchym stanowisku?
+    answer: szparki w zagłębieniach z włoskami i gruba kutykula
+    wrong:
+      - szparki na wypukłościach i cienka kutykula
+      - duża blaszka liściowa i liczne przestwory
+      - wiele szparek po górnej stronie i brak włosków
+    explanation: W zagłębieniu utrzymuje się wilgotne powietrze, więc para wodna dyfunduje na zewnątrz wolniej.
+
+  - id: plant-water-14
+    level: 2
+    question: Korzenie potraktowano trucizną, która hamuje wytwarzanie ATP. Pobieranie jonów azotanowych gwałtownie spadło. Czego to dowodzi?
+    answer: Jony pobierane są przez transport aktywny
+    wrong:
+      - Jony wnikają do korzenia z wodą przez osmozę
+      - Azotany są gazem i wnikają przez dyfuzję prostą
+      - Azotany powstają w korzeniu podczas oddychania
+    explanation: Roślina pobiera jony także wbrew różnicy stężeń, a to wymaga energii. Dlatego korzenie potrzebują tlenu.
+
+  - id: plant-water-15
+    level: 2
+    question: W jakiej postaci roślina pobiera azot z gleby?
+    answer: jako jony $NO_3^-$ i $NH_4^+$
+    wrong:
+      - jako cząsteczki $N_2$
+      - jako białka z próchnicy
+      - jako tlenek azotu NO
+    explanation: Azot cząsteczkowy potrafią wiązać tylko niektóre bakterie i archeowce. Białka muszą najpierw rozłożyć reducenci.
+
+  - id: plant-water-16
+    level: 3
+    question: W endodermie korzenia ściany komórek mają pasemka Caspary'ego, które nie przepuszczają wody. Mutant ich nie ma. Co się u niego zmieni?
+    answer: Jony będą wnikać do drewna bez kontroli błon
+    wrong:
+      - Woda przestanie w ogóle docierać do drewna
+      - Cukry nie będą mogły dopłynąć do korzenia
+      - Korzeń straci zdolność do tworzenia włośników
+    explanation: Pasemka zmuszają roztwór do przejścia przez błonę i cytoplazmę, gdzie transport jest selektywny.
+
+  - id: plant-water-17
+    level: 3
+    question: Obwód pnia drzewa mierzono co godzinę w słoneczny dzień. Wczesnym popołudniem pień był najcieńszy. Dlaczego?
+    answer: Silna transpiracja wytwarza podciśnienie w drewnie
+    wrong:
+      - Woda w południe płynie w dół pnia do korzeni
+      - Drzewo w południe nie pobiera wody z gleby
+      - Parcie korzeniowe w południe rozpycha naczynia
+    explanation: Woda ciągnięta przez liście jest rozciągnięta jak struna i lekko ściąga ściany naczyń do środka.
+
+  - id: plant-water-18
+    level: 3
+    question: W upalne południe roślina zamknęła szparki. Dlaczego spadło tempo fotosyntezy, choć światła było dużo?
+    answer: Do liścia docierało mniej $CO_2$
+    wrong:
+      - W liściu zabrakło tlenu do fotolizy
+      - Chlorofil przestał pochłaniać światło
+      - Z liścia szybciej uciekała woda
+    explanation: 'Szparki to kompromis: ich zamknięcie oszczędza wodę, ale odcina dopływ $CO_2$.'
+
+  - id: plant-water-19
+    level: 3
+    question: Miejsce A łyka ma dużo sacharozy, bo ładują ją liście. W miejscu B sacharozę odbiera bulwa. Co powoduje ruch soku z A do B?
+    answer: różnica ciśnienia, bo do A napływa woda
+    wrong:
+      - różnica ciśnienia, bo do B napływa woda
+      - skurcze komórek przyrurkowych między A i B
+      - parowanie wody z komórek bulwy
+    explanation: Sacharoza obniża potencjał wody w A i woda napływa z drewna. Wyższe ciśnienie w A tłoczy sok do B.
+
+  - id: plant-water-20
+    level: 3
+    question: Roślina otwiera szparki tylko nocą, a pochłonięty $CO_2$ gromadzi w wakuolach jako kwas jabłkowy. Kiedy pH soku w wakuolach będzie najwyższe?
+    answer: pod wieczór
+    wrong:
+      - tuż przed świtem
+      - o północy
+      - krótko po otwarciu szparek
+    explanation: W dzień kwas jest zużywany, a $CO_2$ z niego trafia do cyklu Calvina. Do wieczora zakwaszenie znika. To fotosynteza CAM.
+
+  - id: plant-water-21
+    level: 3
+    question: 'Linia ciągła to parowanie wody z liści, a przerywana to jej pobieranie. O której godzinie roślinie brakuje najwięcej wody?'
+    figure:
+      alt: 'Parowanie: 6:00 1, 8:00 4, 10:00 9, 12:00 13, 14:00 14, 16:00 10, 18:00 5, 20:00 2. Pobieranie: 6:00 1, 8:00 2,5, 10:00 5, 12:00 8, 14:00 10, 16:00 10, 18:00 8, 20:00 5'
+      box: [6, 0, 20, 16]
+      ratio: 0.48
+      step: [2, 2]
+      axes: [godzina, woda w ml/h]
+      draw:
+        - { line: [[6, 1], [8, 4], [10, 9], [12, 13], [14, 14], [16, 10], [18, 5], [20, 2]], tone: accent }
+        - { line: [[6, 1], [8, 2.5], [10, 5], [12, 8], [14, 10], [16, 10], [18, 8], [20, 5]], dash: true }
+    answer: '16:00'
+    wrong: ['14:00', '12:00', '20:00']
+    explanation: Aż do 16:00 roślina traci więcej, niż pobiera, więc brak wody narasta. O 14:00 parowanie jest największe, ale niedobór rośnie jeszcze przez dwie godziny.
+
+  - id: plant-water-22
+    level: 3
+    question: Trzy komórki stykają się ze sobą. Liczby to ich potencjał wody w MPa. Jak popłynie woda?
+    figure:
+      alt: 'Trzy stykające się komórki. A ma potencjał −0,4 MPa, B −0,9 MPa, a C −0,6 MPa'
+      box: [0, 0, 300, 180]
+      draw:
+        - { area: [[30, 92], [150, 92], [150, 172], [30, 172]] }
+        - { area: [[150, 92], [270, 92], [270, 172], [150, 172]] }
+        - { area: [[90, 10], [210, 10], [210, 92], [90, 92]] }
+        - { text: [90, 146], is: A }
+        - { text: [90, 120], is: '−0,4' }
+        - { text: [210, 146], is: B }
+        - { text: [210, 120], is: '−0,9' }
+        - { text: [150, 64], is: C }
+        - { text: [150, 38], is: '−0,6' }
+    answer: 'z A do B, z A do C i z C do B'
+    wrong: ['z B do A, z C do A i z B do C', 'z A do B, z C do A i z C do B', 'z A do B, z A do C i z B do C']
+    explanation: Woda płynie od wyższego potencjału do niższego, a −0,4 to więcej niż −0,6 i −0,9. Najwięcej dostanie komórka B.
+
+generators:
+  - id: plant-water-loss
+    params:
+      a:
+        - 3
+        - 20
+      b:
+        - 2
+        - 9
+    compute:
+      A: 10*a
+      z: 10*a - b
+    question: Gałązka stoi w cylindrze z wodą, którego powierzchnię przykryto olejem. Ubyło z niego **<A> ml** wody, a sama gałązka zatrzymała z tego **<b> ml**. Ile ml wody wyparowało przez liście?
+    answer: z
+    wrong:
+      - A + b
+      - A
+      - b
+      - A - 2*b
+      - A + 2*b
+    option: <value> ml
+    explanation: 'Woda pobrana dzieli się na zatrzymaną i wyparowaną: $<A> - <b> = <z>$ ml.'
+
+  - id: plant-water-stomata
+    params:
+      s:
+        - 4
+        - 30
+      p:
+        - 2
+        - 9
+    compute:
+      g: 10*s
+      k: 10*s*p
+    question: Pod mikroskopem naliczono średnio **<g>** szparek na 1 mm² dolnej strony liścia. Ile szparek jest na jej fragmencie o powierzchni **<p> cm²**?
+    answer: 100*k
+    wrong:
+      - k
+      - 10*k
+      - 1000*k
+      - 50*k
+    option: <value>
+    explanation: 1 cm² to 100 mm², więc jest ich $<g> \cdot 100 \cdot <p>$. Częsty błąd to przyjęcie 10 mm² w 1 cm².

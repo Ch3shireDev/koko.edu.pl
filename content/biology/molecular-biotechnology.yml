@@ -1,0 +1,321 @@
+title: Biotechnologia molekularna
+description: Enzymy restrykcyjne, elektroforeza, PCR, Sanger, klonowanie i komórki macierzyste.
+icon: 🧪
+
+examples:
+  - title: Fragmenty po cięciu DNA
+    for: [molecular-biotechnology-07, molecular-biotechnology-16, molecular-biotechnology-21, molecular-biotechnology-middle]
+    problem: Liniowe DNA o długości 10 tys. par zasad enzym tnie w miejscach 2 tys. i 7 tys. Jakie fragmenty powstaną?
+    steps:
+      - Dwa cięcia liniowej cząsteczki dają 3 fragmenty.
+      - 'Długości: $2$, $7 - 2 = 5$ oraz $10 - 7 = 3$ tys. par zasad.'
+    try:
+      problem: Liniowe DNA ma 12 tys. par zasad, a enzym tnie je w miejscach 4 tys. i 9 tys. Jakiej długości jest środkowy fragment?
+      steps:
+        - Środkowy fragment leży między oboma cięciami.
+        - 'Jego długość: $9 - 4 = \boxed{?}$ tys. par zasad'
+      answer: '5'
+      wrong:
+        - '4'
+        - '3'
+        - '9'
+      explanation: Fragmenty mają 4, 5 i 3 tys. par zasad, razem 12.
+
+tasks:
+  - id: molecular-biotechnology-01
+    level: 1
+    question: W probówce jest pocięty plazmid i gen o pasujących lepkich końcach. Co dodasz, żeby połączyć je na trwałe?
+    answer: ligazę DNA
+    wrong:
+      - helikazę
+      - polimerazę RNA
+      - enzym restrykcyjny
+    explanation: Lepkie końce łączą się słabymi wiązaniami wodorowymi. Ligaza tworzy trwałe wiązania między nukleotydami.
+
+  - id: molecular-biotechnology-02
+    level: 1
+    question: Co robi enzym restrykcyjny?
+    answer: tnie DNA w miejscu o określonej sekwencji
+    wrong:
+      - łączy fragmenty DNA w jedną cząsteczkę
+      - kopiuje DNA na matrycy RNA
+      - rozdziela nici DNA w podwyższonej temperaturze
+    explanation: Fragmenty łączy ligaza. Bakterie używają enzymów restrykcyjnych do obrony przed fagami.
+
+  - id: molecular-biotechnology-03
+    level: 1
+    question: Do wektora plazmidowego wklejono gen insuliny. Oba fragmenty pocięto tym samym enzymem restrykcyjnym. Po co?
+    answer: żeby miały pasujące lepkie końce
+    wrong:
+      - żeby oba stały się jednoniciowe
+      - żeby gen miał własne introny
+      - żeby plazmid nie mógł się kopiować
+    explanation: Komplementarne końce się parują, a ligaza łączy nici na stałe.
+
+  - id: molecular-biotechnology-04
+    level: 1
+    question: W każdym cyklu PCR po silnym ogrzaniu mieszaninę ochładza się do około 55 °C. Po co?
+    answer: żeby startery przyłączyły się do DNA
+    wrong:
+      - żeby rozdzieliły się obie nici DNA
+      - żeby polimeraza skończyła już pracę
+      - żeby nowe nici rozpadły się na nukleotydy
+    explanation: W wysokiej temperaturze startery nie utrzymałyby się na matrycy. Potem w około 72 °C polimeraza wydłuża nici.
+
+  - id: molecular-biotechnology-05
+    level: 1
+    question: Na miejscu zdarzenia znaleziono ślad z kilkoma komórkami. Dlaczego przed porównaniem profili DNA stosuje się PCR?
+    answer: Bez powielenia DNA jest zbyt mało do badania
+    wrong:
+      - DNA trzeba najpierw przepisać na białko
+      - DNA trzeba połączyć z DNA podejrzanego
+      - PCR usuwa ze śladu mutacje powstałe z wiekiem
+    explanation: PCR powiela wybrane odcinki miliony razy. Dlatego nawet drobne zanieczyszczenie obcym DNA może zafałszować wynik.
+
+  - id: molecular-biotechnology-06
+    level: 1
+    question: Z komórki wymienia dorosłej owcy pobrano jądro i wszczepiono je do komórki jajowej innej owcy, pozbawionej jądra. Zarodek urodziła trzecia owca. Do której jest podobne jagnię?
+    answer: do dawczyni jądra
+    wrong:
+      - do dawczyni komórki jajowej
+      - do matki zastępczej
+      - do wszystkich trzech po równo
+    explanation: Cechy zapisane w DNA jądrowym pochodzą od dawczyni jądra. Komórka jajowa dała jagnięciu mitochondria.
+
+  - id: molecular-biotechnology-07
+    level: 2
+    question: Enzym tnie plazmid w 3 miejscach, a w innej próbce liniowe DNA też w 3 miejscach. Ile fragmentów powstanie z jednej cząsteczki?
+    answer: 'plazmid: 3, liniowe: 4'
+    wrong:
+      - 'plazmid: 4, liniowe: 3'
+      - 'plazmid: 3, liniowe: 3'
+      - 'plazmid: 4, liniowe: 4'
+    explanation: Koło po pierwszym cięciu staje się liniowe, więc n cięć daje n fragmentów. Liniowe DNA daje n + 1.
+
+  - id: molecular-biotechnology-08
+    level: 2
+    question: Do sekwencjonowania metodą Sangera dodaje się znakowane dideoksynukleotydy. Dlaczego przerywają syntezę?
+    answer: Nie mają grupy 3'-OH potrzebnej do dalszego łączenia
+    wrong:
+      - Nie parują się z żadną z czterech zasad na nici matrycy
+      - Rozkładają polimerazę po przyłączeniu do nici
+      - Są zbyt duże, żeby przejść przez pory żelu
+    explanation: Powstają fragmenty kończące się na każdej pozycji. Ułożone według długości pokazują kolejność nukleotydów.
+
+  - id: molecular-biotechnology-09
+    level: 2
+    question: W metodzie Sangera najkrótszy fragment kończy się T, następny G, a potem A i C. Jaka jest kolejność nowej nici od starteru?
+    answer: TGAC
+    wrong:
+      - CAGT
+      - ACTG
+      - GTCA
+    explanation: Od najkrótszego do najdłuższego czytamy kolejność dodawania nukleotydów. Matryca jest wobec niej komplementarna i ma kolejność ACTG od końca 3'.
+
+  - id: molecular-biotechnology-23
+    level: 2
+    question: 'W metodzie CRISPR białko Cas9 tnie DNA tam, gdzie zaprowadzi je krótki RNA. Badacz zmienił sekwencję tego RNA. Co się zmieni?'
+    answer: 'miejsce cięcia DNA'
+    wrong:
+      - 'liczba przecinanych nici'
+      - 'budowa białka Cas9'
+      - 'rodzaj komórek w hodowli'
+    explanation: 'RNA prowadzący łączy się z pasującym odcinkiem DNA, a Cas9 tnie właśnie tam. Dlatego łatwo wybrać inny gen.'
+
+  - id: molecular-biotechnology-11
+    level: 2
+    question: Na płytce z ampicyliną rosną tylko bakterie, które przyjęły plazmid. Skąd to wiadomo?
+    answer: Plazmid ma gen oporności na ampicylinę
+    wrong:
+      - Plazmid zawiera gen wytwarzający ampicylinę
+      - Ampicylina działa tylko na komórki z plazmidem
+      - Ampicylina rozkłada komórki z obcym genem
+    explanation: To gen markerowy. Bakterie bez plazmidu są wrażliwe i giną.
+
+  - id: molecular-biotechnology-12
+    level: 2
+    question: Komórki skóry pacjenta cofnięto do stanu, w którym mogą utworzyć niemal dowolną tkankę (iPS). Jaka jest ich zaleta w przeszczepach?
+    answer: Zgodność z organizmem pacjenta
+    wrong:
+      - Brak ryzyka nowotworu
+      - Zdolność do utworzenia łożyska
+      - Brak konieczności badań przed użyciem
+    explanation: Pochodzą od pacjenta, więc ryzyko odrzucenia jest małe. Niekontrolowane podziały takich komórek mogą jednak dać nowotwór.
+
+  - id: molecular-biotechnology-13
+    level: 2
+    question: Która komórka macierzysta ma najmniejszy zakres możliwych przemian?
+    answer: komórka macierzysta szpiku kostnego dorosłego
+    wrong:
+      - komórka zygoty tuż po zapłodnieniu
+      - komórka węzła zarodkowego we wczesnej blastocyście
+      - komórka zarodka w stadium czterech komórek
+    explanation: Komórki szpiku są multipotencjalne i tworzą głównie komórki krwi. Zygota jest totipotencjalna, a węzeł zarodkowy pluripotencjalny.
+
+  - id: molecular-biotechnology-14
+    level: 2
+    question: U 4-letniego dziecka z ciężkim niedoborem odporności do komórek szpiku wprowadzono prawidłowy gen za pomocą wirusa i oddano mu te komórki. Dlaczego jego przyszłe dzieci nie odziedziczą tej poprawki?
+    answer: Nie zmieniono jego komórek rozrodczych
+    wrong:
+      - Wprowadzony gen rozkłada się po kilku dniach
+      - Wirus usuwa gen z zarodków po zapłodnieniu
+      - Komórki szpiku tracą DNA przed podziałem
+    explanation: To terapia somatyczna. Zmiana linii płciowej u ludzi budzi poważne sprzeciwy etyczne i prawne.
+
+  - id: molecular-biotechnology-15
+    level: 2
+    question: Sonda genetyczna to krótki, oznakowany fragment DNA. Sonda ma sekwencję 5'-ATGC-3'. Z jakim fragmentem się zhybrydyzuje?
+    answer: 5'-GCAT-3'
+    wrong:
+      - 5'-ATGC-3'
+      - 5'-TACG-3'
+      - 5'-CGTA-3'
+    explanation: Nici parują się przeciwrównolegle. Komplementarna do 5'-ATGC-3' jest 3'-TACG-5', czyli 5'-GCAT-3'.
+
+  - id: molecular-biotechnology-16
+    level: 3
+    question: Allel prawidłowy ma w badanym odcinku 600 par zasad i miejsce cięcia enzymu w pozycji 200. Mutacja niszczy to miejsce. Jakie prążki zobaczysz u heterozygoty po cięciu i elektroforezie?
+    answer: 600, 400 i 200
+    wrong:
+      - 400 i 200
+      - tylko 600
+      - 600 i 400
+    explanation: Allel zmutowany zostaje cały (600), a prawidłowy dzieli się na 400 i 200. Heterozygota ma oba allele.
+
+  - id: molecular-biotechnology-17
+    level: 3
+    question: W kontrolnej probówce PCR zamiast badanego DNA była sama woda, a na żelu i tak pojawił się prążek oczekiwanej długości. Jaki wniosek wyciągasz?
+    answer: Próbki mogły zostać zanieczyszczone, więc wynik jest niepewny
+    wrong:
+      - Reakcja przebiegła prawidłowo, więc wynik badania jest wiarygodny
+      - Woda zawierała startery, które same dają taki prążek
+      - Polimeraza wytworzyła DNA bez matrycy i to jest normalne
+    explanation: Kontrola ujemna nie powinna dać produktu. Trzeba powtórzyć badanie z nowymi odczynnikami.
+
+  - id: molecular-biotechnology-18
+    level: 3
+    question: Klon kotki ma identyczne DNA jądrowe jak dawczyni jądra, a układ plam na futrze jest inny. Jak to wyjaśnić?
+    answer: Losowe wyłączenie jednego X zaszło u klonu inaczej
+    wrong:
+      - Klon ma geny komórki jajowej odpowiedzialne za barwę futra
+      - Klon zawsze ma nową mutację w genach barwy
+      - Barwa futra zależy tylko od temperatury otoczenia
+    explanation: Genotyp jest ten sam, ale fenotyp zależy też od zdarzeń w rozwoju. Tak było z pierwszą sklonowaną kotką.
+
+  - id: molecular-biotechnology-19
+    level: 3
+    question: Gen człowieka wprowadzono do bakterii w plazmidzie, ale białko nie powstało. Czego najprawdopodobniej zabrakło?
+    answer: promotora, który rozpoznaje bakteria
+    wrong:
+      - intronów, które wycina bakteria
+      - jądra komórkowego dla plazmidu
+      - histonów, które nawiną ludzki gen
+    explanation: Bakteryjna polimeraza RNA rozpoczyna transkrypcję w swoim promotorze. Gen musi być też bez intronów.
+
+  - id: molecular-biotechnology-20
+    level: 3
+    question: Zarodek krowy w stadium 8 komórek podzielono na dwie połówki i każdą wszczepiono innej krowie. Jakie będą geny urodzonych cieląt?
+    answer: Identyczne u obu, ale inne niż u rodziców
+    wrong:
+      - Identyczne z genami krów, które je urodziły
+      - Różne, jak u zwykłego rodzeństwa z dwóch miotów
+      - Identyczne z genami ojca, ale inne niż u matki
+    explanation: To rozdział zarodka, czyli sztuczne bliźnięta. Zarodek powstał z zapłodnienia, więc łączy geny obojga rodziców.
+
+  - id: molecular-biotechnology-21
+    level: 2
+    question: To mapa liniowego DNA w tysiącach par zasad. Strzałki pokazują miejsca cięcia enzymu. Jakie prążki zobaczysz na żelu po całkowitym pocięciu?
+    figure:
+      alt: 'Odcinek od 0 do 10 tysięcy par zasad ze strzałkami cięcia przy 2 i przy 7 tysiącach'
+      box: [0, 0, 300, 100]
+      draw:
+        - { line: [[20, 40], [280, 40]], tone: accent }
+        - { line: [[20, 34], [20, 46]] }
+        - { line: [[72, 34], [72, 46]] }
+        - { line: [[202, 34], [202, 46]] }
+        - { line: [[280, 34], [280, 46]] }
+        - { line: [[72, 90], [72, 50]], arrow: true }
+        - { line: [[202, 90], [202, 50]], arrow: true }
+        - { text: [20, 18], is: '0' }
+        - { text: [72, 18], is: '2' }
+        - { text: [202, 18], is: '7' }
+        - { text: [280, 18], is: '10' }
+    answer: '2, 3 i 5 tys.'
+    wrong: [2 i 7 tys., '2, 7 i 10 tys.', '2, 3 i 7 tys.']
+    explanation: 'Dwa cięcia dają trzy odcinki: od 0 do 2, od 2 do 7 i od 7 do 10. Liczy się długość odcinka, a nie położenie cięcia.'
+
+  - id: molecular-biotechnology-22
+    level: 3
+    question: 'To żel z sekwencjonowania Sangera: ścieżka to ostatni nukleotyd. Jaką sekwencję od końca 5′ ma nowa nić?'
+    figure:
+      alt: 'Żel ze ścieżkami A, C, G, T. Prążki od dołu do góry: G, A, T, C, C'
+      box: [-15, 0, 315, 200]
+      draw:
+        - { area: [[60, 5], [298, 5], [298, 175], [60, 175]], tone: muted }
+        - { text: [90, 188], is: A }
+        - { text: [150, 188], is: C }
+        - { text: [210, 188], is: G }
+        - { text: [270, 188], is: T }
+        - { line: [[190, 25], [230, 25]] }
+        - { line: [[70, 57], [110, 57]] }
+        - { line: [[250, 89], [290, 89]] }
+        - { line: [[130, 121], [170, 121]] }
+        - { line: [[130, 153], [170, 153]] }
+        - { line: [[28, 158], [28, 40]], arrow: true }
+        - { text: [22, 172], is: długie }
+        - { text: [22, 24], is: krótkie }
+    answer: GATCC
+    wrong: [CCTAG, CTAGG, GGATC]
+    explanation: Każda ścieżka zawiera fragmenty zakończone jednym nukleotydem. Najkrótszy kończy się pierwszym nukleotydem, więc żel czyta się od dołu do góry. CCTAG to odczyt od góry, a CTAGG to nić komplementarna.
+
+generators:
+  - id: molecular-biotechnology-primers
+    params:
+      s:
+        - 2
+        - 40
+    variants:
+      - c: 3
+        F: 8
+      - c: 4
+        F: 16
+      - c: 5
+        F: 32
+      - c: 6
+        F: 64
+    compute:
+      M: s*F
+      x: 2*s*F - 2*s
+    question: Do PCR trafiło **<s>** dwuniciowych cząsteczek DNA. Po **<c>** cyklach było ich <M>. Ile cząsteczek starterów zostało wbudowanych w nowe nici?
+    answer: x
+    wrong:
+      - 2*s*F
+      - s*F
+      - s*F - s
+      - 2*s*c
+      - s*c
+    option: <value>
+    explanation: Każda nowa nić zaczyna się od jednego startera. Wszystkich nici jest $2 \cdot <M>$, a stare to $2 \cdot <s>$, więc nowych jest <x>.
+
+  - id: molecular-biotechnology-middle
+    params:
+      a:
+        - 1
+        - 6
+      b:
+        - 8
+        - 15
+      t:
+        - 17
+        - 30
+    question: 'Liniowe DNA ma **<t> tys.** par zasad. Enzym przecina je dwa razy: w miejscu **<a> tys.** i **<b> tys.**, licząc od początku. Ile tys. par zasad ma środkowy fragment?'
+    answer: b - a
+    wrong:
+      - b
+      - t - b
+      - t - a
+      - a
+      - a + b
+      - t + b
+    option: <value> tys.
+    explanation: 'Środkowy fragment leży między cięciami: $<b> - <a>$ tys. par zasad.'

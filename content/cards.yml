@@ -1,0 +1,35 @@
+# Karty ze skrzynek. rarity: common, rare, epic, legendary. Każdy fakt sprawdź przed dodaniem.
+- { id: pi, rarity: common, icon: 🥧, title: Liczba π, text: 'Stosunek obwodu okręgu do jego średnicy: 3,14159… Jej cyfry nigdy się nie kończą i nie powtarzają okresowo.' }
+- { id: pitagoras, rarity: common, icon: 📐, title: Twierdzenie Pitagorasa, text: 'W trójkącie prostokątnym $a^2 + b^2 = c^2$. Najprostszy przykład to boki 3, 4 i 5.' }
+- { id: zero, rarity: common, icon: 0️⃣, title: Zero, text: 'W VII wieku indyjski matematyk Brahmagupta opisał reguły liczenia z zerem.' }
+- { id: fibonacci, rarity: rare, icon: 🌻, title: Ciąg Fibonacciego, text: '1, 1, 2, 3, 5, 8… Każda liczba to suma dwóch poprzednich. Liczba spiral w słoneczniku często należy do tego ciągu.' }
+- { id: gauss, rarity: epic, icon: 🧮, title: Carl Friedrich Gauss, text: 'Według anegdoty już jako uczeń błyskawicznie dodał liczby od 1 do 100: to 50 par po 101, razem 5050.' }
+- { id: banach, rarity: epic, icon: ☕, title: Stefan Banach, text: 'Spotykał się z matematykami w lwowskiej Kawiarni Szkockiej. Nagrodą za jedno z zapisanych tam zadań była żywa gęś.' }
+
+- { id: light, rarity: common, icon: 💡, title: Prędkość światła, text: 'W próżni to około 300 000 km na sekundę. Światło ze Słońca leci do nas około 8 minut.' }
+- { id: gravity, rarity: common, icon: 🍎, title: Grawitacja, text: 'Na Księżycu ważysz około 6 razy mniej niż na Ziemi, choć twoja masa się nie zmienia.' }
+- { id: absolute-zero, rarity: rare, icon: 🧊, title: Zero absolutne, text: 'Minus 273,15 °C. Niższej temperatury nie ma.' }
+- { id: copernicus, rarity: rare, icon: 🌍, title: Mikołaj Kopernik, text: 'W 1543 roku ukazało się jego dzieło, w którym to Ziemia krąży wokół Słońca.' }
+- { id: einstein, rarity: epic, icon: 🧠, title: Albert Einstein, text: 'Nobla przyznano mu przede wszystkim za wyjaśnienie zjawiska fotoelektrycznego, a nie za teorię względności.' }
+- { id: black-hole, rarity: epic, icon: 🕳️, title: Czarna dziura, text: 'Pierwszy obraz otoczenia czarnej dziury pokazano w 2019 roku. Leży ona w galaktyce M87.' }
+
+- { id: hydrogen, rarity: common, icon: 🎈, title: Wodór, text: 'Najlżejszy i najczęstszy pierwiastek we Wszechświecie.' }
+- { id: carbon, rarity: common, icon: ✏️, title: Węgiel, text: 'Grafit w ołówku i diament to ten sam pierwiastek. Różni je ułożenie atomów.' }
+- { id: gold, rarity: rare, icon: 👑, title: Złoto, text: 'Symbol Au pochodzi od łacińskiego aurum. Z 1 grama można rozklepać około 1 m² folii.' }
+- { id: mercury, rarity: rare, icon: 🌡️, title: Rtęć, text: 'Jedyny metal, który w temperaturze 20 °C jest cieczą.' }
+- { id: mendeleev, rarity: epic, icon: 🗂️, title: Dmitrij Mendelejew, text: 'W 1869 roku ogłosił układ okresowy i zostawił w nim puste miejsca na nieodkryte pierwiastki.' }
+- { id: sklodowska, rarity: legendary, icon: ☢️, title: Maria Skłodowska-Curie, text: 'Jedyna osoba z Noblem w dwóch dziedzinach nauki: z fizyki i z chemii. Współodkryła polon i rad.' }
+
+- { id: mitochondrion, rarity: common, icon: 🔋, title: Mitochondrium, text: 'Dostarcza komórce energii i ma własne DNA.' }
+- { id: bison, rarity: common, icon: 🦬, title: Żubr, text: 'Największy ssak lądowy Europy. W XX wieku wyginął na wolności i wrócił dzięki hodowli.' }
+- { id: dna, rarity: common, icon: 🧬, title: DNA, text: 'DNA z jednej komórki człowieka po rozciągnięciu miałoby około 2 metrów.' }
+- { id: octopus, rarity: rare, icon: 🐙, title: Ośmiornica, text: 'Ma trzy serca i niebieską krew.' }
+- { id: tardigrade, rarity: rare, icon: 🔬, title: Niesporczak, text: 'Ma zwykle mniej niż milimetr. Potrafi przetrwać wyschnięcie, a nawet pobyt w otwartym kosmosie.' }
+- { id: hen, rarity: legendary, icon: 🐔, title: Kura domowa, text: 'Pochodzi od kura bankiwa z Azji i jest daleką krewną tyranozaura. Koko jest z tego bardzo dumna.' }
+
+- { id: bit, rarity: common, icon: 🔘, title: Bit, text: 'Najmniejsza porcja informacji: 0 albo 1. Osiem bitów daje 256 możliwości.' }
+- { id: bug, rarity: common, icon: 🪲, title: Bug, text: 'W 1947 roku w komputerze Mark II znaleziono ćmę. Wklejono ją do dziennika jako pierwszy prawdziwy przypadek buga.' }
+- { id: internet, rarity: common, icon: 🌐, title: Internet, text: 'Większość danych między kontynentami płynie kablami na dnie oceanów, a nie przez satelity.' }
+- { id: enigma, rarity: rare, icon: 🔐, title: Enigma, text: 'Szyfr Enigmy pierwszy złamał w 1932 roku Marian Rejewski. Pracował potem z Jerzym Różyckim i Henrykiem Zygalskim.' }
+- { id: apollo, rarity: rare, icon: 🚀, title: Komputer Apollo, text: 'Komputer, który pomógł wylądować na Księżycu, miał około 4 KB pamięci RAM.' }
+- { id: lovelace, rarity: epic, icon: 💻, title: Ada Lovelace, text: 'W 1843 roku opublikowała algorytm dla maszyny Babbage’a. Często nazywa się ją pierwszą programistką.' }

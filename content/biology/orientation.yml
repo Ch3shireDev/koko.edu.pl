@@ -1,0 +1,395 @@
+title: Orientacja w terenie
+description: Kierunki świata, kompas, gnomon, Słońce, plan i mapa.
+icon: 🧭
+
+examples:
+  - title: Kierunki z kompasem
+    for: [orientation-01, orientation-03, orientation-07, orientation-19, orientation-21, orientation-23, orientation-25, orientation-26]
+    problem: Jak znaleźć wschód za pomocą kompasu?
+    steps:
+      - Kładziesz kompas płasko, z dala od magnesów i stalowych przedmiotów.
+      - Czekasz, aż igła się uspokoi. Jej zabarwiony koniec wskazuje północ.
+      - Obracasz kompas, aż litera N znajdzie się pod tym końcem igły.
+      - 'Odczytujesz inne kierunki: gdy patrzysz na północ, wschód masz po prawej ręce.'
+    try:
+      problem: Kompas pokazuje, że patrzysz na północ. Gdzie jest zachód?
+      steps:
+        - Przed tobą jest północ, a za tobą południe.
+        - Po prawej ręce masz wschód, więc zachód jest $\boxed{?}$
+      answer: po lewej ręce
+      wrong:
+        - za plecami
+        - po prawej ręce
+        - na wprost
+      explanation: Wschód i zachód leżą naprzeciw siebie. Wschód jest po prawej, więc zachód po lewej.
+
+  - title: Odległość z planu
+    for: [plan-distance, plan-drawing, orientation-route]
+    problem: Na planie 1 cm oznacza 10 m w terenie. Szkoła i park są na planie oddalone o 6 cm. Ile to metrów?
+    steps:
+      - Każdy centymetr na planie to 10 m w terenie.
+      - 'Mnożymy: $6 \cdot 10 = 60$. Odległość wynosi 60 m.'
+    try:
+      problem: Na planie 1 cm oznacza 50 m w terenie. Ile metrów ma ulica, która na planie ma 4 cm?
+      steps:
+        - Każdy centymetr na planie to 50 m w terenie.
+        - $4 \cdot 50 = \boxed{?}$
+      answer: 200 m
+      wrong:
+        - 54 m
+        - 20 m
+        - 250 m
+      explanation: 'Mnożymy centymetry przez 50: $4 \cdot 50 = 200$. Typowa pomyłka to dodawanie.'
+
+tasks:
+  - id: orientation-01
+    level: 1
+    question: Stoisz twarzą na północ. Jaki kierunek masz po prawej ręce?
+    answer: wschód
+    wrong:
+      - zachód
+      - południe
+      - północny zachód
+    explanation: Gdy patrzysz na północ, wschód jest po prawej, zachód po lewej, a południe za plecami.
+
+  - id: orientation-02
+    level: 1
+    question: Po której stronie nieba widać w Polsce Słońce w południe?
+    answer: po południowej
+    wrong:
+      - po wschodniej
+      - po północnej
+      - po zachodniej
+    explanation: W południe Słońce góruje, czyli jest najwyżej tego dnia. W Polsce widać je wtedy na południu.
+
+  - id: orientation-03
+    level: 2
+    question: Jest słoneczne południe. Stoisz plecami do Słońca. W którym kierunku patrzysz?
+    answer: na północ
+    wrong:
+      - na południe
+      - na wschód
+      - na zachód
+    explanation: Słońce w południe jest na południu, więc plecy masz zwrócone na południe, a twarz na północ.
+
+  - id: orientation-04
+    level: 1
+    question: Stoisz na polu i widzisz linię, na której niebo jakby styka się z ziemią. Jak ją nazwiesz?
+    answer: linia widnokręgu
+    wrong:
+      - linia brzegowa
+      - równik
+      - południk
+    explanation: To widnokrąg, inaczej horyzont. Naprawdę niebo nie styka się z ziemią, tylko tak to wygląda.
+
+  - id: orientation-05
+    level: 2
+    question: Wchodzisz z łąki na wysoką wieżę widokową. Co dzieje się z widnokręgiem?
+    answer: Oddala się i widzisz większy obszar
+    wrong:
+      - Przybliża się i widzisz mniejszy obszar
+      - Zostaje w tej samej odległości
+      - Oddala się, ale widzisz mniejszy obszar
+    explanation: Im wyżej stoisz, tym dalej widzisz.
+
+  - id: orientation-06
+    level: 2
+    question: Kompas leży tuż obok magnesu. Co może się stać?
+    answer: Igła może pokazać zły kierunek
+    wrong:
+      - Igła dokładniej wskaże północ
+      - Igła pokaże kierunek Słońca
+      - Igła będzie się stale kręcić
+    explanation: Igła kompasu też jest magnesem, więc pobliski magnes ją przyciąga lub odpycha.
+
+  - id: orientation-07
+    level: 1
+    question: Co wskazuje zabarwiony koniec igły kompasu?
+    answer: północ
+    wrong:
+      - kierunek marszu
+      - kierunek Słońca
+      - wschód
+    explanation: Igła ustawia się w kierunku północ-południe niezależnie od tego, dokąd idziesz.
+
+  - id: orientation-08
+    level: 2
+    question: Wbijasz pionowo patyk i w słoneczny dzień zaznaczasz co kilka minut jego cień. Dokąd wskazuje najkrótszy cień?
+    answer: na północ
+    wrong:
+      - na południe
+      - na wschód
+      - na zachód
+    explanation: Taki patyk to gnomon. Najkrótszy cień ma, gdy Słońce góruje na południu. Cień pada wtedy na północ.
+
+  - id: orientation-09
+    level: 2
+    question: Jest wczesny jesienny ranek i Słońce niedawno wzeszło. W którą stronę pada cień drzewa?
+    answer: na zachód
+    wrong:
+      - na wschód
+      - na południe
+      - w stronę Słońca
+    explanation: Rano Słońce świeci ze wschodu, a cień pada zawsze w stronę przeciwną do Słońca.
+
+  - id: orientation-10
+    level: 1
+    question: Kiedy w słoneczny dzień twój cień jest najkrótszy?
+    answer: około południa
+    wrong:
+      - tuż po wschodzie Słońca
+      - późnym popołudniem
+      - tuż przed zachodem Słońca
+    explanation: W południe Słońce jest najwyżej. Im wyżej Słońce, tym krótszy cień.
+
+  - id: orientation-11
+    level: 2
+    question: Porównujesz cień tego samego słupa w południe w czerwcu i w grudniu. Co zauważysz?
+    answer: W grudniu jest wyraźnie dłuższy
+    wrong:
+      - W czerwcu jest wyraźnie dłuższy
+      - W obu miesiącach jest równy
+      - W grudniu pada na południe
+    explanation: Zimą Słońce w południe jest nisko nad widnokręgiem, więc cienie są długie.
+
+  - id: orientation-12
+    level: 3
+    question: W którym miejscu widnokręgu wschodzi w Polsce Słońce pod koniec czerwca?
+    answer: na północnym wschodzie
+    wrong:
+      - na południowym wschodzie
+      - dokładnie na wschodzie
+      - na północnym zachodzie
+    explanation: Latem Słońce wschodzi na północnym wschodzie i zachodzi na północnym zachodzie. Dlatego dzień jest długi.
+
+  - id: orientation-13
+    level: 3
+    question: W którym miejscu widnokręgu zachodzi w Polsce Słońce pod koniec grudnia?
+    answer: na południowym zachodzie
+    wrong:
+      - na północnym zachodzie
+      - dokładnie na zachodzie
+      - na południowym wschodzie
+    explanation: Zimą Słońce wschodzi na południowym wschodzie i zachodzi na południowym zachodzie. Jego droga na niebie jest krótka.
+
+  - id: orientation-14
+    level: 3
+    question: Kiedy Słońce wschodzi niemal dokładnie na wschodzie?
+    answer: w pierwszych dniach wiosny i jesieni
+    wrong:
+      - w pierwszych dniach lata i zimy
+      - w pierwszych dniach wiosny i lata
+      - w pierwszych dniach jesieni i zimy
+    explanation: Wtedy dzień i noc trwają prawie tyle samo. Latem miejsce wschodu przesuwa się na północ, a zimą na południe.
+
+  - id: orientation-15
+    level: 2
+    question: Czym plan różni się od mapy?
+    answer: Pokazuje mniejszy obszar dokładniej
+    wrong:
+      - Pokazuje większy obszar mniej dokładnie
+      - Pokazuje teren z boku, a nie z góry
+      - Nie ma skali ani legendy
+    explanation: Na planie widać na przykład pojedyncze budynki. Mapa pokazuje większy obszar, więc wiele szczegółów pomija.
+
+  - id: orientation-16
+    level: 1
+    question: Na planie miasta widzisz znak, którego nie znasz. Gdzie sprawdzisz, co oznacza?
+    answer: w legendzie
+    wrong:
+      - w skali planu
+      - w tytule planu
+      - na strzałce północy
+    explanation: Legenda objaśnia znaki i kolory. Skala mówi o odległościach.
+
+  - id: orientation-17
+    level: 1
+    question: Rysujesz plan stojącej na stole szklanki. Jaki kształt narysujesz?
+    answer: koło
+    wrong:
+      - prostokąt
+      - trójkąt
+      - półkole
+    explanation: Plan to widok z góry. Prostokąt widać z boku.
+
+  - id: orientation-28
+    level: 2
+    question: 'Jest pogodna noc, a kompas został w domu. Co na niebie wskaże ci północ?'
+    answer: 'Gwiazda Polarna'
+    wrong:
+      - 'najjaśniejsza gwiazda'
+      - 'Księżyc w pełni'
+      - 'Droga Mleczna'
+    explanation: 'Gwiazda Polarna świeci zawsze nad północną częścią widnokręgu. Nie jest najjaśniejsza, a Księżyc w ciągu nocy wędruje po niebie.'
+
+  - id: orientation-19
+    level: 2
+    question: Na planie północ jest u góry. Szkoła jest narysowana na prawo od parku. W którym kierunku idziesz z parku do szkoły?
+    answer: na wschód
+    wrong:
+      - na zachód
+      - na południe
+      - na północ
+    explanation: Gdy północ jest u góry, wschód jest po prawej stronie planu.
+
+  - id: orientation-20
+    level: 3
+    question: Idziesz z domu 200 m na północ, a potem 200 m na wschód. W którym kierunku jest teraz twój dom?
+    answer: na południowy zachód
+    wrong:
+      - na północny wschód
+      - na południowy wschód
+      - na północny zachód
+    explanation: Jesteś na północny wschód od domu. Dom jest więc w kierunku przeciwnym.
+
+  - id: orientation-21
+    level: 3
+    question: Idziesz na zachód i skręcasz w prawo na skrzyżowaniu. W którym kierunku teraz idziesz?
+    answer: na północ
+    wrong:
+      - na południe
+      - na wschód
+      - na zachód
+    explanation: Gdy patrzysz na zachód, po prawej masz północ, a po lewej południe.
+
+  - id: orientation-22
+    level: 1
+    question: Planujesz pieszą wycieczkę po pobliskim lesie. Która mapa najbardziej się przyda?
+    answer: turystyczna mapa okolicy
+    wrong:
+      - ścienna mapa Polski
+      - mapa samochodowa Europy
+      - mapa pogody w Polsce
+    explanation: 'Pokazuje szczegóły małego obszaru: ścieżki, szlaki i strumienie. Na mapie Polski ich nie widać.'
+
+  - id: orientation-23
+    level: 2
+    question: Masz plan okolicy i kompas. Jak ustawisz plan, żeby zgadzał się z terenem?
+    answer: Strzałkę północy skierujesz na północ
+    wrong:
+      - Strzałkę północy skierujesz na Słońce
+      - Górę planu skierujesz na cel wycieczki
+      - Górę planu skierujesz na południe
+    explanation: Wtedy obiekty na planie leżą w tych samych kierunkach co w terenie.
+
+  - id: orientation-24
+    level: 2
+    question: Czy w Polsce w letnie południe Słońce świeci dokładnie nad głową?
+    answer: false
+    explanation: Nawet latem jest trochę niżej, po południowej stronie nieba. Dlatego w południe też masz krótki cień.
+
+  - id: orientation-25
+    level: 2
+    question: Na tym planie północ nie jest u góry. W którą stronę idziesz ze szkoły do sklepu?
+    figure:
+      alt: Plan. Sklep jest narysowany nad szkołą. Strzałka z literą N, która pokazuje północ, jest skierowana w prawo
+      box: [0, 0, 300, 180]
+      draw:
+        - { area: [[60, 10], [130, 10], [130, 50], [60, 50]] }
+        - { area: [[60, 130], [130, 130], [130, 170], [60, 170]] }
+        - { line: [[95, 50], [95, 130]], dash: true }
+        - { text: [95, 30], is: szkoła }
+        - { text: [95, 150], is: sklep }
+        - { line: [[190, 90], [260, 90]], arrow: true, tone: accent }
+        - { text: [276, 90], is: N }
+    answer: na zachód
+    wrong: [na północ, na wschód, na południe]
+    explanation: Północ jest po prawej, więc zachód wypada u góry planu. Góra kartki to północ tylko wtedy, gdy tak pokazuje strzałka.
+
+  - id: orientation-26
+    level: 1
+    question: Idziesz z domu do szkoły drogą z planu. W których kierunkach kolejno idziesz?
+    figure:
+      alt: 'Plan ze strzałką północy skierowaną w górę. Droga od domu prowadzi najpierw w górę kartki, a potem w prawo do szkoły'
+      box: [0, 0, 300, 190]
+      draw:
+        - { line: [[60, 32], [60, 140], [195, 140]], arrow: true, tone: accent }
+        - { text: [60, 14], is: dom }
+        - { text: [228, 140], is: szkoła }
+        - { line: [[270, 30], [270, 85]], arrow: true }
+        - { text: [270, 100], is: N }
+    answer: na północ, potem na wschód
+    wrong: ['na wschód, potem na północ', 'na północ, potem na zachód', 'na południe, potem na wschód']
+    explanation: Strzałka N pokazuje, że północ jest u góry planu. Wschód jest wtedy po prawej stronie.
+
+  - id: orientation-27
+    level: 2
+    question: 'Widzisz z góry patyk i trzy jego cienie z jednego dnia. Który cień wskazuje północ?'
+    figure:
+      alt: Od patyka odchodzą trzy cienie. Cień A w lewo w dół jest długi, cień B w lewo w górę jest najkrótszy, a cień C w prawo w górę jest długi
+      box: [-2, 0, 302, 200]
+      draw:
+        - { line: [[170, 70], [30, 40]] }
+        - { line: [[170, 70], [132, 126]] }
+        - { line: [[170, 70], [245, 185]] }
+        - { dot: [170, 70], tone: accent }
+        - { text: [212, 66], is: patyk }
+        - { text: [16, 36], is: A }
+        - { text: [122, 140], is: B }
+        - { text: [258, 188], is: C }
+    answer: cień B
+    wrong: [cień A, cień C, żaden z nich]
+    explanation: W południe Słońce stoi najwyżej, więc cień jest najkrótszy. Wtedy pokazuje w Polsce północ.
+
+generators:
+  - id: plan-distance
+    params:
+      c:
+        - 2
+        - 15
+      k:
+        - 1
+        - 10
+    compute:
+      m: 10*k
+      w: 10*c*k
+    question: Na planie 1 cm oznacza **<m> m** w terenie. Ścieżka ma na planie **<c> cm**. Jaką ma długość w terenie?
+    answer: w
+    wrong:
+      - c + m
+      - w + m
+      - w - m
+      - c*k
+      - 10*w
+      - m
+    option: <value> m
+    explanation: 'Każdy centymetr to <m> m, więc mnożymy: $<c> \cdot <m> = <w>$ m.'
+
+  - id: plan-drawing
+    params:
+      c:
+        - 2
+        - 15
+      m:
+        - 2
+        - 10
+    compute:
+      w: c*m
+    question: Rysujesz plan, na którym 1 cm oznacza **<m> m**. Boisko ma **<w> m** długości. Ile centymetrów ma na planie?
+    answer: c
+    wrong:
+      - w - m
+      - c + 1
+      - c - 1
+      - w
+      - 10*c
+      - c + m
+    option: <value> cm
+    explanation: 'Sprawdzamy, ile razy <m> m mieści się w <w> m: $<w> : <m> = <c>$.'
+
+  - id: orientation-route
+    params: { a: [3, 7], b: [2, 5], k: [1, 5] }
+    compute: { s: 10*k }
+    question: 'Bok jednej kratki na planie to **<s> m** w terenie. Ile metrów ma droga z domu do szkoły?'
+    figure:
+      alt: 'Plan w kratkę. Droga z domu do szkoły ma <a> kratek w prawo i <b> kratek w górę'
+      box: [0, 0, 10, 7]
+      axes: ['', '']
+      draw:
+        - { line: [[1, 1], [1 + a, 1], [1 + a, 1 + b]], tone: accent }
+        - { dot: [1, 1], is: dom, tone: accent }
+        - { dot: [1 + a, 1 + b], is: szkoła, tone: accent }
+    answer: (a + b)*s
+    wrong: [a + b, a*s, (a + b + 1)*s, b*s]
+    option: <value> m
+    explanation: 'Droga ma $<a> + <b>$ boków kratek, a każdy to $<s>$ m. Liczysz boki kratek, a nie punkty na linii.'

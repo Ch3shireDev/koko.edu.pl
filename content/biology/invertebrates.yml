@@ -1,0 +1,304 @@
+title: Zwierzęta bezkręgowe
+description: Płazińce, nicienie, pierścienice, stawonogi i mięczaki. Budowa, tryb życia i znaczenie.
+icon: 🦋
+
+examples:
+  - title: Do jakiej grupy należy to zwierzę?
+    for: [invertebrates-08, invertebrates-09, invertebrates-10, invertebrates-20, invertebrates-21, invertebrates-22, invertebrates-25]
+    problem: Zwierzę ma twardy oskórek, cztery pary członowanych nóg i nie ma czułków. Do jakiej grupy należy?
+    steps:
+      - Członowane nogi i twardy oskórek mają stawonogi.
+      - Liczymy nogi. Owady mają trzy pary, a pajęczaki cztery.
+      - Cztery pary nóg i brak czułków to cechy pajęczaka.
+    try:
+      problem: Zwierzę ma twardy oskórek, jedną parę czułków, trzy pary nóg i dwie pary skrzydeł. Do jakiej grupy należy?
+      steps:
+        - Członowane nogi i oskórek wskazują na stawonogi.
+        - 'Trzy pary nóg i jedna para czułków to cechy grupy: $\boxed{?}$'
+      answer: owady
+      wrong:
+        - pajęczaki
+        - skorupiaki
+        - pierścienice
+      explanation: Trzy pary nóg mają tylko owady. Skrzydła wśród bezkręgowców też występują tylko u nich.
+
+tasks:
+  - id: invertebrates-01
+    level: 2
+    question: Tasiemiec nie ma układu pokarmowego. Jak się odżywia?
+    answer: Wchłania strawiony pokarm całą powierzchnią ciała
+    wrong:
+      - Wysysa krew przyssawkami ze ściany jelita
+      - Gryzie pokarm żywiciela haczykami na główce
+      - Sam wytwarza cukry w swoich członach
+    explanation: Żyje w jelicie, gdzie pokarm jest już strawiony. Przyssawki i haczyki służą tylko do przyczepiania się.
+
+  - id: invertebrates-02
+    level: 2
+    question: Jedzenie jakiego niedopieczonego mięsa grozi zarażeniem tasiemcem nieuzbrojonym?
+    answer: wołowego
+    wrong:
+      - wieprzowego
+      - drobiowego
+      - rybiego
+    explanation: Żywicielem pośrednim tasiemca nieuzbrojonego jest bydło, a uzbrojonego świnia.
+
+  - id: invertebrates-03
+    level: 1
+    question: Co najlepiej chroni przed tasiemcem?
+    answer: jedzenie dobrze upieczonego mięsa
+    wrong:
+      - płukanie surowego mięsa zimną wodą
+      - trzymanie mięsa w lodówce przez dobę
+      - jedzenie mięsa tylko z dodatkiem octu
+    explanation: Wysoka temperatura zabija larwy w mięsie. Mycie i zwykła lodówka ich nie niszczą.
+
+  - id: invertebrates-04
+    level: 1
+    question: Dziecko w przedszkolu ma owsiki. W jaki sposób mogą się zarazić inne dzieci?
+    answer: przez brudne ręce i zabawki
+    wrong:
+      - przez kaszel i kichanie
+      - przez ukłucie owada
+      - przez niedopieczone mięso
+    explanation: Jaja owsików trafiają na ręce i przedmioty, a potem do ust. Dlatego tak ważne jest mycie rąk.
+
+  - id: invertebrates-05
+    level: 2
+    question: Dlaczego dziecku z owsicą obcina się krótko paznokcie?
+    answer: Pod paznokciami zbierają się jaja owsików
+    wrong:
+      - Owsiki wnikają do ciała przez paznokcie
+      - Dorosłe owsiki żyją pod paznokciami
+      - Owsiki odżywiają się paznokciami
+    explanation: Dziecko drapie swędzącą skórę, jaja zostają pod paznokciami i znów trafiają do ust.
+
+  - id: invertebrates-06
+    level: 3
+    question: Dlaczego dżdżownica ginie, gdy jej skóra wyschnie?
+    answer: Przestaje wtedy oddychać
+    wrong:
+      - Przestaje wtedy trawić pokarm
+      - Jej skrzela sklejają się bez wody
+      - Jej ciało szybko się wychładza
+    explanation: Dżdżownica nie ma płuc ani skrzeli. Tlen przenika przez jej cienką, wilgotną skórę.
+
+  - id: invertebrates-07
+    level: 1
+    question: Dlaczego ogrodnik cieszy się z dżdżownic w ziemi?
+    answer: Spulchniają i użyźniają glebę
+    wrong:
+      - Zapylają kwiaty warzyw i owoców
+      - Zjadają mszyce i inne szkodniki
+      - Niszczą korzenie chwastów
+    explanation: Kanaliki dżdżownic wpuszczają do gleby powietrze i wodę. Zwierzęta te przerabiają też martwe liście na próchnicę.
+
+  - id: invertebrates-08
+    level: 2
+    question: Zwierzę ma ciało z wielu podobnych pierścieni i przyssawkę na każdym końcu. Żyje w stawie i pije krew. Do jakiej grupy należy?
+    answer: do pierścienic
+    wrong:
+      - do nicieni
+      - do płazińców
+      - do mięczaków
+    explanation: To pijawka. Tasiemiec też ma przyssawki, ale jest płaski, a jego ciało tworzą człony.
+
+  - id: invertebrates-09
+    level: 2
+    question: Zwierzę ma cienkie, obłe ciało, zaostrzone na końcach i bez żadnych pierścieni. Do jakiej grupy należy?
+    answer: do nicieni
+    wrong:
+      - do pierścienic
+      - do płazińców
+      - do stawonogów
+    explanation: Pierścienice mają ciało podzielone na pierścienie, płazińce są spłaszczone, a stawonogi mają członowane odnóża.
+
+  - id: invertebrates-10
+    level: 2
+    question: Która cecha pająka pokazuje, że nie jest on owadem?
+    answer: cztery pary odnóży
+    wrong:
+      - twardy oskórek
+      - drapieżny tryb życia
+      - ciało z odwłokiem
+    explanation: Oskórek i odwłok mają też owady, a wiele z nich poluje. Owady mają jednak zawsze trzy pary nóg.
+
+  - id: invertebrates-11
+    level: 3
+    question: Rak co jakiś czas zrzuca pancerz. Dlaczego musi to robić?
+    answer: Sztywny pancerz nie rośnie razem z ciałem
+    wrong:
+      - Pod pancerzem brakuje mu tlenu do oddychania
+      - Pancerz latem zbyt mocno ogrzewa ciało
+      - Stary pancerz rozpuszcza się w wodzie
+    explanation: Po zrzuceniu pancerza rak rośnie, a nowa osłona twardnieje. Tak linieją wszystkie stawonogi.
+
+  - id: invertebrates-12
+    level: 1
+    question: W jakiej kolejności rozwija się motyl?
+    answer: jajo, gąsienica, poczwarka, motyl
+    wrong:
+      - jajo, poczwarka, gąsienica, motyl
+      - gąsienica, jajo, poczwarka, motyl
+      - poczwarka, gąsienica, jajo, motyl
+    explanation: Z jaja wykluwa się gąsienica, czyli larwa. Dużo je, a potem w poczwarce przekształca się w motyla.
+
+  - id: invertebrates-13
+    level: 3
+    question: Która cecha najbardziej pomaga owadom żyć w suchych miejscach?
+    answer: oskórek, który ogranicza parowanie wody
+    wrong:
+      - czułki, które wykrywają zapachy
+      - oczy złożone z wielu małych oczek
+      - trzy pary członowanych nóg
+    explanation: Wszystkie te cechy są przydatne, ale przed utratą wody chroni tylko oskórek.
+
+  - id: invertebrates-14
+    level: 1
+    question: Na różach są mszyce i biedronki. Co powinien zrobić ogrodnik z biedronkami?
+    answer: zostawić je, bo zjadają mszyce
+    wrong:
+      - zostawić je, bo zapylają róże
+      - usunąć je, bo zjadają liście róż
+      - usunąć je, bo przenoszą mszyce
+    explanation: Biedronki i ich larwy są drapieżne. Jedna może zjeść kilkadziesiąt mszyc dziennie.
+
+  - id: invertebrates-15
+    level: 1
+    question: Zwierzę ma miękkie ciało bez głowy, zamknięte w muszli z dwóch połówek. Żyje na dnie jeziora. Co to jest?
+    answer: małż
+    wrong:
+      - ślimak
+      - rak
+      - głowonóg
+    explanation: Ślimaki mają głowę i zwykle jedną skręconą muszlę. Muszlę z dwóch połówek mają tylko małże.
+
+  - id: invertebrates-16
+    level: 3
+    question: Małże odżywiają się, filtrując wodę. Co prawdopodobnie stanie się z wodą w jeziorze, gdy wyginą?
+    answer: Będzie bardziej mętna
+    wrong:
+      - Będzie bardziej przejrzysta
+      - Będzie zawierać więcej tlenu
+      - Nie zmieni się, bo małże żyją na dnie
+    explanation: Małże wyłapują z wody glony i drobne szczątki. Bez nich te cząstki zostają w wodzie.
+
+  - id: invertebrates-17
+    level: 2
+    question: Jakie cechy pomagają ośmiornicy polować?
+    answer: ramiona z przyssawkami i dobry wzrok
+    wrong:
+      - muszla z dwóch połówek i filtrowanie wody
+      - szczypce i twardy pancerz
+      - parzydełka i długie czułki
+    explanation: Ośmiornica to głowonóg, czyli mięczak. Szczypce i pancerz mają skorupiaki.
+
+  - id: invertebrates-18
+    level: 2
+    question: W upalne, suche lato winniczek chowa się i zamyka otwór muszli. Co mu to daje?
+    answer: ogranicza utratę wody
+    wrong:
+      - gromadzi zapas tlenu
+      - szybciej trawi pokarm
+      - buduje nową, większą muszlę
+    explanation: Śluz na nodze ślimaka łatwo wysycha. Zamknięta muszla pozwala przetrwać suszę.
+
+  - id: invertebrates-19
+    level: 3
+    question: Dlaczego tasiemiec składa miliony jaj?
+    answer: Tylko nieliczne jaja trafią do żywiciela
+    wrong:
+      - Z każdego jaja powstaje tylko jeden człon
+      - Jaja są dla niego zapasem pokarmu
+      - Jaja pomagają mu trzymać się ściany jelita
+    explanation: Większość jaj ginie w środowisku. Duża ich liczba zwiększa szansę, że któreś dotrze do żywiciela.
+
+  - id: invertebrates-20
+    level: 2
+    question: Co łączy raka, pająka i pszczołę?
+    answer: odnóża zbudowane z członów
+    wrong:
+      - para czułków na głowie
+      - oddychanie skrzelami
+      - trzy pary nóg
+    explanation: Rak, pająk i pszczoła to stawonogi. Czułków nie ma pająk, skrzela ma tylko rak, a trzy pary nóg tylko pszczoła.
+
+  - id: invertebrates-21
+    level: 2
+    question: Zwierzę ma twardy pancerz, dwie pary czułków i oddycha skrzelami. Co to może być?
+    answer: krewetka
+    wrong:
+      - skorpion
+      - ważka
+      - ośmiornica
+    explanation: Dwie pary czułków to cecha skorupiaków. Skorpion jest pajęczakiem i nie ma ich wcale, a owady mają jedną parę.
+
+  - id: invertebrates-22
+    level: 2
+    question: Czy kleszcz jest pajęczakiem?
+    answer: true
+    explanation: Dorosły kleszcz ma cztery pary nóg i nie ma czułków, tak jak pająk. Często mylnie nazywa się go owadem.
+
+  - id: invertebrates-23
+    level: 3
+    question: W dwóch słojach ułożono warstwy piasku i ziemi. Tylko do jednego włożono dżdżownice. Po 2 tygodniach warstwy wymieszały się tylko w nim. Na jakie pytanie odpowiada to doświadczenie?
+    answer: Czy dżdżownice mieszają warstwy gleby?
+    wrong:
+      - Czy dżdżownice wolą piasek od ziemi?
+      - Czy rodzaj gleby wpływa na liczbę dżdżownic?
+      - Czy dżdżownice potrzebują do życia wilgoci?
+    explanation: Słoje różniły się obecnością dżdżownic, a obserwowano wymieszanie warstw. Pytanie musi łączyć te dwie rzeczy.
+
+  - id: invertebrates-24
+    level: 3
+    question: Larwy komara żyją w wodzie, a dorosłe komary na lądzie. Jaka jest z tego korzyść dla gatunku?
+    answer: Larwy i dorosłe nie konkurują o pokarm
+    wrong:
+      - Larwy mogą bezpiecznie pić krew ryb
+      - Dorosłe komary nie muszą się już odżywiać
+      - Larwy od razu mają skrzydła do ucieczki
+    explanation: Larwy zjadają drobne cząstki z wody, a dorosłe piją nektar, a samice także krew. Nie odbierają sobie pokarmu.
+
+  - id: invertebrates-25
+    level: 1
+    question: Do której grupy należy zwierzę ze schematu?
+    figure:
+      alt: Schemat zwierzęcia z góry. Ciało ma dwie części, małą i dużą. Od mniejszej części odchodzą cztery pary nóg. Nie ma czułków ani skrzydeł
+      box: [0, 0, 300, 180]
+      draw:
+        - { circle: [185, 90, 40], fill: true, tone: accent }
+        - { circle: [122, 90, 24], fill: true, tone: accent }
+        - { line: [[107, 109], [80, 135], [55, 130]] }
+        - { line: [[116, 114], [102, 155], [80, 172]] }
+        - { line: [[126, 114], [130, 155], [145, 175]] }
+        - { line: [[136, 110], [158, 145], [195, 168]] }
+        - { line: [[107, 71], [80, 45], [55, 50]] }
+        - { line: [[116, 66], [102, 25], [80, 8]] }
+        - { line: [[126, 66], [130, 25], [145, 5]] }
+        - { line: [[136, 70], [158, 35], [195, 12]] }
+    answer: do pajęczaków
+    wrong: [do owadów, do skorupiaków, do pierścienic]
+    explanation: Cztery pary nóg, dwie części ciała i brak czułków to cechy pajęczaków. Owad ma trzy pary nóg i ciało z trzech części.
+
+  - id: invertebrates-26
+    level: 2
+    question: 'To cykl życia tasiemca nieuzbrojonego. Które przejście przerywa dobre usmażenie mięsa?'
+    figure:
+      alt: 'Cykl: człowiek, strzałka A do jaj w trawie, strzałka B do krowy, strzałka C do larw w mięśniach krowy, strzałka D z powrotem do człowieka'
+      box: [-15, 0, 315, 200]
+      draw:
+        - { text: [150, 185], is: człowiek }
+        - { text: [240, 100], is: jaja w trawie }
+        - { text: [150, 14], is: krowa }
+        - { text: [55, 100], is: larwy w mięsie }
+        - { line: [[185, 172], [235, 118]], arrow: true, tone: accent }
+        - { line: [[235, 82], [180, 28]], arrow: true, tone: accent }
+        - { line: [[120, 28], [65, 82]], arrow: true, tone: accent }
+        - { line: [[65, 118], [115, 172]], arrow: true, tone: accent }
+        - { text: [228, 154], is: A }
+        - { text: [226, 46], is: B }
+        - { text: [74, 46], is: C }
+        - { text: [72, 154], is: D }
+    answer: przejście D
+    wrong: [przejście A, przejście B, przejście C]
+    explanation: Wysoka temperatura zabija larwy w mięsie, więc nie trafią żywe do człowieka. Przejście A przerywa dobra kanalizacja.

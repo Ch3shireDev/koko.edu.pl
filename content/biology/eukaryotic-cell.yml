@@ -1,0 +1,275 @@
+title: Komórka
+description: Organelle, błona komórkowa, transport i osmoza.
+icon: 🔬
+
+examples:
+  - title: Kierunek osmozy
+    for: [eukaryotic-cell-01, eukaryotic-cell-03, eukaryotic-cell-04, eukaryotic-cell-potato-mass-change, eukaryotic-cell-isotonic]
+    problem: 'Komórkę o stężeniu soli odpowiadającym 0,9% NaCl włożono do roztworu 3% NaCl. Dokąd popłynie woda?'
+    steps:
+      - 'Porównujemy stężenia: na zewnątrz jest 3%, a w komórce 0,9%.'
+      - Woda przechodzi przez błonę w stronę roztworu bardziej stężonego.
+      - 'Bardziej stężony jest roztwór na zewnątrz, więc woda wypływa i komórka się kurczy.'
+    try:
+      problem: 'Tę samą komórkę (0,9%) włożono do roztworu 0,2% NaCl. Co się z nią stanie?'
+      steps:
+        - 'Teraz bardziej stężone jest wnętrze komórki.'
+        - 'Woda płynie w stronę większego stężenia, więc komórka $\boxed{?}$'
+      answer: pobiera wodę i pęcznieje
+      wrong:
+        - traci wodę i się kurczy
+        - pobiera sól i się kurczy
+        - nie zmienia objętości
+      explanation: Woda wnika do komórki, bo w jej wnętrzu stężenie soli jest większe.
+
+tasks:
+  - id: eukaryotic-cell-01
+    level: 1
+    question: Krwinki czerwone włożono do wody destylowanej. Co się z nimi stanie?
+    answer: napęcznieją i pękną
+    wrong:
+      - skurczą się i pomarszczą
+      - nie zmienią kształtu
+      - skurczą się, a potem pękną
+    explanation: Woda wnika do krwinek, bo w środku stężenie soli jest większe. Krwinka nie ma ściany komórkowej, więc pęka.
+
+  - id: eukaryotic-cell-19
+    level: 2
+    question: 'Trucizna rozkłada mikrotubule, czyli część cytoszkieletu. Co najszybciej przestanie działać w komórce?'
+    answer: 'przenoszenie pęcherzyków w głąb komórki'
+    wrong:
+      - 'synteza białek na rybosomach cytozolu'
+      - 'dyfuzja tlenu przez błonę komórkową'
+      - 'wytwarzanie ATP w mitochondriach'
+    explanation: 'Pęcherzyki wędrują po mikrotubulach jak po szynach. Pozostałe procesy zachodzą bez tych szlaków.'
+
+  - id: eukaryotic-cell-03
+    level: 2
+    question: |-
+      Kawałki ziemniaka o masie 10,0 g włożono na godzinę do roztworów sacharozy. Masa po doświadczeniu:
+      0%: 11,2 g
+      10%: 10,0 g
+      20%: 9,1 g
+
+      Który roztwór był izotoniczny z komórkami ziemniaka?
+    answer: 10%
+    wrong:
+      - 0%
+      - 20%
+      - żaden z nich
+    explanation: W roztworze izotonicznym masa się nie zmienia, bo tyle samo wody wpływa i wypływa.
+
+  - id: eukaryotic-cell-04
+    level: 2
+    question: Skórkę czerwonej cebuli zalano stężonym roztworem soli. Pod mikroskopem widać, że błona odsunęła się od ściany komórkowej. Dlaczego?
+    answer: Woda wypłynęła z komórki
+    wrong:
+      - Sól rozpuściła ścianę komórkową
+      - Woda napłynęła do komórki
+      - Sól wypełniła wakuolę komórki
+    explanation: To plazmoliza. Wakuola traci wodę, cytoplazma się kurczy, a sztywna ściana zostaje na miejscu.
+
+  - id: eukaryotic-cell-05
+    level: 3
+    question: Badasz, jak stężenie soli wpływa na masę kostek ziemniaka. Które ustawienie doświadczenia pozwoli wyciągnąć wniosek?
+    answer: Jednakowe kostki, różne stężenia, ten sam czas
+    wrong:
+      - Jednakowe kostki, różne stężenia, różny czas
+      - Różne kostki, jednakowe stężenie, ten sam czas
+      - Różne kostki, różne stężenia, ten sam czas
+    explanation: Zmieniasz tylko badany czynnik, czyli stężenie. Wielkość kostek, czas i temperatura muszą być jednakowe.
+
+  - id: eukaryotic-cell-06
+    level: 1
+    question: 'Tlen przechodzi z krwi do komórki bezpośrednio przez dwuwarstwę lipidową, od większego stężenia do mniejszego. To:'
+    answer: dyfuzja prosta
+    wrong:
+      - dyfuzja wspomagana
+      - transport aktywny
+      - endocytoza
+    explanation: Małe niepolarne cząsteczki nie potrzebują białek transportowych ani energii z ATP.
+
+  - id: eukaryotic-cell-07
+    level: 2
+    question: Glukoza wnika do krwinki czerwonej zgodnie z różnicą stężeń, ale tylko przez białko nośnikowe. Jaki to transport?
+    answer: dyfuzja wspomagana
+    wrong:
+      - dyfuzja prosta
+      - transport aktywny
+      - egzocytoza
+    explanation: Kierunek jest zgodny z różnicą stężeń, więc ATP jest zbędny. Białko jest konieczne, bo glukoza jest polarna i duża.
+
+  - id: eukaryotic-cell-08
+    level: 2
+    question: Pompa sodowo-potasowa usuwa sód z komórki, choć na zewnątrz jest go więcej. Dodano truciznę, która zatrzymuje powstawanie ATP. Co się stanie?
+    answer: Pompa stanie, a sodu w komórce przybędzie
+    wrong:
+      - Pompa przyspieszy, a sodu w komórce ubędzie
+      - Pompa będzie działać bez zmian dzięki dyfuzji
+      - Pompa odwróci kierunek, a sodu w komórce ubędzie
+    explanation: Transport wbrew różnicy stężeń wymaga energii z ATP. Bez pompy sód stopniowo wnika do komórki.
+
+  - id: eukaryotic-cell-09
+    level: 3
+    question: |-
+      Mierzono szybkość wnikania substancji X do komórek przy rosnącym stężeniu X na zewnątrz:
+      1 mmol/l: 10
+      5 mmol/l: 40
+      20 mmol/l: 50
+      40 mmol/l: 50
+
+      Dlaczego szybkość przestała rosnąć?
+    answer: Wszystkie białka nośnikowe są już zajęte
+    wrong:
+      - Substancja X przenika przez same lipidy
+      - Stężenia po obu stronach błony się wyrównały
+      - Błona przestała być półprzepuszczalna
+    explanation: Liczba nośników jest ograniczona. W dyfuzji prostej szybkość rosłaby dalej razem ze stężeniem.
+
+  - id: eukaryotic-cell-10
+    level: 1
+    question: Biała krwinka otacza bakterię błoną i wciąga ją do środka. Jak nazywa się ten proces?
+    answer: endocytoza
+    wrong:
+      - egzocytoza
+      - osmoza
+      - dyfuzja wspomagana
+    explanation: Endocytoza to pobieranie dużych cząstek w pęcherzykach z błony. Egzocytoza działa w przeciwną stronę.
+
+  - id: eukaryotic-cell-11
+    level: 2
+    question: Komórka trzustki wytwarza enzymy trawienne i wydziela je poza komórkę. Którędy wędrują po powstaniu?
+    answer: siateczka, aparat Golgiego, pęcherzyk, błona
+    wrong:
+      - aparat Golgiego, jądro, siateczka, błona
+      - mitochondrium, siateczka, pęcherzyk, jądro
+      - lizosom, jądro, aparat Golgiego, błona
+    explanation: Białka powstają na rybosomach siateczki szorstkiej, dojrzewają w aparacie Golgiego i wychodzą przez egzocytozę.
+
+  - id: eukaryotic-cell-12
+    level: 2
+    question: Które komórki mają szczególnie rozbudowaną siateczkę śródplazmatyczną szorstką?
+    answer: wytwarzające przeciwciała
+    wrong:
+      - magazynujące tłuszcz
+      - przenoszące tlen we krwi
+      - tworzące martwy naskórek
+    explanation: Na siateczce szorstkiej są rybosomy, które wytwarzają białka na eksport. Przeciwciała są takimi białkami.
+
+  - id: eukaryotic-cell-13
+    level: 2
+    question: Wewnętrzna błona mitochondrium jest mocno pofałdowana. Co to daje komórce?
+    answer: więcej miejsca na białka wytwarzające ATP
+    wrong:
+      - więcej miejsca na przechowywanie glukozy
+      - lepszą ochronę mitochondrialnego DNA przed enzymami
+      - szybszą syntezę lipidów błony komórkowej
+    explanation: Fałdy (grzebienie) zwiększają powierzchnię, na której zachodzi końcowy etap oddychania tlenowego.
+
+  - id: eukaryotic-cell-14
+    level: 1
+    question: Dojrzałe krwinki czerwone człowieka nie mają jądra. Czego przez to nie potrafią?
+    answer: tworzyć nowych białek na podstawie genów
+    wrong:
+      - wiązać tlenu za pomocą hemoglobiny
+      - przepuszczać wody przez błonę
+      - pozyskiwać energii z glukozy
+    explanation: W jądrze jest DNA z instrukcją budowy białek. Energię krwinka czerpie z fermentacji, bo nie ma też mitochondriów.
+
+  - id: eukaryotic-cell-15
+    level: 2
+    question: Do czego służą pory w otoczce jądrowej?
+    answer: Przez pory wychodzi mRNA do cytoplazmy
+    wrong:
+      - Przez pory wychodzą chromosomy do cytoplazmy
+      - Przez pory wnika glukoza rozkładana w jądrze
+      - W porach powstaje ATP potrzebne komórce
+    explanation: mRNA niesie instrukcję z jądra do rybosomów. DNA nie opuszcza jądra.
+
+  - id: eukaryotic-cell-16
+    level: 3
+    question: Komórki wątroby pewnego pacjenta mają lizosomy bez jednego z enzymów. Jaki będzie skutek?
+    answer: Nierozłożona substancja gromadzi się w komórkach
+    wrong:
+      - Komórki przestają wytwarzać błonę komórkową
+      - Mitochondria natychmiast tracą zdolność do oddychania
+      - W jądrach komórek przestaje się podwajać DNA
+    explanation: Lizosomy rozkładają zbędne cząsteczki i zużyte organelle. Brak enzymu powoduje chorobę spichrzeniową.
+
+  - id: eukaryotic-cell-17
+    level: 3
+    question: Komórki człowieka i myszy z białkami błony oznaczonymi dwoma kolorami połączono w jedną. Po 40 minutach kolory były wymieszane na całej powierzchni. Czego to dowodzi?
+    answer: Białka mogą się przemieszczać w błonie
+    wrong:
+      - Białka są trwale umocowane w jednym miejscu
+      - Błona nie zawiera cząsteczek lipidów
+      - Błona przepuszcza wszystkie białka
+    explanation: 'Błona jest płynną mozaiką: lipidy i wiele białek przesuwa się wzdłuż jej powierzchni.'
+
+  - id: eukaryotic-cell-18
+    level: 3
+    question: 'Komórkom podano na chwilę znakowane aminokwasy i śledzono nowe białka. Którą strukturę opisuje linia B?'
+    figure:
+      alt: 'Ilość znakowanego białka w czasie. Linia A ma szczyt po 5 minutach, linia B po 20 minutach, a linia C rośnie od 20 minuty i ma szczyt po 60 minutach'
+      box: [0, 0, 80, 100]
+      ratio: 0.42
+      step: [10, 0]
+      axes: [minuty, znakowane białko]
+      draw:
+        - { line: [[0, 0], [3, 70], [5, 85], [8, 70], [15, 35], [25, 12], [40, 4], [80, 2]], tone: accent }
+        - { line: [[3, 0], [10, 25], [15, 50], [20, 62], [25, 55], [35, 28], [50, 8], [80, 3]], dash: true }
+        - { line: [[12, 0], [25, 15], [40, 45], [50, 62], [60, 70], [70, 60], [80, 45]] }
+        - { text: [13, 84], is: A }
+        - { text: [26, 68], is: B }
+        - { text: [60, 82], is: C }
+    answer: aparat Golgiego
+    wrong: [siateczkę szorstką, pęcherzyki wydzielnicze, jądro komórkowe]
+    explanation: Białko powstaje na siateczce szorstkiej (A), potem przechodzi przez aparat Golgiego (B), a na końcu czeka w pęcherzykach wydzielniczych (C).
+
+generators:
+  - id: eukaryotic-cell-potato-mass-change
+    params:
+      m: [2, 9]
+      p: [1, 9]
+    compute:
+      M: 100*m
+      d: m*p
+      K: 100*m - m*p
+      s: 100 - p
+    question: 'Kostki ziemniaka o masie **<M> g** leżały w stężonym roztworze soli i straciły **<p>%** masy. Ile ważą teraz?'
+    answer: K
+    wrong: [M + d, M - p, d, M - 10*p, M + p]
+    option: <value> g
+    explanation: 'Ubyło $<p>\%$ z $<M>$ g, czyli $<d>$ g wody. Zostało $<M> - <d> = <K>$ g.'
+
+  - id: eukaryotic-cell-microscope-size
+    params:
+      s: [2, 30]
+      k: [1, 4]
+    compute:
+      P: 100*k
+      O: s*k
+      R: 10*s
+    question: 'Pod mikroskopem o powiększeniu **<P>** razy obraz komórki ma **<O> mm**. Jaką długość ma ta komórka naprawdę? (1 mm = 1000 µm)'
+    answer: R
+    wrong: [s, 100*s, R + 5, O*P, R + 10]
+    option: <value> µm
+    explanation: 'Dzielimy obraz przez powiększenie: $<O>$ mm to $<O>000$ µm, a $<O>000 : <P> = <R>$ µm.'
+
+  - id: eukaryotic-cell-isotonic
+    params: { k: [2, 7] }
+    compute: { p: 100 + 4*k, q: 68 + 4*k }
+    question: 'Kostki ziemniaka leżały godzinę w roztworach cukru. Które stężenie jest takie jak w soku komórkowym?'
+    figure:
+      alt: 'Masa kostek po godzinie w procentach masy początkowej maleje wraz ze stężeniem: od <p>% w czystej wodzie do <q>% w roztworze 0,8 mol/l. Spadek jest równomierny. Przerywana linia oznacza 100%'
+      box: [0, 70, 8, 130]
+      ratio: 0.48
+      step: [1, 10]
+      axes: ['stężenie [0,1 mol/l]', masa w %]
+      draw:
+        - { line: [[0, 100], [8, 100]], dash: true }
+        - { line: [[0, p], [8, q]], tone: accent }
+    answer: k
+    wrong: [k + 1, k - 1, '8', 8 - k]
+    option: '0,<value> mol/l'
+    explanation: 'Przy 0,<k> mol/l masa się nie zmienia, więc tyle samo wody wchodzi i wychodzi. W słabszym roztworze kostki chłoną wodę, a w mocniejszym ją tracą.'

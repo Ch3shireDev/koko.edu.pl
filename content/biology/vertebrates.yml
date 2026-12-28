@@ -1,0 +1,294 @@
+title: Zwierzęta kręgowe
+description: Ryby, płazy, gady, ptaki i ssaki. Przystosowania do środowiska, rozmnażanie i znaczenie.
+icon: 🐸
+
+examples:
+  - title: Do jakiej gromady należy to zwierzę?
+    for: [vertebrates-01]
+    problem: Zwierzę ma suchą skórę z rogowymi łuskami i całe życie oddycha płucami. Składa jaja w skórzastych osłonach na lądzie. Do jakiej gromady należy?
+    steps:
+      - 'Najpierw patrzymy na okrycie ciała: sucha skóra z łuskami wyklucza płazy, ptaki i ssaki.'
+      - Ryby też mają łuski, ale oddychają skrzelami.
+      - Zostają gady, np. jaszczurka.
+    try:
+      problem: Dorosłe zwierzę ma nagą, wilgotną skórę i płuca. Jego larwa żyje w wodzie i oddycha skrzelami. Do jakiej gromady należy?
+      steps:
+        - Naga i wilgotna skóra wyklucza gady, ptaki i ssaki.
+        - 'Płuca u dorosłych i skrzela u larwy to cecha gromady: $\boxed{?}$'
+      answer: płazy
+      wrong:
+        - gady
+        - ryby
+        - ssaki
+      explanation: Zmiana skrzeli na płuca w czasie rozwoju to typowa cecha płazów, np. żaby.
+
+tasks:
+  - id: vertebrates-01
+    level: 1
+    question: Zwierzę ma płetwy i żyje w morzu. Oddycha płucami, a młode karmi mlekiem. Do jakiej gromady należy?
+    answer: do ssaków
+    wrong:
+      - do ryb
+      - do płazów
+      - do gadów
+    explanation: To na przykład delfin. O przynależności decyduje karmienie mlekiem, a nie środowisko czy kształt ciała.
+
+  - id: vertebrates-02
+    level: 2
+    question: Ryba zwiększa ilość gazu w pęcherzu pławnym. Co się stanie?
+    answer: Uniesie się w stronę powierzchni
+    wrong:
+      - Opadnie w stronę dna
+      - Zacznie szybciej płynąć do przodu
+      - Będzie mogła oddychać bez skrzeli
+    explanation: Więcej gazu to większa objętość ryby i większa siła wyporu. Pęcherz nie służy jej do pływania w przód.
+
+  - id: vertebrates-03
+    level: 2
+    question: Ryba płynie nocą w mętnej wodzie i omija przeszkody. Czym wyczuwa ruchy wody?
+    answer: linią boczną
+    wrong:
+      - płetwą ogonową
+      - pęcherzem pławnym
+      - pokrywami skrzelowymi
+    explanation: Linia boczna to rząd komórek czuciowych na bokach ciała ryby.
+
+  - id: vertebrates-04
+    level: 3
+    question: W upalny dzień karpie w płytkim stawie gromadzą się tuż pod powierzchnią i łapią pyszczkami wodę. Dlaczego?
+    answer: W ciepłej wodzie jest dla nich za mało tlenu
+    wrong:
+      - W ciepłej wodzie przestają działać skrzela
+      - Pod powierzchnią woda jest najchłodniejsza
+      - Muszą nabrać powietrza do swoich płuc
+    explanation: Im cieplejsza woda, tym mniej tlenu się w niej rozpuszcza. Najwięcej jest go przy powierzchni, bo przenika z powietrza.
+
+  - id: vertebrates-05
+    level: 2
+    question: Dlaczego jaszczurka rano długo leży na słońcu?
+    answer: Jest zmiennocieplna i musi się ogrzać
+    wrong:
+      - Jest stałocieplna i oszczędza pokarm
+      - Musi wysuszyć śluz pokrywający skórę
+      - Musi najpierw ogrzać złożone w nocy jaja
+    explanation: Jej temperatura zależy od otoczenia. Dopóki jest zimna, porusza się wolno.
+
+  - id: vertebrates-06
+    level: 3
+    question: Temperatura powietrza wzrosła z 10 °C do 30 °C. Ciało zwierzęcia A miało cały czas 38 °C, a ciało zwierzęcia B ogrzało się z 11 °C do 30 °C. Co to mogą być za zwierzęta?
+    answer: A to lis, a B to żmija
+    wrong:
+      - A to żmija, a B to lis
+      - A to gołąb, a B to mysz
+      - A to żaba, a B to jaszczurka
+    explanation: Zwierzę A jest stałocieplne, więc to ptak lub ssak. B jest zmiennocieplne, jak gady i płazy.
+
+  - id: vertebrates-07
+    level: 1
+    question: Czym kijanka różni się od dorosłej żaby?
+    answer: Oddycha skrzelami i ma ogon
+    wrong:
+      - Oddycha płucami i ma łuski
+      - Żyje na lądzie, a nie w wodzie
+      - Ma stałą temperaturę ciała
+    explanation: W czasie rozwoju kijance rosną nogi, zanikają skrzela i ogon, a wykształcają się płuca.
+
+  - id: vertebrates-08
+    level: 2
+    question: Dlaczego żaby składają jaja do wody?
+    answer: Ich jaja nie mają skorupek i na lądzie by wyschły
+    wrong:
+      - Dorosłe żaby oddychają tylko w wodzie
+      - Jaja są za ciężkie, by nosić je po lądzie
+      - Jaja pobierają z wody gotowy pokarm
+    explanation: Jaja żab osłania tylko galareta, która poza wodą szybko traci wilgoć.
+
+  - id: vertebrates-09
+    level: 3
+    question: Dzięki czemu gady mogą całe życie spędzić z dala od wody, a płazy nie?
+    answer: mają sucho rogowaciejącą skórę i jaja w osłonach
+    wrong:
+      - mają stałą temperaturę ciała i gęste pióra
+      - mają wilgotną skórę i zapłodnienie zewnętrzne
+      - mają skrzela i jaja otoczone galaretą
+    explanation: Rogowe łuski i osłony jaj ograniczają utratę wody. Gady są zmiennocieplne, tak jak płazy.
+
+  - id: vertebrates-10
+    level: 1
+    question: Co zmniejsza ciężar ptaka i ułatwia mu lot?
+    answer: kości wypełnione powietrzem
+    wrong:
+      - gruba warstwa tłuszczu pod skórą
+      - mocne nogi z pazurami
+      - duże mięśnie piersiowe
+    explanation: Mięśnie piersiowe poruszają skrzydłami, ale są ciężkie. Lekkość dają puste w środku kości.
+
+  - id: vertebrates-11
+    level: 1
+    question: Ptak ma ostry, zakrzywiony dziób i mocne szpony. Co najczęściej je?
+    answer: myszy i małe ptaki
+    wrong:
+      - nasiona traw i zbóż
+      - nektar kwiatów
+      - glony z dna stawu
+    explanation: Szpony chwytają ofiarę, a hakowaty dziób rozrywa mięso. Ziarnojady mają dziób krótki i gruby.
+
+  - id: vertebrates-12
+    level: 3
+    question: Lot wymaga mnóstwa tlenu. Co pozwala ptakom pobierać go tak skutecznie?
+    answer: worki powietrzne połączone z płucami
+    wrong:
+      - pióra, przez które przenika powietrze
+      - cienka i wilgotna skóra bez piór
+      - płuca większe niż u innych kręgowców
+    explanation: Dzięki workom świeże powietrze przepływa przez płuca także podczas wydechu.
+
+  - id: vertebrates-13
+    level: 2
+    question: Świeżo wyklute kurczę ma puch, otwarte oczy i od razu biega za kurą. Jak nazywamy takie pisklęta?
+    answer: zagniazdowniki
+    wrong:
+      - gniazdowniki
+      - pasożyty lęgowe
+      - larwy
+    explanation: Gniazdowniki, np. wróble, wykluwają się nagie i ślepe, dlatego rodzice długo je karmią.
+
+  - id: vertebrates-14
+    level: 2
+    question: Kura prawie nie schodzi z jaj. Co się stanie, jeśli zostawi je na cały zimny dzień?
+    answer: Zarodki zginą z zimna
+    wrong:
+      - Zarodki wyklują się wcześniej
+      - Skorupki zmiękną bez ciepła kury
+      - Zarodki zostaną bez pokarmu od kury
+    explanation: Zarodek ptaka potrzebuje stałego ciepła. Pokarm ma już w środku jaja, w żółtku i białku.
+
+  - id: vertebrates-15
+    level: 2
+    question: Zarodek ssaka rozwija się w ciele matki. Skąd ma tlen i pokarm?
+    answer: z krwi matki, przez łożysko
+    wrong:
+      - z zapasów w żółtku jaja
+      - z mleka matki, przez pępowinę
+      - z wód płodowych, przez skrzela
+    explanation: Przez łożysko przenikają tlen i składniki odżywcze. Mleko młode pije dopiero po urodzeniu.
+
+  - id: vertebrates-16
+    level: 2
+    question: Foka ma krótką sierść, a żyje w lodowatej wodzie. Co chroni ją przed wychłodzeniem?
+    answer: gruba warstwa tłuszczu pod skórą
+    wrong:
+      - zmienna temperatura ciała
+      - rogowe łuski na całym ciele
+      - powietrze zebrane w pęcherzu pławnym
+    explanation: Tłuszcz słabo przewodzi ciepło. Foka jest ssakiem, więc jest stałocieplna.
+
+  - id: vertebrates-27
+    level: 1
+    question: 'Pod starym drzewem leżą wypluwki: zbite kulki z sierści i drobnych kości myszy. Jakie zwierzę je zostawiło?'
+    answer: 'sowa'
+    wrong:
+      - 'dzięcioł'
+      - 'kuna'
+      - 'jeż'
+    explanation: 'Sowa połyka mysz w całości, a potem zwraca to, czego nie strawi. Dzięcioł je głównie owady, a kuna i jeż gryzą pokarm zębami.'
+
+  - id: vertebrates-18
+    level: 3
+    question: Dorsz składa miliony jaj, a sarna rodzi jedno lub dwa młode. Co to wyjaśnia?
+    answer: Rodzice nie opiekują się jajami dorsza i prawie wszystkie giną
+    wrong:
+      - Dorsz jest zmiennocieplny, więc jego młode rosną szybciej
+      - Jaja dorsza rozwijają się tylko w wielkich skupiskach
+      - Sarna żyje dłużej, więc ma czas na więcej ciąż
+    explanation: Zwierzęta, które nie opiekują się potomstwem, zwykle mają go bardzo dużo. Sarna karmi i chroni nieliczne młode.
+
+  - id: vertebrates-19
+    level: 2
+    question: Czy padalec jest wężem?
+    answer: false
+    explanation: Padalec to jaszczurka bez nóg. W odróżnieniu od węży ma ruchome powieki i może odrzucić ogon.
+
+  - id: vertebrates-20
+    level: 1
+    question: Na leśnej ścieżce wygrzewa się żmija. Co zrobić?
+    answer: zatrzymać się i spokojnie ją z daleka ominąć
+    wrong:
+      - przegonić ją długim kijem
+      - podnieść ją za ogon i odłożyć w trawę
+      - tupać tuż obok niej, żeby uciekła
+    explanation: Żmija gryzie tylko w obronie i zwykle sama odpełza. Jest też pod ochroną.
+
+  - id: vertebrates-21
+    level: 1
+    question: Osuszono wszystkie stawy w okolicy. Które zwierzęta stracą miejsce rozrodu?
+    answer: ropuchy i traszki
+    wrong:
+      - jaszczurki i zaskrońce
+      - jeże i nietoperze
+      - wróble i sikory
+    explanation: Płazy rozmnażają się w wodzie. Pozostałe grupy składają jaja na lądzie lub rodzą młode.
+
+  - id: vertebrates-22
+    level: 2
+    question: Dlaczego w okresie tarła obowiązuje zakaz połowu wielu ryb?
+    answer: Ryby muszą zdążyć się rozmnożyć
+    wrong:
+      - Mięso ryb jest wtedy trujące
+      - Ryby schodzą wtedy zbyt głęboko
+      - Ryby są wtedy najmniejsze
+    explanation: Złowienie ryb przed złożeniem ikry oznacza mniej młodych, a po kilku latach mniej ryb w wodzie.
+
+  - id: vertebrates-23
+    level: 3
+    question: Żaba trawna zimuje na dnie stawu i nie wypływa na powierzchnię. Jak oddycha?
+    answer: całą powierzchnią skóry
+    wrong:
+      - płucami pełnymi wody
+      - skrzelami, które odrastają jesienią
+      - wcale, bo zimą nie zużywa tlenu
+    explanation: W chłodzie żaba zużywa mało tlenu i wystarcza jej ten, który przenika z wody przez wilgotną skórę.
+
+  - id: vertebrates-24
+    level: 2
+    question: Z okolicy zniknęły nietoperze. Czego można się spodziewać?
+    answer: większej liczby komarów i ciem
+    wrong:
+      - większej liczby myszy i nornic
+      - mniejszej liczby owadów nocnych
+      - mniejszej liczby ptaków drapieżnych
+    explanation: Polskie nietoperze to ssaki, które nocą polują na owady. Jeden zjada ich setki w ciągu nocy.
+
+  - id: vertebrates-25
+    level: 1
+    question: Uczniowie mierzyli kijankę co dwa tygodnie. Kiedy jej ogon zaczął się skracać?
+    figure:
+      alt: 'Długość ogona kijanki: w tygodniu 0 4 mm, w 2 10 mm, w 4 18 mm, w 6 25 mm, w 8 28 mm, w 10 12 mm, w 12 0 mm'
+      box: [0, 0, 12, 32]
+      ratio: 0.57
+      step: [2, 4]
+      axes: [tydzień, ogon w mm]
+      draw:
+        - { line: [[0, 4], [2, 10], [4, 18], [6, 25], [8, 28], [10, 12], [12, 0]], tone: accent }
+    answer: po 8. tygodniu
+    wrong: [po 12. tygodniu, po 6. tygodniu, po 2. tygodniu]
+    explanation: Do 8. tygodnia ogon rósł, a potem linia opada. W 12. tygodniu ogona już nie ma, bo kijanka stała się żabą.
+
+  - id: vertebrates-26
+    level: 2
+    question: 'To przekrój kurzego jaja. Z której części zarodek czerpie najwięcej tłuszczu?'
+    figure:
+      alt: 'Przekrój jaja. A to twarda warstwa zewnętrzna, B to pusta przestrzeń na szerszym końcu, C to duża kula w środku, a D to masa między kulą a skorupą'
+      box: [0, 0, 300, 195]
+      draw:
+        - { area: [[50, 97], [58, 137], [84, 168], [122, 183], [165, 180], [205, 163], [236, 134], [250, 97], [236, 60], [205, 31], [165, 14], [122, 11], [84, 26], [58, 57]] }
+        - { line: [[82, 165], [92, 130], [97, 97], [92, 64], [82, 29]] }
+        - { circle: [155, 97, 38], fill: true, tone: accent }
+        - { line: [[232, 139], [268, 165]] }
+        - { text: [278, 172], is: A }
+        - { text: [75, 97], is: B }
+        - { text: [155, 97], is: C }
+        - { text: [215, 97], is: D }
+    answer: z części C
+    wrong: [z części D, z części B, z części A]
+    explanation: C to żółtko, główny zapas tłuszczu i białka. Białko jaja D to głównie woda, a B to komora powietrzna.

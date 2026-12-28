@@ -1,0 +1,402 @@
+title: Gaz doskonały
+description: Równanie Clapeyrona, przemiany gazowe i silniki cieplne.
+icon: 🎈
+requires:
+  - thermodynamics
+
+examples:
+  - title: Ogrzewanie zamkniętego naczynia
+    for: [ideal-gas-20, ideal-gas-21, ideal-gas-isobaric, ideal-gas-two-states]
+    problem: W szczelnym, sztywnym zbiorniku gaz ma temperaturę 7 °C i ciśnienie 140 kPa. Ogrzano go do 147 °C. Jakie jest teraz ciśnienie?
+    steps:
+      - 'Zamieniamy na kelwiny: $7 + 273 = 280$ K i $147 + 273 = 420$ K.'
+      - 'Objętość jest stała, więc $\frac{p}{T}$ się nie zmienia.'
+      - 'Temperatura wzrosła $420 : 280 = 1{,}5$ raza, więc $p = 140 \cdot 1{,}5 = 210$ kPa.'
+    try:
+      problem: W takim samym zbiorniku gaz ma 27 °C i 100 kPa. Ogrzano go do 177 °C. Jakie jest teraz ciśnienie?
+      steps:
+        - 'W kelwinach: $27 + 273 = 300$ K i $177 + 273 = 450$ K.'
+        - '$p = 100 \cdot \frac{450}{300} = \boxed{?}$'
+      answer: '150 kPa'
+      wrong:
+        - '67 kPa'
+        - '250 kPa'
+        - '656 kPa'
+      explanation: Ciśnienie rośnie 1,5 raza. Wynik 656 kPa wychodzi, gdy podzielisz temperatury w stopniach Celsjusza.
+
+  - title: Sprawność silnika cieplnego
+    for: [ideal-gas-16, ideal-gas-17, ideal-gas-efficiency]
+    problem: Silnik pobiera w cyklu 500 J ciepła, a 300 J oddaje do chłodnicy. Jaka jest jego sprawność?
+    steps:
+      - 'Praca to różnica ciepła pobranego i oddanego: $W = 500 - 300 = 200$ J.'
+      - 'Sprawność to praca podzielona przez ciepło pobrane: $\eta = \frac{200}{500} = 0{,}4$, czyli 40%.'
+    try:
+      problem: Inny silnik pobiera w cyklu 800 J, a oddaje 600 J. Jaka jest jego sprawność?
+      steps:
+        - 'Praca: $W = 800 - 600 = 200$ J.'
+        - '$\eta = \frac{200}{800} = \boxed{?}$'
+      answer: '25%'
+      wrong:
+        - '33%'
+        - '60%'
+        - '75%'
+      explanation: Dzielimy przez ciepło pobrane. Wynik 33% wychodzi po podzieleniu przez ciepło oddane, a 75% to część oddana do chłodnicy.
+
+tasks:
+  - id: ideal-gas-01
+    level: 1
+    question: Gaz ma temperaturę 27 °C. Jaką wartość podstawisz do równania Clapeyrona?
+    answer: '300 K'
+    wrong:
+      - '27 K'
+      - '246 K'
+      - '327 K'
+    explanation: 'Równanie wymaga temperatury bezwzględnej: $27 + 273 = 300$ K.'
+
+  - id: ideal-gas-02
+    level: 1
+    question: Gaz w cylindrze sprężono powoli do połowy objętości. Jego temperatura się nie zmieniła. Co stało się z ciśnieniem?
+    answer: wzrosło 2 razy
+    wrong:
+      - zmalało 2 razy
+      - wzrosło 4 razy
+      - nie zmieniło się
+    explanation: W przemianie izotermicznej $pV$ jest stałe. Dwa razy mniejsza objętość daje dwa razy większe ciśnienie.
+
+  - id: ideal-gas-03
+    level: 1
+    question: Bardzo szybko sprężasz powietrze w pompce, więc prawie nie wymienia ono ciepła z otoczeniem. Jaka to przemiana?
+    answer: adiabatyczna
+    wrong:
+      - izotermiczna
+      - izobaryczna
+      - izochoryczna
+    explanation: W przemianie adiabatycznej $Q = 0$. Temperatura się przy tym zmienia, bo nad gazem wykonano pracę.
+
+  - id: ideal-gas-04
+    level: 1
+    question: Nad gazem wykonano 300 J pracy, a gaz oddał otoczeniu 100 J ciepła. Jak zmieniła się jego energia wewnętrzna?
+    answer: wzrosła o 200 J
+    wrong:
+      - wzrosła o 300 J
+      - wzrosła o 400 J
+      - zmalała o 200 J
+    explanation: 'Energię dostarczoną jako praca dodajemy, a oddane ciepło odejmujemy: $300 - 100 = 200$ J.'
+
+  - id: ideal-gas-05
+    level: 2
+    question: 'W dwóch jednakowych zbiornikach w tej samej temperaturze jest po 1 kg gazu: w jednym wodór, w drugim tlen. Gdzie ciśnienie jest większe?'
+    answer: w zbiorniku z wodorem, bo jest w nim więcej moli gazu
+    wrong:
+      - w zbiorniku z tlenem, bo jego cząsteczki są cięższe
+      - w obu takie samo, bo masa i temperatura są jednakowe
+      - w zbiorniku z tlenem, bo jest w nim więcej cząsteczek
+    explanation: '$p = \frac{nRT}{V}$, a mol wodoru waży 2 g, tlenu 32 g. Wodoru jest więc 16 razy więcej moli.'
+
+  - id: ideal-gas-06
+    level: 2
+    question: Gaz doskonały rozpręża się izotermicznie i pobiera 200 J ciepła. Co wiadomo o tej przemianie?
+    answer: gaz wykonał 200 J pracy, a jego energia wewnętrzna się nie zmieniła
+    wrong:
+      - gaz nie wykonał pracy, a jego energia wewnętrzna wzrosła o 200 J
+      - gaz wykonał 100 J pracy, a jego energia wewnętrzna wzrosła o 100 J
+      - gaz wykonał 200 J pracy, a jego energia wewnętrzna wzrosła o 200 J
+    explanation: Energia wewnętrzna gazu doskonałego zależy tylko od temperatury. Skoro ta jest stała, całe ciepło zamienia się na pracę.
+
+  - id: ideal-gas-07
+    level: 2
+    question: Gaz rozpręża się pod stałym ciśnieniem $10^5$ Pa. Jego objętość rośnie o 2 dm³. Jaką pracę wykonuje gaz?
+    answer: '200 J'
+    wrong:
+      - '20 J'
+      - '2000 J'
+      - '200 000 J'
+    explanation: '$W = p\Delta V = 10^5 \cdot 2 \cdot 10^{-3} = 200$ J. Wynik 200 000 wychodzi, gdy nie zamienisz dm³ na m³.'
+
+  - id: ideal-gas-08
+    level: 2
+    question: Ten sam gaz ogrzewasz o 10 K raz przy stałej objętości, a raz przy stałym ciśnieniu. Kiedy potrzeba więcej ciepła?
+    answer: przy stałym ciśnieniu, bo gaz wykonuje jeszcze pracę
+    wrong:
+      - przy stałej objętości, bo rośnie wtedy ciśnienie gazu
+      - przy stałej objętości, bo gaz nie może oddać ciepła
+      - tyle samo, bo przyrost temperatury jest jednakowy
+    explanation: Energia wewnętrzna rośnie w obu przypadkach tak samo. Przy stałym ciśnieniu gaz się rozszerza, więc trzeba dostarczyć też energię na pracę.
+
+  - id: ideal-gas-09
+    level: 2
+    question: 'Ciepło molowe gazu przy stałej objętości wynosi 20,8 J/(mol·K). Ile wynosi przy stałym ciśnieniu? Przyjmij $R = 8{,}3$ J/(mol·K).'
+    answer: '29,1 J/(mol·K)'
+    wrong:
+      - '8,3 J/(mol·K)'
+      - '12,5 J/(mol·K)'
+      - '20,8 J/(mol·K)'
+    explanation: '$C_p = C_V + R = 20{,}8 + 8{,}3 = 29{,}1$. Dodatkowe $R$ odpowiada pracy rozprężania.'
+
+  - id: ideal-gas-10
+    level: 2
+    question: 'Gaz zajmuje 24,9 dm³ pod ciśnieniem $2 \cdot 10^5$ Pa w temperaturze 300 K. Ile to moli? Przyjmij $R = 8{,}3$ J/(mol·K).'
+    answer: '2 mole'
+    wrong:
+      - '0,5 mola'
+      - '1 mol'
+      - '20 moli'
+    explanation: '$n = \frac{pV}{RT} = \frac{2 \cdot 10^5 \cdot 24{,}9 \cdot 10^{-3}}{8{,}3 \cdot 300} = \frac{4980}{2490} = 2$.'
+
+  - id: ideal-gas-11
+    level: 3
+    question: Gaz ma temperaturę 27 °C. Do jakiej temperatury trzeba go ogrzać, żeby średnia energia kinetyczna cząsteczek wzrosła 2 razy?
+    answer: '327 °C'
+    wrong:
+      - '54 °C'
+      - '600 °C'
+      - '273 °C'
+    explanation: 'Średnia energia jest proporcjonalna do temperatury w kelwinach: $2 \cdot 300 = 600$ K, czyli 327 °C. Podwojenie stopni Celsjusza daje błędne 54 °C.'
+
+  - id: ideal-gas-12
+    level: 2
+    question: Temperatura bezwzględna gazu wzrosła 4 razy. Jak zmieniła się średnia prędkość kwadratowa jego cząsteczek?
+    answer: wzrosła 2 razy
+    wrong:
+      - wzrosła 4 razy
+      - wzrosła 16 razy
+      - nie zmieniła się
+    explanation: 'Energia $\frac{1}{2}mv^2$ wzrosła 4 razy, więc prędkość tylko $\sqrt{4} = 2$ razy.'
+
+  - id: ideal-gas-13
+    level: 1
+    question: Jak wygląda izoterma gazu doskonałego na wykresie ciśnienia od objętości?
+    answer: hiperbola
+    wrong:
+      - pozioma prosta
+      - pionowa prosta
+      - parabola
+    explanation: '$p = \frac{nRT}{V}$, czyli ciśnienie jest odwrotnie proporcjonalne do objętości. Pozioma prosta to izobara, a pionowa izochora.'
+
+  - id: ideal-gas-14
+    level: 2
+    question: Na wykresie objętości od temperatury w kelwinach przemiana gazu jest odcinkiem prostej, której przedłużenie przechodzi przez początek układu. Jaka to przemiana?
+    answer: izobaryczna
+    wrong:
+      - izotermiczna
+      - izochoryczna
+      - adiabatyczna
+    explanation: '$V = \frac{nR}{p} \cdot T$, więc przy stałym ciśnieniu objętość jest proporcjonalna do temperatury.'
+
+  - id: ideal-gas-26
+    level: 3
+    question: 'Cykl przemian gazu na wykresie $p(V)$ jest obiegany przeciwnie do ruchu wskazówek zegara. Co to może być za urządzenie?'
+    answer: 'chłodziarka, bo wymaga dostarczenia pracy'
+    wrong:
+      - 'chłodziarka, bo w cyklu wykonuje pracę'
+      - 'silnik, bo w cyklu wykonuje pracę'
+      - 'silnik, bo wymaga dostarczenia pracy'
+    explanation: 'Gaz rozpręża się pod mniejszym ciśnieniem, niż jest sprężany, więc w całym cyklu trzeba nad nim wykonać pracę. Silnik działa w odwrotnym kierunku.'
+
+  - id: ideal-gas-16
+    level: 2
+    question: Silnik cieplny pracuje między grzejnicą o temperaturze 500 K i chłodnicą o temperaturze 300 K. Jaka jest jego największa możliwa sprawność?
+    answer: '40%'
+    wrong:
+      - '20%'
+      - '60%'
+      - '67%'
+    explanation: '$\eta_{max} = 1 - \frac{T_2}{T_1} = 1 - \frac{300}{500} = 0{,}4$. Wynik 60% to stosunek temperatur bez odjęcia od jedności.'
+
+  - id: ideal-gas-17
+    level: 3
+    question: Wynalazca mówi, że jego silnik pracuje między 600 K a 300 K i z 1000 J pobranego ciepła daje 600 J pracy. Co o tym sądzisz?
+    answer: to niemożliwe, bo łamie drugą zasadę termodynamiki
+    wrong:
+      - to niemożliwe, bo łamie zasadę zachowania energii
+      - to możliwe, bo praca jest mniejsza od pobranego ciepła
+      - to możliwe, jeśli usunie się z silnika całe tarcie
+    explanation: Bilans energii się zgadza, bo 400 J może trafić do chłodnicy. Najwyższa sprawność przy tych temperaturach to jednak 50%, a tu wychodzi 60%.
+
+  - id: ideal-gas-18
+    level: 2
+    question: Lodówka przenosi ciepło z zimnego wnętrza do cieplejszej kuchni. Czy to sprzeczne z drugą zasadą termodynamiki?
+    answer: nie, bo sprężarka wykonuje pracę
+    wrong:
+      - nie, bo lodówka jest zamknięta
+      - tak, ale zgodne z pierwszą zasadą
+      - nie, bo oddaje mniej ciepła, niż pobiera
+    explanation: Ciepło nie przepływa samorzutnie z ciała zimniejszego do cieplejszego. Może to zrobić maszyna kosztem pracy, a do kuchni oddaje więcej ciepła, niż pobrała z wnętrza.
+
+  - id: ideal-gas-19
+    level: 2
+    question: Pompa ciepła pobiera z gruntu 3 kJ ciepła i zużywa przy tym 1 kJ energii elektrycznej. Ile ciepła oddaje do domu?
+    answer: '4 kJ'
+    wrong:
+      - '1 kJ'
+      - '2 kJ'
+      - '3 kJ'
+    explanation: Z zasady zachowania energii $3 + 1 = 4$ kJ. Dlatego pompa ogrzewa skuteczniej niż grzejnik, który z 1 kJ da tylko 1 kJ ciepła.
+
+  - id: ideal-gas-20
+    level: 3
+    question: Gaz pod ruchomym tłokiem ma objętość 3 litry i temperaturę 27 °C. Do jakiej temperatury trzeba go ogrzać pod stałym ciśnieniem, żeby zajął 4 litry?
+    answer: '127 °C'
+    wrong:
+      - '36 °C'
+      - '227 °C'
+      - '400 °C'
+    explanation: '$T = 300 \cdot \frac{4}{3} = 400$ K, czyli 127 °C. Wynik 36 °C wychodzi, gdy mnożysz stopnie Celsjusza.'
+
+  - id: ideal-gas-21
+    level: 2
+    question: Objętość gazu zmniejszono 2 razy, a jego temperatura w kelwinach wzrosła 2 razy. Jak zmieniło się ciśnienie?
+    answer: wzrosło 4 razy
+    wrong:
+      - wzrosło 2 razy
+      - zmalało 4 razy
+      - nie zmieniło się
+    explanation: '$p = \frac{nRT}{V}$: podwojenie licznika i połowa mianownika dają razem 4.'
+
+  - id: ideal-gas-22
+    level: 1
+    question: Które założenie przyjmujemy w modelu gazu doskonałego?
+    answer: cząsteczki oddziałują ze sobą tylko podczas zderzeń
+    wrong:
+      - cząsteczki przyciągają się tym mocniej, im są bliżej siebie
+      - cząsteczki tracą energię przy każdym zderzeniu ze ścianką
+      - wszystkie cząsteczki poruszają się z jednakową prędkością
+    explanation: Zderzenia są sprężyste, a objętość samych cząsteczek pomijamy. Prędkości cząsteczek są bardzo różne.
+
+  - id: ideal-gas-23
+    level: 3
+    question: 'Gaz rozpręża się z tego samego stanu do tej samej objętości końcowej: raz izotermicznie, a raz adiabatycznie. Kiedy ciśnienie końcowe jest niższe?'
+    answer: po adiabatycznym, bo gaz się ochłodził
+    wrong:
+      - po izotermicznym, bo gaz oddał ciepło
+      - po izotermicznym, bo gaz wykonał mniejszą pracę
+      - w obu takie samo, bo objętość jest taka sama
+    explanation: W przemianie adiabatycznej gaz wykonuje pracę kosztem energii wewnętrznej. Przy niższej temperaturze i tej samej objętości ma niższe ciśnienie.
+
+  - id: ideal-gas-24
+    level: 2
+    question: Kamień leżący na ziemi mógłby się trochę ochłodzić i kosztem tej energii podskoczyć. Która zasada mówi, że tak się nie stanie?
+    answer: druga zasada termodynamiki
+    wrong:
+      - pierwsza zasada termodynamiki
+      - zasada zachowania energii
+      - trzecia zasada dynamiki
+    explanation: Bilans energii by się zgadzał. Druga zasada mówi jednak, że uporządkowany ruch łatwo zamienia się w ciepło, a samorzutnie nie dzieje się odwrotnie.
+
+  - id: ideal-gas-25
+    level: 2
+    question: 'Wykres pokazuje cykl przemian gazu. W którym etapie praca jest równa zeru?'
+    figure:
+      alt: 'Cykl trzech przemian. Od 1 do 2 objętość jest stała, a ciśnienie maleje. Od 2 do 3 ciśnienie jest stałe, a objętość rośnie. Od 3 do 1 krzywa wraca do początku'
+      box: [0, 0, 5, 5]
+      ratio: 0.55
+      step: [0, 0]
+      axes: ['V', 'p']
+      draw:
+        - { line: [[1, 4], [1, 2.4]], arrow: true, tone: accent }
+        - { line: [[1, 2.4], [1, 1], [2.6, 1]], arrow: true, tone: accent }
+        - { line: [[2.6, 1], [4, 1]], tone: accent }
+        - { line: [[4, 1], [3.75, 1.07], [3.5, 1.14], [3.25, 1.23], [3, 1.33], [2.75, 1.45], [2.5, 1.6], [2.25, 1.78]], arrow: true, tone: accent }
+        - { line: [[2.25, 1.78], [2, 2], [1.75, 2.29], [1.5, 2.67], [1.25, 3.2], [1, 4]], tone: accent }
+        - { dot: [1, 4] }
+        - { dot: [1, 1] }
+        - { dot: [4, 1] }
+        - { text: [1.25, 4.3], is: '1' }
+        - { text: [0.8, 0.6], is: '2' }
+        - { text: [4.25, 0.6], is: '3' }
+    answer: 'w etapie 1→2'
+    wrong: ['w etapie 2→3', 'w etapie 3→1', 'w każdym jest praca']
+    explanation: 'Praca wiąże się ze zmianą objętości. W etapie 1→2 linia jest pionowa, więc objętość jest stała, a pole pod nią równe zeru.'
+
+  - id: ideal-gas-27
+    level: 3
+    question: 'Wykres pokazuje przemianę stałej ilości gazu, w umownych jednostkach. Ile razy wzrosła temperatura bezwzględna?'
+    figure:
+      alt: 'Wykres ciśnienia od objętości. Odcinek od punktu A o objętości 1 i ciśnieniu 1 do punktu B o objętości 3 i ciśnieniu 3'
+      box: [0, 0, 4, 4]
+      ratio: 0.6
+      axes: ['V', 'p']
+      step: [1, 1]
+      draw:
+        - { line: [[0, 0], [1, 1]], dash: true, tone: 'muted' }
+        - { line: [[1, 1], [3, 3]], arrow: true, tone: 'accent' }
+        - { dot: [1, 1], is: 'A' }
+        - { dot: [3, 3], is: 'B' }
+    answer: '9 razy'
+    wrong: ['2 razy', '3 razy', '6 razy']
+    explanation: 'Temperatura jest proporcjonalna do $pV$. W A to $1 \cdot 1 = 1$, a w B $3 \cdot 3 = 9$.'
+
+  - id: ideal-gas-28
+    level: 3
+    question: 'Na wykresie $p(T)$ w kelwinach odcinek przemiany leży na prostej przechodzącej przez zero, a ciśnienie rośnie. Jaka to przemiana?'
+    answer: 'izochoryczna, gaz pobiera ciepło'
+    wrong: ['izochoryczna, gaz oddaje ciepło', 'izobaryczna, gaz pobiera ciepło', 'izotermiczna, gaz oddaje ciepło']
+    explanation: '$\frac{p}{T}$ jest stałe, więc objętość się nie zmienia i gaz nie wykonuje pracy. Temperatura rośnie dzięki ciepłu.'
+
+generators:
+  - id: ideal-gas-isobaric
+    params: { a: [ 2, 5 ], b: [ 3, 6 ], k: [ 2, 9 ] }
+    require: a - b
+    compute: { S: 100*a, T: 100*b, V: a*k, W: b*k }
+    question: Gaz o objętości **<V> dm³** ma temperaturę **<S> K**. Pod stałym ciśnieniem zmieniono ją na **<T> K**. Jaka jest nowa objętość?
+    answer: W
+    wrong: [ V, W + k, W + 1, W - 1 ]
+    option: <value> dm³
+    explanation: '$\frac{V}{T}$ jest stałe, więc $V = <V> \cdot \frac{<T>}{<S>} = <W>$ dm³.'
+
+  - id: ideal-gas-efficiency
+    params: { e: [ 10, 60 ], k: [ 1, 9 ] }
+    compute: { Q: 100*k, W: e*k, C: 100*k - e*k }
+    question: Silnik cieplny pobiera w cyklu **<Q> J** ciepła i oddaje **<C> J** do chłodnicy. Jaka jest jego sprawność?
+    answer: e
+    wrong: [ 100 - e, e + 5, e - 5, e + 10 ]
+    option: <value>%
+    explanation: Praca to $<Q> - <C> = <W>$ J, a sprawność $\frac{<W>}{<Q>} = <e>\%$.
+
+  - id: ideal-gas-cycle
+    params: { p: [ 1, 3 ], a: [ 1, 6 ], v: [ 1, 6 ], b: [ 1, 8 ] }
+    compute: { P: 100*p, R: 100*(p + a), V: v + b, W: 100*a*b, d: 100*a }
+    question: Cykl silnika na wykresie $p(V)$ to prostokąt. Ciśnienie zmienia się od **<P> kPa** do **<R> kPa**, a objętość od **<v> dm³** do **<V> dm³**. Jaką pracę wykonuje gaz w jednym cyklu?
+    answer: W
+    wrong: [ R*b, P*b, R*V, W + 50, W + 100 ]
+    option: <value> J
+    explanation: 'Praca to pole wewnątrz cyklu: $<d> \cdot <b> = <W>$ J, bo 1 kPa · 1 dm³ = 1 J.'
+
+  - id: ideal-gas-triangle-cycle
+    params: { x: [1, 3], y: [2, 3], v: [1, 2], b: [2, 4] }
+    compute: { p: 100*x, h: 100*y, r: 100*(x + y), w: v + b, W: 50*b*y }
+    question: 'Wykres pokazuje cykl pracy silnika. Jaką pracę wykonuje gaz w jednym cyklu?'
+    figure:
+      alt: 'Cykl w kształcie trójkąta. Od stanu <v> dm³ i <p> kPa do <v> dm³ i <r> kPa, potem do <w> dm³ i <p> kPa i z powrotem'
+      box: [0, 0, 7, 700]
+      ratio: 0.55
+      step: [1, 100]
+      axes: ['V [dm³]', 'p [kPa]']
+      draw:
+        - { line: [[v, p], [v, (p + r)/2]], arrow: true, tone: accent }
+        - { line: [[v, (p + r)/2], [v, r], [(v + w)/2, (p + r)/2]], arrow: true, tone: accent }
+        - { line: [[(v + w)/2, (p + r)/2], [w, p], [(v + w)/2, p]], arrow: true, tone: accent }
+        - { line: [[(v + w)/2, p], [v, p]], tone: accent }
+    answer: W
+    wrong: [2*W, r*b, p*b, W + p*b, 2*W + p*b, 4*W]
+    option: '<value> J'
+    explanation: 'Praca w cyklu to pole trójkąta: $\frac{1}{2} \cdot <b> \cdot <h> = <W>$ J, bo 1 kPa · 1 dm³ = 1 J.'
+
+  - id: ideal-gas-two-states
+    params: { a: [1, 3], b: [2, 5], p: [2, 5], q: [1, 5] }
+    require: (p*a - q*b)*(a - b)*(p - q)
+    compute: { x: 100*p, y: 100*q, S: 50*p*a, T: 50*q*b, e: x*a, f: y*b }
+    question: 'Stała ilość gazu przeszła ze stanu A do B. W stanie A miała temperaturę **<S> K**. Jaką ma w stanie B?'
+    figure:
+      alt: 'Dwa stany gazu na wykresie. A: <a> dm³ i <x> hPa. B: <b> dm³ i <y> hPa'
+      box: [0, 0, 6, 600]
+      ratio: 0.48
+      step: [1, 100]
+      axes: ['V [dm³]', 'p [hPa]']
+      draw:
+        - { dot: [a, x], is: 'A', tone: accent }
+        - { dot: [b, y], is: 'B', tone: accent }
+    answer: T
+    wrong: [S, S + 100, T + S, 2*T, T + 100, 50*p*b, 50*q*a]
+    option: '<value> K'
+    explanation: 'Iloraz $\frac{pV}{T}$ się nie zmienia. Iloczyn $pV$ to w A <e>, a w B <f>, więc temperatura zmienia się w tym samym stosunku.'

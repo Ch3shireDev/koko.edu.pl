@@ -1,0 +1,267 @@
+title: 'Roztwory: stężenia'
+description: Stężenie molowe i procentowe, rozcieńczanie, emulsje i rozdzielanie.
+icon: 🥤
+requires: [moles]
+
+examples:
+  - title: Stężenie molowe
+    for: [solution-concentrations-03, solution-concentrations-05, solution-concentrations-19, solution-concentrations-20, mass-for-solution]
+    problem: 'W wodzie rozpuszczono 4 g $NaOH$ (40 g/mol) i otrzymano 500 cm³ roztworu. Jakie jest stężenie molowe?'
+    steps:
+      - 'Mole: $4 : 40 = 0{,}1$ mol.'
+      - 'Objętość w dm³: 500 cm³ to 0,5 dm³.'
+      - '$c = 0{,}1 : 0{,}5 = 0{,}2$ mol/dm³.'
+    try:
+      problem: 'W 200 cm³ roztworu jest 0,3 mol soli. Jakie jest stężenie molowe?'
+      steps:
+        - '200 cm³ to 0,2 dm³.'
+        - '$c = 0{,}3 : 0{,}2 = \boxed{?}$'
+      answer: 1,5 mol/dm³
+      wrong: ['0,06 mol/dm³', '0,6 mol/dm³', '15 mol/dm³']
+      explanation: 'Mole dzielimy przez objętość w dm³. Wynik 0,06 wychodzi, gdy się je pomnoży.'
+
+  - title: Rozcieńczanie
+    for: [solution-concentrations-06, solution-concentrations-17, dilution]
+    problem: 'Do 100 cm³ roztworu o stężeniu 2 mol/dm³ dolano wody do objętości 400 cm³. Jakie jest nowe stężenie?'
+    steps:
+      - 'Mole się nie zmieniają: $2 \cdot 0{,}1 = 0{,}2$ mol.'
+      - 'Nowe stężenie: $0{,}2 : 0{,}4 = 0{,}5$ mol/dm³.'
+      - 'Szybciej: objętość wzrosła 4 razy, więc stężenie zmalało 4 razy.'
+    try:
+      problem: '50 cm³ roztworu o stężeniu 6 mol/dm³ rozcieńczono wodą do 300 cm³. Jakie jest nowe stężenie?'
+      steps:
+        - 'Objętość wzrosła $300 : 50 = 6$ razy.'
+        - '$6 : 6 = \boxed{?}$'
+      answer: 1 mol/dm³
+      wrong: ['2 mol/dm³', '1,2 mol/dm³', '36 mol/dm³']
+      explanation: 'Uwaga na słowo „do”: 300 cm³ to objętość końcowa, a nie dolana woda.'
+
+tasks:
+  - id: solution-concentrations-01
+    level: 2
+    question: 'Olej wstrząśnięty z wodą i płynem do naczyń długo się nie rozdziela. Jaka jest rola płynu?'
+    answer: Otacza kropelki oleju i nie daje im się łączyć
+    wrong: ['Rozkłada olej na jony rozpuszczalne w wodzie', 'Zwiększa gęstość oleju', 'Zamienia wodę i olej w jeden związek']
+    explanation: 'To emulgator. Jeden koniec jego cząsteczek trzyma się oleju, a drugi wody.'
+
+  - id: solution-concentrations-02
+    level: 1
+    question: Co jest emulsją?
+    answer: majonez
+    wrong: ['dym z ogniska', 'woda z cukrem', 'piana mydlana']
+    explanation: 'Emulsja to kropelki jednej cieczy w drugiej. W majonezie olej jest rozproszony w wodzie z octem, a stabilizuje go żółtko.'
+
+  - id: solution-concentrations-03
+    level: 1
+    question: 'W 2 dm³ roztworu jest 0,5 mol glukozy. Jakie jest stężenie molowe?'
+    answer: 0,25 mol/dm³
+    wrong: ['1 mol/dm³', '4 mol/dm³', '2,5 mol/dm³']
+    explanation: '$0{,}5 : 2 = 0{,}25$ mol/dm³. Dzielimy mole przez objętość, a nie odwrotnie.'
+
+  - id: solution-concentrations-23
+    level: 2
+    question: 'W czym przygotujesz najdokładniej 250 cm³ roztworu o znanym stężeniu molowym?'
+    answer: 'w kolbie miarowej'
+    wrong:
+      - 'w zlewce z podziałką'
+      - 'w kolbie stożkowej'
+      - 'w dużej probówce'
+    explanation: 'Kolba miarowa ma na wąskiej szyjce jedną kreskę dla dokładnej objętości. Podziałka na zlewce jest tylko orientacyjna.'
+
+  - id: solution-concentrations-05
+    level: 2
+    question: 'Masz 5,85 g $NaCl$ (0,1 mol). Jak przygotować 100 cm³ roztworu o stężeniu 1 mol/dm³?'
+    answer: Rozpuścić w małej ilości wody i dopełnić do 100 cm³
+    wrong: ['Wsypać do 100 cm³ wody i wymieszać', 'Wsypać do 94,15 cm³ wody i wymieszać', 'Rozpuścić w 100 cm³ wody i dolać drugie 100 cm³ wody']
+    explanation: 'Stężenie molowe dotyczy objętości całego roztworu, a nie samej wody. Służy do tego kolba miarowa.'
+
+  - id: solution-concentrations-06
+    level: 1
+    question: Do roztworu soli dolano czystej wody. Co się NIE zmieniło?
+    answer: liczba moli soli
+    wrong: ['stężenie molowe', 'stężenie procentowe', 'masa roztworu']
+    explanation: 'Soli nie ubyło ani nie przybyło. Ta sama ilość jest tylko w większej objętości.'
+
+  - id: solution-concentrations-07
+    level: 2
+    question: 'Z 200 g roztworu soli o stężeniu 10% odparowano 100 g wody. Jakie jest nowe stężenie?'
+    answer: 20%
+    wrong: ['5%', '10%', '40%']
+    explanation: 'Soli nadal jest 20 g, a roztworu zostało 100 g.'
+
+  - id: solution-concentrations-08
+    level: 3
+    question: 'Zmieszano 100 g roztworu 10% i 300 g roztworu 30% tej samej soli. Jakie jest stężenie mieszaniny?'
+    answer: 25%
+    wrong: ['20%', '40%', '15%']
+    explanation: 'Soli jest $10 + 90 = 100$ g w 400 g roztworu. Zwykła średnia 20% jest dobra tylko dla równych mas.'
+
+  - id: solution-concentrations-09
+    level: 3
+    question: 'Stężony kwas solny ma 36,5% $HCl$ (36,5 g/mol) i gęstość 1,2 g/cm³. Jakie ma stężenie molowe?'
+    answer: 12 mol/dm³
+    wrong: ['10 mol/dm³', '8,3 mol/dm³', '1,2 mol/dm³']
+    explanation: '1 dm³ ma masę 1200 g, w tym 438 g $HCl$, a $438 : 36{,}5 = 12$ mol. Wynik 10 pomija gęstość.'
+
+  - id: solution-concentrations-24
+    level: 3
+    question: 'Masz po 100 g roztworu glukozy (180 g/mol) i roztworu $NaCl$ (58,5 g/mol), oba o stężeniu 10%. W którym jest więcej moli rozpuszczonej substancji?'
+    answer: '$NaCl$, bo ma mniejszą masę molową'
+    wrong:
+      - 'glukozy, bo ma większą masę molową'
+      - '$NaCl$, bo ma większą masę molową'
+      - 'w obu tyle samo, bo stężenia są równe'
+    explanation: 'W każdym jest 10 g substancji, a $n = \frac{m}{M}$. Równe stężenia procentowe to równe masy, a nie liczby moli.'
+
+  - id: solution-concentrations-11
+    level: 2
+    question: 'Rozpuszczalność $KNO_3$ to 110 g w 60 °C i 32 g w 20 °C, na 100 g wody. Nasycony roztwór ze 100 g wody ochłodzono z 60 °C do 20 °C. Ile soli wykrystalizowało?'
+    answer: 78 g
+    wrong: ['110 g', '32 g', '142 g']
+    explanation: 'Rozpuszczone zostają tylko 32 g, więc wydziela się $110 - 32 = 78$ g.'
+
+  - id: solution-concentrations-12
+    level: 2
+    question: 'Wodę z jodem wytrząśnięto z heksanem. Heksan zabarwił się na fioletowo, a woda prawie się odbarwiła. Dlaczego?'
+    answer: Jod lepiej rozpuszcza się w heksanie
+    wrong: ['Jod reaguje z heksanem', 'Heksan miesza się z wodą w każdym stosunku', 'Jod jest cięższy od heksanu']
+    explanation: 'To ekstrakcja: substancja przechodzi do rozpuszczalnika, w którym rozpuszcza się lepiej.'
+
+  - id: solution-concentrations-13
+    level: 1
+    question: 'Kropka czarnego tuszu na mokrej bibule rozdzieliła się na kolorowe pasy. Dlaczego?'
+    answer: Barwniki wędrują z różną szybkością
+    wrong: ['Barwniki mają różne temperatury wrzenia', 'Bibuła reaguje z czarnym barwnikiem', 'Woda rozkłada barwnik na pierwiastki']
+    explanation: 'To chromatografia. Jedne barwniki mocniej trzymają się bibuły, a inne łatwiej płyną z wodą.'
+
+  - id: solution-concentrations-14
+    level: 1
+    question: 'Zaparzasz herbatę z liści. Jaką metodą wydobywasz z nich barwniki i aromat?'
+    answer: ekstrakcją
+    wrong: ['destylacją', 'krystalizacją', 'sedymentacją']
+    explanation: 'Gorąca woda rozpuszcza wybrane składniki, a reszta liści zostaje.'
+
+  - id: solution-concentrations-15
+    level: 2
+    question: 'Jak odzyskać suchą sól z mieszaniny soli i piasku?'
+    answer: 'rozpuścić, przesączyć, odparować'
+    wrong: ['przesączyć, rozpuścić, odparować', 'rozpuścić, odparować, przesączyć', 'odparować, przesączyć, rozpuścić']
+    explanation: 'Woda rozpuszcza tylko sól. Na sączku zostaje piasek, a z przesączu odparowujemy wodę.'
+
+  - id: solution-concentrations-16
+    level: 1
+    question: 'Etanol wrze w 78 °C i miesza się z wodą w każdym stosunku. Jak oddzielić większość etanolu od wody?'
+    answer: destylacją
+    wrong: ['sączeniem', 'dekantacją', 'krystalizacją']
+    explanation: 'Etanol paruje wcześniej niż woda. Sączenie i dekantacja działają tylko na mieszaniny niejednorodne.'
+
+  - id: solution-concentrations-17
+    level: 3
+    question: 'Ile roztworu kwasu o stężeniu 5 mol/dm³ trzeba wziąć, żeby po rozcieńczeniu mieć 500 cm³ roztworu 0,2 mol/dm³?'
+    answer: 20 cm³
+    wrong: ['50 cm³', '100 cm³', '25 cm³']
+    explanation: 'Potrzeba $0{,}2 \cdot 0{,}5 = 0{,}1$ mol, a $0{,}1 : 5 = 0{,}02$ dm³, czyli 20 cm³.'
+
+  - id: solution-concentrations-18
+    level: 2
+    question: 'Jakie jest stężenie jonów $Cl^-$ w roztworze $CaCl_2$ o stężeniu 0,2 mol/dm³?'
+    answer: 0,4 mol/dm³
+    wrong: ['0,2 mol/dm³', '0,1 mol/dm³', '0,6 mol/dm³']
+    explanation: 'Z każdego mola $CaCl_2$ powstają 2 mol jonów $Cl^-$. Wszystkich jonów razem jest 0,6 mol/dm³.'
+
+  - id: solution-concentrations-19
+    level: 3
+    question: '25 g $CuSO_4 \cdot 5H_2O$ (250 g/mol) rozpuszczono i dopełniono wodą do 100 cm³. Jakie jest stężenie molowe $CuSO_4$?'
+    answer: 1 mol/dm³
+    wrong: ['0,1 mol/dm³', '5 mol/dm³', '0,25 mol/dm³']
+    explanation: '$25 : 250 = 0{,}1$ mol, a $0{,}1 : 0{,}1 = 1$ mol/dm³. Mol hydratu zawiera 1 mol $CuSO_4$.'
+
+  - id: solution-concentrations-20
+    level: 2
+    question: 'Uczeń liczy mole w 200 cm³ roztworu o stężeniu 0,5 mol/dm³: $n = 0{,}5 \cdot 200 = 100$ mol. Jaki to błąd?'
+    answer: brak zamiany cm³ na dm³
+    wrong: ['mnożenie zamiast dzielenia', 'pominięcie masy molowej', 'pominięcie objętości wody']
+    explanation: 'Ma być $0{,}5 \cdot 0{,}2 = 0{,}1$ mol. Sto moli soli ważyłoby kilka kilogramów.'
+
+  - id: solution-concentrations-21
+    level: 1
+    question: 'Każda kropka to 0,1 mol glukozy. Który roztwór ma największe stężenie molowe?'
+    figure:
+      alt: 'Cztery naczynia. A: 100 cm³, 2 kropki. B: 200 cm³, 3 kropki. C: 400 cm³, 4 kropki. D: 100 cm³, 1 kropka'
+      box: [0, 0, 300, 170]
+      draw:
+        - { line: [[8, 22], [68, 22], [68, 52], [8, 52], [8, 22]] }
+        - { text: [38, 66], is: 'A' }
+        - { text: [38, 8], is: '100 cm³' }
+        - { dot: [26, 37] }
+        - { dot: [50, 37] }
+        - { line: [[83, 22], [143, 22], [143, 82], [83, 82], [83, 22]] }
+        - { text: [113, 96], is: 'B' }
+        - { text: [113, 8], is: '200 cm³' }
+        - { dot: [99, 40] }
+        - { dot: [126, 50] }
+        - { dot: [103, 67] }
+        - { line: [[158, 22], [218, 22], [218, 142], [158, 142], [158, 22]] }
+        - { text: [188, 156], is: 'C' }
+        - { text: [188, 8], is: '400 cm³' }
+        - { dot: [173, 42] }
+        - { dot: [202, 72] }
+        - { dot: [176, 97] }
+        - { dot: [198, 127] }
+        - { line: [[233, 22], [293, 22], [293, 52], [233, 52], [233, 22]] }
+        - { text: [263, 66], is: 'D' }
+        - { text: [263, 8], is: '100 cm³' }
+        - { dot: [263, 37] }
+    answer: 'roztwór A'
+    wrong: ['roztwór B', 'roztwór C', 'roztwór D']
+    explanation: 'Mole dzielisz przez objętość: A ma $0{,}2 : 0{,}1 = 2$ mol/dm³, B 1,5, a C i D po 1 mol/dm³. Najwięcej kropek nie znaczy największe stężenie.'
+
+  - id: solution-concentrations-22
+    level: 2
+    question: 'Wykres pokazuje rozpuszczalność soli w 100 g wody. Jakie stężenie procentowe ma roztwór nasycony w 60 °C?'
+    figure:
+      alt: 'Rosnąca krzywa rozpuszczalności soli w 100 g wody: 30 g w 20 stopniach, 60 g w 40, 100 g w 60, 150 g w 80'
+      box: [0, 0, 80, 160]
+      ratio: 0.49
+      axes: ['°C', 'g']
+      step: [20, 20]
+      draw:
+        - { line: [[0, 14], [10, 21], [20, 30], [30, 43], [40, 60], [50, 79], [60, 100], [70, 124], [80, 150]], tone: accent }
+    answer: '50%'
+    wrong: ['100%', '60%', '30%']
+    explanation: 'W 60 °C na 100 g wody przypada 100 g soli. Roztwór waży 200 g, więc $\frac{100}{200} \cdot 100\% = 50\%$.'
+
+generators:
+  - id: dilution
+    params: { c: [1, 6], f: [2, 6], v: [1, 6] }
+    compute: { a: c*f, V: 10*v, W: V*f }
+    question: '**<V> cm³** roztworu o stężeniu **<a> mol/dm³** rozcieńczono wodą do objętości **<W> cm³**. Jakie jest nowe stężenie?'
+    answer: c
+    wrong: [a, a*f, c + 1, a - c, c + 2]
+    option: <value> mol/dm³
+    explanation: 'Objętość wzrosła <f> razy, więc stężenie zmalało <f> razy: $<a> : <f> = <c>$ mol/dm³.'
+
+  - id: mass-for-solution
+    params: { c: [1, 5], k: [2, 9] }
+    variants:
+      - { F: NaOH, M: '40' }
+      - { F: CuSO_4, M: '160' }
+      - { F: KHCO_3, M: '100' }
+      - { F: MgSO_4, M: '120' }
+      - { F: NaHSO_4, M: '120' }
+      - { F: CaBr_2, M: '200' }
+    compute: { V: 100*k, g: M*c, h: g/10, m: h*k }
+    question: 'Ile gramów $<F>$ (<M> g/mol) potrzeba na **<V> cm³** roztworu o stężeniu **<c> mol/dm³**?'
+    answer: m
+    wrong: [g, g*k, h, m + h, m - h]
+    option: <value> g
+    explanation: 'Na 1 dm³ potrzeba $<c> \cdot <M> = <g>$ g, a na 100 cm³ <h> g. Na <V> cm³ to $<k> \cdot <h> = <m>$ g.'
+
+  - id: percent-dilution
+    params: { p: [2, 15], f: [2, 4], k: [1, 5] }
+    compute: { a: p*f, m: 100*k, d: m*(f - 1), M: m*f, s: a*k }
+    question: 'Do **<m> g** roztworu soli o stężeniu **<a>%** dolano **<d> g** wody. Jakie jest nowe stężenie?'
+    answer: p
+    wrong: [a, a - p, p + 1, p + 3, 2*p + 1]
+    option: <value>%
+    explanation: 'Soli jest <s> g, a roztworu $<m> + <d> = <M>$ g, więc stężenie wynosi $\frac{<s>}{<M>} = <p>\%$.'

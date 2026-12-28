@@ -1,0 +1,377 @@
+title: Kryptografia
+description: Szyfry, klucz publiczny, funkcja skrótu i podpis elektroniczny.
+icon: 🗝️
+requires: [computational-thinking, data-security]
+
+examples:
+  - title: Szyfr Vigenère'a
+    for: [cryptography-01, cryptography-23, cryptography-caesar-wrap, cryptography-caesar-decrypt]
+    problem: Zaszyfruj KOT kluczem BAC. Litera klucza mówi, o ile przesunąć literę tekstu. A to 0, B to 1, C to 2.
+    steps:
+      - K przesuwamy o 1 i mamy L.
+      - O przesuwamy o 0, więc zostaje O.
+      - T przesuwamy o 2 i mamy V. Szyfrogram to LOV.
+    try:
+      problem: Zaszyfruj tak samo DOM kluczem CBA.
+      steps:
+        - D przesunięte o 2 to F, a O przesunięte o 1 to P.
+        - M przesuwamy o 0, więc szyfrogram kończy się literą $\boxed{?}$
+      answer: M
+      wrong:
+        - N
+        - O
+        - L
+      explanation: Litera A w kluczu to przesunięcie o 0, więc szyfrogram to FPM.
+
+  - title: Kto używa którego klucza
+    for: [cryptography-05, cryptography-06, cryptography-27]
+    problem: Ola chce wysłać Janowi tajną wiadomość. Każde z nich ma parę kluczy, publiczny i prywatny. Jak to zrobić?
+    steps:
+      - Ola bierze klucz publiczny Jana. Może go znać każdy.
+      - Ola szyfruje nim wiadomość.
+      - Jan odszyfrowuje ją swoim kluczem prywatnym. Nikt inny go nie ma.
+    try:
+      problem: Trzy osoby mają po jednej parze kluczy. Ile kluczy trzeba utrzymać w tajemnicy?
+      steps:
+        - Każda osoba ma klucz publiczny i prywatny, razem jest ich 6.
+        - Tajne są tylko prywatne, czyli $\boxed{?}$
+      answer: '3'
+      wrong:
+        - '6'
+        - '2'
+        - '1'
+      explanation: Klucze publiczne można rozdawać. Tajny jest jeden klucz każdej osoby.
+
+tasks:
+  - id: cryptography-01
+    level: 1
+    question: Szyfr Cezara działa na 26 literach. Ile kluczy musi najwyżej sprawdzić ktoś, kto chce go złamać?
+    answer: '25'
+    wrong:
+      - '13'
+      - '676'
+      - '52'
+    explanation: Przesunięcie o 26 nic nie zmienia, więc zostaje 25 kluczy. Komputer sprawdzi je w ułamku sekundy.
+
+  - id: cryptography-26
+    level: 2
+    question: 'Szyfr zamienia każdą literę zawsze na tę samą inną, według losowej tabeli. Kluczy są biliony bilionów, a mimo to długi tekst łatwo złamać. Jak?'
+    answer: 'licząc, jak często występują litery'
+    wrong:
+      - 'sprawdzając po kolei 25 przesunięć'
+      - 'rozkładając klucz na czynniki pierwsze'
+      - 'porównując skróty SHA-256 liter'
+    explanation: 'Najczęstsza litera szyfrogramu odpowiada zwykle najczęstszej literze języka. 25 przesunięć wystarcza tylko w szyfrze Cezara.'
+
+  - id: cryptography-03
+    level: 2
+    question: |-
+      Szyfr przestawieniowy: piszesz KRYPTO w wierszach po 2 litery i czytasz kolumnami. Co powstanie?
+      KR
+      YP
+      TO
+    answer: KYTRPO
+    wrong:
+      - OTPYRK
+      - RPOKYT
+      - KRYPTO
+    explanation: Najpierw pierwsza kolumna, czyli KYT, potem druga, czyli RPO. Litery się nie zmieniają, tylko ich kolejność.
+
+  - id: cryptography-04
+    level: 2
+    question: Szyfrujesz bity wiadomości kluczem przez XOR (1, gdy bity są różne). Wiadomość to 1011, klucz 0110. Jaki jest szyfrogram?
+    answer: '1101'
+    wrong:
+      - '1111'
+      - '0010'
+      - '0100'
+    explanation: Porównujemy bity parami. Drugi XOR z tym samym kluczem przywraca wiadomość.
+
+  - id: cryptography-05
+    level: 1
+    question: Anna chce wysłać Bartkowi plik, którego nikt inny nie odczyta. Którym kluczem go zaszyfruje?
+    answer: publicznym Bartka
+    wrong:
+      - prywatnym Bartka
+      - publicznym Anny
+      - prywatnym Anny
+    explanation: Odszyfruje go tylko klucz prywatny Bartka. Anna go nie zna i nie powinna znać.
+
+  - id: cryptography-06
+    level: 1
+    question: Anna podpisuje umowę elektronicznie. Którego klucza używa?
+    answer: swojego prywatnego
+    wrong:
+      - swojego publicznego
+      - publicznego odbiorcy
+      - prywatnego odbiorcy
+    explanation: Klucz prywatny ma tylko ona, więc nikt inny nie złoży takiego podpisu.
+
+  - id: cryptography-07
+    level: 2
+    question: Dostajesz dokument podpisany elektronicznie przez Annę. Czego potrzebujesz, żeby sprawdzić podpis?
+    answer: klucza publicznego Anny
+    wrong:
+      - klucza prywatnego Anny
+      - swojego klucza prywatnego
+      - hasła Anny do poczty
+    explanation: Podpis złożony kluczem prywatnym sprawdza się pasującym kluczem publicznym, dostępnym dla każdego.
+
+  - id: cryptography-08
+    level: 2
+    question: Po podpisaniu umowy ktoś zmienił w pliku kwotę 1000 na 9000. Co wykaże sprawdzenie podpisu?
+    answer: Podpis jest nieprawidłowy
+    wrong:
+      - Podpis jest ważny, ale z inną datą
+      - Podpis należy teraz do osoby, która zmieniła plik
+      - Podpis jest ważny, bo nikt go nie ruszał
+    explanation: Podpis zależy od skrótu dokumentu. Każda zmiana daje inny skrót, więc przestaje on pasować.
+
+  - id: cryptography-09
+    level: 3
+    question: Przy podpisywaniu dużego pliku program podpisuje jego skrót, a nie cały plik. Dlaczego?
+    answer: Szyfry asymetryczne są powolne
+    wrong:
+      - Skrót ukrywa treść pliku przed odbiorcą
+      - Skrót da się później zamienić w plik
+      - Pliku nie wolno czytać przed podpisaniem
+    explanation: Skrót ma stałą, małą długość, np. 256 bitów. Sam plik wysyła się obok i odbiorca może go przeczytać.
+
+  - id: cryptography-10
+    level: 1
+    question: Producent podaje skrót SHA-256 instalatora. Skrót pobranego pliku różni się jedną cyfrą. Co to znaczy?
+    answer: Plik jest inny niż oryginał
+    wrong:
+      - Plik jest dobry, bo różnica jest mała
+      - Plik ma wirusa w ostatnim bajcie
+      - Producent używa innego systemu
+    explanation: Nawet jeden zmieniony bit daje zupełnie inny skrót, więc skróty muszą być identyczne. Taki plik lepiej usunąć.
+
+  - id: cryptography-11
+    level: 2
+    question: Dlaczego serwis przechowuje skrót hasła, a nie zaszyfrowane hasło?
+    answer: Skrótu nie da się odwrócić żadnym kluczem
+    wrong:
+      - Skrót jest zawsze krótszy od hasła
+      - Skrót można odczytać bez klucza
+      - Skrót zmienia się przy każdym logowaniu
+    explanation: Zaszyfrowane hasła odczyta każdy, kto ukradnie klucz. Przy logowaniu serwis porównuje skróty.
+
+  - id: cryptography-12
+    level: 3
+    question: W bazie dwie osoby mają to samo hasło, ale ich skróty są różne. Co to sprawiło?
+    answer: losowa sól dodana do każdego hasła
+    wrong:
+      - różna długość loginów obu osób
+      - błąd funkcji skrótu, który trzeba naprawić
+      - użycie klucza publicznego każdej osoby
+    explanation: Sól jest inna dla każdego konta, więc nie da się użyć gotowych tabel skrótów ani złamać wielu haseł naraz.
+
+  - id: cryptography-13
+    level: 2
+    question: Skąd przeglądarka wie, że klucz publiczny naprawdę należy do banku, a nie do oszusta?
+    answer: z certyfikatu podpisanego przez zaufany urząd
+    wrong:
+      - z logo banku widocznego na stronie
+      - z długości klucza, bo oszuści mają krótsze
+      - z listy haseł zapisanych w przeglądarce
+    explanation: Urząd certyfikacji sprawdza właściciela domeny i podpisuje jego klucz. Przeglądarka ma listę zaufanych urzędów.
+
+  - id: cryptography-14
+    level: 3
+    question: Ola i Jan wymieniają klucze publiczne przez zwykły czat. Ktoś w środku podmienia oba klucze na swoje. Co może zrobić?
+    answer: czytać i zmieniać ich wiadomości
+    wrong:
+      - tylko zobaczyć, kiedy piszą
+      - tylko opóźniać wiadomości
+      - nic, bo klucze publiczne są jawne
+    explanation: To atak „człowiek pośrodku”. Klucz może być jawny, ale trzeba sprawdzić, czyj jest, np. porównując jego odcisk osobiście.
+
+  - id: cryptography-15
+    level: 2
+    question: HTTPS używa kryptografii asymetrycznej tylko na początku połączenia. Co dzieje się potem?
+    answer: Dane szyfruje wspólny klucz symetryczny
+    wrong:
+      - Dane są wysyłane już bez szyfrowania
+      - Każdy pakiet ma nowy certyfikat
+      - Dane szyfruje klucz prywatny serwera
+    explanation: Asymetrycznie ustala się wspólny klucz, a szyfrowanie symetryczne jest dużo szybsze.
+
+  - id: cryptography-16
+    level: 3
+    question: W RSA kluczem publicznym jest e = 3 i n = 33. Szyfrogram to reszta z dzielenia m · m · m przez 33. Jaki jest szyfrogram dla m = 5?
+    answer: '26'
+    wrong:
+      - '15'
+      - '125'
+      - '3'
+    explanation: 5 · 5 · 5 = 125, a 125 = 3 · 33 + 26. Prawdziwe klucze mają setki cyfr.
+
+  - id: cryptography-17
+    level: 3
+    question: Na czym opiera się bezpieczeństwo RSA?
+    answer: Trudno rozłożyć ogromną liczbę na czynniki
+    wrong:
+      - Trudno pomnożyć dwie bardzo duże liczby pierwsze
+      - Nikt poza autorami nie zna tego algorytmu
+      - Klucz publiczny jest wysyłany tylko raz
+    explanation: Algorytm jest jawny, a mnożenie szybkie. Odwrotna operacja dla dobrze dobranego klucza trwałaby za długo.
+
+  - id: cryptography-18
+    level: 1
+    question: Które logowanie używa dwóch różnych rodzajów składników?
+    answer: hasło i kod z telefonu
+    wrong:
+      - hasło i PIN
+      - odcisk palca i skan twarzy
+      - hasło i imię psa
+    explanation: Hasło to coś, co wiesz, a telefon to coś, co masz. Hasło, PIN i imię psa to ten sam rodzaj.
+
+  - id: cryptography-19
+    level: 2
+    question: Wysyłasz e-mail podpisany elektronicznie, ale nieszyfrowany. Kto może go przeczytać po drodze?
+    answer: każdy, kto przechwyci wiadomość
+    wrong:
+      - tylko osoba z twoim kluczem prywatnym
+      - wyłącznie odbiorca, bo podpis chroni treść
+      - nikt, dopóki podpis jest ważny
+    explanation: Podpis potwierdza autora i brak zmian, ale nie ukrywa treści. Do tego służy szyfrowanie.
+
+  - id: cryptography-20
+    level: 2
+    question: Umowa z prywatną firmą wymaga formy pisemnej, a chcesz ją zawrzeć przez Internet. Który podpis ma tu moc podpisu odręcznego?
+    answer: kwalifikowany podpis elektroniczny
+    wrong:
+      - podpis zaufany z profilu zaufanego
+      - skan odręcznego podpisu
+      - imię i nazwisko pod e-mailem
+    explanation: Tylko podpis kwalifikowany jest zawsze równy odręcznemu. Zaufany działa przede wszystkim w kontaktach z urzędami.
+
+  - id: cryptography-21
+    level: 2
+    question: Komunikator szyfruje rozmowy od końca do końca. Czy jego operator może przeczytać treść z serwera?
+    answer: Nie, bo klucze są tylko w telefonach
+    wrong:
+      - Tak, bo serwer musi odszyfrować każdą wiadomość
+      - Tak, ale tylko w ciągu pierwszej godziny
+      - Nie, bo wiadomości omijają serwer
+    explanation: Serwer przekazuje szyfrogram, którego nie umie odczytać. Operator nadal może wiedzieć, kto i kiedy pisze.
+
+  - id: cryptography-22
+    level: 1
+    question: Wyciekł klucz prywatny, którym firma podpisuje dokumenty. Co powinna zrobić najpierw?
+    answer: unieważnić certyfikat tego klucza
+    wrong:
+      - zmienić nazwę pliku z tym kluczem
+      - zaszyfrować klucz publiczny
+      - podpisać stare dokumenty jeszcze raz
+    explanation: Od tej chwili ktoś obcy może podpisywać się jako firma. Unieważnienie ostrzega wszystkich, którzy sprawdzają podpis.
+
+  - id: cryptography-23
+    level: 2
+    question: 'Tekst zaszyfrowano szyfrem Cezara (alfabet A-Z). Diagram pokazuje liczbę liter w szyfrogramie. W oryginale najczęstsza była litera E. Jaki był klucz?'
+    figure:
+      alt: 'Diagram słupkowy liczby liter w szyfrogramie: E 4, F 2, G 5, H 9, I 3, J 6'
+      box: [0, 0, 6, 10]
+      ratio: 0.55
+      axes: ['', liczba]
+      step: [1, 1]
+      draw:
+        - { bars: { E: 4, F: 2, G: 5, H: 9, I: 3, J: 6 }, tone: accent }
+    answer: '3'
+    wrong: ['7', '4', '9']
+    explanation: 'Najwyższy słupek ma H, więc E zamieniło się w H, a to przesunięcie o 3. Klucz 7 pasowałby, gdyby najczęstsza była litera A.'
+
+  - id: cryptography-24
+    level: 2
+    question: 'Wiadomość wpisano wierszami, a czytano kolumnami. Liczby nad tabelą mówią, w jakiej kolejności. Co powstało?'
+    figure:
+      alt: 'Tabela 3 na 3. Wiersze: S Z K, O L A, D O M. Nad kolumnami stoją numery: 2, 3, 1'
+      box: [-2, 0, 6.8, 4.4]
+      draw:
+        - { line: [[0, 0], [4.8, 0], [4.8, 1.2], [0, 1.2], [0, 2.4], [4.8, 2.4], [4.8, 3.6], [0, 3.6]], tone: muted }
+        - { line: [[0, 0], [0, 3.6], [1.6, 3.6], [1.6, 0], [3.2, 0], [3.2, 3.6], [4.8, 3.6], [4.8, 0]], tone: muted }
+        - { text: [0.8, 4.05], is: '2' }
+        - { text: [2.4, 4.05], is: '3' }
+        - { text: [4, 4.05], is: '1' }
+        - { text: [0.8, 3], is: S }
+        - { text: [2.4, 3], is: Z }
+        - { text: [4, 3], is: K }
+        - { text: [0.8, 1.8], is: O }
+        - { text: [2.4, 1.8], is: L }
+        - { text: [4, 1.8], is: A }
+        - { text: [0.8, 0.6], is: D }
+        - { text: [2.4, 0.6], is: O }
+        - { text: [4, 0.6], is: M }
+    answer: KAMSODZLO
+    wrong: [SZKOLADOM, SODZLOKAM, ZLOKAMSOD]
+    explanation: 'Pierwsza jest kolumna z numerem 1, czyli KAM, potem SOD i ZLO. ZLOKAMSOD wyjdzie, gdy numery potraktujesz jak spis kolumn.'
+
+  - id: cryptography-25
+    level: 3
+    question: 'A, B, C i D to skróty czterech plików. Każdy wyższy węzeł to skrót z dwóch węzłów pod nim. Ktoś zmienił plik ze skrótem C. Które skróty się zmienią?'
+    figure:
+      alt: 'Drzewo skrótów. Na górze G, pod nim E i F. Pod E są A i B, a pod F są C i D'
+      box: [0, 0.4, 10, 5.6]
+      draw:
+        - { line: [[4.58, 4.65], [3.02, 3.35]] }
+        - { line: [[5.42, 4.65], [6.98, 3.35]] }
+        - { line: [[2.28, 2.55], [1.52, 1.45]] }
+        - { line: [[2.92, 2.55], [3.68, 1.45]] }
+        - { line: [[7.08, 2.55], [6.32, 1.45]] }
+        - { line: [[7.72, 2.55], [8.48, 1.45]] }
+        - { circle: [5, 5, 0.55] }
+        - { text: [5, 5], is: G }
+        - { circle: [2.6, 3, 0.55] }
+        - { text: [2.6, 3], is: E }
+        - { circle: [7.4, 3, 0.55] }
+        - { text: [7.4, 3], is: F }
+        - { circle: [1.2, 1, 0.55] }
+        - { text: [1.2, 1], is: A }
+        - { circle: [4, 1, 0.55] }
+        - { text: [4, 1], is: B }
+        - { circle: [6, 1, 0.55] }
+        - { text: [6, 1], is: C }
+        - { circle: [8.8, 1, 0.55] }
+        - { text: [8.8, 1], is: D }
+    answer: 'C, F i G'
+    wrong: [tylko C, 'C, D, F i G', C i F]
+    explanation: 'Zmiana idzie w górę: C wpływa na F, a F na G. Dlatego sam skrót G wystarczy, żeby zauważyć zmianę w dowolnym pliku.'
+
+  - id: cryptography-27
+    level: 2
+    question: 'Anna podpisuje elektronicznie plik dla Bartka. Ułóż, co dzieje się po kolei.'
+    order:
+      - 'program Anny oblicza skrót pliku'
+      - 'klucz prywatny Anny tworzy podpis skrótu'
+      - 'Bartek dostaje plik z podpisem'
+      - 'klucz publiczny Anny sprawdza podpis'
+    explanation: 'Podpis powstaje ze skrótu i klucza prywatnego. Sprawdzić go może każdy, kto ma klucz publiczny Anny.'
+
+generators:
+  - id: cryptography-caesar-wrap
+    params: {k: [4, 13], r: [0, 3]}
+    compute: {x: 26 - k + r, s: 26 + r}
+    question: Litery A-Z mają numery od 0 do 25. Szyfr Cezara przesuwa je o <k>. Jaki numer ma po zaszyfrowaniu litera o numerze <x>?
+    answer: r
+    wrong: [s, r + 1, x - k, '25', r + 2]
+    option: <value>
+    explanation: <x> + <k> = <s>, a po 25 liczymy znowu od 0. Zostaje <s> - 26 = <r>.
+
+  - id: cryptography-caesar-decrypt
+    params: {k: [5, 14], y: [0, 4]}
+    compute: {s: y - k, w: y - k + 26}
+    question: Litery A-Z mają numery od 0 do 25. Szyfr Cezara przesunął je o <k> i powstała litera o numerze <y>. Jaki numer miała przed zaszyfrowaniem?
+    answer: w
+    wrong: [y + k, k - y, w - 1, w + 1, w - 2]
+    option: <value>
+    explanation: 'Cofamy się o <k>: <y> - <k> = <s>. Wynik jest ujemny, więc dodajemy 26 i mamy <w>.'
+
+  - id: cryptography-shared-keys
+    params: {n: [4, 40]}
+    compute: {w: n*2, s: n*(n - 1)/2}
+    question: 'Każda para osób potrzebuje osobnego tajnego klucza symetrycznego, co razem daje tyle kluczy: <s>. Osób jest <n>. Ile kluczy będzie łącznie, jeśli zamiast tego każda osoba dostanie jedną parę, klucz publiczny i prywatny?'
+    answer: w
+    wrong: [n, n*(n - 1), n*n, 2*n + 2, 2*n - 1]
+    option: <value>
+    explanation: 'Wystarczą dwa klucze na osobę, czyli 2 · <n> = <w>. Tajna jest tylko połowa z nich.'

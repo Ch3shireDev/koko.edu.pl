@@ -1,0 +1,319 @@
+title: Bezpieczeństwo danych
+description: Hasła, kopie zapasowe, szyfrowanie, RODO i prawo autorskie.
+icon: 🔐
+requires: [systems-internet]
+
+examples:
+  - title: Siła hasła
+    for: [data-security-03, data-security-pin]
+    problem: Ile jest różnych PIN-ów złożonych z 4 cyfr?
+    steps:
+      - Na każdym miejscu może stać jedna z 10 cyfr.
+      - 'Mnożymy możliwości: $10 \cdot 10 \cdot 10 \cdot 10 = 10\,000$.'
+      - Każda dodatkowa cyfra zwiększa ten wynik 10 razy.
+    try:
+      problem: Hasło ma 3 znaki, a każdy to jedna z liter A, B, C, D, E. Ile jest takich haseł?
+      steps:
+        - Na każdym z 3 miejsc jest 5 możliwości.
+        - $5 \cdot 5 \cdot 5 = \boxed{?}$
+      answer: '125'
+      wrong:
+        - '15'
+        - '243'
+        - '25'
+      explanation: Możliwości mnożymy, a nie dodajemy. Wynik 243 to $3^5$, czyli zamienione role liczb.
+
+tasks:
+  - id: data-security-01
+    level: 1
+    question: Masz 40 kont i nie zapamiętasz 40 różnych haseł. Co zrobisz?
+    answer: użyjesz menedżera haseł
+    wrong:
+      - ustawisz jedno długie hasło wszędzie
+      - zapiszesz hasła w pliku na pulpicie
+      - dodasz do jednego hasła nazwę serwisu
+    explanation: Menedżer tworzy i szyfruje różne hasła, a ty pamiętasz jedno główne. Wzór z nazwą serwisu łatwo odgadnąć po wycieku.
+
+  - id: data-security-02
+    level: 1
+    question: Atakujący zna tylko twoją datę urodzenia. Który PIN odgadnie najszybciej?
+    answer: '2009'
+    wrong:
+      - '7391'
+      - '5082'
+      - '4617'
+    explanation: Daty urodzenia i rocznice sprawdza się jako pierwsze. Numer 2009 wygląda jak rok.
+
+  - id: data-security-03
+    level: 2
+    question: Hasło składa się z małych liter alfabetu angielskiego (jest ich 26). Wydłużasz je z 8 do 9 losowych liter. Ile razy więcej jest możliwych haseł?
+    answer: '26'
+    wrong:
+      - '9'
+      - '2'
+      - '17'
+    explanation: Nowa litera ma 26 możliwości i każdą można połączyć z każdym starym hasłem. Długość bardzo wzmacnia hasło.
+
+  - id: data-security-04
+    level: 2
+    question: Klikasz „nie pamiętam hasła”, a serwis przysyła ci e-mailem twoje stare hasło. O czym to świadczy?
+    answer: Serwis nie chroni haseł skrótem
+    wrong:
+      - Serwis dobrze szyfruje pocztę
+      - Twoje hasło jest wystarczająco silne
+      - Serwis włączył logowanie dwuetapowe
+    explanation: Ze skrótu nie da się odtworzyć hasła, więc serwis trzyma je w czytelnej postaci. Po wycieku pozna je każdy.
+
+  - id: data-security-05
+    level: 3
+    question: Która druga metoda logowania najlepiej chroni, gdy wejdziesz na fałszywą stronę banku?
+    answer: klucz sprzętowy, który sprawdza adres
+    wrong:
+      - kod z SMS-a wpisywany na stronie
+      - kod z aplikacji przepisywany co 30 s
+      - odpowiedź na pytanie pomocnicze
+    explanation: Kod przepisany na fałszywej stronie oszust od razu wykorzysta. Klucz nie zadziała pod innym adresem.
+
+  - id: data-security-06
+    level: 2
+    question: Ktoś ukradł laptop z hasłem do systemu, ale z nieszyfrowanym dyskiem. Co może zrobić bez znajomości hasła?
+    answer: odczytać dysk w innym komputerze
+    wrong:
+      - zobaczyć tylko nazwę użytkownika
+      - nic, bo hasło chroni pliki
+      - jedynie wyczyścić cały dysk
+    explanation: Hasło do systemu nie szyfruje plików. Chroni dopiero szyfrowanie całego dysku.
+
+  - id: data-security-07
+    level: 1
+    question: Aplikacja „Latarka” prosi o dostęp do kontaktów i SMS-ów. Co zrobisz?
+    answer: odmówisz i poszukasz innej
+    wrong:
+      - zgodzisz się, bo jest darmowa
+      - zgodzisz się tylko na SMS-y
+      - włączysz tryb samolotowy i się zgodzisz
+    explanation: Latarka tych danych nie potrzebuje. Zbędne uprawnienia często służą do zbierania informacji.
+
+  - id: data-security-08
+    level: 2
+    question: Dlaczego do codziennej pracy lepiej używać konta bez uprawnień administratora?
+    answer: Złośliwy program zrobi mniej szkód
+    wrong:
+      - Hasło takiego konta jest dłuższe
+      - Takie konto nie może pobierać plików
+      - System działa wtedy bez aktualizacji
+    explanation: Uruchomiony program ma takie prawa jak ty. Bez praw administratora trudniej mu zmienić system.
+
+  - id: data-security-09
+    level: 2
+    question: Zdjęcia są na laptopie i na dysku zewnętrznym w tej samej szufladzie. Przed czym nadal nie są chronione?
+    answer: przed pożarem mieszkania
+    wrong:
+      - przed awarią dysku w laptopie
+      - przed skasowaniem ich z laptopa
+      - przed zgubieniem samego laptopa
+    explanation: Jedno zdarzenie zniszczy obie kopie. Dlatego co najmniej jedną trzyma się w innym miejscu.
+
+  - id: data-security-10
+    level: 2
+    question: Folder automatycznie synchronizuje się z chmurą. Dlaczego to jeszcze nie jest pełna kopia zapasowa?
+    answer: Usunięcie pliku też się zsynchronizuje
+    wrong:
+      - Chmura przechowuje tylko zdjęcia
+      - Synchronizacja działa tylko raz w roku
+      - Pliki w chmurze tracą jakość
+    explanation: Błąd lub zaszyfrowanie plików przez wirusa przeniesie się do chmury. Kopia powinna przechowywać starsze wersje.
+
+  - id: data-security-11
+    level: 3
+    question: W kawiarni logujesz się przez otwarte Wi-Fi do banku. Adres jest prawdziwy i zaczyna się od https. Co może zobaczyć właściciel sieci?
+    answer: z jakim serwerem się łączysz
+    wrong:
+      - twój login, ale bez hasła
+      - twoje hasło i stan konta
+      - treść stron, ale bez obrazków
+    explanation: HTTPS szyfruje całą treść, ale nie ukrywa adresu serwera, a zwykle także nazwy domeny.
+
+  - id: data-security-12
+    level: 1
+    question: Która informacja pozwala wskazać konkretną osobę, więc jest daną osobową?
+    answer: jan.lis@firma.example
+    wrong:
+      - średni wiek klientów sklepu
+      - liczba osób w klasie 2a
+      - najczęstsze imię w szkole
+    explanation: Adres z imieniem, nazwiskiem i firmą wskazuje jedną osobę. Pozostałe dane opisują całą grupę.
+
+  - id: data-security-13
+    level: 1
+    question: Żeby zapisać się na newsletter, musisz podać PESEL i adres domowy. Którą zasadę RODO to łamie?
+    answer: zbierania tylko potrzebnych danych
+    wrong:
+      - prawa do przenoszenia danych
+      - obowiązku zgłaszania wycieków
+      - prawa do poprawiania danych
+    explanation: Do wysłania newslettera wystarczy e-mail. To zasada minimalizacji danych.
+
+  - id: data-security-14
+    level: 2
+    question: Chcesz się dowiedzieć, jakie informacje ma o tobie sklep internetowy. Z którego prawa skorzystasz?
+    answer: prawa dostępu do danych
+    wrong:
+      - prawa do usunięcia danych
+      - prawa do sprostowania danych
+      - prawa do sprzeciwu
+    explanation: Sklep musi odpowiedzieć i podać kopię danych. Potem możesz żądać poprawienia lub usunięcia.
+
+  - id: data-security-15
+    level: 2
+    question: Ze sklepu wyciekły dane klientów, co grozi kradzieżą tożsamości. Kogo sklep musi zawiadomić w ciągu 72 godzin?
+    answer: Prezesa UODO
+    wrong:
+      - Prezesa GUS
+      - dostawcę internetu
+      - producenta przeglądarki
+    explanation: Wycieki zgłasza się do Urzędu Ochrony Danych Osobowych. Przy dużym ryzyku sklep informuje też klientów.
+
+  - id: data-security-16
+    level: 3
+    question: Firma publikuje dane pacjentów bez nazwisk, ale z kodem pocztowym, dokładną datą urodzenia i płcią. Jakie jest zagrożenie?
+    answer: Te dane razem mogą wskazać jedną osobę
+    wrong:
+      - Żadne, bo bez nazwisk dane są zawsze anonimowe
+      - Dane zajmą więcej miejsca niż z nazwiskami
+      - Pacjenci stracą prawo do leczenia w tym mieście
+    explanation: Taki zestaw często pasuje tylko do jednej osoby. Wystarczy połączyć go z inną bazą, w której są nazwiska.
+
+  - id: data-security-17
+    level: 2
+    question: Autor sprzedał wydawnictwu prawa majątkowe do książki. Czy wydawnictwo może wydać ją pod cudzym nazwiskiem?
+    answer: Nie, prawa do autorstwa nie da się sprzedać
+    wrong:
+      - Tak, bo kupiło wszystkie prawa do tej książki
+      - Tak, jeśli zmieni tytuł i okładkę
+      - Nie, bo sprzedaż praw do książki jest zakazana
+    explanation: Prawa osobiste, w tym prawo do autorstwa, są niezbywalne. Sprzedać można prawa majątkowe.
+
+  - id: data-security-18
+    level: 3
+    question: Autor zmarł w 1960 roku. Prawa majątkowe trwają 70 lat, licząc od końca roku śmierci. Od początku którego roku można swobodnie wydawać jego książki?
+    answer: '2031'
+    wrong:
+      - '2030'
+      - '2010'
+      - '2061'
+    explanation: 70 lat mija z końcem 2030 roku, więc książki są w domenie publicznej od 1 stycznia 2031.
+
+  - id: data-security-19
+    level: 3
+    question: Dozwolony użytek osobisty pozwala skopiować część utworów dla rodziny. Czego nie obejmuje?
+    answer: programów komputerowych
+    wrong:
+      - piosenek z kupionej płyty
+      - filmu nagranego z telewizji
+      - artykułów z gazety
+    explanation: Ustawa wyłącza z tego programy komputerowe. O kopiowaniu programu decyduje licencja.
+
+  - id: data-security-20
+    level: 2
+    question: Ktoś pobiera nowy film przez program typu torrent i twierdzi, że „tylko ściąga”. Co pomija?
+    answer: Program zwykle wysyła też fragmenty innym
+    wrong:
+      - Film pobrany w ten sposób kasuje się po obejrzeniu
+      - Torrent służy tylko do pobierania programów
+      - Pobieranie działa tylko z serwera wytwórni
+    explanation: Udostępnianie filmu bez zgody to rozpowszechnianie, za które grozi odpowiedzialność karna i odszkodowanie.
+
+  - id: data-security-21
+    level: 1
+    question: Kolega instaluje płatny program z „crackiem” z forum. Co grozi jemu samemu, poza złamaniem prawa?
+    answer: złośliwy kod i brak aktualizacji
+    wrong:
+      - szybsze zużycie klawiatury i myszy
+      - utrata praw do własnych dokumentów
+      - wyższe opłaty za prąd i łącze
+    explanation: Crack uruchamia obcy kod, często z prawami administratora. Program bez aktualizacji zostaje z lukami.
+
+  - id: data-security-22
+    level: 2
+    question: 'W niedzielę powstaje pełna kopia, a potem codziennie tylko kopia zmian. Strzałka wskazuje kopię, od której liczono zmiany. W czwartek rano pada dysk. Które kopie są potrzebne do odtworzenia danych?'
+    figure:
+      alt: 'Cztery kopie: niedziela, poniedziałek, wtorek, środa. Od poniedziałku, wtorku i środy strzałki prowadzą prosto do niedzieli'
+      box: [0, 0, 9.8, 3.3]
+      draw:
+        - { line: [[0.4, 0.1], [2, 0.1], [2, 1.1], [0.4, 1.1], [0.4, 0.1]] }
+        - { text: [1.2, 0.6], is: ndz. }
+        - { line: [[2.9, 0.1], [4.5, 0.1], [4.5, 1.1], [2.9, 1.1], [2.9, 0.1]] }
+        - { text: [3.7, 0.6], is: pon. }
+        - { line: [[5.4, 0.1], [7, 0.1], [7, 1.1], [5.4, 1.1], [5.4, 0.1]] }
+        - { text: [6.2, 0.6], is: wt. }
+        - { line: [[7.9, 0.1], [9.5, 0.1], [9.5, 1.1], [7.9, 1.1], [7.9, 0.1]] }
+        - { text: [8.7, 0.6], is: śr. }
+        - { line: [[3.7, 1.1], [3.7, 1.8], [1.7, 1.8], [1.7, 1.12]], arrow: true }
+        - { line: [[6.2, 1.1], [6.2, 2.5], [1.2, 2.5], [1.2, 1.12]], arrow: true }
+        - { line: [[8.7, 1.1], [8.7, 3.2], [0.7, 3.2], [0.7, 1.12]], arrow: true }
+    answer: z niedzieli i ze środy
+    wrong: [tylko ze środy, tylko z niedzieli, wszystkie cztery]
+    explanation: 'Kopia ze środy ma wszystkie zmiany od niedzieli, więc poniedziałek i wtorek są zbędne. Same zmiany bez pełnej kopii nie wystarczą.'
+
+  - id: data-security-23
+    level: 2
+    question: 'W niedzielę powstaje pełna kopia, a potem codziennie tylko kopia zmian. Strzałka wskazuje kopię, od której liczono zmiany. W czwartek rano pada dysk. Które kopie są potrzebne do odtworzenia danych?'
+    figure:
+      alt: 'Cztery kopie: niedziela, poniedziałek, wtorek, środa. Strzałki prowadzą od środy do wtorku, od wtorku do poniedziałku i od poniedziałku do niedzieli'
+      box: [0, 0, 9.8, 1.2]
+      draw:
+        - { line: [[0.4, 0.1], [2, 0.1], [2, 1.1], [0.4, 1.1], [0.4, 0.1]] }
+        - { text: [1.2, 0.6], is: ndz. }
+        - { line: [[2.9, 0.1], [4.5, 0.1], [4.5, 1.1], [2.9, 1.1], [2.9, 0.1]] }
+        - { text: [3.7, 0.6], is: pon. }
+        - { line: [[5.4, 0.1], [7, 0.1], [7, 1.1], [5.4, 1.1], [5.4, 0.1]] }
+        - { text: [6.2, 0.6], is: wt. }
+        - { line: [[7.9, 0.1], [9.5, 0.1], [9.5, 1.1], [7.9, 1.1], [7.9, 0.1]] }
+        - { text: [8.7, 0.6], is: śr. }
+        - { line: [[2.9, 0.6], [2.03, 0.6]], arrow: true }
+        - { line: [[5.4, 0.6], [4.53, 0.6]], arrow: true }
+        - { line: [[7.9, 0.6], [7.03, 0.6]], arrow: true }
+    answer: wszystkie cztery
+    wrong: [tylko ze środy, tylko z niedzieli, z niedzieli i ze środy]
+    explanation: Każda kopia ma tylko zmiany z jednego dnia. Bez wtorku lub poniedziałku część zmian by przepadła.
+
+  - id: data-security-24
+    level: 1
+    question: 'Złośliwy program po cichu zapisuje każdy naciśnięty klawisz i wysyła zapis oszustowi. Jak się nazywa?'
+    answer: 'keylogger'
+    wrong: ['ransomware', 'firewall', 'adware']
+    explanation: 'Tak wyciekają hasła. Ransomware szyfruje pliki dla okupu, adware pokazuje reklamy, a firewall to zapora, która chroni.'
+
+  - id: data-security-25
+    level: 2
+    question: 'Na komputerze w bibliotece może działać keylogger. Co najlepiej ochroni twoje konto, jeśli musisz się na nim zalogować?'
+    answer: 'jednorazowy kod z telefonu przy logowaniu'
+    wrong: ['dłuższe hasło ze znakami specjalnymi', 'wyczyszczenie historii przeglądarki', 'tryb incognito w przeglądarce']
+    explanation: 'Keylogger zapisze każde hasło, nawet bardzo długie. Jednorazowy kod przestaje działać po użyciu.'
+
+generators:
+  - id: data-security-backup
+    params: {f: [20, 90], d: [2, 9]}
+    compute: {p: 6*d, w: f + 6*d}
+    question: W niedzielę robisz pełną kopię danych, która zajmuje <f> GB. Od poniedziałku do soboty zapisujesz tylko zmiany, po <d> GB dziennie. Ile GB zajmą kopie z całego tygodnia?
+    answer: w
+    wrong: [7*f, f + 7*d, f + d, 6*d, 7*f + 6*d, f + 5*d]
+    option: <value> GB
+    explanation: 'Sześć kopii przyrostowych to 6 · <d> = <p> GB. Razem z pełną: <f> + <p> = <w> GB.'
+
+  - id: data-security-pin
+    params: {v: [1, 5]}
+    variants:
+      - {n: '3', c: '10', z: '10', o: 10 · 10 · 10}
+      - {n: '3', c: '6', z: '36', o: 6 · 6 · 6}
+      - {n: '3', c: '8', z: '64', o: 8 · 8 · 8}
+      - {n: '4', c: '4', z: '64', o: 4 · 4 · 4 · 4}
+      - {n: '4', c: '5', z: '125', o: 5 · 5 · 5 · 5}
+      - {n: '4', c: '6', z: '216', o: 6 · 6 · 6 · 6}
+    compute: {t: 'c*z*(n - 3) + (4 - n)*c*c*c', w: 't*v'}
+    question: 'Kod do szafki ma tyle znaków: <n>. Każdy znak to jeden z symboli na klawiaturze, a symboli jest <c>. Sprawdzenie jednego kodu trwa <v> s. Ile sekund zajmie sprawdzenie wszystkich?'
+    answer: w
+    wrong: [n*c*v, w/c, w*c, t + v, w + v]
+    option: <value>
+    explanation: 'Możliwości mnożymy: <o> = <t> kodów. Na każdy trzeba <v> s, razem <w> s.'

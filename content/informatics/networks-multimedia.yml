@@ -1,0 +1,402 @@
+title: Sieci i multimedia
+description: Jak działa Internet, rozmiary plików, zdjęcia, dźwięk i film.
+icon: 🌐
+requires: [computer-and-network]
+
+examples:
+  - title: Czas pobierania
+    for: [download-time]
+    problem: Plik ma 100 MB, a łącze 40 Mb/s. Ile sekund potrwa pobieranie?
+    steps:
+      - MB to megabajty, a Mb to megabity. Bajt ma 8 bitów.
+      - Plik ma $100 \cdot 8 = 800$ megabitów.
+      - '$800 : 40 = 20$ sekund.'
+    try:
+      problem: Plik ma 60 MB, a łącze 20 Mb/s. Ile sekund potrwa pobieranie?
+      steps:
+        - Plik ma $60 \cdot 8 = 480$ megabitów.
+        - '$480 : 20 = \boxed{?}$'
+      answer: '24'
+      wrong:
+        - '3'
+        - '12'
+        - '48'
+      explanation: Wynik 3 wychodzi, gdy pomylimy megabajty z megabitami.
+
+  - title: Rozmiar obrazu
+    for: [bitmap-size]
+    problem: Obraz bez kompresji ma 200 × 100 pikseli, a każdy piksel zajmuje 3 bajty. Ile bajtów zajmuje obraz?
+    steps:
+      - 'Liczba pikseli: $200 \cdot 100 = 20\,000$.'
+      - 'Każdy piksel to 3 bajty: $20\,000 \cdot 3 = 60\,000$.'
+    try:
+      problem: Obraz bez kompresji ma 300 × 100 pikseli, a każdy piksel zajmuje 3 bajty. Ile bajtów zajmuje obraz?
+      steps:
+        - 'Liczba pikseli: $300 \cdot 100 = 30\,000$.'
+        - $30\,000 \cdot 3 = \boxed{?}$
+      answer: $90\,000$
+      wrong:
+        - $30\,000$
+        - $1\,200$
+        - $10\,000$
+      explanation: Mnożymy szerokość, wysokość i liczbę bajtów na piksel.
+
+tasks:
+  - id: networks-multimedia-01
+    level: 2
+    question: Wpisujesz w przeglądarce koko.edu.pl. Co zamienia tę nazwę na adres IP?
+    answer: serwer DNS
+    wrong:
+      - serwer poczty
+      - wyszukiwarka
+      - serwer strony
+    explanation: 'DNS działa jak spis: do nazwy podaje numer. Dopiero potem komputer łączy się z serwerem strony.'
+
+  - id: networks-multimedia-27
+    level: 2
+    question: 'Przy routerze film w Wi-Fi działa płynnie, a dwa pokoje dalej ciągle się zatrzymuje. Co pomoże?'
+    answer: 'ustawienie routera bliżej środka mieszkania'
+    wrong:
+      - 'wyczyszczenie historii przeglądarki'
+      - 'zmiana hasła do sieci Wi-Fi'
+      - 'kupienie większego dysku do laptopa'
+    explanation: 'Ściany i odległość osłabiają sygnał Wi-Fi. Pozostałe zmiany nie wpływają na jego siłę.'
+
+  - id: networks-multimedia-02
+    level: 2
+    question: 'Wpisujesz adres strony i naciskasz Enter. Ułóż, co dzieje się po kolei.'
+    order:
+      - 'Komputer ustala adres IP serwera'
+      - 'Serwer odbiera prośbę o stronę'
+      - 'Serwer wysyła pliki strony'
+      - 'Przeglądarka układa stronę na ekranie'
+    explanation: 'Bez adresu IP nie wiadomo, dokąd wysłać prośbę. Potem serwer odpowiada, a przeglądarka pokazuje stronę.'
+
+  - id: networks-multimedia-03
+    level: 2
+    question: W jaki sposób duży plik jest przesyłany przez Internet?
+    answer: w małych pakietach, które mogą iść różnymi drogami
+    wrong:
+      - w małych pakietach, które muszą iść jedną drogą
+      - w jednym kawałku, który idzie najkrótszą drogą
+      - w jednym kawałku, który trafia do każdego routera
+    explanation: Komputer odbiorcy składa pakiety we właściwej kolejności. Gdy jedna droga jest zajęta, pakiety mogą iść inną.
+
+  - id: networks-multimedia-04
+    level: 3
+    question: Podczas pobierania pliku zaginął jeden pakiet. Co się zwykle dzieje?
+    answer: Ten pakiet jest wysyłany jeszcze raz
+    wrong:
+      - Cały plik jest pobierany od początku
+      - Plik zapisuje się bez tego kawałka
+      - Router odtwarza brakujące dane sam
+    explanation: Odbiorca nie potwierdza brakującego pakietu, więc nadawca wysyła go ponownie. Reszty nie trzeba powtarzać.
+
+  - id: networks-multimedia-05
+    level: 1
+    question: Telefon, laptop i telewizor korzystają w domu z jednego łącza. Które urządzenie na to pozwala?
+    answer: router
+    wrong:
+      - serwer DNS
+      - karta graficzna
+      - przeglądarka
+    explanation: Router łączy sieć domową z Internetem i kieruje dane do właściwego urządzenia.
+
+  - id: networks-multimedia-06
+    level: 2
+    question: Telefon ma pełny zasięg Wi-Fi, ale żadna strona się nie otwiera. Inne urządzenia w domu mają ten sam kłopot. Co jest najbardziej prawdopodobne?
+    answer: Router stracił łączność z Internetem
+    wrong:
+      - Telefon jest za daleko od routera
+      - Telefon ma wyłączone Wi-Fi
+      - Telefon nie zna hasła do Wi-Fi
+    explanation: Zasięg Wi-Fi mówi tylko o połączeniu z routerem. Dalej router musi mieć jeszcze połączenie z Internetem.
+
+  - id: networks-multimedia-07
+    level: 1
+    question: Oglądasz film w serwisie internetowym. Jak nazywa się komputer, który wysyła ci film?
+    answer: serwer
+    wrong:
+      - klient
+      - router
+      - przeglądarka
+    explanation: Serwer udostępnia dane. Twój komputer jest klientem, bo o nie prosi.
+
+  - id: networks-multimedia-08
+    level: 1
+    question: 'Ułóż pliki od najmniejszego do największego.'
+    order:
+      - '5000 KB'
+      - '900 MB'
+      - '1500 MB'
+      - '2 GB'
+    explanation: '1 GB to około 1000 MB, więc 2 GB to około 2000 MB. Największa liczba (5000) ma tu najmniejszą jednostkę.'
+
+  - id: networks-multimedia-09
+    level: 1
+    question: W której grupie są tylko formaty obrazów?
+    answer: JPG, PNG, GIF
+    wrong:
+      - JPG, MP3, PNG
+      - MP4, GIF, WAV
+      - PNG, DOCX, JPG
+    explanation: MP3 i WAV to dźwięk, MP4 to film, a DOCX to dokument tekstowy.
+
+  - id: networks-multimedia-10
+    level: 2
+    question: Logo z przezroczystym tłem zapisujesz jako JPG. Co się stanie z tłem?
+    answer: wypełni je jednolity kolor
+    wrong:
+      - zostanie przezroczyste
+      - zniknie razem z logo
+      - stanie się półprzezroczyste
+    explanation: JPG nie zapisuje przezroczystości, więc tło często robi się białe. Do logo lepszy jest PNG.
+
+  - id: networks-multimedia-11
+    level: 2
+    question: Zdjęcie 100 × 100 pikseli powiększasz do rozmiaru plakatu. Jaki będzie efekt?
+    answer: obraz rozmazany lub w kwadratach
+    wrong:
+      - obraz ostry, z nowymi szczegółami
+      - obraz taki sam, tylko jaśniejszy
+      - obraz ostry, ale bez kolorów
+    explanation: Powiększanie nie dodaje szczegółów, których aparat nie zapisał. Te same piksele muszą zająć więcej miejsca.
+
+  - id: networks-multimedia-12
+    level: 3
+    question: Zmniejszasz zdjęcie z 4000 × 3000 do 2000 × 1500 pikseli. Ile razy mniej pikseli ma nowe zdjęcie?
+    answer: '4'
+    wrong:
+      - '2'
+      - '8'
+      - '16'
+    explanation: Szerokość i wysokość maleją po 2 razy, więc liczba pikseli maleje 2 · 2 = 4 razy.
+
+  - id: networks-multimedia-13
+    level: 2
+    question: Zdjęcie ma 800 × 600 pikseli. Chcesz mieć szerokość 400 i nie zniekształcić obrazu. Jaką ustawisz wysokość?
+    answer: '300'
+    wrong:
+      - '200'
+      - '400'
+      - '600'
+    explanation: 'Szerokość maleje 2 razy, więc wysokość też: 600 : 2 = 300. Odejmowanie 400 od obu boków zmieni proporcje.'
+
+  - id: networks-multimedia-14
+    level: 3
+    question: To samo logo ma być ostre na wizytówce i na wielkim banerze. Jaka grafika będzie najlepsza?
+    answer: wektorowa, bo opisuje kształty wzorami
+    wrong:
+      - wektorowa, bo ma więcej pikseli
+      - rastrowa, bo ma stałą liczbę pikseli
+      - rastrowa, bo dokładnie zapisuje kolory
+    explanation: Kształty można przeliczyć na dowolny rozmiar. W grafice rastrowej po powiększeniu widać piksele.
+
+  - id: networks-multimedia-15
+    level: 1
+    question: Na początku nagranego filmu przez 20 sekund nic się nie dzieje. Co zrobisz w programie do montażu?
+    answer: przytniesz początek
+    wrong:
+      - zmniejszysz rozdzielczość
+      - przyspieszysz cały film
+      - zmienisz format pliku
+    explanation: Przycięcie usuwa tylko zbędny fragment. Reszta filmu zostaje bez zmian.
+
+  - id: networks-multimedia-16
+    level: 2
+    question: W twoim podcaście głos jest cichy i słychać pogłos. Co poprawisz przy następnym nagraniu?
+    answer: mikrofon bliżej ust, pokój z dywanem i zasłonami
+    wrong:
+      - mikrofon dalej od ust, pusty pokój z kafelkami
+      - większa głośność słuchawek podczas nagrywania
+      - większy rozmiar pliku i dłuższe nagranie
+    explanation: Miękkie rzeczy pochłaniają odbicia dźwięku. Głośność słuchawek nie zmienia tego, co zapisuje mikrofon.
+
+  - id: networks-multimedia-17
+    level: 2
+    question: Robisz zdjęcie osobie stojącej tyłem do jasnego okna i jej twarz wychodzi ciemna. Co pomoże?
+    answer: ustawienie jej przodem do okna
+    wrong:
+      - zrobienie zdjęcia z większej odległości
+      - zapisanie zdjęcia w innym formacie
+      - zwiększenie rozdzielczości zdjęcia
+    explanation: Światło powinno padać na twarz, a nie zza pleców. Format i rozdzielczość nie zmieniają oświetlenia.
+
+  - id: networks-multimedia-18
+    level: 1
+    question: Film w Internecie ciągle się zacina, bo łącze jest wolne. Co pomoże?
+    answer: niższa jakość filmu
+    wrong:
+      - wyższa jakość filmu
+      - tryb pełnoekranowy
+      - ciemniejszy ekran
+    explanation: Film w niższej jakości to mniej danych na sekundę, więc łącze zdąży je pobrać.
+
+  - id: networks-multimedia-19
+    level: 2
+    question: Wysyłasz e-mail, ale komputer odbiorcy jest wyłączony. Gdzie czeka wiadomość?
+    answer: na serwerze poczty odbiorcy
+    wrong:
+      - na dysku komputera odbiorcy
+      - w routerze w domu odbiorcy
+      - w twoim komputerze
+    explanation: Serwer poczty działa cały czas. Odbiorca pobierze wiadomość, gdy się zaloguje.
+
+  - id: networks-multimedia-20
+    level: 2
+    question: Czy strony WWW i Internet to to samo?
+    answer: false
+    explanation: Internet to sieć połączonych komputerów, a WWW to jedna z jej usług. Inne to na przykład poczta i rozmowy wideo.
+
+  - id: networks-multimedia-21
+    level: 1
+    question: Czy dwa komputery w jednej sieci domowej mogą przesłać sobie plik, gdy Internet nie działa?
+    answer: true
+    explanation: Sieć lokalna działa dzięki routerowi także bez połączenia ze światem.
+
+  - id: networks-multimedia-22
+    level: 3
+    question: Dwa laptopy w jednej sieci mają przez pomyłkę ten sam adres IP. Co może się stać?
+    answer: Dane jednego mogą trafiać do drugiego
+    wrong:
+      - Oba będą pobierać dane dwa razy szybciej
+      - Ich dyski połączą się w jeden wspólny
+      - Ich nazwy zmienią się na takie same
+    explanation: Adres mówi, do kogo dostarczyć dane, więc w sieci nie może się powtarzać.
+
+  - id: networks-multimedia-23
+    level: 3
+    question: Ruch w twojej animacji jest skokowy. Co poprawi płynność, jeśli film ma trwać tyle samo?
+    answer: więcej klatek na sekundę
+    wrong:
+      - więcej kolorów w klatce
+      - większy rozmiar klatki
+      - dłuższy czas każdej klatki
+    explanation: Więcej klatek to mniejsze zmiany między nimi. Dłuższa klatka da jeszcze większe skoki.
+
+  - id: networks-multimedia-24
+    level: 1
+    question: Przesyłasz zdjęcie z telefonu na serwer. Jak to się nazywa?
+    answer: wysyłanie (upload)
+    wrong:
+      - pobieranie (download)
+      - instalowanie
+      - kompresowanie
+    explanation: Upload to dane od ciebie do sieci, a download z sieci do ciebie.
+
+  - id: networks-multimedia-25
+    level: 2
+    question: 'Kabel oznaczony X jest przerwany. Które urządzenia straciły Internet?'
+    figure:
+      alt: Schemat sieci. Internet łączy się z routerem. Do routera podłączony jest telewizor i przełącznik. Do przełącznika podłączony jest komputer i drukarka. Kabel X łączy router z przełącznikiem
+      box: [0, 0, 10, 6.4]
+      draw:
+        - { line: [[3.54, 5.43], [6.46, 5.43], [6.46, 6.38], [3.54, 6.38], [3.54, 5.43]] }
+        - { text: [5, 5.9], is: Internet }
+        - { line: [[5, 5.42], [5, 4.68]] }
+        - { line: [[3.83, 3.73], [6.17, 3.73], [6.17, 4.67], [3.83, 4.67], [3.83, 3.73]] }
+        - { text: [5, 4.2], is: router }
+        - { line: [[3.75, 4.2], [1.6, 4.2], [1.6, 2.78]] }
+        - { line: [[0, 1.82], [3.21, 1.82], [3.21, 2.77], [0, 2.77], [0, 1.82]] }
+        - { text: [1.6, 2.3], is: telewizor }
+        - { line: [[5, 3.72], [5, 3.2], [7, 3.2], [7, 2.78]] }
+        - { text: [7.45, 3.3], is: X }
+        - { line: [[5.11, 1.82], [8.89, 1.82], [8.89, 2.77], [5.11, 2.77], [5.11, 1.82]] }
+        - { text: [7, 2.3], is: przełącznik }
+        - { line: [[6.2, 1.82], [6.2, 1.3], [4.4, 1.3], [4.4, 0.95]] }
+        - { line: [[2.94, 0.01], [5.86, 0.01], [5.86, 0.95], [2.94, 0.95], [2.94, 0.01]] }
+        - { text: [4.4, 0.48], is: komputer }
+        - { line: [[7.8, 1.82], [7.8, 0.95]] }
+        - { line: [[6.54, 0.01], [9.46, 0.01], [9.46, 0.95], [6.54, 0.95], [6.54, 0.01]] }
+        - { text: [8, 0.48], is: drukarka }
+    answer: komputer i drukarka
+    wrong: [tylko komputer, komputer i telewizor, wszystkie urządzenia]
+    explanation: 'Oba urządzenia łączą się z routerem przez przełącznik, a droga do niego jest przerwana. Telewizor ma osobny kabel.'
+
+  - id: networks-multimedia-26
+    level: 2
+    question: 'Obrazek zapisujemy wierszami, od góry i od lewej: 1 to piksel zamalowany, 0 pusty. Jak wygląda zapis trzeciego wiersza?'
+    figure:
+      alt: Obrazek 6 na 5 pikseli. W trzecim wierszu od góry zamalowane są dwa piksele z lewej i dwa z prawej strony
+      box: [-2, 0, 8, 5.5]
+      draw:
+        - { line: [[0, 0], [6.6, 0], [6.6, 1.1], [0, 1.1], [0, 2.2], [6.6, 2.2], [6.6, 3.3], [0, 3.3], [0, 4.4], [6.6, 4.4], [6.6, 5.5], [0, 5.5]], tone: muted }
+        - { line: [[0, 0], [0, 5.5], [1.1, 5.5], [1.1, 0], [2.2, 0], [2.2, 5.5], [3.3, 5.5], [3.3, 0], [4.4, 0], [4.4, 5.5], [5.5, 5.5], [5.5, 0], [6.6, 0], [6.6, 5.5]], tone: muted }
+        - { area: [[2.2, 5.5], [4.4, 5.5], [4.4, 4.4], [2.2, 4.4]] }
+        - { area: [[1.1, 4.4], [5.5, 4.4], [5.5, 3.3], [1.1, 3.3]] }
+        - { area: [[0, 3.3], [2.2, 3.3], [2.2, 2.2], [0, 2.2]] }
+        - { area: [[4.4, 3.3], [6.6, 3.3], [6.6, 2.2], [4.4, 2.2]] }
+        - { area: [[0, 2.2], [1.1, 2.2], [1.1, 1.1], [0, 1.1]] }
+        - { area: [[5.5, 2.2], [6.6, 2.2], [6.6, 1.1], [5.5, 1.1]] }
+        - { area: [[0, 1.1], [6.6, 1.1], [6.6, 0], [0, 0]] }
+    answer: '110011'
+    wrong: ['100001', '001100', '011110']
+    explanation: 'Trzeci wiersz od góry ma dwa zamalowane piksele, dwa puste i znowu dwa zamalowane. Zapis 001100 to jego odwrotność.'
+
+  - id: networks-multimedia-28
+    level: 2
+    question: 'Karta sieciowa laptopa ma stały adres nadany przez producenta, a w każdej nowej sieci laptop dostaje też inny adres. Jakie to adresy, w tej kolejności?'
+    answer: 'MAC, a potem IP'
+    wrong: ['IP, a potem MAC', 'URL, a potem IP', 'MAC, a potem URL']
+    explanation: 'Adres MAC należy do sprzętu, a adres IP zależy od sieci. URL to adres strony.'
+
+generators:
+  - id: download-time
+    params: {u: [1, 10], t: [3, 30]}
+    compute: {f: u*t, v: 8*u, m: 8*u*t}
+    question: Plik ma <f> MB, a łącze <v> Mb/s. Ile sekund potrwa pobieranie? (1 bajt = 8 bitów)
+    answer: t
+    wrong: [8*t, 2*t, t + 8, t + v, t + 1, 4*t]
+    option: <value>
+    explanation: 'Plik ma <f> · 8 = <m> megabitów, a <m> : <v> = <t>. Bajty trzeba najpierw zamienić na bity.'
+
+  - id: text-size-bits
+    params: {n: [3, 40]}
+    compute: {w: 8*n}
+    question: 'Tekst ma tyle znaków: <n>. Każdy znak zajmuje 1 bajt. Ile bitów zajmuje cały tekst?'
+    answer: w
+    wrong: [n, 2*n, 4*n, n + 8, 10*n, 16*n]
+    option: <value>
+    explanation: Jeden bajt to 8 bitów, więc <n> · 8 = <w>.
+
+  - id: animation-frames
+    params: {s: [3, 20]}
+    variants:
+      - {k: '10'}
+      - {k: '12'}
+      - {k: '15'}
+      - {k: '20'}
+      - {k: '25'}
+      - {k: '30'}
+    compute: {w: k*s}
+    question: 'Animacja pokazuje <k> klatek na sekundę. Ile klatek potrzeba na film, który trwa tyle sekund: <s>?'
+    answer: w
+    wrong: [k + s, w - k, w + k, w + s, w*2]
+    option: <value>
+    explanation: Na każdą sekundę przypada <k> klatek, więc <k> · <s> = <w>.
+
+  - id: bitmap-size
+    params: {a: [2, 9], b: [2, 9]}
+    compute: {x: 10*a, y: 10*b, p: 100*a*b, w: 300*a*b}
+    question: Obraz bez kompresji ma <x> × <y> pikseli, a każdy piksel zajmuje 3 bajty. Ile bajtów zajmuje obraz?
+    answer: w
+    wrong: [p, (x + y)*3, p + 3, p*8, p*2, x + y + 3]
+    option: <value>
+    explanation: Pikseli jest <x> · <y> = <p>, a każdy zajmuje 3 bajty, więc razem <w>.
+
+  - id: networks-multimedia-stall
+    params: {a: [1, 4], p: [1, 4], b: [1, 3], m: [2, 4], n: [1, 3]}
+    compute: {c: a + p, e: a + p + b, y: 10*m, z: 10*(m + n)}
+    question: 'Wykres pokazuje, ile megabajtów filmu już pobrano. Przez ile sekund pobieranie stało w miejscu?'
+    figure:
+      alt: 'Wykres pobierania. Od 0 do <a> s linia rośnie do <y> MB, potem do <c> s jest pozioma, a do <e> s rośnie do <z> MB'
+      box: [0, 0, 11, 80]
+      ratio: 0.55
+      axes: [s, MB]
+      step: [1, 10]
+      draw:
+        - { line: [[0, 0], [a, y], [c, y], [e, z]], tone: accent }
+    answer: p
+    wrong: [a, c, e, b, p + 1, e + 1]
+    option: '<value>'
+    explanation: 'Linia jest pozioma od <a>. do <c>. sekundy, czyli przez <p> s. Wtedy nie przybywa megabajtów.'

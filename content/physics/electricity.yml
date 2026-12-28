@@ -1,0 +1,392 @@
+title: Prąd elektryczny
+description: Napięcie, natężenie, opór, moc oraz bezpieczne obwody.
+icon: 💡
+
+examples:
+  - title: Prawo Ohma
+    for: [electricity-12, ohm-voltage, ohm-current, ohm-resistance, electricity-graph, electricity-meters]
+    problem: Do opornika 4 Ω przyłożono napięcie 12 V. Jaki płynie prąd?
+    steps:
+      - 'Natężenie to napięcie podzielone przez opór: $I = \frac{U}{R}$.'
+      - $I = \frac{12}{4} = 3$ A.
+    try:
+      problem: Do opornika 6 Ω przyłożono napięcie 24 V. Jaki płynie prąd?
+      steps:
+        - $I = \frac{U}{R}$
+        - $I = \frac{24}{6} = \boxed{?}$
+      answer: 4 A
+      wrong:
+        - 144 A
+        - 18 A
+        - 0,25 A
+      explanation: 'Dzielimy napięcie przez opór: $24 : 6 = 4$ A.'
+
+  - title: Łączenie oporników
+    for: [electricity-11, resistors-series]
+    problem: Masz dwa oporniki po 10 Ω. Jaki mają opór szeregowo, a jaki równolegle?
+    steps:
+      - 'Szeregowo opory się dodają: $10 + 10 = 20$ Ω.'
+      - 'Równolegle dodajemy odwrotności: $\frac{1}{R} = \frac{1}{10} + \frac{1}{10} = \frac{1}{5}$, więc $R = 5$ Ω.'
+    try:
+      problem: Dwa oporniki po 4 Ω połączono równolegle. Jaki mają opór?
+      steps:
+        - $\frac{1}{R} = \frac{1}{4} + \frac{1}{4} = \frac{1}{2}$
+        - $R = \boxed{?}$
+      answer: 2 Ω
+      wrong:
+        - 8 Ω
+        - 4 Ω
+        - 0,5 Ω
+      explanation: Jeśli $\frac{1}{R} = \frac{1}{2}$, to $R = 2$ Ω. Równolegle opór jest mniejszy od każdego z oporników.
+
+tasks:
+  - id: electricity-01
+    level: 1
+    question: 'Jednostką napięcia elektrycznego jest:'
+    answer: wolt
+    wrong:
+      - dżul
+      - om
+      - wat
+    explanation: Amper to jednostka natężenia, om oporu, a wat mocy.
+
+  - id: electricity-02
+    level: 1
+    question: 'Jednostką oporu elektrycznego jest:'
+    answer: om
+    wrong:
+      - wolt
+      - amper
+      - kulomb
+    explanation: Opór 1 Ω ma przewodnik, w którym napięcie 1 V wywołuje prąd 1 A.
+
+  - id: electricity-03
+    level: 2
+    question: Jak włącza się amperomierz do obwodu?
+    answer: szeregowo
+    wrong:
+      - równolegle
+      - poza obwodem, do bieguna dodatniego
+      - w dowolny sposób
+    explanation: Przez amperomierz musi płynąć ten sam prąd, który mierzymy. Równolegle włącza się woltomierz.
+
+  - id: electricity-04
+    level: 1
+    question: 'Elektron ma ładunek:'
+    answer: ujemny
+    wrong:
+      - dodatni
+      - zerowy
+      - zależny od napięcia
+    explanation: Dodatni ładunek mają protony, a neutrony są obojętne.
+
+  - id: electricity-05
+    level: 1
+    question: 'Dwa ciała naelektryzowane ujemnie:'
+    answer: odpychają się
+    wrong:
+      - przyciągają się
+      - nie działają na siebie
+      - zawsze się rozładowują
+    explanation: Ładunki jednakowych znaków się odpychają, a przeciwnych przyciągają.
+
+  - id: electricity-06
+    level: 1
+    question: 'Najlepiej przewodzi prąd:'
+    answer: miedź
+    wrong:
+      - szkło
+      - guma
+      - plastik
+    explanation: W metalach są swobodne elektrony. Szkło, guma i plastik to izolatory.
+
+  - id: electricity-07
+    level: 2
+    question: Czy umownie prąd płynie w obwodzie od plusa do minusa źródła?
+    answer: true
+    explanation: Taki kierunek przyjęto umownie. Elektrony w przewodach poruszają się odwrotnie.
+
+  - id: electricity-08
+    level: 1
+    question: 'Napięcie w gniazdku w polskim domu to:'
+    answer: 230 V
+    wrong:
+      - 12 V
+      - 24 V
+      - 110 V
+    explanation: Takie napięcie jest groźne dla życia. Bateria paluszek ma 1,5 V.
+
+  - id: electricity-09
+    level: 1
+    question: Do czego służy bezpiecznik?
+    answer: Przerywa obwód przy za dużym prądzie
+    wrong:
+      - Zwiększa napięcie w całym obwodzie
+      - Magazynuje energię na później
+      - Zmienia prąd stały na przemienny
+    explanation: Chroni przewody przed przegrzaniem i pożarem.
+
+  - id: electricity-10
+    level: 2
+    question: 'Dwie żarówki są połączone równolegle. Jedna się przepala. Druga:'
+    answer: nadal świeci
+    wrong:
+      - gaśnie
+      - przygasa
+      - przepala się
+    explanation: Każda żarówka ma własną gałąź obwodu. W połączeniu szeregowym zgasłyby obie.
+
+  - id: electricity-11
+    level: 3
+    question: 'Dwa oporniki po 6 Ω połączono równolegle. Opór zastępczy to:'
+    answer: 3 Ω
+    wrong:
+      - 12 Ω
+      - 6 Ω
+      - 36 Ω
+    explanation: $\frac{1}{R} = \frac{1}{6} + \frac{1}{6} = \frac{1}{3}$, więc $R = 3$ Ω.
+
+  - id: electricity-12
+    level: 2
+    question: 'Napięcie na oporniku wzrosło 2 razy, a opór się nie zmienił. Natężenie prądu:'
+    answer: wzrosło 2 razy
+    wrong:
+      - zmalało 2 razy
+      - wzrosło 4 razy
+      - zmalało 4 razy
+    explanation: Z prawa Ohma $I = \frac{U}{R}$, więc natężenie rośnie tak samo jak napięcie.
+
+  - id: electricity-13
+    level: 2
+    question: 'Chcesz zmierzyć napięcie na żarówce. W którym miejscu podłączysz woltomierz?'
+    figure:
+      alt: 'Obwód z baterią i żarówką. Miejsce 1 jest w przewodzie między baterią a żarówką, miejsce 2 na odgałęzieniu równoległym do żarówki, miejsce 3 w przewodzie za żarówką'
+      box: [0, 0, 30, 17]
+      draw:
+        - { line: [[3, 14], [3, 9.3]] }
+        - { line: [[4.2, 9.3], [1.8, 9.3]] }
+        - { line: [[3.6, 8.7], [2.4, 8.7]] }
+        - { line: [[3, 8.7], [3, 4]] }
+        - { line: [[3, 14], [4.4, 14]] }
+        - { circle: [6, 14, 1.6] }
+        - { text: [6, 14], is: '1' }
+        - { line: [[7.6, 14], [13.8, 14]] }
+        - { circle: [15, 14, 1.2] }
+        - { line: [[14.15, 13.15], [15.85, 14.85]] }
+        - { line: [[14.15, 14.85], [15.85, 13.15]] }
+        - { line: [[16.2, 14], [22.4, 14]] }
+        - { circle: [24, 14, 1.6] }
+        - { text: [24, 14], is: '3' }
+        - { line: [[25.6, 14], [27, 14]] }
+        - { line: [[27, 14], [27, 4], [3, 4]] }
+        - { line: [[10, 14], [10, 10]] }
+        - { line: [[20, 14], [20, 10]] }
+        - { line: [[10, 10], [13.4, 10]] }
+        - { circle: [15, 10, 1.6] }
+        - { text: [15, 10], is: '2' }
+        - { line: [[16.6, 10], [20, 10]] }
+        - { dot: [10, 14] }
+        - { dot: [20, 14] }
+    answer: 'w miejscu 2'
+    wrong: ['w miejscu 1', 'w miejscu 3', 'w dowolnym z nich']
+    explanation: 'Woltomierz włącza się równolegle do żarówki. Miejsca 1 i 3 są w szeregu, tam pasuje amperomierz.'
+
+  - id: electricity-14
+    level: 2
+    question: 'Wyłącznik jest otwarty, jak na rysunku. Które żarówki świecą?'
+    figure:
+      alt: 'Bateria i dwie gałęzie równoległe. W pierwszej jest żarówka A, w drugiej żarówka B i otwarty wyłącznik'
+      box: [0, 0, 30, 16]
+      draw:
+        - { line: [[3, 14], [3, 8.3]] }
+        - { line: [[4.2, 8.3], [1.8, 8.3]] }
+        - { line: [[3.6, 7.7], [2.4, 7.7]] }
+        - { line: [[3, 7.7], [3, 2]] }
+        - { line: [[3, 14], [26, 14]] }
+        - { line: [[3, 2], [26, 2]] }
+        - { line: [[14, 2], [14, 6.8]] }
+        - { circle: [14, 8, 1.2] }
+        - { line: [[13.15, 7.15], [14.85, 8.85]] }
+        - { line: [[13.15, 8.85], [14.85, 7.15]] }
+        - { text: [11.6, 8], is: 'A' }
+        - { line: [[14, 9.2], [14, 14]] }
+        - { line: [[26, 14], [26, 11.7]] }
+        - { circle: [26, 10.5, 1.2] }
+        - { line: [[25.15, 9.65], [26.85, 11.35]] }
+        - { line: [[25.15, 11.35], [26.85, 9.65]] }
+        - { text: [23.6, 10.5], is: 'B' }
+        - { line: [[26, 9.3], [26, 7.1]] }
+        - { line: [[26, 3.9], [27.6, 6.7]] }
+        - { dot: [26, 7.1] }
+        - { dot: [26, 3.9] }
+        - { line: [[26, 3.9], [26, 2]] }
+        - { dot: [14, 14] }
+        - { dot: [14, 2] }
+    answer: 'tylko A'
+    wrong: ['tylko B', 'A i B', 'żadna']
+    explanation: 'Obwód przez A jest zamknięty. W gałęzi z B jest przerwa, więc przez tę żarówkę prąd nie płynie.'
+
+  - id: electricity-15
+    level: 2
+    question: 'Naelektryzowaną dodatnio laskę zbliżasz do kulki obojętnego elektroskopu, bez dotykania. Co zrobią listki?'
+    answer: 'rozchylą się'
+    wrong: ['pozostaną złożone']
+    reason:
+      answer: 'elektrony przesuną się z listków do kulki'
+      wrong: ['elektrony przesuną się z kulki do listków', 'ładunek dodatni przeskoczy z laski na kulkę']
+    explanation: 'Laska przyciąga elektrony do kulki. Na listkach zostaje nadmiar ładunku dodatniego, więc odpychają się od siebie.'
+
+  - id: electricity-16
+    level: 3
+    question: 'Żarówka 230 V, 100 W świeci 5 h dziennie przez 30 dni. Ile kosztuje ta energia, jeśli 1 kWh to 1 zł?'
+    answer: '15 zł'
+    wrong: ['1,5 zł', '30 zł', '150 zł']
+    explanation: '$0{,}1$ kW $\cdot\ 5 \cdot 30$ h $= 15$ kWh, czyli 15 zł. Moc trzeba zamienić z watów na kilowaty.'
+
+  - id: electricity-17
+    level: 2
+    question: 'Przy napięciu 10 V przez opornik płynie prąd 0,5 A. Jaki prąd popłynie przy 3 V?'
+    answer: '0,15 A'
+    wrong: ['0,05 A', '0,3 A', '1,5 A']
+    explanation: '$R = 10 : 0{,}5 = 20$ Ω i nie zależy od napięcia. $I = 3 : 20 = 0{,}15$ A.'
+
+  - id: electricity-18
+    level: 3
+    question: 'Z węzła wypływają dwa prądy, 0,2 A i 0,5 A, a trzecim przewodem wpływa 1 A. Co dzieje się w czwartym przewodzie?'
+    answer: 'wypływa 0,3 A'
+    wrong: ['wpływa 0,3 A', 'wypływa 1,7 A', 'wpływa 0,7 A']
+    explanation: 'Tyle samo ładunku wpływa, ile wypływa: $1 = 0{,}2 + 0{,}5 + x$, więc brakuje 0,3 A prądu wypływającego.'
+
+  - id: electricity-19
+    level: 2
+    question: 'Ciało jest elektrycznie obojętne. Co to znaczy?'
+    answer: 'ma tyle samo protonów co elektronów'
+    wrong: ['nie ma w sobie żadnych elektronów', 'ma tyle samo neutronów co protonów', 'nie ma w sobie ładunków elektrycznych']
+    explanation: 'Ładunki dodatnie i ujemne są w nim cały czas, ale się równoważą.'
+
+  - id: electricity-20
+    level: 2
+    question: 'Czajnik ma na tabliczce 230 V, 2300 W. Jaki najmniejszy bezpiecznik wytrzyma jego pracę?'
+    answer: '10 A'
+    wrong: ['6 A', '16 A', '25 A']
+    explanation: '$I = P : U = 2300 : 230 = 10$ A. Większe bezpieczniki też by wytrzymały, ale pytanie jest o najmniejszy.'
+
+  - id: electricity-21
+    level: 3
+    question: 'Silniczek pobiera prąd 2 A przy napięciu 12 V i działa 5 minut. Ile energii elektrycznej zużywa?'
+    answer: '7200 J'
+    wrong: ['24 J', '120 J', '1440 J']
+    explanation: 'Moc: $12 \cdot 2 = 24$ W. Czas trzeba zamienić na sekundy: $24 \cdot 300 = 7200$ J.'
+
+  - id: electricity-22
+    level: 3
+    question: 'Oporniki 4 Ω i 8 Ω połączono szeregowo i podłączono do napięcia 12 V. Jakie napięcie jest na oporniku 8 Ω?'
+    answer: '8 V'
+    wrong: ['4 V', '6 V', '12 V']
+    explanation: 'Prąd jest wszędzie ten sam: $I = 12 : 12 = 1$ A. Na 8 Ω jest $8 \cdot 1 = 8$ V, a na 4 Ω pozostałe 4 V.'
+
+  - id: electricity-23
+    level: 3
+    question: 'Do obwodu 230 V z bezpiecznikiem 16 A są włączone czajnik 2200 W i toster 1000 W. Co można jeszcze włączyć?'
+    answer: 'telewizor 150 W'
+    wrong: ['odkurzacz 700 W', 'suszarkę 800 W', 'żelazko 2000 W']
+    explanation: 'Bezpiecznik pozwala na $230 \cdot 16 = 3680$ W. Zajęte jest 3200 W, więc zostaje 480 W.'
+
+generators:
+  - id: ohm-voltage
+    params: { I: [ 2, 6 ], R: [ 3, 40 ] }
+    compute: { U: I*R }
+    question: Przez opornik **<R> Ω** płynie prąd **<I> A**. Jakie jest na nim napięcie?
+    answer: U
+    wrong: [ R + I, U + R, U + I, U + 10 ]
+    option: <value> V
+    explanation: $U = I \cdot R = <I> \cdot <R> = <U>$ V
+
+  - id: ohm-current
+    params: { I: [ 2, 6 ], R: [ 3, 40 ] }
+    compute: { U: I*R }
+    question: Do opornika **<R> Ω** przyłożono napięcie **<U> V**. Jaki płynie prąd?
+    answer: I
+    wrong: [ U - R, I + 1, I - 1, I + 2 ]
+    option: <value> A
+    explanation: $I = \frac{U}{R} = \frac{<U>}{<R>} = <I>$ A
+
+  - id: ohm-resistance
+    params: { I: [ 2, 6 ], R: [ 3, 40 ] }
+    compute: { U: I*R }
+    question: Przy napięciu **<U> V** przez opornik płynie prąd **<I> A**. Jaki jest jego opór?
+    answer: R
+    wrong: [ U - I, R + 1, R - 1, R + 5 ]
+    option: <value> Ω
+    explanation: $R = \frac{U}{I} = \frac{<U>}{<I>} = <R>$ Ω
+
+  - id: electric-power
+    params: { U: [ 3, 24 ], I: [ 2, 8 ] }
+    compute: { P: U*I }
+    question: Urządzenie działa pod napięciem **<U> V** i pobiera prąd **<I> A**. Jaką ma moc?
+    answer: P
+    wrong: [ U + I, P + U, P + I, P + 10 ]
+    option: <value> W
+    explanation: $P = U \cdot I = <U> \cdot <I> = <P>$ W
+
+  - id: resistors-series
+    params: { a: [ 2, 20 ], b: [ 2, 20 ] }
+    compute: { R: a + b }
+    question: Oporniki **<a> Ω** i **<b> Ω** połączono szeregowo. Jaki jest opór zastępczy?
+    answer: R
+    wrong: [ a*b, R + 1, R - 1, R + 10 ]
+    option: <value> Ω
+    explanation: 'W połączeniu szeregowym opory się dodają: $<a> + <b> = <R>$ Ω'
+
+  - id: electricity-graph
+    params: { R: [2, 12], I: [2, 4] }
+    compute: { U: R*I }
+    question: 'Wykres pokazuje, jak natężenie prądu w oporniku zależy od napięcia. Jaki opór ma ten opornik?'
+    figure:
+      alt: 'Wykres natężenia prądu od napięcia to prosta od zera. Przy napięciu <U> V płynie prąd <I> A'
+      box: [0, 0, 5*R, 5]
+      ratio: 0.48
+      step: [R, 1]
+      axes: ['U [V]', 'I [A]']
+      draw:
+        - { line: [[0, 0], [5*R, 5]], tone: accent }
+        - { dot: [U, I], tone: accent }
+    answer: R
+    wrong: [U, U*I, R + I, I, 2*R + 1, R + 1]
+    option: '<value> Ω'
+    explanation: 'Opór to napięcie podzielone przez natężenie: $<U> : <I> = <R>$ Ω.'
+
+  - id: electricity-meters
+    params: { R: [2, 12], I: [2, 5] }
+    compute: { U: R*I }
+    question: 'Odczytaj wskazania mierników. Jaki opór ma opornik?'
+    figure:
+      alt: 'Obwód z baterią, opornikiem i amperomierzem połączonymi szeregowo. Woltomierz jest dołączony równolegle do opornika. Amperomierz pokazuje <I> A, a woltomierz <U> V'
+      box: [0, 0, 30, 17.5]
+      draw:
+        - { line: [[3, 5], [3, 9.7]] }
+        - { line: [[4.2, 10.3], [1.8, 10.3]] }
+        - { line: [[3.6, 9.7], [2.4, 9.7]] }
+        - { line: [[3, 10.3], [3, 15]] }
+        - { line: [[3, 15], [3, 16], [27, 16], [27, 15]] }
+        - { line: [[27, 16], [27, 12.3]] }
+        - { circle: [27, 11, 1.3] }
+        - { text: [27, 11], is: 'A' }
+        - { text: [23.6, 11], is: '<I> A' }
+        - { line: [[27, 9.7], [27, 5]] }
+        - { line: [[3, 5], [13, 5]] }
+        - { area: [[13, 5.8], [17, 5.8], [17, 4.2], [13, 4.2]] }
+        - { line: [[17, 5], [27, 5]] }
+        - { line: [[10, 5], [10, 1.5]] }
+        - { line: [[20, 5], [20, 1.5]] }
+        - { line: [[10, 1.5], [13.7, 1.5]] }
+        - { circle: [15, 1.5, 1.3] }
+        - { text: [15, 1.5], is: 'V' }
+        - { line: [[16.3, 1.5], [20, 1.5]] }
+        - { text: [22.7, 2.4], is: '<U> V' }
+        - { dot: [10, 5] }
+        - { dot: [20, 5] }
+    answer: R
+    wrong: [U*I, U, I, R + I, R + 1, U + I]
+    option: '<value> Ω'
+    explanation: 'Woltomierz mierzy napięcie na oporniku, a amperomierz prąd, który przez niego płynie: $<U> : <I> = <R>$ Ω.'

@@ -1,0 +1,334 @@
+title: Fale i optyka
+description: Interferencja, dyfrakcja i efekt Dopplera.
+icon: 🌈
+
+examples:
+  - title: Wzmocnienie czy wygaszenie?
+    for: [waves-and-optics-04, waves-and-optics-05, waves-and-optics-21, waves-and-optics-path-difference]
+    problem: Dwa głośniki drgają zgodnie i wysyłają fale o długości 2 m. Stoisz 7 m od jednego i 9 m od drugiego. Co słyszysz?
+    steps:
+      - 'Różnica dróg: $9 - 7 = 2$ m.'
+      - 'To $2 : 2 = 1$ pełna długość fali, więc grzbiet spotyka się z grzbietem.'
+      - Fale się wzmacniają i słyszysz głośny dźwięk.
+    try:
+      problem: Fale z tych głośników mają teraz długość 4 m. Stoisz 5 m od jednego i 11 m od drugiego. Ile długości fali ma różnica dróg i co z tego wynika?
+      steps:
+        - 'Różnica dróg: $11 - 5 = 6$ m.'
+        - 'Liczba długości fali: $6 : 4 = \boxed{?}$'
+      answer: 1,5 długości fali, wygaszenie
+      wrong:
+        - 1,5 długości fali, wzmocnienie
+        - 6 długości fali, wzmocnienie
+        - 2 długości fali, wygaszenie
+      explanation: Przy różnicy 1,5 długości fali grzbiet trafia na dolinę. Wzmocnienie jest przy całkowitej liczbie długości fali.
+
+tasks:
+  - id: waves-and-optics-01
+    level: 1
+    question: Wrzucasz kamyk do spokojnego stawu. Jaki kształt mają grzbiety fali widziane z góry?
+    answer: okręgi o wspólnym środku
+    wrong:
+      - okręgi o różnych środkach
+      - linie proste równoległe do siebie
+      - linie proste wychodzące od kamyka
+    explanation: Fala biegnie z tą samą prędkością we wszystkie strony, więc każdy grzbiet jest okręgiem wokół miejsca uderzenia.
+
+  - id: waves-and-optics-02
+    level: 2
+    question: Fala na wodzie dochodzi do szczeliny w falochronie. Kiedy za szczeliną rozejdzie się najszerzej na boki?
+    answer: gdy szerokość szczeliny jest zbliżona do długości fali
+    wrong:
+      - gdy szczelina jest dużo szersza od długości fali
+      - gdy fala ma jak największą prędkość
+      - gdy fala ma jak największą amplitudę
+    explanation: To dyfrakcja. Przez bardzo szeroką szczelinę fala przechodzi prawie na wprost.
+
+  - id: waves-and-optics-03
+    level: 2
+    question: Słyszysz osobę rozmawiającą za rogiem budynku, ale jej nie widzisz. Dlaczego?
+    answer: Dźwięk ma dużo dłuższą falę niż światło
+    wrong:
+      - Dźwięk ma dużo większą częstotliwość niż światło
+      - Dźwięk rozchodzi się szybciej niż światło
+      - Światło nie jest falą, więc się nie ugina
+    explanation: Fala ugina się wyraźnie na przeszkodach o rozmiarze zbliżonym do jej długości. Dźwięk ma fale długości od centymetrów do metrów, a światło ułamki mikrometra.
+
+  - id: waves-and-optics-04
+    level: 1
+    question: Dwie jednakowe fale spotykają się w jednym punkcie i się wygaszają. Co się tam spotyka?
+    answer: grzbiet jednej fali z doliną drugiej
+    wrong:
+      - grzbiet jednej fali z grzbietem drugiej
+      - dolina jednej fali z doliną drugiej
+      - fale o różnych częstotliwościach
+    explanation: Wychylenia się dodają, a grzbiet i dolina mają przeciwne znaki. Dwie doliny dają głębszą dolinę.
+
+  - id: waves-and-optics-05
+    level: 2
+    question: Dwie fale o tej samej długości mają amplitudy 3 cm i 2 cm. Jaka jest **najmniejsza** możliwa amplituda po ich nałożeniu?
+    answer: 1 cm
+    wrong:
+      - 0 cm
+      - 2 cm
+      - 5 cm
+    explanation: 'Przy spotkaniu grzbietu z doliną wychylenia się odejmują: $3 - 2 = 1$ cm. Całkowite wygaszenie wymaga równych amplitud.'
+
+  - id: waves-and-optics-06
+    level: 2
+    question: Jak słuchawki z aktywną redukcją hałasu wyciszają szum samolotu?
+    answer: Wytwarzają falę, która wygasza hałas przez interferencję
+    wrong:
+      - Wytwarzają głośniejszy dźwięk, który zagłusza hałas
+      - Zamieniają hałas w niesłyszalne ultradźwięki
+      - Zmniejszają częstotliwość hałasu
+    explanation: 'Mikrofon odbiera hałas, a słuchawka odtwarza falę odwróconą: grzbiety trafiają na doliny.'
+
+  - id: waves-and-optics-07
+    level: 1
+    question: Karetka na sygnale mija cię na ulicy. Jak zmienia się wysokość dźwięku syreny, który słyszysz?
+    answer: zbliżając się, brzmi wyżej, a oddalając się, niżej
+    wrong:
+      - zbliżając się, brzmi niżej, a oddalając się, wyżej
+      - cały czas brzmi tak samo, zmienia się tylko głośność
+      - brzmi najwyżej, gdy karetka jest najdalej
+    explanation: To efekt Dopplera. Gdy źródło się zbliża, grzbiety fali docierają do ciebie częściej.
+
+  - id: waves-and-optics-08
+    level: 3
+    question: Linie w widmie dalekiej galaktyki są przesunięte ku czerwieni. Co to oznacza?
+    answer: Oddala się, więc odbierane fale są dłuższe
+    wrong:
+      - Oddala się, więc odbierane fale są krótsze
+      - Zbliża się, więc odbierane fale są dłuższe
+      - Zbliża się, więc odbierane fale są krótsze
+    explanation: Światło czerwone ma większą długość fali niż inne barwy. Przesunięcie ku niebieskiemu oznaczałoby zbliżanie się.
+
+  - id: waves-and-optics-09
+    level: 1
+    question: Które urządzenie wykorzystuje efekt Dopplera?
+    answer: radar mierzący prędkość aut
+    wrong:
+      - światłowód przesyłający dane
+      - okulary polaryzacyjne
+      - pryzmat w spektroskopie
+    explanation: Fala odbita od jadącego auta ma inną częstotliwość niż wysłana, a różnica zależy od prędkości.
+
+  - id: waves-and-optics-10
+    level: 2
+    question: Promień światła pada ukośnie z powietrza na powierzchnię jeziora. Co się z nim dzieje?
+    answer: Częściowo się odbija, a częściowo wchodzi do wody i załamuje
+    wrong:
+      - W całości wchodzi do wody i załamuje się
+      - W całości odbija się od powierzchni wody
+      - Częściowo się odbija, a reszta biegnie w wodzie bez zmiany kierunku
+    explanation: Na granicy ośrodków odbicie i załamanie zachodzą jednocześnie. Kierunek zmienia się, bo w wodzie światło jest wolniejsze.
+
+  - id: waves-and-optics-11
+    level: 3
+    question: Kiedy światło ulega całkowitemu wewnętrznemu odbiciu?
+    answer: Biegnie z wody do powietrza pod dużym kątem padania
+    wrong:
+      - Biegnie z wody do powietrza pod małym kątem padania
+      - Biegnie z powietrza do wody pod dużym kątem padania
+      - Biegnie z powietrza do wody pod małym kątem padania
+    explanation: Światło musi przechodzić do ośrodka, w którym jest szybsze, a kąt padania ma być większy od granicznego.
+
+  - id: waves-and-optics-12
+    level: 3
+    question: Światłowód ma szklany rdzeń otoczony płaszczem. Jaki warunek musi być spełniony, żeby światło nie uciekało z rdzenia?
+    answer: W rdzeniu światło biegnie wolniej niż w płaszczu
+    wrong:
+      - W rdzeniu światło biegnie szybciej niż w płaszczu
+      - W rdzeniu i w płaszczu światło ma tę samą prędkość
+      - Światło pada na płaszcz prostopadle
+    explanation: Wtedy na granicy z płaszczem może zajść całkowite wewnętrzne odbicie i światło biegnie wzdłuż rdzenia.
+
+  - id: waves-and-optics-13
+    level: 1
+    question: Która fala jest podłużna?
+    answer: dźwięk w powietrzu
+    wrong:
+      - światło lasera
+      - fala radiowa
+      - fala na szarpniętej linie
+    explanation: Cząsteczki powietrza drgają wzdłuż kierunku biegu fali. W pozostałych falach drgania są do niego prostopadłe.
+
+  - id: waves-and-optics-14
+    level: 2
+    question: Patrzysz na lampę przez dwa polaryzatory. Obracasz jeden, aż ich osie będą prostopadłe. Co widzisz?
+    answer: światło prawie całkiem znika
+    wrong:
+      - światło staje się dwa razy jaśniejsze
+      - światło zmienia barwę na czerwoną
+      - światło nie zmienia się wcale
+    explanation: Pierwszy polaryzator przepuszcza drgania w jednym kierunku, a drugi właśnie takie zatrzymuje.
+
+  - id: waves-and-optics-15
+    level: 3
+    question: Światło można spolaryzować, a dźwięku w powietrzu nie. Dlaczego?
+    answer: Dźwięk jest falą podłużną
+    wrong:
+      - Dźwięk ma za małą prędkość
+      - Dźwięk ma za długą falę
+      - Dźwięk nie ulega interferencji
+    explanation: Polaryzacja wybiera jeden z kierunków drgań prostopadłych do biegu fali. W dźwięku drgania są tylko wzdłuż tego kierunku.
+
+  - id: waves-and-optics-16
+    level: 2
+    question: Dlaczego bezchmurne niebo w dzień jest niebieskie?
+    answer: Powietrze najsilniej rozprasza światło o krótkich falach
+    wrong:
+      - Powietrze pochłania światło niebieskie i zatrzymuje je w sobie
+      - W powietrzu odbija się barwa mórz i oceanów
+      - Słońce wysyła prawie wyłącznie światło niebieskie
+    explanation: Rozproszone światło niebieskie dociera do oka ze wszystkich stron nieba. Fale dłuższe biegną prawie na wprost.
+
+  - id: waves-and-optics-17
+    level: 3
+    question: Dlaczego zachodzące Słońce jest czerwone?
+    answer: Światło niebieskie rozproszyło się po drodze
+    wrong:
+      - Słońce ma wieczorem niższą temperaturę
+      - Światło czerwone najsilniej się rozprasza
+      - Światło czerwone biegnie wtedy najszybciej
+    explanation: Nisko nad horyzontem światło pokonuje dłuższą drogę w powietrzu, więc na wprost dociera głównie czerwień.
+
+  - id: waves-and-optics-18
+    level: 2
+    question: Czym w próżni różni się światło czerwone od niebieskiego?
+    answer: ma dłuższą falę i mniejszą częstotliwość
+    wrong:
+      - ma krótszą falę i większą częstotliwość
+      - ma dłuższą falę i większą prędkość
+      - ma krótszą falę i mniejszą prędkość
+    explanation: W próżni wszystkie barwy mają tę samą prędkość, więc dłuższa fala oznacza mniejszą częstotliwość.
+
+  - id: waves-and-optics-19
+    level: 2
+    question: Co dzieje się ze światłem w kropli deszczu, gdy powstaje tęcza?
+    answer: załamuje się, odbija i rozszczepia na barwy
+    wrong:
+      - pochłania się, a kropla świeci na różne barwy
+      - polaryzuje się i zmienia częstotliwość
+      - odbija się od kropli, nie wchodząc do środka
+    explanation: Każda barwa załamuje się w wodzie trochę inaczej, więc wychodzi z kropli pod innym kątem.
+
+  - id: waves-and-optics-20
+    level: 1
+    question: Kierujesz wskaźnik laserowy przez wodę z kilkoma kroplami mleka i widzisz wiązkę z boku. Czy sprawia to rozpraszanie światła?
+    answer: true
+    explanation: Drobinki mleka odchylają część światła na boki, także w stronę oka. W czystej wodzie wiązka jest prawie niewidoczna.
+
+  - id: waves-and-optics-21
+    level: 2
+    question: 'Dwa źródła wysyłają jednakowe fale. Linia ciągła to grzbiet, przerywana to dolina. W którym punkcie fale się wygaszają?'
+    figure:
+      alt: 'Fale z dwóch źródeł jako łuki. W punkcie A przecinają się dwie linie ciągłe, w punkcie B dwie przerywane, w punkcie C ciągła z przerywaną'
+      box: [0, 0, 30, 11.5]
+      draw:
+        - { line: [[11.4, 1], [11.39, 1.19], [11.37, 1.38], [11.33, 1.56], [11.28, 1.74], [11.22, 1.92], [11.14, 2.09], [11.05, 2.25], [10.94, 2.41], [10.82, 2.56], [10.7, 2.7], [10.56, 2.82], [10.41, 2.94], [10.25, 3.05], [10.09, 3.14], [9.92, 3.22], [9.74, 3.28], [9.56, 3.33], [9.38, 3.37], [9.19, 3.39], [9, 3.4], [8.81, 3.39], [8.62, 3.37], [8.44, 3.33], [8.26, 3.28], [8.08, 3.22], [7.91, 3.14], [7.75, 3.05], [7.59, 2.94], [7.44, 2.82], [7.3, 2.7], [7.18, 2.56], [7.06, 2.41], [6.95, 2.25], [6.86, 2.09], [6.78, 1.92], [6.72, 1.74], [6.67, 1.56], [6.63, 1.38], [6.61, 1.19], [6.6, 1]], tone: muted, dash: true }
+        - { line: [[13.8, 1], [13.79, 1.38], [13.74, 1.75], [13.67, 2.12], [13.57, 2.48], [13.43, 2.84], [13.28, 3.18], [13.09, 3.51], [12.88, 3.82], [12.65, 4.12], [12.39, 4.39], [12.12, 4.65], [11.82, 4.88], [11.51, 5.09], [11.18, 5.28], [10.84, 5.43], [10.48, 5.57], [10.12, 5.67], [9.75, 5.74], [9.38, 5.79], [9, 5.8], [8.62, 5.79], [8.25, 5.74], [7.88, 5.67], [7.52, 5.57], [7.16, 5.43], [6.82, 5.28], [6.49, 5.09], [6.18, 4.88], [5.88, 4.65], [5.61, 4.39], [5.35, 4.12], [5.12, 3.82], [4.91, 3.51], [4.72, 3.18], [4.57, 2.84], [4.43, 2.48], [4.33, 2.12], [4.26, 1.75], [4.21, 1.38], [4.2, 1]], tone: accent }
+        - { line: [[16.2, 1], [16.18, 1.56], [16.11, 2.13], [16, 2.68], [15.85, 3.22], [15.65, 3.76], [15.42, 4.27], [15.14, 4.76], [14.82, 5.23], [14.47, 5.68], [14.09, 6.09], [13.68, 6.47], [13.23, 6.82], [12.76, 7.14], [12.27, 7.42], [11.76, 7.65], [11.22, 7.85], [10.68, 8], [10.13, 8.11], [9.56, 8.18], [9, 8.2], [8.44, 8.18], [7.87, 8.11], [7.32, 8], [6.78, 7.85], [6.24, 7.65], [5.73, 7.42], [5.24, 7.14], [4.77, 6.82], [4.32, 6.47], [3.91, 6.09], [3.53, 5.68], [3.18, 5.23], [2.86, 4.76], [2.58, 4.27], [2.35, 3.76], [2.15, 3.22], [2, 2.68], [1.89, 2.13], [1.82, 1.56], [1.8, 1]], tone: muted, dash: true }
+        - { line: [[18.6, 1], [18.57, 1.75], [18.48, 2.5], [18.33, 3.24], [18.13, 3.97], [17.87, 4.67], [17.55, 5.36], [17.19, 6.02], [16.77, 6.64], [16.3, 7.23], [15.79, 7.79], [15.23, 8.3], [14.64, 8.77], [14.02, 9.19], [13.36, 9.55], [12.67, 9.87], [11.97, 10.13], [11.24, 10.33], [10.5, 10.48], [9.75, 10.57], [9, 10.6], [8.25, 10.57], [7.5, 10.48], [6.76, 10.33], [6.03, 10.13], [5.33, 9.87], [4.64, 9.55], [3.98, 9.19], [3.36, 8.77], [2.77, 8.3], [2.21, 7.79], [1.7, 7.23], [1.23, 6.64], [0.81, 6.02], [0.45, 5.36]], tone: accent }
+        - { line: [[21, 1], [20.96, 1.94], [20.85, 2.88], [20.67, 3.8], [20.41, 4.71], [20.09, 5.59], [19.69, 6.45], [19.23, 7.27], [18.71, 8.05], [18.12, 8.79], [17.49, 9.49], [16.79, 10.12], [16.05, 10.71], [15.27, 11.23]], tone: muted, dash: true }
+        - { line: [[2.73, 11.23], [1.95, 10.71], [1.21, 10.12], [0.51, 9.49]], tone: muted, dash: true }
+        - { line: [[23.4, 1], [23.39, 1.19], [23.37, 1.38], [23.33, 1.56], [23.28, 1.74], [23.22, 1.92], [23.14, 2.09], [23.05, 2.25], [22.94, 2.41], [22.82, 2.56], [22.7, 2.7], [22.56, 2.82], [22.41, 2.94], [22.25, 3.05], [22.09, 3.14], [21.92, 3.22], [21.74, 3.28], [21.56, 3.33], [21.38, 3.37], [21.19, 3.39], [21, 3.4], [20.81, 3.39], [20.62, 3.37], [20.44, 3.33], [20.26, 3.28], [20.08, 3.22], [19.91, 3.14], [19.75, 3.05], [19.59, 2.94], [19.44, 2.82], [19.3, 2.7], [19.18, 2.56], [19.06, 2.41], [18.95, 2.25], [18.86, 2.09], [18.78, 1.92], [18.72, 1.74], [18.67, 1.56], [18.63, 1.38], [18.61, 1.19], [18.6, 1]], tone: muted, dash: true }
+        - { line: [[25.8, 1], [25.79, 1.38], [25.74, 1.75], [25.67, 2.12], [25.57, 2.48], [25.43, 2.84], [25.28, 3.18], [25.09, 3.51], [24.88, 3.82], [24.65, 4.12], [24.39, 4.39], [24.12, 4.65], [23.82, 4.88], [23.51, 5.09], [23.18, 5.28], [22.84, 5.43], [22.48, 5.57], [22.12, 5.67], [21.75, 5.74], [21.38, 5.79], [21, 5.8], [20.62, 5.79], [20.25, 5.74], [19.88, 5.67], [19.52, 5.57], [19.16, 5.43], [18.82, 5.28], [18.49, 5.09], [18.18, 4.88], [17.88, 4.65], [17.61, 4.39], [17.35, 4.12], [17.12, 3.82], [16.91, 3.51], [16.72, 3.18], [16.57, 2.84], [16.43, 2.48], [16.33, 2.12], [16.26, 1.75], [16.21, 1.38], [16.2, 1]], tone: accent }
+        - { line: [[28.2, 1], [28.18, 1.56], [28.11, 2.13], [28, 2.68], [27.85, 3.22], [27.65, 3.76], [27.42, 4.27], [27.14, 4.76], [26.82, 5.23], [26.47, 5.68], [26.09, 6.09], [25.68, 6.47], [25.23, 6.82], [24.76, 7.14], [24.27, 7.42], [23.76, 7.65], [23.22, 7.85], [22.68, 8], [22.13, 8.11], [21.56, 8.18], [21, 8.2], [20.44, 8.18], [19.87, 8.11], [19.32, 8], [18.78, 7.85], [18.24, 7.65], [17.73, 7.42], [17.24, 7.14], [16.77, 6.82], [16.32, 6.47], [15.91, 6.09], [15.53, 5.68], [15.18, 5.23], [14.86, 4.76], [14.58, 4.27], [14.35, 3.76], [14.15, 3.22], [14, 2.68], [13.89, 2.13], [13.82, 1.56], [13.8, 1]], tone: muted, dash: true }
+        - { line: [[29.55, 5.36], [29.19, 6.02], [28.77, 6.64], [28.3, 7.23], [27.79, 7.79], [27.23, 8.3], [26.64, 8.77], [26.02, 9.19], [25.36, 9.55], [24.67, 9.87], [23.97, 10.13], [23.24, 10.33], [22.5, 10.48], [21.75, 10.57], [21, 10.6], [20.25, 10.57], [19.5, 10.48], [18.76, 10.33], [18.03, 10.13], [17.33, 9.87], [16.64, 9.55], [15.98, 9.19], [15.36, 8.77], [14.77, 8.3], [14.21, 7.79], [13.7, 7.23], [13.23, 6.64], [12.81, 6.02], [12.45, 5.36], [12.13, 4.67], [11.87, 3.97], [11.67, 3.24], [11.52, 2.5], [11.43, 1.75], [11.4, 1]], tone: accent }
+        - { line: [[29.49, 9.49], [28.79, 10.12], [28.05, 10.71], [27.27, 11.23]], tone: muted, dash: true }
+        - { line: [[14.73, 11.23], [13.95, 10.71], [13.21, 10.12], [12.51, 9.49], [11.88, 8.79], [11.29, 8.05], [10.77, 7.27], [10.31, 6.45], [9.91, 5.59], [9.59, 4.71], [9.33, 3.8], [9.15, 2.88], [9.04, 1.94], [9, 1]], tone: muted, dash: true }
+        - { dot: [9, 1] }
+        - { dot: [21, 1] }
+        - { dot: [15, 8.49] }
+        - { text: [15, 10.19], is: 'A' }
+        - { dot: [15, 4.98] }
+        - { text: [15, 3.28], is: 'B' }
+        - { dot: [9.96, 5.7] }
+        - { text: [8.36, 6.3], is: 'C' }
+    answer: 'w C'
+    wrong: ['w A', 'w B', 'w A i w B']
+    explanation: 'W C grzbiet jednej fali spotyka się z doliną drugiej, więc drgania się znoszą. W A i w B fale się wzmacniają: spotykają się dwa grzbiety albo dwie doliny.'
+
+  - id: waves-and-optics-22
+    level: 2
+    question: 'Karetka jedzie na sygnale. Kręgi to kolejne grzbiety fali dźwiękowej. Kto słyszy wyższy dźwięk?'
+    figure:
+      alt: 'Pięć coraz większych kręgów fali. Po prawej stronie kręgi są blisko siebie, a po lewej daleko. Osoba A stoi po lewej, osoba B po prawej'
+      box: [0, 0, 30, 16]
+      draw:
+        - { circle: [16.9, 8, 1.9] }
+        - { circle: [15.8, 8, 3.4] }
+        - { circle: [14.7, 8, 4.9] }
+        - { circle: [13.6, 8, 6.4] }
+        - { circle: [12.5, 8, 7.9] }
+        - { dot: [18, 8], tone: accent }
+        - { dot: [1.5, 8], is: 'A' }
+        - { dot: [28.5, 8], is: 'B' }
+    answer: 'osoba B, bo fale są tam krótsze'
+    wrong: ['osoba A, bo fale są tam dłuższe', 'osoba B, bo fala biegnie szybciej', 'obie słyszą dokładnie to samo']
+    explanation: 'Karetka jedzie w stronę B i goni własne fale, więc grzbiety są tam gęściej. Krótsza fala to większa częstotliwość. Prędkość dźwięku jest po obu stronach taka sama.'
+
+  - id: waves-and-optics-23
+    level: 3
+    question: 'Promienie biegną z wody do powietrza. Kąt graniczny to 49°. Które promienie nie wyjdą z wody?'
+    figure:
+      alt: 'Trzy promienie w wodzie biegną ku jej powierzchni. Kąty między promieniem a powierzchnią wody to 65 stopni dla A, 50 stopni dla B i 30 stopni dla C'
+      box: [0, 0, 30, 12.5]
+      draw:
+        - { area: [[1, 10], [29, 10], [29, 0], [1, 0]], tone: accent }
+        - { line: [[4.53, 2.57], [6.27, 6.28]], arrow: true, tone: accent }
+        - { line: [[6.27, 6.28], [8, 10]], tone: accent }
+        - { angle: [[3, 10], [8, 10], [4.53, 2.57]] }
+        - { text: [4.29, 7.64], is: '65°' }
+        - { text: [4.03, 1.48], is: 'A' }
+        - { line: [[11.73, 3.72], [14.36, 6.86]], arrow: true, tone: accent }
+        - { line: [[14.36, 6.86], [17, 10]], tone: accent }
+        - { angle: [[12, 10], [17, 10], [11.73, 3.72]] }
+        - { text: [13.01, 8.14], is: '50°' }
+        - { text: [10.96, 2.8], is: 'B' }
+        - { line: [[21.07, 6], [24.54, 8]], arrow: true, tone: accent }
+        - { line: [[24.54, 8], [28, 10]], tone: accent }
+        - { angle: [[23, 10], [28, 10], [21.07, 6]] }
+        - { text: [22.4, 8.5], is: '30°' }
+        - { text: [20.03, 5.4], is: 'C' }
+        - { text: [4.5, 11.4], is: 'powietrze' }
+    answer: 'tylko C'
+    wrong: ['tylko A', 'A i B', 'B i C']
+    explanation: 'Kąt padania mierzysz od prostej prostopadłej, a nie od powierzchni wody. Wynosi 25° dla A, 40° dla B i 60° dla C, a tylko ten ostatni przekracza 49°.'
+
+  - id: waves-and-optics-24
+    level: 3
+    question: 'Dwa głośniki drgają zgodnie i wysyłają dźwięk o częstotliwości 850 Hz. Jesteś 10,2 m od jednego i 11 m od drugiego. Co słyszysz? Dźwięk ma prędkość 340 m/s.'
+    answer: 'wzmocnienie dźwięku'
+    wrong: ['osłabienie dźwięku']
+    reason:
+      answer: 'różnica dróg to dokładnie 2 długości fali'
+      wrong: ['różnica dróg to dokładnie 1,5 długości fali', 'różnica dróg jest dużo mniejsza od długości fali']
+    explanation: '$\lambda = 340 : 850 = 0{,}4$ m, a różnica dróg to 0,8 m. Fale spotykają się grzbiet z grzbietem.'
+
+  - id: waves-and-optics-25
+    level: 3
+    question: 'Karetka na sygnale oddala się od ciebie i jednocześnie hamuje. Jak zmienia się wysokość dźwięku, który słyszysz?'
+    answer: 'rośnie, ale jest niższa niż na postoju'
+    wrong: ['rośnie i jest wyższa niż na postoju', 'maleje i jest niższa niż na postoju', 'jest stała i niższa niż na postoju']
+    explanation: 'Oddalające się źródło słychać niżej. Im wolniej się oddala, tym mniejsza różnica, więc dźwięk zbliża się do tego z postoju.'
+
+generators:
+  - id: waves-and-optics-weakening
+    params: { a: [ 1, 9 ], b: [ 1, 9 ] }
+    compute: { c: a + b, s: a + b + b }
+    question: Dwie fale o tej samej długości mają amplitudy **<c> cm** i **<b> cm**. W pewnym punkcie grzbiet jednej zawsze spotyka się z doliną drugiej. Jaka jest tam amplituda drgań?
+    answer: a
+    wrong: [ s, c, '0', a + 1 ]
+    option: <value> cm
+    explanation: 'Wychylenia mają przeciwne znaki, więc odejmujemy: $<c> - <b> = <a>$ cm.'
+
+  - id: waves-and-optics-path-difference
+    params: { h: [ 1, 5 ], s: [ 10, 30 ], n: [ 1, 3 ] }
+    compute: { L: 2*h, x: s + n*L }
+    question: Dwa źródła drgają zgodnie i wysyłają fale o długości **<L> cm**. Fala z pierwszego przebyła do punktu P **<s> cm**. Jaką drogę ma przebyć fala z drugiego, żeby w P było wzmocnienie?
+    answer: x
+    wrong: [ x + h, x - h, x + 3*h ]
+    option: <value> cm
+    explanation: 'Różnica dróg musi być całkowitą liczbą długości fali. Tu $<x> - <s> = <n> \cdot <L>$ cm. Pozostałe drogi dają wygaszenie.'

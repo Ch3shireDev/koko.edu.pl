@@ -1,0 +1,313 @@
+title: Krajobraz i człowiek
+description: Dawny i współczesny krajobraz, skutki działań ludzi i obszary chronione.
+icon: 🏞️
+
+tasks:
+  - id: landscape-01
+    level: 1
+    question: Który z tych składników krajobrazu stworzyli ludzie?
+    answer: most nad rzeką
+    wrong:
+      - wzgórze za wsią
+      - jezioro w lesie
+      - strumień na łące
+    explanation: Most zbudowali ludzie, więc jest składnikiem antropogenicznym. Pozostałe składniki są przyrodnicze.
+
+  - id: landscape-02
+    level: 1
+    question: W którym zestawie są tylko przyrodnicze składniki krajobrazu?
+    answer: rzeka, wzgórze, las
+    wrong:
+      - rzeka, most, las
+      - wzgórze, zamek, łąka
+      - jezioro, molo, plaża
+    explanation: Most, zamek i molo zbudowali ludzie.
+
+  - id: landscape-03
+    level: 2
+    question: Wzdłuż rzeki ciągnie się długi ziemny wał usypany przez ludzi. Do czego służy?
+    answer: Chroni domy przed powodzią
+    wrong:
+      - Dostarcza wodę na pola
+      - Zwiększa ilość wody w rzece
+      - Pozwala statkom przybijać do brzegu
+    explanation: Gdy poziom rzeki rośnie, wał zatrzymuje wodę i nie zalewa ona okolicy.
+
+  - id: landscape-04
+    level: 2
+    question: Wiele dawnych miast powstało nad rzekami. Dlaczego?
+    answer: Rzeka dawała wodę i drogę dla towarów
+    wrong:
+      - Nad rzeką nigdy nie było powodzi
+      - Przy rzece rosło najmniej drzew
+      - Rzeka zimą ogrzewała domy
+    explanation: Rzeką spławiano towary, a woda była potrzebna do picia, mycia i pracy. Powodzie często groziły tym miastom.
+
+  - id: landscape-05
+    level: 2
+    question: Okolica ma płaski teren i bardzo żyzne gleby. Jaki krajobraz najpewniej tam zobaczysz?
+    answer: rolniczy
+    wrong:
+      - przemysłowy
+      - wielkomiejski
+      - górski
+    explanation: Na takim terenie opłaca się uprawiać rośliny, więc ludzie zakładają pola.
+
+  - id: landscape-06
+    level: 2
+    question: Gdzie najlepiej postawić wiatrak, który wytwarza prąd?
+    answer: na otwartym wzgórzu
+    wrong:
+      - w osłoniętej dolinie
+      - w środku gęstego lasu
+      - między wysokimi blokami
+    explanation: Na otwartym i wyższym terenie wiatr wieje mocniej. Drzewa, zbocza i budynki go osłabiają.
+
+  - id: landscape-07
+    level: 1
+    question: Chcesz sprawdzić, jak 70 lat temu wyglądała twoja ulica. Co ci najbardziej pomoże?
+    answer: stare fotografie
+    wrong:
+      - nowe zdjęcie satelitarne
+      - dzisiejszy plan miasta
+      - spacer tą ulicą
+    explanation: Dawne zdjęcia pokazują budynki i pola, których może już nie być. Pomogą też wspomnienia starszych sąsiadów.
+
+  - id: landscape-08
+    level: 1
+    question: Na zdjęciu sprzed 60 lat są pola i polna droga. Dziś w tym miejscu stoją bloki. Jak zmienił się teren?
+    answer: z rolniczego w mieszkaniowy
+    wrong:
+      - z mieszkaniowego w rolniczy
+      - z leśnego w mieszkaniowy
+      - z rolniczego w przemysłowy
+    explanation: Pola służyły rolnikom, a w blokach mieszkają ludzie. Teren przemysłowy zajmują fabryki.
+
+  - id: landscape-09
+    level: 2
+    question: Kwiecistą łąkę zamieniono w parking. Jaki będzie skutek dla przyrody?
+    answer: Pszczoły i motyle stracą tam źródło pokarmu
+    wrong:
+      - Przybędzie ptaków budujących gniazda w trawie
+      - Rośliny dostaną więcej wody z deszczu
+      - W upały będzie tam chłodniej niż dawniej
+    explanation: Pszczoły i motyle żywią się nektarem kwiatów. Na asfalcie nie ma ani kwiatów, ani trawy.
+
+  - id: landscape-10
+    level: 3
+    question: Na stromym zboczu wycięto wszystkie drzewa. Czego można się spodziewać po ulewach?
+    answer: Woda będzie łatwo zmywać z niego glebę
+    wrong:
+      - Gleba stanie się żyźniejsza
+      - Zbocze będzie lepiej chłonąć wodę
+      - W strumieniach będzie czystsza woda
+    explanation: Korzenie trzymają glebę, a korony osłabiają deszcz. Bez drzew woda spływa szybko i porywa ziemię.
+
+  - id: landscape-11
+    level: 1
+    question: Od czego najpewniej pochodzi nazwa wsi Dąbrowa?
+    answer: od lasu dębowego
+    wrong:
+      - od nazwy rzeki
+      - od imienia założyciela
+      - od zawodu mieszkańców
+    explanation: Dąbrowa to dawne słowo oznaczające las, w którym rosną dęby.
+
+  - id: landscape-12
+    level: 2
+    question: Pewna wieś nazywa się Kowale. O czym najpewniej mówi ta nazwa?
+    answer: o zawodzie dawnych mieszkańców
+    wrong:
+      - o roślinach, które tam rosły
+      - o ukształtowaniu terenu
+      - o kolorze tamtejszej gleby
+    explanation: W dawnych czasach w takich wsiach mieszkali rzemieślnicy, tutaj kowale. Podobnie powstała nazwa Piekary.
+
+  - id: landscape-13
+    level: 3
+    question: Skąd wzięła się nazwa miasta Augustów?
+    answer: od imienia króla
+    wrong:
+      - od nazwy miesiąca
+      - od zawodu mieszkańców
+      - od gatunku drzewa
+    explanation: Miasto założył król Zygmunt August. Wiele nazw miejscowości pochodzi od imion założycieli lub właścicieli.
+
+  - id: landscape-14
+    level: 2
+    question: Na dawnej mapie przy ulicy Młyńskiej stoi młyn. Dziś są tam bloki. O czym mówi nazwa ulicy?
+    answer: o tym, co było tam dawniej
+    wrong:
+      - o tym, co tam powstanie
+      - o pracy dzisiejszych mieszkańców
+      - o kształcie tej ulicy
+    explanation: Budynki znikają, a nazwy często zostają. Dlatego pomagają odkryć dawny krajobraz.
+
+  - id: landscape-15
+    level: 1
+    question: Co może zostać pomnikiem przyrody?
+    answer: bardzo stary dąb
+    wrong:
+      - pomnik poety w parku
+      - zabytkowy kościół
+      - ruiny zamku
+    explanation: Pomnik przyrody to cenny twór natury, na przykład stare drzewo, głaz lub źródło. Kościół i ruiny mogą być zabytkami.
+
+  - id: landscape-16
+    level: 1
+    question: Idziesz na wycieczkę do parku narodowego. Jak się zachowujesz?
+    answer: Trzymasz się wyznaczonego szlaku
+    wrong:
+      - Skracasz drogę przez las, gdy nikogo nie ma
+      - Zrywasz kwiaty tylko z dala od szlaku
+      - Karmisz spotkane dzikie zwierzęta
+    explanation: Poza szlakiem łatwo zniszczyć rośliny i spłoszyć zwierzęta. Karmione zwierzęta przestają bać się ludzi.
+
+  - id: landscape-17
+    level: 1
+    question: W rezerwacie widzisz piękny, rzadki storczyk. Co robisz?
+    answer: Robisz mu zdjęcie ze szlaku
+    wrong:
+      - Zrywasz tylko jeden kwiat
+      - Zabierasz nasiona do ogrodu
+      - Wykopujesz go razem z korzeniami
+    explanation: W rezerwacie nie wolno niszczyć ani zabierać roślin. Zdjęcie im nie szkodzi.
+
+  - id: landscape-18
+    level: 2
+    question: W rezerwacie leży przewrócone, martwe drzewo i nikt go nie usuwa. Dlaczego?
+    answer: Jest domem i pokarmem dla wielu organizmów
+    wrong:
+      - Z czasem wypuści nowe korzenie i liście
+      - Odstrasza owady od żywych drzew
+      - Chroni żywe drzewa przed silnym słońcem
+    explanation: W martwym drewnie żyją owady, grzyby i mchy. Z czasem użyźni ono glebę.
+
+  - id: landscape-19
+    level: 2
+    question: Co w twojej okolicy może być chronione jako zabytek, a nie jako pomnik przyrody?
+    answer: dwustuletni drewniany młyn
+    wrong:
+      - trzystuletnia lipa przy drodze
+      - wielki głaz na środku pola
+      - jaskinia pod wzgórzem
+    explanation: Zabytki to dawne dzieła ludzi. Lipa, głaz i jaskinia są tworami przyrody.
+
+  - id: landscape-20
+    level: 3
+    question: Gmina musi zbudować drogę. Najkrótsza trasa biegnie przez mokradło, na którym żyją żaby. Które rozwiązanie najlepiej godzi potrzeby ludzi i przyrody?
+    answer: poprowadzenie drogi obok mokradła
+    wrong:
+      - osuszenie mokradła przed budową
+      - przewiezienie wszystkich żab nad morze
+      - zbudowanie węższej drogi przez mokradło
+    explanation: Droga powstanie, a żaby zachowają miejsce do życia. Nawet wąska droga podzieliłaby mokradło.
+
+  - id: landscape-21
+    level: 2
+    question: Na rzece zbudowano zaporę. Jaki nowy składnik krajobrazu pojawił się przed nią?
+    answer: sztuczne jezioro
+    wrong:
+      - naturalne jezioro
+      - nowe wzgórze
+      - nowa rzeka
+    explanation: Zapora spiętrza wodę i zalewa dolinę. Taki zbiornik powstał przez działanie ludzi.
+
+  - id: landscape-22
+    level: 1
+    question: Z okna widzisz bloki, ruchliwe ulice, sklepy i mały park. Jaki to krajobraz?
+    answer: miejski
+    wrong:
+      - wiejski
+      - przemysłowy
+      - naturalny
+    explanation: W mieście przeważają budynki i ulice. Park też założyli ludzie.
+
+  - id: landscape-23
+    level: 2
+    question: Nowe magazyny często stoją blisko autostrad. Dlaczego?
+    answer: Łatwo tam przywieźć i wywieźć towary
+    wrong:
+      - Przy autostradzie jest żyzna gleba
+      - Przy autostradzie jest czyste powietrze
+      - Hałas aut pomaga chronić towary
+    explanation: Droga wpływa na to, co powstaje obok niej. Krótki dojazd oszczędza czas i paliwo.
+
+  - id: landscape-24
+    level: 3
+    question: Stary rynek w mieście wyłożono betonem i wycięto na nim lipy. Jak zmieni się to miejsce w upalne dni?
+    answer: Będzie tam wyraźnie goręcej niż wcześniej
+    wrong:
+      - Będzie tam chłodniej niż wcześniej
+      - Będzie tam wilgotniej niż wcześniej
+      - Temperatura się tam nie zmieni
+    explanation: Drzewa dają cień i oddają wodę do powietrza, a to chłodzi okolicę. Beton mocno się nagrzewa.
+
+  - id: landscape-25
+    level: 1
+    question: To przekrój terenu. Gdzie po ulewie zbierze się najwięcej wody?
+    figure:
+      alt: 'Przekrój terenu. Punkt A leży na szczycie wzniesienia, B w połowie stromego zbocza, C w zagłębieniu między wzniesieniami, a D na płaskim, wysoko położonym terenie'
+      box: [0, 0, 300, 180]
+      draw:
+        - { line: [[0, 60], [25, 90], [50, 130], [70, 142], [90, 130], [115, 85], [140, 40], [160, 28], [180, 38], [210, 80], [235, 98], [300, 98]], tone: accent }
+        - { dot: [70, 142], is: A }
+        - { dot: [115, 85], is: B }
+        - { dot: [160, 28], is: C }
+        - { dot: [270, 98], is: D }
+    answer: w punkcie C
+    wrong: [w punkcie A, w punkcie B, w punkcie D]
+    explanation: Woda spływa w dół i zbiera się w najniższym miejscu, czyli w dolinie. Na stoku B tylko przepływa.
+
+  - id: landscape-26
+    level: 2
+    question: 'Po którym roku zabudowa zajęła w gminie więcej miejsca niż pola?'
+    figure:
+      alt: 'Udział w powierzchni gminy. Pola: 1960 60%, 1980 50%, 2000 35%, 2020 20%. Zabudowa: 1960 10%, 1980 20%, 2000 35%, 2020 55%'
+      box: [1960, 0, 2020, 70]
+      ratio: 0.57
+      step: [20, 10]
+      axes: [rok, '%']
+      draw:
+        - { line: [[1960, 60], [1980, 50], [2000, 35], [2020, 20]] }
+        - { line: [[1960, 10], [1980, 20], [2000, 35], [2020, 55]], tone: accent }
+        - { text: [1976, 60], is: pola }
+        - { text: [1978, 10], is: zabudowa }
+    answer: po 2000
+    wrong: [po 1980, po 2010, po 1960]
+    explanation: Linie przecinają się w 2000 roku, a potem linia zabudowy biegnie wyżej. Od 1960 roku zabudowy przybywa, ale długo jest jej mniej niż pól.
+
+  - id: landscape-27
+    level: 2
+    question: 'Na pniu ściętej sosny widać słoje. Większość jest szeroka, a kilka obok siebie bardzo wąskich. O czym mówią te wąskie?'
+    answer: 'o kilku suchych lub trudnych latach'
+    wrong:
+      - 'o kilku latach szybkiego wzrostu'
+      - 'o miejscach, gdzie wyrastały gałęzie'
+      - 'o liczbie wycinek w tym lesie'
+    explanation: 'Co roku przybywa jeden słój. Gdy brakuje wody lub jest zimno, drzewo rośnie wolno i słój jest wąski.'
+
+generators:
+  - id: old-photo-age
+    params:
+      a:
+        - 20
+        - 90
+      b:
+        - 5
+        - 24
+    compute:
+      A: 1900 + a
+      B: 2000 + b
+      w: 100 + b - a
+    question: Porównujesz dwa zdjęcia tej samej ulicy. Stare zrobiono w **<A>** roku, a nowe w **<B>** roku. Ile lat dzieli te zdjęcia?
+    answer: w
+    wrong:
+      - w + 10
+      - w - 10
+      - w + 1
+      - w - 1
+      - w + 100
+      - w + 20
+    option: <value>
+    explanation: 'Od późniejszego roku odejmujemy wcześniejszy: $<B> - <A> = <w>$.'

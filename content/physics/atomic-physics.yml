@@ -1,0 +1,369 @@
+title: Fizyka atomowa
+description: Dualizm światła, widma i efekt fotoelektryczny.
+icon: 🔦
+
+examples:
+  - title: Energia fotonu
+    for: [atomic-physics-06, atomic-physics-19, atomic-physics-photon-count]
+    problem: 'Światło ma częstotliwość $5 \cdot 10^{14}$ Hz. Jaką energię ma jeden foton? Przyjmij $h = 6{,}6 \cdot 10^{-34}$ J·s.'
+    steps:
+      - 'Energia fotonu: $E = h \cdot f$.'
+      - '$E = 6{,}6 \cdot 10^{-34} \cdot 5 \cdot 10^{14} = 33 \cdot 10^{-20}$ J.'
+      - 'Zapisujemy inaczej: $E = 3{,}3 \cdot 10^{-19}$ J.'
+    try:
+      problem: 'Ultrafiolet ma częstotliwość $2 \cdot 10^{15}$ Hz. Jaką energię ma jego foton?'
+      steps:
+        - $E = h \cdot f$
+        - $E = 6{,}6 \cdot 10^{-34} \cdot 2 \cdot 10^{15} = \boxed{?}$
+      answer: $13{,}2 \cdot 10^{-19}$ J
+      wrong:
+        - $3{,}3 \cdot 10^{-19}$ J
+        - $13{,}2 \cdot 10^{-49}$ J
+        - $8{,}6 \cdot 10^{-19}$ J
+      explanation: 'Mnożymy liczby, a wykładniki dodajemy: $-34 + 15 = -19$. Można też zapisać $1{,}32 \cdot 10^{-18}$ J.'
+
+  - title: Przejście między poziomami
+    for: [atomic-physics-21, atomic-physics-transition, atomic-physics-ionization, atomic-physics-levels]
+    problem: Elektron w atomie wodoru przechodzi z poziomu −1,5 eV na poziom −3,4 eV. Jaką energię ma wysłany foton?
+    steps:
+      - Energia atomu maleje, więc nadmiar zabiera foton.
+      - 'Od energii wyższej odejmujemy niższą: $-1{,}5 - (-3{,}4) = 1{,}9$ eV.'
+    try:
+      problem: Elektron w atomie wodoru przechodzi z poziomu −3,4 eV na poziom −13,6 eV. Jaką energię ma wysłany foton?
+      steps:
+        - Foton zabiera różnicę energii poziomów.
+        - $-3{,}4 - (-13{,}6) = \boxed{?}$
+      answer: 10,2 eV
+      wrong:
+        - 3,4 eV
+        - 13,6 eV
+        - 17 eV
+      explanation: Odejmujemy liczbę ujemną, więc $13{,}6 - 3{,}4 = 10{,}2$ eV. Wynik 17 eV to dodanie obu wartości.
+
+tasks:
+  - id: atomic-physics-01
+    level: 1
+    question: Kowal rozgrzewa kawałek stali coraz mocniej. W jakiej kolejności zmienia się barwa jej świecenia?
+    answer: czerwona, żółta, biała
+    wrong:
+      - biała, żółta, czerwona
+      - żółta, czerwona, biała
+      - czerwona, biała, żółta
+    explanation: Im wyższa temperatura, tym więcej promieniowania o krótszych falach. Najpierw widać czerwień, a na końcu mieszaninę wszystkich barw.
+
+  - id: atomic-physics-02
+    level: 1
+    question: Kamera termowizyjna pokazuje człowieka w zupełnej ciemności. Co rejestruje?
+    answer: podczerwień wysyłaną przez ciało
+    wrong:
+      - ultrafiolet wysyłany przez ciało
+      - światło gwiazd odbite od skóry
+      - podczerwień wysłaną przez kamerę i odbitą
+    explanation: Każde ciało wysyła promieniowanie termiczne. Przy temperaturze skóry jest to głównie podczerwień.
+
+  - id: atomic-physics-03
+    level: 1
+    question: Jedna gwiazda świeci na niebiesko, a druga na czerwono. Co wiesz o ich powierzchniach?
+    answer: niebieska jest gorętsza
+    wrong:
+      - czerwona jest gorętsza
+      - obie mają taką samą temperaturę
+      - barwa zależy tylko od odległości
+    explanation: Im gorętsze ciało, tym krótsze fale przeważają w jego promieniowaniu, a światło niebieskie ma krótsze fale niż czerwone.
+
+  - id: atomic-physics-04
+    level: 3
+    question: Temperatura włókna żarówki rośnie. Jak zmienia się jego promieniowanie?
+    answer: rośnie jego moc, a przeważają coraz krótsze fale
+    wrong:
+      - rośnie jego moc, a przeważają coraz dłuższe fale
+      - jego moc się nie zmienia, zmienia się tylko barwa
+      - jego barwa się nie zmienia, rośnie tylko moc
+    explanation: Gorętsze ciało wysyła więcej energii i świeci bardziej biało. Dlatego przygaszona żarówka jest ciemna i czerwonawa.
+
+  - id: atomic-physics-05
+    level: 1
+    question: Czy przedmioty o temperaturze pokojowej, na przykład krzesło, wysyłają promieniowanie termiczne?
+    answer: true
+    explanation: Wysyła je każde ciało o temperaturze wyższej od zera bezwzględnego. W temperaturze pokojowej jest to niewidoczna podczerwień.
+
+  - id: atomic-physics-06
+    level: 1
+    question: Porównujesz foton światła niebieskiego i foton światła czerwonego w próżni. Czym różni się foton niebieski?
+    answer: ma większą energię
+    wrong:
+      - ma mniejszą energię
+      - ma większą prędkość
+      - ma mniejszą częstotliwość
+    explanation: 'Energia fotonu rośnie z częstotliwością: $E = h \cdot f$. Prędkość wszystkich fotonów w próżni jest taka sama.'
+
+  - id: atomic-physics-07
+    level: 2
+    question: Zwiększasz moc czerwonego lasera, a barwa światła się nie zmienia. Co dzieje się z fotonami?
+    answer: jest ich więcej, każdy ma tę samą energię
+    wrong:
+      - jest ich tyle samo, każdy ma większą energię
+      - jest ich więcej, każdy ma mniejszą energię
+      - jest ich tyle samo, ale poruszają się szybciej
+    explanation: Energia fotonu zależy tylko od częstotliwości, a ta się nie zmieniła. Większa moc to więcej fotonów na sekundę.
+
+  - id: atomic-physics-08
+    level: 2
+    question: Które zjawisko świadczy o tym, że światło zachowuje się jak strumień cząstek?
+    answer: efekt fotoelektryczny
+    wrong:
+      - interferencja światła
+      - dyfrakcja na szczelinie
+      - polaryzacja światła
+    explanation: Pojedynczy foton oddaje całą energię jednemu elektronowi. Pozostałe zjawiska pokazują falową naturę światła.
+
+  - id: atomic-physics-09
+    level: 1
+    question: Jak wygląda widmo światła wysyłanego przez świecący, rozrzedzony neon?
+    answer: jasne linie na ciemnym tle
+    wrong:
+      - ciemne linie na tęczowym tle
+      - ciągła tęcza bez przerw
+      - równomierne białe światło
+    explanation: Atomy gazu wysyłają tylko fotony o określonych energiach. Ciągłe widmo daje na przykład rozgrzane włókno żarówki.
+
+  - id: atomic-physics-10
+    level: 2
+    question: W widmie słonecznym jest wiele ciemnych linii. Skąd się biorą?
+    answer: Gazy w atmosferze Słońca pochłaniają część fotonów
+    wrong:
+      - Wnętrze Słońca nie wytwarza światła tych barw
+      - Plamy na Słońcu zasłaniają część światła
+      - Planety pochłaniają te barwy po drodze
+    explanation: Atomy w chłodniejszych, zewnętrznych warstwach pochłaniają fotony o energiach pasujących do ich poziomów.
+
+  - id: atomic-physics-11
+    level: 2
+    question: Świecący wodór daje jasną linię o długości fali 656 nm. Gdzie wodór może dać ciemną linię w widmie absorpcyjnym?
+    answer: także przy 656 nm
+    wrong:
+      - tylko przy falach krótszych niż 656 nm
+      - tylko przy falach dłuższych niż 656 nm
+      - nigdzie, bo wodór tylko wysyła światło
+    explanation: Atom pochłania i wysyła fotony o tych samych energiach, bo decydują o nich różnice między tymi samymi poziomami.
+
+  - id: atomic-physics-12
+    level: 2
+    question: Jak astronomowie ustalają, z jakich pierwiastków składa się gwiazda?
+    answer: Porównują linie w jej widmie z widmami gazów na Ziemi
+    wrong:
+      - Mierzą jej jasność i porównują z jasnością Słońca
+      - Określają pierwiastki na podstawie samej barwy gwiazdy
+      - Badają próbki materii przyniesione przez wiatr słoneczny
+    explanation: Każdy pierwiastek ma własny układ linii widmowych, jak odcisk palca.
+
+  - id: atomic-physics-13
+    level: 1
+    question: Kiedy atom jest w stanie podstawowym?
+    answer: gdy ma najmniejszą możliwą energię
+    wrong:
+      - gdy właśnie pochłonął foton
+      - gdy stracił wszystkie elektrony
+      - gdy ma tyle samo protonów i neutronów
+    explanation: Po dostarczeniu energii atom przechodzi do stanu wzbudzonego, a potem wraca, wysyłając fotony.
+
+  - id: atomic-physics-14
+    level: 3
+    question: 'Pewien atom ma tylko trzy poziomy energii: −10 eV, −6 eV i −4 eV. Fotonu o jakiej energii **nie może** wysłać, przechodząc między nimi?'
+    answer: 5 eV
+    wrong:
+      - 2 eV
+      - 4 eV
+      - 6 eV
+    explanation: Możliwe różnice to $10 - 6 = 4$, $6 - 4 = 2$ i $10 - 4 = 6$ eV. Różnicy 5 eV nie ma.
+
+  - id: atomic-physics-15
+    level: 3
+    question: Atom w stanie podstawowym potrzebuje 2 eV, aby przejść na pierwszy poziom wzbudzony, a 5 eV na drugi. Do jonizacji potrzeba 9 eV. Trafia w niego foton 3 eV. Co się stanie?
+    answer: Foton nie zostanie pochłonięty
+    wrong:
+      - Atom przejdzie na pierwszy poziom, a 1 eV zachowa foton
+      - Atom przejdzie na drugi poziom, pobierając brakujące 2 eV
+      - Atom zatrzyma się na poziomie pośrednim
+    explanation: Foton jest pochłaniany w całości albo wcale. Jego energia musi pasować do różnicy poziomów.
+
+  - id: atomic-physics-16
+    level: 2
+    question: Czerwone światło nie wybija elektronów z metalowej płytki. Co trzeba zmienić, żeby zaszedł efekt fotoelektryczny?
+    answer: użyć światła o większej częstotliwości
+    wrong:
+      - użyć jaśniejszego światła czerwonego
+      - oświetlać płytkę znacznie dłużej
+      - użyć światła o większej długości fali
+    explanation: Elektron pochłania jeden foton naraz, więc to pojedynczy foton musi mieć dość energii. Jasność tylko zwiększa ich liczbę.
+
+  - id: atomic-physics-17
+    level: 1
+    question: Do wybicia elektronu z pewnego metalu potrzeba co najmniej 2,3 eV. Który foton **nie** wybije elektronu?
+    answer: foton 2,1 eV
+    wrong:
+      - foton 2,4 eV
+      - foton 3,1 eV
+      - foton 5,0 eV
+    explanation: Energia fotonu jest za mała, a elektron nie zbiera energii z kilku fotonów.
+
+  - id: atomic-physics-18
+    level: 3
+    question: Ultrafiolet wybija elektrony z płytki. Podwajasz jego natężenie, a częstotliwość zostawiasz bez zmian. Co się zmieni?
+    answer: Wzrośnie liczba wybitych elektronów
+    wrong:
+      - Wzrośnie największa energia elektronów
+      - Zmaleje częstotliwość graniczna metalu
+      - Zmaleje energia pojedynczego fotonu
+    explanation: Dwa razy więcej fotonów wybija więcej elektronów. Ich największa energia zależy tylko od częstotliwości światła.
+
+  - id: atomic-physics-19
+    level: 2
+    question: Dlaczego ultrafiolet może uszkodzić skórę, a światło widzialne o tej samej mocy nie?
+    answer: Foton ultrafioletu ma dość energii, by rozerwać wiązania
+    wrong:
+      - Ultrafiolet porusza się znacznie szybciej niż światło
+      - Ultrafiolet mocniej ogrzewa skórę, bo ma dłuższą falę
+      - W wiązce ultrafioletu jest więcej fotonów
+    explanation: Liczy się energia pojedynczego fotonu. Przy tej samej mocy fotonów ultrafioletu jest nawet mniej.
+
+  - id: atomic-physics-20
+    level: 3
+    question: Na atom działa promieniowanie o częstotliwości mniejszej od granicznej dla jonizacji. Zwiększasz jego natężenie 10 razy. Czy zacznie jonizować atomy, wybijając elektrony pojedynczymi fotonami?
+    answer: false
+    explanation: Fotonów jest więcej, ale każdy nadal ma za małą energię. Trzeba zwiększyć częstotliwość.
+
+  - id: atomic-physics-21
+    level: 2
+    question: 'Strzałki pokazują przejścia elektronu w atomie. Przy którym atom wysyła foton o największej częstotliwości?'
+    figure:
+      alt: 'Cztery poziomy energii, coraz gęściej ku górze. Strzałka 1 biegnie w górę z najniższego poziomu na najwyższy, 2 w dół z najwyższego na drugi, 3 w dół z drugiego na najniższy, 4 w dół z najwyższego na trzeci'
+      box: [0, 0, 30, 14]
+      draw:
+        - { line: [[2, 1], [28, 1]] }
+        - { line: [[2, 8], [28, 8]] }
+        - { line: [[2, 11], [28, 11]] }
+        - { line: [[2, 13], [28, 13]] }
+        - { line: [[6, 1], [6, 13]], arrow: true, tone: accent }
+        - { text: [7.6, 4.5], is: '1' }
+        - { line: [[12, 13], [12, 8]], arrow: true, tone: accent }
+        - { text: [13.6, 9.5], is: '2' }
+        - { line: [[18, 8], [18, 1]], arrow: true, tone: accent }
+        - { text: [19.6, 4.5], is: '3' }
+        - { line: [[24, 13], [24, 11]], arrow: true, tone: accent }
+        - { text: [25.6, 12], is: '4' }
+    answer: 'przy przejściu 3'
+    wrong: ['przy przejściu 1', 'przy przejściu 2', 'przy przejściu 4']
+    explanation: 'Foton jest wysyłany przy przejściu w dół, a częstotliwość rośnie z różnicą energii. Strzałka 1 jest najdłuższa, ale to pochłonięcie fotonu.'
+
+  - id: atomic-physics-22
+    level: 2
+    question: 'Które gazy są w atmosferze gwiazdy? Porównaj jej ciemne linie widmowe z liniami gazów X, Y i Z.'
+    figure:
+      alt: 'Cztery paski widma z pionowymi liniami, u góry gwiazda, niżej gazy X, Y i Z. Położenia linii gwiazdy: 9, 13, 15, 20, 22, 24. Gaz X: 9, 15, 24. Gaz Y: 11, 17, 26. Gaz Z: 13, 20, 22'
+      box: [0, 0, 30, 12.5]
+      draw:
+        - { line: [[7, 9.8], [29, 9.8], [29, 11.8], [7, 11.8], [7, 9.8]] }
+        - { line: [[9, 9.8], [9, 11.8]], tone: accent }
+        - { line: [[13, 9.8], [13, 11.8]], tone: accent }
+        - { line: [[15, 9.8], [15, 11.8]], tone: accent }
+        - { line: [[20, 9.8], [20, 11.8]], tone: accent }
+        - { line: [[22, 9.8], [22, 11.8]], tone: accent }
+        - { line: [[24, 9.8], [24, 11.8]], tone: accent }
+        - { text: [3, 10.8], is: 'gwiazda' }
+        - { line: [[7, 6.4], [29, 6.4], [29, 8.4], [7, 8.4], [7, 6.4]] }
+        - { line: [[9, 6.4], [9, 8.4]], tone: accent }
+        - { line: [[15, 6.4], [15, 8.4]], tone: accent }
+        - { line: [[24, 6.4], [24, 8.4]], tone: accent }
+        - { text: [3, 7.4], is: 'X' }
+        - { line: [[7, 3.4], [29, 3.4], [29, 5.4], [7, 5.4], [7, 3.4]] }
+        - { line: [[11.5, 3.4], [11.5, 5.4]], tone: accent }
+        - { line: [[17.5, 3.4], [17.5, 5.4]], tone: accent }
+        - { line: [[26.5, 3.4], [26.5, 5.4]], tone: accent }
+        - { text: [3, 4.4], is: 'Y' }
+        - { line: [[7, 0.4], [29, 0.4], [29, 2.4], [7, 2.4], [7, 0.4]] }
+        - { line: [[13, 0.4], [13, 2.4]], tone: accent }
+        - { line: [[20, 0.4], [20, 2.4]], tone: accent }
+        - { line: [[22, 0.4], [22, 2.4]], tone: accent }
+        - { text: [3, 1.4], is: 'Z' }
+    answer: 'X i Z'
+    wrong: ['X i Y', 'tylko X', 'X, Y i Z']
+    explanation: 'Wszystkie linie gazów X i Z mają odpowiedniki w widmie gwiazdy. Żadna linia gazu Y do niego nie pasuje.'
+
+  - id: atomic-physics-23
+    level: 2
+    question: 'Wykres pokazuje promieniowanie trzech gwiazd. Która ma najgorętszą powierzchnię?'
+    figure:
+      alt: 'Wykres natężenia promieniowania od długości fali, trzy krzywe. Maksimum krzywej A jest przy 480 nm, B przy 580 nm, a C przy 720 nm'
+      box: [0, 0, 1500, 11]
+      ratio: 0.48
+      step: [300, 0]
+      axes: ['λ [nm]', 'natężenie']
+      draw:
+        - { line: [[200, 0.73], [250, 2.62], [300, 5.2], [350, 7.54], [400, 9.12], [450, 9.88], [500, 9.97], [550, 9.62], [600, 9.01], [650, 8.26], [700, 7.48], [750, 6.72], [800, 6], [850, 5.34], [900, 4.74], [950, 4.21], [1000, 3.74], [1050, 3.33], [1100, 2.96], [1150, 2.64], [1200, 2.36], [1250, 2.11], [1300, 1.89], [1350, 1.7], [1400, 1.53], [1450, 1.38], [1500, 1.25]], tone: accent }
+        - { line: [[200, 0.07], [250, 0.38], [300, 1.05], [350, 1.91], [400, 2.75], [450, 3.39], [500, 3.8], [550, 3.99], [600, 4.01], [650, 3.9], [700, 3.71], [750, 3.47], [800, 3.22], [850, 2.95], [900, 2.7], [950, 2.46], [1000, 2.23], [1050, 2.02], [1100, 1.83], [1150, 1.66], [1200, 1.5], [1250, 1.36], [1300, 1.24], [1350, 1.12], [1400, 1.02], [1450, 0.93], [1500, 0.85]] }
+        - { line: [[200, 0], [250, 0.02], [300, 0.1], [350, 0.25], [400, 0.45], [450, 0.68], [500, 0.9], [550, 1.08], [600, 1.2], [650, 1.28], [700, 1.31], [750, 1.31], [800, 1.29], [850, 1.24], [900, 1.19], [950, 1.12], [1000, 1.05], [1050, 0.99], [1100, 0.92], [1150, 0.85], [1200, 0.79], [1250, 0.73], [1300, 0.68], [1350, 0.62], [1400, 0.58], [1450, 0.53], [1500, 0.49]], tone: muted }
+        - { text: [600, 10.1], is: 'A' }
+        - { text: [720, 4.8], is: 'B' }
+        - { text: [900, 0.7], is: 'C' }
+    answer: 'gwiazda A'
+    wrong: ['gwiazda B', 'gwiazda C', 'wszystkie tak samo']
+    explanation: 'Im gorętsze ciało, tym na krótszą falę przypada maksimum promieniowania. Najbardziej w lewo jest szczyt krzywej A.'
+
+  - id: atomic-physics-24
+    level: 2
+    question: 'W atomie wodoru elektron przeskakuje raz z poziomu 5 na 3, a raz z 4 na 3. Który foton ma dłuższą falę?'
+    answer: 'ten z przejścia 4 na 3'
+    wrong: ['ten z przejścia 5 na 3']
+    reason:
+      answer: 'jego energia jest mniejsza'
+      wrong: ['jego energia jest większa', 'jego prędkość jest mniejsza']
+    explanation: '$E = \frac{hc}{\lambda}$: mniejsza energia to dłuższa fala.'
+
+generators:
+  - id: atomic-physics-transition
+    params: { b: [ 1, 9 ], d: [ 1, 9 ] }
+    compute: { a: b + d }
+    question: Atom przechodzi z poziomu o energii **−<b> eV** na poziom **−<a> eV**. Jaką energię ma wysłany foton?
+    answer: d
+    wrong: [ a + b, a, a + b + 1, b ]
+    option: <value> eV
+    explanation: 'Foton zabiera różnicę energii poziomów: $-<b> - (-<a>) = <d>$ eV.'
+
+  - id: atomic-physics-ionization
+    params: { b: [ 2, 13 ], k: [ 1, 9 ] }
+    compute: { E: b + k }
+    question: Elektron jest w atomie na poziomie **−<b> eV**. Atom pochłania foton o energii **<E> eV** i traci ten elektron. Jaką energię kinetyczną ma uwolniony elektron?
+    answer: k
+    wrong: [ E, E + b, b, k + 1 ]
+    option: <value> eV
+    explanation: 'Na jonizację zużywa się $<b>$ eV, a reszta zostaje elektronowi: $<E> - <b> = <k>$ eV.'
+
+  - id: atomic-physics-photon-count
+    params: { e: [ 2, 5 ], n: [ 10, 60 ] }
+    compute: { T: e*n }
+    question: Bardzo słaby błysk światła niesie energię **<T> eV**. Każdy foton ma **<e> eV**. Z ilu fotonów składa się błysk?
+    answer: n
+    wrong: [ T, T - e, n + e, T + e, 2*n ]
+    option: '<value>'
+    explanation: 'Dzielimy energię błysku przez energię fotonu: $<T> : <e> = <n>$.'
+
+  - id: atomic-physics-levels
+    params: { a: [11, 15], b: [6, 9], c: [2, 4] }
+    compute: { d: b - c }
+    question: 'Atom ma trzy poziomy energii. Jaką energię ma foton wysłany w pokazanym przejściu?'
+    figure:
+      alt: 'Trzy poziomy energii: <a> eV, <b> eV i <c> eV poniżej zera. Strzałka prowadzi z poziomu najwyższego na środkowy'
+      box: [0, 0, 30, 15]
+      draw:
+        - { line: [[2, 16 - a], [21, 16 - a]] }
+        - { text: [25, 16 - a], is: '−<a> eV' }
+        - { line: [[2, 16 - b], [21, 16 - b]] }
+        - { text: [25, 16 - b], is: '−<b> eV' }
+        - { line: [[2, 16 - c], [21, 16 - c]] }
+        - { text: [25, 16 - c], is: '−<c> eV' }
+        - { line: [[11, 16 - c], [11, 16 - b]], arrow: true, tone: accent }
+    answer: d
+    wrong: [a - c, a - b, b + c, c, b, d + 2]
+    option: '<value> eV'
+    explanation: 'Foton zabiera różnicę energii poziomów na końcach strzałki: $-<c> - (-<b>) = <d>$ eV.'

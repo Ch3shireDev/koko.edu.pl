@@ -1,0 +1,446 @@
+title: Trygonometria
+description: Sinus, cosinus, tangens oraz twierdzenia sinusów i cosinusów.
+icon: 📐
+requires: [pythagoras]
+
+examples:
+  - title: Długość boku z sinusa
+    for: [trigonometry-06, trigonometry-23, trigonometry-side-from-sine]
+    problem: 'Przeciwprostokątna ma 10 cm, a jeden z kątów ostrych $30°$. Jaką długość ma bok naprzeciw tego kąta?'
+    steps:
+      - 'Znamy przeciwprostokątną i szukamy boku naprzeciw kąta. Łączy je sinus.'
+      - '$\sin 30° = \frac{x}{10}$, a $\sin 30° = \frac{1}{2}$.'
+      - '$x = 10 \cdot \frac{1}{2} = 5$ cm'
+    try:
+      problem: 'Przeciwprostokątna ma 8 cm, a jeden z kątów ostrych $60°$. Jaką długość ma przyprostokątna leżąca przy tym kącie?'
+      steps:
+        - 'Bok przy kącie i przeciwprostokątną łączy cosinus: $\cos 60° = \frac{x}{8}$.'
+        - '$x = 8 \cdot \frac{1}{2} = \boxed{?}$'
+      answer: '4 cm'
+      wrong: ['$4\sqrt{3}$ cm', '16 cm', '$4\sqrt{2}$ cm']
+      explanation: '$\cos 60° = \frac{1}{2}$. Długość $4\sqrt{3}$ ma bok naprzeciw kąta $60°$.'
+
+  - title: Twierdzenie cosinusów
+    for: [trigonometry-15, trigonometry-18, trigonometry-law-of-cosines]
+    problem: 'Dwa boki trójkąta mają 5 cm i 8 cm, a kąt między nimi $60°$. Jaką długość ma trzeci bok?'
+    steps:
+      - 'Znamy dwa boki i kąt między nimi: $c^2 = a^2 + b^2 - 2ab\cos\gamma$.'
+      - '$c^2 = 25 + 64 - 2 \cdot 5 \cdot 8 \cdot \frac{1}{2} = 49$'
+      - '$c = 7$ cm'
+    try:
+      problem: 'Dwa boki trójkąta mają 7 cm i 15 cm, a kąt między nimi $60°$. Jaką długość ma trzeci bok?'
+      steps:
+        - '$c^2 = 49 + 225 - 105 = 169$'
+        - '$c = \boxed{?}$'
+      answer: '13 cm'
+      wrong: ['169 cm', '22 cm', '8 cm']
+      explanation: '$\sqrt{169} = 13$. Odejmujemy $2 \cdot 7 \cdot 15 \cdot \frac{1}{2} = 105$.'
+
+tasks:
+  - id: trigonometry-26
+    level: 1
+    question: 'Dwa trójkąty prostokątne mają kąt $35°$, a boki drugiego są 3 razy dłuższe. Jaki jest w nim sinus tego kąta w porównaniu z pierwszym?'
+    answer: 'taki sam'
+    wrong:
+      - '3 razy większy'
+      - '3 razy mniejszy'
+      - '9 razy większy'
+    explanation: 'Sinus to stosunek boków. Gdy oba rosną 3 razy, ich iloraz się nie zmienia.'
+
+  - id: trigonometry-02
+    level: 1
+    question: 'Trójkąt prostokątny ma boki 8, 15 i 17. Ile wynosi tangens kąta leżącego naprzeciw boku 15?'
+    answer: '$\frac{15}{8}$'
+    wrong:
+      - '$\frac{8}{15}$'
+      - '$\frac{15}{17}$'
+      - '$\frac{8}{17}$'
+    explanation: 'Tangens to bok naprzeciw kąta podzielony przez drugą przyprostokątną.'
+
+  - id: trigonometry-03
+    level: 1
+    question: 'Oblicz: $\sin 30° + \cos 60°$'
+    answer: '$1$'
+    wrong:
+      - '$\sqrt{3}$'
+      - '$\frac{1}{2}$'
+      - '$\frac{1 + \sqrt{3}}{2}$'
+    explanation: 'Obie wartości to $\frac{1}{2}$, bo kąty $30°$ i $60°$ dopełniają się do $90°$.'
+
+  - id: trigonometry-04
+    level: 1
+    question: 'Która liczba **nie** może być sinusem kąta ostrego?'
+    answer: '$1{,}2$'
+    wrong:
+      - '$0{,}05$'
+      - '$\frac{\sqrt{3}}{2}$'
+      - '$\frac{9}{10}$'
+    explanation: 'Przeciwprostokątna jest najdłuższym bokiem, więc sinus kąta ostrego jest mniejszy od 1.'
+
+  - id: trigonometry-05
+    level: 1
+    question: 'Kąt ostry powiększa się od $20°$ do $70°$. Co dzieje się z jego sinusem i cosinusem?'
+    answer: 'sinus rośnie, cosinus maleje'
+    wrong:
+      - 'sinus maleje, cosinus rośnie'
+      - 'obie wartości rosną'
+      - 'obie wartości maleją'
+    explanation: 'Bok naprzeciw kąta staje się dłuższy, a bok przy kącie krótszy.'
+
+  - id: trigonometry-06
+    level: 1
+    question: 'Drabina o długości 6 m tworzy z ziemią kąt $60°$. Jak wysoko sięga?'
+    answer: '$3\sqrt{3}$ m'
+    wrong:
+      - '$3$ m'
+      - '$6\sqrt{3}$ m'
+      - '$2\sqrt{3}$ m'
+    explanation: 'Wysokość leży naprzeciw kąta $60°$: $6 \cdot \sin 60° = 6 \cdot \frac{\sqrt{3}}{2} = 3\sqrt{3}$.'
+
+  - id: trigonometry-07
+    level: 2
+    question: 'Kąt $\alpha$ jest ostry i $\sin\alpha = \frac{3}{5}$. Ile wynosi $\cos\alpha$?'
+    answer: '$\frac{4}{5}$'
+    wrong:
+      - '$\frac{2}{5}$'
+      - '$\frac{3}{4}$'
+      - '$\frac{16}{25}$'
+    explanation: '$\cos^2\alpha = 1 - \frac{9}{25} = \frac{16}{25}$, więc $\cos\alpha = \frac{4}{5}$.'
+
+  - id: trigonometry-08
+    level: 2
+    question: 'Oblicz: $\sin^2 60°$'
+    answer: '$\frac{3}{4}$'
+    wrong:
+      - '$\frac{\sqrt{3}}{2}$'
+      - '$\frac{1}{4}$'
+      - '$\frac{3}{2}$'
+    explanation: '$\sin 60° = \frac{\sqrt{3}}{2}$, a po podniesieniu do kwadratu $\frac{3}{4}$.'
+
+  - id: trigonometry-09
+    level: 2
+    question: 'Ile wynosi $\cos 135°$?'
+    answer: '$-\frac{\sqrt{2}}{2}$'
+    wrong:
+      - '$\frac{\sqrt{2}}{2}$'
+      - '$-\frac{1}{2}$'
+      - '$-\frac{\sqrt{3}}{2}$'
+    explanation: '$\cos(180° - \alpha) = -\cos\alpha$, więc $\cos 135° = -\cos 45°$.'
+
+  - id: trigonometry-10
+    level: 2
+    question: 'Wiadomo, że $\sin 40° \approx 0{,}64$. Ile wynosi w przybliżeniu $\sin 140°$?'
+    answer: '$0{,}64$'
+    wrong:
+      - '$-0{,}64$'
+      - '$0{,}36$'
+      - '$0{,}77$'
+    explanation: '$\sin(180° - \alpha) = \sin\alpha$. Znak zmieniają cosinus i tangens, a sinus nie.'
+
+  - id: trigonometry-11
+    level: 2
+    question: 'Cień drzewa ma 10 m, a promienie słońca padają pod kątem $30°$ do ziemi. Jaką wysokość ma drzewo?'
+    answer: 'około 5,8 m'
+    wrong:
+      - 'około 17,3 m'
+      - 'około 8,7 m'
+      - 'około 5,0 m'
+    explanation: 'Wysokość to $10 \cdot \text{tg}\,30° = \frac{10\sqrt{3}}{3} \approx 5{,}8$ m. Cień jest przyprostokątną, więc sinus tu nie pasuje.'
+
+  - id: trigonometry-27
+    level: 2
+    question: 'Dwa boki trójkąta mają długości 5 i 8. Dla jakiego kąta między nimi pole jest największe?'
+    answer: '$90°$'
+    wrong:
+      - '$45°$'
+      - '$60°$'
+      - '$120°$'
+    explanation: 'Pole to $\frac{1}{2} \cdot 5 \cdot 8 \cdot \sin\alpha$, a sinus ma największą wartość dla $90°$.'
+
+  - id: trigonometry-13
+    level: 2
+    question: 'W trójkącie bok $a = 6$ leży naprzeciw kąta $30°$. Jaką długość ma bok $b$ leżący naprzeciw kąta $45°$?'
+    answer: '$6\sqrt{2}$'
+    wrong:
+      - '$3\sqrt{2}$'
+      - '$6\sqrt{3}$'
+      - '$9$'
+    explanation: '$\frac{b}{\sin 45°} = \frac{6}{\sin 30°} = 12$, więc $b = 12 \cdot \frac{\sqrt{2}}{2} = 6\sqrt{2}$. Boki nie są proporcjonalne do kątów.'
+
+  - id: trigonometry-14
+    level: 2
+    question: 'Uprość wyrażenie: $(\sin\alpha + \cos\alpha)^2 - 2\sin\alpha\cos\alpha$'
+    answer: '$1$'
+    wrong:
+      - '$0$'
+      - '$2$'
+      - '$\sin\alpha + \cos\alpha$'
+    explanation: 'Po rozwinięciu kwadratu zostaje $\sin^2\alpha + \cos^2\alpha = 1$.'
+
+  - id: trigonometry-15
+    level: 2
+    question: 'Znasz trzy boki trójkąta i nie jest on prostokątny. Czego użyjesz najpierw, żeby obliczyć jego kąt?'
+    answer: 'twierdzenia cosinusów'
+    wrong:
+      - 'twierdzenia sinusów'
+      - 'twierdzenia Pitagorasa'
+      - 'jedynki trygonometrycznej'
+    explanation: 'Twierdzenie cosinusów łączy trzy boki i jeden kąt. W twierdzeniu sinusów trzeba już znać jakiś kąt.'
+
+  - id: trigonometry-16
+    level: 2
+    question: 'Kąt $\alpha$ jest ostry, $\sin\alpha = 0{,}6$ i $\cos\alpha = 0{,}8$. Ile wynosi $\text{tg}\,\alpha$?'
+    answer: '$0{,}75$'
+    wrong:
+      - '$1{,}4$'
+      - '$0{,}48$'
+      - '$0{,}2$'
+    explanation: '$\text{tg}\,\alpha = \frac{\sin\alpha}{\cos\alpha} = 0{,}6 : 0{,}8 = 0{,}75$.'
+
+  - id: trigonometry-17
+    level: 3
+    question: 'Kąt $\alpha$ jest rozwarty i $\sin\alpha = \frac{5}{13}$. Ile wynosi $\cos\alpha$?'
+    answer: '$-\frac{12}{13}$'
+    wrong:
+      - '$\frac{12}{13}$'
+      - '$-\frac{8}{13}$'
+      - '$-\frac{5}{12}$'
+    explanation: '$\cos^2\alpha = 1 - \frac{25}{169} = \frac{144}{169}$. Cosinus kąta rozwartego jest ujemny.'
+
+  - id: trigonometry-18
+    level: 3
+    question: 'Trójkąt ma boki 3, 5 i 7. Jaką miarę ma jego największy kąt?'
+    answer: '$120°$'
+    wrong:
+      - '$60°$'
+      - '$150°$'
+      - '$135°$'
+    explanation: 'Leży naprzeciw boku 7: $\cos\gamma = \frac{9 + 25 - 49}{2 \cdot 3 \cdot 5} = -\frac{1}{2}$.'
+
+  - id: trigonometry-19
+    level: 3
+    question: 'W trójkącie bok o długości 10 leży naprzeciw kąta $30°$. Jaki promień ma okrąg opisany na tym trójkącie?'
+    answer: '$10$'
+    wrong:
+      - '$20$'
+      - '$5$'
+      - '$10\sqrt{3}$'
+    explanation: '$2R = \frac{a}{\sin\alpha} = \frac{10}{0{,}5} = 20$, więc $R = 10$. Wynik 20 to średnica.'
+
+  - id: trigonometry-20
+    level: 3
+    question: 'Kąt $\alpha$ jest ostry i $\text{tg}\,\alpha = 2$. Ile wynosi $\cos\alpha$?'
+    answer: '$\frac{\sqrt{5}}{5}$'
+    wrong:
+      - '$\frac{2\sqrt{5}}{5}$'
+      - '$\frac{1}{2}$'
+      - '$\frac{\sqrt{3}}{3}$'
+    explanation: 'Bierzemy trójkąt o przyprostokątnych 2 i 1. Przeciwprostokątna to $\sqrt{5}$, więc $\cos\alpha = \frac{1}{\sqrt{5}} = \frac{\sqrt{5}}{5}$.'
+
+  - id: trigonometry-21
+    level: 3
+    question: 'Kąt $\alpha$ jest ostry. Uprość wyrażenie: $\frac{1 - \cos^2\alpha}{\sin\alpha \cdot \cos\alpha}$'
+    answer: '$\text{tg}\,\alpha$'
+    wrong:
+      - '$\sin\alpha$'
+      - '$\frac{1}{\cos\alpha}$'
+      - '$\frac{1}{\text{tg}\,\alpha}$'
+    explanation: 'Licznik to $\sin^2\alpha$. Po skróceniu zostaje $\frac{\sin\alpha}{\cos\alpha}$.'
+
+  - id: trigonometry-22
+    level: 1
+    question: Ile wynosi sinus kąta $\alpha$ z rysunku?
+    figure:
+      alt: Trójkąt prostokątny. Bok przy kącie alfa ma 4, bok naprzeciw kąta alfa 3, a przeciwprostokątna 5
+      box: [-0.3, -0.6, 4.6, 3.2]
+      draw:
+        - { area: [[0, 0], [4, 0], [4, 3]] }
+        - { angle: [[4, 0], [0, 0], [4, 3]], is: α }
+        - { angle: [[4, 3], [4, 0], [0, 0]], tone: muted }
+        - { text: [2, -0.35], is: '4' }
+        - { text: [4.3, 1.5], is: '3' }
+        - { text: [1.8, 1.7], is: '5' }
+    answer: '$\frac{3}{5}$'
+    wrong: ['$\frac{4}{5}$', '$\frac{3}{4}$', '$\frac{5}{3}$']
+    explanation: Sinus to bok naprzeciw kąta podzielony przez przeciwprostokątną. Ułamek $\frac{4}{5}$ to cosinus, a $\frac{3}{4}$ tangens.
+
+  - id: trigonometry-23
+    level: 1
+    question: 'Jaką długość ma bok $x$ w trójkącie z rysunku?'
+    figure:
+      alt: 'Trójkąt prostokątny. Przeciwprostokątna ma 8, a kąt między nią a bokiem x ma 60 stopni'
+      box: [-3, -0.8, 7, 7]
+      draw:
+        - { line: [[0, 0], [4, 0], [4, 6.93], [0, 0]] }
+        - { angle: [[4, 0], [0, 0], [4, 6.93]], is: '60°' }
+        - { angle: [[0, 0], [4, 0], [4, 5]], tone: muted }
+        - { text: [1.5, 3.9], is: '8' }
+        - { text: [2, -0.55], is: 'x' }
+    answer: '$4$'
+    wrong: ['$4\sqrt{3}$', '$8\sqrt{3}$', '$16$']
+    explanation: 'Bok $x$ leży przy kącie $60°$, więc $x = 8 \cdot \cos 60° = 4$. Wynik $4\sqrt{3}$ to długość drugiej przyprostokątnej.'
+
+  - id: trigonometry-24
+    level: 2
+    question: 'Ile wynosi $\cos\alpha$, jeśli ramię kąta $\alpha$ przechodzi przez punkt $P$?'
+    figure:
+      alt: 'Kąt rozwarty o wierzchołku w początku układu. Jedno ramię to dodatnia półoś x, a drugie przechodzi przez punkt P o współrzędnych -3 i 4'
+      box: [-5, -1, 5, 6]
+      axes: [x, 'y']
+      draw:
+        - { line: [[0, 0], [-4.2, 5.6]] }
+        - { angle: [[1, 0], [0, 0], [-3, 4]], is: 'α' }
+        - { dot: [-3, 4] }
+        - { text: [-2.2, 4.3], is: 'P' }
+    answer: '$-\frac{3}{5}$'
+    wrong: ['$\frac{3}{5}$', '$\frac{4}{5}$', '$-\frac{3}{4}$']
+    explanation: '$P = (-3, 4)$ leży 5 jednostek od początku układu, więc $\cos\alpha = -\frac{3}{5}$. Kąt rozwarty ma ujemny cosinus.'
+
+  - id: trigonometry-25
+    level: 2
+    question: 'Szczyt wieży widać z punktu $A$ i z bliższego punktu $B$ pod kątami podanymi na rysunku. Jaką wysokość ma wieża?'
+    figure:
+      alt: 'Punkty A i B oraz podstawa wieży leżą w jednej linii. Odcinek AB ma 20 m. Kąt widzenia szczytu z A ma 30 stopni, a z B 60 stopni'
+      box: [-2, -3, 33, 20]
+      draw:
+        - { line: [[-1.5, 0], [32.5, 0]] }
+        - { line: [[0, 0], [30, 17.32]] }
+        - { line: [[20, 0], [30, 17.32]] }
+        - { line: [[30, 0], [30, 17.32]], tone: accent }
+        - { angle: [[20, 0], [0, 0], [30, 17.32]], is: '30°' }
+        - { text: [23.7, 2.2], is: '60°' }
+        - { angle: [[20, 0], [30, 0], [30, 5]], tone: muted }
+        - { dot: [0, 0] }
+        - { dot: [20, 0] }
+        - { text: [0, -2], is: 'A' }
+        - { text: [20, -2], is: 'B' }
+        - { text: [10, -2], is: '20 m' }
+    answer: '$10\sqrt{3}$ m'
+    wrong: ['$20\sqrt{3}$ m', '$\frac{20\sqrt{3}}{3}$ m', '$10$ m']
+    explanation: 'W trójkącie z wierzchołkami $A$, $B$ i szczytem dwa kąty mają $30°$, więc od $B$ do szczytu jest 20 m. Wysokość to $20 \cdot \sin 60°$.'
+
+  - id: trigonometry-28
+    level: 2
+    question: 'Uprość: $\sin^3\alpha + \sin\alpha \cdot \cos^2\alpha$'
+    answer: '$\sin\alpha$'
+    wrong: ['$\cos\alpha$', '$\sin^2\alpha$', '$1$']
+    explanation: 'Wyłączamy $\sin\alpha$ przed nawias: $\sin\alpha(\sin^2\alpha + \cos^2\alpha) = \sin\alpha \cdot 1$.'
+
+  - id: trigonometry-29
+    level: 2
+    question: 'Kąt $\alpha$ jest ostry i $\frac{2\sin\alpha + 5\cos\alpha}{\cos\alpha} = 11$. Ile wynosi $\text{tg}\,\alpha$?'
+    answer: '3'
+    wrong: ['6', '8', '$\frac{11}{7}$']
+    explanation: 'Dzielimy każdy składnik przez $\cos\alpha$: $2\,\text{tg}\,\alpha + 5 = 11$, więc $\text{tg}\,\alpha = 3$.'
+
+  - id: trigonometry-30
+    level: 2
+    question: 'Kąt $\alpha$ jest ostry i $\sqrt{2}\,\text{tg}\,\alpha = 2\sin\alpha$. Ile wynosi $\cos\alpha$?'
+    answer: '$\frac{\sqrt{2}}{2}$'
+    wrong: ['$\frac{1}{2}$', '$\frac{\sqrt{3}}{2}$', '$\sqrt{2}$']
+    explanation: '$\text{tg}\,\alpha = \frac{\sin\alpha}{\cos\alpha}$, a $\sin\alpha \ne 0$, więc $\frac{\sqrt{2}}{\cos\alpha} = 2$. Cosinus nie może być większy od 1.'
+
+  - id: trigonometry-31
+    level: 2
+    question: 'Kąt $\alpha$ jest rozwarty i $\text{tg}\,\alpha = -2$. Która zależność jest prawdziwa?'
+    answer: '$\sin\alpha = -2\cos\alpha$'
+    wrong: ['$\sin\alpha = 2\cos\alpha$', '$\cos\alpha = -2\sin\alpha$', '$\cos\alpha > \sin\alpha$']
+    explanation: '$\frac{\sin\alpha}{\cos\alpha} = -2$, więc $\sin\alpha = -2\cos\alpha$. Dla kąta rozwartego sinus jest dodatni, a cosinus ujemny.'
+
+  - id: trigonometry-32
+    level: 2
+    question: 'Trójkąt $ABC$ ma kąt prosty przy $A$, a $|AB| = 8$. Środkowa $CD$ poprowadzona do boku $AB$ ma długość 5. Ile wynosi tangens kąta $ABC$?'
+    answer: '$\frac{3}{8}$'
+    wrong: ['$\frac{3}{4}$', '$\frac{3}{5}$', '$\frac{5}{8}$']
+    explanation: '$|AD| = 4$, więc $|AC| = \sqrt{5^2 - 4^2} = 3$. Tangens kąta $ABC$ to $\frac{|AC|}{|AB|} = \frac{3}{8}$. Ułamek $\frac{3}{4}$ to tangens kąta $ADC$.'
+
+generators:
+  - id: trigonometry-sine-from-sides
+    params: { k: [1, 3] }
+    variants:
+      - { p: '3', q: '4', r: '5' }
+      - { p: '4', q: '3', r: '5' }
+      - { p: '5', q: '12', r: '13' }
+      - { p: '12', q: '5', r: '13' }
+      - { p: '8', q: '15', r: '17' }
+      - { p: '15', q: '8', r: '17' }
+      - { p: '7', q: '24', r: '25' }
+      - { p: '24', q: '7', r: '25' }
+    compute: { a: k*p, b: k*q, c: k*r }
+    question: 'Przyprostokątne mają długości $<a>$ i $<b>$, a przeciwprostokątna $<c>$. Ile wynosi sinus kąta leżącego naprzeciw boku $<a>$?'
+    answer: p
+    wrong: [q, r - p, r - q, p + 1]
+    option: '$\frac{<value>}{<r>}$'
+    explanation: 'Sinus to bok naprzeciw kąta podzielony przez przeciwprostokątną: $<a> : <c> = \frac{<p>}{<r>}$.'
+
+  - id: trigonometry-side-from-sine
+    params: { k: [2, 9] }
+    variants:
+      - { p: '3', q: '5' }
+      - { p: '2', q: '3' }
+      - { p: '1', q: '4' }
+      - { p: '2', q: '5' }
+      - { p: '3', q: '4' }
+      - { p: '1', q: '3' }
+    compute: { c: k*q, w: k*p }
+    question: 'W trójkącie prostokątnym $\sin\alpha = \frac{<p>}{<q>}$, a przeciwprostokątna ma długość $<c>$. Jaką długość ma bok naprzeciw kąta $\alpha$?'
+    answer: w
+    wrong: [c*p, c - w, w + q, w + p, w + 1]
+    option: '$<value>$'
+    explanation: 'Szukany bok to $<c> \cdot \frac{<p>}{<q>} = <w>$.'
+
+  - id: trigonometry-area-from-sine
+    params: { m: [2, 8], n: [2, 8] }
+    variants:
+      - { t: '30' }
+      - { t: '150' }
+    compute: { a: 2*m, b: 2*n, w: m*n }
+    question: 'Dwa boki trójkąta mają długości $<a>$ i $<b>$, a kąt między nimi ma $<t>°$. Jakie jest pole trójkąta?'
+    answer: w
+    wrong: [2*w, 4*w, a + b, w + m]
+    option: '$<value>$'
+    explanation: '$P = \frac{1}{2} \cdot <a> \cdot <b> \cdot \sin <t>°$, a $\sin <t>° = \frac{1}{2}$, więc pole to $<w>$.'
+
+  - id: trigonometry-law-of-cosines
+    params: { k: [1, 3] }
+    variants:
+      - { p: '3', q: '8', r: '7', t: '60', h: '\frac{1}{2}' }
+      - { p: '5', q: '21', r: '19', t: '60', h: '\frac{1}{2}' }
+      - { p: '8', q: '15', r: '13', t: '60', h: '\frac{1}{2}' }
+      - { p: '16', q: '21', r: '19', t: '60', h: '\frac{1}{2}' }
+      - { p: '3', q: '5', r: '7', t: '120', h: '-\frac{1}{2}' }
+      - { p: '7', q: '8', r: '13', t: '120', h: '-\frac{1}{2}' }
+      - { p: '5', q: '16', r: '19', t: '120', h: '-\frac{1}{2}' }
+    compute: { a: k*p, b: k*q, c: k*r, w: c*c, aa: a*a, bb: b*b }
+    question: 'Dwa boki trójkąta mają długości $<a>$ i $<b>$, a kąt między nimi ma $<t>°$. Jaką długość ma trzeci bok?'
+    answer: c
+    wrong: [a + b, c + k, c - k, c + 2*k]
+    option: '$<value>$'
+    explanation: '$\cos <t>° = <h>$. Z twierdzenia cosinusów $c^2 = <aa> + <bb> - 2 \cdot <a> \cdot <b> \cdot \cos <t>° = <w>$, więc $c = <c>$.'
+
+  - id: trigonometry-cosine-top-angle
+    variants:
+      - { p: 4, v: 3, r: 5, e: 0.4 }
+      - { p: 3, v: 4, r: 5, e: 1.5 }
+      - { p: 12, v: 5, r: 13, e: 1.2 }
+      - { p: 15, v: 8, r: 17, e: 1.5 }
+      - { p: 8, v: 15, r: 17, e: 7.25 }
+      - { p: 21, v: 20, r: 29, e: 4.5 }
+      - { p: 20, v: 21, r: 29, e: 5.75 }
+    params: { k: [2, 4] }
+    compute: { a: k*p, b: k*v, c: k*r }
+    question: 'Ile wynosi $\cos\alpha$ w trójkącie z rysunku?'
+    figure:
+      alt: 'Trójkąt prostokątny. Bok przy kącie alfa ma <b>, bok naprzeciw niego <a>, a przeciwprostokątna <c>'
+      box: [-e, -(p + 2*e)*0.08, p + e, v]
+      draw:
+        - { line: [[0, 0], [p, 0], [0, v], [0, 0]] }
+        - { angle: [[p, 0], [0, v], [0, 0]], is: 'α' }
+        - { angle: [[p, 0], [0, 0], [0, v]], tone: muted }
+        - { text: [p/2, -(p + 2*e)*0.06], is: '<a>' }
+        - { text: [-(p + 2*e)*0.05, v/2], is: '<b>' }
+        - { text: [p/2 + (p + 2*e)*0.05, v/2 + (p + 2*e)*0.05], is: '<c>' }
+    answer: v
+    wrong: [p, r - v, r - p]
+    option: '$\frac{<value>}{<r>}$'
+    explanation: 'Przy kącie $\alpha$ leży bok $<b>$, więc $\cos\alpha = \frac{<b>}{<c>} = \frac{<v>}{<r>}$. Bok $<a>$ leży naprzeciw $\alpha$ i daje sinus.'

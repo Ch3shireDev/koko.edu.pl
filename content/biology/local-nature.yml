@@ -1,0 +1,302 @@
+title: Przyroda w okolicy
+description: Formy terenu, skały, wody, las, łąka, pole i grzyby.
+icon: 🌳
+
+tasks:
+  - id: local-nature-01
+    level: 1
+    question: Która z tych form terenu jest wklęsła?
+    answer: dolina
+    wrong:
+      - wzgórze
+      - pagórek
+      - góra
+    explanation: Forma wklęsła jest niższa od otoczenia. Wzgórze, pagórek i góra wznoszą się ponad okolicę.
+
+  - id: local-nature-02
+    level: 2
+    question: Budujesz z piasku model wzgórza. Jak nazwiesz miejsce, w którym zbocze przechodzi u dołu w płaski teren?
+    answer: podnóże
+    wrong:
+      - szczyt
+      - koryto
+      - dno doliny
+    explanation: Wzgórze ma podnóże, zbocza i szczyt. Koryto i dno to części doliny rzecznej.
+
+  - id: local-nature-03
+    level: 2
+    question: Która z tych skał jest twarda i lita, czyli nie rozpada się w ręku na ziarna?
+    answer: granit
+    wrong:
+      - żwir
+      - piasek
+      - glina
+    explanation: Granit to skała lita. Piasek i żwir są luźne, a wilgotną glinę można ugniatać.
+
+  - id: local-nature-04
+    level: 2
+    question: Po deszczu woda szybko znika z jednej ścieżki, a na drugiej długo stoi. Co jest pewnie pod tą drugą?
+    answer: glina
+    wrong:
+      - piasek
+      - żwir
+      - piasek ze żwirem
+    explanation: Glina słabo przepuszcza wodę. Przez piasek i żwir woda szybko przesiąka.
+
+  - id: local-nature-05
+    level: 1
+    question: Która z tych wód jest płynąca?
+    answer: strumień
+    wrong:
+      - jezioro
+      - staw
+      - bagno
+    explanation: Woda w strumieniu płynie korytem w dół. Jezioro, staw i bagno to wody stojące.
+
+  - id: local-nature-06
+    level: 1
+    question: Który z tych zbiorników wodnych stworzyli ludzie?
+    answer: zalew za zaporą
+    wrong:
+      - jezioro w górach
+      - starorzecze
+      - bagno w lesie
+    explanation: Zapora zatrzymuje wodę rzeki i tworzy sztuczny zbiornik. Starorzecze to dawne, odcięte koryto rzeki.
+
+  - id: local-nature-07
+    level: 2
+    question: Czym kanał różni się od rzeki?
+    answer: Wykopali go ludzie
+    wrong:
+      - Nie żyją w nim ryby
+      - Zawsze uchodzi do morza
+      - Płynie w nim tylko słona woda
+    explanation: Rzeka sama wyżłobiła koryto. Kanał wykopano, na przykład dla statków lub do nawadniania pól.
+
+  - id: local-nature-08
+    level: 1
+    question: W której warstwie lasu rosną borówki, paprocie i mchy?
+    answer: w runie
+    wrong:
+      - w podszycie
+      - w koronach drzew
+      - w ściółce
+    explanation: Runo to niskie rośliny blisko ziemi. Podszyt tworzą krzewy i młode drzewa, a ściółkę opadłe liście i gałązki.
+
+  - id: local-nature-09
+    level: 2
+    question: Jaka jest kolejność warstw lasu od dołu do góry?
+    answer: ściółka, runo, podszyt, korony drzew
+    wrong:
+      - runo, ściółka, podszyt, korony drzew
+      - ściółka, podszyt, runo, korony drzew
+      - podszyt, ściółka, runo, korony drzew
+    explanation: Na ziemi leży ściółka. Nad nią rośnie niskie runo, wyżej krzewy podszytu, a najwyżej są korony.
+
+  - id: local-nature-10
+    level: 2
+    question: W upalny dzień wchodzisz z łąki do gęstego lasu. Jakie warunki tam są?
+    answer: ciemniej, chłodniej i wilgotniej
+    wrong:
+      - ciemniej, cieplej i bardziej sucho
+      - jaśniej, chłodniej i wilgotniej
+      - jaśniej, cieplej i bardziej sucho
+    explanation: Korony drzew zatrzymują światło, a cień i brak wiatru utrzymują wilgoć.
+
+  - id: local-nature-11
+    level: 3
+    question: Zawilce w lesie liściastym kwitną wczesną wiosną, a nie latem. Dlaczego?
+    answer: Drzewa nie mają jeszcze liści i jest jasno
+    wrong:
+      - Gleba jest wtedy cieplejsza niż latem
+      - Drzewa pobierają wtedy najwięcej wody
+      - Liście drzew chronią je wtedy przed deszczem
+    explanation: Latem korony drzew mocno zacieniają runo. Zawilce wykorzystują światło, zanim rozwiną się liście.
+
+  - id: local-nature-12
+    level: 2
+    question: Które zwierzę spotkasz najpewniej w ściółce, pod mokrymi liśćmi?
+    answer: stonogę
+    wrong:
+      - dzięcioła
+      - wiewiórkę
+      - sójkę
+    explanation: Stonoga potrzebuje wilgoci i żywi się szczątkami roślin. Dzięcioł, wiewiórka i sójka żyją głównie na drzewach.
+
+  - id: local-nature-13
+    level: 1
+    question: W wysokiej trawie leży samotna, nieruchoma mała sarna. Co robisz?
+    answer: Odchodzisz po cichu, bez dotykania
+    wrong:
+      - Zabierasz ją do domu i karmisz mlekiem
+      - Głaszczesz ją, żeby się nie bała
+      - Przenosisz ją bliżej ścieżki
+    explanation: Matka zostawia młode w ukryciu i wraca je karmić. Mała sarna zwykle nie potrzebuje pomocy.
+
+  - id: local-nature-14
+    level: 2
+    question: Jesteś z rodziną w lesie i chcecie upiec kiełbaski. Gdzie wolno rozpalić ognisko?
+    answer: w miejscu wyznaczonym przez leśników
+    wrong:
+      - na polanie, z dala od drzew
+      - na piaszczystej drodze leśnej
+      - nad samym brzegiem strumienia
+    explanation: Iskry mogą zapalić suchą trawę i ściółkę. W czasie suszy ogień bywa zakazany nawet w wyznaczonych miejscach.
+
+  - id: local-nature-15
+    level: 1
+    question: Który z tych organizmów sam wytwarza swój pokarm?
+    answer: pokrzywa
+    wrong:
+      - pieczarka
+      - ślimak
+      - dżdżownica
+    explanation: Pokrzywa ma zielone liście i korzysta ze światła, więc jest samożywna. Pozostałe organizmy są cudzożywne.
+
+  - id: local-nature-16
+    level: 2
+    question: Znajdujesz czaszkę zwierzęcia z długimi, ostrymi kłami. Czyja może być?
+    answer: lisa
+    wrong:
+      - sarny
+      - zająca
+      - krowy
+    explanation: Kły służą do chwytania i zabijania zdobyczy. Roślinożercy mają szerokie zęby do rozcierania roślin.
+
+  - id: local-nature-17
+    level: 1
+    question: Znajdujesz ładny grzyb, ale nie wiesz, czy jest jadalny. Co robisz?
+    answer: Zostawiasz go w lesie
+    wrong:
+      - Próbujesz mały kawałek
+      - Gotujesz go dłużej niż zwykle
+      - Sprawdzasz, czy jedzą go ślimaki
+    explanation: Trucizna muchomora sromotnikowego nie znika po gotowaniu. Ślimaki mogą zjadać grzyby trujące dla ludzi.
+
+  - id: local-nature-18
+    level: 3
+    question: Grzyb ma białe blaszki, pierścień na trzonie i białą pochwę u jego podstawy. Co to może być?
+    answer: muchomor sromotnikowy
+    wrong:
+      - czubajka kania
+      - borowik szlachetny
+      - podgrzybek brunatny
+    explanation: Kania też ma blaszki i pierścień, ale nie ma pochwy. Borowik i podgrzybek mają pod kapeluszem rurki.
+
+  - id: local-nature-19
+    level: 2
+    question: Dlaczego nie należy niszczyć trujących grzybów?
+    answer: Są potrzebne drzewom i zwierzętom
+    wrong:
+      - Po roku stają się jadalne
+      - Rozdeptane zatruwają powietrze
+      - Chronią jadalne grzyby przed ślimakami
+    explanation: Wiele z nich współpracuje z korzeniami drzew, a niektóre zwierzęta je jedzą.
+
+  - id: local-nature-20
+    level: 3
+    question: Nikt już nie kosi łąki i nie wypasa na niej krów. Co stanie się z nią po wielu latach?
+    answer: Zarośnie krzewami i drzewami
+    wrong:
+      - Zostanie na niej tylko niska trawa
+      - Będzie na niej coraz więcej kwiatów
+      - Sama zamieni się w pole uprawne
+    explanation: Koszenie i wypas usuwają młode drzewa. Bez nich łąka powoli zmienia się w las.
+
+  - id: local-nature-21
+    level: 2
+    question: Z której części rośliny uprawnej otrzymuje się w Polsce cukier?
+    answer: z korzeni buraka cukrowego
+    wrong:
+      - z liści buraka cukrowego
+      - z nasion rzepaku
+      - z ziaren pszenicy
+    explanation: Burak cukrowy gromadzi cukier w grubym korzeniu. Z nasion rzepaku tłoczy się olej, a z ziaren pszenicy robi się mąkę.
+
+  - id: local-nature-22
+    level: 1
+    question: W czym rybie pomaga opływowy kształt ciała?
+    answer: w pokonywaniu oporu wody
+    wrong:
+      - w pobieraniu tlenu z wody
+      - w ukrywaniu się w mule
+      - w utrzymaniu ciepłego ciała
+    explanation: Woda stawia dużo większy opór niż powietrze. Tlen pobierają skrzela, a nie cała powierzchnia ciała.
+
+  - id: local-nature-23
+    level: 2
+    question: W głębokim jeziorze rośliny zakorzenione w dnie rosną tylko niedaleko brzegu. Dlaczego?
+    answer: W głębi brakuje światła
+    wrong:
+      - W głębi woda jest słona
+      - W głębi żyje za dużo ryb
+      - Przy brzegu jest zimniejsza woda
+    explanation: Rośliny potrzebują światła, a woda je pochłania. Na dużej głębokości jest ciemno.
+
+  - id: local-nature-27
+    level: 1
+    question: 'Który ptak odlatuje z Polski na zimę, bo nie znalazłby wtedy latających owadów?'
+    answer: 'jaskółka'
+    wrong:
+      - 'sikorka'
+      - 'wróbel'
+      - 'dzięcioł'
+    explanation: 'Jaskółka łapie owady w locie, a zimą ich nie ma. Pozostałe ptaki znajdują nasiona albo owady ukryte w korze.'
+
+  - id: local-nature-25
+    level: 2
+    question: 'Kwiat z dna lasu potrzebuje co najmniej 40% światła. Kiedy może tu kwitnąć?'
+    figure:
+      alt: 'Ile światła dociera do dna lasu: marzec 60%, kwiecień 70%, maj 30%, czerwiec 10%, lipiec 5%, sierpień 5%, wrzesień 10%'
+      box: [0, 0, 7, 80]
+      ratio: 0.63
+      step: [1, 10]
+      axes: ['', światło w %]
+      draw:
+        - { bars: { III: 60, IV: 70, V: 30, VI: 10, VII: 5, VIII: 5, IX: 10 }, tone: accent }
+    answer: w marcu i kwietniu
+    wrong: [w kwietniu i maju, w czerwcu i lipcu, tylko we wrześniu]
+    explanation: Tylko słupki marca i kwietnia sięgają ponad 40%. Potem drzewa mają liście i w lesie robi się ciemno, choć latem Słońce świeci mocniej.
+
+  - id: local-nature-26
+    level: 2
+    question: Rysunek pokazuje, jak wysoko leży koryto rzeki od źródła do ujścia. Gdzie woda płynie najszybciej?
+    figure:
+      alt: 'Profil rzeki. Odcinek A przy źródle jest najwyżej i prawie płaski, odcinek B jest bardzo stromy, C łagodny, a D przy ujściu prawie poziomy'
+      box: [-8, 0, 308, 180]
+      draw:
+        - { line: [[5, 165], [70, 155], [110, 60], [200, 30], [295, 24]], tone: accent }
+        - { text: [40, 140], is: A }
+        - { text: [108, 112], is: B }
+        - { text: [162, 62], is: C }
+        - { text: [250, 45], is: D }
+        - { text: [30, 178], is: źródło }
+        - { text: [270, 8], is: ujście }
+    answer: na odcinku B
+    wrong: [na odcinku A, na odcinku C, na odcinku D]
+    explanation: Woda płynie najszybciej tam, gdzie teren opada najbardziej stromo. Odcinek A leży wyżej, ale jest prawie płaski.
+
+generators:
+  - id: hill-height
+    params:
+      a:
+        - 3
+        - 20
+      h:
+        - 2
+        - 15
+    compute:
+      A: 10*a
+      H: 10*h
+      B: 10*a + 10*h
+    question: Podnóże wzgórza leży **<A> m** nad poziomem morza, a szczyt **<B> m** nad poziomem morza. O ile metrów w górę wejdziesz z podnóża na szczyt?
+    answer: H
+    wrong:
+      - A
+      - B
+      - A + B
+      - H + 10
+      - H - 10
+      - H + 100
+    option: o <value> m
+    explanation: 'Odejmujemy wysokość podnóża od wysokości szczytu: $<B> - <A> = <H>$ m.'

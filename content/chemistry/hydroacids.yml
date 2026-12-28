@@ -1,0 +1,294 @@
+title: Kwasy Beztlenowe
+description: Budowa, nazewnictwo i właściwości kwasów nieposiadających atomów tlenu (np. HCl, H₂S).
+icon: 🧪
+results:
+  perfect:
+    emoji: 💎
+    title: Mistrzostwo!
+    text: Perfekcyjny wynik! Jesteś ekspertem od kwasów beztlenowych.
+  great:
+    emoji: 🏆
+    title: Świetny wynik!
+    text: Brakuje Ci bardzo niewiele do 100%. Spróbuj jeszcze raz, aby wyeliminować ostatnie błędy!
+  good:
+    emoji: 🥈
+    title: Dobry początek!
+    text: Masz solidne podstawy, ale możesz uzyskać znacznie lepszy wynik. Rozwiąż test ponownie, by utrwalić wiedzę.
+  poor:
+    emoji: 📖
+    title: Wymaga powtórki
+    text: Kwasy beztlenowe wymagają jeszcze trochę nauki. Przeczytaj wyjaśnienia i spróbuj uzyskać lepszy wynik w kolejnym podejściu.
+
+examples:
+  - title: Wzór i nazwa
+    for: [hydroacids-01, hydroacids-24]
+    problem: Jaki wzór ma kwas siarkowodorowy?
+    steps:
+      - Siarka jest w nim dwuwartościowa, a wodór zawsze jednowartościowy.
+      - 'Jeden atom siarki łączy się więc z dwoma atomami wodoru: $H_2S$.'
+      - Sole kwasów beztlenowych mają końcówkę -ek. Tutaj są to siarczki.
+    try:
+      problem: Jaki wzór ma kwas chlorowodorowy?
+      steps:
+        - Chlor jest w nim jednowartościowy.
+        - Wzór to $\boxed{?}$
+      answer: $HCl$
+      wrong:
+        - $H_2Cl$
+        - $HClO$
+        - $HCl_2$
+      explanation: Jednowartościowy chlor łączy się z jednym atomem wodoru. Kwas beztlenowy nie ma tlenu.
+
+tasks:
+  - id: hydroacids-01
+    level: 1
+    question: Jaki jest wzór sumaryczny kwasu chlorowodorowego (solnego)?
+    answer: $HCl$
+    wrong:
+      - $H_2S$
+      - $HClO$
+      - $NaCl$
+    explanation: Kwas chlorowodorowy to wodny roztwór chlorowodoru o wzorze $HCl$. Jest to kwas beztlenowy, ponieważ nie zawiera atomów tlenu.
+
+  - id: hydroacids-02
+    level: 2
+    question: Jak nazywają się sole kwasu siarkowodorowego?
+    answer: Siarczki
+    wrong:
+      - Siarczany(VI)
+      - Siarczyny
+      - Siarczany(IV)
+    explanation: Kwas siarkowodorowy ma wzór $H_2S$. Sole pochodzące od tego kwasu nazywamy siarczkami.
+
+  - id: hydroacids-04
+    level: 1
+    question: 'Wzór sumaryczny kwasu siarkowodorowego to:'
+    answer: $H_2S$
+    wrong:
+      - $H_2SO_4$
+      - $H_2SO_3$
+      - $HS$
+    explanation: Kwas siarkowodorowy jest wodnym roztworem siarkowodoru i ma wzór $H_2S$.
+
+  - id: hydroacids-06
+    level: 2
+    question: Jak otrzymuje się kwasy beztlenowe?
+    answer: Rozpuszczając w wodzie wodorek niemetalu
+    wrong:
+      - Przeprowadzając reakcję tlenku niemetalu z wodą
+      - Wrzucając metal do wody
+      - Mieszając kwas z zasadą
+    explanation: Kwasy beztlenowe otrzymuje się przez rozpuszczanie wodorków niemetali w wodzie, na przykład $HCl$ lub $H_2S$.
+
+  - id: hydroacids-07
+    level: 1
+    question: 'Gaz o ostrym, duszącym zapachu, który po rozpuszczeniu w wodzie tworzy kwas chlorowodorowy, to:'
+    answer: Chlorowodór
+    wrong:
+      - Chlor
+      - Fluor
+      - Siarkowodór
+    explanation: Chlorowodór $HCl$ jest gazem. Jego wodny roztwór to kwas chlorowodorowy.
+
+  - id: hydroacids-10
+    level: 1
+    question: Który kwas beztlenowy jest składnikiem soków żołądkowych człowieka?
+    answer: Kwas chlorowodorowy
+    wrong:
+      - Kwas jodowodorowy
+      - Kwas bromowodorowy
+      - Kwas fluorowodorowy
+    explanation: W soku żołądkowym człowieka występuje kwas chlorowodorowy, nazywany też kwasem solnym.
+
+  - id: hydroacids-11
+    level: 1
+    question: 'Kwas o zapachu zgniłych jaj to:'
+    answer: Kwas siarkowodorowy
+    wrong:
+      - Kwas fluorowodorowy
+      - Kwas solny
+      - Kwas cyjanowodorowy
+    explanation: Kwas siarkowodorowy jest związany z obecnością siarkowodoru $H_2S$, który ma charakterystyczny zapach zgniłych jaj.
+
+  - id: hydroacids-12
+    level: 2
+    question: 'Wartościowość chloru w kwasie chlorowodorowym wynosi:'
+    answer: I
+    wrong:
+      - III
+      - V
+      - VII
+    explanation: Kwas chlorowodorowy ma wzór $HCl$. Reszta kwasowa jest jednowartościowa, więc chlor ma tutaj wartościowość I.
+
+  - id: hydroacids-13
+    level: 2
+    question: Jaki jest produkt gazowy reakcji magnezu z kwasem chlorowodorowym?
+    answer: Wodór
+    wrong:
+      - Tlen
+      - Chlor
+      - Azot
+    explanation: 'Magnez reaguje z kwasem chlorowodorowym zgodnie z równaniem: $Mg + 2HCl \rightarrow MgCl_2 + H_2$. Produktem gazowym jest wodór.'
+
+  - id: hydroacids-29
+    level: 1
+    question: 'Gdzie trzeba wykonywać doświadczenia, w których wydziela się siarkowodór?'
+    answer: 'pod wyciągiem'
+    wrong:
+      - 'przy zapalonym palniku'
+      - 'w zamkniętym pokoju bez okien'
+      - 'na zwykłym stole, w masce z papieru'
+    explanation: 'Siarkowodór jest silnie trujący i palny, a wyciąg usuwa go z powietrza. Papierowa maska nie zatrzymuje gazów.'
+
+  - id: hydroacids-19
+    level: 1
+    question: Co jest wspólną cechą wszystkich kwasów beztlenowych?
+    answer: Brak atomów tlenu w cząsteczce
+    wrong:
+      - Są bardzo słabe
+      - Są gazami w temperaturze pokojowej
+      - Mają zapach zgniłych jaj
+    explanation: Kwasy beztlenowe nie zawierają atomów tlenu w cząsteczce. To ich podstawowa cecha odróżniająca je od kwasów tlenowych.
+
+  - id: hydroacids-21
+    level: 2
+    question: Które równanie opisuje dysocjację kwasu chlorowodorowego?
+    answer: $HCl \rightarrow H^+ + Cl^-$
+    wrong:
+      - $HCl \rightarrow H^- + Cl^+$
+      - $2HCl \rightarrow H_2 + Cl_2$
+      - $HCl \rightarrow H + Cl$
+    explanation: W wodzie kwas rozpada się na kationy wodoru i aniony reszty kwasowej.
+
+  - id: hydroacids-22
+    level: 3
+    question: Kwas siarkowodorowy dysocjuje stopniowo. Który zapis przedstawia pierwszy stopień?
+    answer: $H_2S \rightarrow H^+ + HS^-$
+    wrong:
+      - $HS^- \rightarrow H^+ + S^{2-}$
+      - $H_2S \rightarrow H^+ + S^{2-}$
+      - $H_2S \rightarrow H_2 + S$
+    explanation: W pierwszym stopniu odrywa się jeden kation wodoru. Drugi odrywa się od jonu $HS^-$.
+
+  - id: hydroacids-23
+    level: 2
+    question: Dlaczego kwas solny przewodzi prąd elektryczny?
+    answer: Zawiera ruchome jony
+    wrong:
+      - Zawiera rozpuszczony metal
+      - Zawiera wolne elektrony
+      - Zawiera cząsteczki wody
+    explanation: 'Kwas jest elektrolitem: w wodzie rozpada się na jony, które przenoszą ładunek.'
+
+  - id: hydroacids-24
+    level: 2
+    question: Jaki wzór ma siarczek sodu, sól kwasu siarkowodorowego?
+    answer: $Na_2S$
+    wrong:
+      - $NaS$
+      - $NaS_2$
+      - $Na_2SO_4$
+    explanation: Siarka jest tu dwuwartościowa, a sód jednowartościowy. $Na_2SO_4$ to siarczan(VI).
+
+  - id: hydroacids-25
+    level: 2
+    question: 'Do wody z oranżem metylowym dodano kwasu solnego. Barwa zmieni się z:'
+    answer: pomarańczowej na czerwoną
+    wrong:
+      - pomarańczowej na niebieską
+      - czerwonej na żółtą
+      - bezbarwnej na malinową
+    explanation: Oranż metylowy w kwasach jest czerwony. Bezbarwna na malinową zmienia się fenoloftaleina w zasadach.
+
+  - id: hydroacids-26
+    level: 3
+    question: Które równanie reakcji magnezu z kwasem solnym jest poprawnie uzgodnione?
+    answer: $Mg + 2HCl \rightarrow MgCl_2 + H_2$
+    wrong:
+      - $Mg + HCl \rightarrow MgCl_2 + H_2$
+      - $Mg + HCl \rightarrow MgCl + H_2$
+      - $Mg + 2HCl \rightarrow MgCl_2 + 2H_2$
+    explanation: Po obu stronach muszą być po jednym atomie magnezu, dwa atomy wodoru i dwa atomy chloru.
+
+  - id: hydroacids-27
+    level: 2
+    question: 'Co jest w kwasie solnym? Cząsteczek wody nie narysowano.'
+    figure:
+      alt: 'Cztery naczynia. A: trzy cząsteczki złożone z atomów H i Cl. B: osobno trzy jony H+ i trzy jony Cl−. C: osobno cztery jony H+ i dwa jony Cl−. D: osobno trzy atomy H i trzy atomy Cl bez ładunków'
+      box: [0, 0, 300, 196]
+      draw:
+        - { line: [[0, 103], [145, 103], [145, 196], [0, 196], [0, 103]] }
+        - { text: [12, 183], is: 'A' }
+        - { line: [[155, 103], [300, 103], [300, 196], [155, 196], [155, 103]] }
+        - { text: [167, 183], is: 'B' }
+        - { line: [[0, 0], [145, 0], [145, 93], [0, 93], [0, 0]] }
+        - { text: [12, 80], is: 'C' }
+        - { line: [[155, 0], [300, 0], [300, 93], [155, 93], [155, 0]] }
+        - { text: [167, 80], is: 'D' }
+        - { circle: [47, 178, 11] }
+        - { text: [47, 178], is: 'H' }
+        - { circle: [73, 178, 15], fill: true }
+        - { text: [73, 178], is: 'Cl' }
+        - { circle: [92, 148, 11] }
+        - { text: [92, 148], is: 'H' }
+        - { circle: [118, 148, 15], fill: true }
+        - { text: [118, 148], is: 'Cl' }
+        - { circle: [32, 128, 11] }
+        - { text: [32, 128], is: 'H' }
+        - { circle: [58, 128, 15], fill: true }
+        - { text: [58, 128], is: 'Cl' }
+        - { circle: [205, 177, 12] }
+        - { text: [205, 177], is: 'H⁺' }
+        - { circle: [50, 74, 12] }
+        - { text: [50, 74], is: 'H⁺' }
+        - { circle: [205, 74, 12] }
+        - { text: [205, 74], is: 'H' }
+        - { circle: [275, 175, 15], fill: true }
+        - { text: [275, 175], is: 'Cl⁻' }
+        - { circle: [120, 72, 15], fill: true }
+        - { text: [120, 72], is: 'Cl⁻' }
+        - { circle: [275, 72, 15], fill: true }
+        - { text: [275, 72], is: 'Cl' }
+        - { circle: [240, 153, 12] }
+        - { text: [240, 153], is: 'H⁺' }
+        - { circle: [85, 50, 12] }
+        - { text: [85, 50], is: 'H⁺' }
+        - { circle: [240, 50, 12] }
+        - { text: [240, 50], is: 'H' }
+        - { circle: [183, 143, 15], fill: true }
+        - { text: [183, 143], is: 'Cl⁻' }
+        - { circle: [28, 40, 12] }
+        - { text: [28, 40], is: 'H⁺' }
+        - { circle: [183, 40, 15], fill: true }
+        - { text: [183, 40], is: 'Cl' }
+        - { circle: [215, 125, 12] }
+        - { text: [215, 125], is: 'H⁺' }
+        - { circle: [60, 22, 15], fill: true }
+        - { text: [60, 22], is: 'Cl⁻' }
+        - { circle: [215, 22, 12] }
+        - { text: [215, 22], is: 'H' }
+        - { circle: [273, 127, 15], fill: true }
+        - { text: [273, 127], is: 'Cl⁻' }
+        - { circle: [118, 24, 12] }
+        - { text: [118, 24], is: 'H⁺' }
+        - { circle: [273, 24, 15], fill: true }
+        - { text: [273, 24], is: 'Cl' }
+    answer: 'cząstki z rysunku B'
+    wrong: ['cząstki z rysunku A', 'cząstki z rysunku C', 'cząstki z rysunku D']
+    explanation: 'W wodzie $HCl$ rozpada się na jony $H^+$ i $Cl^-$. Jest ich tyle samo, bo z każdej cząsteczki powstaje po jednym.'
+
+  - id: hydroacids-28
+    level: 1
+    question: 'Kreska to jedno wiązanie. Jaką wartościowość ma siarka w tym kwasie?'
+    figure:
+      alt: 'Wzór strukturalny: atom H, kreska, atom S, kreska, atom H'
+      box: [0, 0, 300, 50]
+      draw:
+        - { line: [[78.5, 25], [141.5, 25]] }
+        - { line: [[158.5, 25], [221.5, 25]] }
+        - { text: [70, 25], is: 'H' }
+        - { text: [150, 25], is: 'S' }
+        - { text: [230, 25], is: 'H' }
+    answer: 'II'
+    wrong: ['I', 'IV', 'VI']
+    explanation: 'Od atomu siarki odchodzą 2 kreski, więc siarka jest dwuwartościowa. To kwas siarkowodorowy $H_2S$.'

@@ -1,0 +1,285 @@
+title: Wyrażenia algebraiczne
+description: Zapisywanie, upraszczanie i obliczanie wartości wyrażeń z literami.
+icon: 🔤
+
+examples:
+  - title: Wyrazy podobne
+    for: [expression-like-terms]
+    problem: 'Uprość: $7x + 4 - 2x + 1$'
+    steps:
+      - 'Zbieramy osobno wyrazy z $x$ i same liczby: $7x - 2x$ oraz $4 + 1$.'
+      - 'Liczymy każdą grupę: $5x + 5$. Tych wyrazów nie da się już połączyć.'
+    try:
+      problem: 'Uprość: $6a + 5 - 4a - 2$'
+      steps:
+        - 'Wyrazy z $a$: $6a - 4a = 2a$.'
+        - 'Liczby: $5 - 2 = 3$. Razem: $\boxed{?}$'
+      answer: $2a + 3$
+      wrong:
+        - $2a + 7$
+        - $5a$
+        - $10a + 3$
+      explanation: Zostają dwa różne wyrazy, $2a$ i $3$, więc wynik to $2a + 3$.
+
+  - title: Minus przed nawiasem
+    for: [expressions-01, expressions-10]
+    problem: 'Uprość: $8x - (3x - 5)$'
+    steps:
+      - 'Minus zmienia znak każdego wyrazu w nawiasie: $8x - 3x + 5$.'
+      - 'Łączymy wyrazy podobne: $5x + 5$.'
+    try:
+      problem: 'Uprość: $9x - (4x + 2)$'
+      steps:
+        - 'Zmieniamy znaki: $9x - 4x - 2$.'
+        - 'Łączymy: $\boxed{?}$'
+      answer: $5x - 2$
+      wrong:
+        - $5x + 2$
+        - $13x - 2$
+        - $3x$
+      explanation: Plus przy 2 zmienił się na minus, więc wynik to $5x - 2$.
+
+tasks:
+  - id: expressions-01
+    level: 2
+    question: 'Uprość: $5x - (2x - 3)$'
+    answer: $3x + 3$
+    wrong:
+      - $3x - 3$
+      - $7x - 3$
+      - $7x + 3$
+    explanation: 'Minus przed nawiasem zmienia wszystkie znaki: $5x - 2x + 3 = 3x + 3$.'
+
+  - id: expressions-02
+    level: 2
+    question: 'Wykonaj mnożenie: $(x + 2)(x + 3)$'
+    answer: $x^2 + 5x + 6$
+    wrong:
+      - $x^2 + 6$
+      - $x^2 + 6x + 5$
+      - $2x + 5$
+    explanation: 'Mnożymy każdy wyraz przez każdy: $x^2 + 3x + 2x + 6 = x^2 + 5x + 6$.'
+
+  - id: expressions-03
+    level: 1
+    question: 'Liczba o 5 mniejsza od podwojonej liczby $n$ to:'
+    answer: $2n - 5$
+    wrong:
+      - $5 - 2n$
+      - $2(n - 5)$
+      - $2n + 5$
+    explanation: 'Najpierw podwajamy: $2n$. Potem odejmujemy 5.'
+
+  - id: expressions-04
+    level: 2
+    question: 'Najmniejsza z trzech kolejnych liczb naturalnych to $n$. Ich suma to:'
+    answer: $3n + 3$
+    wrong:
+      - $3n$
+      - $3n + 2$
+      - $n + 3$
+    explanation: $n + (n + 1) + (n + 2) = 3n + 3$.
+
+  - id: expressions-05
+    level: 1
+    question: 'Uprość: $2a \cdot 3a$'
+    answer: $6a^2$
+    wrong:
+      - $5a$
+      - $6a$
+      - $5a^2$
+    explanation: 'Mnożymy liczby i litery osobno: $2 \cdot 3 = 6$ oraz $a \cdot a = a^2$.'
+
+  - id: expressions-06
+    level: 2
+    question: 'Wyłącz wspólny czynnik przed nawias: $6x + 9$'
+    answer: $3(2x + 3)$
+    wrong:
+      - $3(2x + 9)$
+      - $6(x + 9)$
+      - $3(x + 3)$
+    explanation: 'Oba wyrazy dzielą się przez 3: $6x : 3 = 2x$ oraz $9 : 3 = 3$.'
+
+  - id: expressions-07
+    level: 1
+    question: Czy $2(x + 3)$ jest zawsze równe $2x + 3$?
+    answer: false
+    explanation: 'Liczbę przed nawiasem mnożymy przez każdy wyraz: $2(x + 3) = 2x + 6$.'
+
+  - id: expressions-08
+    level: 1
+    question: Bilet kosztuje $a$ zł, a program $b$ zł. Ile zapłacisz za 4 bilety i 2 programy?
+    answer: $4a + 2b$ zł
+    wrong:
+      - $6ab$ zł
+      - $8ab$ zł
+      - $2a + 4b$ zł
+    explanation: Bilety kosztują $4a$, programy $2b$. To różne wyrazy, więc nie da się ich połączyć.
+
+  - id: expressions-09
+    level: 3
+    question: Oblicz wartość $x^2 - x$ dla $x = -3$
+    answer: $12$
+    wrong:
+      - $6$
+      - $-6$
+      - $-12$
+    explanation: $(-3)^2 - (-3) = 9 + 3 = 12$.
+
+  - id: expressions-10
+    level: 2
+    question: 'Uprość: $-2(x - 4)$'
+    answer: $-2x + 8$
+    wrong:
+      - $-2x - 8$
+      - $-2x - 4$
+      - $2x - 8$
+    explanation: $-2 \cdot x = -2x$ oraz $-2 \cdot (-4) = 8$.
+
+  - id: expressions-11
+    level: 1
+    question: 'Które wyrażenie opisuje pole całego prostokąta?'
+    figure:
+      alt: Prostokąt o wysokości a podzielony pionową linią na części o szerokości b i 4
+      box: [-1.5, -1.5, 11.5, 5]
+      draw:
+        - { area: [[0, 0], [7, 0], [7, 5], [0, 5]] }
+        - { area: [[7, 0], [11, 0], [11, 5], [7, 5]], tone: accent }
+        - { text: [-0.7, 2.5], is: a }
+        - { text: [3.5, -0.8], is: b }
+        - { text: [9, -0.8], is: '4' }
+    answer: '$ab + 4a$'
+    wrong: ['$ab + 4$', '$4ab$', '$a + b + 4$']
+    explanation: 'Prostokąt ma boki $a$ i $b + 4$, więc jego pole to $a(b + 4) = ab + 4a$. Część o szerokości 4 też ma wysokość $a$.'
+
+  - id: expressions-12
+    level: 2
+    question: 'Które wyrażenie opisuje pole zamalowanej figury?'
+    figure:
+      alt: 'Kwadrat o boku x, z którego w prawym górnym rogu wycięto kwadrat o boku 3'
+      box: [-4, -1.5, 12, 9.2]
+      draw:
+        - { area: [[0, 0], [8, 0], [8, 5], [5, 5], [5, 8], [0, 8]] }
+        - { line: [[5, 8], [8, 8], [8, 5]], dash: true }
+        - { text: [4, -0.9], is: x }
+        - { text: [-0.8, 4], is: x }
+        - { text: [6.5, 8.8], is: '3' }
+        - { text: [8.8, 6.5], is: '3' }
+    answer: '$x^2 - 9$'
+    wrong: ['$x^2 - 3$', '$(x - 3)^2$', '$x^2 - 12$']
+    explanation: 'Od kwadratu o boku $x$ odejmujemy wycięty kwadrat $3 \cdot 3 = 9$. $(x - 3)^2$ to pole kwadratu o boku krótszym o 3.'
+
+  - id: expressions-13
+    level: 2
+    question: 'Hania ma $x$ lat. Tata jest od niej 4 razy starszy, a mama jest o 3 lata młodsza od taty. Ile lat mają razem?'
+    answer: '$9x - 3$'
+    wrong: ['$5x - 3$', '$8x - 3$', '$9x + 3$']
+    explanation: 'Hania $x$, tata $4x$, mama $4x - 3$. Razem $9x - 3$.'
+
+  - id: expressions-14
+    level: 2
+    question: 'Zeszyt kosztuje $x$ zł. Długopis jest 2 razy tańszy, a plecak 10 razy droższy od zeszytu. Ile kosztują razem plecak, 2 zeszyty i 4 długopisy?'
+    answer: '$14x$'
+    wrong: ['$12{,}5x$', '$13x$', '$20x$']
+    explanation: '$10x + 2x + 4 \cdot 0{,}5x = 14x$. Cena tańszego długopisu to $0{,}5x$, a nie $2x$.'
+
+  - id: expressions-15
+    level: 2
+    question: 'Które wyrażenie ma wartość 0 i dla $x = 2$, i dla $x = -2$?'
+    answer: '$3x^2 - 12$'
+    wrong: ['$3x^2 + 12$', '$3x^2 - 6x$', '$3x^2 - 4$']
+    explanation: 'Dla obu liczb $x^2 = 4$, więc $3 \cdot 4 - 12 = 0$. Wyrażenie $3x^2 - 6x$ daje zero tylko dla 2, a nie dla $-2$.'
+
+  - id: expressions-16
+    level: 2
+    question: 'Do liczby $x$ dodano 5, wynik pomnożono przez 3, a potem odjęto $x$. Ile wyszło?'
+    answer: '$2x + 15$'
+    wrong: ['$2x + 5$', '$2x + 8$', '$3x + 15$']
+    explanation: '$3(x + 5) - x = 3x + 15 - x = 2x + 15$. Przez 3 mnożymy też piątkę.'
+
+  - id: expressions-17
+    level: 1
+    question: 'Sumę liczb $1 + 2 + 3 + \ldots + n$ podaje wzór $\frac{1}{2}n(n + 1)$. Ile wynosi suma liczb od 1 do 60?'
+    answer: '1830'
+    wrong: ['1800', '1860', '3660']
+    explanation: '$\frac{1}{2} \cdot 60 \cdot 61 = 30 \cdot 61 = 1830$.'
+
+  - id: expressions-18
+    level: 3
+    question: 'Uprość: $3(x - y) - (x - 2)(3 - y)$'
+    answer: '$xy - 5y + 6$'
+    wrong: ['$xy - 5y - 6$', '$xy - y + 6$', '$6x - xy - y - 6$']
+    explanation: '$(x - 2)(3 - y) = 3x - xy - 6 + 2y$. Odejmujemy całość, więc wszystkie znaki się zmieniają: $3x - 3y - 3x + xy + 6 - 2y$.'
+
+  - id: expressions-19
+    level: 1
+    question: 'Dla której liczby $n$ wyrażenie $\frac{n^2 - 6}{2}$ ma najmniejszą wartość?'
+    answer: '0'
+    wrong: ['$-4$', '$-1$', '2']
+    explanation: 'Kwadrat nigdy nie jest ujemny, więc najmniejszy jest dla $n = 0$. Wtedy wychodzi $-3$. Dla $-4$ kwadrat to 16.'
+
+  - id: expressions-20
+    level: 2
+    question: 'Trójkąty równoboczne o boku 1 cm układasz w rząd jak na rysunku. Jaki obwód w centymetrach ma figura z $n$ trójkątów?'
+    figure:
+      alt: 'Pięć jednakowych trójkątów równobocznych w rzędzie, na przemian wierzchołkiem w górę i w dół'
+      box: [-0.2, -0.2, 3.2, 1.1]
+      draw:
+        - { area: [[0, 0], [3, 0], [2.5, 0.866], [0.5, 0.866]] }
+        - { line: [[0, 0], [3, 0], [2.5, 0.866], [0.5, 0.866], [0, 0]] }
+        - { line: [[0.5, 0.866], [1, 0], [1.5, 0.866], [2, 0], [2.5, 0.866]] }
+    answer: '$n + 2$'
+    wrong: ['$n + 3$', '$2n + 1$', '$3n$']
+    explanation: 'Jeden trójkąt ma obwód 3, dwa mają 4, trzy mają 5. Każdy nowy dokłada 1 cm, bo dodaje dwa boki, a jeden zakrywa.'
+
+  - id: expressions-21
+    level: 3
+    question: 'Najmniejsza z trzech kolejnych liczb nieparzystych to $2n + 1$. Który zapis dowodzi, że ich suma dzieli się przez 3?'
+    answer: '$6n + 9 = 3(2n + 3)$'
+    wrong: ['$6n + 3 = 3(2n + 1)$', '$6n + 6 = 3(2n + 2)$', '$1 + 3 + 5 = 3 \cdot 3$']
+    explanation: '$(2n + 1) + (2n + 3) + (2n + 5) = 6n + 9$. Sam przykład z liczbami 1, 3, 5 niczego nie dowodzi dla pozostałych.'
+
+generators:
+  - id: expression-value
+    params: { a: [ 2, 9 ], b: [ 1, 12 ], x: [ -6, 6 ] }
+    require: x
+    compute: { m: a*x, w: m - b }
+    question: Oblicz wartość $<a>x - <b>$ dla $x = <x>$
+    answer: w
+    wrong: [ m + b, -m - b, a + x - b, w + 1, w - a ]
+    option: $<value>$
+    explanation: 'Podstawiamy: $<a> \cdot (<x>) - <b> = <m> - <b> = <w>$.'
+
+  - id: expression-like-terms
+    params: { a: [ 2, 9 ], b: [ 2, 9 ], c: [ 2, 9 ] }
+    compute: { w: a + c }
+    question: 'Uprość: $<a>x + <b> + <c>x$'
+    answer: w
+    wrong: [ a*c, w + b, w + 1, w - 1 ]
+    option: $<value>x + <b>$
+    explanation: 'Dodajemy tylko wyrazy z $x$: $<a>x + <c>x = <w>x$. Liczba $<b>$ zostaje osobno.'
+
+  - id: expression-bracket
+    params: { a: [ 2, 9 ], b: [ 2, 9 ] }
+    compute: { w: a*b }
+    question: 'Pozbądź się nawiasu: $<a>(x + <b>)$'
+    answer: w
+    wrong: [ b, a + b, w + a, w - 1 ]
+    option: $<a>x + <value>$
+    explanation: 'Mnożymy przez $<a>$ oba wyrazy: $<a>x$ oraz $<a> \cdot <b> = <w>$.'
+
+  - id: expressions-perimeter-figure
+    params: { a: [4, 7], c: [2, 3], b: [1, 9] }
+    compute: { w: 2*a + 2*c, s: a + c, d: 2*b, L: 2.2*a + 0.3*b, H: 2.2*c }
+    question: 'Jaki obwód ma prostokąt?'
+    figure:
+      alt: Prostokąt o bokach <a>x + <b> i <c>x
+      box: ['-0.16*L', '-0.15*L', 1.02*L, H + 0.02*L]
+      draw:
+        - { area: [[0, 0], [L, 0], [L, H], [0, H]] }
+        - { text: [L/2, '-0.08*L'], is: '<a>x + <b>' }
+        - { text: ['-0.09*L', H/2], is: '<c>x' }
+    answer: w
+    wrong: [s, a*c, w + d, a + 2*c, 2*a + c, w + 1]
+    option: '$<value>x + <d>$'
+    explanation: 'Dodajemy wszystkie cztery boki: $2(<a>x + <b>) + 2 \cdot <c>x = <w>x + <d>$.'

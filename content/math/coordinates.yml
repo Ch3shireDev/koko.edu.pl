@@ -1,0 +1,369 @@
+title: Układ współrzędnych
+description: Punkty, środek i długość odcinka.
+icon: 🗺️
+requires:
+  - pythagoras
+
+examples:
+  - title: Środek odcinka
+    for: [coordinates-10, coordinates-11, midpoint-coordinate, segment-end-coordinate]
+    problem: 'Końce odcinka to $A = (2, 3)$ i $B = (8, 7)$. Jakie współrzędne ma jego środek?'
+    steps:
+      - 'Pierwsza współrzędna to średnia: $\frac{2 + 8}{2} = 5$.'
+      - 'Druga współrzędna to średnia: $\frac{3 + 7}{2} = 5$.'
+      - 'Środek to $(5, 5)$.'
+    try:
+      problem: 'Końce odcinka to $A = (1, 9)$ i $B = (7, 3)$. Jaka jest druga współrzędna środka?'
+      steps:
+        - 'Bierzemy drugie współrzędne: 9 i 3.'
+        - '$\frac{9 + 3}{2} = \boxed{?}$'
+      answer: '6'
+      wrong: ['3', '4', '12']
+      explanation: 'Liczymy średnią, a nie połowę różnicy. Cały środek to $(4, 6)$.'
+
+  - title: Długość odcinka
+    for: [coordinates-09, coordinates-20, coordinates-21, segment-length, coordinates-distance-figure]
+    problem: 'Jaką długość ma odcinek o końcach $A = (1, 1)$ i $B = (7, 9)$?'
+    steps:
+      - 'Różnice współrzędnych to $7 - 1 = 6$ i $9 - 1 = 8$. To przyprostokątne.'
+      - 'Z twierdzenia Pitagorasa: $6^2 + 8^2 = 100$, więc długość to $\sqrt{100} = 10$.'
+    try:
+      problem: 'Jaką długość ma odcinek o końcach $A = (-2, 1)$ i $B = (3, 13)$?'
+      steps:
+        - 'Różnice współrzędnych: $3 - (-2) = 5$ i $13 - 1 = 12$.'
+        - '$\sqrt{5^2 + 12^2} = \boxed{?}$'
+      answer: '13'
+      wrong: ['17', '7', '169']
+      explanation: '$25 + 144 = 169$, a $\sqrt{169} = 13$. Przyprostokątnych nie wolno po prostu dodać.'
+
+tasks:
+  - id: coordinates-01
+    level: 1
+    question: Z początku układu współrzędnych idziesz 4 jednostki w lewo i 2 w górę. W jakim punkcie jesteś?
+    answer: '$(-4, 2)$'
+    wrong: ['$(4, -2)$', '$(2, -4)$', '$(-2, 4)$']
+    explanation: Pierwsza współrzędna mówi o ruchu w lewo lub w prawo, a druga w górę lub w dół.
+
+  - id: coordinates-02
+    level: 1
+    question: 'Gdzie leży punkt $(0, -3)$?'
+    answer: na osi $y$
+    wrong: [na osi $x$, w trzeciej ćwiartce, w czwartej ćwiartce]
+    explanation: Pierwsza współrzędna to 0, więc nie odchodzimy ani w lewo, ani w prawo od osi $y$.
+
+  - id: coordinates-03
+    level: 1
+    question: 'W której ćwiartce leży punkt $(-5, -2)$?'
+    answer: w trzeciej
+    wrong: [w pierwszej, w drugiej, w czwartej]
+    explanation: Obie współrzędne są ujemne. Ćwiartki liczymy od prawej górnej, przeciwnie do ruchu wskazówek zegara.
+
+  - id: coordinates-04
+    level: 2
+    question: 'Jaka jest odległość punktu $(-3, 7)$ od osi $x$?'
+    answer: '7'
+    wrong: ['3', '4', '10']
+    explanation: Odległość od osi $x$ mierzymy w pionie, więc decyduje druga współrzędna.
+
+  - id: coordinates-05
+    level: 1
+    question: 'Trzy kolejne wierzchołki prostokąta to $(1, 1)$, $(6, 1)$ i $(6, 4)$. Jaki jest czwarty?'
+    answer: '$(1, 4)$'
+    wrong: ['$(4, 1)$', '$(1, 6)$', '$(4, 6)$']
+    explanation: Czwarty wierzchołek leży nad pierwszym i na tej samej wysokości co trzeci.
+
+  - id: coordinates-06
+    level: 2
+    question: 'Trzy kolejne wierzchołki prostokąta to $(-2, 1)$, $(5, 1)$ i $(5, 4)$. Jakie jest jego pole?'
+    answer: '21'
+    wrong: ['9', '12', '20']
+    explanation: 'Boki mają $5 - (-2) = 7$ i $4 - 1 = 3$. Pole 9 wychodzi, gdy zgubimy minus.'
+
+  - id: coordinates-07
+    level: 1
+    question: 'Jaką długość ma odcinek o końcach $(-4, 2)$ i $(3, 2)$?'
+    answer: '7'
+    wrong: ['1', '3', '5']
+    explanation: 'Odcinek jest poziomy, więc wystarczy różnica: $3 - (-4) = 7$.'
+
+  - id: coordinates-26
+    level: 2
+    question: 'Punkt $(4, -1)$ po przesunięciu znalazł się w $(1, 3)$. Jak go przesunięto?'
+    answer: 'o 3 w lewo i o 4 w górę'
+    wrong:
+      - 'o 3 w prawo i o 4 w górę'
+      - 'o 3 w lewo i o 2 w górę'
+      - 'o 3 w lewo i o 4 w dół'
+    explanation: 'Pierwsza współrzędna zmalała o $4 - 1 = 3$, a druga wzrosła o $3 - (-1) = 4$.'
+
+  - id: coordinates-09
+    level: 3
+    question: 'Jaką długość ma odcinek o końcach $(1, 1)$ i $(3, 5)$?'
+    answer: '$2\sqrt{5}$'
+    wrong: ['$2\sqrt{3}$', '$\sqrt{6}$', '$6$']
+    explanation: 'Różnice to 2 i 4, więc długość to $\sqrt{4 + 16} = \sqrt{20} = 2\sqrt{5}$.'
+
+  - id: coordinates-10
+    level: 2
+    question: 'Jaki jest środek odcinka o końcach $(-3, 4)$ i $(5, -2)$?'
+    answer: '$(1, 1)$'
+    wrong: ['$(4, 3)$', '$(2, 2)$', '$(-1, 1)$']
+    explanation: '$\frac{-3 + 5}{2} = 1$ i $\frac{4 - 2}{2} = 1$. Punkt $(4, 3)$ wychodzi, gdy zamiast dodawać, odejmujemy.'
+
+  - id: coordinates-11
+    level: 2
+    question: 'Punkt $S = (3, 2)$ jest środkiem odcinka $AB$, a $A = (1, 5)$. Jakie współrzędne ma $B$?'
+    answer: '$(5, -1)$'
+    wrong: ['$(4, 7)$', '$(5, 1)$', '$(2, 3)$']
+    explanation: Od $A$ do $S$ idziemy o 2 w prawo i o 3 w dół. Z $S$ robimy ten sam krok jeszcze raz.
+
+  - id: coordinates-25
+    level: 2
+    question: 'Punkt $(a, a - 3)$ leży na osi $x$. Ile wynosi $a$?'
+    answer: '$3$'
+    wrong:
+      - '$0$'
+      - '$-3$'
+      - '$1$'
+    explanation: 'Na osi $x$ druga współrzędna to 0, więc $a - 3 = 0$.'
+
+  - id: coordinates-13
+    level: 2
+    question: 'Prosta przechodzi przez punkty $(0, 1)$ i $(2, 4)$. Który punkt też na niej leży?'
+    answer: '$(4, 7)$'
+    wrong: ['$(4, 8)$', '$(3, 5)$', '$(6, 9)$']
+    explanation: 'Krok od pierwszego punktu do drugiego to 2 w prawo i 3 w górę. Powtarzamy go: $(2 + 2, 4 + 3)$.'
+
+  - id: coordinates-14
+    level: 3
+    question: 'Prosta przechodzi przez punkty $(1, 2)$ i $(4, 4)$. Który punkt też na niej leży?'
+    answer: '$(-2, 0)$'
+    wrong: ['$(-2, 1)$', '$(0, 1)$', '$(7, 7)$']
+    explanation: 'Krok to 3 w prawo i 2 w górę. Można też iść wstecz: $(1 - 3, 2 - 2) = (-2, 0)$.'
+
+  - id: coordinates-15
+    level: 2
+    question: 'Wierzchołki trójkąta to $(0, 0)$, $(6, 0)$ i $(2, 4)$. Jakie jest jego pole?'
+    answer: '12'
+    wrong: ['24', '8', '6']
+    explanation: 'Podstawa leży na osi $x$ i ma 6, a wysokość 4: $\frac{6 \cdot 4}{2} = 12$.'
+
+  - id: coordinates-16
+    level: 3
+    question: 'Bok kwadratu ma końce $(1, 1)$ i $(5, 2)$. Jakie jest pole tego kwadratu?'
+    answer: '17'
+    wrong: ['16', '25', '20']
+    explanation: 'Różnice to 4 i 1, więc kwadrat długości boku to $4^2 + 1^2 = 17$. To od razu jest pole.'
+
+  - id: coordinates-17
+    level: 3
+    question: Który punkt leży najdalej od początku układu współrzędnych?
+    answer: '$(-5, 4)$'
+    wrong: ['$(6, 0)$', '$(3, 5)$', '$(-4, -4)$']
+    explanation: 'Porównujemy kwadraty odległości: $25 + 16 = 41$. W pozostałych jest 36, 34 i 32.'
+
+  - id: coordinates-18
+    level: 1
+    question: 'Punkt $(2, -1)$ przesunięto o 5 jednostek w lewo i o 3 w górę. Gdzie jest teraz?'
+    answer: '$(-3, 2)$'
+    wrong: ['$(7, 2)$', '$(-3, -4)$', '$(5, 4)$']
+    explanation: 'Ruch w lewo zmniejsza pierwszą współrzędną: $2 - 5 = -3$. Ruch w górę zwiększa drugą: $-1 + 3 = 2$.'
+
+  - id: coordinates-19
+    level: 2
+    question: 'Czy odcinek o końcach $(2, 3)$ i $(2, -5)$ jest równoległy do osi $y$?'
+    answer: true
+    explanation: Oba końce mają tę samą pierwszą współrzędną, więc odcinek jest pionowy.
+
+  - id: coordinates-20
+    level: 3
+    question: 'W trójkącie $A = (1, 1)$, $B = (5, 1)$, $C = (3, 6)$. Które boki są równe?'
+    answer: $AC$ i $BC$
+    wrong: [$AB$ i $AC$, $AB$ i $BC$, wszystkie trzy]
+    explanation: 'Punkt $C$ leży nad środkiem odcinka $AB$. Dlatego $|AC| = |BC| = \sqrt{2^2 + 5^2} = \sqrt{29}$, a $|AB| = 4$.'
+
+  - id: coordinates-21
+    level: 2
+    question: 'Wierzchołki trójkąta to $(0, 0)$, $(4, 0)$ i $(4, 3)$. Jaki jest jego obwód?'
+    answer: '12'
+    wrong: ['6', '7', '14']
+    explanation: 'Przyprostokątne mają 4 i 3, a przeciwprostokątna 5. Razem $4 + 3 + 5 = 12$, a 6 to pole.'
+
+  - id: coordinates-22
+    level: 1
+    question: Jakie współrzędne ma punkt $P$ z rysunku?
+    figure:
+      alt: Punkt P leży 3 jednostki na lewo od osi y i 2 jednostki nad osią x
+      box: [-5, -4, 5, 4]
+      axes: [x, y]
+      draw:
+        - { dot: [-3, 2], is: P, tone: accent }
+    answer: '$(-3, 2)$'
+    wrong: ['$(2, -3)$', '$(3, 2)$', '$(-2, 3)$']
+    explanation: Najpierw podajemy położenie w poziomie, czyli $-3$, a potem w pionie, czyli 2.
+
+  - id: coordinates-23
+    level: 1
+    question: 'Który punkt ma współrzędne $(2, -3)$?'
+    figure:
+      alt: 'Cztery punkty. A leży 2 w prawo i 3 w dół od początku układu, B 3 w lewo i 2 w górę, C 2 w lewo i 3 w górę, D 3 w prawo i 2 w dół'
+      box: [-5, -4, 5, 4]
+      axes: [x, 'y']
+      draw:
+        - { dot: [2, -3], is: A, tone: accent }
+        - { dot: [-3, 2], is: B, tone: accent }
+        - { dot: [-2, 3], is: C, tone: accent }
+        - { dot: [3, -2], is: D, tone: accent }
+    answer: '$A$'
+    wrong: ['$B$', '$C$', '$D$']
+    explanation: 'Pierwsza liczba to 2 w prawo, druga to 3 w dół. Punkt $B$ to $(-3, 2)$, czyli zamieniona kolejność.'
+
+  - id: coordinates-24
+    level: 2
+    question: 'Gdzie leży wierzchołek $D$ równoległoboku $ABCD$?'
+    figure:
+      alt: 'Punkty A, B i C połączone odcinkami AB i BC. A leży w minus 3, minus 1, B w 1, minus 2, a C w 4, 2'
+      box: [-5, -3, 5, 4]
+      axes: [x, 'y']
+      draw:
+        - { line: [[-3, -1], [1, -2], [4, 2]] }
+        - { dot: [-3, -1], tone: accent }
+        - { text: [-3, -1.65], is: A }
+        - { dot: [1, -2], tone: accent }
+        - { text: [1.1, -2.6], is: B }
+        - { dot: [4, 2], is: C, tone: accent }
+    answer: '$(0, 3)$'
+    wrong: ['$(1, 3)$', '$(0, 4)$', '$(-1, 3)$']
+    explanation: 'Bok $AB$ prowadzi 4 w prawo i 1 w dół. Bok $DC$ jest taki sam, więc od $C = (4, 2)$ idziemy 4 w lewo i 1 w górę.'
+
+  - id: coordinates-27
+    level: 1
+    question: 'Zbiór rozwiązań której nierówności zaznaczono na osi?'
+    figure:
+      alt: 'Oś liczbowa od -4 do 4. Zaznaczono wszystkie liczby od -1 w prawo, a kółko przy -1 jest zamalowane'
+      box: [-4.6, -1.2, 5, 1.4]
+      draw:
+        - { line: [[-4.6, 0], [5, 0]], arrow: true }
+        - { line: [[-4, -0.15], [-4, 0.15]] }
+        - { line: [[-3, -0.15], [-3, 0.15]] }
+        - { line: [[-2, -0.15], [-2, 0.15]] }
+        - { line: [[-1, -0.15], [-1, 0.15]] }
+        - { line: [[0, -0.15], [0, 0.15]] }
+        - { line: [[1, -0.15], [1, 0.15]] }
+        - { line: [[2, -0.15], [2, 0.15]] }
+        - { line: [[3, -0.15], [3, 0.15]] }
+        - { line: [[4, -0.15], [4, 0.15]] }
+        - { text: [-4, -0.8], is: '−4' }
+        - { text: [-3, -0.8], is: '−3' }
+        - { text: [-2, -0.8], is: '−2' }
+        - { text: [-1, -0.8], is: '−1' }
+        - { text: [0, -0.8], is: '0' }
+        - { text: [1, -0.8], is: '1' }
+        - { text: [2, -0.8], is: '2' }
+        - { text: [3, -0.8], is: '3' }
+        - { text: [4, -0.8], is: '4' }
+        - { line: [[-1, 0], [-1, 0.8], [4.8, 0.8]], tone: 'accent' }
+        - { circle: [-1, 0, 0.16], fill: true, tone: 'accent' }
+    answer: '$x \ge -1$'
+    wrong: ['$x > -1$', '$x \le -1$', '$x < -1$']
+    explanation: 'Zamalowane kółko znaczy, że $-1$ należy do zbioru. Linia biegnie w prawo, czyli do większych liczb.'
+
+  - id: coordinates-28
+    level: 2
+    question: 'Odcinek $PS$ podzielono na 8 równych części. Jaką współrzędną ma punkt $S$?'
+    figure:
+      alt: 'Odcinek od P do S podzielony na 8 równych części. Punkt P ma współrzędną -5, a koniec trzeciej części współrzędną 4'
+      box: [-0.6, -1.5, 8.6, 0.9]
+      draw:
+        - { line: [[0, 0], [8, 0]] }
+        - { line: [[0, -0.18], [0, 0.18]] }
+        - { line: [[1, -0.18], [1, 0.18]] }
+        - { line: [[2, -0.18], [2, 0.18]] }
+        - { line: [[3, -0.18], [3, 0.18]] }
+        - { line: [[4, -0.18], [4, 0.18]] }
+        - { line: [[5, -0.18], [5, 0.18]] }
+        - { line: [[6, -0.18], [6, 0.18]] }
+        - { line: [[7, -0.18], [7, 0.18]] }
+        - { line: [[8, -0.18], [8, 0.18]] }
+        - { text: [0, -0.95], is: '−5' }
+        - { text: [3, -0.95], is: '4' }
+        - { text: [8, -0.95], is: 'S' }
+    answer: '19'
+    wrong: ['16', '22', '24']
+    explanation: 'Trzy części mają długość $4 - (-5) = 9$, więc jedna ma 3. Punkt $S$ to $-5 + 8 \cdot 3 = 19$.'
+
+  - id: coordinates-29
+    level: 2
+    question: 'Punkty $A = (-2, -1)$, $B = (3, -1)$, $C = (5, y)$ i $D = (0, y)$ to kolejne wierzchołki czworokąta, a $y > 0$. Czym jest zawsze ten czworokąt?'
+    answer: 'równoległobokiem'
+    wrong: ['prostokątem', 'rombem', 'kwadratem']
+    explanation: '$AB$ i $DC$ są poziome i mają po 5 jednostek, więc boki są równe i równoległe. Kąt prosty nie powstanie, a równe boki wyjdą tylko dla jednego $y$.'
+
+generators:
+  - id: midpoint-coordinate
+    params: { a: [-6, 8], k: [1, 5], c: [-5, 9], e: [1, 4] }
+    compute: { b: a + 2*k, d: c + 2*e, s: a + k, m: c + e }
+    question: 'Odcinek ma końce $(<a>, <c>)$ i $(<b>, <d>)$. Jaka jest **pierwsza** współrzędna jego środka?'
+    answer: s
+    wrong: [a + b, k, m, s + 1, s - 1, s + 2]
+    option: $<value>$
+    explanation: 'Średnia pierwszych współrzędnych, czyli liczb $<a>$ i $<b>$, to $<s>$.'
+
+  - id: segment-end-coordinate
+    params: { a: [-5, 8], k: [1, 6], c: [-5, 8], e: [1, 6] }
+    compute: { s: a + k, t: c + e, b: a + 2*k }
+    question: 'Środkiem odcinka $AB$ jest punkt $(<s>, <t>)$, a $A = (<a>, <c>)$. Jaka jest **pierwsza** współrzędna punktu $B$?'
+    answer: b
+    wrong: [s + a, k, b + 1, b - 1, 2*s, b + 2]
+    option: $<value>$
+    explanation: 'Od $<a>$ do $<s>$ rośnie o $<k>$. Jeszcze raz o tyle samo i mamy $<b>$.'
+
+  - id: segment-length
+    variants:
+      - { p: 3, q: 4, r: 5 }
+      - { p: 5, q: 12, r: 13 }
+      - { p: 8, q: 6, r: 10 }
+    params: { k: [1, 3], x: [-6, 6], y: [-6, 6] }
+    compute: { u: p*k, v: q*k, X: x + u, Y: y + v, w: r*k }
+    question: 'Jaką długość ma odcinek o końcach $(<x>, <y>)$ i $(<X>, <Y>)$?'
+    answer: w
+    wrong: [u + v, v, w + 1, w - 1, w + 2]
+    option: $<value>$
+    explanation: 'Różnice współrzędnych to $<u>$ i $<v>$, więc długość to $\sqrt{<u>^2 + <v>^2} = <w>$.'
+
+  - id: coordinates-rectangle-area-figure
+    params: { u: [1, 5], v: [1, 3], a: [3, 7], b: [2, 5] }
+    require: a - b
+    compute: { x: '-u', y: '-v', X: x + a, Y: y + b, w: a*b }
+    question: 'Jakie pole ma prostokąt?'
+    figure:
+      alt: 'Prostokąt w układzie współrzędnych. Lewy dolny wierzchołek to (<x>, <y>), a prawy górny (<X>, <Y>)'
+      box: [-6, -4, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { area: [[x, 'y'], [X, 'y'], [X, 'Y'], [x, 'Y']], tone: accent }
+    answer: w
+    wrong: [2*a + 2*b, (a + 1)*(b + 1), a + b, w + b, w + a]
+    option: '$<value>$'
+    explanation: 'Boki mają $<X> - (<x>) = <a>$ i $<Y> - (<y>) = <b>$. Pole to $<a> \cdot <b> = <w>$.'
+
+  - id: coordinates-distance-figure
+    params: { u: [2, 5], v: [2, 3], i: [0, 1] }
+    variants:
+      - { p: 3, q: 4, w: 5 }
+      - { p: 4, q: 3, w: 5 }
+      - { p: 8, q: 6, w: 10 }
+    compute: { x: '-u', y: '-v', X: x + p, Y: y + q, A: y + i*q, B: Y - i*q, s: p + q }
+    question: 'Jaką długość ma odcinek $AB$?'
+    figure:
+      alt: 'Odcinek w układzie współrzędnych. Punkt A to (<x>, <A>), a punkt B to (<X>, <B>)'
+      box: [-6, -4, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { line: [[x, A], [X, B]], tone: accent }
+        - { dot: [x, A], is: A, tone: accent }
+        - { dot: [X, B], is: B, tone: accent }
+    answer: w
+    wrong: [s, p, q, w + 1, w - 1]
+    option: '$<value>$'
+    explanation: 'W poziomie jest $<p>$, a w pionie $<q>$. Z twierdzenia Pitagorasa: $\sqrt{<p>^2 + <q>^2} = <w>$.'

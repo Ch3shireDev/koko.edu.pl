@@ -1,0 +1,280 @@
+title: Regulacja nerwowa
+description: Impuls nerwowy, synapsy, odruchy, mózg, zmysły i sen.
+icon: 🧠
+
+examples:
+  - title: Szybkość reakcji
+    for: [neural-regulation-nerve-impulse-time]
+    problem: 'Impuls biegnie włóknem mielinowym z prędkością 60 m/s. Ile czasu zajmie mu droga 1,2 m z palca u nogi do rdzenia kręgowego?'
+    steps:
+      - 'Dzielimy drogę przez prędkość: $1{,}2 : 60 = 0{,}02$ s.'
+      - 'To 20 milisekund.'
+      - 'Włókno bez mieliny przewodzi około 1 m/s, więc trwałoby to ponad sekundę.'
+    try:
+      problem: 'Ile czasu zajmie impulsowi droga 0,9 m przy prędkości 90 m/s?'
+      steps:
+        - '$0{,}9 : 90 = 0{,}01$ s'
+        - 'W milisekundach: $0{,}01 \cdot 1000 = \boxed{?}$'
+      answer: 10 ms
+      wrong: [1 ms, 100 ms, 81 ms]
+      explanation: 'Sekunda ma 1000 milisekund, więc 0,01 s to 10 ms.'
+
+tasks:
+  - id: neural-regulation-01
+    level: 1
+    question: Co dzieje się w neuronie na początku impulsu nerwowego?
+    answer: Jony sodu napływają do komórki
+    wrong:
+      - Jony sodu wypływają z komórki
+      - Jony potasu napływają do komórki
+      - Jony wapnia opuszczają osłonkę mielinową
+    explanation: Otwierają się kanały sodowe i wnętrze neuronu staje się dodatnie. To depolaryzacja, po której wypływa potas.
+
+  - id: neural-regulation-02
+    level: 3
+    question: Lek znieczulający u dentysty blokuje kanały sodowe w neuronach. Dlaczego nie czujesz bólu?
+    answer: Impuls nie powstaje i nie dociera do mózgu
+    wrong:
+      - Impuls powstaje, ale mózg go nie rozumie
+      - Receptory bólu trwale obumierają
+      - Impuls wraca do zęba zamiast do mózgu
+    explanation: Bez napływu sodu nie ma depolaryzacji. Po usunięciu leku kanały znów działają.
+
+  - id: neural-regulation-03
+    level: 2
+    question: 'Prędkość impulsu w dwóch włóknach o tej samej grubości: A: 2 m/s, B: 70 m/s. Czym B różni się od A?'
+    answer: Ma osłonkę mielinową
+    wrong:
+      - Ma więcej jąder komórkowych
+      - Ma krótsze dendryty
+      - Nie ma kanałów sodowych
+    explanation: Impuls „przeskakuje” między przewężeniami osłonki. W stwardnieniu rozsianym osłonka zanika i przewodzenie zwalnia.
+
+  - id: neural-regulation-04
+    level: 1
+    question: Jak sygnał przechodzi przez synapsę chemiczną?
+    answer: Neuroprzekaźnik łączy się z receptorem
+    wrong:
+      - Prąd przeskakuje między komórkami
+      - Hormon przenika przez osłonkę mielinową
+      - Jądro komórkowe wysyła mRNA do sąsiada
+    explanation: Pęcherzyki uwalniają neuroprzekaźnik do szczeliny synaptycznej. Związek wiąże się z błoną kolejnej komórki i ją pobudza lub hamuje.
+
+  - id: neural-regulation-05
+    level: 3
+    question: Pewna trucizna blokuje enzym rozkładający acetylocholinę w synapsach mięśni. Jaki będzie skutek?
+    answer: Mięśnie pozostaną stale pobudzone
+    wrong:
+      - Mięśnie nie dostaną żadnego sygnału
+      - Neurony przestaną wytwarzać impulsy
+      - Mięśnie stracą zapas jonów wapnia
+    explanation: Acetylocholina zalega w szczelinie i ciągle pobudza mięsień. Porażenie mięśni oddechowych może zabić.
+
+  - id: neural-regulation-06
+    level: 2
+    question: Impuls w synapsie chemicznej biegnie tylko w jednym kierunku. Dlaczego?
+    answer: Pęcherzyki z przekaźnikiem są tylko po jednej stronie
+    wrong:
+      - Osłonka mielinowa zatrzymuje impulsy powrotne
+      - Receptory leżą po obu stronach szczeliny
+      - Szczelina synaptyczna jest wypełniona krwią
+    explanation: Neuroprzekaźnik uwalnia zakończenie aksonu, a receptory ma błona następnej komórki.
+
+  - id: neural-regulation-07
+    level: 1
+    question: Kłujesz się w palec i cofasz rękę. Która kolejność opisuje łuk odruchowy?
+    answer: receptor, neuron czuciowy, rdzeń kręgowy, neuron ruchowy, mięsień
+    wrong:
+      - receptor, neuron ruchowy, rdzeń kręgowy, neuron czuciowy, mięsień
+      - mięsień, neuron czuciowy, mózg, neuron ruchowy, receptor
+      - receptor, neuron czuciowy, mózg, neuron ruchowy, mięsień
+    explanation: Odruch cofania zamyka się w rdzeniu. Dlatego ręka cofa się, zanim poczujesz ból.
+
+  - id: neural-regulation-23
+    level: 2
+    question: 'W stwardnieniu rozsianym układ odpornościowy niszczy osłonki mielinowe. Co dzieje się z impulsami w uszkodzonych włóknach?'
+    answer: 'Zwalniają lub zanikają po drodze'
+    wrong:
+      - 'Przyspieszają i stają się silniejsze'
+      - 'Biegną tylko w stronę mózgu'
+      - 'Omijają synapsy i trafiają do mięśni'
+    explanation: 'Mielina pozwala impulsowi przeskakiwać między przewężeniami. Bez niej przewodzenie zwalnia lub ustaje, stąd zaburzenia ruchu, czucia i widzenia.'
+
+  - id: neural-regulation-09
+    level: 2
+    question: Po udarze pacjent rozumie, co się do niego mówi, i sprawnie rusza rękami, ale ma duży kłopot z wypowiadaniem słów. Co zostało uszkodzone?
+    answer: ośrodek mowy w płacie czołowym
+    wrong:
+      - ośrodek wzroku w płacie potylicznym
+      - ośrodek oddechowy w rdzeniu przedłużonym
+      - ośrodek głodu i pragnienia w podwzgórzu
+    explanation: 'Różne pola kory mózgu pełnią różne funkcje. Nagły kłopot z mową to objaw udaru: trzeba od razu dzwonić pod 112.'
+
+  - id: neural-regulation-10
+    level: 3
+    question: Po przerwaniu rdzenia kręgowego w odcinku piersiowym pacjent nie czuje nóg i nimi nie porusza. Uderzenie pod kolano nadal wywołuje wyprost nogi. Dlaczego?
+    answer: Łuk tego odruchu zamyka się poniżej urazu
+    wrong:
+      - Nerwy nogi mają bezpośrednie połączenie z mózgiem
+      - Mięśnie nogi kurczą się same bez nerwów
+      - Mózg steruje tym odruchem przez hormony
+    explanation: Odruch kolanowy wymaga tylko dolnej części rdzenia. Czucie i ruchy zależne od woli wymagają łączności z mózgiem.
+
+  - id: neural-regulation-11
+    level: 1
+    question: Który efekt wywołuje przywspółczulna część układu autonomicznego?
+    answer: wolniejsze bicie serca
+    wrong:
+      - rozszerzenie źrenic
+      - rozszerzenie oskrzeli
+      - zahamowanie trawienia
+    explanation: Część przywspółczulna działa podczas odpoczynku i trawienia. Współczulna przygotowuje do wysiłku.
+
+  - id: neural-regulation-12
+    level: 2
+    question: Wchodzisz z jasnej ulicy do ciemnego kina i przez kilka minut słabo widzisz. Które receptory muszą odzyskać czułość?
+    answer: pręciki w siatkówce
+    wrong:
+      - czopki w plamce żółtej
+      - komórki rzęsate w ślimaku
+      - receptory dotyku w skórze
+    explanation: W pręcikach odtwarza się wtedy barwnik rodopsyna. Czopki wymagają dużo światła i odpowiadają za kolory.
+
+  - id: neural-regulation-22
+    level: 2
+    question: 'Na czerwone światło reagujesz naciśnięciem guzika po około 0,2 s. Odruch kolanowy trwa około 0,05 s. Dlaczego jest szybszy?'
+    answer: 'Jego droga omija korę mózgową'
+    wrong:
+      - 'Jego neurony nie tworzą synaps'
+      - 'Mięsień uda nie potrzebuje impulsu'
+      - 'Receptory w udzie działają bez bodźca'
+    explanation: 'Odruch kolanowy zamyka się w rdzeniu kręgowym i ma tylko jedną synapsę między neuronami. Świadoma reakcja wymaga pracy wielu neuronów mózgu.'
+
+  - id: neural-regulation-14
+    level: 3
+    question: Głośne koncerty uszkadzają komórki rzęsate w ślimaku. Dlaczego powstały niedosłuch jest trwały?
+    answer: Te komórki u człowieka się nie odnawiają
+    wrong:
+      - Błona bębenkowa nigdy się nie goi
+      - Kosteczki słuchowe trwale się zrastają
+      - Trąbka słuchowa trwale się zamyka
+    explanation: Komórki rzęsate zamieniają drgania w impulsy. Utraconych nie da się dziś odtworzyć, więc warto nosić zatyczki.
+
+  - id: neural-regulation-15
+    level: 1
+    question: Które receptory działają na tej samej zasadzie, czyli odbierają bodźce chemiczne?
+    answer: kubki smakowe i komórki węchowe
+    wrong:
+      - czopki i pręciki w siatkówce
+      - komórki rzęsate i czopki
+      - receptory dotyku i komórki węchowe
+    explanation: Kubki smakowe i komórki węchowe reagują na cząsteczki związków. Czopki i pręciki to fotoreceptory, a komórki rzęsate i receptory dotyku reagują na nacisk lub drgania.
+
+  - id: neural-regulation-16
+    level: 2
+    question: Dwie grupy uczyły się tych samych słówek. Grupa A spała potem 8 godzin, a B czuwała całą noc. W teście A pamiętała 80%, a B 55%. Co to pokazuje?
+    answer: Sen pomaga utrwalać wspomnienia
+    wrong:
+      - Sen zastępuje naukę nowych słów
+      - Podczas snu mózg nie zużywa energii
+      - Grupa B nauczyła się innych słówek
+    explanation: We śnie mózg porządkuje i utrwala ślady pamięciowe. Zarywanie nocy przed sprawdzianem to zły pomysł.
+
+  - id: neural-regulation-17
+    level: 3
+    question: Kokaina blokuje wychwyt zwrotny dopaminy z synapsy. Po dłuższym czasie ta sama dawka działa słabiej. Dlaczego?
+    answer: Ubywa receptorów dopaminy
+    wrong:
+      - Przybywa receptorów dopaminy
+      - Zanikają enzymy rozkładające kokainę
+      - Dopamina przestaje przenikać do krwi
+    explanation: Mózg dostosowuje się do nadmiaru dopaminy. Rośnie tolerancja i uzależnienie, a zwykłe przyjemności cieszą mniej.
+
+  - id: neural-regulation-18
+    level: 1
+    question: Koleżanka od miesiąca jest smutna, nie śpi i nic jej nie cieszy. Co najlepiej zrobić?
+    answer: wesprzeć ją i zachęcić do wizyty u specjalisty
+    wrong:
+      - poradzić, żeby wzięła się w garść
+      - poczekać, bo depresja zawsze mija sama
+      - zaproponować środki uspokajające od znajomych
+    explanation: Depresja jest chorobą, którą się leczy. Dzieci i młodzież mogą też zadzwonić za darmo pod numer 116 111.
+
+  - id: neural-regulation-19
+    level: 2
+    question: U pacjenta zanikają neurony wytwarzające dopaminę. Drżą mu ręce w spoczynku, a ruchy są spowolnione. Która to choroba?
+    answer: Parkinsona
+    wrong:
+      - Alzheimera
+      - Huntingtona
+      - stwardnienie rozsiane
+    explanation: W chorobie Alzheimera na początku słabnie pamięć. Wczesna diagnoza pozwala dłużej utrzymać samodzielność.
+
+  - id: neural-regulation-20
+    level: 3
+    question: 'Który odcinek impulsu nerwowego najbardziej się wydłuży, gdy trucizna zablokuje kanały potasowe?'
+    figure:
+      alt: 'Napięcie błony. A to poziom około −70 mV przed impulsem, B to szybki wzrost do +30 mV, C to spadek do −80 mV, D to powolny powrót z −80 do −70 mV'
+      box: [-15, 0, 315, 190]
+      draw:
+        - { line: [[45, 5], [45, 185]] }
+        - { line: [[45, 5], [298, 5]], arrow: true }
+        - { text: [18, 160], is: '+30' }
+        - { text: [18, 115], is: '0' }
+        - { text: [18, 45], is: '−70' }
+        - { text: [74, 180], is: mV }
+        - { line: [[45, 45], [110, 45], [120, 60], [135, 160], [142, 160], [175, 45], [185, 30], [205, 32], [240, 43], [285, 45]], tone: accent }
+        - { text: [78, 62], is: A }
+        - { text: [112, 110], is: B }
+        - { text: [172, 110], is: C }
+        - { text: [222, 56], is: D }
+        - { text: [272, 20], is: czas }
+    answer: odcinek C
+    wrong: [odcinek A, odcinek B, odcinek D]
+    explanation: W C jony potasu wypływają z komórki i napięcie wraca do ujemnego. Wzrost w B zależy od kanałów sodowych, których trucizna nie rusza.
+
+  - id: neural-regulation-21
+    level: 1
+    question: To schemat neuronu ruchowego. Gdzie sygnał elektryczny zamienia się w chemiczny?
+    figure:
+      alt: 'Schemat neuronu. A to krótkie rozgałęzione wypustki po lewej, B to okrągłe ciało komórki, C to długa wypustka z osłonkami, D to rozgałęzione zakończenia na jej końcu, po prawej'
+      box: [0, 0, 300, 160]
+      draw:
+        - { circle: [65, 80, 24], fill: true, tone: accent }
+        - { line: [[46, 96], [28, 118], [8, 122]] }
+        - { line: [[28, 118], [26, 140]] }
+        - { line: [[41, 80], [22, 80], [4, 90]] }
+        - { line: [[22, 80], [4, 68]] }
+        - { line: [[46, 64], [28, 42], [8, 38]] }
+        - { line: [[28, 42], [28, 20]] }
+        - { line: [[89, 80], [255, 80], [280, 108]] }
+        - { line: [[255, 80], [286, 80]] }
+        - { line: [[255, 80], [280, 52]] }
+        - { area: [[104, 71], [144, 71], [144, 89], [104, 89]] }
+        - { area: [[153, 71], [193, 71], [193, 89], [153, 89]] }
+        - { area: [[202, 71], [242, 71], [242, 89], [202, 89]] }
+        - { circle: [284, 112, 5], fill: true }
+        - { circle: [291, 80, 5], fill: true }
+        - { circle: [284, 48, 5], fill: true }
+        - { text: [48, 134], is: A }
+        - { text: [65, 80], is: B }
+        - { text: [173, 108], is: C }
+        - { text: [284, 134], is: D }
+    answer: w miejscu D
+    wrong: [w miejscu A, w miejscu B, w miejscu C]
+    explanation: W zakończeniach aksonu impuls uwalnia neuroprzekaźnik, który działa na mięsień. Dendryty A odbierają sygnały, a aksonem C biegnie impuls.
+
+generators:
+  - id: neural-regulation-nerve-impulse-time
+    params:
+      s: [2, 15]
+      v: [1, 6]
+    compute:
+      V: 20*v
+      D: 2*s*v
+      c: 2*v
+    question: 'Impuls biegnie włóknem z prędkością **<V> m/s** i pokonuje **<D> cm**. Ile milisekund mu to zajmie?'
+    answer: s
+    wrong: [2*s, 10*s, s + V, s + 10]
+    option: <value> ms
+    explanation: '$<V>$ m/s to $<c>$ cm na milisekundę, więc $<D> : <c> = <s>$ ms.'

@@ -1,0 +1,455 @@
+title: Arkusz kalkulacyjny i dokumenty
+description: Formuły, adresy, wykresy, edytor tekstu, wydruk i strony WWW.
+icon: 📊
+
+examples:
+  - title: Kopiowanie formuły
+    for: [spreadsheets-documents-05, spreadsheets-documents-copy]
+    problem: W C1 jest formuła =A1+B1. Kopiujesz ją do C3. Jaka formuła tam będzie?
+    steps:
+      - Przesuwamy się o 2 wiersze w dół, a kolumna jest ta sama.
+      - Numery wierszy rosną o 2, litery się nie zmieniają.
+      - W C3 będzie =A3+B3.
+    try:
+      problem: W D2 jest formuła =B2*C2. Kopiujesz ją do D5. Jaka formuła tam będzie?
+      steps:
+        - Przesuwamy się o 3 wiersze w dół, więc $2 + 3 = 5$.
+        - Litery zostają, a numery to 5. W D5 będzie $\boxed{?}$
+      answer: =B5*C5
+      wrong:
+        - =B2*C2
+        - =B5*C2
+        - =E5*F5
+      explanation: Oba adresy są względne, więc oba przesuwają się o 3 wiersze.
+
+  - title: Adres zablokowany
+    for: [spreadsheets-documents-06, spreadsheets-documents-07, sheet-absolute-address]
+    problem: A1 = 10, A2 = 20, D1 = 4. W B1 jest =A1*D1, a adres D1 jest zablokowany (bezwzględny). Kopiujesz formułę do B2. Jaki będzie wynik?
+    steps:
+      - A1 jest względny, więc zmienia się na A2.
+      - D1 jest zablokowany, więc zostaje D1.
+      - 'W B2 liczymy A2 razy D1: $20 \cdot 4 = 80$.'
+    try:
+      problem: A1 = 7, A2 = 9, A3 = 5, D1 = 6. W B1 jest =A1*D1 z zablokowanym D1. Kopiujesz formułę do B3. Jaki będzie wynik?
+      steps:
+        - Adres A1 zmienia się na A3, a D1 zostaje.
+        - $5 \cdot 6 = \boxed{?}$
+      answer: '30'
+      wrong:
+        - '42'
+        - '54'
+        - '0'
+      explanation: Zero wyszłoby bez blokady, bo formuła sięgnęłaby do pustej komórki D3.
+
+tasks:
+  - id: spreadsheets-documents-01
+    level: 1
+    question: Wpisujesz do komórki A1+A2 i zamiast wyniku widzisz tekst „A1+A2”. Czego brakuje?
+    answer: znaku = na początku
+    wrong:
+      - znaku = na końcu
+      - nawiasu wokół adresów
+      - spacji przy znaku +
+    explanation: Od znaku = arkusz poznaje, że ma liczyć. Bez niego traktuje wpis jak zwykły tekst.
+
+  - id: spreadsheets-documents-02
+    level: 1
+    question: Komórka leży w kolumnie D i w wierszu 7. Jaki ma adres?
+    answer: D7
+    wrong:
+      - 7D
+      - G4
+      - A7
+    explanation: Najpierw litera kolumny, potem numer wiersza. G4 to siódma kolumna i czwarty wiersz.
+
+  - id: spreadsheets-documents-26
+    level: 2
+    question: 'Które komórki doda formuła =SUMA(A1;A4)?'
+    answer: 'tylko A1 i A4'
+    wrong:
+      - 'wszystkie od A1 do A4'
+      - 'tylko A2 i A3'
+      - 'całą kolumnę A'
+    explanation: 'Średnik oddziela pojedyncze komórki, a dwukropek, np. A1:A4, oznacza cały zakres.'
+
+  - id: spreadsheets-documents-04
+    level: 2
+    question: Która formuła obliczy średnią wszystkich liczb od A1 do A5?
+    answer: =ŚREDNIA(A1:A5)
+    wrong:
+      - =ŚREDNIA(A1;A5)
+      - =ŚREDNIA(A1+A5)
+      - =SUMA(A1:A5)/2
+    explanation: 'Dwukropek oznacza cały zakres. Średnik wskazuje tylko dwie komórki: A1 i A5.'
+
+  - id: spreadsheets-documents-05
+    level: 2
+    question: W komórce C5 jest formuła =C1+C2. Kopiujesz ją do D5. Co będzie w D5?
+    answer: =D1+D2
+    wrong:
+      - =C1+C2
+      - =C2+C3
+      - =D2+D3
+    explanation: Kopiujesz o jedną kolumnę w prawo, więc zmieniają się tylko litery. Numery wierszy zostają.
+
+  - id: spreadsheets-documents-06
+    level: 3
+    question: 'Tabliczka mnożenia: liczby są w kolumnie A i w wierszu 1. Formuła w B2 mnoży A2 przez B1. Co zablokować, żeby dało się ją skopiować na całą tabelę?'
+    answer: kolumnę A i wiersz 1
+    wrong:
+      - wiersz 2 i kolumnę B
+      - kolumnę A i wiersz 2
+      - kolumnę B i wiersz 1
+    explanation: To adresowanie mieszane. Pierwszy czynnik zawsze jest z kolumny A, a drugi zawsze z wiersza 1.
+
+  - id: spreadsheets-documents-07
+    level: 3
+    question: W kolumnie A są ceny w euro, a w D1 kurs. Formuła =A1*D1 w B1 działa, ale po skopiowaniu w dół wychodzą zera. Dlaczego?
+    answer: Adres D1 zmienił się na D2, D3, a tam jest pusto
+    wrong:
+      - Adres A1 nie zmienił się na A2, więc cena jest zła
+      - Formuł z mnożeniem nie da się kopiować w dół
+      - Kurs w D1 musi być większy od każdej z cen
+    explanation: Pusta komórka liczy się jak 0. Kurs trzeba wskazać adresem bezwzględnym, czyli zablokować D1.
+
+  - id: spreadsheets-documents-08
+    level: 1
+    question: Mierzysz temperaturę codziennie przez miesiąc. Jaki wykres najlepiej pokaże, jak się zmieniała?
+    answer: liniowy
+    wrong:
+      - kołowy
+      - pierścieniowy
+      - radarowy
+    explanation: Linia łączy kolejne dni i pokazuje wzrosty oraz spadki. Wykres kołowy pokazuje części całości.
+
+  - id: spreadsheets-documents-09
+    level: 1
+    question: Jaki wykres najlepiej pokaże, jaką częścią kieszonkowego jest każdy wydatek?
+    answer: kołowy
+    wrong:
+      - liniowy
+      - punktowy
+      - giełdowy
+    explanation: Całe koło to całe kieszonkowe, a wycinki to jego części. Wykres liniowy lepiej pokazuje zmiany w czasie.
+
+  - id: spreadsheets-documents-10
+    level: 2
+    question: Obok siebie są kolumny z nazwiskami i ocenami. Ktoś posortował tylko nazwiska. Co się stało?
+    answer: Oceny trafiły do niewłaściwych osób
+    wrong:
+      - Oceny ułożyły się razem z nazwiskami
+      - Oceny ułożyły się od największej
+      - Oceny zniknęły z arkusza
+    explanation: Przesunęły się same nazwiska. Przed sortowaniem trzeba zaznaczyć całą tabelę.
+
+  - id: spreadsheets-documents-11
+    level: 1
+    question: Na liście jest cała szkoła, a chcesz widzieć tylko klasę 7a, niczego nie usuwając. Czego użyjesz?
+    answer: filtrowania
+    wrong:
+      - sortowania
+      - scalania komórek
+      - formatowania liczb
+    explanation: Filtr ukrywa wiersze, które nie pasują. Sortowanie tylko zmienia ich kolejność.
+
+  - id: spreadsheets-documents-12
+    level: 2
+    question: |-
+      W A1 jest liczba 10. Co pokaże formuła?
+      =JEŻELI(A1>10;"tak";"nie")
+    answer: nie
+    wrong:
+      - tak
+      - '10'
+      - FAŁSZ
+    explanation: 10 nie jest większe od 10, więc arkusz bierze drugą możliwość. Dla 10 „tak” dałby warunek A1>=10.
+
+  - id: spreadsheets-documents-13
+    level: 1
+    question: Każdy rozdział pracy ma zaczynać się od nowej strony. Co wstawisz przed rozdziałem?
+    answer: podział strony
+    wrong:
+      - kilka pustych wierszy
+      - tabulator
+      - większy margines
+    explanation: Puste wiersze przesuną się, gdy dopiszesz coś wcześniej. Podział strony działa zawsze.
+
+  - id: spreadsheets-documents-14
+    level: 2
+    question: W dokumencie tekstowym chcesz równo ustawić nazwiska, klasy i wyniki. Co sprawdzi się najlepiej?
+    answer: tabela z trzema kolumnami
+    wrong:
+      - spacje między słowami
+      - osobne akapity na każdą daną
+      - wyrównanie tekstu do środka
+    explanation: Litery mają różną szerokość, więc spacjami trudno wyrównać kolumny. Tabela robi to sama.
+
+  - id: spreadsheets-documents-15
+    level: 2
+    question: Chcesz jednym ruchem zmienić kolor wszystkich 20 nagłówków w dokumencie. Co trzeba było wcześniej zrobić?
+    answer: nadać im ten sam styl
+    wrong:
+      - pogrubić każdy z nich
+      - wyrównać je do środka
+      - zapisać je większą czcionką
+    explanation: Zmiana stylu działa od razu na wszystkie nagłówki. Pozwala też zrobić automatyczny spis treści.
+
+  - id: spreadsheets-documents-16
+    level: 1
+    question: Wysyłasz plakat do drukarni i układ nie może się zmienić na innym komputerze. Jaki format wybierzesz?
+    answer: PDF
+    wrong:
+      - DOCX
+      - TXT
+      - ODT
+    explanation: PDF zachowuje czcionki i położenie elementów. DOCX i ODT mogą się inaczej ułożyć w innym programie, a TXT nie ma obrazów.
+
+  - id: spreadsheets-documents-17
+    level: 2
+    question: Dokument ma 3 strony, a chcesz wydrukować raz tylko środkową. Co ustawisz w oknie drukowania?
+    answer: 'zakres stron: 2'
+    wrong:
+      - 'liczba kopii: 2'
+      - 'stron na kartce: 2'
+      - druk po 2 stronach
+    explanation: Zakres mówi, które strony drukować. Dwie kopie to dwa razy cały dokument.
+
+  - id: spreadsheets-documents-18
+    level: 2
+    question: Która linia HTML wstawi na stronę obraz z pliku kot.png?
+    answer: <img src="kot.png">
+    wrong:
+      - <img>kot.png</img>
+      - <a href="kot.png">
+      - <src img="kot.png">
+    explanation: Znacznik to img, a nazwę pliku podaje atrybut src. Znacznik a tworzy link.
+
+  - id: spreadsheets-documents-19
+    level: 1
+    question: Która linia HTML da największy nagłówek na stronie?
+    answer: <h1>Koty</h1>
+    wrong:
+      - <h6>Koty</h6>
+      - <p>Koty</p>
+      - <h2>Koty</h2>
+    explanation: Nagłówki mają poziomy od h1 (największy) do h6. Znacznik p to zwykły akapit.
+
+  - id: spreadsheets-documents-20
+    level: 2
+    question: |-
+      Co zobaczysz w przeglądarce?
+      ```
+      <ul>
+      <li>mleko</li>
+      <li>chleb</li>
+      </ul>
+      ```
+    answer: listę z kropkami przy słowach
+    wrong:
+      - listę z numerami przy słowach
+      - tabelę z dwiema kolumnami
+      - 'jedno zdanie: mleko chleb'
+    explanation: ul to lista punktowana, a li jej element. Numery daje znacznik ol.
+
+  - id: spreadsheets-documents-21
+    level: 3
+    question: Strona u ciebie działa, a po wysłaniu na serwer inni nie widzą zdjęcia. W kodzie jest src="C:/Obrazy/kot.png". Dlaczego?
+    answer: Adres prowadzi do pliku na twoim dysku
+    wrong:
+      - Format PNG działa tylko bez Internetu
+      - Obraz musi mieć taką nazwę jak strona
+      - Znacznik img nie działa na serwerze
+    explanation: Inni nie mają dostępu do twojego dysku C. Zdjęcie trzeba wysłać na serwer i podać jego adres względem strony.
+
+  - id: spreadsheets-documents-22
+    level: 3
+    question: SUMA pomija komórkę z wpisem „12 zł”, bo arkusz uznał go za tekst. Jak to naprawić?
+    answer: wpisać 12 i wybrać format walutowy
+    wrong:
+      - wpisać 12zł bez spacji w środku
+      - wpisać znak = przed 12 zł
+      - wyrównać tekst w komórce do prawej
+    explanation: W komórce ma być sama liczba, a „zł” dodaje formatowanie. Zapis =12 zł spowoduje błąd.
+
+  - id: spreadsheets-documents-23
+    level: 2
+    question: 'Czy znaki ##### w komórce oznaczają, że liczba została skasowana?'
+    answer: false
+    explanation: Kolumna jest za wąska, żeby pokazać liczbę. Wystarczy ją poszerzyć.
+
+  - id: spreadsheets-documents-24
+    level: 3
+    question: W A1 jest 100, a w B1 formuła =A1*1,2. Kopiujesz samą wartość B1 do C1, a potem zmieniasz A1 na 200. Co widać?
+    answer: B1 = 240, C1 = 120
+    wrong:
+      - B1 = 240, C1 = 240
+      - B1 = 120, C1 = 120
+      - B1 = 120, C1 = 240
+    explanation: Formuła w B1 przelicza się sama. Wklejona wartość w C1 to zwykła liczba, więc się nie zmienia.
+
+  - id: spreadsheets-documents-25
+    level: 2
+    question: 'W którym miesiącu sprzedaż spadła najbardziej w porównaniu z poprzednim?'
+    figure:
+      alt: 'Wykres liniowy sprzedaży w sztukach: miesiąc 1: 40, miesiąc 2: 70, miesiąc 3: 60, miesiąc 4: 65, miesiąc 5: 35, miesiąc 6: 20'
+      box: [1, 0, 6, 80]
+      ratio: 0.6
+      axes: [miesiąc, sztuki]
+      step: [1, 10]
+      draw:
+        - { line: [[1, 40], [2, 70], [3, 60], [4, 65], [5, 35], [6, 20]], tone: accent }
+        - { dot: [1, 40], tone: accent }
+        - { dot: [2, 70], tone: accent }
+        - { dot: [3, 60], tone: accent }
+        - { dot: [4, 65], tone: accent }
+        - { dot: [5, 35], tone: accent }
+        - { dot: [6, 20], tone: accent }
+    answer: w piątym
+    wrong: [w szóstym, w trzecim, w drugim]
+    explanation: 'Od czwartego do piątego miesiąca ubyło 30 sztuk i linia jest tam najbardziej stroma. W szóstym sprzedaż była najmniejsza, ale spadła tylko o 15.'
+
+  - id: spreadsheets-documents-27
+    level: 2
+    question: |-
+      W B2 jest liczba przepracowanych godzin. Co pokaże formuła, gdy w B2 jest 10?
+      ```
+      =B2*25+
+      JEŻELI(B2>8;(B2-8)*15;0)
+      ```
+    answer: '280'
+    wrong: ['250', '400', '430']
+    explanation: 'Zwykła płaca: $10 \cdot 25 = 250$. Dodatek dotyczy tylko 2 godzin ponad 8: $2 \cdot 15 = 30$.'
+
+  - id: spreadsheets-documents-28
+    level: 3
+    question: |-
+      W E2 jest 95. Co pokaże formuła?
+      ```
+      =JEŻELI(E2>=50;"3";
+      JEŻELI(E2>=75;"5";
+      JEŻELI(E2>=90;"6";"1")))
+      ```
+    answer: '3'
+    wrong: ['1', '5', '6']
+    explanation: 'Arkusz sprawdza warunki po kolei i zatrzymuje się na pierwszym prawdziwym, a 95 jest większe od 50. Progi trzeba ustawiać od najwyższego.'
+
+  - id: spreadsheets-documents-29
+    level: 2
+    question: 'W A2 jest imię Anna, a w B2 liczba 95. Która formuła pokaże napis „Anna: 95 pkt”?'
+    answer: '=A2&": "&B2&" pkt"'
+    wrong: ['="A2: B2 pkt"', '=A2+": "+B2+" pkt"', '=SUMA(A2;": ";B2;" pkt")']
+    explanation: 'Znak & skleja teksty i zawartość komórek. Adres wpisany w cudzysłowie jest zwykłym tekstem, a + i SUMA działają na liczbach.'
+
+  - id: spreadsheets-documents-30
+    level: 1
+    question: 'Chcesz, żeby komórki z wynikiem poniżej 50 same robiły się czerwone. Czego użyjesz?'
+    answer: 'formatowania warunkowego'
+    wrong: ['malarza formatów', 'filtrowania danych', 'sortowania rosnąco']
+    explanation: 'Reguła sprawdza wartość i zmienia wygląd, także po poprawieniu liczby. Malarz formatów kopiuje wygląd tylko raz.'
+
+  - id: spreadsheets-documents-31
+    level: 1
+    question: 'Który kod HTML wyświetli kroki przepisu z numerami 1, 2, 3?'
+    answer: '<ol> z elementami <li>'
+    wrong: ['<ul> z elementami <li>', '<li> z elementami <ol>', '<p> z elementami <ul>']
+    explanation: 'Lista numerowana to ol (ordered list), a z kropkami to ul. Każdy krok jest w osobnym li.'
+
+  - id: spreadsheets-documents-32
+    level: 2
+    question: 'Która linia HTML utworzy link z napisem „Koko”?'
+    answer: '<a href="koko.html">Koko</a>'
+    wrong: ['<a>koko.html Koko</a>', '<a url="koko.html">Koko</a>', '<link>koko.html Koko</link>']
+    explanation: 'Adres jest w atrybucie href, a widoczny napis między znacznikami.'
+
+generators:
+  - id: sheet-range-size
+    params: {a: [2, 15], n: [4, 20]}
+    compute: {b: a + n - 1}
+    question: Ile komórek obejmuje zakres B<a>:B<b>?
+    answer: n
+    wrong: [n - 1, n + 1, b, a + b, n - 2]
+    option: <value>
+    explanation: 'Liczą się obie krańcowe komórki: <b> - <a> + 1 = <n>. Częsty błąd to zapomnienie o dodaniu 1.'
+
+  - id: sheet-operator-order
+    params: {a: [2, 12], b: [2, 9], c: [2, 9]}
+    compute: {p: b*c, w: a + b*c}
+    question: W arkuszu A1 = <a>, A2 = <b>, A3 = <c>. Co pokaże formuła =A1+A2*A3?
+    answer: w
+    wrong: [(a + b)*c, a + b + c, a*b + c, p, w + a, w - 1]
+    option: <value>
+    explanation: 'Arkusz najpierw mnoży: <b> · <c> = <p>, a potem dodaje: <a> + <p> = <w>.'
+
+  - id: sheet-absolute-address
+    params: {a: [2, 9], b: [2, 9], c: [2, 9], k: [3, 9]}
+    compute: {w: c*k}
+    question: A1 = <a>, A2 = <b>, A3 = <c>, D1 = <k>. W B1 jest =A1*D1, a adres D1 jest zablokowany (bezwzględny). Kopiujesz formułę do B3. Co pokaże B3?
+    answer: w
+    wrong: [a*k, b*k, '0', c, c + k, a + b + c]
+    option: <value>
+    explanation: 'Adres A1 zmienia się na A3, a D1 zostaje: <c> · <k> = <w>.'
+
+  - id: sheet-average
+    params: {m: [8, 25], p: [1, 4], q: [5, 7]}
+    compute: {a: m - p, b: m + q, c: m + p, d: m - q, s: 4*m}
+    question: 'W komórkach od A1 do A4 są liczby: <a>, <b>, <c>, <d>. Co pokaże =ŚREDNIA(A1:A4)?'
+    answer: m
+    wrong: [4*m, m + q, 2*m, m - p, m + 1]
+    option: <value>
+    explanation: 'Suma to <s>, a liczb jest 4, więc <s> : 4 = <m>. Wynik <s> dałaby funkcja SUMA.'
+
+  - id: spreadsheets-documents-copy
+    params: {a: [2, 9], b: [2, 9], c: [2, 9], d: [2, 9]}
+    compute: {w: c*d}
+    question: 'Kopiujesz formułę z C1 do C2. Jaka liczba pojawi się w C2?'
+    figure:
+      alt: 'Arkusz. A1: <a>, B1: <b>, C1: formuła =A1*B1. A2: <c>, B2: <d>, C2: znak zapytania'
+      box: [0, 0, 9.7, 3.2]
+      draw:
+        - { line: [[1, 0], [9.7, 0], [9.7, 1.2], [1, 1.2], [1, 2.4], [9.7, 2.4]], tone: muted }
+        - { line: [[1, 0], [1, 2.4], [3.9, 2.4], [3.9, 0], [6.8, 0], [6.8, 2.4], [9.7, 2.4], [9.7, 0]], tone: muted }
+        - { text: [2.45, 2.85], is: A }
+        - { text: [5.35, 2.85], is: B }
+        - { text: [8.25, 2.85], is: C }
+        - { text: [0.55, 1.8], is: '1' }
+        - { text: [2.45, 1.8], is: '<a>' }
+        - { text: [5.35, 1.8], is: '<b>' }
+        - { text: [8.25, 1.8], is: '=A1*B1' }
+        - { text: [0.55, 0.6], is: '2' }
+        - { text: [2.45, 0.6], is: '<c>' }
+        - { text: [5.35, 0.6], is: '<d>' }
+        - { text: [8.25, 0.6], is: '?' }
+    answer: w
+    wrong: [a*b, a*d, c*b, c + d, w + 1, w + c, w - 1]
+    option: '<value>'
+    explanation: 'Po skopiowaniu o wiersz niżej formuła zmienia się na =A2*B2, więc <c> · <d> = <w>.'
+
+  - id: spreadsheets-documents-range
+    params: {a: [1, 9], b: [1, 9], c: [1, 9], d: [1, 9]}
+    compute: {w: a + b + c + d}
+    question: 'W C3 wpisujesz =SUMA(A1:B2). Co pokaże ta komórka?'
+    figure:
+      alt: 'Arkusz 3 na 3. Wiersz 1: <a>, <b>, 4. Wiersz 2: <c>, <d>, 6. Wiersz 3: 3, 8 i znak zapytania w C3'
+      box: [0, 0, 8.2, 4.1]
+      draw:
+        - { line: [[1, 0], [8.2, 0], [8.2, 1.1], [1, 1.1], [1, 2.2], [8.2, 2.2], [8.2, 3.3], [1, 3.3]], tone: muted }
+        - { line: [[1, 0], [1, 3.3], [3.4, 3.3], [3.4, 0], [5.8, 0], [5.8, 3.3], [8.2, 3.3], [8.2, 0]], tone: muted }
+        - { text: [2.2, 3.75], is: A }
+        - { text: [4.6, 3.75], is: B }
+        - { text: [7, 3.75], is: C }
+        - { text: [0.55, 2.75], is: '1' }
+        - { text: [2.2, 2.75], is: '<a>' }
+        - { text: [4.6, 2.75], is: '<b>' }
+        - { text: [7, 2.75], is: '4' }
+        - { text: [0.55, 1.65], is: '2' }
+        - { text: [2.2, 1.65], is: '<c>' }
+        - { text: [4.6, 1.65], is: '<d>' }
+        - { text: [7, 1.65], is: '6' }
+        - { text: [0.55, 0.55], is: '3' }
+        - { text: [2.2, 0.55], is: '3' }
+        - { text: [4.6, 0.55], is: '8' }
+        - { text: [7, 0.55], is: '?' }
+    answer: w
+    wrong: [a + d, a + b, a + b + c + d + 10, w + 11, w - 1]
+    option: '<value>'
+    explanation: 'Dwukropek oznacza cały prostokąt od A1 do B2, czyli 4 komórki: <a> + <b> + <c> + <d> = <w>. Same rogi to za mało.'

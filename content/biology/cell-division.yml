@@ -1,0 +1,277 @@
+title: Podziały komórkowe
+description: Chromosomy, cykl komórkowy, replikacja, mitoza, mejoza i apoptoza.
+icon: ➗
+
+examples:
+  - title: Ilość DNA w cyklu komórkowym
+    for: [cell-division-03, cell-division-04, cell-division-18, cell-division-meiosis-dna-mass, cell-division-chromatids-after-replication]
+    problem: 'Komórka skóry w fazie G1 ma 46 chromosomów i ilość DNA oznaczoną 2C. Ile ma ich w fazie G2?'
+    steps:
+      - 'Między G1 a G2 jest faza S, w której DNA się podwaja: z 2C robi się 4C.'
+      - 'Kopie pozostają złączone, więc liczba chromosomów się nie zmienia.'
+      - 'W fazie G2 komórka ma 46 chromosomów i 4C DNA.'
+    try:
+      problem: 'Ta sama komórka (46 chromosomów, 4C DNA) kończy mitozę i się dzieli. Co ma każda komórka potomna?'
+      steps:
+        - 'Chromatydy się rozdzielają i po jednej trafiają do każdej komórki.'
+        - 'DNA: $4C : 2 = 2C$. Każda komórka potomna ma $\boxed{?}$'
+      answer: 46 chromosomów i 2C DNA
+      wrong:
+        - 23 chromosomy i 2C DNA
+        - 23 chromosomy i 1C DNA
+        - 46 chromosomów i 4C DNA
+      explanation: Mitoza zachowuje liczbę chromosomów. Liczba 23 i 1C to wynik mejozy.
+
+tasks:
+  - id: cell-division-01
+    level: 1
+    question: W jądrze ludzkiej komórki mieszczą się około 2 metry DNA. Dzięki czemu to możliwe?
+    answer: DNA jest nawinięte na białka histonowe
+    wrong:
+      - DNA jest pocięte na pojedyncze geny
+      - DNA jest zapisane w postaci krótkiego RNA
+      - DNA rozpuszcza się w soku jądrowym
+    explanation: Nić owija się wokół histonów i tworzy nukleosomy, a te zwijają się dalej. Tak powstaje chromatyna.
+
+  - id: cell-division-02
+    level: 2
+    question: Dlaczego chromosomy pod mikroskopem świetlnym najlepiej widać podczas podziału komórki?
+    answer: Chromatyna jest wtedy najsilniej skondensowana
+    wrong:
+      - Chromosomy powstają z białek dopiero wtedy
+      - Jądro komórkowe wtedy rośnie i pęka
+      - W komórce jest wtedy najwięcej genów
+    explanation: W interfazie DNA jest rozluźnione i tworzy cienkie nici. Zwinięte chromosomy łatwiej rozdzielić bez splątania.
+
+  - id: cell-division-03
+    level: 1
+    question: Kiedy w cyklu komórkowym podwaja się DNA?
+    answer: w fazie S
+    wrong:
+      - w fazie G1
+      - w fazie G2
+      - w fazie M
+    explanation: Faza S (od angielskiego „synthesis”) leży między G1 a G2. Komórka wchodzi w podział z podwojonym DNA.
+
+  - id: cell-division-04
+    level: 2
+    question: |-
+      Ilość DNA w jądrze mierzono co kilka godzin:
+      0 h: 2C
+      8 h: 2C
+      12 h: 3C
+      16 h: 4C
+      19 h: 4C
+
+      W której fazie komórka była w 12. godzinie?
+    answer: S
+    wrong:
+      - G1
+      - G2
+      - M
+    explanation: 3C to stan pośredni, więc replikacja jeszcze trwa. Przed nią komórka ma 2C, a po niej 4C.
+
+  - id: cell-division-05
+    level: 3
+    question: Lek zatrzymuje rozchodzenie się chromatyd, bo uszkadza wrzeciono kariokinetyczne. Jaką ilość DNA będzie miała zatrzymana komórka, jeśli przed fazą S miała 2C?
+    answer: 4C
+    wrong:
+      - 1C
+      - 2C
+      - 8C
+    explanation: Replikacja już zaszła, a DNA nie zostało rozdzielone. Tak działają niektóre leki przeciwnowotworowe.
+
+  - id: cell-division-06
+    level: 1
+    question: Przed fazą S komórka sprawdza, czy jej DNA nie jest uszkodzone. Co dzięki temu zyskuje organizm?
+    answer: Uszkodzenia nie są powielane w nowych komórkach
+    wrong:
+      - Komórki potomne mają więcej genów niż macierzysta
+      - Komórka szybciej przechodzi z fazy S do mitozy
+      - Komórka nie zużywa energii na podwajanie DNA
+    explanation: Cykl zatrzymuje się na czas naprawy. Gdy uszkodzenia są zbyt duże, komórka przechodzi apoptozę.
+
+  - id: cell-division-07
+    level: 3
+    question: Bakterię z ciężkim azotem w obu niciach DNA przeniesiono do pożywki z lekkim azotem. Po dwóch podziałach są 4 komórki. W ilu z nich DNA zawiera nić z ciężkim azotem?
+    answer: w dwóch
+    wrong:
+      - w jednej
+      - we wszystkich
+      - w żadnej
+    explanation: Dwie stare nici rozeszły się do dwóch cząsteczek i pozostają w nich nadal. Replikacja jest semikonserwatywna.
+
+  - id: cell-division-08
+    level: 3
+    question: Bakterie hodowano długo z ciężkim azotem, a potem przeniesiono do pożywki z lekkim. Po jednym podziale całe DNA miało gęstość pośrednią. Który model replikacji to odrzuca?
+    answer: konserwatywny, z zachowaniem starej cząsteczki
+    wrong:
+      - semikonserwatywny, z jedną starą nicią
+      - żaden, bo wynik pasuje do wszystkich modeli
+      - semikonserwatywny, z dwiema nowymi nićmi
+    explanation: W modelu konserwatywnym powstałaby cząsteczka całkiem ciężka i całkiem lekka. Doświadczenie wykonali Meselson i Stahl.
+
+  - id: cell-division-09
+    level: 1
+    question: Który proces zachodzi dzięki mitozie?
+    answer: gojenie się rany
+    wrong:
+      - powstawanie plemników ze spermatocytów
+      - redukcja liczby chromosomów
+      - wymiana odcinków między chromosomami homologicznymi
+    explanation: Mitoza daje komórki o takiej samej informacji genetycznej, potrzebne do wzrostu i naprawy tkanek.
+
+  - id: cell-division-10
+    level: 1
+    question: Zygota człowieka podzieliła się trzy razy i powstał zarodek z 8 komórek. Ile chromosomów ma każda z nich?
+    answer: '46'
+    wrong:
+      - '23'
+      - '92'
+      - '368'
+    explanation: Zarodek rośnie przez mitozy, a one zachowują liczbę chromosomów. 368 to ich liczba we wszystkich komórkach razem.
+
+  - id: cell-division-11
+    level: 2
+    question: Komórka ma na początku mejozy 4 pary chromosomów. Co powstanie po całej mejozie?
+    answer: 4 komórki po 4 chromosomy
+    wrong:
+      - 2 komórki po 8 chromosomów
+      - 4 komórki po 8 chromosomów
+      - 2 komórki po 4 chromosomy
+    explanation: 4 pary to 8 chromosomów. Dwa podziały dają 4 komórki, a każda ma po jednym chromosomie z pary.
+
+  - id: cell-division-12
+    level: 2
+    question: Rodzeństwo różni się genetycznie, choć ma tych samych rodziców. Który proces w mejozie się do tego przyczynia?
+    answer: crossing-over
+    wrong:
+      - replikacja DNA
+      - podział cytoplazmy
+      - zanik otoczki jądrowej
+    explanation: Chromosomy homologiczne wymieniają odcinki. Różnorodność zwiększa też losowe rozchodzenie się chromosomów.
+
+  - id: cell-division-13
+    level: 3
+    question: W mejozie u kobiety para chromosomów 21 nie rozdzieliła się i trafiła do jednej komórki jajowej. Zapłodnił ją prawidłowy plemnik. Ile chromosomów ma zygota?
+    answer: '47'
+    wrong:
+      - '45'
+      - '46'
+      - '48'
+    explanation: Komórka jajowa miała 24 chromosomy, a plemnik 23. Trzy chromosomy 21 to przyczyna zespołu Downa.
+
+  - id: cell-division-14
+    level: 1
+    question: Palce dłoni zarodka są początkowo połączone tkanką. Jak dochodzi do ich rozdzielenia?
+    answer: Komórki między palcami ulegają apoptozie
+    wrong:
+      - Komórki między palcami ulegają martwicy
+      - Komórki między palcami przechodzą mejozę
+      - Komórki palców rozrywają połączenia mechanicznie
+    explanation: Apoptoza to zaprogramowana śmierć komórek. Kształtuje narządy bez stanu zapalnego.
+
+  - id: cell-division-15
+    level: 2
+    question: Czym apoptoza różni się od martwicy?
+    answer: Zwykle nie wywołuje stanu zapalnego
+    wrong:
+      - Zawsze jest skutkiem oparzenia tkanki
+      - Kończy się wylaniem enzymów na sąsiednie komórki
+      - Zachodzi bez udziału genów komórki
+    explanation: Komórka rozpada się na pęcherzyki otoczone błoną, które pochłaniają fagocyty. W martwicy zawartość wylewa się i drażni tkanki.
+
+  - id: cell-division-16
+    level: 3
+    question: Komórka z poważnie uszkodzonym DNA nie przechodzi apoptozy i dalej się dzieli. Czym to grozi?
+    answer: rozwojem nowotworu
+    wrong:
+      - zanikiem tkanki
+      - powstaniem gamet z podwojonym DNA
+      - zbyt szybkim starzeniem się komórki
+    explanation: Potomne komórki dziedziczą uszkodzenia i gromadzą kolejne. Apoptoza usuwa takie komórki.
+
+  - id: cell-division-17
+    level: 2
+    question: Dojrzałe neurony człowieka zwykle już się nie dzielą. W jakiej fazie pozostają?
+    answer: G0
+    wrong:
+      - S
+      - G2
+      - M
+    explanation: Komórki w fazie G0 wyszły z cyklu i pełnią swoją funkcję. Dlatego ubytki neuronów trudno odtworzyć.
+
+  - id: cell-division-18
+    level: 2
+    question: 'To ilość DNA w jądrze przed mejozą i w jej trakcie. W którym momencie rozeszły się chromosomy homologiczne?'
+    figure:
+      alt: 'Ilość DNA: najpierw 2C, w miejscu A rośnie do 4C, odcinek B to 4C, w miejscu C spada do 2C, w miejscu D spada do 1C'
+      box: [-8, 0, 308, 180]
+      draw:
+        - { line: [[35, 10], [35, 176]] }
+        - { line: [[35, 10], [298, 10]], arrow: true }
+        - { text: [16, 150], is: 4C }
+        - { text: [16, 80], is: 2C }
+        - { text: [16, 45], is: 1C }
+        - { line: [[35, 80], [80, 80], [115, 150], [180, 150], [180, 80], [235, 80], [235, 45], [285, 45]], tone: accent }
+        - { text: [84, 122], is: A }
+        - { text: [147, 164], is: B }
+        - { text: [194, 115], is: C }
+        - { text: [249, 64], is: D }
+        - { text: [272, 24], is: czas }
+    answer: w momencie C
+    wrong: [w momencie A, w momencie B, w momencie D]
+    explanation: Pierwszy spadek to pierwszy podział, w którym rozchodzą się całe chromosomy homologiczne. W D rozchodzą się chromatydy, a w A DNA się podwaja.
+
+  - id: cell-division-19
+    level: 2
+    question: Ta komórka jest w trakcie mitozy. Ile chromosomów będzie miała każda komórka potomna?
+    figure:
+      alt: Komórka z czterema dwuchromatydowymi chromosomami ustawionymi w jednym rzędzie na równiku. Od nich biegną nici do dwóch biegunów
+      box: [-2, 0, 302, 200]
+      draw:
+        - { circle: [150, 100, 97] }
+        - { line: [[150, 180], [102, 112]], tone: muted }
+        - { line: [[150, 180], [134, 112]], tone: muted }
+        - { line: [[150, 180], [166, 112]], tone: muted }
+        - { line: [[150, 180], [198, 112]], tone: muted }
+        - { line: [[150, 20], [102, 88]], tone: muted }
+        - { line: [[150, 20], [134, 88]], tone: muted }
+        - { line: [[150, 20], [166, 88]], tone: muted }
+        - { line: [[150, 20], [198, 88]], tone: muted }
+        - { line: [[91, 112], [113, 88]], tone: accent }
+        - { line: [[91, 88], [113, 112]], tone: accent }
+        - { line: [[123, 112], [145, 88]], tone: accent }
+        - { line: [[123, 88], [145, 112]], tone: accent }
+        - { line: [[155, 112], [177, 88]], tone: accent }
+        - { line: [[155, 88], [177, 112]], tone: accent }
+        - { line: [[187, 112], [209, 88]], tone: accent }
+        - { line: [[187, 88], [209, 112]], tone: accent }
+    answer: '4'
+    wrong: ['2', '8', '16']
+    explanation: Są tu 4 chromosomy, każdy z dwóch chromatyd. Do każdej komórki trafi po jednej chromatydzie z każdego, czyli znów 4 chromosomy.
+
+generators:
+  - id: cell-division-meiosis-dna-mass
+    params:
+      k: [2, 40]
+    compute:
+      G: 4*k
+      H: 2*k
+    question: 'Komórka zwierzęcia w fazie G2 ma w jądrze **<G> pg** DNA. Ile DNA będzie miał plemnik powstały z takiej komórki po całej mejozie?'
+    answer: k
+    wrong: [H, G, 8*k, k + 1, 3*k]
+    option: <value> pg
+    explanation: 'Mejoza to dwa podziały bez replikacji między nimi: $<G> : 2 = <H>$, a potem $<H> : 2 = <k>$ pg.'
+
+  - id: cell-division-chromatids-after-replication
+    params:
+      n: [3, 40]
+    compute:
+      D: 2*n
+      C: 4*n
+    question: 'Liczba chromosomów w komórce zwierzęcia w fazie G1: **<D>**. Ile cząsteczek DNA jest w jej jądrze w fazie G2?'
+    answer: C
+    wrong: [D, n, 8*n, D + 2, 3*n]
+    option: <value>
+    explanation: 'W fazie S każda cząsteczka DNA się podwaja: $2 \cdot <D> = <C>$. Liczba chromosomów to nadal $<D>$.'

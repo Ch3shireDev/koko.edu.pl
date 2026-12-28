@@ -1,0 +1,14 @@
+title: Końcówki szachowe
+color: '#7a4a1e'
+icon: ♟️
+stages:
+  - name: Podstawy
+    topics:
+      - mates
+      - pawns
+      - promotion
+  - name: Figury
+    topics:
+      - rooks
+      - queens
+      - minor

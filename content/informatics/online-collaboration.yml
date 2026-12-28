@@ -1,0 +1,236 @@
+title: Współpraca w sieci
+description: Wspólne dokumenty, komunikacja, równy dostęp i praca w grupie.
+icon: 🤝
+
+tasks:
+  - id: online-collaboration-01
+    level: 1
+    question: Robicie wspólną prezentację, każdy ze swojego domu. Jak pracować nad jednym plikiem w tym samym czasie?
+    answer: udostępnić dokument w chmurze
+    wrong:
+      - wysyłać sobie kopie e-mailem
+      - zapisać plik na swoim dysku
+      - przenosić plik na pendrivie
+    explanation: W chmurze wszyscy widzą jedną, aktualną wersję. Kopie szybko zaczynają się różnić.
+
+  - id: online-collaboration-02
+    level: 2
+    question: Cztery osoby dostały prezentację e-mailem i każda poprawia swoją kopię. Jaki będzie z tym kłopot?
+    answer: Powstaną cztery różne wersje
+    wrong:
+      - Zostaną tylko poprawki ostatniej osoby
+      - Pliku nie otworzy więcej niż jedna osoba
+      - Każdy zobaczy cudze poprawki na żywo
+    explanation: Poprawki z osobnych kopii ktoś musi potem łączyć ręcznie. Jeden plik w chmurze to rozwiązuje.
+
+  - id: online-collaboration-03
+    level: 2
+    question: Ktoś przypadkiem usunął połowę wspólnego dokumentu w chmurze. Co zrobić najpierw?
+    answer: przywrócić tekst z historii wersji
+    wrong:
+      - napisać brakującą część od nowa
+      - usunąć dokument i założyć nowy
+      - zabrać wszystkim dostęp do pliku
+    explanation: Edytory w chmurze zapisują wcześniejsze wersje, więc usunięty tekst zwykle da się odzyskać.
+
+  - id: online-collaboration-04
+    level: 1
+    question: Babcia ma obejrzeć album w chmurze, ale tak, żeby niczego przypadkiem nie zmienić. Jaki dostęp jej dasz?
+    answer: tylko do wyświetlania
+    wrong:
+      - do edycji
+      - do edycji i udostępniania dalej
+      - jako właściciel albumu
+    explanation: Najlepiej dać tylko taki dostęp, jaki jest potrzebny. Do oglądania wystarcza wyświetlanie.
+
+  - id: online-collaboration-05
+    level: 2
+    question: Nauczycielka ma dopisać uwagi do twojego wypracowania, ale nie zmieniać jego treści. Jaki dostęp wybierzesz?
+    answer: komentowanie
+    wrong:
+      - edycja
+      - wyświetlanie
+      - własność
+    explanation: Przy wyświetlaniu nie doda uwag, a przy edycji może zmienić tekst. Komentarze pojawiają się obok niego.
+
+  - id: online-collaboration-06
+    level: 1
+    question: Chcesz zapytać panią od biologii o termin pracy. Gdzie napiszesz?
+    answer: w dzienniku elektronicznym
+    wrong:
+      - w komentarzu pod jej prywatnym zdjęciem
+      - na forum o roślinach
+      - na czacie, w którym jest tylko klasa
+    explanation: Do spraw szkolnych służą szkolne narzędzia. Tam nauczycielka na pewno zobaczy wiadomość.
+
+  - id: online-collaboration-07
+    level: 1
+    question: Wysyłasz nauczycielowi pracę e-mailem. Który temat wiadomości będzie najlepszy?
+    answer: Praca z historii, Jan Lis, 5b
+    wrong:
+      - Ważne!!! Proszę szybko otworzyć
+      - Dzień dobry panu
+      - Załącznik do sprawdzenia dla pana
+    explanation: Z tematu od razu widać, co to jest i od kogo. Same wykrzykniki wyglądają jak spam.
+
+  - id: online-collaboration-08
+    level: 3
+    question: Wysyłasz jedno zaproszenie do 30 osób, które się nie znają. Nie chcesz pokazać im nawzajem adresów. Gdzie wpiszesz adresy?
+    answer: w polu UDW
+    wrong:
+      - w polu DW
+      - w polu Do
+      - w temacie
+    explanation: UDW to „ukryte do wiadomości”. Adresy z pól Do i DW widzą wszyscy odbiorcy.
+
+  - id: online-collaboration-09
+    level: 2
+    question: Dostajesz e-mail wysłany do całej klasy. Chcesz odpisać tylko nadawcy. Co wybierzesz?
+    answer: Odpowiedz
+    wrong:
+      - Odpowiedz wszystkim
+      - Prześlij dalej
+      - Udostępnij
+    explanation: „Odpowiedz wszystkim” wysłałoby twoją odpowiedź całej klasie.
+
+  - id: online-collaboration-10
+    level: 3
+    question: Pytasz na forum o swój program. Który opis najszybciej przyniesie pomoc?
+    answer: Pętla robi 4 obroty zamiast 5. Oto kod.
+    wrong:
+      - Mój program nie działa. Co mam teraz zrobić?
+      - Kto zna się na pętlach? Bardzo pilna sprawa!
+      - Pętle są bardzo trudne. Czy ktoś mi pomoże?
+    explanation: Dobre pytanie mówi, co miało się stać, co się stało, i pokazuje kod. Reszta musiałaby najpierw dopytywać.
+
+  - id: online-collaboration-11
+    level: 1
+    question: Oceniasz w sieci pracę kolegi. Który komentarz najbardziej mu pomoże?
+    answer: W punkcie 3 jest zła data, zajrzyj do książki.
+    wrong:
+      - Praca jest słaba, zrób ją od nowa.
+      - Wszystko super, niczego nie zmieniaj!
+      - Są tu błędy, poszukaj ich jeszcze raz.
+    explanation: Pomaga uwaga, która pokazuje konkretne miejsce i podpowiada, co dalej.
+
+  - id: online-collaboration-12
+    level: 1
+    question: Wasza grupa ma tydzień na projekt. Co ustalić na początku?
+    answer: kto zrobi którą część i do kiedy
+    wrong:
+      - jakie będą animacje na wszystkich slajdach
+      - jakiej czcionki użyć w tytule
+      - kto naciśnie przycisk „wyślij”
+    explanation: Podział zadań i terminy decydują, czy zdążycie. Wygląd można dopracować później.
+
+  - id: online-collaboration-13
+    level: 3
+    question: Dwie osoby zmieniały bez Internetu swoje kopie tego samego pliku. Potem chmura zgłosiła „konflikt wersji”. Co to znaczy?
+    answer: Obie wersje się różnią i trzeba je połączyć
+    wrong:
+      - Obie wersje są takie same i jedna zniknie
+      - Plik ma wirusa i trzeba go szybko usunąć
+      - Skończyło się miejsce i trzeba coś skasować
+    explanation: Chmura nie wie, które zmiany zachować. Decyzję musi podjąć człowiek.
+
+  - id: online-collaboration-14
+    level: 1
+    question: W pracowni jest 8 komputerów i 16 osób. Co daje wszystkim równy dostęp?
+    answer: zmiana przy komputerach w połowie lekcji
+    wrong:
+      - komputery dla osób, które przyjdą pierwsze
+      - komputery dla osób z najlepszymi ocenami
+      - komputery dla osób, które szybciej piszą
+    explanation: Równy dostęp znaczy, że każdy ma tyle samo czasu, bez względu na oceny i umiejętności.
+
+  - id: online-collaboration-15
+    level: 2
+    question: Kolega nie widzi i używa programu, który czyta ekran na głos. Co dodać do waszych zdjęć?
+    answer: krótkie opisy słowne
+    wrong:
+      - jaśniejsze kolory
+      - większy rozmiar
+      - grubsze ramki
+    explanation: Czytnik ekranu odczyta tekst, ale sam nie zawsze opowie, co jest na zdjęciu.
+
+  - id: online-collaboration-16
+    level: 2
+    question: Kurier ma do rozwiezienia 40 paczek w jednym mieście. W czym program pomoże mu najbardziej?
+    answer: w ułożeniu jak najkrótszej trasy
+    wrong:
+      - w sprawdzeniu wagi każdej paczki
+      - w ładnym zapisaniu adresów
+      - w przeliczeniu paczek w aucie
+    explanation: Możliwych tras jest ogromnie dużo, a komputer szybko znajduje dobrą. To oszczędza czas i paliwo.
+
+  - id: online-collaboration-17
+    level: 1
+    question: Czy dwie osoby mogą w tym samym czasie pisać w jednym dokumencie w chmurze?
+    answer: true
+    explanation: Tak, każda widzi zmiany drugiej prawie od razu. Trzeba mieć dostęp do edycji.
+
+  - id: online-collaboration-18
+    level: 2
+    question: Udostępniasz plik opcją „każdy, kto ma link”. Czy na pewno zobaczą go tylko osoby, którym wyślesz link?
+    answer: false
+    explanation: Link można przesłać dalej. Prywatny plik lepiej udostępnić wybranym osobom.
+
+  - id: online-collaboration-19
+    level: 1
+    question: Na lekcji online słychać hałas z twojego pokoju, gdy mówi ktoś inny. Co zrobisz?
+    answer: wyciszysz swój mikrofon
+    wrong:
+      - wyłączysz swoją kamerę
+      - ściszysz swoje głośniki
+      - odsuniesz się od ekranu
+    explanation: Hałas zbiera twój mikrofon. Włączasz go znowu, gdy chcesz coś powiedzieć.
+
+  - id: online-collaboration-20
+    level: 2
+    question: Artykuły w Wikipedii tworzy wspólnie bardzo dużo osób. Jaka jest zaleta takiej współpracy?
+    answer: Wiele osób może poprawić błąd
+    wrong:
+      - Nikt nie może tam skłamać
+      - Raz napisany artykuł już się nie zmienia
+      - Każdy artykuł pisze jeden wybrany ekspert
+    explanation: Im więcej osób czyta i poprawia, tym szybciej znikają błędy. Pomyłki nadal się jednak zdarzają.
+
+  - id: online-collaboration-21
+    level: 3
+    question: Koleżanka z grupy nie ma w domu Internetu. Jak dać jej równy udział w projekcie?
+    answer: ustalić część, którą zrobi w szkole
+    wrong:
+      - zrobić jej część i dopisać ją do grupy
+      - poprosić, żeby przyglądała się pracy
+      - dać jej całą pracę do wydrukowania
+    explanation: Równy dostęp to dopasowanie narzędzi tak, żeby każdy mógł naprawdę coś zrobić.
+
+  - id: online-collaboration-22
+    level: 2
+    question: Trzy osoby piszą naraz ten sam akapit i psują sobie zdania. Co będzie najlepsze?
+    answer: podział akapitów między osoby
+    wrong:
+      - praca w trzech osobnych plikach
+      - dostęp do pliku dla jednej osoby
+      - pisanie szybciej niż pozostali
+    explanation: Zostajecie w jednym pliku, ale każdy ma swoje miejsce. Potem możecie czytać nawzajem swoje części.
+
+  - id: online-collaboration-23
+    level: 2
+    question: 25 osób wybiera jeden z czterech terminów wycieczki. Co najszybciej zbierze i policzy głosy?
+    answer: ankieta internetowa
+    wrong:
+      - rozmowa na czacie
+      - e-mail do każdej osoby
+      - wspólna prezentacja
+    explanation: Ankieta sama liczy głosy. Na czacie trzeba by je wyszukiwać i liczyć ręcznie.
+
+  - id: online-collaboration-24
+    level: 3
+    question: Klasa ma się wpisać na listę w chmurze. Nikt spoza klasy nie może jej otworzyć. Jaki dostęp ustawisz?
+    answer: edycja tylko dla osób z klasy
+    wrong:
+      - edycja dla każdego, kto ma link
+      - wyświetlanie tylko dla osób z klasy
+      - komentowanie dla każdego, kto ma link
+    explanation: Wpisanie się wymaga edycji, a zamknięta lista osób chroni przed obcymi. Link mógłby trafić dalej.

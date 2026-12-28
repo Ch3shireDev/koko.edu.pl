@@ -1,0 +1,436 @@
+title: Ułamki
+description: Działania na ułamkach zwykłych i dziesiętnych, skracanie, zamiana i ułamek liczby.
+icon: 🍕
+
+examples:
+  - title: Dodawanie ułamków
+    for: [fractions-01, fractions-02]
+    problem: 'Oblicz: $\frac{1}{4} + \frac{2}{3}$'
+    steps:
+      - 'Mianowniki są różne. Szukamy liczby, która dzieli się przez 4 i przez 3: to 12.'
+      - 'Rozszerzamy: $\frac{1}{4} = \frac{3}{12}$ oraz $\frac{2}{3} = \frac{8}{12}$.'
+      - 'Dodajemy liczniki, a mianownik zostaje: $\frac{3}{12} + \frac{8}{12} = \frac{11}{12}$.'
+    try:
+      problem: 'Oblicz: $\frac{1}{2} + \frac{2}{5}$'
+      steps:
+        - Wspólny mianownik to 10.
+        - $\frac{5}{10} + \frac{4}{10} = \boxed{?}$
+      answer: $\frac{9}{10}$
+      wrong:
+        - $\frac{9}{20}$
+        - $\frac{3}{7}$
+        - $\frac{3}{10}$
+      explanation: 'Dodajemy tylko liczniki: $5 + 4 = 9$. Mianownik 10 zostaje.'
+
+  - title: Ułamek liczby
+    for: [fraction-of, fraction-whole]
+    problem: Ile to jest $\frac{3}{4}$ liczby 20?
+    steps:
+      - 'Mianownik mówi, na ile części dzielimy: $20 : 4 = 5$.'
+      - 'Licznik mówi, ile części bierzemy: $3 \cdot 5 = 15$.'
+    try:
+      problem: Ile to jest $\frac{2}{3}$ liczby 18?
+      steps:
+        - 'Jedna część: $18 : 3 = 6$.'
+        - 'Dwie części: $2 \cdot 6 = \boxed{?}$'
+      answer: '12'
+      wrong:
+        - '6'
+        - '9'
+        - '27'
+      explanation: Bierzemy dwie części po 6, czyli $2 \cdot 6 = 12$.
+
+tasks:
+  - id: fractions-01
+    level: 1
+    question: 'Oblicz: $\frac{1}{2} + \frac{1}{3}$'
+    answer: $\frac{5}{6}$
+    wrong:
+      - $\frac{2}{5}$
+      - $\frac{1}{5}$
+      - $\frac{1}{6}$
+    explanation: 'Sprowadzamy do wspólnego mianownika: $\frac{3}{6} + \frac{2}{6} = \frac{5}{6}$. Mianowników nie dodajemy.'
+
+  - id: fractions-02
+    level: 2
+    question: 'Oblicz: $\frac{3}{4} - \frac{1}{6}$'
+    answer: $\frac{7}{12}$
+    wrong:
+      - $1$
+      - $\frac{1}{3}$
+      - $\frac{5}{12}$
+    explanation: 'Wspólny mianownik to 12: $\frac{9}{12} - \frac{2}{12} = \frac{7}{12}$.'
+
+  - id: fractions-03
+    level: 2
+    question: 'Oblicz: $\frac{2}{3} \cdot \frac{9}{4}$'
+    answer: $1\frac{1}{2}$
+    wrong:
+      - $\frac{8}{27}$
+      - $\frac{11}{7}$
+      - $\frac{2}{3}$
+    explanation: 'Mnożymy liczniki i mianowniki: $\frac{18}{12} = \frac{3}{2} = 1\frac{1}{2}$.'
+
+  - id: fractions-04
+    level: 2
+    question: 'Oblicz: $\frac{3}{5} : \frac{2}{5}$'
+    answer: $1\frac{1}{2}$
+    wrong:
+      - $\frac{6}{25}$
+      - $\frac{2}{3}$
+      - $\frac{1}{5}$
+    explanation: 'Dzielenie to mnożenie przez odwrotność: $\frac{3}{5} \cdot \frac{5}{2} = \frac{3}{2} = 1\frac{1}{2}$.'
+
+  - id: fractions-05
+    level: 2
+    question: 'Liczba $0{,}375$ jako ułamek nieskracalny to:'
+    answer: $\frac{3}{8}$
+    wrong:
+      - $\frac{3}{7}$
+      - $\frac{5}{8}$
+      - $\frac{37}{50}$
+    explanation: $0{,}375 = \frac{375}{1000}$. Skracamy przez 125 i otrzymujemy $\frac{3}{8}$.
+
+  - id: fractions-06
+    level: 3
+    question: Która z liczb jest największa?
+    answer: $\frac{2}{3}$
+    wrong:
+      - $\frac{3}{5}$
+      - $\frac{5}{8}$
+      - $\frac{7}{12}$
+    explanation: 'Po zamianie na ułamki dziesiętne: $\frac{2}{3} \approx 0{,}667$, $\frac{5}{8} = 0{,}625$, $\frac{3}{5} = 0{,}6$, $\frac{7}{12} \approx 0{,}583$.'
+
+  - id: fractions-07
+    level: 1
+    question: 'Liczba $2\frac{3}{4}$ jako ułamek niewłaściwy to:'
+    answer: $\frac{11}{4}$
+    wrong:
+      - $\frac{9}{4}$
+      - $\frac{23}{4}$
+      - $\frac{6}{4}$
+    explanation: Dwie całości to $\frac{8}{4}$, więc razem $\frac{8}{4} + \frac{3}{4} = \frac{11}{4}$.
+
+  - id: fractions-08
+    level: 2
+    question: 'Oblicz: $0{,}2 \cdot 0{,}3$'
+    answer: $0{,}06$
+    wrong:
+      - $0{,}6$
+      - $0{,}5$
+      - $0{,}006$
+    explanation: $2 \cdot 3 = 6$, a w czynnikach są razem dwa miejsca po przecinku, więc wynik to $0{,}06$.
+
+  - id: fractions-09
+    level: 3
+    question: 'Oblicz: $1{,}2 : 0{,}04$'
+    answer: $30$
+    wrong:
+      - $3$
+      - $0{,}3$
+      - $300$
+    explanation: 'Mnożymy obie liczby przez 100: $120 : 4 = 30$.'
+
+  - id: fractions-10
+    level: 1
+    question: Czy $\frac{7}{12}$ jest większe od $\frac{1}{2}$?
+    answer: true
+    explanation: $\frac{1}{2} = \frac{6}{12}$, a $\frac{7}{12} > \frac{6}{12}$.
+
+  - id: fractions-11
+    level: 1
+    question: 'Ułamek $\frac{18}{24}$ po skróceniu to:'
+    answer: $\frac{3}{4}$
+    wrong:
+      - $\frac{2}{3}$
+      - $\frac{9}{14}$
+      - $\frac{6}{7}$
+    explanation: 'Dzielimy licznik i mianownik przez 6: $\frac{18}{24} = \frac{3}{4}$.'
+
+  - id: fractions-12
+    level: 2
+    question: 'Ułamek $\frac{7}{20}$ w postaci dziesiętnej to:'
+    answer: $0{,}35$
+    wrong:
+      - $0{,}7$
+      - $0{,}72$
+      - $0{,}27$
+    explanation: 'Rozszerzamy do setnych: $\frac{7}{20} = \frac{35}{100} = 0{,}35$.'
+
+  - id: fractions-13
+    level: 1
+    question: 'Jaka część prostokąta jest zamalowana?'
+    figure:
+      alt: 'Prostokąt podzielony na 3 rzędy po 4 kratki. Zamalowane są 4 kratki w dolnym rzędzie, 3 w środkowym i 1 w górnym'
+      box: [-1, 0, 5, 3]
+      draw:
+        - { area: [[0, 0], [4, 0], [4, 1], [3, 1], [3, 2], [1, 2], [1, 3], [0, 3]], tone: accent }
+        - { line: [[0, 0], [0, 3]] }
+        - { line: [[1, 0], [1, 3]] }
+        - { line: [[2, 0], [2, 3]] }
+        - { line: [[3, 0], [3, 3]] }
+        - { line: [[4, 0], [4, 3]] }
+        - { line: [[0, 0], [4, 0]] }
+        - { line: [[0, 1], [4, 1]] }
+        - { line: [[0, 2], [4, 2]] }
+        - { line: [[0, 3], [4, 3]] }
+    answer: '$\frac{2}{3}$'
+    wrong: ['$\frac{3}{4}$', '$\frac{1}{2}$', '$\frac{1}{3}$']
+    explanation: 'Zamalowano 8 z 12 kratek: $\frac{8}{12} = \frac{2}{3}$. Niezamalowana jest $\frac{1}{3}$.'
+
+  - id: fractions-14
+    level: 1
+    question: 'Jaką liczbę oznacza punkt $P$ na osi?'
+    figure:
+      alt: 'Oś od 0 do 2. Między 0 a 1 oraz między 1 a 2 są po 3 kreski, które dzielą każdą jednostkę na równe części. Punkt P leży na ostatniej kresce przed 2'
+      box: [-0.5, -1.1, 8.8, 1]
+      draw:
+        - { line: [[-0.5, 0], [8.8, 0]], arrow: true }
+        - { line: [[0, -0.16], [0, 0.16]] }
+        - { line: [[1, -0.16], [1, 0.16]] }
+        - { line: [[2, -0.16], [2, 0.16]] }
+        - { line: [[3, -0.16], [3, 0.16]] }
+        - { line: [[4, -0.16], [4, 0.16]] }
+        - { line: [[5, -0.16], [5, 0.16]] }
+        - { line: [[6, -0.16], [6, 0.16]] }
+        - { line: [[7, -0.16], [7, 0.16]] }
+        - { line: [[8, -0.16], [8, 0.16]] }
+        - { line: [[0, -0.32], [0, 0.32]] }
+        - { line: [[4, -0.32], [4, 0.32]] }
+        - { line: [[8, -0.32], [8, 0.32]] }
+        - { text: [0, -0.75], is: '0' }
+        - { text: [4, -0.75], is: '1' }
+        - { text: [8, -0.75], is: '2' }
+        - { dot: [7, 0], is: P, tone: accent }
+    answer: '$1\frac{3}{4}$'
+    wrong: ['$\frac{7}{8}$', '$1\frac{2}{3}$', '$1\frac{1}{4}$']
+    explanation: Każda jednostka jest podzielona na 4 części. Punkt leży 3 części za liczbą 1.
+
+  - id: fractions-15
+    level: 2
+    question: 'Jaką liczbę oznacza punkt $P$ na osi?'
+    figure:
+      alt: 'Oś z odcinkiem od 0,3 do 0,4 podzielonym na 10 równych części. Punkt P leży na siódmej kresce za 0,3'
+      box: [-0.6, -1.2, 10.8, 1.1]
+      draw:
+        - { line: [[-0.5, 0], [10.8, 0]], arrow: true }
+        - { line: [[0, -0.28], [0, 0.28]] }
+        - { line: [[1, -0.28], [1, 0.28]] }
+        - { line: [[2, -0.28], [2, 0.28]] }
+        - { line: [[3, -0.28], [3, 0.28]] }
+        - { line: [[4, -0.28], [4, 0.28]] }
+        - { line: [[5, -0.28], [5, 0.28]] }
+        - { line: [[6, -0.28], [6, 0.28]] }
+        - { line: [[7, -0.28], [7, 0.28]] }
+        - { line: [[8, -0.28], [8, 0.28]] }
+        - { line: [[9, -0.28], [9, 0.28]] }
+        - { line: [[10, -0.28], [10, 0.28]] }
+        - { text: [0, -0.8], is: '0,3' }
+        - { text: [10, -0.8], is: '0,4' }
+        - { dot: [7, 0], is: P, tone: accent }
+    answer: '0,37'
+    wrong: ['0,307', '3,7', '0,36']
+    explanation: 'Odcinek od 0,3 do 0,4 ma długość 0,1 i jest podzielony na 10 części po 0,01. Siedem takich części za 0,3 to 0,37.'
+
+  - id: fractions-16
+    level: 2
+    question: 'Jaka część kwadratu jest zamalowana?'
+    figure:
+      alt: 'Kwadrat przecięty na pół. Lewa połowa jest biała. Prawą podzielono na dwie ćwiartki: górna jest zamalowana, a dolną przecięto pionowo na pół i jedną z tych części też zamalowano'
+      box: [-2, 0, 6, 4]
+      draw:
+        - { area: [[2, 2], [4, 2], [4, 4], [2, 4]], tone: accent }
+        - { area: [[3, 0], [4, 0], [4, 2], [3, 2]], tone: accent }
+        - { line: [[0, 0], [4, 0], [4, 4], [0, 4], [0, 0]] }
+        - { line: [[2, 0], [2, 4]] }
+        - { line: [[2, 2], [4, 2]] }
+        - { line: [[3, 0], [3, 2]] }
+    answer: '$\frac{3}{8}$'
+    wrong: ['$\frac{2}{4}$', '$\frac{2}{3}$', '$\frac{1}{4}$']
+    explanation: 'Zamalowano ćwiartkę i połowę ćwiartki: $\frac{1}{4} + \frac{1}{8} = \frac{3}{8}$. To 2 z 4 pól, ale pola nie są równe.'
+
+  - id: fractions-17
+    level: 1
+    question: 'Oblicz: $1\frac{2}{3} + 2\frac{1}{2}$'
+    answer: '$4\frac{1}{6}$'
+    wrong: ['$3\frac{3}{5}$', '$3\frac{1}{6}$', '$3\frac{5}{6}$']
+    explanation: 'Całości: $1 + 2 = 3$. Ułamki: $\frac{4}{6} + \frac{3}{6} = \frac{7}{6} = 1\frac{1}{6}$. Razem $4\frac{1}{6}$.'
+
+  - id: fractions-18
+    level: 2
+    question: 'Oblicz: $3\frac{1}{4} - 1\frac{1}{2}$'
+    answer: '$1\frac{3}{4}$'
+    wrong: ['$2\frac{1}{4}$', '$2\frac{3}{4}$', '$1\frac{1}{4}$']
+    explanation: 'Od $\frac{1}{4}$ nie odejmiesz $\frac{2}{4}$, więc rozmieniasz jedną całość: $2\frac{5}{4} - 1\frac{2}{4} = 1\frac{3}{4}$.'
+
+  - id: fractions-19
+    level: 2
+    question: 'Oblicz: $2\frac{1}{2} \cdot 1\frac{1}{5}$'
+    answer: '$3$'
+    wrong: ['$2\frac{1}{10}$', '$2\frac{1}{5}$', '$3\frac{7}{10}$']
+    explanation: 'Zamieniamy na ułamki niewłaściwe: $\frac{5}{2} \cdot \frac{6}{5} = 3$. Osobne mnożenie całości i ułamków daje błędne $2\frac{1}{10}$.'
+
+  - id: fractions-20
+    level: 2
+    question: 'Oblicz: $2\frac{1}{2} : \frac{3}{4}$'
+    answer: '$3\frac{1}{3}$'
+    wrong: ['$1\frac{7}{8}$', '$2\frac{2}{3}$', '$\frac{3}{10}$']
+    explanation: 'Mnożymy przez odwrotność dzielnika: $\frac{5}{2} \cdot \frac{4}{3} = \frac{20}{6} = 3\frac{1}{3}$.'
+
+  - id: fractions-21
+    level: 2
+    question: 'Który zapis jest **fałszywy**?'
+    answer: '$1{,}8 : 10 = 1{,}08$'
+    wrong: ['$0{,}40 = 0{,}4$', '$2{,}07 + 0{,}2 < 2{,}01 + 0{,}3$', '$0{,}506 < 0{,}56$']
+    explanation: 'Przy dzieleniu przez 10 przecinek przesuwa się o jedno miejsce w lewo: $1{,}8 : 10 = 0{,}18$.'
+
+  - id: fractions-22
+    level: 1
+    question: 'Zaokrąglij 4,3476 do części setnych.'
+    answer: '4,35'
+    wrong: ['4,34', '4,30', '4,348']
+    explanation: 'Zostają dwie cyfry po przecinku. Następna to 7, więc cyfrę setnych zwiększamy: 4,35.'
+
+  - id: fractions-23
+    level: 2
+    question: 'Jakie rozwinięcie dziesiętne ma ułamek $\frac{5}{11}$?'
+    answer: '$0{,}(45)$'
+    wrong: ['$0{,}4(5)$', '$0{,}(54)$', '$0{,}(5)$']
+    explanation: 'Dzielimy: $5 : 11 = 0{,}4545...$ Powtarza się para cyfr 45, więc cały okres stoi w nawiasie.'
+
+  - id: fractions-24
+    level: 2
+    question: 'Ile jest ułamków o mianowniku 5 większych od 2 i mniejszych od 4? Licznik to liczba naturalna.'
+    answer: '9'
+    wrong: ['8', '10', '11']
+    explanation: '$2 = \frac{10}{5}$ i $4 = \frac{20}{5}$, więc licznik jest od 11 do 19. To 9 liczb.'
+
+  - id: fractions-25
+    level: 2
+    question: 'Oblicz: $\left(1\frac{1}{2}\right)^2$'
+    answer: '$2\frac{1}{4}$'
+    wrong: ['$1\frac{1}{4}$', '$2\frac{1}{2}$', '$3$']
+    explanation: '$\frac{3}{2} \cdot \frac{3}{2} = \frac{9}{4} = 2\frac{1}{4}$. Nie wystarczy podnieść osobno całości i ułamka.'
+
+  - id: fractions-26
+    level: 2
+    question: 'Oblicz: $\left(0{,}75 - \frac{1}{2}\right) \cdot 8 + 1{,}5$'
+    answer: '3,5'
+    wrong: ['2,375', '4,5', '0,5']
+    explanation: 'Najpierw nawias: $0{,}75 - 0{,}5 = 0{,}25$. Potem $0{,}25 \cdot 8 = 2$ i na końcu $2 + 1{,}5 = 3{,}5$.'
+
+  - id: fractions-27
+    level: 2
+    question: 'Kasia wydała $\frac{1}{4}$ oszczędności na książkę, a potem $\frac{1}{3}$ reszty na prezent. Zostało jej 60 zł. Ile miała na początku?'
+    answer: '120 zł'
+    wrong: ['144 zł', '90 zł', '180 zł']
+    explanation: 'Po książce zostały $\frac{3}{4}$. Prezent to $\frac{1}{3}$ tej reszty, czyli $\frac{1}{4}$ całości. Zostaje $\frac{1}{2}$, a to 60 zł.'
+
+  - id: fractions-28
+    level: 2
+    question: 'Pierwsza liczba to 12, a każda następna jest połową poprzedniej. Jaka jest piąta liczba?'
+    answer: '$\frac{3}{4}$'
+    wrong: ['$\frac{3}{2}$', '$\frac{3}{8}$', '$2\frac{2}{5}$']
+    explanation: 'Kolejno: 12, 6, 3, $\frac{3}{2}$, $\frac{3}{4}$. Od pierwszej do piątej liczby dzielimy cztery razy.'
+
+  - id: fractions-29
+    level: 1
+    question: 'Jaka jest odwrotność liczby $2\frac{1}{3}$?'
+    answer: '$\frac{3}{7}$'
+    wrong: ['$\frac{7}{3}$', '$3\frac{1}{2}$', '$2\frac{3}{1}$']
+    explanation: '$2\frac{1}{3} = \frac{7}{3}$, a odwrotność to $\frac{3}{7}$. Sprawdzenie: iloczyn liczby i jej odwrotności to 1.'
+
+  - id: fractions-30
+    level: 2
+    question: 'Kuba dzieli pizzę: siostrze $\frac{1}{2}$, bratu $\frac{3}{8}$, a sobie $\frac{1}{6}$. Czy taki podział jest możliwy?'
+    answer: 'nie'
+    wrong: ['tak']
+    reason:
+      answer: 'suma tych części jest większa od całości'
+      wrong: ['suma tych części jest mniejsza od całości', 'tych ułamków nie da się dodać']
+    explanation: '$\frac{12}{24} + \frac{9}{24} + \frac{4}{24} = \frac{25}{24}$, czyli o $\frac{1}{24}$ za dużo.'
+
+generators:
+  - id: fraction-of
+    params: { k: [ 2, 12 ] }
+    variants:
+      - { a: '2', b: '3' }
+      - { a: '3', b: '4' }
+      - { a: '2', b: '5' }
+      - { a: '3', b: '5' }
+      - { a: '4', b: '5' }
+      - { a: '5', b: '6' }
+      - { a: '3', b: '8' }
+      - { a: '5', b: '8' }
+      - { a: '7', b: '10' }
+    compute: { n: b*k, w: a*k }
+    question: Ile to jest $\frac{<a>}{<b>}$ liczby $<n>$?
+    answer: w
+    wrong: [ k, n - w, w + k, w + 1, w - 1, w + a ]
+    option: $<value>$
+    explanation: |-
+      Najpierw $\frac{1}{<b>}$ liczby: $<n> : <b> = <k>$.
+      Potem $<a> \cdot <k> = <w>$.
+
+  - id: fraction-whole
+    params: { k: [ 2, 12 ] }
+    variants:
+      - { a: '2', b: '3' }
+      - { a: '3', b: '4' }
+      - { a: '2', b: '5' }
+      - { a: '3', b: '5' }
+      - { a: '4', b: '5' }
+      - { a: '5', b: '6' }
+      - { a: '3', b: '8' }
+      - { a: '5', b: '8' }
+      - { a: '7', b: '10' }
+    compute: { n: b*k, w: a*k }
+    question: $\frac{<a>}{<b>}$ pewnej liczby to $<w>$. Jaka to liczba?
+    answer: n
+    wrong: [ k, n + b, n - b, n + k, w + 1 ]
+    option: $<value>$
+    explanation: |-
+      $\frac{1}{<b>}$ tej liczby to $<w> : <a> = <k>$.
+      Cała liczba to $<b> \cdot <k> = <n>$.
+
+  - id: fractions-bar-figure
+    params: { n: [4, 10], a: [2, 9], k: [3, 12] }
+    require: (n - a + sqrt((n - a)*(n - a)))*(n - 2*a)
+    compute: { c: n*k, w: a*k, r: n - a, x5: (5 + n - sqrt((5 - n)*(5 - n)))/2, x6: (6 + n - sqrt((6 - n)*(6 - n)))/2, x7: (7 + n - sqrt((7 - n)*(7 - n)))/2, x8: (8 + n - sqrt((8 - n)*(8 - n)))/2, x9: (9 + n - sqrt((9 - n)*(9 - n)))/2 }
+    question: 'Cały pasek ma długość <c> cm. Jaką długość ma zamalowana część?'
+    figure:
+      alt: 'Pasek podzielony na równe części, jest ich <n>. Zamalowane części: <a>'
+      box: [0, 0, 'n', 1]
+      ratio: 0.2
+      draw:
+        - { area: [[0, 0], [a, 0], [a, 1], [0, 1]], tone: accent }
+        - { line: [[0, 0], ['n', 0], ['n', 1], [0, 1], [0, 0]] }
+        - { line: [[1, 0], [1, 1]] }
+        - { line: [[2, 0], [2, 1]] }
+        - { line: [[3, 0], [3, 1]] }
+        - { line: [[4, 0], [4, 1]] }
+        - { line: [[x5, 0], [x5, 1]] }
+        - { line: [[x6, 0], [x6, 1]] }
+        - { line: [[x7, 0], [x7, 1]] }
+        - { line: [[x8, 0], [x8, 1]] }
+        - { line: [[x9, 0], [x9, 1]] }
+    answer: w
+    wrong: [r*k, w + k, w - k, w + 1, a + k]
+    option: '<value> cm'
+    explanation: 'Zamalowano $\frac{<a>}{<n>}$ paska. Jedna część ma $<c> : <n> = <k>$ cm, więc $<a>$ to $<a> \cdot <k> = <w>$ cm.'
+
+  - id: fractions-decrease
+    params: { k: [2, 12] }
+    variants:
+      - { a: '1', b: '3' }
+      - { a: '1', b: '4' }
+      - { a: '2', b: '5' }
+      - { a: '3', b: '5' }
+      - { a: '3', b: '8' }
+      - { a: '5', b: '6' }
+    compute: { n: b*k, p: a*k, w: n - p }
+    question: 'Liczbę $<n>$ zmniejszono o $\frac{<a>}{<b>}$ jej wartości. Ile wyszło?'
+    answer: w
+    wrong: [p, n + p, w + 1, n - a, w - 1]
+    option: $<value>$
+    explanation: '$\frac{<a>}{<b>}$ liczby $<n>$ to $<p>$. Odejmujemy tę część od całości: $<n> - <p> = <w>$.'

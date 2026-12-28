@@ -1,0 +1,314 @@
+title: Chemizm życia
+description: Woda, pierwiastki, węglowodany, białka, lipidy i kwasy nukleinowe.
+icon: ⚗️
+
+examples:
+  - title: Skład zasad w DNA
+    for: [life-chemistry-15, life-chemistry-dna-base-percent]
+    problem: 'W dwuniciowym DNA adenina stanowi 20% zasad. Ile procent stanowi guanina?'
+    steps:
+      - 'Adenina łączy się z tyminą, więc tyminy też jest 20%. Razem to 40%.'
+      - 'Na guaninę i cytozynę zostaje $100 - 40 = 60\%$.'
+      - 'Guaniny jest tyle samo co cytozyny: $60 : 2 = 30\%$.'
+    try:
+      problem: 'W dwuniciowym DNA cytozyna stanowi 15% zasad. Ile procent stanowi adenina?'
+      steps:
+        - 'Guaniny też jest 15%, więc razem to 30%.'
+        - 'Na adeninę i tyminę zostaje $100 - 30 = 70\%$.'
+        - 'Adenina to połowa: $70 : 2 = \boxed{?}\%$'
+      answer: 35%
+      wrong: [15%, 70%, 85%]
+      explanation: 'Adeniny jest tyle samo co tyminy, więc 70% dzielimy na pół.'
+
+tasks:
+  - id: life-chemistry-01
+    level: 1
+    question: |-
+      Na cztery produkty nałożono kroplę płynu Lugola:
+      ziemniak: granatowoczarny
+      żółty ser: żółtobrunatny
+      niedojrzały banan: granatowoczarny
+      białko jaja: żółtobrunatny
+
+      Gdzie wykryto skrobię?
+    answer: w ziemniaku i w bananie
+    wrong:
+      - w żółtym serze i w białku jaja
+      - tylko w ziemniaku
+      - we wszystkich czterech produktach
+    explanation: Jod z płynu Lugola barwi skrobię na granatowo. Żółtobrunatny to kolor samego odczynnika.
+
+  - id: life-chemistry-02
+    level: 2
+    question: Badasz płynem Lugola, czy w soku z marchwi jest skrobia. Która próba pokaże, jak wygląda wynik ujemny?
+    answer: woda z płynem Lugola
+    wrong:
+      - sok z marchwi bez płynu Lugola
+      - kleik skrobiowy z płynem Lugola
+      - sok z marchwi z podwójną dawką płynu Lugola
+    explanation: W wodzie na pewno nie ma skrobi, więc widać kolor samego odczynnika. Kleik skrobiowy to wzór wyniku dodatniego.
+
+  - id: life-chemistry-03
+    level: 2
+    question: Dlaczego gorączka powyżej 42 °C bezpośrednio zagraża życiu?
+    answer: Białka zaczynają tracić swój kształt
+    wrong:
+      - Białka rozpadają się na aminokwasy
+      - Tłuszcze w błonach komórkowych krzepną
+      - Woda w komórkach zaczyna wrzeć
+    explanation: Dochodzi do denaturacji, więc enzymy i inne białka przestają działać. Wiązania peptydowe zostają nienaruszone.
+
+  - id: life-chemistry-04
+    level: 1
+    question: Podczas smażenia jajka białko ścina się i bieleje. Co zmienia się w cząsteczkach białka?
+    answer: ich przestrzenny kształt
+    wrong:
+      - kolejność aminokwasów
+      - liczba aminokwasów w łańcuchu
+      - rodzaj pierwiastków w aminokwasach
+    explanation: Wysoka temperatura zrywa słabe wiązania i łańcuch się rozwija. Wiązania peptydowe zostają, więc sekwencja się nie zmienia.
+
+  - id: life-chemistry-05
+    level: 2
+    question: Która właściwość wody sprawia, że pot skutecznie chłodzi skórę?
+    answer: duże ciepło parowania
+    wrong:
+      - duże napięcie powierzchniowe
+      - największa gęstość w 4 °C
+      - mała lepkość
+    explanation: Odparowanie 1 g wody pochłania bardzo dużo energii, a skóra oddaje ją jako ciepło.
+
+  - id: life-chemistry-06
+    level: 1
+    question: Zimą jezioro zamarza od góry, a ryby przeżywają pod lodem. Która cecha wody o tym decyduje?
+    answer: Lód ma mniejszą gęstość niż ciekła woda
+    wrong:
+      - Lód ma większą gęstość niż ciekła woda
+      - Woda ma małe ciepło właściwe i wolno stygnie
+      - Lód dobrze przewodzi ciepło z powietrza do wody
+    explanation: Lód pływa i osłania wodę przed mrozem. Przy dnie zostaje najgęstsza woda, o temperaturze około 4 °C.
+
+  - id: life-chemistry-07
+    level: 2
+    question: Pacjent ma bladą skórę, szybko się męczy i ma za mało hemoglobiny. Niedobór którego pierwiastka jest najbardziej prawdopodobny?
+    answer: żelaza
+    wrong:
+      - jodu
+      - fluoru
+      - wapnia
+    explanation: Żelazo jest częścią hemu, który wiąże tlen. Bez niego powstaje mniej hemoglobiny.
+
+  - id: life-chemistry-08
+    level: 2
+    question: W dawnych czasach na terenach górskich wielu ludzi miało wole, czyli powiększoną tarczycę. Dlaczego choroba stała się rzadka po wprowadzeniu dodatku do soli kuchennej?
+    answer: Sól zawiera jod potrzebny do budowy hormonów tarczycy
+    wrong:
+      - Sól zawiera fluor, który wzmacnia tkankę tarczycy
+      - Sól zawiera żelazo potrzebne do ukrwienia tarczycy
+      - Sól zawiera sód, który hamuje rozrost tarczycy
+    explanation: Bez jodu nie powstaje dość tyroksyny. Tarczyca jest wtedy stale pobudzana i się rozrasta.
+
+  - id: life-chemistry-09
+    level: 1
+    question: Który pierwiastek jest i w białkach, i w kwasach nukleinowych, a nie ma go w skrobi?
+    answer: azot
+    wrong:
+      - węgiel
+      - tlen
+      - fosfor
+    explanation: Azot jest w aminokwasach i w zasadach azotowych. Fosfor mają kwasy nukleinowe, ale nie mają go aminokwasy.
+
+  - id: life-chemistry-10
+    level: 2
+    question: Laktaza rozkłada dwucukier z mleka. Co powstaje w mleku bez laktozy?
+    answer: glukoza i galaktoza
+    wrong:
+      - glukoza i fruktoza
+      - dwie cząsteczki glukozy
+      - galaktoza i ryboza
+    explanation: Laktoza to glukoza połączona z galaktozą. Glukoza z fruktozą tworzą sacharozę, a dwie glukozy maltozę.
+
+  - id: life-chemistry-11
+    level: 3
+    question: Krowa żyje na trawie, choć sama nie wytwarza enzymu rozkładającego celulozę. Dzięki czemu z niej korzysta?
+    answer: Celulozę rozkładają drobnoustroje w żwaczu
+    wrong:
+      - Celulozę rozkłada kwas solny w żołądku
+      - Celuloza rozpada się na cukry podczas żucia
+      - Celuloza wchłania się w całości do krwi
+    explanation: Enzymy drobnoustrojów rozcinają wiązania między glukozami. Człowiek ma ich w jelicie za mało, więc celuloza jest dla niego błonnikiem.
+
+  - id: life-chemistry-12
+    level: 1
+    question: 'Po zmieszaniu z wodą fosfolipidy same układają się w dwuwarstwę. Wynika to z tego, że:'
+    answer: mają hydrofilową głowę i hydrofobowe ogony
+    wrong:
+      - są w całości hydrofobowe jak woski
+      - są w całości hydrofilowe jak cukry proste
+      - mają hydrofobową głowę i hydrofilowe ogony
+    explanation: Głowy kierują się do wody, a ogony chowają się do środka. Tak powstają błony komórkowe.
+
+  - id: life-chemistry-13
+    level: 2
+    question: Ptak przed odlotem gromadzi zapasy energii w tłuszczu, a nie w glikogenie. Co na tym zyskuje?
+    answer: Niesie mniejszą masę przy tej samej energii
+    wrong:
+      - Szybciej uwalnia energię na starcie lotu
+      - Rozkłada zapasy bez udziału tlenu
+      - Gromadzi w zapasach więcej wody
+    explanation: 1 g tłuszczu daje około 9 kcal, a 1 g cukru około 4 kcal. Glikogen dodatkowo wiąże dużo wody.
+
+  - id: life-chemistry-14
+    level: 2
+    question: Foka ma w mięśniach wielokrotnie więcej mioglobiny niż człowiek. Do czego jej to służy?
+    answer: do magazynowania tlenu na czas nurkowania
+    wrong:
+      - do przenoszenia tlenu z płuc do mięśni
+      - do usuwania mleczanu z mięśni
+      - do ogrzewania mięśni w zimnej wodzie
+    explanation: Mioglobina wiąże tlen w mięśniach. Z płuc do mięśni przenosi go hemoglobina we krwi.
+
+  - id: life-chemistry-15
+    level: 3
+    question: |-
+      Skład zasad w czterech próbkach kwasów nukleinowych:
+      I: A 30%, T 30%, G 20%, C 20%
+      II: A 30%, U 30%, G 20%, C 20%
+      III: A 24%, T 33%, G 23%, C 20%
+      IV: A 35%, U 15%, G 28%, C 22%
+
+      Która próbka to jednoniciowy DNA?
+    answer: III
+    wrong:
+      - I
+      - II
+      - IV
+    explanation: Tymina wskazuje na DNA, a to próbki I i III. W dwuniciowym DNA byłoby A = T i G = C, czego w próbce III nie ma.
+
+  - id: life-chemistry-16
+    level: 1
+    question: Z komórek wyizolowano kwas nukleinowy. Zawiera rybozę i uracyl. Co to jest?
+    answer: RNA
+    wrong:
+      - jednoniciowe DNA
+      - dwuniciowe DNA
+      - mieszanina nukleotydów DNA
+    explanation: DNA ma deoksyrybozę i tyminę, także wtedy, gdy jest jednoniciowe.
+
+  - id: life-chemistry-17
+    level: 2
+    question: Nadmiar cholesterolu we krwi szkodzi, ale bez niego komórki człowieka by nie działały. Do czego jest potrzebny?
+    answer: do budowy błon i niektórych hormonów
+    wrong:
+      - do budowy enzymów trawiennych i przeciwciał
+      - do przenoszenia tlenu w krwinkach
+      - do zapisu informacji genetycznej
+    explanation: Cholesterol to lipid. Usztywnia błony, a z niego powstają między innymi estrogeny, testosteron i kortyzol.
+
+  - id: life-chemistry-18
+    level: 3
+    question: Kolagen i hemoglobina są białkami. Czym różnią się pod względem budowy?
+    answer: Hemoglobina ma dodatkowo część niebiałkową
+    wrong:
+      - Tylko kolagen jest zbudowany z aminokwasów
+      - Hemoglobina to pojedynczy aminokwas z żelazem
+      - Kolagen ma w cząsteczce hem, a hemoglobina nie
+    explanation: Hemoglobina jest białkiem złożonym, bo zawiera hem z jonem żelaza. Kolagen buduje włókna, na przykład w ścięgnach.
+
+  - id: life-chemistry-19
+    level: 2
+    question: Kółka to głowy fosfolipidów, a kreski to ich ogony z kwasów tłuszczowych. Po obu stronach warstwy jest woda. Które ułożenie jest trwałe?
+    figure:
+      alt: 'Trzy podwójne warstwy fosfolipidów. W A głowy są na zewnątrz, a ogony w środku. W B ogony są na zewnątrz, a głowy w środku. W C wszystkie głowy są zwrócone w górę'
+      box: [-15, 0, 315, 160]
+      draw:
+        - { circle: [20, 128, 9], fill: true, tone: accent }
+        - { circle: [44, 128, 9], fill: true, tone: accent }
+        - { circle: [68, 128, 9], fill: true, tone: accent }
+        - { line: [[20, 118], [20, 92]] }
+        - { line: [[44, 118], [44, 92]] }
+        - { line: [[68, 118], [68, 92]] }
+        - { circle: [20, 44, 9], fill: true, tone: accent }
+        - { circle: [44, 44, 9], fill: true, tone: accent }
+        - { circle: [68, 44, 9], fill: true, tone: accent }
+        - { line: [[20, 54], [20, 80]] }
+        - { line: [[44, 54], [44, 80]] }
+        - { line: [[68, 54], [68, 80]] }
+        - { line: [[126, 137], [126, 111]] }
+        - { line: [[150, 137], [150, 111]] }
+        - { line: [[174, 137], [174, 111]] }
+        - { circle: [126, 101, 9], fill: true, tone: accent }
+        - { circle: [150, 101, 9], fill: true, tone: accent }
+        - { circle: [174, 101, 9], fill: true, tone: accent }
+        - { circle: [126, 71, 9], fill: true, tone: accent }
+        - { circle: [150, 71, 9], fill: true, tone: accent }
+        - { circle: [174, 71, 9], fill: true, tone: accent }
+        - { line: [[126, 61], [126, 35]] }
+        - { line: [[150, 61], [150, 35]] }
+        - { line: [[174, 61], [174, 35]] }
+        - { circle: [232, 128, 9], fill: true, tone: accent }
+        - { circle: [256, 128, 9], fill: true, tone: accent }
+        - { circle: [280, 128, 9], fill: true, tone: accent }
+        - { line: [[232, 118], [232, 92]] }
+        - { line: [[256, 118], [256, 92]] }
+        - { line: [[280, 118], [280, 92]] }
+        - { circle: [232, 71, 9], fill: true, tone: accent }
+        - { circle: [256, 71, 9], fill: true, tone: accent }
+        - { circle: [280, 71, 9], fill: true, tone: accent }
+        - { line: [[232, 61], [232, 35]] }
+        - { line: [[256, 61], [256, 35]] }
+        - { line: [[280, 61], [280, 35]] }
+        - { text: [44, 10], is: A }
+        - { text: [150, 10], is: B }
+        - { text: [256, 10], is: C }
+    answer: ułożenie A
+    wrong: [ułożenie B, ułożenie C, każde z nich]
+    explanation: Głowy lubią wodę, a ogony jej unikają. Tylko w A żaden ogon nie styka się z wodą.
+
+  - id: life-chemistry-20
+    level: 3
+    question: 'Ogrzewano dwa równie długie fragmenty DNA. Który ma więcej par G-C?'
+    figure:
+      alt: 'Rozdzielenie nici w procentach. Linia A: przy 60 °C 5%, 70 °C 50%, 80 °C 95%. Linia B: przy 70 °C 5%, 80 °C 50%, 90 °C 95%'
+      box: [50, 0, 100, 110]
+      ratio: 0.49
+      step: [10, 10]
+      axes: ['°C', rozdzielone nici w %]
+      draw:
+        - { line: [[50, 0], [55, 1], [60, 5], [65, 20], [70, 50], [75, 80], [80, 95], [85, 99], [90, 100], [100, 100]], tone: accent }
+        - { line: [[60, 0], [65, 1], [70, 5], [75, 20], [80, 50], [85, 80], [90, 95], [95, 99], [100, 100]], dash: true }
+        - { text: [65.5, 55], is: A }
+        - { text: [84.5, 48], is: B }
+    answer: B, bo trudniej go rozdzielić
+    wrong: ['A, bo łatwiej go rozdzielić', 'A, bo ma więcej wiązań', 'oba tyle samo, bo są równe']
+    explanation: Para G-C ma trzy wiązania wodorowe, a A-T dwa. Im więcej par G-C, tym wyższej temperatury trzeba, żeby rozdzielić nici.
+
+generators:
+  - id: life-chemistry-dna-base-percent
+    params:
+      A: [11, 39]
+    require: A - 25
+    compute:
+      T: 2*A
+      R: 100 - 2*A
+      G: 50 - A
+    question: 'W dwuniciowym DNA adenina stanowi **<A>%** wszystkich zasad. Ile procent stanowi guanina?'
+    answer: G
+    wrong: [A, R, 100 - A, 2*A, G + 3]
+    option: <value>%
+    explanation: 'Adenina i tymina to razem $<T>\%$. Zostaje $<R>\%$, z czego połowa to guanina: $<G>\%$.'
+
+  - id: life-chemistry-dna-hydrogen-bonds
+    params:
+      a: [4, 20]
+      g: [4, 20]
+    require: a - g
+    compute:
+      x: 2*a
+      y: 3*g
+      W: 2*a + 3*g
+    question: 'Liczba par zasad we fragmencie DNA: A-T **<a>**, G-C **<g>**. Ile wiązań wodorowych łączy obie nici?'
+    answer: W
+    wrong: [3*a + 2*g, 2*a + 2*g, 3*a + 3*g, a + g]
+    option: <value>
+    explanation: 'Parę A-T łączą 2 wiązania, a parę G-C 3 wiązania: $2 \cdot <a> + 3 \cdot <g> = <W>$.'

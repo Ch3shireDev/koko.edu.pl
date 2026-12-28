@@ -1,0 +1,335 @@
+title: Optymalizacja
+description: Największe i najmniejsze wartości funkcji kwadratowej.
+icon: 🏔️
+requires: [function-properties]
+
+examples:
+  - title: Największe pole prostokąta
+    for: [quadratic-optimization-05, quadratic-optimization-17, quadratic-optimization-19, quadratic-optimization-max-rectangle-area, quadratic-optimization-max-area-by-wall]
+    problem: 'Prostokąt ma obwód 20 cm. Jakie może mieć największe pole?'
+    steps:
+      - 'Jeden bok to $x$, a drugi $10 - x$, bo razem mają połowę obwodu.'
+      - 'Pole to funkcja kwadratowa: $P(x) = x(10 - x)$, gdzie $0 < x < 10$.'
+      - 'Miejsca zerowe to 0 i 10, a ramiona idą w dół. Maksimum jest w połowie, dla $x = 5$.'
+      - '$P(5) = 5 \cdot 5 = 25$ cm²'
+    try:
+      problem: 'Prostokąt ma obwód 36 cm. Jakie może mieć największe pole?'
+      steps:
+        - '$P(x) = x(18 - x)$, więc maksimum jest dla $x = 9$.'
+        - '$P(9) = \boxed{?}$'
+      answer: '81 cm²'
+      wrong: ['324 cm²', '72 cm²', '162 cm²']
+      explanation: '$9 \cdot 9 = 81$. Z prostokątów o danym obwodzie największe pole ma kwadrat.'
+
+  - title: Przedział domknięty
+    for: [quadratic-optimization-07, quadratic-optimization-08, quadratic-optimization-14, quadratic-optimization-20, quadratic-optimization-graph-min-on-interval]
+    problem: 'Jaka jest najmniejsza wartość funkcji $f(x) = x^2 - 4x + 1$ w przedziale $\langle 3, 5 \rangle$?'
+    steps:
+      - 'Wierzchołek ma $p = 2$, więc leży **poza** przedziałem.'
+      - 'Sprawdzamy więc tylko końce: $f(3) = -2$ i $f(5) = 6$.'
+      - 'Najmniejsza wartość to $-2$, a największa $6$.'
+    try:
+      problem: 'Jaka jest najmniejsza wartość funkcji $f(x) = x^2 - 2x + 3$ w przedziale $\langle 2, 4 \rangle$?'
+      steps:
+        - '$p = 1$ leży poza przedziałem, więc liczymy wartości na końcach.'
+        - '$f(2) = \boxed{?}$, $f(4) = 11$'
+      answer: '$3$'
+      wrong: ['$2$', '$11$', '$1$']
+      explanation: '$f(2) = 4 - 4 + 3 = 3$. Wartość 2 funkcja przyjmuje dla $x = 1$, czyli poza przedziałem.'
+
+tasks:
+  - id: quadratic-optimization-01
+    level: 1
+    question: 'Jaka jest największa wartość funkcji $f(x) = -(x - 4)^2 + 9$?'
+    answer: '$9$'
+    wrong:
+      - '$4$'
+      - '$-9$'
+      - '$-7$'
+    explanation: 'Kwadrat z minusem jest najwyżej zerem, a dzieje się to dla $x = 4$. Zostaje 9.'
+
+  - id: quadratic-optimization-02
+    level: 1
+    question: 'Dla jakiego $x$ funkcja $f(x) = x^2 + 10x + 3$ przyjmuje najmniejszą wartość?'
+    answer: '$-5$'
+    wrong:
+      - '$5$'
+      - '$-10$'
+      - '$-22$'
+    explanation: '$p = \frac{-10}{2} = -5$. Liczba $-22$ to sama najmniejsza wartość, a nie argument.'
+
+  - id: quadratic-optimization-03
+    level: 1
+    question: 'Która funkcja ma największą wartość?'
+    answer: '$f(x) = -2x^2 + 3x$'
+    wrong:
+      - '$f(x) = 2x^2 - 3x$'
+      - '$f(x) = 3x - 2$'
+      - '$f(x) = x^2 + 5$'
+    explanation: 'Tylko parabola z ramionami w dół ma najwyższy punkt. Pozostałe wykresy idą w górę bez końca.'
+
+  - id: quadratic-optimization-04
+    level: 1
+    question: 'Wysokość rakiety to $h(t) = at^2 + bt$. Startuje ona z ziemi i spada na ziemię po 6 sekundach. Kiedy jest najwyżej?'
+    answer: 'po 3 s'
+    wrong:
+      - 'po 2 s'
+      - 'po 4 s'
+      - 'po 6 s'
+    explanation: 'Miejsca zerowe to 0 i 6, a wierzchołek paraboli leży dokładnie w połowie między nimi.'
+
+  - id: quadratic-optimization-05
+    level: 1
+    question: 'Prostokąt ma obwód 20 m, a jeden z boków to $x$. Który wzór opisuje jego pole?'
+    answer: '$P(x) = x(10 - x)$'
+    wrong:
+      - '$P(x) = x(20 - x)$'
+      - '$P(x) = 2x(10 - x)$'
+      - '$P(x) = x(20 - 2x)$'
+    explanation: 'Oba boki razem mają połowę obwodu, czyli 10 m, więc drugi bok to $10 - x$.'
+
+  - id: quadratic-optimization-06
+    level: 2
+    question: 'Prostokąt ma obwód 20 m, a jeden z boków to $x$. Jakie wartości może przyjmować $x$?'
+    answer: '$x \in (0, 10)$'
+    wrong:
+      - '$x \in (0, 20)$'
+      - '$x \in (0, 5)$'
+      - '$x \in (0, \infty)$'
+    explanation: 'Oba boki muszą być dodatnie: $x > 0$ i $10 - x > 0$.'
+
+  - id: quadratic-optimization-07
+    level: 2
+    question: 'Jaka jest największa wartość funkcji $f(x) = x^2 - 4x + 2$ w przedziale $\langle 1, 5 \rangle$?'
+    answer: '$7$'
+    wrong:
+      - '$-2$'
+      - '$-1$'
+      - '$2$'
+    explanation: 'Ramiona idą w górę, więc największa wartość jest na końcu przedziału: $f(1) = -1$, a $f(5) = 7$.'
+
+  - id: quadratic-optimization-08
+    level: 2
+    question: 'Jaka jest najmniejsza wartość funkcji $f(x) = x^2 - 6x + 5$ w przedziale $\langle -1, 2 \rangle$?'
+    answer: '$-3$'
+    wrong:
+      - '$-4$'
+      - '$12$'
+      - '$5$'
+    explanation: 'Wierzchołek ma $p = 3$, więc leży poza przedziałem. Liczymy końce: $f(-1) = 12$ i $f(2) = -3$.'
+
+  - id: quadratic-optimization-09
+    level: 2
+    question: 'Suma dwóch liczb to 14. Jaki może być ich największy iloczyn?'
+    answer: '$49$'
+    wrong:
+      - '$48$'
+      - '$196$'
+      - '$45$'
+    explanation: '$x(14 - x)$ jest największe w połowie między 0 a 14, czyli dla $x = 7$.'
+
+  - id: quadratic-optimization-10
+    level: 2
+    question: 'Piłka leci na wysokości $h(t) = 20t - 5t^2$ metrów po $t$ sekundach. Na jaką największą wysokość się wzniesie?'
+    answer: '20 m'
+    wrong:
+      - '15 m'
+      - '40 m'
+      - '25 m'
+    explanation: '$h(t) = 5t(4 - t)$, więc maksimum jest po 2 sekundach: $h(2) = 40 - 20 = 20$ m.'
+
+  - id: quadratic-optimization-11
+    level: 2
+    question: 'Suma dwóch liczb to 10. Jaka może być najmniejsza suma ich kwadratów?'
+    answer: '$50$'
+    wrong:
+      - '$52$'
+      - '$100$'
+      - '$25$'
+    explanation: '$x^2 + (10 - x)^2 = 2x^2 - 20x + 100$ ma minimum dla $x = 5$: $25 + 25 = 50$.'
+
+  - id: quadratic-optimization-12
+    level: 2
+    question: 'Suma przyprostokątnych trójkąta prostokątnego to 12 cm. Jakie może być jego największe pole?'
+    answer: '18 cm²'
+    wrong:
+      - '36 cm²'
+      - '16 cm²'
+      - '24 cm²'
+    explanation: '$P(x) = \frac{x(12 - x)}{2}$ jest największe dla $x = 6$: $\frac{6 \cdot 6}{2} = 18$ cm².'
+
+  - id: quadratic-optimization-13
+    level: 2
+    question: 'Jaka jest największa wartość funkcji $f(x) = -x^2 + 7x$, jeśli $x$ musi być liczbą całkowitą?'
+    answer: '$12$'
+    wrong:
+      - '$12{,}25$'
+      - '$10$'
+      - '$14$'
+    explanation: 'Wierzchołek ma $p = 3{,}5$, a najbliższe liczby całkowite to 3 i 4: $f(3) = f(4) = 12$.'
+
+  - id: quadratic-optimization-14
+    level: 2
+    question: 'Ktoś szukał największej wartości $f(x) = -x^2 + 4x$ w przedziale $\langle 0, 1 \rangle$ i podał 4. Jaki jest poprawny wynik?'
+    answer: '$3$'
+    wrong:
+      - '$0$'
+      - '$1$'
+      - '$2$'
+    explanation: 'Wartość 4 jest w wierzchołku dla $x = 2$, czyli poza przedziałem. Na końcach $f(0) = 0$ i $f(1) = 3$.'
+
+  - id: quadratic-optimization-15
+    level: 2
+    question: 'Koszt wyprodukowania jednej części przy $x$ maszynach to $K(x) = x^2 - 40x + 900$ zł. Jaki jest najniższy koszt?'
+    answer: '500 zł'
+    wrong:
+      - '900 zł'
+      - '100 zł'
+      - '400 zł'
+    explanation: 'Minimum jest dla $x = 20$: $400 - 800 + 900 = 500$ zł.'
+
+  - id: quadratic-optimization-16
+    level: 2
+    question: 'Sklep sprzedaje 100 kubków dziennie po 10 zł. Każda obniżka o 1 zł zwiększa sprzedaż o 20 sztuk. Który wzór podaje przychód po obniżce o $x$ zł?'
+    answer: '$(10 - x)(100 + 20x)$'
+    wrong:
+      - '$(10 - x)(100 - 20x)$'
+      - '$(10 + x)(100 + 20x)$'
+      - '$10 \cdot (100 + 20x)$'
+    explanation: 'Przychód to cena razy liczba sztuk. Cena spada o $x$, a sprzedaż rośnie o $20x$.'
+
+  - id: quadratic-optimization-17
+    level: 3
+    question: 'Prostokąt ma dwa boki na przyprostokątnych trójkąta o długościach 6 i 8, a jeden wierzchołek na przeciwprostokątnej. Jakie może mieć największe pole?'
+    answer: '$12$'
+    wrong:
+      - '$24$'
+      - '$10$'
+      - '$16$'
+    explanation: 'Z podobieństwa trójkątów drugi bok to $8 - \frac{4}{3}x$. Pole $x\left(8 - \frac{4}{3}x\right)$ jest największe dla $x = 3$: $3 \cdot 4 = 12$.'
+
+  - id: quadratic-optimization-18
+    level: 3
+    question: 'Drut o długości 40 cm rozcięto na dwie części i z każdej zgięto kwadrat. Jaka może być najmniejsza suma pól tych kwadratów?'
+    answer: '50 cm²'
+    wrong:
+      - '100 cm²'
+      - '25 cm²'
+      - '52 cm²'
+    explanation: '$\left(\frac{x}{4}\right)^2 + \left(\frac{40 - x}{4}\right)^2$ ma minimum dla $x = 20$. Oba kwadraty mają bok 5 cm, więc suma to 50 cm².'
+
+  - id: quadratic-optimization-19
+    level: 3
+    question: 'Z 60 m siatki trzeba ogrodzić prostokątny wybieg i przedzielić go w środku siatką równoległą do jednego z boków. Jakie może mieć największe pole?'
+    answer: '150 m²'
+    wrong:
+      - '225 m²'
+      - '144 m²'
+      - '200 m²'
+    explanation: 'Są 3 odcinki długości $y$ i 2 długości $x$: $2x + 3y = 60$. $P = y \cdot \frac{60 - 3y}{2}$ jest największe dla $y = 10$, wtedy $x = 15$.'
+
+  - id: quadratic-optimization-20
+    level: 3
+    question: 'Funkcja $f(x) = x^2 - 8x + c$ ma w przedziale $\langle 1, 6 \rangle$ najmniejszą wartość 3. Ile wynosi $c$?'
+    answer: '$19$'
+    wrong:
+      - '$10$'
+      - '$15$'
+      - '$3$'
+    explanation: 'Wierzchołek $p = 4$ należy do przedziału, więc $f(4) = 16 - 32 + c = 3$ i $c = 19$. Wynik 10 to użycie końca przedziału.'
+
+  - id: quadratic-optimization-21
+    level: 1
+    question: 'Na trzy boki wybiegu przy murze zużyto 20 m siatki. Który wzór podaje pole wybiegu?'
+    figure:
+      alt: 'Widok z góry: prostokątny wybieg, którego górny bok to mur. Dwa boki prostopadłe do muru mają długość x'
+      box: [-1.5, 0, 10.5, 5.6]
+      draw:
+        - { area: [[0, 4.6], [9, 4.6], [9, 5.2], [0, 5.2]], tone: muted }
+        - { line: [[1.5, 4.6], [1.5, 0.5], [7.5, 0.5], [7.5, 4.6]], tone: accent }
+        - { text: [4.5, 4.9], is: 'mur' }
+        - { text: [1, 2.5], is: 'x' }
+        - { text: [8, 2.5], is: 'x' }
+        - { text: [4.5, 2.6], is: 'wybieg' }
+    answer: '$P(x) = x(20 - 2x)$'
+    wrong: ['$P(x) = x(20 - x)$', '$P(x) = x(10 - x)$', '$P(x) = 2x(20 - x)$']
+    explanation: 'Na dwa boki $x$ idzie $2x$ siatki, więc trzeci ma $20 - 2x$. Wzór $x(10 - x)$ dotyczy siatki z czterech stron.'
+
+  - id: quadratic-optimization-22
+    level: 2
+    question: 'Prostokąt ma dwa boki na osiach, a punkt $P$ porusza się po narysowanym odcinku. Jakie może być największe pole prostokąta?'
+    figure:
+      alt: 'Odcinek łączy punkty (0, 4) i (8, 0). Prostokąt ma jeden wierzchołek w początku układu, a przeciwległy P na tym odcinku'
+      box: [0, 0, 9, 5]
+      axes: [x, 'y']
+      draw:
+        - { area: [[0, 0], [2, 0], [2, 3], [0, 3]] }
+        - { line: [[0, 4], [8, 0]], tone: accent }
+        - { dot: [2, 3], is: 'P' }
+    answer: '$8$'
+    wrong: ['$16$', '$6$', '$4$']
+    explanation: '$P = (x, 4 - \frac{1}{2}x)$, więc pole to $4x - \frac{1}{2}x^2$. Największe jest dla $x = 4$: $4 \cdot 2 = 8$. Liczba 6 to pole z rysunku.'
+
+  - id: quadratic-optimization-23
+    level: 3
+    question: 'Prostopadłościan ma jedną krawędź 4, a trzy krawędzie wychodzące z jednego wierzchołka mają razem 14. Jakie może mieć największe pole powierzchni?'
+    answer: '130'
+    wrong: ['65', '105', '120']
+    explanation: 'Pozostałe krawędzie to $x$ i $10 - x$. Pole: $2(4x + 4(10 - x) + x(10 - x)) = -2x^2 + 20x + 80$. Największe jest dla $x = 5$ i równa się 130.'
+
+generators:
+  - id: quadratic-optimization-max-rectangle-area
+    params: { k: [3, 20] }
+    compute: { o: 4*k, s: 2*k, w: k*k }
+    question: 'Z siatki o długości **<o> m** ogrodzono prostokątny ogródek. Jakie może mieć największe pole?'
+    answer: w
+    wrong: [w - 1, 2*w, 4*w, w + k, s*o]
+    option: '<value> m²'
+    explanation: 'Boki to $x$ i $<s> - x$. Pole $x(<s> - x)$ jest największe w połowie między 0 a $<s>$, czyli dla $x = <k>$: $<k>^2 = <w>$ m².'
+
+  - id: quadratic-optimization-max-area-by-wall
+    params: { k: [3, 20] }
+    compute: { o: 4*k, x: k, s: 2*k, kk: k*k, w: 2*kk }
+    question: 'Prostokątny ogródek przylega do muru, więc siatka jest potrzebna tylko z trzech stron. Siatka ma **<o> m**. Jakie może być największe pole ogródka?'
+    answer: w
+    wrong: [kk, 2*w, w - k, w + k, 4*w]
+    option: '<value> m²'
+    explanation: 'Boki to $x$ i $<o> - 2x$. Pole $x(<o> - 2x)$ ma miejsca zerowe 0 i $<s>$, więc maksimum jest dla $x = <k>$: $<k> \cdot <s> = <w>$ m².'
+
+  - id: quadratic-optimization-parabola-maximum-value
+    params: { p: [2, 9], c: [1, 12] }
+    compute: { b: 2*p, pp: p*p, bp: b*p, w: pp + c }
+    question: 'Jaka jest największa wartość funkcji $f(x) = -x^2 + <b>x + <c>$?'
+    answer: w
+    wrong: [p, c, pp, bp + pp + c, w - 2*c, w + p]
+    option: '$<value>$'
+    explanation: 'Wierzchołek ma $p = \frac{-<b>}{-2} = <p>$. Wartość: $f(<p>) = -<pp> + <bp> + <c> = <w>$.'
+
+  - id: quadratic-optimization-best-ticket-price
+    params: { a: [10, 30], x: [1, 8], m: [2, 6] }
+    compute: { s: a + 2*x, n: m*s, w: a + x }
+    question: 'Przy cenie biletu **<a> zł** liczba sprzedanych biletów to **<n>**. Każda podwyżka o 1 zł zmniejsza ją o **<m>**. Jaka cena daje największy przychód?'
+    answer: w
+    wrong: [s, x, w + 1, w - 1, a, w + 2]
+    option: '<value> zł'
+    explanation: 'Przychód po podwyżce o $x$ zł to $(<a> + x)(<n> - <m>x)$. Miejsca zerowe to $-<a>$ i $<s>$, a w połowie leży $x = <x>$, czyli cena $<w>$ zł.'
+
+  - id: quadratic-optimization-graph-min-on-interval
+    variants:
+      - { u: 1, v: 2, o: 1, t: 1 }
+      - { u: -2, v: -1, o: 1, t: -1 }
+      - { u: -1, v: 2, o: 0, t: 0 }
+      - { u: -2, v: 1, o: 0, t: 0 }
+    params: { p: [-2, 2], q: [-2, 1] }
+    compute: { l: p + u, r: p + v, w: q + o, z: p + t }
+    question: 'Na rysunku jest wykres funkcji $f$. Jaka jest jej **najmniejsza** wartość w przedziale $\langle <l>, <r>\rangle$?'
+    figure:
+      alt: 'Parabola z ramionami w górę i wierzchołkiem w punkcie (<p>, <q>)'
+      box: [-6, -3, 6, 6]
+      axes: [x, 'y']
+      draw:
+        - { plot: '(x - <p>)*(x - <p>) + <q>' }
+    answer: w
+    wrong: [q + 1 - o, q + 4, l, r, q + 2]
+    option: '$<value>$'
+    explanation: 'W tym przedziale wykres jest najniżej dla $x = <z>$, na wysokości $<w>$. Wierzchołek liczy się tylko wtedy, gdy leży w przedziale.'

@@ -1,0 +1,37 @@
+title: Informatyka
+color: '#1f5fa6'
+icon: 🤖
+stages:
+  - name: Klasy 4-6
+    topics:
+      - step-by-step
+      - visual-programming
+      - computer-and-network
+      - online-collaboration
+      - online-safety
+  - name: Klasy 7-8
+    topics:
+      - basics
+      - algorithms
+      - programming
+      - spreadsheets-documents
+      - networks-multimedia
+      - information-licences
+  - name: 'Liceum i technikum: zakres podstawowy'
+    topics:
+      - computational-thinking
+      - programming-apps
+      - systems-internet
+      - it-society
+      - data-security
+  - name: 'Liceum i technikum: rozszerzenie i matura'
+    advanced: true
+    topics:
+      - algorithm-techniques
+      - recursion-complexity
+      - classic-algorithms
+      - data-structures
+      - number-systems
+      - databases-sheets
+      - compression-protocols
+      - cryptography

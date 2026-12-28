@@ -1,0 +1,403 @@
+title: Liczby całkowite
+description: Liczby ujemne, oś liczbowa, wartość bezwzględna.
+icon: 🌡️
+requires:
+  - natural-numbers
+
+examples:
+  - title: Dodawanie na osi
+    for: [integers-below-zero, integers-both-minus]
+    problem: 'Oblicz: $-3 + 8$'
+    steps:
+      - Stajemy na osi w punkcie $-3$. Dodawanie liczby dodatniej to ruch w prawo.
+      - 'Po 3 krokach jesteśmy w zerze, zostaje 5 kroków: $-3 + 8 = 5$.'
+    try:
+      problem: 'Oblicz: $-6 + 2$'
+      steps:
+        - Stajemy w punkcie $-6$.
+        - 'Robimy 2 kroki w prawo: $-6 + 2 = \boxed{?}$'
+      answer: $-4$
+      wrong:
+        - $-8$
+        - $4$
+        - $8$
+      explanation: Dwa kroki nie wystarczą, żeby dojść do zera, więc wynik jest ujemny.
+
+  - title: Różnica temperatur
+    for: [integers-22, integers-warming]
+    problem: W nocy było $-5$ °C, a w dzień $8$ °C. O ile stopni się ociepliło?
+    steps:
+      - Od $-5$ do $0$ jest 5 stopni.
+      - Od $0$ do $8$ jest 8 stopni, razem $5 + 8 = 13$.
+    try:
+      problem: Rano było $-6$ °C, a w południe $5$ °C. O ile stopni się ociepliło?
+      steps:
+        - Od $-6$ do $0$ jest 6 stopni.
+        - 'Dodajemy drogę od $0$ do $5$: $6 + 5 = \boxed{?}$'
+      answer: '11'
+      wrong:
+        - '1'
+        - '10'
+        - '12'
+      explanation: Liczby leżą po dwóch stronach zera, więc odległości dodajemy. Wynik 1 daje odejmowanie.
+
+tasks:
+  - id: integers-01
+    level: 1
+    question: Która z tych liczb jest najmniejsza?
+    answer: $-12$
+    wrong:
+      - $-2$
+      - $-9$
+      - $1$
+    explanation: Na osi najdalej w lewo leży $-12$. Wśród liczb ujemnych mniejsza jest ta, która leży dalej od zera.
+
+  - id: integers-02
+    level: 1
+    question: Winda rusza z poziomu $-2$ i jedzie 5 pięter w górę. Na jakim poziomie się zatrzyma?
+    answer: $3$
+    wrong:
+      - $2$
+      - $7$
+      - $-7$
+    explanation: $-2 + 5 = 3$. Dwa piętra prowadzą do poziomu 0, a trzy kolejne do poziomu 3.
+
+  - id: integers-03
+    level: 1
+    question: 'Oblicz: $|-8| + |3|$'
+    answer: $11$
+    wrong:
+      - $5$
+      - $-5$
+      - $-11$
+    explanation: 'Wartość bezwzględna to odległość od zera, więc nie jest ujemna: $8 + 3 = 11$.'
+
+  - id: integers-04
+    level: 1
+    question: Na koncie było 15 zł, a bank pobrał opłatę 22 zł. Jakie jest teraz saldo?
+    answer: $-7$ zł
+    wrong:
+      - $7$ zł
+      - $-37$ zł
+      - $37$ zł
+    explanation: $15 - 22 = -7$. Ujemne saldo oznacza dług wobec banku.
+
+  - id: integers-05
+    level: 1
+    question: W której parze pierwsza liczba jest większa od drugiej?
+    answer: $-5$ i $-8$
+    wrong:
+      - $-7$ i $-2$
+      - $-4$ i $0$
+      - $-9$ i $3$
+    explanation: $-5$ leży na osi na prawo od $-8$, więc jest większe.
+
+  - id: integers-06
+    level: 1
+    question: Która sytuacja pasuje do liczby $-400$?
+    answer: Dolina leży 400 m poniżej poziomu morza
+    wrong:
+      - Balon wzniósł się 400 m nad ziemię
+      - Droga do szkoły ma dokładnie 400 m
+      - Na konto wpłynęło 400 zł od babci
+    explanation: Miejsca poniżej poziomu morza opisujemy liczbami ujemnymi, a poziom morza to 0.
+
+  - id: integers-07
+    level: 1
+    question: Czy suma dwóch liczb ujemnych jest zawsze ujemna?
+    answer: true
+    explanation: Startujesz na lewo od zera i idziesz dalej w lewo, na przykład $-2 + (-3) = -5$.
+
+  - id: integers-23
+    level: 2
+    question: 'Jaka jest średnia liczb $-3$, $5$ i $-8$?'
+    answer: '$-2$'
+    wrong:
+      - '$2$'
+      - '$-6$'
+      - '$-5$'
+    explanation: 'Suma to $-6$, a $-6 : 3 = -2$.'
+
+  - id: integers-09
+    level: 2
+    question: Która para liczb ma taką samą wartość bezwzględną?
+    answer: $-6$ i $6$
+    wrong:
+      - $-6$ i $0$
+      - $-6$ i $-7$
+      - $-6$ i $-60$
+    explanation: Obie liczby leżą w odległości 6 od zera, tylko po przeciwnych stronach.
+
+  - id: integers-24
+    level: 2
+    question: 'Które działanie ma wynik dodatni?'
+    answer: '$-3 - (-8)$'
+    wrong:
+      - '$-8 - (-3)$'
+      - '$-3 - 8$'
+      - '$3 - 8$'
+    explanation: 'Odjęcie liczby ujemnej to dodanie przeciwnej: $-3 + 8 = 5$. Pozostałe wyniki to $-5$, $-11$ i $-5$.'
+
+  - id: integers-25
+    level: 2
+    question: 'Iloczyn trzech liczb jest ujemny. Ile z nich może być ujemnych?'
+    answer: 'jedna albo trzy'
+    wrong:
+      - 'tylko jedna'
+      - 'tylko trzy'
+      - 'żadna albo dwie'
+    explanation: 'Dwa minusy dają razem plus, więc iloczyn jest ujemny przy nieparzystej liczbie minusów.'
+
+  - id: integers-12
+    level: 2
+    question: 'Oblicz: $-24 : 6$'
+    answer: $-4$
+    wrong:
+      - $4$
+      - $-18$
+      - $-30$
+    explanation: 'Gdy liczby mają różne znaki, iloraz jest ujemny. Sprawdzenie: $-4 \cdot 6 = -24$.'
+
+  - id: integers-13
+    level: 2
+    question: Ile liczb całkowitych leży między $-3$ a $2$, jeśli tych dwóch liczb nie liczysz?
+    answer: '4'
+    wrong:
+      - '3'
+      - '5'
+      - '6'
+    explanation: To $-2$, $-1$, $0$ i $1$. Łatwo zapomnieć o zerze.
+
+  - id: integers-14
+    level: 2
+    question: Czy z dwóch liczb zawsze większa jest ta, która ma większą wartość bezwzględną?
+    answer: false
+    explanation: $|-10|$ jest większe od $|2|$, a jednak $-10$ jest mniejsze od $2$.
+
+  - id: integers-15
+    level: 2
+    question: Nurek jest na poziomie $-18$ m. Wynurza się o 7 m, a potem schodzi o 4 m. Na jakim jest poziomie?
+    answer: $-15$ m
+    wrong:
+      - $-21$ m
+      - $-29$ m
+      - $-7$ m
+    explanation: $-18 + 7 = -11$, a potem $-11 - 4 = -15$.
+
+  - id: integers-16
+    level: 2
+    question: Do jakiej liczby trzeba dodać 6, żeby otrzymać $-2$?
+    answer: $-8$
+    wrong:
+      - $-4$
+      - $4$
+      - $8$
+    explanation: 'Cofamy się o 6 od $-2$: $-2 - 6 = -8$. Sprawdzenie: $-8 + 6 = -2$.'
+
+  - id: integers-17
+    level: 3
+    question: Dwa punkty na osi liczbowej leżą w tej samej odległości od $-1$. Jeden to $-6$. Jaki jest drugi?
+    answer: $4$
+    wrong:
+      - $5$
+      - $6$
+      - $7$
+    explanation: 'Od $-6$ do $-1$ jest 5 kroków. Tyle samo idziemy w prawo: $-1 + 5 = 4$. Wynik $6$ byłby dobry dla odległości od zera.'
+
+  - id: integers-18
+    level: 3
+    question: 'Oblicz: $5 - 3 \cdot (-4)$'
+    answer: $17$
+    wrong:
+      - $-7$
+      - $-8$
+      - $-17$
+    explanation: 'Najpierw mnożenie: $3 \cdot (-4) = -12$. Potem $5 - (-12) = 5 + 12 = 17$.'
+
+  - id: integers-19
+    level: 3
+    question: 'Oblicz: $-2 \cdot (-3) \cdot (-5)$'
+    answer: $-30$
+    wrong:
+      - $30$
+      - $-10$
+      - $10$
+    explanation: $-2 \cdot (-3) = 6$, a $6 \cdot (-5) = -30$. Trzy minusy dają wynik ujemny.
+
+  - id: integers-20
+    level: 3
+    question: Suma dwóch liczb to $-2$, a ich iloczyn to $-15$. Jakie to liczby?
+    answer: $-5$ i $3$
+    wrong:
+      - $-3$ i $5$
+      - $-5$ i $-3$
+      - $-15$ i $1$
+    explanation: $-5 + 3 = -2$ oraz $-5 \cdot 3 = -15$. Para $-3$ i $5$ ma dobry iloczyn, ale suma to $2$.
+
+  - id: integers-21
+    level: 1
+    question: 'Jaką temperaturę pokazuje termometr?'
+    figure:
+      alt: 'Pionowa skala termometru z kreskami w równych odstępach. Od 0 do 10 jest 5 odstępów, a słupek kończy się 3 kreski poniżej zera'
+      box: [-6, -5.6, 6, 5.6]
+      ratio: 0.62
+      draw:
+        - { line: [[-0.45, -5.4], [0.45, -5.4], [0.45, 5.5], [-0.45, 5.5], [-0.45, -5.4]] }
+        - { area: [[-0.45, -5.4], [0.45, -5.4], [0.45, -3], [-0.45, -3]], tone: accent }
+        - { line: [[0.45, -5], [1.4, -5]] }
+        - { line: [[0.45, -4], [1, -4]] }
+        - { line: [[0.45, -3], [1, -3]] }
+        - { line: [[0.45, -2], [1, -2]] }
+        - { line: [[0.45, -1], [1, -1]] }
+        - { line: [[0.45, 0], [1.4, 0]] }
+        - { line: [[0.45, 1], [1, 1]] }
+        - { line: [[0.45, 2], [1, 2]] }
+        - { line: [[0.45, 3], [1, 3]] }
+        - { line: [[0.45, 4], [1, 4]] }
+        - { line: [[0.45, 5], [1.4, 5]] }
+        - { text: [2.3, 5], is: '10' }
+        - { text: [2.3, 0], is: '0' }
+        - { text: [2.5, -5], is: '−10' }
+        - { text: [-1.4, 5], is: '°C' }
+    answer: '$-6$ °C'
+    wrong: ['$-3$ °C', '$-4$ °C', '$6$ °C']
+    explanation: 'Między 0 a 10 jest 5 odstępów, więc jeden to 2 °C. Słupek kończy się 3 kreski poniżej zera: $-6$ °C.'
+
+  - id: integers-22
+    level: 2
+    question: 'O ile stopni wzrosła temperatura między 4:00 a 12:00?'
+    figure:
+      alt: 'Wykres temperatury: o 0 było minus 3 stopnie, o 4 minus 6, o 8 minus 2, o 12 było 3, o 16 było 4, o 20 było 1'
+      box: [0, -7, 20, 5]
+      ratio: 0.62
+      axes: [godzina, '°C']
+      step: [4, 1]
+      draw:
+        - { line: [[0, -3], [4, -6], [8, -2], [12, 3], [16, 4], [20, 1]], tone: accent }
+    answer: '9'
+    wrong: ['3', '6', '12']
+    explanation: 'O 4:00 było $-6$ °C, a o 12:00 było 3 °C. Różnica to $3 - (-6) = 9$.'
+
+  - id: integers-26
+    level: 2
+    question: 'W Ełku, Pile, Gdyni i Łodzi zmierzono −7, −4, −3 i −1 °C. W Ełku było o 6 °C cieplej niż w Pile, a w Gdyni zimniej niż w Łodzi. Ile było w Gdyni?'
+    answer: '−4 °C'
+    wrong: ['−7 °C', '−3 °C', '−1 °C']
+    explanation: 'O 6 różnią się tylko −7 i −1, więc w Pile było −7, a w Ełku −1. Zostają −4 i −3, a zimniejsza jest −4.'
+
+  - id: integers-27
+    level: 2
+    question: 'Do jakiej liczby dodano $-6$, jeśli wyszło $-2{,}5$?'
+    answer: '$3{,}5$'
+    wrong: ['$-3{,}5$', '$8{,}5$', '$-8{,}5$']
+    explanation: 'Cofamy dodawanie: $-2{,}5 - (-6) = -2{,}5 + 6 = 3{,}5$.'
+
+  - id: integers-28
+    level: 2
+    question: 'Które działanie ma **najmniejszy** wynik?'
+    answer: '$-4{,}2 : 0{,}6$'
+    wrong: ['$-9{,}5 + 3$', '$-1{,}1 \cdot 6$', '$-2{,}4 - 4{,}4$']
+    explanation: 'Wyniki to kolejno: −7; −6,5; −6,6; −6,8. Wśród liczb ujemnych najmniejsza leży najdalej od zera.'
+
+generators:
+  - id: integers-warming
+    params: { b: [ 1, 12 ], d: [ 1, 10 ] }
+    compute: { a: b + d, w: a + b }
+    question: Rano było $-<a>$ °C, a w południe $<b>$ °C. O ile stopni się ociepliło?
+    answer: w
+    wrong: [ d, a, w + 1, w - 1, w + 10 ]
+    option: $<value>$
+    explanation: Od $-<a>$ do $0$ jest $<a>$, a od $0$ do $<b>$ jeszcze $<b>$. Razem $<a> + <b> = <w>$.
+
+  - id: integers-below-zero
+    params: { a: [ 1, 20 ], d: [ 1, 20 ] }
+    compute: { b: a + d, w: 0 - d }
+    question: 'Oblicz: $<a> - <b>$'
+    answer: w
+    wrong: [ d, a + b, 0 - a - b, w - 1, w - 10 ]
+    option: $<value>$
+    explanation: Odejmujemy więcej, niż mamy. Brakuje $<b> - <a> = <d>$, więc wynik to $<w>$.
+
+  - id: integers-both-minus
+    params: { a: [ 1, 20 ], b: [ 1, 20 ] }
+    compute: { s: a + b, w: 0 - s }
+    question: 'Oblicz: $-<a> - <b>$'
+    answer: w
+    wrong: [ s, b - a, a - b, w + 1, w - 1 ]
+    option: $<value>$
+    explanation: 'Od $-<a>$ idziemy w lewo, czyli dalej od zera: $-(<a> + <b>) = <w>$.'
+
+  - id: integers-product
+    params: { a: [ 2, 12 ], b: [ 2, 9 ] }
+    compute: { w: a*b }
+    question: 'Oblicz: $-<a> \cdot (-<b>)$'
+    answer: w
+    wrong: [ 0 - w, 0 - a - b, a + b, w + a, w - b ]
+    option: $<value>$
+    explanation: Iloczyn dwóch liczb ujemnych jest dodatni, więc wynik to $<w>$.
+
+  - id: integers-axis-figure
+    params: { m: [2, 5], i: [1, 4] }
+    variants:
+      - { s: 3 }
+      - { s: 4 }
+      - { s: 5 }
+      - { s: 10 }
+      - { s: 20 }
+      - { s: 25 }
+      - { s: 50 }
+    compute: { z: 5*s, w: '-m*s', a: m*s }
+    question: 'Jaką liczbę oznacza punkt $P$ na osi?'
+    figure:
+      alt: 'Oś z równo rozłożonymi kreskami. Od 0 do <z> jest 5 odstępów, a punkt P leży na lewo od zera. Liczba odstępów między nimi: <m>'
+      box: [-5.6, -1.2, 5.8, 1.1]
+      draw:
+        - { line: [[-5.6, 0], [5.8, 0]], arrow: true }
+        - { line: [[-5, -0.28], [-5, 0.28]] }
+        - { line: [[-4, -0.28], [-4, 0.28]] }
+        - { line: [[-3, -0.28], [-3, 0.28]] }
+        - { line: [[-2, -0.28], [-2, 0.28]] }
+        - { line: [[-1, -0.28], [-1, 0.28]] }
+        - { line: [[0, -0.28], [0, 0.28]] }
+        - { line: [[1, -0.28], [1, 0.28]] }
+        - { line: [[2, -0.28], [2, 0.28]] }
+        - { line: [[3, -0.28], [3, 0.28]] }
+        - { line: [[4, -0.28], [4, 0.28]] }
+        - { line: [[5, -0.28], [5, 0.28]] }
+        - { text: [0, -0.8], is: '0' }
+        - { text: [5, -0.8], is: '<z>' }
+        - { dot: ['-m', 0], is: P, tone: accent }
+    answer: w
+    wrong: [a, w - s, w + s, '-m', '-(5 - m)*s']
+    option: '$<value>$'
+    explanation: 'Jeden odstęp to $<z> : 5 = <s>$. Punkt $P$ leży na lewo od zera, a odstępów jest $<m>$: $-<m> \cdot <s> = -<a>$.'
+
+  - id: integers-distance-figure
+    params: { a: [1, 5], b: [1, 5] }
+    require: a - b
+    compute: { w: a + b }
+    question: 'Jaka jest odległość między punktami $A$ i $B$?'
+    figure:
+      alt: 'Oś liczbowa z kreskami co 1. Punkt A leży na lewo od zera, o tyle kresek: <a>. Punkt B leży na prawo, o tyle kresek: <b>'
+      box: [-5.6, -1.2, 5.8, 1.1]
+      draw:
+        - { line: [[-5.6, 0], [5.8, 0]], arrow: true }
+        - { line: [[-5, -0.28], [-5, 0.28]] }
+        - { line: [[-4, -0.28], [-4, 0.28]] }
+        - { line: [[-3, -0.28], [-3, 0.28]] }
+        - { line: [[-2, -0.28], [-2, 0.28]] }
+        - { line: [[-1, -0.28], [-1, 0.28]] }
+        - { line: [[0, -0.28], [0, 0.28]] }
+        - { line: [[1, -0.28], [1, 0.28]] }
+        - { line: [[2, -0.28], [2, 0.28]] }
+        - { line: [[3, -0.28], [3, 0.28]] }
+        - { line: [[4, -0.28], [4, 0.28]] }
+        - { line: [[5, -0.28], [5, 0.28]] }
+        - { text: [0, -0.8], is: '0' }
+        - { text: [1, -0.8], is: '1' }
+        - { dot: ['-a', 0], is: A, tone: accent }
+        - { dot: [b, 0], is: B, tone: accent }
+    answer: w
+    wrong: [w + 1, w - 1, sqrt((a - b)*(a - b)), w + 2]
+    option: '$<value>$'
+    explanation: 'Od $-<a>$ do zera jest $<a>$, a od zera do $<b>$ jest $<b>$. Razem $<a> + <b> = <w>$. Liczymy odstępy, a nie kreski.'

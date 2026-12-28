@@ -1,0 +1,296 @@
+title: Struktura białek
+description: Poziomy budowy, siły utrzymujące kształt, reakcje biuretowa i ksantoproteinowa.
+icon: 🧶
+requires: [amines-peptides, proteins-sugars]
+
+examples:
+  - title: Jaka siła łączy reszty boczne
+    for: [protein-structure-05, protein-structure-13, protein-structure-19]
+    problem: 'W białku obok siebie leżą reszty boczne $-(CH_2)_4NH_3^+$ i $-CH_2COO^-$. Co je łączy?'
+    steps:
+      - Szukamy ładunków, grup polarnych, siarki i łańcuchów niepolarnych.
+      - Tu są ładunki o przeciwnych znakach, więc działa wiązanie jonowe.
+      - 'Dwie grupy $-CH_2SH$ dałyby mostek disiarczkowy, a dwie grupy węglowodorowe oddziaływanie hydrofobowe.'
+    try:
+      problem: 'Obok siebie leżą reszty boczne $-CH_2OH$ i $-CH_2CONH_2$. Co je łączy?'
+      steps:
+        - Grupy są polarne, ale nie mają ładunku ani siarki.
+        - 'Mają atomy H przy O i N, więc powstaje wiązanie $\boxed{?}$'
+      answer: wodorowe
+      wrong: [jonowe, disiarczkowe, peptydowe]
+      explanation: 'Wiązanie jonowe wymaga ładunków, a mostek disiarczkowy dwóch grup $SH$.'
+
+  - title: Dwie próby naraz
+    for: [protein-structure-07, protein-structure-08, protein-structure-09]
+    problem: 'Tripeptyd Gly-Tyr-Ala zbadano reakcją biuretową i ksantoproteinową. Tyrozyna ma pierścień aromatyczny. Jakie będą wyniki?'
+    steps:
+      - 'Reakcja biuretowa wykrywa co najmniej 2 wiązania peptydowe. Tripeptyd ma 2, więc wynik jest dodatni.'
+      - 'Reakcja ksantoproteinowa wykrywa pierścień aromatyczny. Tyrozyna go ma, więc wynik też jest dodatni.'
+    try:
+      problem: 'Jaki wynik da tripeptyd Gly-Ala-Gly? Glicyna i alanina nie mają pierścienia.'
+      steps:
+        - 'Są 2 wiązania peptydowe i nie ma pierścienia aromatycznego.'
+        - 'Dodatnia będzie $\boxed{?}$'
+      answer: tylko biuretowa
+      wrong: [tylko ksantoproteinowa, biuretowa i ksantoproteinowa, żadna z tych dwóch]
+      explanation: 'Kwas azotowy(V) nitruje pierścienie. Bez pierścienia żółta barwa nie powstanie.'
+
+tasks:
+  - id: protein-structure-01
+    level: 1
+    question: 'Co utrzymuje kształt $\alpha$-helisy?'
+    answer: wiązania wodorowe
+    wrong: [wiązania estrowe, mostki disiarczkowe, wiązania jonowe]
+    explanation: 'Powstają między grupami C=O i N-H wiązań peptydowych, regularnie co kilka reszt.'
+
+  - id: protein-structure-02
+    level: 1
+    question: Mutacja zamieniła w łańcuchu białka jeden aminokwas na inny. Którą strukturę zmieniła bezpośrednio?
+    answer: pierwszorzędową
+    wrong: [drugorzędową, trzeciorzędową, czwartorzędową]
+    explanation: 'Struktura pierwszorzędowa to kolejność aminokwasów. Zmiana w niej może dopiero potem wpłynąć na pozostałe.'
+
+  - id: protein-structure-03
+    level: 1
+    question: Które reszty boczne mogą połączyć się mostkiem disiarczkowym?
+    answer: '$-CH_2SH$ i $-CH_2SH$'
+    wrong: ['$-CH_2OH$ i $-CH_2OH$', '$-CH_2SH$ i $-CH_2OH$', '$-CH_3$ i $-CH_2SCH_3$']
+    explanation: 'Dwie grupy $SH$ cysteiny utleniają się do $-S{-}S-$. To wiązanie kowalencyjne, mocniejsze niż wodorowe.'
+
+  - id: protein-structure-04
+    level: 2
+    question: Białko rozpuszczone w wodzie zwija się w kłębek. Gdzie znajdzie się większość niepolarnych reszt bocznych?
+    answer: wewnątrz, z dala od wody
+    wrong: ['na zewnątrz, w kontakcie z wodą', 'tylko na obu końcach łańcucha', 'równomiernie w całej cząsteczce']
+    explanation: 'Woda odpycha łańcuchy węglowodorowe, a na zewnątrz zostają reszty polarne i naładowane.'
+
+  - id: protein-structure-05
+    level: 2
+    question: 'Do białka dodano dużo soli kuchennej. Jony $Na^+$ i $Cl^-$ osłabiają przyciąganie między ładunkami reszt bocznych. Które pary to dotyczy?'
+    answer: '$-NH_3^+$ i $-COO^-$'
+    wrong: ['$-SH$ i $-SH$', '$-CH_3$ i $-CH_3$', '$-OH$ i $-OH$']
+    explanation: 'Tylko te grupy mają ładunki i tworzą wiązania jonowe. Pozostałe pary nie są jonami.'
+
+  - id: protein-structure-06
+    level: 2
+    question: Przy trwałej ondulacji włosy nasącza się reduktorem, układa na wałkach, a potem utrwala utleniaczem. Co pęka i powstaje na nowo?
+    answer: mostki disiarczkowe
+    wrong: [wiązania peptydowe, wiązania glikozydowe, wiązania estrowe]
+    explanation: 'Reduktor zamienia $-S{-}S-$ w dwie grupy $SH$, a utleniacz łączy je w nowych miejscach. Sekwencja białka się nie zmienia.'
+
+  - id: protein-structure-07
+    level: 2
+    question: 'Która reszta boczna odpowiada za żółtą barwę białka po dodaniu stężonego $HNO_3$?'
+    answer: '$-CH_2C_6H_4OH$'
+    wrong: ['$-CH_2SH$', '$-CH(CH_3)_2$', '$-(CH_2)_4NH_2$']
+    explanation: 'Kwas nitruje pierścień aromatyczny tyrozyny. Reszty bez pierścienia nie dają żółtych związków.'
+
+  - id: protein-structure-08
+    level: 3
+    question: 'Peptyd Gly-Val-Ala-Gly nie zawiera aminokwasów z pierścieniem. Jaki da wynik reakcji biuretowej (B) i ksantoproteinowej (K)?'
+    answer: B dodatni, K ujemny
+    wrong: ['B ujemny, K dodatni', 'B dodatni, K dodatni', 'B ujemny, K ujemny']
+    explanation: 'Trzy wiązania peptydowe wystarczą do fioletowej barwy z $Cu^{2+}$, ale nie ma czego nitrować.'
+
+  - id: protein-structure-09
+    level: 3
+    question: 'Dipeptyd Phe-Gly zawiera fenyloalaninę z pierścieniem aromatycznym. Wynik której próby odróżni go od tripeptydu Phe-Gly-Gly?'
+    answer: biuretowej
+    wrong: [ksantoproteinowej, Tollensa, jodowej ze skrobią]
+    explanation: 'Dipeptyd ma tylko jedno wiązanie peptydowe, więc nie da fioletowej barwy. Pierścień mają oba peptydy.'
+
+  - id: protein-structure-10
+    level: 1
+    question: Hemoglobina składa się z czterech łańcuchów ułożonych w jedną cząsteczkę. Który poziom budowy opisuje to ułożenie?
+    answer: struktura czwartorzędowa
+    wrong: [struktura pierwszorzędowa, struktura drugorzędowa, struktura trzeciorzędowa]
+    explanation: 'Struktura trzeciorzędowa opisuje kształt jednego łańcucha. Czwartorzędową mają tylko białka z kilku łańcuchów.'
+
+  - id: protein-structure-11
+    level: 2
+    question: 'Gdzie powstają wiązania wodorowe w $\alpha$-helisie?'
+    answer: w obrębie jednego skręconego łańcucha
+    wrong: [między dwoma równoległymi łańcuchami, między resztami bocznymi a wodą, między końcami dwóch różnych białek]
+    explanation: 'Grupa C=O łączy się z grupą N-H leżącą cztery reszty dalej. Fragmenty ułożone obok siebie tworzą $\beta$-harmonijkę.'
+
+  - id: protein-structure-12
+    level: 1
+    question: 'W jedwabiu rozciągnięte fragmenty łańcuchów leżą obok siebie i łączą je wiązania wodorowe. Jaka to struktura?'
+    answer: '$\beta$-harmonijka'
+    wrong: ['$\alpha$-helisa', 'podwójna helisa', 'kłębek trzeciorzędowy']
+    explanation: 'W $\alpha$-helisie łańcuch jest zwinięty jak sprężyna. Podwójna helisa to budowa DNA, a nie białka.'
+
+  - id: protein-structure-13
+    level: 3
+    question: 'Kwas dodany do białka zrywa wiązania jonowe między resztami bocznymi. Co się dzieje?'
+    answer: 'Grupy $-COO^-$ przyłączają protony'
+    wrong: ['Grupy $-NH_3^+$ oddają protony', 'Grupy $-SH$ łączą się w mostki', 'Grupy $-NH_2$ odłączają się od łańcucha']
+    explanation: 'Powstają grupy $COOH$ bez ładunku, więc znika przyciąganie z $NH_3^+$. Zasada działa na $NH_3^+$.'
+
+  - id: protein-structure-14
+    level: 3
+    question: Płyn z etanolem odkaża, bo denaturuje białka bakterii. Które oddziaływania w białku zaburza etanol?
+    answer: wodorowe i hydrofobowe
+    wrong: [peptydowe i hydrofobowe, disiarczkowe i peptydowe, tylko disiarczkowe]
+    explanation: 'Grupa $OH$ etanolu tworzy własne wiązania wodorowe, a część węglowodorowa wciska się między reszty niepolarne. Wiązania kowalencyjne zostają.'
+
+  - id: protein-structure-15
+    level: 2
+    question: 'Włosy ogrzane z $NaOH$ i solą ołowiu(II) czernieją, bo powstaje $PbS$. Co to mówi o białku włosów?'
+    answer: Zawiera dużo cysteiny
+    wrong: [Zawiera dużo glicyny, Zawiera pierścienie aromatyczne, Zawiera tylko wiązania wodorowe]
+    explanation: 'Siarka w czarnym osadzie pochodzi z reszt $-CH_2SH$ i mostków disiarczkowych. Dlatego keratyna jest tak wytrzymała.'
+
+  - id: protein-structure-16
+    level: 2
+    question: 'Białko ogrzane ze stężonym $NaOH$ wydziela gaz, od którego wilgotny papierek uniwersalny niebieszczeje. Który pierwiastek w białku to potwierdza?'
+    answer: azot
+    wrong: [siarkę, węgiel, tlen]
+    explanation: 'Zasadowy gaz to amoniak $NH_3$. Siarkę wykrywa się solami ołowiu(II).'
+
+  - id: protein-structure-17
+    level: 2
+    question: Enzym po ogrzaniu przestał działać, choć jego sekwencja się nie zmieniła. Dlaczego?
+    answer: Zmienił się kształt miejsca aktywnego
+    wrong: [Rozpadły się wiązania peptydowe, Enzym zużył się w reakcji, Aminokwasy zmieniły się w inne]
+    explanation: 'Miejsce aktywne tworzą reszty odległe w łańcuchu, które zbliża do siebie struktura trzeciorzędowa. Po denaturacji się rozsuwają.'
+
+  - id: protein-structure-18
+    level: 3
+    question: 'W anemii sierpowatej na powierzchni hemoglobiny reszta $-CH_2CH_2COO^-$ jest zastąpiona przez $-CH(CH_3)_2$. Dlaczego cząsteczki się sklejają?'
+    answer: Na powierzchni pojawia się niepolarna plama
+    wrong: ['Na powierzchni przybywa ładunków ujemnych', 'Między cząsteczkami powstają mostki disiarczkowe', 'Łańcuchy łączą się nowymi wiązaniami peptydowymi']
+    explanation: 'Niepolarna reszta unika wody i przywiera do sąsiedniej cząsteczki. Tak powstają włókna, które zniekształcają krwinki.'
+
+  - id: protein-structure-19
+    level: 1
+    question: 'Która para reszt bocznych tworzy oddziaływanie hydrofobowe?'
+    answer: '$-CH(CH_3)_2$ i $-CH_3$'
+    wrong: ['$-CH_2OH$ i $-CH_2OH$', '$-NH_3^+$ i $-COO^-$', '$-CH_2SH$ i $-CH_2SH$']
+    explanation: 'Reszty niepolarne skupiają się razem, bo woda je wypiera. Pozostałe pary tworzą kolejno wiązania wodorowe, jonowe i mostki.'
+
+  - id: protein-structure-20
+    level: 2
+    question: 'Białko długo gotowano z kwasem solnym i zobojętniono. Próba biuretowa jest ujemna. Co się stało?'
+    answer: Białko zhydrolizowało do aminokwasów
+    wrong: [Białko uległo tylko denaturacji, Białko zostało wysolone z roztworu, Pękły tylko mostki disiarczkowe]
+    explanation: 'Próba wykrywa wiązania peptydowe, więc musiały pęknąć. Po samej denaturacji wynik byłby nadal dodatni.'
+
+  - id: protein-structure-21
+    level: 2
+    question: 'Które z tych oddziaływań w białku rozerwie łagodny reduktor?'
+    figure:
+      alt: 'Dwa łańcuchy białka, między nimi cztery oddziaływania grup bocznych. A: CH2, S, S, CH2 połączone kreskami. B: COO− i naprzeciw H3N+. C: CH3 i naprzeciw CH3. D: O-H i linia przerywana do O'
+      box: [0, 0, 300, 165]
+      draw:
+        - { line: [[35, 0], [35, 165]] }
+        - { line: [[285, 0], [285, 165]] }
+        - { text: [12, 148], is: 'A' }
+        - { text: [12, 104], is: 'B' }
+        - { text: [12, 60], is: 'C' }
+        - { text: [12, 16], is: 'D' }
+        - { text: [75, 148], is: 'CH₂' }
+        - { text: [135, 148], is: 'S' }
+        - { text: [185, 148], is: 'S' }
+        - { text: [245, 148], is: 'CH₂' }
+        - { line: [[35, 148], [59, 148]] }
+        - { line: [[91, 148], [128, 148]] }
+        - { line: [[142, 148], [178, 148]] }
+        - { line: [[192, 148], [229, 148]] }
+        - { line: [[261, 148], [285, 148]] }
+        - { text: [95, 104], is: 'COO⁻' }
+        - { text: [220, 104], is: 'H₃N⁺' }
+        - { line: [[35, 104], [72, 104]] }
+        - { line: [[243, 104], [285, 104]] }
+        - { text: [115, 60], is: 'CH₃' }
+        - { text: [205, 60], is: 'CH₃' }
+        - { line: [[35, 60], [98, 60]] }
+        - { line: [[222, 60], [285, 60]] }
+        - { text: [85, 16], is: 'O' }
+        - { text: [130, 16], is: 'H' }
+        - { text: [205, 16], is: 'O' }
+        - { line: [[35, 16], [77, 16]] }
+        - { line: [[93, 16], [122, 16]] }
+        - { line: [[139, 16], [196, 16]], dash: true }
+        - { line: [[213, 16], [285, 16]] }
+    answer: 'oddziaływanie A'
+    wrong: ['oddziaływanie B', 'oddziaływanie C', 'oddziaływanie D']
+    explanation: 'Mostek disiarczkowy to wiązanie kowalencyjne $S-S$. Reduktor zamienia go w dwie grupy $SH$.'
+
+  - id: protein-structure-22
+    level: 2
+    question: 'Które z tych oddziaływań najbardziej osłabnie w mocno kwasowym roztworze?'
+    figure:
+      alt: 'Dwa łańcuchy białka, między nimi cztery oddziaływania grup bocznych. A: CH2, S, S, CH2 połączone kreskami. B: COO− i naprzeciw H3N+. C: CH3 i naprzeciw CH3. D: O-H i linia przerywana do O'
+      box: [0, 0, 300, 165]
+      draw:
+        - { line: [[35, 0], [35, 165]] }
+        - { line: [[285, 0], [285, 165]] }
+        - { text: [12, 148], is: 'A' }
+        - { text: [12, 104], is: 'B' }
+        - { text: [12, 60], is: 'C' }
+        - { text: [12, 16], is: 'D' }
+        - { text: [75, 148], is: 'CH₂' }
+        - { text: [135, 148], is: 'S' }
+        - { text: [185, 148], is: 'S' }
+        - { text: [245, 148], is: 'CH₂' }
+        - { line: [[35, 148], [59, 148]] }
+        - { line: [[91, 148], [128, 148]] }
+        - { line: [[142, 148], [178, 148]] }
+        - { line: [[192, 148], [229, 148]] }
+        - { line: [[261, 148], [285, 148]] }
+        - { text: [95, 104], is: 'COO⁻' }
+        - { text: [220, 104], is: 'H₃N⁺' }
+        - { line: [[35, 104], [72, 104]] }
+        - { line: [[243, 104], [285, 104]] }
+        - { text: [115, 60], is: 'CH₃' }
+        - { text: [205, 60], is: 'CH₃' }
+        - { line: [[35, 60], [98, 60]] }
+        - { line: [[222, 60], [285, 60]] }
+        - { text: [85, 16], is: 'O' }
+        - { text: [130, 16], is: 'H' }
+        - { text: [205, 16], is: 'O' }
+        - { line: [[35, 16], [77, 16]] }
+        - { line: [[93, 16], [122, 16]] }
+        - { line: [[139, 16], [196, 16]], dash: true }
+        - { line: [[213, 16], [285, 16]] }
+    answer: 'oddziaływanie B'
+    wrong: ['oddziaływanie A', 'oddziaływanie C', 'oddziaływanie D']
+    explanation: 'Grupa $COO^-$ przyłącza jon $H^+$ i traci ładunek, więc znika przyciąganie jonowe.'
+
+  - id: protein-structure-23
+    level: 3
+    question: 'Wykres: ile cząsteczek białka się rozwinęło. Które białko ma więcej mostków $S-S$?'
+    figure:
+      alt: 'Procent rozwiniętych cząsteczek od temperatury. Krzywa A mija 50% przy 50 stopniach, a krzywa B przy 75 stopniach'
+      box: [20, 0, 100, 100]
+      ratio: 0.55
+      axes: ['°C', '%']
+      step: [10, 20]
+      draw:
+        - { line: [[20, 1], [36, 0.5], [40, 2.1], [43, 6.3], [45, 12.8], [47, 24], [48.5, 36], [50, 50], [51.5, 64], [53, 76], [55, 87.2], [57, 93.7], [60, 97.9], [64, 99.5], [100, 99.6]], tone: accent }
+        - { line: [[20, 1], [61, 0.5], [65, 2.1], [68, 6.3], [70, 12.8], [72, 24], [73.5, 36], [75, 50], [76.5, 64], [78, 76], [80, 87.2], [82, 93.7], [85, 97.9], [89, 99.5], [100, 99.6]], tone: accent }
+        - { text: [43, 60], is: 'A' }
+        - { text: [68, 60], is: 'B' }
+    answer: 'B, bo rozwija się później'
+    wrong: ['A, bo rozwija się wcześniej', 'B, bo szybciej traci kształt', 'A, bo w 60 °C trzyma kształt']
+    explanation: 'Mostki spinają łańcuch, więc trudniej go rozwinąć. W 60 °C prawie całe białko A jest rozwinięte, a B prawie wcale.'
+
+generators:
+  - id: protein-structure-bridges-mass
+    params: { m: [20, 90], b: [1, 6] }
+    compute: { M: 100*m, w: 100*m + 2*b, d: 2*b }
+    question: 'Białko ma masę **<M> u** i mostki disiarczkowe w liczbie **<b>**. Jaką masę będzie mieć po ich redukcji do grup $SH$? Masa atomowa H: 1 u.'
+    answer: w
+    wrong: [M, M - 2*b, M + b, M + 4*b]
+    option: <value> u
+    explanation: 'Rozbicie mostka $-S{-}S-$ przyłącza 2 atomy H, po jednym do każdej siarki. Masa rośnie o <d> u.'
+
+  - id: protein-structure-helix-turns
+    params: { k: [1, 15] }
+    compute: { z: 5*k, w: 18*k }
+    question: 'W $\alpha$-helisie na 5 pełnych skrętów przypada 18 reszt aminokwasowych. Ile reszt ma fragment z **<z>** skrętami?'
+    answer: w
+    wrong: [w + 5, w - 5, 2*w, 20*k, 15*k]
+    option: '<value>'
+    explanation: 'Na jeden skręt przypada średnio $18 : 5 = 3{,}6$ reszty, więc na <z> skrętów <w>.'

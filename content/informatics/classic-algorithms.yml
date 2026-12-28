@@ -1,0 +1,428 @@
+title: Klasyczne algorytmy
+description: Sito Eratostenesa, schemat Hornera, szybkie potęgowanie i sortowanie.
+icon: 🏛️
+requires: [computational-thinking]
+
+examples:
+  - title: Schemat Hornera
+    for: [classic-algorithms-04, classic-algorithms-05, classic-algorithms-06, classic-algorithms-24, classic-algorithms-horner]
+    problem: Oblicz $2x^3 + 3x^2 - x + 5$ dla $x = 2$ schematem Hornera.
+    steps:
+      - Zapisujemy $((2x + 3)x - 1)x + 5$.
+      - $2 \cdot 2 + 3 = 7$, potem $7 \cdot 2 - 1 = 13$.
+      - $13 \cdot 2 + 5 = 31$. Wystarczyły 3 mnożenia.
+    try:
+      problem: Oblicz $x^3 + 2x^2 + 4x + 1$ dla $x = 3$.
+      steps:
+        - $1 \cdot 3 + 2 = 5$, potem $5 \cdot 3 + 4 = 19$.
+        - $19 \cdot 3 + 1 = \boxed{?}$
+      answer: '58'
+      wrong:
+        - '57'
+        - '46'
+        - '60'
+      explanation: W każdym kroku mnożymy wynik przez x i dodajemy następny współczynnik.
+
+  - title: Scalanie dwóch ciągów
+    for: [classic-algorithms-07, classic-algorithms-08, classic-algorithms-23, classic-algorithms-merge]
+    problem: Scal posortowane ciągi 2, 6, 7 i 3, 4, 9.
+    steps:
+      - Porównujemy pierwsze liczby. 2 < 3, więc bierzemy 2.
+      - Teraz 6 i 3, bierzemy 3. Potem 6 i 4, bierzemy 4.
+      - Z 6 i 9 bierzemy 6, z 7 i 9 bierzemy 7, na końcu zostaje 9.
+    try:
+      problem: Scalasz 1, 5, 8 i 2, 3, 9. Jaka liczba trafi do wyniku jako czwarta?
+      steps:
+        - Najpierw trafiają 1, 2 i 3.
+        - Porównujemy 5 i 9, więc następna jest $\boxed{?}$
+      answer: '5'
+      wrong:
+        - '8'
+        - '9'
+        - '3'
+      explanation: Wynik to 1, 2, 3, 5, 8, 9.
+
+tasks:
+  - id: classic-algorithms-01
+    level: 1
+    question: Potrzebujesz wszystkich liczb pierwszych do miliona. Co wybierzesz?
+    answer: sito Eratostenesa
+    wrong:
+      - schemat Hornera
+      - algorytm Euklidesa
+      - szybkie potęgowanie
+    explanation: Sito od razu wykreśla wielokrotności dla całego zakresu, zamiast badać każdą liczbę osobno.
+
+  - id: classic-algorithms-02
+    level: 2
+    question: Sito Eratostenesa dla liczb od 2 do 30. Wykreślono już wielokrotności 2 i 3. Która liczba złożona jeszcze została?
+    answer: '25'
+    wrong:
+      - '21'
+      - '27'
+      - '29'
+    explanation: 25 = 5 · 5 zniknie dopiero przy piątce. 21 i 27 dzielą się przez 3, a 29 jest pierwsza.
+
+  - id: classic-algorithms-03
+    level: 2
+    question: Sito Eratostenesa szuka liczb pierwszych do 100. Wielokrotności której liczby wykreślisz jako ostatnie, zanim można skończyć?
+    answer: '7'
+    wrong:
+      - '11'
+      - '47'
+      - '97'
+    explanation: Następna liczba pierwsza to 11, a 11 · 11 = 121 jest już poza zakresem.
+
+  - id: classic-algorithms-04
+    level: 2
+    question: Która postać to zapis wielomianu $4x^3 - 2x^2 + x + 6$ według schematu Hornera?
+    answer: $((4x - 2)x + 1)x + 6$
+    wrong:
+      - $(4x - 2)x + (x + 6)$
+      - $((4x + 2)x - 1)x + 6$
+      - $((4x - 2)x + 6)x + 1$
+    explanation: Po wymnożeniu dostajemy kolejne potęgi z właściwymi współczynnikami. Ich znaki i kolejność muszą się zgadzać.
+
+  - id: classic-algorithms-05
+    level: 2
+    question: Ile mnożeń wykona schemat Hornera dla wielomianu stopnia 5?
+    answer: '5'
+    wrong:
+      - '6'
+      - '10'
+      - '15'
+    explanation: Każdy kolejny współczynnik to jedno mnożenie i jedno dodawanie. Liczenie każdej potęgi od nowa wymaga aż 15 mnożeń.
+
+  - id: classic-algorithms-06
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      w = 0
+      for c in '1101':
+        w = w * 2 + int(c)
+      print(w)
+      ```
+    answer: '13'
+    wrong:
+      - '11'
+      - '26'
+      - '3'
+    explanation: To schemat Hornera z x = 2. Zmienna w przyjmuje wartości 1, 3, 6, 13.
+
+  - id: classic-algorithms-07
+    level: 1
+    question: Scalasz posortowane ciągi 1, 4, 7 i 2, 3, 9. Które dwie liczby porównasz zaraz po przeniesieniu 1 i 2?
+    answer: 4 i 3
+    wrong:
+      - 4 i 9
+      - 7 i 9
+      - 3 i 9
+    explanation: Porównuje się zawsze pierwsze nieprzeniesione liczby obu ciągów.
+
+  - id: classic-algorithms-08
+    level: 2
+    question: Scalasz ciągi 1, 2, 3 oraz 7, 8, 9. Ile porównań liczb wykonasz?
+    answer: '3'
+    wrong:
+      - '5'
+      - '6'
+      - '9'
+    explanation: Po trzech porównaniach pierwszy ciąg się kończy, a resztę drugiego tylko przepisujemy.
+
+  - id: classic-algorithms-09
+    level: 1
+    question: Sortowanie przez scalanie dzieli ciąg na połowy, aż zostaną pojedyncze liczby. Ile razy trzeba dzielić na połowy ciąg 16 liczb?
+    answer: '4'
+    wrong:
+      - '8'
+      - '15'
+      - '16'
+    explanation: Kolejne długości to 8, 4, 2, 1. Dlatego algorytm jest szybki także dla dużych danych.
+
+  - id: classic-algorithms-10
+    level: 2
+    question: Masz mało wolnej pamięci i ogromną tablicę. Co jest wadą zwykłego sortowania przez scalanie?
+    answer: Potrzebuje drugiej tablicy na wyniki
+    wrong:
+      - Działa tylko dla liczb parzystych
+      - Wymaga ciągu ułożonego już na początku
+      - Porównuje każdą liczbę ze wszystkimi innymi
+    explanation: Scalone liczby trafiają do pomocniczej tablicy. Sortowanie szybkie może działać w miejscu.
+
+  - id: classic-algorithms-11
+    level: 1
+    question: Sortowanie szybkie wybrało element osiowy 5. Jak podzieli liczby 5, 2, 8, 1, 9?
+    answer: mniejsze od 5 na lewo, większe na prawo
+    wrong:
+      - pierwsza połowa na lewo, druga na prawo
+      - parzyste na lewo, nieparzyste na prawo
+      - największa na lewo, a pozostałe na prawo
+    explanation: Po podziale 5 stoi już na swoim miejscu, a obie części sortujemy tak samo.
+
+  - id: classic-algorithms-12
+    level: 3
+    question: Sortowanie szybkie zawsze bierze pierwszą liczbę jako element osiowy. Dla jakich danych będzie najwolniejsze?
+    answer: już posortowanych
+    wrong:
+      - ułożonych losowo
+      - dzielących się zawsze na równe połowy
+      - takich, w których pierwsza liczba jest środkowa co do wielkości
+    explanation: Jedna część jest wtedy pusta, a druga o 1 krótsza. Podziałów jest n zamiast około log n, a złożoność to O(n²).
+
+  - id: classic-algorithms-13
+    level: 1
+    question: Obliczasz 3 do potęgi 8, podnosząc wynik do kwadratu. Ile mnożeń wystarczy?
+    answer: '3'
+    wrong:
+      - '4'
+      - '7'
+      - '8'
+    explanation: Kolejno 3 · 3 = 9, 9 · 9 = 81 i 81 · 81 = 6561. Zwykłe mnożenie wymaga 7 kroków.
+
+  - id: classic-algorithms-14
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      w, a, n = 1, 3, 5
+      while n > 0:
+        if n % 2 == 1: w = w * a
+        a = a * a
+        n = n // 2
+      print(w)
+      ```
+    answer: '243'
+    wrong:
+      - '15'
+      - '81'
+      - '729'
+    explanation: To szybkie potęgowanie. 5 to dwójkowo 101, więc wynik to 3 · 81, czyli 3 do potęgi 5.
+
+  - id: classic-algorithms-15
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      n, p = 60, 2
+      while n > 1:
+        if n % p == 0:
+          print(p, end=' ')
+          n = n // p
+        else: p = p + 1
+      ```
+    answer: 2 2 3 5
+    wrong:
+      - 2 3 5
+      - 4 3 5
+      - 2 30
+    explanation: Program rozkłada 60 na czynniki pierwsze. Po znalezieniu dzielnika sprawdza go jeszcze raz.
+
+  - id: classic-algorithms-16
+    level: 2
+    question: |-
+      Szukasz 23 metodą połowienia w liście
+      2, 5, 8, 12, 16, 23, 38
+      Ile liczb z listy sprawdzisz?
+    answer: '2'
+    wrong:
+      - '1'
+      - '3'
+      - '6'
+    explanation: Najpierw środkowa 12. Potem w prawej części 16, 23, 38 środkowa to 23.
+
+  - id: classic-algorithms-17
+    level: 1
+    question: W którym ciągu znajdziesz liczbę zwykłym wyszukiwaniem przez połowienie?
+    answer: 1, 4, 4, 9, 20
+    wrong:
+      - 1, 9, 4, 20, 4
+      - 4, 1, 9, 4, 20
+      - 1, 4, 20, 4, 9
+    explanation: Ciąg musi być uporządkowany, bo inaczej nie wiadomo, którą połowę odrzucić. Powtórzenia nie przeszkadzają.
+
+  - id: classic-algorithms-18
+    level: 2
+    question: Szukasz przybliżonego rozwiązania $x^2 = 5$ w przedziale od 2 do 3. Sprawdzasz środek, czyli 2,5. Gdzie szukasz dalej?
+    answer: od 2 do 2,5
+    wrong:
+      - od 2,5 do 3
+      - od 2,25 do 2,75
+      - od 0 do 2,5
+    explanation: 2,5 · 2,5 = 6,25, czyli za dużo. Rozwiązanie leży więc w lewej połowie.
+
+  - id: classic-algorithms-19
+    level: 3
+    question: Miejsce zerowe leży w przedziale o długości 1. Po ilu połowieniach przedział będzie krótszy niż 0,001?
+    answer: '10'
+    wrong:
+      - '3'
+      - '100'
+      - '1000'
+    explanation: Po 10 krokach długość to 1/1024, a po 9 krokach 1/512, czyli jeszcze za dużo.
+
+  - id: classic-algorithms-20
+    level: 3
+    question: 'Pierwiastek z 12 przybliżasz tak: z liczby a liczysz średnią z a i 12 : a. Zaczynasz od a = 4. Ile wyniesie wynik po jednym kroku?'
+    answer: 3,5
+    wrong:
+      - '3'
+      - '7'
+      - 3,25
+    explanation: '12 : 4 = 3, a średnia z 4 i 3 to 3,5. Dokładna wartość to około 3,46, więc już pierwszy krok jest bliski.'
+
+  - id: classic-algorithms-21
+    level: 3
+    question: Sortowanie szybkie i sortowanie przez scalanie dostają milion losowych liczb. Sortowanie bąbelkowe też. Co ma podobną średnią liczbę kroków?
+    answer: szybkie i przez scalanie
+    wrong:
+      - szybkie i bąbelkowe
+      - bąbelkowe i przez scalanie
+      - wszystkie trzy algorytmy
+    explanation: Średnio oba potrzebują rzędu n log n kroków, a bąbelkowe n · n. Dla miliona liczb różnica jest ogromna.
+
+  - id: classic-algorithms-22
+    level: 2
+    question: 'Szukasz miejsca zerowego tej funkcji metodą połowienia. Zaczynasz od przedziału od 0 do 4. Jaki przedział zostanie po dwóch krokach?'
+    figure:
+      alt: 'Wykres funkcji w przedziale od 0 do 4. Linia rośnie. Dla 0, 1 i 2 leży pod osią poziomą, a dla 3 i 4 nad nią'
+      box: [0, -2, 4, 3]
+      ratio: 0.6
+      axes: [x, 'y']
+      draw:
+        - { plot: '0.25*x*x - 0.2*x - 1.2' }
+    answer: od 2 do 3
+    wrong: [od 2 do 4, od 3 do 4, od 1 do 2]
+    explanation: 'Najpierw sprawdzasz środek 2: wartość jest ujemna, więc zostaje od 2 do 4. Potem środek 3: wartość jest dodatnia, więc zostaje od 2 do 3.'
+
+  - id: classic-algorithms-23
+    level: 2
+    question: 'Rysunek pokazuje sortowanie przez scalanie. Co stoi w miejscu znaku zapytania?'
+    figure:
+      alt: 'Od góry: cztery uporządkowane pary 3 i 6, 1 i 8, 2 i 7, 4 i 5. Pierwsze dwie pary scalono w ciąg oznaczony znakiem zapytania, a dwie ostatnie w ciąg 2, 4, 5, 7'
+      box: [0, 1.1, 10, 4.1]
+      draw:
+        - { line: [[0.1, 3.12], [2.1, 3.12], [2.1, 4.08], [0.1, 4.08], [0.1, 3.12]] }
+        - { text: [1.1, 3.6], is: '3, 6' }
+        - { line: [[2.7, 3.12], [4.7, 3.12], [4.7, 4.08], [2.7, 4.08], [2.7, 3.12]] }
+        - { text: [3.7, 3.6], is: '1, 8' }
+        - { line: [[5.3, 3.12], [7.3, 3.12], [7.3, 4.08], [5.3, 4.08], [5.3, 3.12]] }
+        - { text: [6.3, 3.6], is: '2, 7' }
+        - { line: [[7.9, 3.12], [9.9, 3.12], [9.9, 4.08], [7.9, 4.08], [7.9, 3.12]] }
+        - { text: [8.9, 3.6], is: '4, 5' }
+        - { line: [[1.1, 3.12], [1.9, 2.1]], arrow: true }
+        - { line: [[3.7, 3.12], [2.9, 2.1]], arrow: true }
+        - { line: [[6.3, 3.12], [7.1, 2.1]], arrow: true }
+        - { line: [[8.9, 3.12], [8.1, 2.1]], arrow: true }
+        - { line: [[0.7, 1.12], [4.1, 1.12], [4.1, 2.08], [0.7, 2.08], [0.7, 1.12]] }
+        - { text: [2.4, 1.6], is: '?' }
+        - { line: [[5.9, 1.12], [9.3, 1.12], [9.3, 2.08], [5.9, 2.08], [5.9, 1.12]] }
+        - { text: [7.6, 1.6], is: '2, 4, 5, 7' }
+    answer: '1, 3, 6, 8'
+    wrong: ['3, 6, 1, 8', '1, 8, 3, 6', '1, 2, 3, 4']
+    explanation: 'Scalanie za każdym razem bierze mniejszą z dwóch pierwszych liczb: 1, 3, 6 i 8. Samo sklejenie par nie daje porządku.'
+
+  - id: classic-algorithms-24
+    level: 2
+    question: 'Lista t ma współczynniki wielomianu od najwyższej potęgi. Ułóż program, który obliczy jego wartość dla x schematem Hornera.'
+    code: true
+    order:
+      - 'w = 0'
+      - 'for a in t:'
+      - '  w = w * x'
+      - '  w = w + a'
+      - 'print(w)'
+    explanation: 'Najpierw mnożysz, potem dodajesz współczynnik. Odwrotnie wyraz wolny też zostałby pomnożony przez x.'
+
+  - id: classic-algorithms-25
+    level: 1
+    question: 'Ułóż kroki sortowania szybkiego.'
+    order:
+      - 'wybierz element osiowy'
+      - 'podziel resztę na mniejsze i większe od niego'
+      - 'posortuj obie części tą samą metodą'
+      - 'połącz: mniejsze, osiowy, większe'
+    explanation: 'Bez elementu osiowego nie ma według czego dzielić, a łączyć można dopiero części już posortowane.'
+
+  - id: classic-algorithms-26
+    level: 3
+    question: 'Lista t jest posortowana i na pewno zawiera liczbę x. Na początku a = 0 i b = len(t) - 1. Ułóż pętlę, po której t[a] == x.'
+    code: true
+    order:
+      - 'while a < b:'
+      - '  s = (a + b) // 2'
+      - '  if t[s] < x:'
+      - '    a = s + 1'
+      - '  else:'
+      - '    b = s'
+    explanation: 'Gdy środek jest za mały, x leży za nim, więc a = s + 1. W przeciwnym razie środek może być szukaną liczbą i zostaje w przedziale.'
+
+  - id: classic-algorithms-27
+    level: 2
+    question: 'Który warunek sprawdza, czy napis s jest palindromem?'
+    answer: 's == s[::-1]'
+    wrong: ['s[0] == s[-1]', 's == s[1:]', 's[::2] == s[1::2]']
+    explanation: 's[::-1] to napis czytany od końca. Porównanie samej pierwszej i ostatniej litery nie wystarcza, np. dla „abca”.'
+
+  - id: classic-algorithms-28
+    level: 3
+    question: 'Szukasz najdłuższego słowa, którym zaczyna się „ababca” i którym kończy się „bcaba”. Jaką ma długość?'
+    answer: '3'
+    wrong: ['1', '2', '5']
+    explanation: 'To „aba”. Jednoliterowe „a” też pasuje, ale jest krótsze, a „ab” nie jest końcem drugiego słowa.'
+
+generators:
+  - id: classic-algorithms-horner
+    params: {a: [2, 5], b: [1, 6], c: [1, 9], x: [2, 5]}
+    compute: {p: a*x + b, w: (a*x + b)*x + c}
+    question: Oblicz schematem Hornera wartość $<a>x^2 + <b>x + <c>$ dla $x = <x>$.
+    answer: w
+    wrong: [a*x + b*x + c, (a*x + b)*x, (a*x + b)*(x + c), a*x + b + c, w + x, w - 1]
+    option: <value>
+    explanation: 'Najpierw <a> · <x> + <b> = <p>, a potem <p> · <x> + <c> = <w>.'
+
+  - id: classic-algorithms-sieve
+    params: {}
+    variants:
+      - {p: '5', o: '2 i 3'}
+      - {p: '7', o: '2, 3 i 5'}
+      - {p: '11', o: '2, 3, 5 i 7'}
+      - {p: '13', o: '2, 3, 5, 7 i 11'}
+      - {p: '17', o: mniejszych liczb pierwszych}
+      - {p: '19', o: mniejszych liczb pierwszych}
+      - {p: '23', o: mniejszych liczb pierwszych}
+    compute: {w: p*p}
+    question: Sito Eratostenesa wykreśliło już wielokrotności <o>. Teraz kolej na <p>. Jaka jest najmniejsza wielokrotność <p>, która nie została wcześniej wykreślona, poza samą liczbą <p>?
+    answer: w
+    wrong: [2*p, 3*p, p*(p - 1), p*(p + 1), p*(p + 2)]
+    option: <value>
+    explanation: Mniejsze wielokrotności mają mniejszy dzielnik pierwszy i już zniknęły. Zaczynamy więc od <p> · <p> = <w>.
+
+  - id: classic-algorithms-merge
+    params: {a: [3, 20], b: [3, 20]}
+    compute: {s: a + b, w: a + b - 1}
+    question: 'Scalasz dwa posortowane ciągi. Pierwszy ma tyle liczb: <a>, drugi tyle: <b>. Ile najwięcej porównań może być potrzebnych?'
+    answer: w
+    wrong: [a*b, a + b, a + b + 1, a + b - 2, a*b - 1]
+    option: <value>
+    explanation: Po każdym porównaniu jedna liczba trafia do wyniku. Ostatniej z <s> liczb nie ma już z czym porównać, więc wystarczy <w>.
+
+  - id: classic-algorithms-rectangles
+    params: {a: [1, 4], p: [1, 3], q: [1, 3]}
+    compute: {b: a + p, c: a + p + q, w: 2*(a + b + c)}
+    question: 'Program przybliża pole pod linią sumą pól trzech prostokątów z rysunku. Jaki wynik poda?'
+    figure:
+      alt: 'Trzy prostokąty stojące na osi x, każdy ma szerokość 2. Ich wysokości to kolejno <a>, <b> i <c>. Linia funkcji biegnie nad nimi'
+      box: [0, 0, 7, 12]
+      ratio: 0.65
+      axes: [x, 'y']
+      step: [1, 1]
+      draw:
+        - { area: [[0, 0], [2, 0], [2, a], [0, a]], tone: accent }
+        - { area: [[2, 0], [4, 0], [4, b], [2, b]], tone: accent }
+        - { area: [[4, 0], [6, 0], [6, c], [4, c]], tone: accent }
+        - { line: [[0, a], [2, b], [4, c], [6, c + 1]] }
+    answer: w
+    wrong: [a + b + c, 2*(b + c + c + 1), 6*c, w + 2, w - 2]
+    option: '<value>'
+    explanation: 'Każdy prostokąt ma szerokość 2, więc pole to 2 · (<a> + <b> + <c>) = <w>. Wynik jest za mały, bo prostokąty leżą pod linią.'

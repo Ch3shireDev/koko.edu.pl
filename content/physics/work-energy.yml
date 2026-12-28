@@ -1,0 +1,313 @@
+title: Praca, moc i energia
+description: Praca, moc, energia kinetyczna i potencjalna oraz zasada zachowania energii.
+icon: 🏋️
+requires:
+  - dynamics
+
+examples:
+  - title: Praca i moc
+    for: [work, power, work-energy-graph]
+    problem: Ciągniesz sanki siłą 50 N wzdłuż drogi przez 10 m w ciągu 5 s. Jaka jest praca i moc?
+    steps:
+      - 'Praca to siła razy droga: $W = 50 \cdot 10 = 500$ J.'
+      - 'Moc to praca podzielona przez czas: $P = \frac{500}{5} = 100$ W.'
+    try:
+      problem: Ciągniesz sanki siłą 40 N wzdłuż drogi przez 6 m w ciągu 12 s. Jaka jest moc?
+      steps:
+        - $W = 40 \cdot 6 = 240$ J
+        - $P = \frac{240}{12} = \boxed{?}$
+      answer: 20 W
+      wrong:
+        - 2880 W
+        - 228 W
+        - 2 W
+      explanation: 'Dzielimy pracę przez czas: $240 : 12 = 20$ W.'
+
+  - title: Zamiana energii
+    for: [work-energy-04, work-energy-11, work-energy-track]
+    problem: Piłka o masie 0,5 kg spada z wysokości 5 m. Jaką ma prędkość tuż nad ziemią? Pomiń opór powietrza.
+    steps:
+      - 'Na górze: $E_p = m \cdot g \cdot h = 0{,}5 \cdot 10 \cdot 5 = 25$ J.'
+      - 'Na dole cała ta energia jest kinetyczna: $E_k = 25$ J.'
+      - Z $E_k = \frac{mv^2}{2}$ mamy $v^2 = \frac{2 \cdot 25}{0{,}5} = 100$, więc $v = 10$ m/s.
+    try:
+      problem: Kamień o masie 2 kg spada z wysokości 3 m. Jaką ma energię kinetyczną tuż nad ziemią? Pomiń opór powietrza.
+      steps:
+        - 'Na górze: $E_p = 2 \cdot 10 \cdot 3 = 60$ J.'
+        - 'Na dole: $E_k = \boxed{?}$'
+      answer: 60 J
+      wrong:
+        - 0 J
+        - 30 J
+        - 6 J
+      explanation: Bez oporu powietrza energia nie znika. Cała potencjalna zamienia się w kinetyczną.
+
+tasks:
+  - id: work-energy-01
+    level: 3
+    question: 'Niesiesz plecak po poziomej drodze ze stałą prędkością. Praca siły, która podtrzymuje go w górę, jest:'
+    answer: równa zeru
+    wrong:
+      - dodatnia
+      - ujemna
+      - maksymalna
+    explanation: Siła jest prostopadła do przesunięcia, więc nie wykonuje pracy.
+
+  - id: work-energy-02
+    level: 1
+    question: 'Jednostką mocy jest:'
+    answer: wat
+    wrong:
+      - dżul
+      - niuton
+      - wolt
+    explanation: 1 wat to praca 1 dżula wykonana w ciągu 1 sekundy.
+
+  - id: work-energy-03
+    level: 3
+    question: '1 kWh to:'
+    answer: 3 600 000 J
+    wrong:
+      - 3600 J
+      - 60 000 J
+      - 36 000 000 J
+    explanation: $1000\ \text{W} \cdot 3600\ \text{s} = 3\,600\,000$ J
+
+  - id: work-energy-04
+    level: 1
+    question: 'Piłka spada bez oporu powietrza. Jej energia:'
+    answer: potencjalna zamienia się w kinetyczną
+    wrong:
+      - kinetyczna zamienia się w potencjalną
+      - całkowita rośnie
+      - całkowita maleje
+    explanation: Piłka traci wysokość i zyskuje prędkość, a suma energii się nie zmienia.
+
+  - id: work-energy-05
+    level: 3
+    question: 'Samochód jedzie 2 razy szybciej. Jego energia kinetyczna jest:'
+    answer: 4 razy większa
+    wrong:
+      - 2 razy większa
+      - 8 razy większa
+      - taka sama
+    explanation: $E_k = \frac{mv^2}{2}$, więc energia rośnie z kwadratem prędkości.
+
+  - id: work-energy-06
+    level: 2
+    question: 'Podnosisz książkę 3 razy wyżej. Jej energia potencjalna względem podłogi jest:'
+    answer: 3 razy większa
+    wrong:
+      - 9 razy większa
+      - 6 razy większa
+      - taka sama
+    explanation: $E_p = m \cdot g \cdot h$, więc energia rośnie proporcjonalnie do wysokości.
+
+  - id: work-energy-07
+    level: 2
+    question: Czy bez tarcia i oporu powietrza energia mechaniczna wahadła jest stała?
+    answer: true
+    explanation: Energia kinetyczna i potencjalna zamieniają się w siebie, ale ich suma się nie zmienia.
+
+  - id: work-energy-08
+    level: 3
+    question: 'Żarówka o mocy 10 W świeci 5 godzin. Zużywa:'
+    answer: 0,05 kWh
+    wrong:
+      - 0,5 kWh
+      - 2 kWh
+      - 0,002 kWh
+    explanation: $10\ \text{W} \cdot 5\ \text{h} = 50\ \text{Wh} = 0{,}05\ \text{kWh}$
+
+  - id: work-energy-09
+    level: 2
+    question: 'Naciągnięta gumka recepturka ma energię:'
+    answer: potencjalną sprężystości
+    wrong:
+      - kinetyczną ruchu postępowego
+      - jądrową
+      - cieplną
+    explanation: Energia jest zgromadzona w odkształconym ciele i wraca, gdy gumkę puścisz.
+
+  - id: work-energy-10
+    level: 3
+    question: Na huśtawce dziecko o ciężarze 300 N siedzi 2 m od osi. Gdzie musi usiąść osoba o ciężarze 600 N, żeby była równowaga?
+    answer: 1 m od osi
+    wrong:
+      - 2 m od osi
+      - 4 m od osi
+      - 0,5 m od osi
+    explanation: 'Iloczyny siły i ramienia muszą być równe: $300 \cdot 2 = 600 \cdot 1$.'
+
+  - id: work-energy-11
+    level: 1
+    question: 'Wózek rusza z punktu A i jedzie bez tarcia. W którym punkcie ma największą prędkość?'
+    figure:
+      alt: 'Falisty tor wózka. Punkt A na wysokości 9, B na wysokości 5 na wzniesieniu, C na wysokości 1 w dolinie, D na wysokości 7 na końcu toru'
+      box: [0, 0, 30, 11]
+      draw:
+        - { line: [[1, 9], [1.9, 8.9], [2.8, 8.62], [3.7, 8.18], [4.6, 7.62], [5.5, 7], [6.4, 6.38], [7.3, 5.82], [8.2, 5.38], [9.1, 5.1], [10, 5], [10, 5], [10.8, 4.9], [11.6, 4.62], [12.4, 4.18], [13.2, 3.62], [14, 3], [14.8, 2.38], [15.6, 1.82], [16.4, 1.38], [17.2, 1.1], [18, 1], [18, 1], [19, 1.15], [20, 1.57], [21, 2.24], [22, 3.07], [23, 4], [24, 4.93], [25, 5.76], [26, 6.43], [27, 6.85], [28, 7]] }
+        - { dot: [1, 9], tone: accent }
+        - { text: [2.4, 10], is: 'A' }
+        - { dot: [10, 5], is: 'B', tone: accent }
+        - { dot: [18, 1], is: 'C', tone: accent }
+        - { dot: [28, 7], is: 'D', tone: accent }
+    answer: 'w C'
+    wrong: ['w A', 'w B', 'w D']
+    explanation: 'Im niżej jest wózek, tym więcej energii potencjalnej zamieniło się w kinetyczną. Najniższy punkt to C.'
+
+  - id: work-energy-12
+    level: 1
+    question: 'Strzała leci z łuku pionowo w górę, a potem spada. Ułóż postacie energii w kolejności, od naciągniętego łuku do chwili tuż przed uderzeniem w ziemię.'
+    order:
+      - 'energia sprężystości łuku'
+      - 'energia kinetyczna przy starcie'
+      - 'energia potencjalna w najwyższym punkcie'
+      - 'energia kinetyczna tuż nad ziemią'
+    explanation: 'Napięty łuk oddaje energię strzale, ta wznosi się coraz wolniej, a przy spadaniu znowu przyspiesza.'
+
+  - id: work-energy-13
+    level: 2
+    question: 'Kulka o masie 0,5 kg spadła z wysokości 2 m i uderzyła w podłogę z prędkością 6 m/s. Ile energii mechanicznej straciła przez opór powietrza? Przyjmij $g = 10$ N/kg.'
+    answer: '1 J'
+    wrong: ['0 J', '9 J', '10 J']
+    explanation: 'Na początku: $0{,}5 \cdot 10 \cdot 2 = 10$ J. Na dole: $\frac{0{,}5 \cdot 6^2}{2} = 9$ J. Różnica to 1 J.'
+
+  - id: work-energy-14
+    level: 2
+    question: 'Trzymasz nieruchomo torbę o masie 4 kg przez 5 s. Jaką pracę wykonuje siła twojej ręki?'
+    answer: '0 J'
+    wrong: ['20 J', '40 J', '200 J']
+    explanation: 'Praca wymaga przesunięcia, a torba się nie rusza. Zmęczenie bierze się z pracy mięśni wewnątrz ciała.'
+
+  - id: work-energy-15
+    level: 2
+    question: 'Samochód jadący 20 m/s ma energię kinetyczną 200 kJ. Jaką ma masę?'
+    answer: '1000 kg'
+    wrong: ['500 kg', '2000 kg', '10 000 kg']
+    explanation: '$m = \frac{2E}{v^2} = \frac{400\,000}{400} = 1000$ kg.'
+
+  - id: work-energy-16
+    level: 3
+    question: 'Dźwig podnosi 600 kg na wysokość 10 m w 30 s ruchem jednostajnym. Jaką ma moc? Przyjmij $g = 10$ N/kg.'
+    answer: '2 kW'
+    wrong: ['0,2 kW', '6 kW', '20 kW']
+    explanation: 'Praca: $600 \cdot 10 \cdot 10 = 60\,000$ J. Moc: $60\,000 : 30 = 2000$ W.'
+
+  - id: work-energy-17
+    level: 2
+    question: 'Piłka spadła z wysokości 2 m i odbiła się na 1,5 m. Jaką część energii mechanicznej straciła?'
+    answer: '25%'
+    wrong: ['15%', '50%', '75%']
+    explanation: 'Energia potencjalna jest proporcjonalna do wysokości, a zostało $\frac{1{,}5}{2} = 75\%$. Reszta ogrzała piłkę i podłogę.'
+
+  - id: work-energy-18
+    level: 3
+    question: 'Zjeżdżasz bez tarcia z górki o wysokości 5 m. Jaką masz prędkość na dole? Przyjmij $g = 10$ m/s².'
+    answer: '10 m/s'
+    wrong: ['5 m/s', '50 m/s', '100 m/s']
+    explanation: '$mgh = \frac{mv^2}{2}$, więc $v = \sqrt{2 \cdot 10 \cdot 5} = 10$ m/s. Masa się skraca i nie ma znaczenia.'
+
+generators:
+  - id: work
+    params: { f: [ 2, 20 ], s: [ 2, 12 ] }
+    compute: { F: 10*f, W: F*s }
+    question: Ciągniesz sanki siłą **<F> N** równoległą do drogi na odcinku **<s> m**. Jaką pracę wykonujesz?
+    answer: W
+    wrong: [ F + s, W + F, f*s, W + 10 ]
+    option: <value> J
+    explanation: $W = F \cdot s = <F> \cdot <s> = <W>$ J
+
+  - id: power
+    params: { P: [ 20, 90 ], t: [ 2, 20 ] }
+    compute: { W: P*t }
+    question: Silnik wykonał pracę **<W> J** w czasie **<t> s**. Jaka jest jego moc?
+    answer: P
+    wrong: [ W - t, P + 10, P - 5, 2*P ]
+    option: <value> W
+    explanation: $P = \frac{W}{t} = \frac{<W>}{<t>} = <P>$ W
+
+  - id: potential-energy
+    params: { m: [ 2, 12 ], h: [ 2, 20 ] }
+    compute: { E: 10*m*h }
+    question: Ciało o masie **<m> kg** jest na wysokości **<h> m**. Jaką ma energię potencjalną? Przyjmij $g = 10$ N/kg.
+    answer: E
+    wrong: [ m*h, 10*m + h, E + 10, 2*E ]
+    option: <value> J
+    explanation: $E_p = m \cdot g \cdot h = <m> \cdot 10 \cdot <h> = <E>$ J
+
+  - id: kinetic-energy
+    params: { n: [ 1, 10 ], v: [ 2, 12 ] }
+    compute: { m: 2*n, E: n*v*v }
+    question: Ciało o masie **<m> kg** porusza się z prędkością **<v> m/s**. Jaką ma energię kinetyczną?
+    answer: E
+    wrong: [ 2*E, m*v, n*v, E + v ]
+    option: <value> J
+    explanation: $E_k = \frac{mv^2}{2} = \frac{<m> \cdot <v>^2}{2} = <E>$ J
+
+  - id: work-energy-graph
+    params: { n: [1, 6], s: [2, 8] }
+    compute: { F: 10*n, W: F*s }
+    question: 'Ciągniesz sanki. Wykres pokazuje siłę równoległą do drogi. Jaką pracę wykonujesz na pierwszych **<s> m**?'
+    figure:
+      alt: 'Wykres siły od przebytej drogi: pozioma linia na wysokości <F> N przez 10 m'
+      box: [0, 0, 10, 70]
+      ratio: 0.48
+      step: [1, 10]
+      axes: ['s [m]', 'F [N]']
+      draw:
+        - { line: [[0, F], [10, F]], tone: accent }
+    answer: W
+    wrong: [F, 10*F, F + s, W/2, W + F]
+    option: '<value> J'
+    explanation: 'Praca to siła razy droga, czyli pole pod wykresem: $<F> \cdot <s> = <W>$ J.'
+
+  - id: work-energy-lever
+    params: { a: [1, 4], b: [1, 4], k: [1, 5] }
+    require: a - b
+    compute: { L: 10*b*k, F: 10*a*k }
+    question: 'Dźwignia jest w równowadze. Jedna działka to 1 m. Jaką siłą działa ciężarek po prawej?'
+    figure:
+      alt: 'Dźwignia dwustronna z podziałką. Po lewej, <a> działek od podpory, wisi ciężarek <L> N. Po prawej, <b> działek od podpory, wisi ciężarek o nieznanym ciężarze'
+      box: [0, 0, 30, 11]
+      draw:
+        - { line: [[2, 8], [28, 8]] }
+        - { area: [[15, 8], [13.4, 5], [16.6, 5]] }
+        - { line: [[3, 7.6], [3, 8.6]] }
+        - { line: [[6, 7.6], [6, 8.6]] }
+        - { line: [[9, 7.6], [9, 8.6]] }
+        - { line: [[12, 7.6], [12, 8.6]] }
+        - { line: [[15, 7.6], [15, 8.6]] }
+        - { line: [[18, 7.6], [18, 8.6]] }
+        - { line: [[21, 7.6], [21, 8.6]] }
+        - { line: [[24, 7.6], [24, 8.6]] }
+        - { line: [[27, 7.6], [27, 8.6]] }
+        - { line: [[15 - 3*a, 8], [15 - 3*a, 3]], arrow: true, tone: accent }
+        - { line: [[15 + 3*b, 8], [15 + 3*b, 3]], arrow: true, tone: accent }
+        - { text: [15 - 3*a, 1.5], is: '<L> N' }
+        - { text: [15 + 3*b, 1.5], is: '?' }
+    answer: F
+    wrong: [L, 10*k*(a + b), F + 10, 10*k, L*a, 2*F, 4*F]
+    option: '<value> N'
+    explanation: 'Siła razy ramię ma być taka sama po obu stronach: $<L> \cdot <a> = <F> \cdot <b>$.'
+
+  - id: work-energy-track
+    params: { m: [1, 6], a: [5, 8], b: [1, 4] }
+    compute: { E: 10*m*(a - b) }
+    question: 'Wózek o masie **<m> kg** rusza z punktu A i jedzie bez tarcia. Jaką ma energię kinetyczną w B? Przyjmij $g = 10$ N/kg.'
+    figure:
+      alt: 'Tor wózka. Punkt A jest na wysokości <a> m, potem tor opada do 0 m i wznosi się do punktu B na wysokości <b> m'
+      box: [0, 0, 10, 9]
+      ratio: 0.5
+      step: [0, 1]
+      axes: ['', 'h [m]']
+      draw:
+        - { line: [[0, a*1], [0.62, a*0.96], [1.25, a*0.85], [1.88, a*0.69], [2.5, a*0.5], [3.12, a*0.31], [3.75, a*0.15], [4.38, a*0.04], [5, a*0]] }
+        - { line: [[5, b*0], [5.5, b*0.04], [6, b*0.15], [6.5, b*0.31], [7, b*0.5], [7.5, b*0.69], [8, b*0.85], [8.5, b*0.96], [9, b*1], [10, b]] }
+        - { dot: [0, a], tone: accent }
+        - { text: [0.55, a - 1.1], is: 'A' }
+        - { dot: [9, b], is: 'B', tone: accent }
+    answer: E
+    wrong: [10*m*a, 10*m*b, 10*m*(a + b), m*(a - b), E + 10*m]
+    option: '<value> J'
+    explanation: 'Energia kinetyczna to ubytek potencjalnej, więc liczy się różnica wysokości: $<m> \cdot 10 \cdot (<a> - <b>) = <E>$ J.'

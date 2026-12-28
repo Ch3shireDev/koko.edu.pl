@@ -1,0 +1,330 @@
+title: Budowa atomu
+description: Konfiguracja elektronowa, bloki i zmienność właściwości w układzie okresowym.
+icon: 🌀
+
+examples:
+  - title: Konfiguracja elektronowa
+    for: [electron-configuration-02, electron-configuration-15, electron-configuration-18, electrons-in-ion]
+    problem: 'Jaka jest konfiguracja elektronowa krzemu ($Z = 14$)?'
+    steps:
+      - 'Rozmieszczamy 14 elektronów po kolei: 1s, 2s, 2p, 3s, 3p, 4s. Podpowłoka s mieści 2, a p mieści 6.'
+      - 'Pierwsze 12 elektronów zajmuje $1s^2\,2s^2\,2p^6\,3s^2$.'
+      - 'Zostają 2, więc całość to $1s^2\,2s^2\,2p^6\,3s^2\,3p^2$.'
+    try:
+      problem: 'Ile elektronów ma fosfor ($Z = 15$) w podpowłoce 3p?'
+      steps:
+        - 'W $1s^2\,2s^2\,2p^6\,3s^2$ jest 12 elektronów.'
+        - 'W podpowłoce 3p zostaje $15 - 12 = \boxed{?}$'
+      answer: '3'
+      wrong: ['2', '5', '6']
+      explanation: 'Konfiguracja kończy się na $3p^3$. Piątka to liczba wszystkich elektronów walencyjnych, razem z $3s^2$.'
+
+  - title: Z konfiguracji do układu okresowego
+    for: [electron-configuration-07, electron-configuration-08, z-from-configuration]
+    problem: 'Gdzie leży pierwiastek o konfiguracji $[Ne]\,3s^2\,3p^4$?'
+    steps:
+      - 'Ostatnia powłoka ma numer 3, więc to 3. okres.'
+      - 'Ostatnie elektrony trafiają do p, więc to blok p.'
+      - 'Elektronów walencyjnych jest $2 + 4 = 6$. W bloku p dodajemy 10: to 16. grupa, czyli siarka.'
+    try:
+      problem: 'W której grupie leży pierwiastek o konfiguracji $[He]\,2s^2\,2p^2$?'
+      steps:
+        - 'Elektronów walencyjnych jest $2 + 2 = 4$.'
+        - 'To blok p, więc numer grupy to $4 + 10 = \boxed{?}$'
+      answer: '14'
+      wrong: ['2', '4', '12']
+      explanation: 'W bloku p numer grupy to liczba elektronów walencyjnych plus 10. Jest to węgiel.'
+
+tasks:
+  - id: electron-configuration-01
+    level: 1
+    question: Ile elektronów mieści się najwięcej w jednej podpowłoce p?
+    answer: '6'
+    wrong: ['2', '8', '10']
+    explanation: 'Podpowłoka s mieści 2, a p mieści 6. Razem dają 8, czyli pełny oktet.'
+
+  - id: electron-configuration-02
+    level: 1
+    question: 'Jaką konfigurację ma atom tlenu ($Z = 8$)?'
+    answer: '$1s^2\,2s^2\,2p^4$'
+    wrong: ['$1s^2\,2s^2\,2p^6$', '$1s^2\,2s^4\,2p^2$', '$1s^2\,2s^6$']
+    explanation: 'Suma elektronów to $2 + 2 + 4 = 8$, a w podpowłoce s mieszczą się tylko 2.'
+
+  - id: electron-configuration-03
+    level: 2
+    question: 'Argon ma $Z = 18$. Jaki jest skrócony zapis konfiguracji potasu ($Z = 19$)?'
+    answer: '$[Ar]\,4s^1$'
+    wrong: ['$[Ar]\,3d^1$', '$[Ar]\,3p^1$', '$[Ne]\,4s^1$']
+    explanation: 'Po zapełnieniu 3p elektron trafia do 4s, bo ma tam niższą energię niż w 3d.'
+
+  - id: electron-configuration-04
+    level: 2
+    question: 'Jaką konfigurację ma jon $Na^+$? Dla sodu $Z = 11$.'
+    answer: '$1s^2\,2s^2\,2p^6$'
+    wrong: ['$1s^2\,2s^2\,2p^6\,3s^1$', '$1s^2\,2s^2\,2p^6\,3s^2$', '$1s^2\,2s^2\,2p^5$']
+    explanation: 'Atom sodu oddaje elektron z 3s. Zostaje 10 elektronów, jak w neonie.'
+
+  - id: electron-configuration-05
+    level: 2
+    question: 'Atom siarki ma konfigurację $[Ne]\,3s^2\,3p^4$. Jaką ma jon $S^{2-}$?'
+    answer: '$[Ne]\,3s^2\,3p^6$'
+    wrong: ['$[Ne]\,3s^2\,3p^2$', '$[Ne]\,3s^2\,3p^4\,4s^2$', '$[Ne]\,3p^4$']
+    explanation: 'Ładunek $2-$ to dwa dodatkowe elektrony. Dopełniają podpowłokę 3p.'
+
+  - id: electron-configuration-06
+    level: 2
+    question: 'Który jon ma tyle samo elektronów co atom argonu ($Z = 18$)? Liczby atomowe: Na 11, Mg 12, Al 13, Ca 20.'
+    answer: '$Ca^{2+}$'
+    wrong: ['$Mg^{2+}$', '$Al^{3+}$', '$Na^+$']
+    explanation: '$20 - 2 = 18$. Pozostałe jony mają po 10 elektronów, jak neon.'
+
+  - id: electron-configuration-07
+    level: 2
+    question: 'Pierwiastek ma konfigurację $[Ne]\,3s^2\,3p^1$. Gdzie leży w układzie okresowym?'
+    answer: 'blok p, 13. grupa'
+    wrong: ['blok p, 3. grupa', 'blok s, 13. grupa', 'blok s, 2. grupa']
+    explanation: 'Ostatni elektron jest w p, a elektronów walencyjnych jest 3: $3 + 10 = 13$. To glin.'
+
+  - id: electron-configuration-08
+    level: 1
+    question: 'Magnez ma konfigurację $[Ne]\,3s^2$. Do którego bloku układu okresowego należy?'
+    answer: do bloku s
+    wrong: ['do bloku p', 'do bloku d', 'do bloku f']
+    explanation: 'O bloku decyduje podpowłoka, do której trafiają ostatnie elektrony.'
+
+  - id: electron-configuration-09
+    level: 1
+    question: 'Lit, sód, potas i rubid leżą kolejno, od góry, w 1. grupie. Który atom ma największy promień?'
+    answer: rubid
+    wrong: ['lit', 'sód', 'potas']
+    explanation: 'W dół grupy przybywa powłok, więc atomy są coraz większe.'
+
+  - id: electron-configuration-10
+    level: 2
+    question: 'W 3. okresie leżą kolejno: Na, Mg, Al, Si, P, S, Cl. Który z tych atomów ma najmniejszy promień?'
+    answer: chlor
+    wrong: ['sód', 'glin', 'siarka']
+    explanation: 'W okresie, od lewej do prawej, promień atomu maleje.'
+
+  - id: electron-configuration-11
+    level: 3
+    question: Dlaczego promień atomu maleje w okresie od lewej do prawej?
+    answer: Rośnie ładunek jądra, a powłok nie przybywa
+    wrong: ['Ubywa powłok, a ładunek jądra jest stały', 'Maleje ładunek jądra, a powłok nie przybywa', 'Ubywa elektronów walencyjnych w kolejnych atomach']
+    explanation: 'Coraz więcej protonów mocniej przyciąga elektrony, które są na tej samej powłoce.'
+
+  - id: electron-configuration-12
+    level: 2
+    question: 'Od którego atomu najłatwiej oderwać elektron? Wszystkie leżą w 3. okresie: Na w 1. grupie, Mg w 2., Al w 13., Cl w 17.'
+    answer: od atomu sodu
+    wrong: ['od atomu magnezu', 'od atomu glinu', 'od atomu chloru']
+    explanation: 'Sód ma największy promień i jeden słabo trzymany elektron, więc najmniejszą energię jonizacji.'
+
+  - id: electron-configuration-13
+    level: 3
+    question: 'Kolejne energie jonizacji pierwiastka to 738, 1451, 7733 i 10 540 kJ/mol. W której grupie leży?'
+    answer: w 2. grupie
+    wrong: ['w 1. grupie', 'w 13. grupie', 'w 14. grupie']
+    explanation: 'Wielki skok jest przy trzecim elektronie. Pierwsze dwa są więc walencyjne, a trzeci pochodzi z głębszej powłoki.'
+
+  - id: electron-configuration-14
+    level: 3
+    question: 'Dlaczego jon $Na^+$ jest mniejszy od atomu sodu?'
+    answer: Ma o jedną powłokę mniej
+    wrong: ['Ma o jeden proton więcej', 'Ma o jeden neutron mniej', 'Ma o jedną powłokę więcej']
+    explanation: 'Sód traci jedyny elektron z powłoki 3. Skład jądra się nie zmienia.'
+
+  - id: electron-configuration-15
+    level: 2
+    question: 'Uczeń zapisał konfigurację wapnia: $1s^2\,2s^2\,2p^6\,3s^2\,3p^8$. Suma elektronów to 20. Co jest źle?'
+    answer: W 3p jest za dużo elektronów
+    wrong: ['W 2p jest za mało elektronów', 'Brakuje podpowłoki 2d', 'Podpowłoka 3p powinna być przed 3s']
+    explanation: 'W 3p mieści się 6 elektronów. Dwa ostatnie trafiają do 4s: $[Ar]\,4s^2$.'
+
+  - id: electron-configuration-16
+    level: 1
+    question: 'Fluor ma konfigurację $1s^2\,2s^2\,2p^5$. Ile ma elektronów walencyjnych?'
+    answer: '7'
+    wrong: ['5', '2', '9']
+    explanation: 'Walencyjne są wszystkie elektrony ostatniej powłoki: $2 + 5 = 7$, nie tylko te z podpowłoki p.'
+
+  - id: electron-configuration-17
+    level: 1
+    question: 'Ile powłok elektronowych ma atom o konfiguracji $1s^2\,2s^2\,2p^6\,3s^1$?'
+    answer: '3'
+    wrong: ['1', '4', '11']
+    explanation: 'Powłoki to liczby przed literami: 1, 2 i 3. Cztery są podpowłoki.'
+
+  - id: electron-configuration-18
+    level: 3
+    question: 'Prosty anion $X^-$ ma konfigurację $1s^2\,2s^2\,2p^6$. Jakim pierwiastkiem jest X? Liczby atomowe: O 8, F 9, Ne 10, Na 11.'
+    answer: fluorem
+    wrong: ['tlenem', 'neonem', 'sodem']
+    explanation: 'Anion ma 10 elektronów, w tym jeden dodatkowy. Atom ma ich więc 9.'
+
+  - id: electron-configuration-19
+    level: 2
+    question: Dlaczego potas reaguje z wodą gwałtowniej niż sód?
+    answer: Łatwiej oddaje elektron walencyjny
+    wrong: ['Ma więcej elektronów walencyjnych', 'Mocniej przyciąga elektron walencyjny', 'Ma mniejszy promień atomu']
+    explanation: 'Elektron walencyjny potasu jest dalej od jądra, więc energia jonizacji jest mniejsza.'
+
+  - id: electron-configuration-20
+    level: 3
+    question: 'Jony $O^{2-}$, $F^-$, $Na^+$ i $Mg^{2+}$ mają po 10 elektronów. Który jest najmniejszy? Liczby atomowe: O 8, F 9, Na 11, Mg 12.'
+    answer: '$Mg^{2+}$'
+    wrong: ['$Na^+$', '$F^-$', '$O^{2-}$']
+    explanation: 'Przy tej samej liczbie elektronów najsilniej ściąga je jądro z największą liczbą protonów.'
+
+  - id: electron-configuration-21
+    level: 1
+    question: 'Który atom ma taki schemat klatkowy?'
+    figure:
+      alt: 'Schemat klatkowy. Podpowłoka 1s: jedna klatka z dwiema strzałkami. 2s: jedna klatka z dwiema strzałkami. 2p: trzy klatki, w pierwszej dwie strzałki, w drugiej i trzeciej po jednej'
+      box: [0, 0, 300, 62]
+      draw:
+        - { line: [[20, 26], [54, 26], [54, 60], [20, 60], [20, 26]] }
+        - { line: [[30.33, 31], [30.33, 56]], arrow: true }
+        - { line: [[43.67, 55], [43.67, 30]], arrow: true }
+        - { text: [37, 10], is: '1s' }
+        - { line: [[85, 26], [119, 26], [119, 60], [85, 60], [85, 26]] }
+        - { line: [[95.33, 31], [95.33, 56]], arrow: true }
+        - { line: [[108.67, 55], [108.67, 30]], arrow: true }
+        - { text: [102, 10], is: '2s' }
+        - { line: [[150, 26], [184, 26], [184, 60], [150, 60], [150, 26]] }
+        - { line: [[160.33, 31], [160.33, 56]], arrow: true }
+        - { line: [[173.67, 55], [173.67, 30]], arrow: true }
+        - { line: [[184, 26], [218, 26], [218, 60], [184, 60], [184, 26]] }
+        - { line: [[201, 31], [201, 56]], arrow: true }
+        - { line: [[218, 26], [252, 26], [252, 60], [218, 60], [218, 26]] }
+        - { line: [[235, 31], [235, 56]], arrow: true }
+        - { text: [201, 10], is: '2p' }
+    answer: 'tlen'
+    wrong: ['azot', 'węgiel', 'fluor']
+    explanation: 'Strzałek, czyli elektronów, jest 8. Obojętny atom z 8 elektronami to tlen.'
+
+  - id: electron-configuration-22
+    level: 2
+    question: 'Kropki to pierwiastki od wodoru do wapnia. Do której grupy należą te z literą A?'
+    figure:
+      alt: 'Wykres energii jonizacji 20 kolejnych pierwiastków. Linia ma trzy wysokie szczyty, oznaczone A. Po każdym szczycie energia gwałtownie spada'
+      box: [0, 0, 21, 2900]
+      ratio: 0.58
+      axes: ['liczba atomowa', 'energia']
+      step: [0, 0]
+      draw:
+        - { line: [[1, 1312], [2, 2372], [3, 520], [4, 900], [5, 801], [6, 1086], [7, 1402], [8, 1314], [9, 1681], [10, 2081], [11, 496], [12, 738], [13, 578], [14, 786], [15, 1012], [16, 1000], [17, 1251], [18, 1521], [19, 419], [20, 590]], tone: accent }
+        - { dot: [1, 1312] }
+        - { dot: [2, 2372], is: 'A' }
+        - { dot: [3, 520] }
+        - { dot: [4, 900] }
+        - { dot: [5, 801] }
+        - { dot: [6, 1086] }
+        - { dot: [7, 1402] }
+        - { dot: [8, 1314] }
+        - { dot: [9, 1681] }
+        - { dot: [10, 2081], is: 'A' }
+        - { dot: [11, 496] }
+        - { dot: [12, 738] }
+        - { dot: [13, 578] }
+        - { dot: [14, 786] }
+        - { dot: [15, 1012] }
+        - { dot: [16, 1000] }
+        - { dot: [17, 1251] }
+        - { dot: [18, 1521], is: 'A' }
+        - { dot: [19, 419] }
+        - { dot: [20, 590] }
+    answer: 'gazy szlachetne'
+    wrong: ['fluorowce', 'litowce', 'berylowce']
+    explanation: 'Najtrudniej oderwać elektron od atomu z pełną powłoką. Litowce to najniższe punkty, zaraz za szczytami.'
+
+  - id: electron-configuration-23
+    level: 3
+    question: 'Elektrony atomu w stanie podstawowym zajmują osiem orbitali, a sześć z nich jest całkowicie zapełnionych. Jaki to pierwiastek?'
+    answer: 'krzem, Z = 14'
+    wrong: ['tlen, Z = 8', 'siarka, Z = 16', 'węgiel, Z = 6']
+    explanation: 'W sześciu orbitalach jest 12 elektronów, a w dwóch po jednym: razem 14. Konfiguracja to $1s^2\,2s^2\,2p^6\,3s^2\,3p^2$.'
+
+generators:
+  - id: electrons-in-ion
+    params: {}
+    variants:
+      - { J: 'Na^+', Z: '11', q: '+1' }
+      - { J: 'Mg^{2+}', Z: '12', q: '+2' }
+      - { J: 'Al^{3+}', Z: '13', q: '+3' }
+      - { J: 'K^+', Z: '19', q: '+1' }
+      - { J: 'Ca^{2+}', Z: '20', q: '+2' }
+      - { J: 'Fe^{3+}', Z: '26', q: '+3' }
+      - { J: 'Fe^{2+}', Z: '26', q: '+2' }
+      - { J: 'Zn^{2+}', Z: '30', q: '+2' }
+      - { J: 'Ag^+', Z: '47', q: '+1' }
+      - { J: 'N^{3-}', Z: '7', q: '-3' }
+      - { J: 'O^{2-}', Z: '8', q: '-2' }
+      - { J: 'F^-', Z: '9', q: '-1' }
+      - { J: 'P^{3-}', Z: '15', q: '-3' }
+      - { J: 'S^{2-}', Z: '16', q: '-2' }
+      - { J: 'Cl^-', Z: '17', q: '-1' }
+      - { J: 'Br^-', Z: '35', q: '-1' }
+    compute: { w: Z - q }
+    question: 'Ile elektronów ma jon $<J>$? Liczba atomowa pierwiastka to <Z>.'
+    answer: w
+    wrong: [Z, Z + q, w - q, w + 1]
+    option: <value>
+    explanation: 'Od liczby protonów odejmujemy ładunek jonu: $<Z> - (<q>) = <w>$. Kation ma elektronów mniej, a anion więcej niż protonów.'
+
+  - id: valence-from-z
+    params: {}
+    variants:
+      - { E: litu, Z: '3', v: '1', K: '[He]\,2s^1' }
+      - { E: boru, Z: '5', v: '3', K: '[He]\,2s^2\,2p^1' }
+      - { E: węgla, Z: '6', v: '4', K: '[He]\,2s^2\,2p^2' }
+      - { E: azotu, Z: '7', v: '5', K: '[He]\,2s^2\,2p^3' }
+      - { E: sodu, Z: '11', v: '1', K: '[Ne]\,3s^1' }
+      - { E: magnezu, Z: '12', v: '2', K: '[Ne]\,3s^2' }
+      - { E: glinu, Z: '13', v: '3', K: '[Ne]\,3s^2\,3p^1' }
+      - { E: krzemu, Z: '14', v: '4', K: '[Ne]\,3s^2\,3p^2' }
+      - { E: siarki, Z: '16', v: '6', K: '[Ne]\,3s^2\,3p^4' }
+      - { E: chloru, Z: '17', v: '7', K: '[Ne]\,3s^2\,3p^5' }
+      - { E: wapnia, Z: '20', v: '2', K: '[Ar]\,4s^2' }
+    question: 'Ile elektronów walencyjnych ma atom <E> ($Z = <Z>$)?'
+    answer: v
+    wrong: [8 - v, v + 1, v + 2, v + 3, Z]
+    option: <value>
+    explanation: 'Konfiguracja to $<K>$. Liczymy elektrony ostatniej powłoki.'
+
+  - id: z-from-configuration
+    params: { k: [1, 5] }
+    variants:
+      - { R: He, n: '2', r: '2' }
+      - { R: Ne, n: '3', r: '10' }
+    compute: { w: r + 2 + k }
+    question: 'Atom ma konfigurację $[<R>]\,<n>s^2\,<n>p^<k>$. Jaka jest jego liczba atomowa? Dla $<R>$ $Z = <r>$.'
+    answer: w
+    wrong: [r + k, 2 + k + 10*n, w + 8, w + 1, w - 1]
+    option: <value>
+    explanation: 'Sumujemy elektrony: $<r> + 2 + <k> = <w>$. Atom ma tyle samo protonów.'
+
+  - id: electron-configuration-ionization-bars
+    variants:
+      - { n: 1, a: 0.5, b: 4.6, c: 6.9, d: 9.5, e: 13.4, T: 18, S: 2 }
+      - { n: 2, a: 0.7, b: 1.5, c: 7.7, d: 10.5, e: 13.6, T: 18, S: 2 }
+      - { n: 3, a: 0.6, b: 1.8, c: 2.7, d: 11.6, e: 14.8, T: 18, S: 2 }
+      - { n: 4, a: 0.8, b: 1.6, c: 3.2, d: 4.4, e: 16.1, T: 18, S: 2 }
+      - { n: 1, a: 0.4, b: 3.1, c: 4.4, d: 5.9, e: 8, T: 10, S: 2 }
+      - { n: 2, a: 0.6, b: 1.1, c: 4.9, d: 6.5, e: 8.2, T: 10, S: 2 }
+      - { n: 4, a: 1.1, b: 2.4, c: 4.6, d: 6.2, e: 37.8, T: 40, S: 5 }
+      - { n: 3, a: 0.8, b: 2.4, c: 3.7, d: 25, e: 32.8, T: 40, S: 5 }
+    params: {}
+    question: 'Słupki to pięć kolejnych energii jonizacji pewnego pierwiastka. Ile elektronów walencyjnych ma jego atom?'
+    figure:
+      alt: 'Wykres słupkowy pięciu kolejnych energii jonizacji w MJ/mol: <a>, <b>, <c>, <d>, <e>'
+      box: [0, 0, 5, T]
+      ratio: 0.53
+      axes: ['', 'MJ/mol']
+      step: [1, S]
+      draw:
+        - { bars: { '1': a, '2': b, '3': c, '4': d, '5': e } }
+    answer: n
+    wrong: [n + 1, n + 2, '5', '6', '7']
+    option: '<value>'
+    explanation: 'Największy skok następuje za słupkiem nr <n>. Następny elektron trzeba wyrwać z pełnej powłoki, bliżej jądra.'

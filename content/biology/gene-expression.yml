@@ -1,0 +1,264 @@
+title: Ekspresja genów
+description: Budowa genu, transkrypcja, składanie RNA, kod genetyczny i translacja.
+icon: 📜
+
+examples:
+  - title: Od DNA do białka
+    for: [gene-expression-04, gene-expression-06, gene-expression-18]
+    problem: 'Nić matrycowa DNA ma fragment TAC GGA. Jaki mRNA na niej powstanie?'
+    steps:
+      - 'Dobieramy pary: T-A, A-U, C-G, G-C.'
+      - 'TAC daje AUG, a GGA daje CCU.'
+      - 'mRNA: AUG CCU. AUG to kodon startu, który koduje metioninę.'
+    try:
+      problem: 'Nić matrycowa ma fragment TAC AAG. Jaki mRNA powstanie?'
+      steps:
+        - 'TAC daje AUG.'
+        - 'AAG daje $\boxed{?}$'
+      answer: UUC
+      wrong: [TTC, AAG, UUG]
+      explanation: 'Do A dobieramy U, a do G cytozynę. W RNA nie ma tyminy.'
+
+tasks:
+  - id: gene-expression-01
+    level: 1
+    question: Wszystkie komórki człowieka mają te same geny, a jednak neuron różni się od komórki wątroby. Dlaczego?
+    answer: Działają w nich inne geny
+    wrong:
+      - Mają inną liczbę chromosomów
+      - Mają inny kod genetyczny
+      - Wątroba traci geny neuronów
+    explanation: O wyglądzie komórki decyduje to, które geny ulegają ekspresji. Kod genetyczny jest ten sam.
+
+  - id: gene-expression-02
+    level: 1
+    question: Którą cząsteczkę wytwarza polimeraza RNA?
+    answer: RNA na matrycy DNA
+    wrong:
+      - DNA na matrycy RNA
+      - białko na matrycy mRNA
+      - DNA na matrycy DNA
+    explanation: To transkrypcja. DNA kopiuje polimeraza DNA, a białka powstają na rybosomach.
+
+  - id: gene-expression-19
+    level: 2
+    question: 'Antybiotyk nie pozwala cząsteczkom tRNA przyłączać się do rybosomu bakterii. Co ustanie bezpośrednio?'
+    answer: 'wydłużanie łańcucha białka'
+    wrong:
+      - 'przepisywanie DNA na RNA'
+      - 'podwajanie DNA przed podziałem'
+      - 'rozdzielanie nici DNA'
+    explanation: 'tRNA przynosi aminokwasy, więc bez niego rybosom nie dobuduje białka. Transkrypcja i replikacja nie wymagają rybosomu.'
+
+  - id: gene-expression-04
+    level: 2
+    question: 'Fragment mRNA: AUG GCU UUU UAA. Wybrane kodony: GCU to alanina, UUU to fenyloalanina, AUG to metionina, UAA to stop. Jaki łańcuch powstanie?'
+    answer: metionina, alanina, fenyloalanina
+    wrong:
+      - alanina, fenyloalanina
+      - metionina, alanina, fenyloalanina, kolejna metionina
+      - metionina, fenyloalanina, alanina
+    explanation: Translacja zaczyna się od AUG i kończy na kodonie stop, który nie koduje aminokwasu.
+
+  - id: gene-expression-05
+    level: 1
+    question: Co przynosi do rybosomu cząsteczka tRNA?
+    answer: aminokwas
+    wrong:
+      - kodon stop
+      - gotowe białko
+      - odcinek genu
+    explanation: Antykodon tRNA łączy się z kodonem mRNA, a rybosom dołącza aminokwas do łańcucha.
+
+  - id: gene-expression-06
+    level: 2
+    question: Kodon w mRNA to GCA. Jaki antykodon ma pasujący tRNA, zapisany w kolejności par?
+    answer: CGU
+    wrong:
+      - GCA
+      - CGT
+      - GCU
+    explanation: G łączy się z C, a A z U. W tRNA nie ma tyminy.
+
+  - id: gene-expression-07
+    level: 2
+    question: Gen ma 9000 par zasad, a gotowy mRNA tylko 1500 nukleotydów. Skąd ta różnica?
+    answer: Introny zostały wycięte
+    wrong:
+      - Eksony zostały wycięte
+      - Rybosom odciął część mRNA
+      - Nić DNA jest podwójna
+    explanation: W czasie obróbki RNA introny są usuwane, a eksony łączone. Podwójność nici zmieniłaby długość najwyżej dwukrotnie.
+
+  - id: gene-expression-08
+    level: 3
+    question: Z jednego genu w mięśniu powstaje białko z odcinków 1-2-4, a w wątrobie 1-3-4. Jak to możliwe?
+    answer: Eksony łączą się w różnych układach
+    wrong:
+      - Każda tkanka ma inny kod genetyczny
+      - W każdej tkance zachodzi inna replikacja
+      - Rybosomy wątroby pomijają kodony
+    explanation: To alternatywne składanie RNA. Dzięki niemu z około 20 tysięcy genów powstaje dużo więcej rodzajów białek.
+
+  - id: gene-expression-09
+    level: 1
+    question: Kod genetyczny jest prawie uniwersalny. Co umożliwia ta cecha?
+    answer: wytwarzanie ludzkiej insuliny przez bakterie
+    wrong:
+      - wytwarzanie białek bez aminokwasów
+      - krzyżowanie człowieka z innymi gatunkami
+      - odczytywanie genów bez udziału RNA
+    explanation: Bakteria czyta kodony tak samo jak człowiek, więc z ludzkiego genu złoży takie samo białko.
+
+  - id: gene-expression-10
+    level: 2
+    question: Aminokwas leucyna jest kodowany przez 6 różnych kodonów. Jak nazywa się ta cecha kodu?
+    answer: zdegenerowany
+    wrong:
+      - trójkowy
+      - uniwersalny
+      - bezprzecinkowy
+    explanation: Kodonów jest 64, a aminokwasów 20. Dzięki temu część zmian w DNA nie wpływa na białko.
+
+  - id: gene-expression-11
+    level: 3
+    question: 'W genie podstawiono jeden nukleotyd: kodon GAA (kwas glutaminowy) zmienił się w GAG (też kwas glutaminowy). Co się stanie z białkiem?'
+    answer: Będzie takie samo
+    wrong:
+      - Będzie krótsze o jeden aminokwas
+      - Będzie miało inny aminokwas w tym miejscu
+      - Będzie całkiem inne od tego miejsca
+    explanation: To mutacja cicha. Umożliwia ją zdegenerowany kod genetyczny.
+
+  - id: gene-expression-12
+    level: 3
+    question: W genie wypadł jeden nukleotyd blisko początku. Dlaczego skutek jest zwykle poważniejszy niż po zamianie jednego nukleotydu?
+    answer: Przesuwa się odczyt wszystkich dalszych kodonów
+    wrong:
+      - Zmienia się tylko jeden kodon w środku białka
+      - Gen dzieli się na dwa osobne geny
+      - Kod genetyczny zmienia się w całej komórce
+    explanation: Kodony czytane są po trzy, bez przerw. Przesunięcie ramki zmienia prawie wszystkie kolejne aminokwasy.
+
+  - id: gene-expression-13
+    level: 2
+    question: Mutacja zamieniła kodon tryptofanu w środku genu na kodon stop. Jakie białko powstanie?
+    answer: skrócone
+    wrong:
+      - wydłużone
+      - o tej samej długości
+      - z tyminą zamiast tryptofanu
+    explanation: Rybosom kończy pracę na kodonie stop. Ucięte białko zwykle nie działa.
+
+  - id: gene-expression-14
+    level: 3
+    question: Lek wiąże się z polimerazą RNA i ją blokuje. Który proces ustanie jako pierwszy?
+    answer: powstawanie nowego mRNA
+    wrong:
+      - łączenie aminokwasów na rybosomach
+      - podwajanie DNA w fazie S
+      - rozkład glukozy w cytoplazmie
+    explanation: Translacja trwa jeszcze jakiś czas dzięki już istniejącym mRNA, a potem też słabnie. Podobnie działa trucizna muchomora sromotnikowego.
+
+  - id: gene-expression-15
+    level: 1
+    question: Gdzie w komórce człowieka zachodzi transkrypcja, a gdzie translacja białek osocza?
+    answer: w jądrze, a potem na rybosomach
+    wrong:
+      - na rybosomach, a potem w jądrze
+      - w jądrze, a potem w lizosomie
+      - w cytoplazmie, a potem w aparacie Golgiego
+    explanation: W jądrze powstaje i dojrzewa mRNA. Do translacji przechodzi on przez pory do cytoplazmy.
+
+  - id: gene-expression-16
+    level: 3
+    question: |-
+      Do komórek hodowanych w laboratorium dodano hormon X. Zmierzono ilość mRNA pewnego genu:
+      bez X: 10
+      z X: 80
+      z X i blokerem transkrypcji: 10
+
+      Jak działa hormon X?
+    answer: włącza transkrypcję tego genu
+    wrong:
+      - włącza translację jego mRNA
+      - hamuje transkrypcję tego genu
+      - przyspiesza rozkład jego mRNA
+    explanation: Po zablokowaniu transkrypcji mRNA nie przybywa, więc hormon działał na etapie powstawania RNA. Geny nie są zawsze włączone.
+
+  - id: gene-expression-17
+    level: 2
+    question: Prawidłowy kariotyp mężczyzny zapisuje się 46, XY. Co oznacza zapis 47, XXY?
+    answer: mężczyznę z dodatkowym chromosomem X
+    wrong:
+      - mężczyznę z dodatkowym chromosomem 21
+      - kobietę z dodatkowym chromosomem Y
+      - kobietę bez jednego chromosomu X
+    explanation: O płci męskiej decyduje obecność chromosomu Y. To zespół Klinefeltera, który często wykrywa się dopiero przy leczeniu niepłodności.
+
+  - id: gene-expression-18
+    level: 2
+    question: Polimeraza RNA buduje mRNA na dolnej nici DNA. Jaką sekwencję ma ten mRNA?
+    figure:
+      alt: 'Dwie nici DNA. Górna od 5′ do 3′: ATG CCT GAA. Dolna od 3′ do 5′: TAC GGA CTT'
+      box: [0, 0, 300, 110]
+      draw:
+        - { line: [[40, 82], [260, 82]], tone: accent }
+        - { line: [[40, 28], [260, 28]], tone: accent }
+        - { text: [20, 82], is: 5′ }
+        - { text: [280, 82], is: 3′ }
+        - { text: [20, 28], is: 3′ }
+        - { text: [280, 28], is: 5′ }
+        - { text: [150, 100], is: 'ATG CCT GAA' }
+        - { text: [150, 10], is: 'TAC GGA CTT' }
+        - { text: [150, 55], is: nić matrycowa na dole }
+    answer: 5′ AUG CCU GAA 3′
+    wrong: [5′ UAC GGA CUU 3′, 5′ ATG CCT GAA 3′, 5′ AAG UCC GUA 3′]
+    explanation: mRNA jest komplementarny do nici dolnej, więc wygląda jak górna, tylko z U zamiast T.
+
+generators:
+  - id: gene-expression-protein-length-from-mrna
+    params:
+      a: [20, 400]
+    compute:
+      N: 3*a + 3
+      K: a + 1
+    question: 'Liczba nukleotydów w odcinku kodującym mRNA, razem z kodonem startu i kodonem stop: **<N>**. Ile aminokwasów ma powstające białko?'
+    answer: a
+    wrong: [K, a - 1, N, a + 3, 2*a]
+    option: <value>
+    explanation: 'Kodonów jest $<N> : 3 = <K>$. Kodon stop nie koduje aminokwasu, więc białko ma $<a>$.'
+
+  - id: gene-expression-codon-start-count
+    params:
+      a: [20, 300]
+    compute:
+      N: 3*a + 3
+      B: 3*a
+    question: 'Liczba aminokwasów w białku tuż po powstaniu: **<a>**. Ile nukleotydów ma kodujący je odcinek mRNA razem z kodonem stop?'
+    answer: N
+    wrong: [B, a, a + 3, N + 3, B - 3]
+    option: <value>
+    explanation: 'Każdy aminokwas to 3 nukleotydy: $3 \cdot <a> = <B>$. Do tego 3 na kodon stop, razem $<N>$.'
+
+  - id: gene-expression-exons
+    params: { a: [2, 6], b: [2, 6], i: [4, 8] }
+    compute: { E: 50*a, F: 50*b, I: 100*i, m: E + F, all: m + I }
+    question: To odcinek genu, na którym powstaje pre-mRNA. Ile nukleotydów zostanie w tym RNA po splicingu?
+    figure:
+      alt: 'Schemat genu: ekson 1 ma <E> nukleotydów, intron <I>, a ekson 2 <F>'
+      box: [0, 0, 300, 100]
+      draw:
+        - { area: [[5, 35], [90, 35], [90, 70], [5, 70]], tone: accent }
+        - { line: [[90, 52], [210, 52]] }
+        - { area: [[210, 35], [295, 35], [295, 70], [210, 70]], tone: accent }
+        - { text: [47, 52], is: '<E>' }
+        - { text: [150, 70], is: '<I>' }
+        - { text: [252, 52], is: '<F>' }
+        - { text: [47, 88], is: ekson 1 }
+        - { text: [150, 34], is: intron }
+        - { text: [252, 88], is: ekson 2 }
+    answer: m
+    wrong: [all, I, E, E + I, F + I]
+    option: <value>
+    explanation: 'Intron zostaje wycięty, a eksony się łączą: $<E> + <F> = <m>$ nukleotydów.'

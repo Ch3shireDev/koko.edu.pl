@@ -1,0 +1,376 @@
+title: Myślenie komputacyjne
+description: Liczby pierwsze, szyfr Cezara, szukanie w tekście, sortowanie i ciągi.
+icon: 🧠
+requires: [algorithms, programming]
+
+examples:
+  - title: Sortowanie przez wstawianie
+    for: [computational-thinking-15, computational-thinking-22]
+    problem: Posortuj rosnąco 5, 2, 7, 4. Każdą kolejną liczbę wstawiaj we właściwe miejsce wśród liczb po lewej.
+    steps:
+      - 'Sama liczba 5 jest już ułożona. Wstawiamy 2 przed 5: 2, 5, 7, 4.'
+      - 'Liczba 7 jest większa od 5, więc zostaje: 2, 5, 7, 4.'
+      - 'Liczbę 4 wstawiamy między 2 i 5: 2, 4, 5, 7.'
+    try:
+      problem: 'Sortujesz tak samo 6, 3, 8, 1. Dwie pierwsze liczby są już ułożone: 3, 6, 8, 1. Ile liczb trzeba przesunąć, żeby wstawić jedynkę?'
+      steps:
+        - Liczba 8 zostaje na miejscu, bo jest większa od 6.
+        - Jedynka trafia na początek, więc w prawo przesuwają się 3, 6 i 8.
+        - 'Liczba przesunięć: $\boxed{?}$'
+      answer: '3'
+      wrong:
+        - '1'
+        - '2'
+        - '4'
+      explanation: 'Przesuwają się wszystkie liczby większe od wstawianej: 3, 6 i 8. Wynik to 1, 3, 6, 8.'
+
+  - title: Zamiana na system dwójkowy
+    for: [computational-thinking-07]
+    problem: Zapisz liczbę 13 w systemie dwójkowym, dzieląc ją przez 2.
+    steps:
+      - '$13 : 2 = 6$ reszty 1, a $6 : 2 = 3$ reszty 0.'
+      - '$3 : 2 = 1$ reszty 1, a $1 : 2 = 0$ reszty 1. Kończymy na zerze.'
+      - 'Reszty czytamy od ostatniej do pierwszej: 1101.'
+    try:
+      problem: Zapisz tak samo liczbę 20 w systemie dwójkowym.
+      steps:
+        - Kolejne ilorazy to 10, 5, 2, 1, 0.
+        - Kolejne reszty to 0, 0, 1, 0, 1.
+        - 'Czytamy od końca: $\boxed{?}$'
+      answer: '10100'
+      wrong:
+        - '00101'
+        - '10010'
+        - '11000'
+      explanation: 16 + 4 = 20, więc zapis to 10100. Odczyt od pierwszej reszty daje odwrócony wynik.
+
+tasks:
+  - id: computational-thinking-01
+    level: 1
+    question: Program ma znaleźć najszybszą trasę metrem. Których danych nie potrzebuje?
+    answer: nazw ulic nad tunelami
+    wrong:
+      - czasu jazdy między stacjami
+      - listy połączeń stacji
+      - czasu przesiadek
+    explanation: Pomijanie zbędnych szczegółów to abstrakcja. Trasa zależy tylko od połączeń i czasów.
+
+  - id: computational-thinking-02
+    level: 1
+    question: Masz napisać program, który układa plan lekcji. Co ustalić najpierw?
+    answer: jakie warunki musi spełniać plan
+    wrong:
+      - w jakim języku napisać program
+      - jak nazwać zmienne i funkcje programu
+      - jak szybko będzie działał program
+    explanation: 'Najpierw określamy problem: dane, wynik i warunki. Dopiero potem wybieramy metodę i piszemy kod.'
+
+  - id: computational-thinking-03
+    level: 2
+    question: Program liczy średnią ocen i działa dla list 3, 4, 5 oraz 2, 2. Jaki test najpewniej ujawni jeszcze błąd?
+    answer: pusta lista
+    wrong:
+      - lista 1, 2, 3
+      - lista 4, 4, 4
+      - lista z dziesięcioma ocenami
+    explanation: Przy pustej liście program dzieli przez 0. Warto testować przypadki skrajne, a nie tylko typowe.
+
+  - id: computational-thinking-04
+    level: 2
+    question: Sprawdzasz, czy 97 jest liczbą pierwszą, dzieląc przez kolejne liczby od 2. Jaki największy dzielnik wystarczy sprawdzić?
+    answer: '9'
+    wrong:
+      - '48'
+      - '96'
+      - '10'
+    explanation: 10 · 10 to już więcej niż 97. Gdyby 97 miało większy dzielnik, miałoby też mniejszy od 10.
+
+  - id: computational-thinking-05
+    level: 2
+    question: |-
+      Dla której liczby funkcja da złą odpowiedź na pytanie, czy n jest liczbą pierwszą?
+      ```
+      def p(n):
+        i = 2
+        while i * i <= n:
+          if n % i == 0: return False
+          i = i + 1
+        return True
+      ```
+    answer: '1'
+    wrong:
+      - '2'
+      - '9'
+      - '25'
+    explanation: Dla 1 pętla się nie wykona i funkcja zwróci True, a 1 nie jest liczbą pierwszą. Trzeba to sprawdzić osobno.
+
+  - id: computational-thinking-06
+    level: 3
+    question: |-
+      W teście pierwszości ktoś napisał
+      ```
+      while i * i < n:
+      ```
+      zamiast i * i <= n. Którą liczbę złożoną program uzna za pierwszą?
+    answer: '49'
+    wrong:
+      - '51'
+      - '57'
+      - '77'
+    explanation: Przy 49 pętla kończy się przed sprawdzeniem 7, bo 7 · 7 nie jest mniejsze od 49. Błąd dotyczy kwadratów liczb pierwszych.
+
+  - id: computational-thinking-07
+    level: 1
+    question: Zamieniasz 26 na system dwójkowy. Kolejne reszty z dzielenia przez 2 to 0, 1, 0, 1, 1. Jaki jest wynik?
+    answer: '11010'
+    wrong:
+      - '01011'
+      - '10110'
+      - '11011'
+    explanation: 'Reszty czytamy od ostatniej do pierwszej. Sprawdzenie: 16 + 8 + 2 = 26.'
+
+  - id: computational-thinking-08
+    level: 2
+    question: Program dodaje ułamki o mianownikach 12 i 18. Wie, że NWD(12, 18) = 6. Jaki najmniejszy wspólny mianownik obliczy?
+    answer: '36'
+    wrong:
+      - '216'
+      - '72'
+      - '6'
+    explanation: 'NWW to iloczyn liczb podzielony przez ich NWD: 12 · 18 : 6 = 36.'
+
+  - id: computational-thinking-09
+    level: 2
+    question: 'Komputer układa nazwy plików jak zwykłe teksty, znak po znaku. Ułóż je w tej kolejności.'
+    order:
+      - 'foto1'
+      - 'foto10'
+      - 'foto2'
+      - 'foto21'
+      - 'foto3'
+    explanation: 'Na piątym miejscu znak 1 jest przed znakiem 2, a długość liczy się dopiero wtedy, gdy początek jest taki sam. Dlatego pisze się foto02.'
+
+  - id: computational-thinking-10
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      print(min('lis', 'Zebra', 'kot'))
+      ```
+    answer: Zebra
+    wrong:
+      - kot
+      - lis
+      - błąd, bo to teksty
+    explanation: Python porównuje kody znaków, a wielkie litery mają mniejsze kody niż małe. Alfabetycznie pierwszy byłby kot.
+
+  - id: computational-thinking-11
+    level: 2
+    question: Szukasz wzorca „aba” w tekście „ababa”, przykładając go w każdym miejscu po kolei. Ile razy go znajdziesz?
+    answer: '2'
+    wrong:
+      - '1'
+      - '3'
+      - '5'
+    explanation: Wzorzec zaczyna się na 1. i na 3. pozycji. Wystąpienia mogą na siebie zachodzić.
+
+  - id: computational-thinking-12
+    level: 1
+    question: Szyfr Cezara przesuwa każdą literę o 3 miejsca dalej w alfabecie A-Z bez polskich znaków. Jak zaszyfrujesz KOT?
+    answer: NRW
+    wrong:
+      - HLQ
+      - NRV
+      - MQV
+    explanation: K, L, M, N, więc K zmienia się w N. HLQ powstaje, gdy przesuwasz litery w złą stronę.
+
+  - id: computational-thinking-13
+    level: 2
+    question: Tekst zaszyfrowano szyfrem Cezara z kluczem 4 (alfabet A-Z bez polskich znaków). Szyfrogram to HSQ. Jaki był tekst?
+    answer: DOM
+    wrong:
+      - DOL
+      - LWU
+      - COM
+    explanation: 'Cofamy każdą literę o 4 miejsca: H do D, S do O, Q do M. LWU to ponowne szyfrowanie.'
+
+  - id: computational-thinking-14
+    level: 3
+    question: Tekst zaszyfrowano szyfrem Cezara z kluczem 5 w alfabecie 26 liter. Masz program, który umie tylko szyfrować. Jaki klucz mu podasz, żeby odczytać tekst?
+    answer: '21'
+    wrong:
+      - '5'
+      - '31'
+      - '13'
+    explanation: 5 + 21 = 26, czyli pełny obrót alfabetu, więc każda litera wraca na swoje miejsce.
+
+  - id: computational-thinking-15
+    level: 1
+    question: Sortowanie przez wstawianie ułożyło już 2, 5, 9. Następna liczba to 4. Gdzie trafi?
+    answer: między 2 i 5
+    wrong:
+      - między 5 i 9
+      - na początek
+      - na koniec
+    explanation: Liczby 5 i 9 przesuwają się w prawo, a 4 zajmuje zwolnione miejsce.
+
+  - id: computational-thinking-16
+    level: 2
+    question: Sortowanie bąbelkowe porównuje sąsiednie liczby od lewej i zamienia je, gdy lewa jest większa. Co powstanie z 5, 1, 4, 2 po jednym przejściu?
+    answer: 1, 4, 2, 5
+    wrong:
+      - 1, 2, 4, 5
+      - 1, 5, 4, 2
+      - 1, 5, 2, 4
+    explanation: Liczba 5 zamienia się kolejno z 1, 4 i 2. Po jednym przejściu na pewno na miejscu jest tylko największa.
+
+  - id: computational-thinking-17
+    level: 3
+    question: Ile zamian wykona sortowanie bąbelkowe dla ciągu 4, 3, 2, 1?
+    answer: '6'
+    wrong:
+      - '3'
+      - '4'
+      - '12'
+    explanation: Każda para stoi w złej kolejności i wymaga jednej zamiany. Par jest 3 + 2 + 1 = 6.
+
+  - id: computational-thinking-18
+    level: 2
+    question: W czasie całego przejścia sortowania bąbelkowego nie było ani jednej zamiany. Co można zrobić?
+    answer: zakończyć, bo ciąg jest ułożony
+    wrong:
+      - powtórzyć przejście od początku ciągu
+      - odwrócić kolejność całego ciągu
+      - zacząć porównywać co drugą liczbę
+    explanation: Brak zamian znaczy, że każda para sąsiadów stoi dobrze, więc cały ciąg jest posortowany.
+
+  - id: computational-thinking-19
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      a, b = 1, 1
+      for i in range(5):
+        a, b = b, a + b
+      print(a)
+      ```
+    answer: '8'
+    wrong:
+      - '5'
+      - '13'
+      - '6'
+    explanation: 'Zmienna a przyjmuje kolejne liczby Fibonacciego: 1, 1, 2, 3, 5, 8. Po pięciu krokach jest to 8.'
+
+  - id: computational-thinking-20
+    level: 3
+    question: |-
+      Ten program miał liczyć ciąg Fibonacciego. Co wypisze?
+      ```
+      a, b = 1, 1
+      for i in range(4):
+        a = b
+        b = a + b
+      print(b)
+      ```
+    answer: '16'
+    wrong:
+      - '8'
+      - '5'
+      - '13'
+    explanation: Zmienna a traci starą wartość, zanim zostanie dodana, więc b za każdym razem się podwaja. Trzeba pisać a, b = b, a + b.
+
+  - id: computational-thinking-21
+    level: 2
+    question: 'Liczby to czas przejazdu metrem w minutach. Ile minut trwa najszybsza trasa z D do Z?'
+    figure:
+      alt: 'Mapa metra z czasami w minutach: D i R 7, R i Z 4, D i P 3, P i Z 9, P i R 2'
+      box: [0, 0, 10, 6]
+      draw:
+        - { line: [[1.48, 3.27], [4.52, 4.93]] }
+        - { text: [2.8, 4.47], is: '7' }
+        - { line: [[5.48, 4.93], [8.52, 3.27]] }
+        - { text: [7.2, 4.47], is: '4' }
+        - { line: [[1.48, 2.73], [4.52, 1.07]] }
+        - { text: [2.8, 1.53], is: '3' }
+        - { line: [[5.48, 1.07], [8.52, 2.73]] }
+        - { text: [7.2, 1.53], is: '9' }
+        - { line: [[5, 1.35], [5, 4.65]] }
+        - { text: [5.42, 3], is: '2' }
+        - { circle: [1, 3, 0.55] }
+        - { text: [1, 3], is: D }
+        - { circle: [5, 5.2, 0.55] }
+        - { text: [5, 5.2], is: R }
+        - { circle: [5, 0.8, 0.55] }
+        - { text: [5, 0.8], is: P }
+        - { circle: [9, 3, 0.55] }
+        - { text: [9, 3], is: Z }
+    answer: '9'
+    wrong: ['11', '12', '5']
+    explanation: 'Trasa D, P, R, Z trwa 3 + 2 + 4 = 9 minut. Ma więcej przystanków niż D, R, Z, a mimo to jest o 2 minuty szybsza.'
+
+  - id: computational-thinking-22
+    level: 2
+    question: 'Sortujesz rosnąco przez wstawianie: kolejną liczbę wstawiasz na właściwe miejsce wśród tych po lewej. Ułóż kolejne stany ciągu, zaczynając od danych.'
+    order:
+      - '5, 2, 4, 1'
+      - '2, 5, 4, 1'
+      - '2, 4, 5, 1'
+      - '1, 2, 4, 5'
+    explanation: 'Wstawiasz kolejno 2, 4 i 1. Po każdym kroku ułożona część po lewej jest dłuższa o jedną liczbę.'
+
+generators:
+  - id: computational-thinking-pattern
+    params: {m: [2, 6], d: [4, 30]}
+    compute: {n: m + d, w: d + 1}
+    question: 'Długość tekstu: <n>. Długość wzorca: <m>. Metoda naiwna przykłada wzorzec w każdym możliwym miejscu. Ile jest tych miejsc?'
+    answer: w
+    wrong: [d, n, w + 1, d - 1, n + 1]
+    option: <value>
+    explanation: 'Ostatnie miejsce jest wtedy, gdy koniec wzorca trafia na koniec tekstu: <n> - <m> + 1 = <w>. Łatwo zapomnieć o dodaniu 1.'
+
+  - id: computational-thinking-sequence
+    params: {a: [2, 9], m: [2, 3], d: [1, 6]}
+    compute: {b: a*m + d, c: b*m + d, w: c*m + d}
+    question: Pierwszy wyraz ciągu to <a>. Każdy następny to poprzedni pomnożony przez <m> i zwiększony o <d>. Ile wynosi czwarty wyraz?
+    answer: w
+    wrong: [c, w*m + d, c*m, w + d, w - 2*d - 1, a*m*m*m + d]
+    option: <value>
+    explanation: 'Kolejne wyrazy: <a>, <b>, <c>, <w>. Od pierwszego do czwartego są 3 kroki.'
+
+  - id: computational-thinking-bubble-pass
+    params: {n: [5, 30]}
+    compute: {a: n - 1, b: n - 2, w: 2*n - 3}
+    question: 'Sortowanie bąbelkowe porównuje sąsiednie liczby. W drugim przejściu pomija ostatnią, bo stoi już na miejscu. Ile porównań wykona w dwóch pierwszych przejściach? Liczb do ułożenia: <n>.'
+    answer: w
+    wrong: [2*n, 2*n - 2, 2*n - 1, n - 1, 2*n - 4]
+    option: <value>
+    explanation: Pierwsze przejście to <a> porównań, bo par sąsiadów jest o jedną mniej niż liczb. Drugie to <b>. Razem <w>.
+
+  - id: computational-thinking-flow
+    params: {a: [1, 9], d: [1, 9]}
+    compute: {p: 2*a + d, w: 4*a + 3*d}
+    question: 'Co wypisze algorytm z tego schematu?'
+    figure:
+      alt: 'Schemat blokowy: x = <a>, i = 1. Czy i jest mniejsze od 3? Jeśli tak: x zmienia się na 2 razy x plus <d>, i rośnie o 1, wracamy do pytania. Jeśli nie: wypisz x'
+      box: [0, 0.8, 10, 8.1]
+      draw:
+        - { line: [[1.1, 6.5], [4.5, 6.5], [4.5, 8], [1.1, 8], [1.1, 6.5]] }
+        - { text: [2.8, 7.53], is: 'x = <a>' }
+        - { text: [2.8, 6.97], is: 'i = 1' }
+        - { line: [[2.8, 6.5], [2.8, 5.4]], arrow: true }
+        - { line: [[0.7, 4.3], [2.8, 5.4], [4.9, 4.3], [2.8, 3.2], [0.7, 4.3]] }
+        - { text: [2.8, 4.3], is: 'i < 3' }
+        - { line: [[4.9, 4.3], [6.2, 4.3]], arrow: true }
+        - { text: [5.4, 4.8], is: 'tak' }
+        - { line: [[6.2, 3.55], [9.8, 3.55], [9.8, 5.05], [6.2, 5.05], [6.2, 3.55]] }
+        - { text: [8, 4.58], is: 'x = 2*x + <d>' }
+        - { text: [8, 4.02], is: 'i = i + 1' }
+        - { line: [[8, 5.05], [8, 6], [2.8, 6]], arrow: true }
+        - { line: [[2.8, 3.2], [2.8, 1.9]], arrow: true }
+        - { text: [3.45, 2.6], is: 'nie' }
+        - { line: [[1.1, 0.92], [4.5, 0.92], [4.5, 1.88], [1.1, 1.88], [1.1, 0.92]] }
+        - { text: [2.8, 1.4], is: wypisz x }
+    answer: w
+    wrong: [p, 2*w + d, 4*a + 2*d, 4*a + d, w + 1]
+    option: '<value>'
+    explanation: 'Pętla działa dla i = 1 oraz i = 2, czyli dwa razy: x zmienia się na <p>, a potem na <w>. Dla i = 3 warunek jest już fałszywy.'

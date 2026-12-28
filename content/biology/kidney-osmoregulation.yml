@@ -1,0 +1,273 @@
+title: Wydalanie i osmoregulacja
+description: Filtracja, resorpcja, wazopresyna, badanie moczu i dializa.
+icon: 💧
+
+examples:
+  - title: Ile wody odzyskują nerki
+    for: [kidney-osmoregulation-kidney-resorption]
+    problem: 'W ciągu doby powstaje 180 l moczu pierwotnego i 2 l moczu ostatecznego. Ile wody wróciło do krwi?'
+    steps:
+      - Mocz pierwotny powstaje przez przesączenie osocza w kłębuszkach.
+      - 'W kanalikach większość wody wraca do krwi: $180 - 2 = 178$ l.'
+      - 'To prawie 99% przesączu.'
+    try:
+      problem: 'W ciągu godziny powstaje 7500 ml moczu pierwotnego i 80 ml ostatecznego. Ile płynu wróciło do krwi?'
+      steps:
+        - 'Od przesączu odejmujemy to, co wydalono.'
+        - '$7500 - 80 = \boxed{?}$ ml'
+      answer: 7420 ml
+      wrong: [7580 ml, 80 ml, 6700 ml]
+      explanation: 'Do krwi wraca cały przesącz bez moczu ostatecznego.'
+
+tasks:
+  - id: kidney-osmoregulation-01
+    level: 1
+    question: W której kolejności powstaje mocz w nefronie?
+    answer: filtracja, resorpcja, sekrecja
+    wrong:
+      - resorpcja, filtracja, sekrecja
+      - sekrecja, resorpcja, filtracja
+      - resorpcja, sekrecja, filtracja
+    explanation: Najpierw osocze przesącza się w kłębuszku. Potem kanaliki odzyskują potrzebne substancje, a na końcu dodają zbędne.
+
+  - id: kidney-osmoregulation-02
+    level: 2
+    question: |-
+      Stężenia u zdrowej osoby (g/l):
+      osocze: białko 75, glukoza 1, mocznik 0,3
+      mocz pierwotny: białko 0, glukoza 1, mocznik 0,3
+      mocz ostateczny: białko 0, glukoza 0, mocznik 20
+
+      Co stało się z glukozą?
+    answer: Przesączyła się i cała wróciła do krwi
+    wrong:
+      - Nie przeszła przez kłębuszek nerkowy
+      - Przesączyła się i zamieniła w mocznik
+      - Została wydzielona do kanalików z krwi
+    explanation: Glukoza jest w moczu pierwotnym, a nie ma jej w ostatecznym, więc uległa resorpcji.
+
+  - id: kidney-osmoregulation-03
+    level: 2
+    question: |-
+      Stężenia u zdrowej osoby (g/l):
+      osocze: białko 75, mocznik 0,3
+      mocz pierwotny: białko 0, mocznik 0,3
+      mocz ostateczny: białko 0, mocznik 20
+
+      Dlaczego w moczu pierwotnym nie ma białka?
+    answer: Cząsteczki białek są zbyt duże
+    wrong:
+      - Białka wracają do krwi w kanaliku
+      - Białka rozkładają się do mocznika
+      - Białka są zużywane przez komórki nerki
+    explanation: Ściana kłębuszka działa jak sito. Mocznik jest mały i przechodzi, a potem zagęszcza się wraz z utratą wody.
+
+  - id: kidney-osmoregulation-04
+    level: 1
+    question: Który związek powstaje w wątrobie z amoniaku i jest usuwany głównie przez nerki?
+    answer: mocznik
+    wrong:
+      - kwas moczowy
+      - bilirubina
+      - kreatynina
+    explanation: Kwas moczowy powstaje z zasad azotowych, bilirubina z hemu, a kreatynina w mięśniach.
+
+  - id: kidney-osmoregulation-05
+    level: 1
+    question: Nerki usuwają mocznik. Którą zbędną substancję usuwają głównie płuca?
+    answer: dwutlenek węgla
+    wrong:
+      - kwas moczowy
+      - barwniki żółciowe
+      - nadmiar soli mineralnych
+    explanation: Dwutlenek węgla powstaje w oddychaniu komórkowym. Barwniki żółciowe usuwa wątroba z żółcią, a sole i kwas moczowy nerki.
+
+  - id: kidney-osmoregulation-06
+    level: 2
+    question: W upalny dzień po długim biegu bez picia we krwi rośnie stężenie soli. Jak reaguje organizm?
+    answer: wydziela więcej wazopresyny
+    wrong:
+      - wydziela mniej wazopresyny
+      - wydziela więcej rozcieńczonego moczu
+      - zatrzymuje filtrację w kłębuszkach
+    explanation: Wazopresyna zwiększa odzyskiwanie wody w kanalikach zbiorczych. Mocz jest skąpy i ciemny.
+
+  - id: kidney-osmoregulation-07
+    level: 2
+    question: Alkohol hamuje wydzielanie wazopresyny. Jaki jest tego skutek?
+    answer: większa ilość moczu i odwodnienie
+    wrong:
+      - mniejsza ilość moczu i obrzęki
+      - większa ilość moczu i nadmiar wody w ciele
+      - mniejsza ilość moczu i spadek stężenia soli we krwi
+    explanation: Bez wazopresyny mniej wody wraca z kanalików do krwi. To jedna z przyczyn pragnienia następnego dnia.
+
+  - id: kidney-osmoregulation-08
+    level: 2
+    question: Pewna osoba wydala na dobę 12 l bardzo rozcieńczonego moczu bez glukozy. Podany wyciąg z wazopresyną usuwa objawy. Co jest przyczyną choroby?
+    answer: niedobór wazopresyny
+    wrong:
+      - nadmiar wazopresyny
+      - niedobór insuliny
+      - uszkodzenie kłębuszków
+    explanation: To moczówka prosta. W nieleczonej cukrzycy w moczu byłaby glukoza.
+
+  - id: kidney-osmoregulation-09
+    level: 1
+    question: Które naczynie doprowadza krew do nerki?
+    answer: tętnica nerkowa
+    wrong:
+      - żyła nerkowa
+      - żyła wrotna
+      - moczowód
+    explanation: Tętnica nerkowa odchodzi od aorty. Moczowód odprowadza mocz z nerki do pęcherza.
+
+  - id: kidney-osmoregulation-10
+    level: 2
+    question: Tętniczka doprowadzająca krew do kłębuszka jest szersza niż odprowadzająca. Co to powoduje?
+    answer: wysokie ciśnienie krwi w kłębuszku
+    wrong:
+      - niskie ciśnienie krwi w kłębuszku
+      - szybszą resorpcję glukozy w kanaliku
+      - powstawanie wazopresyny w kłębuszku
+    explanation: Krew łatwiej wpływa, niż wypływa. Wysokie ciśnienie wypycha osocze do torebki nefronu.
+
+  - id: kidney-osmoregulation-11
+    level: 3
+    question: Po dużym krwotoku ciśnienie krwi pacjenta bardzo spadło, a nerki przestały wytwarzać mocz. Dlaczego?
+    answer: Brakuje ciśnienia potrzebnego do filtracji
+    wrong:
+      - Kanaliki odzyskują tylko białka
+      - Nerki przestały wytwarzać mocznik
+      - Pęcherz moczowy nie może się skurczyć
+    explanation: Siłą napędową filtracji jest ciśnienie krwi w kłębuszku. Długi spadek ciśnienia może trwale uszkodzić nerki.
+
+  - id: kidney-osmoregulation-12
+    level: 1
+    question: W moczu wykryto dużo białka i krwinki czerwone. Która część nefronu jest najpewniej uszkodzona?
+    answer: kłębuszek nerkowy
+    wrong:
+      - kanalik bliższy
+      - pętla nefronu
+      - kanalik dalszy
+    explanation: Sprawny kłębuszek nie przepuszcza krwinek ani dużych białek. Dlatego badanie ogólne moczu pomaga wcześnie wykryć chorobę nerek.
+
+  - id: kidney-osmoregulation-13
+    level: 2
+    question: W moczu zdrowego nastolatka po ciężkim treningu znaleziono śladowe białko. Tydzień później badanie wyszło prawidłowo. Jak to ocenić?
+    answer: Wysiłek może przejściowo zwiększyć ilość białka
+    wrong:
+      - To dowód trwałego uszkodzenia kłębuszków
+      - To dowód cukrzycy wykrytej przypadkiem
+      - Badanie moczu nie pozwala wykryć białka
+    explanation: Dlatego badanie moczu wykonuje się po odpoczynku i powtarza. Stale obecne białko wymaga diagnostyki nerek.
+
+  - id: kidney-osmoregulation-14
+    level: 3
+    question: Pacjent z cukrzycą ma we krwi tak dużo glukozy, że pojawia się ona w moczu, a moczu jest więcej niż zwykle. Dlaczego moczu przybywa?
+    answer: Glukoza w kanaliku osmotycznie zatrzymuje wodę
+    wrong:
+      - Glukoza przyspiesza bicie serca i filtrację
+      - Glukoza rozszerza kanaliki i pęcherz
+      - Glukoza pobudza wydzielanie wazopresyny
+    explanation: Nośniki nie nadążają z odzyskiwaniem glukozy. Cukier zostaje w moczu i utrudnia powrót wody do krwi.
+
+  - id: kidney-osmoregulation-15
+    level: 2
+    question: W hemodializie krew płynie po jednej stronie błony, a płyn dializacyjny po drugiej. Dlaczego mocznik opuszcza krew?
+    answer: W płynie nie ma mocznika, więc zachodzi dyfuzja
+    wrong:
+      - W płynie jest dużo mocznika, więc zachodzi osmoza
+      - Błona aktywnie pompuje mocznik dzięki ATP
+      - Enzymy na błonie rozkładają mocznik
+    explanation: Mocznik przechodzi od większego stężenia do mniejszego. Płyn trzeba stale wymieniać, żeby różnica się utrzymała.
+
+  - id: kidney-osmoregulation-16
+    level: 3
+    question: Płyn dializacyjny zawiera glukozę w takim stężeniu, jak we krwi zdrowej osoby. Po co?
+    answer: żeby glukoza nie uciekała z krwi
+    wrong:
+      - żeby zastąpić pacjentowi posiłek
+      - żeby przyspieszyć usuwanie białek
+      - żeby glukoza wypchnęła mocznik z krwi
+    explanation: Gdy stężenia po obu stronach są równe, dyfuzja nie zmienia ilości glukozy we krwi. Podobnie dobiera się sole.
+
+  - id: kidney-osmoregulation-17
+    level: 3
+    question: Rozbitek pije wodę morską o zasoleniu 3,5%. Nerki człowieka mogą wytworzyć mocz o zasoleniu najwyżej około 2%. Co się stanie?
+    answer: Odwodni się, bo sól wymaga dodatkowej wody
+    wrong:
+      - Nawodni się, bo nerki zatrzymają całą sól
+      - Nawodni się, ale tylko przy małych porcjach
+      - Nic się nie zmieni, bo sól opuści ciało z kałem
+    explanation: Żeby usunąć sól z 1 l takiej wody, trzeba wydalić więcej niż 1 l moczu. Bilans wody jest ujemny.
+
+  - id: kidney-osmoregulation-18
+    level: 2
+    question: To schemat nefronu z cewką zbiorczą. Gdzie glukoza wraca z przesączu do krwi?
+    figure: &nephron
+      alt: 'Schemat nefronu. A to kłębuszek w torebce, od niej odchodzi pofałdowany kanalik B, dalej długa pętla C schodząca w dół i wracająca w górę, a na końcu pionowa cewka D, do której uchodzi kanalik'
+      box: [-8, 0, 308, 210]
+      draw:
+        - { circle: [50, 160, 30], fill: true, tone: accent }
+        - { circle: [50, 160, 17], fill: true }
+        - { line: [[80, 160], [92, 160], [97, 182], [109, 182], [109, 140], [121, 140], [121, 182], [133, 182], [133, 120], [133, 40], [140, 24], [152, 24], [159, 40], [159, 150], [176, 150], [176, 180], [190, 180], [190, 150], [204, 150], [204, 170], [235, 170]] }
+        - { area: [[235, 200], [255, 200], [255, 8], [235, 8]], tone: accent }
+        - { text: [50, 116], is: A }
+        - { text: [115, 200], is: B }
+        - { text: [146, 80], is: C }
+        - { text: [274, 80], is: D }
+    answer: w miejscu B
+    wrong: [w miejscu A, w miejscu C, w miejscu D]
+    explanation: B to kanalik kręty pierwszego rzędu, który odzyskuje całą glukozę zdrowej osoby. W kłębuszku A glukoza dopiero przechodzi do przesączu.
+
+  - id: kidney-osmoregulation-19
+    level: 2
+    question: 'Po marszu bez picia rośnie ilość wazopresyny. Gdzie najbardziej wzrośnie przez to odzysk wody?'
+    figure: *nephron
+    answer: w miejscu D
+    wrong: [w miejscu A, w miejscu B, w miejscu C]
+    explanation: Wazopresyna zwiększa przepuszczalność cewki zbiorczej dla wody, więc mocz jest bardziej zagęszczony. W B woda wraca niezależnie od tego hormonu.
+
+  - id: kidney-osmoregulation-20
+    level: 2
+    question: 'Dlaczego glukoza pojawia się w moczu dopiero przy 180 mg/dl we krwi?'
+    figure:
+      alt: 'Wydalanie glukozy z moczem wynosi zero przy stężeniu we krwi od 0 do 180 mg/dl, a potem równomiernie rośnie'
+      box: [0, 0, 420, 100]
+      ratio: 0.42
+      step: [60, 0]
+      axes: [glukoza we krwi w mg/dl, glukoza w moczu]
+      draw:
+        - { line: [[0, 0], [180, 0], [420, 90]], tone: accent }
+    answer: Kanalik nie nadąża jej odzyskiwać
+    wrong: [Dopiero wtedy przechodzi do przesączu, Cewka zbiorcza zaczyna ją wydzielać, Nerki zaczynają ją same wytwarzać]
+    explanation: Glukoza przechodzi do przesączu zawsze, ale zwykle cała wraca do krwi. Powyżej progu nośników jest za mało i nadmiar zostaje w moczu.
+
+  - id: kidney-osmoregulation-21
+    level: 2
+    question: 'Jedna osoba wypiła szybko litr czystej wody, a druga litr 0,9% roztworu soli. W ciągu godziny pierwsza oddała znacznie więcej moczu. Dlaczego?'
+    answer: 'Czysta woda obniżyła wydzielanie wazopresyny'
+    wrong:
+      - 'Czysta woda zwiększyła wydzielanie wazopresyny'
+      - 'Roztwór soli w ogóle nie wchłonął się w jelicie'
+      - 'Roztwór soli całkowicie zatrzymał filtrację w nerkach'
+    explanation: 'Czysta woda rozcieńcza krew, więc wazopresyny jest mniej i nerki odzyskują mniej wody. Roztwór 0,9% ma podobne stężenie jak osocze.'
+
+generators:
+  - id: kidney-osmoregulation-kidney-resorption
+    params:
+      g: [6, 9]
+      h: [2, 12]
+      u: [4, 15]
+    compute:
+      F: 1000*g
+      P: 1000*g*h
+      U: 10*u*h
+      R: 1000*g*h - 10*u*h
+      k: 10*u
+    question: 'Nerki przesączają **<F> ml** osocza na godzinę i w tym czasie wydalają **<k> ml** moczu. Ile płynu wróci do krwi w ciągu **<h>** godzin?'
+    answer: R
+    wrong: [P, P + U, U, P - k, F - k]
+    option: <value> ml
+    explanation: 'W ciągu godziny wraca $<F> - <k>$ ml. Razem: $<h> \cdot (<F> - <k>) = <R>$ ml.'

@@ -1,0 +1,286 @@
+title: Czworokąty i okręgi
+description: Czworokąty wpisane i opisane na okręgu, twierdzenie odwrotne do twierdzenia Talesa.
+icon: ⭕
+requires: [circles-similarity]
+
+examples:
+  - title: Czworokąt wpisany w okrąg
+    for: [cyclic-quadrilaterals-23, cyclic-quadrilaterals-03, cyclic-quadrilaterals-05, cyclic-quadrilaterals-07, cyclic-quadrilaterals-angle, cyclic-quadrilaterals-central-to-opposite]
+    problem: 'Czworokąt $ABCD$ jest wpisany w okrąg. Kąt $A$ ma $64°$, a kąt $B$ ma $105°$. Ile mają kąty $C$ i $D$?'
+    steps:
+      - 'W czworokącie wpisanym w okrąg przeciwległe kąty mają razem $180°$.'
+      - 'Naprzeciw $A$ leży $C$: $180° - 64° = 116°$.'
+      - 'Naprzeciw $B$ leży $D$: $180° - 105° = 75°$.'
+    try:
+      problem: 'Czworokąt $KLMN$ jest wpisany w okrąg. Kąt $K$ ma $82°$. Ile ma kąt $M$?'
+      steps:
+        - 'Kąty $K$ i $M$ leżą naprzeciw siebie.'
+        - '$180° - 82° = \boxed{?}$'
+      answer: '$98°$'
+      wrong: ['$82°$', '$108°$', '$8°$']
+      explanation: 'Przeciwległe kąty dopełniają się do $180°$, a nie są równe.'
+
+  - title: Czworokąt opisany na okręgu
+    for: [cyclic-quadrilaterals-24, cyclic-quadrilaterals-04, cyclic-quadrilaterals-21, cyclic-quadrilaterals-side]
+    problem: 'Czworokąt $ABCD$ jest opisany na okręgu. $AB = 6$, $BC = 9$, $CD = 8$. Ile ma $DA$?'
+    steps:
+      - 'W czworokącie opisanym na okręgu sumy przeciwległych boków są równe: $AB + CD = BC + DA$.'
+      - '$6 + 8 = 9 + DA$, więc $DA = 5$.'
+    try:
+      problem: 'Czworokąt $ABCD$ jest opisany na okręgu. $AB = 7$, $BC = 4$, $CD = 5$. Ile ma $DA$?'
+      steps:
+        - '$7 + 5 = 4 + DA$'
+        - '$DA = \boxed{?}$'
+      answer: '$8$'
+      wrong: ['$6$', '$2$', '$16$']
+      explanation: '$12 - 4 = 8$. Dodajemy boki przeciwległe, a nie sąsiednie.'
+
+tasks:
+  - id: cyclic-quadrilaterals-23
+    level: 1
+    question: 'Romb ma kąt $70°$. Czy da się na nim opisać okrąg?'
+    answer: 'nie, bo przeciwległe kąty są ostre lub rozwarte'
+    wrong:
+      - 'nie, bo sumy przeciwległych boków są równe'
+      - 'tak, bo wszystkie boki są równe'
+      - 'tak, bo przekątne są prostopadłe'
+    explanation: 'Przeciwległe kąty muszą mieć razem $180°$, a tu mają $140°$ i $220°$. Równe sumy boków oznaczają, że da się okrąg **wpisać**.'
+
+  - id: cyclic-quadrilaterals-24
+    level: 1
+    question: 'W które prostokąty da się wpisać okrąg?'
+    answer: 'tylko w kwadraty'
+    wrong:
+      - 'we wszystkie'
+      - 'w żadne'
+      - 'tylko w te, które nie są kwadratami'
+    explanation: 'Sumy przeciwległych boków muszą być równe: $2a = 2b$, więc $a = b$.'
+
+  - id: cyclic-quadrilaterals-03
+    level: 1
+    question: 'Na którym czworokącie zawsze da się opisać okrąg?'
+    answer: 'trapez równoramienny'
+    wrong: ['trapez prostokątny', 'równoległobok', 'romb']
+    explanation: 'Kąty przy ramieniu trapezu mają razem $180°$, a w równoramiennym przeciwległe kąty też dają $180°$.'
+
+  - id: cyclic-quadrilaterals-04
+    level: 1
+    question: 'W który czworokąt zawsze da się wpisać okrąg?'
+    answer: 'romb'
+    wrong: ['prostokąt', 'równoległobok', 'trapez równoramienny']
+    explanation: 'Romb ma równe boki, więc sumy przeciwległych boków są równe. W prostokącie jest tak tylko wtedy, gdy to kwadrat.'
+
+  - id: cyclic-quadrilaterals-05
+    level: 1
+    question: 'Czworokąt $ABCD$ jest wpisany w okrąg. Kąt przyległy do kąta $C$ ma $85°$. Ile ma kąt $A$?'
+    answer: '$85°$'
+    wrong: ['$95°$', '$5°$', '$170°$']
+    explanation: 'Kąt $C$ ma $180° - 85° = 95°$, więc kąt $A$ ma $180° - 95° = 85°$.'
+
+  - id: cyclic-quadrilaterals-06
+    level: 1
+    question: 'Na ramionach kąta $O$ leżą punkty: $A$ i $B$ na jednym, $C$ i $D$ na drugim. $OA = 3$, $AB = 2$. Kiedy proste $AC$ i $BD$ są równoległe?'
+    answer: '$OC = 6$, $CD = 4$'
+    wrong: ['$OC = 6$, $CD = 5$', '$OC = 5$, $CD = 4$', '$OC = 4$, $CD = 3$']
+    explanation: 'Twierdzenie odwrotne do twierdzenia Talesa: potrzebna jest równość $\frac{OA}{AB} = \frac{OC}{CD}$, a $\frac{3}{2} = \frac{6}{4}$.'
+
+  - id: cyclic-quadrilaterals-07
+    level: 2
+    question: 'W czworokącie wpisanym w okrąg kąty $A$, $B$, $C$ mają się do siebie jak $2 : 3 : 4$. Ile ma kąt $D$?'
+    answer: '$90°$'
+    wrong: ['$60°$', '$120°$', '$80°$']
+    explanation: '$A + C$ to 6 części, czyli $180°$. Jedna część ma $30°$, więc $B = 90°$ i $D = 180° - 90°$.'
+
+  - id: cyclic-quadrilaterals-08
+    level: 2
+    question: 'Trapez opisany na okręgu ma ramiona 5 i 7. Jaką długość ma odcinek łączący środki ramion?'
+    answer: '$6$'
+    wrong: ['$12$', '$5$', '$7$']
+    explanation: 'Suma podstaw jest równa sumie ramion, czyli 12. Szukany odcinek to połowa sumy podstaw.'
+
+  - id: cyclic-quadrilaterals-25
+    level: 2
+    question: 'W trapez wpisano okrąg o promieniu 3. Jaką wysokość ma ten trapez?'
+    answer: '$6$'
+    wrong:
+      - '$3$'
+      - '$9$'
+      - '$12$'
+    explanation: 'Okrąg jest styczny do obu podstaw, więc odległość między nimi to średnica.'
+
+  - id: cyclic-quadrilaterals-10
+    level: 2
+    question: 'Trapez równoramienny o podstawach 2 i 8 jest opisany na okręgu. Jaki promień ma ten okrąg?'
+    answer: '$2$'
+    wrong: ['$4$', '$5$', '$\frac{5}{2}$']
+    explanation: 'Ramię ma $\frac{2 + 8}{2} = 5$, a wysokość $\sqrt{5^2 - 3^2} = 4$. Promień to połowa wysokości.'
+
+  - id: cyclic-quadrilaterals-11
+    level: 2
+    question: 'W każdy deltoid wypukły da się wpisać okrąg.'
+    answer: true
+    explanation: 'Deltoid ma dwie pary równych boków sąsiednich, więc obie sumy przeciwległych boków są jednakowe.'
+
+  - id: cyclic-quadrilaterals-12
+    level: 2
+    question: 'Punkty $A$ i $B$ leżą na jednym ramieniu kąta $O$, a $C$ i $D$ na drugim. $OA = 6$, $OB = 15$, $OC = 8$. Dla jakiej długości $OD$ proste $AC$ i $BD$ są równoległe?'
+    answer: '$20$'
+    wrong: ['$12$', '$17$', '$24$']
+    explanation: 'Potrzebna jest równość $\frac{OA}{OB} = \frac{OC}{OD}$, więc $OD = \frac{15 \cdot 8}{6} = 20$. Wynik 12 to sam odcinek $CD$.'
+
+  - id: cyclic-quadrilaterals-13
+    level: 2
+    question: 'Czworokąt $ABCD$ jest wpisany w okrąg, a kąt $ABD$ ma $40°$. Który kąt na pewno też ma $40°$?'
+    answer: '$ACD$'
+    wrong: ['$BCD$', '$CBD$', '$ADC$']
+    explanation: 'Kąty $ABD$ i $ACD$ są wpisane i oparte na tym samym łuku $AD$.'
+
+  - id: cyclic-quadrilaterals-14
+    level: 2
+    question: 'Podano kolejne kąty czworokątów. Na którym da się opisać okrąg?'
+    answer: '80°, 95°, 100°, 85°'
+    wrong: ['80°, 100°, 95°, 85°', '70°, 110°, 70°, 110°', '90°, 90°, 100°, 80°']
+    explanation: 'Sprawdzamy kąty pierwszy i trzeci: $80° + 100° = 180°$. W pozostałych suma przeciwległych jest inna.'
+
+  - id: cyclic-quadrilaterals-15
+    level: 2
+    question: 'Romb ma bok 6 i kąt ostry $60°$. Jaki promień ma okrąg wpisany w ten romb?'
+    answer: '$\frac{3\sqrt{3}}{2}$'
+    wrong: ['$3\sqrt{3}$', '$3$', '$\frac{3}{2}$']
+    explanation: 'Wysokość rombu to $6\sin 60° = 3\sqrt{3}$, a promień to jej połowa.'
+
+  - id: cyclic-quadrilaterals-16
+    level: 3
+    question: 'Czworokąt $ABCD$ jest wpisany w okrąg. $AB = 8$, $BC = 5$, $CD = 3$, a kąt $B$ ma $60°$. Ile ma $DA$?'
+    answer: '$5$'
+    wrong: ['$7$', '$8$', '$6$']
+    explanation: 'Z twierdzenia cosinusów $AC^2 = 64 + 25 - 40 = 49$. Kąt $D$ ma $120°$, więc $49 = 9 + x^2 + 3x$ i $x = 5$.'
+
+  - id: cyclic-quadrilaterals-17
+    level: 3
+    question: 'Czworokąt $ABCD$ jest wpisany w okrąg o średnicy $AC$. $AB = 7$, $BC = 24$, $CD = 15$. Jakie ma pole?'
+    answer: '$234$'
+    wrong: ['$468$', '$264$', '$168$']
+    explanation: 'Kąty $B$ i $D$ są proste. $AC = 25$, $DA = 20$, a pole to $\frac{7 \cdot 24}{2} + \frac{15 \cdot 20}{2} = 84 + 150$.'
+
+  - id: cyclic-quadrilaterals-18
+    level: 3
+    question: 'Trapez prostokątny jest opisany na okręgu o promieniu 4. Dłuższe ramię ma 10. Jakie ma pole?'
+    answer: '$72$'
+    wrong: ['$144$', '$80$', '$90$']
+    explanation: 'Krótsze ramię to średnica, czyli 8. Suma podstaw to $8 + 10 = 18$, więc pole to $\frac{18 \cdot 8}{2} = 72$.'
+
+  - id: cyclic-quadrilaterals-19
+    level: 3
+    question: 'Trapez równoramienny opisany na okręgu ma pole 8 i kąt ostry $30°$. Jaką długość ma ramię?'
+    answer: '$4$'
+    wrong: ['$8$', '$2$', '$4\sqrt{2}$']
+    explanation: 'Dla ramienia $c$ wysokość to $\frac{c}{2}$, a połowa sumy podstaw to $c$. Pole $\frac{c^2}{2} = 8$ daje $c = 4$.'
+
+  - id: cyclic-quadrilaterals-20
+    level: 3
+    question: 'Trapez jest wpisany w okrąg, a jego dłuższa podstawa to średnica o długości 10. Ramię ma 6. Jaką wysokość ma trapez?'
+    answer: '4,8'
+    wrong: ['3,6', '6,4', '2,8']
+    explanation: 'Ramię, przekątna i średnica tworzą trójkąt prostokątny o bokach 6, 8, 10. Jego wysokość to $\frac{6 \cdot 8}{10} = 4{,}8$.'
+
+  - id: cyclic-quadrilaterals-21
+    level: 2
+    question: 'Czworokąt jest opisany na okręgu. Zaznaczono punkty styczności i cztery długości. Jaki obwód ma czworokąt?'
+    figure:
+      alt: 'Czworokąt opisany na okręgu. Odcinki od kolejnych wierzchołków do najbliższych punktów styczności mają długości 2, 3, 5 i 4'
+      box: [-5.78, -4.18, 5.7, 4.57]
+      draw:
+        - { circle: [0, 0, 3.32] }
+        - { line: [[-2.43, -3.01], [2.52, -3.69], [4.4, 4.08], [-4.48, 2.62], [-2.43, -3.01]] }
+        - { dot: [-3.12, -1.13], tone: accent }
+        - { dot: [-0.45, -3.29], tone: accent }
+        - { dot: [3.22, -0.78], tone: accent }
+        - { dot: [-0.54, 3.27], tone: accent }
+        - { text: [-3.27, -2.25], is: '2' }
+        - { text: [0.96, -4.01], is: '3' }
+        - { text: [4.32, 1.53], is: '5' }
+        - { text: [-2.6, 3.47], is: '4' }
+    answer: '$28$'
+    wrong: ['$14$', '$21$', '$42$']
+    explanation: 'Odcinki stycznych z jednego wierzchołka są równe, więc każda długość występuje dwa razy: $2(2 + 3 + 5 + 4) = 28$.'
+
+  - id: cyclic-quadrilaterals-22
+    level: 2
+    question: 'Liczby to długości kolejnych odcinków na ramionach kąta. Które proste są równoległe?'
+    figure:
+      alt: 'Kąt o wierzchołku O. Na dolnym ramieniu leżą kolejno A, B, C, a odcinki OA, AB, BC mają 2, 2 i 3. Na górnym leżą D, E, F, a odcinki OD, DE, EF mają 3, 3 i 3. Narysowano odcinki AD, BE i CF'
+      box: [-0.8, -0.9, 8.2, 6.4]
+      draw:
+        - { line: [[0, 0], [7.9, 0]] }
+        - { line: [[0, 0], [7.72, 6.03]] }
+        - { line: [[2, 0], [2.36, 1.85]], tone: accent }
+        - { line: [[4, 0], [4.73, 3.69]], tone: accent }
+        - { line: [[7, 0], [7.09, 5.54]], tone: accent }
+        - { text: [1, -0.55], is: '2' }
+        - { text: [3, -0.55], is: '2' }
+        - { text: [5.5, -0.55], is: '3' }
+        - { text: [0.88, 1.32], is: '3' }
+        - { text: [3.25, 3.17], is: '3' }
+        - { text: [5.61, 5.02], is: '3' }
+        - { text: [0, -0.5], is: 'O' }
+        - { text: [2, -0.55], is: 'A' }
+        - { text: [4, -0.55], is: 'B' }
+        - { text: [7, -0.55], is: 'C' }
+        - { text: [2.06, 2.25], is: 'D' }
+        - { text: [4.43, 4.09], is: 'E' }
+        - { text: [6.79, 5.94], is: 'F' }
+    answer: 'tylko $AD$ i $BE$'
+    wrong: ['tylko $BE$ i $CF$', 'tylko $AD$ i $CF$', '$AD$, $BE$ i $CF$']
+    explanation: '$\frac{OA}{OB} = \frac{2}{4}$ i $\frac{OD}{OE} = \frac{3}{6}$ są równe, więc $AD \parallel BE$. Dla $C$ i $F$ mamy $\frac{4}{7} \ne \frac{6}{9}$.'
+
+generators:
+  - id: cyclic-quadrilaterals-angle
+    params: { a: [50, 85], b: [95, 130] }
+    compute: { w: 180 - b }
+    question: 'Czworokąt $ABCD$ jest wpisany w okrąg. Kąt $A$ ma $<a>°$, a kąt $B$ ma $<b>°$. Ile ma kąt $D$?'
+    answer: w
+    wrong: [180 - a, b, 360 - a - b, 190 - b, w - 5]
+    option: '$<value>°$'
+    explanation: 'Kąt $D$ leży naprzeciw kąta $B$, więc ma $180° - <b>° = <w>°$. Kąt $A$ nie jest tu potrzebny.'
+
+  - id: cyclic-quadrilaterals-side
+    params: { a: [8, 13], b: [6, 9], c: [8, 13] }
+    compute: { s: a + c, w: s - b }
+    question: 'Czworokąt $ABCD$ jest opisany na okręgu. $AB = <a>$, $BC = <b>$, $CD = <c>$. Ile ma $DA$?'
+    answer: w
+    wrong: [a + b - c, b + c - a, s, s + b, w + 1, w + 2]
+    option: '$<value>$'
+    explanation: 'Sumy przeciwległych boków są równe: $<a> + <c> = <b> + DA$, więc $DA = <w>$.'
+
+  - id: cyclic-quadrilaterals-area
+    params: { r: [2, 9], t: [0, 10] }
+    compute: { p: 4*r + t, o: 2*p, w: r*p }
+    question: 'Czworokąt o obwodzie $<o>$ jest opisany na okręgu o promieniu $<r>$. Jakie ma pole?'
+    answer: w
+    wrong: [2*w, w + r, p, w - r, p + r]
+    option: '$<value>$'
+    explanation: 'Pole to połowa obwodu razy promień: $<p> \cdot <r> = <w>$.'
+
+  - id: cyclic-quadrilaterals-central-to-opposite
+    params: { x: [52, 80] }
+    compute: { m: 2*x, w: 180 - x }
+    question: 'Punkt $O$ to środek okręgu. Ile stopni ma kąt $BCD$?'
+    figure:
+      alt: 'Czworokąt ABCD wpisany w okrąg o środku O. Kąt środkowy BOD od strony wierzchołka C ma <m> stopni'
+      box: [-4.8, -3.7, 4.8, 3.7]
+      draw:
+        - { circle: [0, 0, 3] }
+        - { line: [[-2.9, 0.78], [3*sin((90 - x)*0.0174533), -3*sin((x)*0.0174533)], [2.97, 0.42], [3*sin((90 - x)*0.0174533), 3*sin((x)*0.0174533)], [-2.9, 0.78]] }
+        - { line: [[3*sin((90 - x)*0.0174533), -3*sin((x)*0.0174533)], [0, 0], [3*sin((90 - x)*0.0174533), 3*sin((x)*0.0174533)]], tone: muted }
+        - { angle: [[3*sin((90 - x)*0.0174533), -3*sin((x)*0.0174533)], [0, 0], [3*sin((90 - x)*0.0174533), 3*sin((x)*0.0174533)]], is: '<m>°', tone: muted }
+        - { dot: [0, 0] }
+        - { text: [-0.45, 0], is: 'O' }
+        - { text: [-3.33, 0.89], is: 'A' }
+        - { text: [3.47, 0.49], is: 'C' }
+        - { text: [3.5*sin((90 - x)*0.0174533), -3.45*sin((x)*0.0174533)], is: 'B' }
+        - { text: [3.5*sin((90 - x)*0.0174533), 3.45*sin((x)*0.0174533)], is: 'D' }
+    answer: w
+    wrong: [x, m, 180 - m, 90 + x, 90 - x]
+    option: '$<value>°$'
+    explanation: 'Kąt $A$ jest oparty na tym samym łuku co kąt środkowy, więc ma $<x>°$. Kąty $A$ i $C$ dają razem $180°$, zatem szukany kąt ma $<w>°$.'

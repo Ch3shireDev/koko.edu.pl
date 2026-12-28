@@ -1,0 +1,480 @@
+title: 'Prąd elektryczny: obwody'
+description: Prawo Ohma, pierwsze prawo Kirchhoffa, moc i dioda.
+icon: 🔌
+
+examples:
+  - title: Pierwsze prawo Kirchhoffa
+    for: [circuits-04, circuits-19, circuits-kirchhoff, circuits-ammeters]
+    problem: Do węzła wpływają prądy 5 A i 2 A. Jednym z dwóch pozostałych przewodów wypływa 4 A. Jaki prąd płynie drugim?
+    steps:
+      - 'Wpływa razem: $5 + 2 = 7$ A. Tyle samo musi wypływać.'
+      - 'Drugim przewodem wypływa: $7 - 4 = 3$ A.'
+    try:
+      problem: Do węzła wpływa prąd 9 A. Wypływają trzy prądy, a dwa z nich to 2 A i 4 A. Jaki jest trzeci?
+      steps:
+        - 'Znane prądy wypływające: $2 + 4 = 6$ A.'
+        - 'Trzeci prąd: $9 - 6 = \boxed{?}$'
+      answer: 3 A
+      wrong:
+        - 5 A
+        - 6 A
+        - 15 A
+      explanation: Ładunek nie gromadzi się w węźle, więc suma prądów wypływających jest równa prądowi wpływającemu.
+
+  - title: Dane z tabliczki
+    for: [circuits-15, circuits-17, circuits-rated-current]
+    problem: Na czajniku jest napis 230 V, 2300 W. Jaki prąd pobiera?
+    steps:
+      - 'Moc to iloczyn napięcia i natężenia: $P = U \cdot I$.'
+      - $I = \frac{P}{U} = \frac{2300}{230} = 10$ A
+    try:
+      problem: Na żelazku jest napis 230 V, 1150 W. Jaki prąd pobiera?
+      steps:
+        - $I = \frac{P}{U}$
+        - $I = \frac{1150}{230} = \boxed{?}$
+      answer: 5 A
+      wrong:
+        - 0,2 A
+        - 50 A
+        - 920 A
+      explanation: 'Dzielimy moc przez napięcie: $1150 : 230 = 5$ A. Wynik 0,2 A to dzielenie w odwrotnej kolejności.'
+
+tasks:
+  - id: circuits-01
+    level: 1
+    question: Przez przewód przepłynął ładunek 12 C w ciągu 4 s. Jakie było natężenie prądu?
+    answer: 3 A
+    wrong:
+      - 8 A
+      - 16 A
+      - 48 A
+    explanation: 'Natężenie mówi, ile ładunku przepływa w ciągu sekundy: $I = \frac{12}{4} = 3$ A.'
+
+  - id: circuits-02
+    level: 2
+    question: Ogrzewasz drut miedziany i kryształ krzemu. Jak zmienia się ich opór?
+    answer: miedzi rośnie, krzemu maleje
+    wrong:
+      - miedzi maleje, krzemu rośnie
+      - obu materiałów rośnie
+      - obu materiałów maleje
+    explanation: W metalu silniejsze drgania atomów utrudniają ruch elektronów. W półprzewodniku ogrzanie uwalnia nowe nośniki prądu.
+
+  - id: circuits-03
+    level: 3
+    question: Żarówki z włóknem przepalają się najczęściej w chwili włączenia. Dlaczego?
+    answer: Zimne włókno ma mały opór, więc prąd jest bardzo duży
+    wrong:
+      - Zimne włókno ma duży opór, więc prąd jest bardzo mały
+      - W chwili włączenia napięcie w sieci jest większe
+      - Gorące włókno ma mniejszy opór niż zimne
+    explanation: Opór metalu rośnie z temperaturą. Zanim włókno się rozgrzeje, płynie prąd kilka razy większy niż podczas świecenia.
+
+  - id: circuits-04
+    level: 1
+    question: 'Pierwsze prawo Kirchhoffa wynika z zasady zachowania:'
+    answer: ładunku
+    wrong:
+      - energii
+      - pędu
+      - masy
+    explanation: Ładunek nie znika i nie gromadzi się w węźle, więc ile go wpływa, tyle wypływa.
+
+  - id: circuits-05
+    level: 1
+    question: Czy za świecącą żarówką płynie mniejszy prąd niż przed nią?
+    answer: false
+    explanation: Żarówka nie zużywa ładunku. Zamienia energię elektryczną na światło i ciepło, a natężenie prądu jest przed nią i za nią takie samo.
+
+  - id: circuits-06
+    level: 1
+    question: W pilocie są 4 baterie po 1,5 V połączone szeregowo, zgodnie z oznaczeniami. Jakie dają napięcie?
+    answer: 6 V
+    wrong:
+      - 1,5 V
+      - 3 V
+      - 5,5 V
+    explanation: 'Napięcia ogniw połączonych szeregowo się dodają: $4 \cdot 1{,}5 = 6$ V.'
+
+  - id: circuits-07
+    level: 3
+    question: Do latarki na 3 baterie po 1,5 V, połączone szeregowo, wkładasz jedną baterię odwrotnie. Jakie napięcie daje zestaw?
+    answer: 1,5 V
+    wrong:
+      - 0 V
+      - 3 V
+      - 4,5 V
+    explanation: 'Odwrócona bateria odejmuje swoje napięcie: $1{,}5 + 1{,}5 - 1{,}5 = 1{,}5$ V.'
+
+  - id: circuits-08
+    level: 2
+    question: Dlaczego urządzenia w domu łączy się równolegle, a nie szeregowo?
+    answer: Każde ma wtedy pełne 230 V i działa niezależnie
+    wrong:
+      - Przez każde płynie wtedy taki sam prąd
+      - Napięcie dzieli się wtedy po równo
+      - Opór całej sieci jest wtedy największy
+    explanation: W połączeniu szeregowym wyłączenie jednego urządzenia wyłączyłoby wszystkie, a napięcie by się podzieliło.
+
+  - id: circuits-09
+    level: 2
+    question: Do gniazdek w kuchni podłączasz coraz więcej włączonych urządzeń. Co dzieje się w obwodzie?
+    answer: całkowity prąd rośnie, a opór zastępczy maleje
+    wrong:
+      - całkowity prąd rośnie i opór zastępczy rośnie
+      - całkowity prąd maleje, a opór zastępczy rośnie
+      - całkowity prąd się nie zmienia, a napięcie rośnie
+    explanation: Każde urządzenie to nowa gałąź dla prądu. Zbyt duży prąd wyłącza bezpiecznik nadprądowy.
+
+  - id: circuits-10
+    level: 3
+    question: Kiedy bezpiecznik różnicowy odcina prąd?
+    answer: gdy wraca inny prąd, niż wpłynął
+    wrong:
+      - gdy urządzenia mają razem zbyt dużą moc
+      - gdy napięcie w sieci spada poniżej 230 V
+      - gdy prąd zmienia kierunek na przeciwny
+    explanation: Różnica oznacza, że część prądu ucieka, na przykład przez ciało człowieka do ziemi.
+
+  - id: circuits-11
+    level: 2
+    question: Metalową obudowę pralki łączy się z przewodem uziemiającym. Po co?
+    answer: Przy uszkodzeniu izolacji odprowadzi prąd do ziemi
+    wrong:
+      - W czasie prania dostarcza pralce dodatkowy prąd
+      - W czasie prania zmniejsza zużycie energii
+      - Przy braku zasilania podtrzymuje działanie pralki
+    explanation: Gdy przewód pod napięciem dotknie obudowy, prąd popłynie do ziemi, a zabezpieczenie odłączy obwód.
+
+  - id: circuits-12
+    level: 1
+    question: Dioda LED świeci, podłączona przez opornik do baterii. Odwracasz baterię. Co robi dioda?
+    answer: gaśnie
+    wrong:
+      - świeci tak samo
+      - świeci w innym kolorze
+      - świeci słabiej
+    explanation: Dioda przewodzi prąd tylko w jednym kierunku. Zwykła żarówka świeciłaby tak samo.
+
+  - id: circuits-13
+    level: 2
+    question: Do źródła prądu przemiennego podłączasz szeregowo diodę i opornik. Jaki prąd płynie przez opornik?
+    answer: w jednym kierunku, z przerwami
+    wrong:
+      - w jednym kierunku, bez przerw
+      - w obu kierunkach, ale słabszy
+      - żaden, bo dioda blokuje obwód
+    explanation: Dioda przepuszcza tylko tę połowę każdego okresu, w której prąd płynie w jej kierunku przewodzenia.
+
+  - id: circuits-14
+    level: 2
+    question: Jaką funkcję pełnią diody w ładowarce telefonu?
+    answer: Zamieniają prąd przemienny w jednokierunkowy
+    wrong:
+      - Obniżają napięcie sieci z 230 V do 5 V
+      - Gromadzą energię na czas przerwy w zasilaniu
+      - Zwiększają częstotliwość prądu przemiennego
+    explanation: Taki układ diod to prostownik. Bateria telefonu musi być ładowana prądem płynącym w jedną stronę.
+
+  - id: circuits-15
+    level: 3
+    question: Grzejnik ma na tabliczce 230 V, 1000 W. Podłączasz go do napięcia 115 V. Jaką ma moc, jeśli jego opór się nie zmienia?
+    answer: 250 W
+    wrong:
+      - 500 W
+      - 1000 W
+      - 2000 W
+    explanation: Dwa razy mniejsze napięcie daje też 2 razy mniejszy prąd, więc moc $P = U \cdot I$ maleje 4 razy.
+
+  - id: circuits-16
+    level: 2
+    question: Zamiast żarówki 60 W używasz lampy LED 10 W. Ile energii oszczędzisz przez 1000 godzin świecenia?
+    answer: 50 kWh
+    wrong:
+      - 5 kWh
+      - 70 kWh
+      - 50 000 kWh
+    explanation: Różnica mocy to 50 W. $50 \cdot 1000 = 50\,000$ Wh, czyli 50 kWh.
+
+  - id: circuits-17
+    level: 2
+    question: Przedłużacz wytrzymuje najwyżej 10 A przy 230 V. Które urządzenia możesz włączyć do niego jednocześnie?
+    answer: czajnik 2000 W i lampkę 40 W
+    wrong:
+      - czajnik 2000 W i toster 800 W
+      - grzejnik 1500 W i suszarkę 1200 W
+      - żelazko 2400 W i ładowarkę 20 W
+    explanation: Największa łączna moc to $230 \cdot 10 = 2300$ W. Czajnik z lampką pobiera 2040 W.
+
+  - id: circuits-18
+    level: 1
+    question: 'Mierzysz prąd w oporniku: przy 2 V płynie 0,1 A, a przy 4 V płynie 0,2 A. Jaki prąd popłynie przy 6 V?'
+    answer: 0,3 A
+    wrong:
+      - 0,4 A
+      - 0,6 A
+      - 0,8 A
+    explanation: 'Natężenie jest proporcjonalne do napięcia. Opór to cały czas $2 : 0{,}1 = 20$ Ω.'
+
+  - id: circuits-19
+    level: 3
+    question: Oporniki 10 Ω i 30 Ω połączono równolegle. Przez opornik 10 Ω płynie prąd 3 A. Jaki prąd dopływa do całego układu?
+    answer: 4 A
+    wrong:
+      - 3 A
+      - 6 A
+      - 12 A
+    explanation: 'Napięcie na obu to $3 \cdot 10 = 30$ V. Przez drugi płynie $30 : 30 = 1$ A, razem 4 A.'
+
+  - id: circuits-20
+    level: 2
+    question: Jaki prąd płynie w obwodzie z rysunku?
+    figure:
+      alt: 'Obwód: bateria 12 V i dwa oporniki połączone szeregowo, 2 omy i 4 omy'
+      box: [-0.6, -0.8, 10.6, 5.6]
+      draw:
+        - { line: [[4.8, 0], [0, 0], [0, 4], [1.5, 4]] }
+        - { line: [[3.5, 4], [6.5, 4]] }
+        - { line: [[8.5, 4], [10, 4], [10, 0], [5.2, 0]] }
+        - { area: [[1.5, 3.6], [3.5, 3.6], [3.5, 4.4], [1.5, 4.4]] }
+        - { area: [[6.5, 3.6], [8.5, 3.6], [8.5, 4.4], [6.5, 4.4]] }
+        - { line: [[4.8, -0.7], [4.8, 0.7]] }
+        - { line: [[5.2, -0.35], [5.2, 0.35]] }
+        - { text: [2.5, 5.1], is: 2 Ω }
+        - { text: [7.5, 5.1], is: 4 Ω }
+        - { text: [5, 1.3], is: 12 V }
+    answer: 2 A
+    wrong: [6 A, 3 A, 9 A]
+    explanation: 'Oporniki są jeden za drugim, więc opór to 6 Ω: $12 : 6 = 2$ A. Wyniki 6 A i 3 A pomijają jeden z nich.'
+
+  - id: circuits-21
+    level: 3
+    question: Bateria ma napięcie 12 V. Jaki prąd z niej płynie?
+    figure:
+      alt: 'Obwód: do baterii 12 V podłączone są równolegle dwa oporniki, 6 omów i 3 omy'
+      box: [-0.8, 0, 10.8, 6]
+      draw:
+        - { line: [[0, 2.8], [0, 0.5], [10, 0.5], [10, 2]] }
+        - { line: [[0, 3.2], [0, 5.5], [10, 5.5], [10, 4]] }
+        - { line: [[5, 0.5], [5, 2]] }
+        - { line: [[5, 5.5], [5, 4]] }
+        - { area: [[4.6, 2], [5.4, 2], [5.4, 4], [4.6, 4]] }
+        - { area: [[9.6, 2], [10.4, 2], [10.4, 4], [9.6, 4]] }
+        - { line: [[-0.7, 3.2], [0.7, 3.2]] }
+        - { line: [[-0.35, 2.8], [0.35, 2.8]] }
+        - { text: [1.8, 3], is: 12 V }
+        - { text: [6.5, 3], is: 6 Ω }
+        - { text: [8.4, 3], is: 3 Ω }
+    answer: 6 A
+    wrong: [4 A, 2 A, '1,33 A']
+    explanation: 'Na obu opornikach jest 12 V, więc płynie przez nie 2 A i 4 A, razem 6 A. Dodanie oporów dałoby błędne 1,33 A.'
+
+  - id: circuits-22
+    level: 2
+    question: 'Wykres dotyczy oporników A i B. Który ma większy opór i ile razy?'
+    figure:
+      alt: 'Wykres natężenia prądu od napięcia, dwie proste od zera. Przy 6 V przez A płynie 3 A, a przez B 2 A'
+      box: [0, 0, 9, 4]
+      ratio: 0.5
+      axes: ['U [V]', 'I [A]']
+      draw:
+        - { line: [[0, 0], [8, 4]], tone: accent }
+        - { line: [[0, 0], [8.4, 2.8]] }
+        - { text: [8.5, 3.7], is: 'A' }
+        - { text: [8.75, 2.7], is: 'B' }
+        - { dot: [6, 3], tone: accent }
+        - { dot: [6, 2] }
+    answer: 'B, 1,5 raza większy'
+    wrong: ['A, 1,5 raza większy', 'B, 3 razy większy', 'A, 3 razy większy']
+    explanation: 'Przy 6 V przez A płynie 3 A, a przez B 2 A. Opory to 2 Ω i 3 Ω, więc bardziej płaska linia oznacza większy opór.'
+
+  - id: circuits-23
+    level: 2
+    question: 'W każdej gałęzi jest dioda. Które żarówki świecą? Dłuższa kreska baterii to plus.'
+    figure:
+      alt: 'Bateria z biegunem dodatnim na górze i dwie gałęzie równoległe. W gałęzi z żarówką A trójkąt diody wskazuje w dół, a w gałęzi z żarówką B w górę'
+      box: [0, 0, 30, 17]
+      draw:
+        - { line: [[3, 2], [3, 8.2]] }
+        - { line: [[4.2, 8.8], [1.8, 8.8]] }
+        - { line: [[3.6, 8.2], [2.4, 8.2]] }
+        - { line: [[3, 8.8], [3, 15]] }
+        - { line: [[3, 15], [25, 15]] }
+        - { line: [[3, 2], [25, 2]] }
+        - { line: [[14, 15], [14, 12.3]] }
+        - { area: [[14.9, 12.3], [13.1, 12.3], [14, 10.7]] }
+        - { line: [[14.9, 10.7], [13.1, 10.7]] }
+        - { line: [[14, 10.7], [14, 6.7]] }
+        - { circle: [14, 5.5, 1.2] }
+        - { line: [[13.15, 4.65], [14.85, 6.35]] }
+        - { line: [[13.15, 6.35], [14.85, 4.65]] }
+        - { text: [11.6, 5.5], is: 'A' }
+        - { line: [[14, 4.3], [14, 2]] }
+        - { line: [[25, 15], [25, 12.3]] }
+        - { area: [[25.9, 10.7], [24.1, 10.7], [25, 12.3]] }
+        - { line: [[25.9, 12.3], [24.1, 12.3]] }
+        - { line: [[25, 10.7], [25, 6.7]] }
+        - { circle: [25, 5.5, 1.2] }
+        - { line: [[24.15, 4.65], [25.85, 6.35]] }
+        - { line: [[24.15, 6.35], [25.85, 4.65]] }
+        - { text: [22.6, 5.5], is: 'B' }
+        - { line: [[25, 4.3], [25, 2]] }
+        - { dot: [14, 15] }
+        - { dot: [14, 2] }
+    answer: 'tylko A'
+    wrong: ['tylko B', 'A i B', 'żadna']
+    explanation: 'Prąd płynie od plusa, czyli z góry w dół, a dioda przepuszcza go tylko w stronę, w którą wskazuje trójkąt. W gałęzi B dioda jest odwrócona.'
+
+  - id: circuits-24
+    level: 2
+    question: 'Oporniki są jednakowe, a napięcie między X i Y stałe. Opornik R1 się przepalił. Co stanie się z mocą na R3?'
+    figure:
+      alt: 'Między punktami X i Y są dwie gałęzie. W górnej są kolejno oporniki R1 i R2, a w dolnej opornik R3. Przed punktem X jest amperomierz'
+      box: [-0.3, 0, 9.3, 4]
+      draw:
+        - { line: [[0, 2], [0.6, 2]] }
+        - { circle: [1, 2, 0.4] }
+        - { text: [1, 2], is: 'A' }
+        - { line: [[1.4, 2], [2, 2]] }
+        - { dot: [2, 2] }
+        - { line: [[2, 2], [2, 3.4], [2.8, 3.4]] }
+        - { area: [[2.8, 3.1], [4.2, 3.1], [4.2, 3.7], [2.8, 3.7]] }
+        - { line: [[2.8, 3.1], [4.2, 3.1], [4.2, 3.7], [2.8, 3.7], [2.8, 3.1]] }
+        - { line: [[4.2, 3.4], [5.4, 3.4]] }
+        - { line: [[5.4, 3.1], [6.8, 3.1], [6.8, 3.7], [5.4, 3.7], [5.4, 3.1]] }
+        - { area: [[5.4, 3.1], [6.8, 3.1], [6.8, 3.7], [5.4, 3.7]] }
+        - { line: [[6.8, 3.4], [7.6, 3.4], [7.6, 2]] }
+        - { line: [[2, 2], [2, 0.6], [4.1, 0.6]] }
+        - { area: [[4.1, 0.3], [5.5, 0.3], [5.5, 0.9], [4.1, 0.9]] }
+        - { line: [[4.1, 0.3], [5.5, 0.3], [5.5, 0.9], [4.1, 0.9], [4.1, 0.3]] }
+        - { line: [[5.5, 0.6], [7.6, 0.6], [7.6, 2], [9, 2]] }
+        - { dot: [7.6, 2] }
+        - { text: [2.45, 2], is: X }
+        - { text: [7.15, 2], is: 'Y' }
+        - { text: [3.5, 2.6], is: 'R1' }
+        - { text: [6.1, 2.6], is: 'R2' }
+        - { text: [4.8, 1.4], is: 'R3' }
+    answer: 'nie zmieni się'
+    wrong: ['wzrośnie 2 razy']
+    reason:
+      answer: 'napięcie na R3 się nie zmieniło'
+      wrong: ['cały prąd płynie teraz przez R3', 'prąd w amperomierzu się nie zmienił']
+    explanation: 'R3 jest podłączony wprost między X i Y, więc nadal ma całe napięcie. $P = \frac{U^2}{R}$ zostaje takie samo.'
+
+  - id: circuits-25
+    level: 3
+    question: 'Trzy jednakowe oporniki połączono tak: dwa szeregowo, a trzeci równolegle do nich. Trzeci opornik ma prąd 0,6 A. Jaki prąd płynie z idealnego źródła?'
+    answer: '0,9 A'
+    wrong: ['0,6 A', '1,2 A', '1,8 A']
+    explanation: 'Gałąź z dwoma opornikami ma 2 razy większy opór, więc płynie nią 0,3 A. Razem $0{,}6 + 0{,}3 = 0{,}9$ A.'
+
+generators:
+  - id: circuits-kirchhoff
+    params: { a: [ 1, 9 ], b: [ 1, 9 ], c: [ 1, 9 ] }
+    compute: { s: a + b, T: a + b + c }
+    question: 'Do węzła wpływa prąd **<T> A**. Wypływają z niego trzy prądy: **<a> A**, **<b> A** i trzeci, nieznany. Jaki jest trzeci prąd?'
+    answer: c
+    wrong: [ T, s, T - a, T - b, c + 1, T + 1 ]
+    option: <value> A
+    explanation: 'Ile wpływa, tyle wypływa: $<T> - <a> - <b> = <c>$ A.'
+
+  - id: circuits-energy
+    params: { p: [ 1, 3 ], t: [ 2, 8 ], d: [ 5, 30 ] }
+    compute: { E: p*t*d }
+    question: Grzejnik o mocy **<p> kW** działa codziennie przez **<t> h**. Ile energii pobierze w ciągu **<d> dni**?
+    answer: E
+    wrong: [ p*t, p*d, E + p*t, 24*p*t ]
+    option: <value> kWh
+    explanation: 'Mnożymy moc przez łączny czas: $<p> \cdot <t> \cdot <d> = <E>$ kWh.'
+
+  - id: circuits-rated-current
+    params: { I: [ 1, 16 ] }
+    compute: { P: 230*I }
+    question: Urządzenie ma na tabliczce **230 V, <P> W**. Jaki prąd pobiera?
+    answer: I
+    wrong: [ I + 1, I + 2, I + 3, 10*I ]
+    option: <value> A
+    explanation: $I = \frac{P}{U} = \frac{<P>}{230} = <I>$ A
+
+  - id: circuits-parallel
+    params: { a: [ 2, 6 ], b: [ 2, 6 ], k: [ 1, 3 ] }
+    compute: { U: a*b*k, x: b*k, y: a*k, I: x + y }
+    question: Oporniki **<a> Ω** i **<b> Ω** połączono równolegle i podłączono do napięcia **<U> V**. Jaki prąd płynie przez źródło?
+    answer: I
+    wrong: [ x, y, I + k, 2*I, I + 2*k ]
+    option: <value> A
+    explanation: 'Na każdym oporniku jest $<U>$ V. Prądy: $<U> : <a> = <x>$ A i $<U> : <b> = <y>$ A. Razem $<I>$ A.'
+
+  - id: circuits-voltmeter
+    params: { a: [1, 6], b: [1, 6], I: [2, 4] }
+    require: a - b
+    compute: { U: I*(a + b), v: I*b }
+    question: 'Bateria ma napięcie **<U> V**. Co pokazuje woltomierz?'
+    figure:
+      alt: 'Bateria <U> V i dwa oporniki połączone szeregowo: <a> Ω i <b> Ω. Woltomierz jest dołączony równolegle do drugiego opornika'
+      box: [0, 0, 30, 14]
+      draw:
+        - { line: [[3, 2], [3, 4.3]] }
+        - { line: [[4.2, 4.9], [1.8, 4.9]] }
+        - { line: [[3.6, 4.3], [2.4, 4.3]] }
+        - { line: [[3, 4.9], [3, 9]] }
+        - { line: [[3, 9], [7, 9]] }
+        - { area: [[7, 9.8], [11, 9.8], [11, 8.2], [7, 8.2]] }
+        - { text: [9, 7], is: '<a> Ω' }
+        - { line: [[11, 9], [18, 9]] }
+        - { area: [[18, 9.8], [22, 9.8], [22, 8.2], [18, 8.2]] }
+        - { text: [20, 7], is: '<b> Ω' }
+        - { line: [[22, 9], [27, 9]] }
+        - { line: [[27, 9], [27, 2], [3, 2]] }
+        - { line: [[15.5, 9], [15.5, 12.5]] }
+        - { line: [[24.5, 9], [24.5, 12.5]] }
+        - { line: [[15.5, 12.5], [18.7, 12.5]] }
+        - { circle: [20, 12.5, 1.3] }
+        - { text: [20, 12.5], is: 'V' }
+        - { line: [[21.3, 12.5], [24.5, 12.5]] }
+        - { dot: [15.5, 9] }
+        - { dot: [24.5, 9] }
+        - { text: [6.6, 4.3], is: '<U> V' }
+    answer: v
+    wrong: [I*a, U, I, v + I, I*b + a, b + U]
+    option: '<value> V'
+    explanation: 'Prąd w obwodzie to $<U> : (<a> + <b>) = <I>$ A. Woltomierz mierzy napięcie na oporniku <b> Ω: $<I> \cdot <b> = <v>$ V.'
+
+  - id: circuits-ammeters
+    params: { a: [1, 9], b: [1, 9] }
+    require: a - b
+    compute: { T: a + b }
+    question: 'Co pokazuje amperomierz A₂?'
+    figure:
+      alt: 'Dwa oporniki połączone równolegle z baterią. Amperomierz A przy baterii pokazuje <T> A. Amperomierz A₁ w gałęzi pierwszego opornika pokazuje <a> A. Amperomierz A₂ jest w gałęzi drugiego opornika'
+      box: [0, 0, 30, 18]
+      draw:
+        - { line: [[3, 3], [3, 5.7]] }
+        - { line: [[4.2, 6.3], [1.8, 6.3]] }
+        - { line: [[3.6, 5.7], [2.4, 5.7]] }
+        - { line: [[3, 6.3], [3, 16]] }
+        - { line: [[3, 16], [7.7, 16]] }
+        - { circle: [9, 16, 1.3] }
+        - { text: [9, 16], is: 'A' }
+        - { line: [[10.3, 16], [27, 16]] }
+        - { line: [[27, 3], [3, 3]] }
+        - { line: [[17, 16], [17, 13.6]] }
+        - { circle: [17, 12, 1.6] }
+        - { text: [17, 12], is: 'A₁' }
+        - { line: [[17, 10.4], [17, 9]] }
+        - { area: [[17.8, 5], [17.8, 9], [16.2, 9], [16.2, 5]] }
+        - { line: [[17, 5], [17, 3]] }
+        - { line: [[27, 16], [27, 13.6]] }
+        - { circle: [27, 12, 1.6] }
+        - { text: [27, 12], is: 'A₂' }
+        - { line: [[27, 10.4], [27, 9]] }
+        - { area: [[27.8, 5], [27.8, 9], [26.2, 9], [26.2, 5]] }
+        - { line: [[27, 5], [27, 3]] }
+        - { dot: [17, 16] }
+        - { dot: [17, 3] }
+        - { text: [9, 13.8], is: '<T> A' }
+        - { text: [13.2, 12], is: '<a> A' }
+    answer: b
+    wrong: [T, a, T + a, b + 1, T + b]
+    option: '<value> A'
+    explanation: 'Prąd z baterii rozdziela się w węźle na dwie gałęzie: $<T> - <a> = <b>$ A.'

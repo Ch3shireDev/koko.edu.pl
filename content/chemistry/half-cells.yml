@@ -1,0 +1,259 @@
+title: Półogniwa i potencjały
+description: Szereg elektrochemiczny, reakcje elektrodowe i obliczanie SEM ogniw.
+icon: 🔋
+requires: [ion-electron-balance]
+
+examples:
+  - title: SEM ogniwa
+    for: [half-cells-02, half-cells-04, half-cells-06, half-cells-cathode-potential]
+    problem: 'Potencjały standardowe: $Zn^{2+}/Zn$ −0,76 V, $Cu^{2+}/Cu$ 0,34 V. Jaką SEM ma ogniwo z tych półogniw?'
+    steps:
+      - 'Katodą jest półogniwo o wyższym potencjale, czyli miedź. Cynk jest anodą.'
+      - 'Od potencjału katody odejmujemy potencjał anody: $0{,}34 - (-0{,}76) = 1{,}10$ V.'
+    try:
+      problem: 'Potencjały standardowe: $Fe^{2+}/Fe$ −0,44 V, $Ag^+/Ag$ 0,80 V. Jaką SEM ma ogniwo?'
+      steps:
+        - 'Katodą jest srebro, a anodą żelazo.'
+        - '$0{,}80 - (-0{,}44) = \boxed{?}$'
+      answer: 1,24 V
+      wrong: ['0,36 V', '2,04 V', '1,16 V']
+      explanation: 'Wynik 0,36 to zgubiony minus, a 2,04 to potencjał srebra pomnożony przez 2. Potencjałów nie mnożymy przez współczynniki.'
+
+  - title: Zmiana masy elektrod
+    for: [half-cells-13, half-cells-14, half-cells-cathode-mass]
+    problem: 'W ogniwie żelazo-miedź z anody ubyło 11,2 g żelaza (56 g/mol), które przeszło w jony $Fe^{2+}$. O ile wzrosła masa katody miedzianej (64 g/mol)?'
+    steps:
+      - 'Ubyło 0,2 mol żelaza, a każdy atom oddał 2 elektrony. Popłynęło 0,4 mol elektronów.'
+      - 'Jeden jon $Cu^{2+}$ przyjmuje 2 elektrony, więc powstało 0,2 mol miedzi, czyli 12,8 g.'
+    try:
+      problem: 'W ogniwie magnez-srebro z anody ubyło 2,4 g magnezu (24 g/mol). O ile wzrosła masa katody srebrnej (108 g/mol)?'
+      steps:
+        - 'Popłynęło 0,2 mol elektronów. Jon $Ag^+$ przyjmuje jeden elektron, więc powstało 0,2 mol srebra.'
+        - '$0{,}2 \cdot 108 = \boxed{?}$'
+      answer: 21,6 g
+      wrong: ['10,8 g', '2,4 g', '43,2 g']
+      explanation: 'Na jeden atom magnezu przypadają dwa atomy srebra. Wynik 10,8 g pomija ten stosunek.'
+
+tasks:
+  - id: half-cells-01
+    level: 1
+    question: 'Połączono półogniwa $Ni^{2+}/Ni$ (−0,26 V) i $Ag^+/Ag$ (0,80 V). Gdzie zachodzi utlenianie?'
+    answer: na niklu, bo ma niższy potencjał
+    wrong: ['na niklu, bo ma wyższy potencjał', 'na srebrze, bo ma niższy potencjał', 'na srebrze, bo ma wyższy potencjał']
+    explanation: Metal o niższym potencjale łatwiej oddaje elektrony, więc jest anodą.
+
+  - id: half-cells-02
+    level: 1
+    question: 'Jaką SEM ma ogniwo z półogniw $Ni^{2+}/Ni$ (−0,26 V) i $Ag^+/Ag$ (0,80 V)?'
+    answer: 1,06 V
+    wrong: ['0,54 V', '1,34 V', '1,86 V']
+    explanation: '$0{,}80 - (-0{,}26) = 1{,}06$ V. Wynik 0,54 wychodzi, gdy zgubisz minus.'
+
+  - id: half-cells-22
+    level: 2
+    question: 'Miedź jest katodą w ogniwie z cynkiem. Teraz łączysz ją z półogniwem srebrowym. Potencjały: miedź 0,34 V, srebro 0,80 V. Czym jest teraz miedź?'
+    answer: 'anodą, bo ma niższy potencjał'
+    wrong:
+      - 'anodą, bo ma wyższy potencjał'
+      - 'katodą, bo ma niższy potencjał'
+      - 'katodą, tak jak w każdym ogniwie'
+    explanation: 'O roli metalu decyduje porównanie z drugim półogniwem. Utlenia się ten o niższym potencjale.'
+
+  - id: half-cells-04
+    level: 2
+    question: 'Ogniwo pracuje według równania $Al + 3Ag^+ \rightarrow Al^{3+} + 3Ag$. Potencjały: $Al^{3+}/Al$ −1,66 V, $Ag^+/Ag$ 0,80 V. Jaka jest SEM?'
+    answer: 2,46 V
+    wrong: ['0,86 V', '4,06 V', '0,74 V']
+    explanation: '$0{,}80 - (-1{,}66) = 2{,}46$ V. Potencjału srebra nie mnożymy przez 3, choć tyle jest jonów w równaniu.'
+
+  - id: half-cells-05
+    level: 1
+    question: 'Potencjał standardowy cynku to −0,76 V. Względem którego półogniwa go podano?'
+    answer: wodorowego
+    wrong: [miedziowego, tlenowego, srebrowego]
+    explanation: 'Potencjał standardowego półogniwa wodorowego przyjęto za 0 V. Zmierzyć da się tylko różnicę potencjałów.'
+
+  - id: half-cells-06
+    level: 2
+    question: 'Ogniwo z katodą miedzianą ($E = 0{,}34$ V) ma SEM 0,60 V. Z czego jest anoda? Potencjały: cyna −0,14 V, nikiel −0,26 V, kadm −0,40 V, cynk −0,76 V'
+    answer: z niklu
+    wrong: [z cyny, z kadmu, z cynku]
+    explanation: '$E_{anody} = 0{,}34 - 0{,}60 = -0{,}26$ V.'
+
+  - id: half-cells-07
+    level: 1
+    question: 'Połączono półogniwa $Cd^{2+}/Cd$ (−0,40 V) i $Pb^{2+}/Pb$ (−0,13 V). Którędy płyną elektrony?'
+    answer: przewodem od kadmu do ołowiu
+    wrong: [przewodem od ołowiu do kadmu, kluczem elektrolitycznym do ołowiu, kluczem elektrolitycznym do kadmu]
+    explanation: 'Elektrony płyną przewodem od anody do katody. W kluczu i w roztworach poruszają się jony.'
+
+  - id: half-cells-08
+    level: 2
+    question: 'Półogniwo $Fe^{3+}/Fe^{2+}$ ma blaszkę platynową zanurzoną w roztworze obu jonów. Po co platyna?'
+    answer: Przewodzi elektrony i nie reaguje
+    wrong: ['Utlenia jony $Fe^{2+}$ do $Fe^{3+}$', 'Rozpuszcza się i oddaje elektrony', 'Podnosi potencjał półogniwa o 1 V']
+    explanation: 'Obie formy żelaza są w roztworze, więc potrzebny jest bierny przewodnik, na którym wymieniają elektrony.'
+
+  - id: half-cells-09
+    level: 3
+    question: 'Ogniwo zbudowano z półogniw $Fe^{3+}/Fe^{2+}$ (0,77 V) i $I_2/I^-$ (0,54 V). Co zachodzi na katodzie?'
+    answer: '$Fe^{3+} + e^- \rightarrow Fe^{2+}$'
+    wrong: ['$Fe^{2+} \rightarrow Fe^{3+} + e^-$', '$I_2 + 2e^- \rightarrow 2I^-$', '$2I^- \rightarrow I_2 + 2e^-$']
+    explanation: 'Katoda to półogniwo o wyższym potencjale, a zachodzi na niej redukcja.'
+
+  - id: half-cells-10
+    level: 2
+    question: 'Ktoś obliczył SEM dla reakcji $Cu + Zn^{2+} \rightarrow Cu^{2+} + Zn$ i dostał −1,10 V. Co to znaczy?'
+    answer: Samorzutnie biegnie reakcja odwrotna
+    wrong: ['Reakcja biegnie sama, ale bardzo wolno', 'W obliczeniach musi być błąd', Obie reakcje są w równowadze]
+    explanation: 'Ujemny wynik oznacza, że miedź nie odda elektronów jonom cynku. To cynk redukuje jony miedzi.'
+
+  - id: half-cells-11
+    level: 1
+    question: 'Potencjały: $Ag^+/Ag$ 0,80 V, $Cu^{2+}/Cu$ 0,34 V, $Zn^{2+}/Zn$ −0,76 V. Który jon jest najsilniejszym utleniaczem?'
+    answer: '$Ag^+$'
+    wrong: ['$Cu^{2+}$', '$Zn^{2+}$', 'wszystkie tak samo']
+    explanation: 'Im wyższy potencjał, tym łatwiej jon przyjmuje elektrony. Najsilniejszym reduktorem z tych metali jest cynk.'
+
+  - id: half-cells-12
+    level: 1
+    question: 'Potencjały: nikiel −0,26 V, miedź 0,34 V, srebro 0,80 V, złoto 1,50 V. Który metal wypiera wodór z kwasu solnego?'
+    answer: nikiel
+    wrong: [miedź, srebro, złoto]
+    explanation: 'Metal musi mieć potencjał niższy niż wodór, czyli poniżej 0 V.'
+
+  - id: half-cells-13
+    level: 3
+    question: 'Żelazną blaszkę zanurzono w roztworze $CuSO_4$. Przereagowało 0,1 mol żelaza. Jak zmieniła się masa blaszki z osadzoną miedzią? Masy molowe: Fe 56, Cu 64 g/mol'
+    answer: wzrosła o 0,8 g
+    wrong: ['wzrosła o 6,4 g', 'zmalała o 0,8 g', 'zmalała o 5,6 g']
+    explanation: 'Ubyło 5,6 g żelaza, a osadziło się 6,4 g miedzi: $6{,}4 - 5{,}6 = 0{,}8$ g.'
+
+  - id: half-cells-14
+    level: 3
+    question: 'Masa katody miedzianej wzrosła o 3,2 g. Ile moli elektronów przepłynęło przewodem? Masa molowa Cu: 64 g/mol'
+    answer: 0,100 mol
+    wrong: ['0,050 mol', '0,025 mol', '0,200 mol']
+    explanation: 'Powstało 0,05 mol miedzi, a każdy jon $Cu^{2+}$ przyjął 2 elektrony.'
+
+  - id: half-cells-15
+    level: 2
+    question: 'W ogniwie paliwowym zachodzą: $2H_2 \rightarrow 4H^+ + 4e^-$ (0,00 V) oraz $O_2 + 4H^+ + 4e^- \rightarrow 2H_2O$ (1,23 V). Jaka jest SEM?'
+    answer: 1,23 V
+    wrong: ['0,31 V', '2,46 V', '4,92 V']
+    explanation: '$1{,}23 - 0{,}00 = 1{,}23$ V. Potencjał nie zależy od liczby elektronów w równaniu.'
+
+  - id: half-cells-16
+    level: 2
+    question: 'Zanurzasz blaszki w roztworze $NiSO_4$. Która pokryje się niklem? Potencjały: Ni −0,26 V, Sn −0,14 V, Fe −0,44 V, Cu 0,34 V, Ag 0,80 V'
+    answer: żelazna
+    wrong: [cynowa, miedziana, srebrna]
+    explanation: 'Metal musi mieć niższy potencjał niż nikiel, żeby oddać elektrony jonom $Ni^{2+}$.'
+
+  - id: half-cells-17
+    level: 3
+    question: 'Potencjały: $Cu^{2+}/Cu$ 0,34 V, $NO_3^-/NO$ 0,96 V, $Au^{3+}/Au$ 1,50 V. Co przewidzisz dla rozcieńczonego $HNO_3$?'
+    answer: Utleni miedź, a złota nie
+    wrong: ['Utleni złoto, a miedzi nie', 'Utleni i miedź, i złoto', 'Nie utleni żadnego z nich']
+    explanation: 'Potencjał jonów $NO_3^-$ jest wyższy niż miedzi, ale niższy niż złota. Miedź utlenia tu jon $NO_3^-$, a nie $H^+$.'
+
+  - id: half-cells-18
+    level: 2
+    question: 'W ogniwie $Mg | Mg^{2+} || Cu^{2+} | Cu$ pracującym przez dłuższy czas zmieniają się stężenia jonów. Jak?'
+    answer: '$Mg^{2+}$ rośnie, a $Cu^{2+}$ maleje'
+    wrong: ['$Mg^{2+}$ maleje, a $Cu^{2+}$ rośnie', '$Mg^{2+}$ i $Cu^{2+}$ rosną', '$Mg^{2+}$ i $Cu^{2+}$ maleją']
+    explanation: 'Magnez na anodzie przechodzi do roztworu, a jony miedzi osadzają się na katodzie.'
+
+  - id: half-cells-19
+    level: 3
+    question: 'Roztworu $KMnO_4$ nie zakwasza się kwasem solnym, tylko siarkowym(VI). Potencjały: $MnO_4^-/Mn^{2+}$ 1,51 V, $Cl_2/Cl^-$ 1,36 V. Dlaczego?'
+    answer: '$MnO_4^-$ utleniłby jony $Cl^-$'
+    wrong: ['$Cl^-$ utleniłby jony $MnO_4^-$', 'Powstałby osad $MnCl_2$', 'Kwas solny jest za słaby']
+    explanation: 'Układ manganu ma wyższy potencjał, więc część $MnO_4^-$ zużyłaby się na chlor. Jonów $SO_4^{2-}$ nie da się tak utlenić.'
+
+  - id: half-cells-20
+    level: 1
+    question: 'W półogniwie wodorowym, połączonym z półogniwem $Ag^+/Ag$ (0,80 V), zachodzi:'
+    answer: '$H_2 \rightarrow 2H^+ + 2e^-$'
+    wrong: ['$2H^+ + 2e^- \rightarrow H_2$', '$H_2 + 2e^- \rightarrow 2H^-$', '$2H_2O + 2e^- \rightarrow H_2 + 2OH^-$']
+    explanation: 'Wodór ma potencjał 0 V, czyli niższy niż srebro. Jego półogniwo jest anodą, więc zachodzi tam utlenianie.'
+
+  - id: half-cells-21
+    level: 3
+    question: 'Z czego jest elektroda X? $E^0$ [V]: Cu 0,34, Ag 0,80, Au 1,50, Pb −0,13, Sn −0,14.'
+    figure:
+      alt: 'Ogniwo: z lewej blaszka Cu, z prawej blaszka z nieznanego metalu X. Woltomierz pokazuje 0,46 V. Strzałka z napisem e− nad przewodem jest skierowana od Cu do X'
+      box: [0, 0, 300, 185]
+      draw:
+        - { area: [[15, 0], [115, 0], [115, 58], [15, 58]] }
+        - { line: [[15, 78], [15, 0], [115, 0], [115, 78]] }
+        - { area: [[185, 0], [285, 0], [285, 58], [185, 58]] }
+        - { line: [[185, 78], [185, 0], [285, 0], [285, 78]] }
+        - { line: [[45, 18], [57, 18], [57, 105], [45, 105], [45, 18]] }
+        - { line: [[243, 18], [255, 18], [255, 105], [243, 105], [243, 18]] }
+        - { text: [28, 95], is: 'Cu' }
+        - { text: [275, 95], is: 'X' }
+        - { line: [[51, 105], [51, 140], [134, 140]] }
+        - { line: [[166, 140], [249, 140], [249, 105]] }
+        - { circle: [150, 140, 16] }
+        - { text: [150, 140], is: 'V' }
+        - { line: [[88, 28], [88, 110], [212, 110], [212, 28]] }
+        - { line: [[100, 28], [100, 98], [200, 98], [200, 28]] }
+        - { line: [[60, 155], [105, 155]], arrow: true }
+        - { text: [82, 172], is: 'e⁻' }
+        - { text: [150, 172], is: '0,46 V' }
+    answer: 'ze srebra'
+    wrong: ['z ołowiu', 'z cyny', 'ze złota']
+    explanation: 'Elektrony płyną do X, więc X jest katodą i ma wyższy potencjał: $0{,}34 + 0{,}46 = 0{,}80$ V. Odejmowanie dałoby błędnie wynik bliski ołowiowi.'
+
+  - id: half-cells-23
+    level: 3
+    question: 'Potencjał półogniwa to $E = E^0 + \frac{0{,}059}{n} \log c$. Jaki potencjał ma miedź ($E^0 = 0{,}34$ V, $n = 2$) w roztworze $Cu^{2+}$ o stężeniu 0,01 mol/dm³?'
+    answer: '0,281 V'
+    wrong: ['0,222 V', '0,311 V', '0,399 V']
+    explanation: '$\log 0{,}01 = -2$, więc $E = 0{,}34 - 0{,}059 = 0{,}281$ V. Im mniej jonów utleniacza, tym niższy potencjał.'
+
+  - id: half-cells-24
+    level: 3
+    question: 'W półogniwie zachodzi $MnO_4^- + 8H^+ + 5e^- \rightleftharpoons Mn^{2+} + 4H_2O$. Kiedy podczas pracy ogniwa pH w nim maleje?'
+    answer: 'gdy jest anodą'
+    wrong: ['gdy jest katodą']
+    reason:
+      answer: 'utlenianie $Mn^{2+}$ uwalnia jony $H^+$'
+      wrong: ['redukcja $MnO_4^-$ zużywa jony $H^+$', 'redukcja $MnO_4^-$ uwalnia jony $H^+$']
+    explanation: 'Aby pH malało, jonów $H^+$ musi przybywać. Reakcja biegnie wtedy w lewo, czyli $Mn^{2+}$ się utlenia.'
+
+generators:
+  - id: half-cells-cathode-potential
+    params: {}
+    variants:
+      - { A: cynku, n: '760', w: '1100' }
+      - { A: cynku, n: '760', w: '1560' }
+      - { A: żelaza, n: '440', w: '1240' }
+      - { A: żelaza, n: '440', w: '780' }
+      - { A: niklu, n: '260', w: '600' }
+      - { A: niklu, n: '260', w: '1060' }
+      - { A: ołowiu, n: '130', w: '930' }
+      - { A: kadmu, n: '400', w: '740' }
+      - { A: magnezu, n: '2370', w: '2710' }
+      - { A: magnezu, n: '2370', w: '3170' }
+      - { A: glinu, n: '1660', w: '2000' }
+      - { A: glinu, n: '1660', w: '2460' }
+    compute: { k: w - n, z: w + n }
+    question: 'Ogniwo ma SEM **<w> mV**. Anoda jest z **<A>** i ma potencjał **−<n> mV**. Jaki potencjał ma katoda?'
+    answer: k
+    wrong: [z, w, k + 100, k/2]
+    option: <value> mV
+    explanation: 'SEM to potencjał katody minus potencjał anody. Katoda ma więc $<w> + (-<n>) = <k>$ mV.'
+
+  - id: half-cells-cathode-mass
+    params: { k: [1, 10] }
+    variants:
+      - { C: miedzianej, M: '64', f: '1', j: 'Cu^{2+}' }
+      - { C: srebrnej, M: '108', f: '2', j: 'Ag^+' }
+    compute: { a: 65*k, w: k*M*f, n: k*f }
+    question: 'Z anody cynkowej (65 g/mol) ubyło **<a> g**. O ile wzrosła masa katody **<C>** (<M> g/mol)? Przy katodzie są jony $<j>$.'
+    answer: w
+    wrong: [w/2, 2*w, 65*k, w + 10]
+    option: <value> g
+    explanation: 'Moli cynku ubyło <k>, a każdy oddał 2 elektrony. Na katodzie powstało <n> mol metalu, czyli $<n> \cdot <M> = <w>$ g.'

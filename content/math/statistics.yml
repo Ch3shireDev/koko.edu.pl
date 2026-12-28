@@ -1,0 +1,312 @@
+title: Średnia i prawdopodobieństwo
+description: Średnia, mediana i szanse w losowaniach.
+icon: 🎲
+requires:
+  - fractions
+
+examples:
+  - title: Średnia arytmetyczna
+    for: [statistics-05, statistics-12, mean, mean-missing, statistics-mean-figure]
+    problem: Oblicz średnią liczb 4, 7 i 10.
+    steps:
+      - 'Dodajemy wszystkie liczby: $4 + 7 + 10 = 21$.'
+      - 'Dzielimy przez to, ile ich jest: $21 : 3 = 7$.'
+    try:
+      problem: Oblicz średnią liczb 2, 6, 9 i 11.
+      steps:
+        - 'Suma: $2 + 6 + 9 + 11 = 28$.'
+        - 'Liczb jest cztery: $28 : 4 = \boxed{?}$'
+      answer: '7'
+      wrong:
+        - '14'
+        - '28'
+        - '8'
+      explanation: '$28 : 4 = 7$.'
+
+  - title: Prawdopodobieństwo
+    for: [statistics-01, statistics-02, statistics-10, probability-balls]
+    problem: W pudełku są 3 czerwone i 5 zielonych kul. Jakie jest prawdopodobieństwo wylosowania czerwonej?
+    steps:
+      - 'Liczymy wszystkie kule: $3 + 5 = 8$.'
+      - 'Liczymy pasujące: czerwone są 3.'
+      - 'Dzielimy pasujące przez wszystkie: $\frac{3}{8}$.'
+    try:
+      problem: W pudełku są 4 niebieskie i 3 żółte kule. Jakie jest prawdopodobieństwo wylosowania niebieskiej?
+      steps:
+        - Wszystkich kul jest $4 + 3 = 7$.
+        - Prawdopodobieństwo to $\boxed{?}$
+      answer: $\frac{4}{7}$
+      wrong:
+        - $\frac{4}{3}$
+        - $\frac{3}{7}$
+        - $\frac{1}{4}$
+      explanation: Pasują 4 kule z 7. Prawdopodobieństwo nigdy nie jest większe od 1, więc $\frac{4}{3}$ odpada.
+
+tasks:
+  - id: statistics-01
+    level: 1
+    question: 'Rzucasz kostką. Prawdopodobieństwo parzystej liczby oczek to:'
+    answer: $\frac{1}{2}$
+    wrong:
+      - $\frac{1}{3}$
+      - $\frac{1}{6}$
+      - $\frac{2}{3}$
+    explanation: 'Pasują 2, 4 i 6, czyli 3 wyniki z 6: $\frac{3}{6} = \frac{1}{2}$.'
+
+  - id: statistics-02
+    level: 1
+    question: 'Rzucasz kostką. Prawdopodobieństwo wyniku większego niż 4 to:'
+    answer: $\frac{1}{3}$
+    wrong:
+      - $\frac{1}{2}$
+      - $\frac{1}{6}$
+      - $\frac{2}{3}$
+    explanation: 'Pasują tylko 5 i 6: $\frac{2}{6} = \frac{1}{3}$.'
+
+  - id: statistics-03
+    level: 2
+    question: 'Rzucasz dwiema monetami. Prawdopodobieństwo dwóch orłów to:'
+    answer: $\frac{1}{4}$
+    wrong:
+      - $\frac{1}{2}$
+      - $\frac{1}{3}$
+      - $\frac{3}{4}$
+    explanation: 'Są 4 równie możliwe wyniki: OO, OR, RO, RR. Pasuje jeden.'
+
+  - id: statistics-04
+    level: 2
+    question: 'Mediana liczb 3, 8, 1, 9, 5 to:'
+    answer: '5'
+    wrong:
+      - '1'
+      - '8'
+      - 5,2
+    explanation: 'Po uporządkowaniu: 1, 3, 5, 8, 9. Mediana to środkowa liczba.'
+
+  - id: statistics-05
+    level: 2
+    question: 'Masz oceny 4, 5, 3, 4 i dostajesz szóstkę. Średnia wynosi teraz:'
+    answer: 4,4
+    wrong:
+      - '4'
+      - 4,5
+      - '5'
+    explanation: $\frac{4 + 5 + 3 + 4 + 6}{5} = \frac{22}{5} = 4{,}4$.
+
+  - id: statistics-06
+    level: 2
+    question: Ile jest liczb dwucyfrowych?
+    answer: '90'
+    wrong:
+      - '89'
+      - '99'
+      - '100'
+    explanation: 'To liczby od 10 do 99: $99 - 10 + 1 = 90$.'
+
+  - id: statistics-07
+    level: 1
+    question: 'Prawdopodobieństwo zdarzenia pewnego to:'
+    answer: $1$
+    wrong:
+      - $0$
+      - $100$
+      - $\frac{1}{2}$
+    explanation: Prawdopodobieństwo mieści się od 0 do 1. Zdarzenie pewne ma 1, a niemożliwe 0.
+
+  - id: statistics-08
+    level: 1
+    question: 'Szansa na deszcz to 0,3. Prawdopodobieństwo, że nie będzie padać, to:'
+    answer: 0,7
+    wrong:
+      - 0,3
+      - 1,3
+      - 0,07
+    explanation: 'Prawdopodobieństwa zdarzeń przeciwnych dają razem 1: $1 - 0{,}3 = 0{,}7$.'
+
+  - id: statistics-09
+    level: 2
+    question: Wypadło pięć orłów z rzędu. Czy w następnym rzucie uczciwą monetą reszka jest bardziej prawdopodobna?
+    answer: false
+    explanation: Moneta nie pamięta poprzednich rzutów. Szansa na reszkę nadal wynosi $\frac{1}{2}$.
+
+  - id: statistics-10
+    level: 3
+    question: 'Losujesz jedną liczbę od 1 do 20. Prawdopodobieństwo liczby pierwszej to:'
+    answer: $\frac{2}{5}$
+    wrong:
+      - $\frac{9}{20}$
+      - $\frac{7}{20}$
+      - $\frac{1}{2}$
+    explanation: 'Liczby pierwsze: 2, 3, 5, 7, 11, 13, 17, 19. To $\frac{8}{20} = \frac{2}{5}$. Liczba 1 nie jest pierwsza.'
+
+  - id: statistics-11
+    level: 2
+    question: 'Diagram pokazuje oceny ze sprawdzianu. Jaka jest mediana ocen?'
+    figure:
+      alt: 'Diagram słupkowy ocen: dwójek 1, trójek 4, czwórek 3, piątek 5, szóstek 2'
+      box: [0, 0, 5, 6]
+      ratio: 0.6
+      axes: ['', osoby]
+      step: [1, 1]
+      draw:
+        - { bars: { 2: 1, 3: 4, 4: 3, 5: 5, 6: 2 }, tone: accent }
+    answer: '4'
+    wrong: ['5', '3', '3,5']
+    explanation: 'Ocen jest 15, więc mediana to ósma po ułożeniu. Pierwszych pięć to 2 i 3, potem są trzy czwórki. Piątka to ocena najczęstsza.'
+
+  - id: statistics-12
+    level: 2
+    question: 'Diagram pokazuje oceny ze sprawdzianu. Jaka jest średnia ocen?'
+    figure:
+      alt: 'Diagram słupkowy ocen: dwójek 1, trójek 4, czwórek 3, piątek 5, szóstek 2'
+      box: [0, 0, 5, 6]
+      ratio: 0.6
+      axes: ['', osoby]
+      step: [1, 1]
+      draw:
+        - { bars: { 2: 1, 3: 4, 4: 3, 5: 5, 6: 2 }, tone: accent }
+    answer: '4,2'
+    wrong: ['4', '3', '5']
+    explanation: 'Każdą ocenę mnożysz przez liczbę osób: $2 + 12 + 12 + 25 + 12 = 63$. Osób jest 15, a $63 : 15 = 4{,}2$.'
+
+  - id: statistics-13
+    level: 1
+    question: 'Jaka jest szansa, że zakręcona strzałka wskaże zamalowane pole?'
+    figure:
+      alt: 'Tarcza podzielona na 8 równych pól. Zamalowane są trzy z nich: pierwsze, trzecie i szóste'
+      box: [-7, -5, 7, 5]
+      ratio: 0.7143
+      draw:
+        - { area: [[0, 0], [5, 0], [4.957, 0.653], [4.83, 1.294], [4.619, 1.913], [4.33, 2.5], [3.967, 3.044], [3.536, 3.536]], tone: accent }
+        - { area: [[0, 0], [0, 5], [-0.653, 4.957], [-1.294, 4.83], [-1.913, 4.619], [-2.5, 4.33], [-3.044, 3.967], [-3.536, 3.536]], tone: accent }
+        - { area: [[0, 0], [-3.536, -3.536], [-3.044, -3.967], [-2.5, -4.33], [-1.913, -4.619], [-1.294, -4.83], [-0.653, -4.957], [0, -5]], tone: accent }
+        - { circle: [0, 0, 5] }
+        - { line: [[0, 0], [5, 0]] }
+        - { line: [[0, 0], [3.536, 3.536]] }
+        - { line: [[0, 0], [0, 5]] }
+        - { line: [[0, 0], [-3.536, 3.536]] }
+        - { line: [[0, 0], [-5, 0]] }
+        - { line: [[0, 0], [-3.536, -3.536]] }
+        - { line: [[0, 0], [0, -5]] }
+        - { line: [[0, 0], [3.536, -3.536]] }
+        - { line: [[0, 0], [-1.437, 3.081]], arrow: true }
+    answer: '$\frac{3}{8}$'
+    wrong: ['$\frac{3}{5}$', '$\frac{1}{3}$', '$\frac{5}{8}$']
+    explanation: 'Pól jest 8 i są równe, a zamalowane są 3. Ułamek $\frac{3}{5}$ porównuje zamalowane z białymi.'
+
+  - id: statistics-14
+    level: 1
+    question: 'Średnia sześciu liczb to 12. Dopisano do nich jeszcze jedną liczbę 12. Co stało się ze średnią?'
+    answer: 'nie zmieniła się'
+    wrong: ['wzrosła o 2', 'zmalała o 2', 'wzrosła o 12']
+    explanation: 'Suma była równa $6 \cdot 12 = 72$, a teraz jest 84 dla siedmiu liczb: $84 : 7 = 12$. Liczba równa średniej niczego nie zmienia.'
+
+  - id: statistics-15
+    level: 2
+    question: 'Średnia dwóch liczb to 7. Po dopisaniu trzeciej liczby średnia wynosi 9. Jaka jest trzecia liczba?'
+    answer: '13'
+    wrong: ['9', '11', '16']
+    explanation: 'Suma trzech liczb to $3 \cdot 9 = 27$, a dwóch $2 \cdot 7 = 14$. Trzecia to $27 - 14 = 13$.'
+
+  - id: statistics-16
+    level: 2
+    question: 'Średnia punktów z pięciu meczów to 12. Ile punktów trzeba zdobyć w szóstym, żeby średnia wzrosła do 13?'
+    answer: '18'
+    wrong: ['13', '14', '17']
+    explanation: 'Po sześciu meczach suma ma być $6 \cdot 13 = 78$. Jest $5 \cdot 12 = 60$, więc brakuje 18.'
+
+  - id: statistics-17
+    level: 3
+    question: 'W pudełku jest 6 kul czerwonych i 9 niebieskich. Ile czerwonych trzeba dołożyć, żeby szansa na niebieską była równa $\frac{1}{3}$?'
+    answer: '12'
+    wrong: ['9', '18', '21']
+    explanation: '9 niebieskich ma być $\frac{1}{3}$ wszystkich, więc kul musi być 27. Czerwonych będzie 18, a 6 już jest, więc dokładamy 12.'
+
+  - id: statistics-18
+    level: 2
+    question: 'Wśród 120 losów co ósmy wygrywa. Wyciągnięto już 20 losów i wszystkie były puste. Jaka jest szansa, że następny wygra?'
+    answer: '$\frac{15}{100}$'
+    wrong: ['$\frac{15}{120}$', '$\frac{15}{105}$', '$\frac{20}{100}$']
+    explanation: 'Losów wygrywających jest $120 : 8 = 15$ i wszystkie zostały. Losów w puli jest już tylko 100.'
+
+  - id: statistics-19
+    level: 1
+    question: 'Losy mają numery od 1 do 50, a wygrywają te od 21 do 35. Jakie jest prawdopodobieństwo wygranej?'
+    answer: '$\frac{15}{50}$'
+    wrong: ['$\frac{14}{50}$', '$\frac{16}{50}$', '$\frac{35}{50}$']
+    explanation: 'Od 21 do 35 jest $35 - 21 + 1 = 15$ numerów. Samo odejmowanie gubi jeden los.'
+
+  - id: statistics-20
+    level: 2
+    question: 'W pudełku są 4 kule białe, czerwonych jest 2 razy więcej niż białych, a niebieskich o 4 mniej niż czerwonych. Jaka jest szansa na białą?'
+    answer: '$\frac{1}{4}$'
+    wrong: ['$\frac{1}{2}$', '$\frac{1}{3}$', '$\frac{1}{5}$']
+    explanation: 'Czerwonych jest 8, a niebieskich 4. Wszystkich kul jest 16, więc szansa to $\frac{4}{16} = \frac{1}{4}$.'
+
+  - id: statistics-21
+    level: 2
+    question: 'Ile liczb dwucyfrowych dzieli się przez 5 i jest nieparzystych?'
+    answer: '9'
+    wrong: ['8', '10', '18']
+    explanation: 'Kończą się cyfrą 5: 15, 25, ..., 95. Jest ich 9, bo cyfra dziesiątek to 1-9.'
+
+  - id: statistics-22
+    level: 2
+    question: 'Diagram pokazuje, ilu graczy zdobyło daną liczbę punktów. Losujesz jednego gracza. Jaka jest szansa, że ma **więcej niż** 20 punktów?'
+    figure:
+      alt: 'Diagram słupkowy: 0 punktów 2 graczy, 10 punktów 4, 20 punktów 5, 30 punktów 6, 40 punktów 3'
+      box: [0, 0, 5, 7]
+      ratio: 0.6
+      axes: ['', 'gracze']
+      step: [1, 1]
+      draw:
+        - { bars: { '0': 2, '10': 4, '20': 5, '30': 6, '40': 3 }, tone: 'accent' }
+    answer: '$\frac{9}{20}$'
+    wrong: ['$\frac{14}{20}$', '$\frac{6}{20}$', '$\frac{2}{5}$']
+    explanation: 'Graczy jest $2 + 4 + 5 + 6 + 3 = 20$. Więcej niż 20 punktów ma $6 + 3 = 9$. Pięciu graczy z wynikiem równym 20 nie liczymy.'
+
+generators:
+  - id: mean
+    params: { m: [ 9, 25 ], d: [ 1, 4 ], e: [ 1, 4 ] }
+    compute: { a: m + d + e, b: m - d, c: m - e, s: 4*m }
+    question: Oblicz średnią arytmetyczną liczb $<a>$, $<b>$, $<c>$ i $<m>$
+    answer: m
+    wrong: [ m + 1, m - 1, m + 2, m - 2 ]
+    option: $<value>$
+    explanation: 'Suma liczb to $<s>$. Dzielimy ją przez ich liczbę: $<s> : 4 = <m>$.'
+
+  - id: mean-missing
+    params: { m: [ 8, 20 ], d: [ -3, 3 ], e: [ -3, 3 ] }
+    compute: { a: m + d, b: m + e, c: m - d - e, s: 3*m }
+    question: Średnia trzech liczb to $<m>$. Dwie z nich to $<a>$ i $<b>$. Jaka jest trzecia?
+    answer: c
+    wrong: [ m, c + 1, c - 1, c + 3 ]
+    option: $<value>$
+    explanation: Suma trzech liczb to $3 \cdot <m> = <s>$. Trzecia to $<s> - <a> - <b> = <c>$.
+
+  - id: probability-balls
+    params: { a: [ 2, 7 ], b: [ 3, 9 ] }
+    compute: { n: a + b }
+    question: W pudełku jest **<n>** kul. Czerwonych jest **<a>**, a reszta jest niebieska. Jakie jest prawdopodobieństwo wylosowania czerwonej?
+    answer: n
+    wrong: [ b, a*b, n + 1, n - 1 ]
+    option: $\frac{<a>}{<value>}$
+    explanation: 'Dzielimy liczbę czerwonych kul przez liczbę wszystkich: $\frac{<a>}{<n>}$. Częsty błąd to dzielenie przez liczbę niebieskich.'
+
+  - id: statistics-mean-figure
+    params: { m: [4, 7], p: [1, 3], q: [1, 3], r: [1, 2] }
+    require: (p + r - q)*(m + p - q)
+    compute: { a: m + p, b: m - q, c: m + r, d: m - p + q - r, s: 4*m }
+    question: 'Ile kilometrów dziennie średnio przejechał rowerzysta?'
+    figure:
+      alt: 'Diagram słupkowy: poniedziałek <a> km, wtorek <b> km, środa <c> km, czwartek <d> km'
+      box: [0, 0, 4, 10]
+      ratio: 0.6
+      axes: ['', km]
+      step: [1, 1]
+      draw:
+        - { bars: { pon.: a, wt.: b, śr.: c, czw.: d }, tone: accent }
+    answer: m
+    wrong: [s, m + 1, m - 1, a, b]
+    option: '<value> km'
+    explanation: 'Suma to $<a> + <b> + <c> + <d> = <s>$ km, a dni są 4: $<s> : 4 = <m>$ km.'

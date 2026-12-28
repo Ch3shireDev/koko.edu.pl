@@ -1,0 +1,386 @@
+title: Reakcje chemiczne
+description: Reakcja a zjawisko fizyczne, uzgadnianie równań, efekt cieplny i katalizator.
+icon: 💥
+requires:
+  - atomic-structure
+
+examples:
+  - title: Uzgadnianie równania
+    for: [reactions-06, reactions-07, reactions-08, reactions-09, reactions-10]
+    problem: 'Uzgodnij równanie: $H_2 + O_2 \rightarrow H_2O$'
+    steps:
+      - Po lewej są 2 atomy tlenu, a po prawej 1. Przed $H_2O$ wpisujemy 2.
+      - Po prawej są teraz 4 atomy wodoru, więc przed $H_2$ też wpisujemy 2.
+      - 'Sprawdzamy: $2H_2 + O_2 \rightarrow 2H_2O$. Po obu stronach są 4 atomy wodoru i 2 atomy tlenu.'
+    try:
+      problem: 'Uzgodnij równanie: $Mg + O_2 \rightarrow MgO$'
+      steps:
+        - Po lewej są 2 atomy tlenu, więc przed $MgO$ wpisujemy 2.
+        - Po prawej są teraz 2 atomy magnezu, więc przed $Mg$ wpisujemy $\boxed{?}$
+      answer: '2'
+      wrong:
+        - '1'
+        - '3'
+        - '4'
+      explanation: $2Mg + O_2 \rightarrow 2MgO$. Małych liczb we wzorach nie wolno zmieniać.
+
+  - title: Prawo zachowania masy
+    for: [reactions-16, reactions-17, mass-of-product, mass-of-substrate]
+    problem: 12 g węgla spaliło się w 32 g tlenu, bez reszty. Ile tlenku węgla(IV) powstało?
+    steps:
+      - Masa substratów jest równa masie produktów.
+      - 'Dodajemy: $12 + 32 = 44$ g.'
+    try:
+      problem: Z 7 g żelaza i pewnej ilości siarki powstało 11 g siarczku żelaza(II). Ile siarki przereagowało?
+      steps:
+        - Masa żelaza i siarki razem to 11 g.
+        - $11 - 7 = \boxed{?}$
+      answer: 4 g
+      wrong:
+        - 18 g
+        - 7 g
+        - 2 g
+      explanation: 'Siarka to różnica między masą produktu a masą żelaza: $11 - 7 = 4$ g.'
+
+tasks:
+  - id: reactions-01
+    level: 1
+    question: Która przemiana jest reakcją chemiczną?
+    answer: rdzewienie gwoździa
+    wrong:
+      - topnienie lodu
+      - rozpuszczanie soli w wodzie
+      - tłuczenie szkła
+    explanation: Rdza to nowa substancja o innych właściwościach niż żelazo.
+
+  - id: reactions-02
+    level: 1
+    question: Która przemiana jest zjawiskiem fizycznym?
+    answer: wrzenie wody
+    wrong:
+      - spalanie drewna
+      - kwaśnienie mleka
+      - pieczenie ciasta
+    explanation: Para wodna to nadal woda, tylko w innym stanie skupienia.
+
+  - id: reactions-03
+    level: 2
+    question: Ogrzewany cukier ciemnieje i zostaje po nim czarna masa. Po czym poznajesz reakcję chemiczną?
+    answer: Powstała nowa substancja
+    wrong:
+      - Cukier zmienił stan skupienia
+      - Cukier się rozpuścił
+      - Cukier zmienił swój kształt
+    explanation: Czarna masa to głównie węgiel. Nie da się jej z powrotem zamienić w cukier przez ochłodzenie.
+
+  - id: reactions-04
+    level: 1
+    question: Co jest produktem reakcji $2Mg + O_2 \rightarrow 2MgO$?
+    answer: $MgO$
+    wrong:
+      - $Mg$
+      - $O_2$
+      - $Mg$ i $O_2$
+    explanation: Produkty są po prawej stronie strzałki, a substraty po lewej.
+
+  - id: reactions-05
+    level: 1
+    question: Co jest substratem reakcji $C + O_2 \rightarrow CO_2$?
+    answer: $C$ i $O_2$
+    wrong:
+      - $CO_2$
+      - tylko $O_2$
+      - $C$ i $CO_2$
+    explanation: Substraty to substancje, które reagują. Zapisujemy je po lewej stronie strzałki.
+
+  - id: reactions-06
+    level: 2
+    question: Które równanie jest poprawnie uzgodnione?
+    answer: $2Na + Cl_2 \rightarrow 2NaCl$
+    wrong:
+      - $Na + Cl_2 \rightarrow NaCl$
+      - $Na + Cl_2 \rightarrow 2NaCl$
+      - $2Na + Cl_2 \rightarrow NaCl_2$
+    explanation: Po obu stronach są 2 atomy sodu i 2 atomy chloru. Sód jest jednowartościowy, więc wzór to $NaCl$.
+
+  - id: reactions-07
+    level: 2
+    question: Jaka liczba powinna stać przed $O_2$? $CH_4 + \boxed{?}O_2 \rightarrow CO_2 + 2H_2O$
+    answer: '2'
+    wrong:
+      - '1'
+      - '3'
+      - '4'
+    explanation: 'Po prawej są 4 atomy tlenu: 2 w $CO_2$ i 2 w dwóch cząsteczkach wody. To dwie cząsteczki $O_2$.'
+
+  - id: reactions-08
+    level: 3
+    question: Jaka liczba powinna stać przed $O_2$? $4Al + \boxed{?}O_2 \rightarrow 2Al_2O_3$
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '6'
+    explanation: Po prawej jest $2 \cdot 3 = 6$ atomów tlenu, czyli 3 cząsteczki $O_2$.
+
+  - id: reactions-09
+    level: 2
+    question: Jaka liczba powinna stać przed $H_2$? $N_2 + \boxed{?}H_2 \rightarrow 2NH_3$
+    answer: '3'
+    wrong:
+      - '1'
+      - '2'
+      - '6'
+    explanation: Po prawej jest $2 \cdot 3 = 6$ atomów wodoru, czyli 3 cząsteczki $H_2$.
+
+  - id: reactions-10
+    level: 3
+    question: Jaka liczba powinna stać przed $Fe$? $\boxed{?}Fe + 3O_2 \rightarrow 2Fe_2O_3$
+    answer: '4'
+    wrong:
+      - '2'
+      - '3'
+      - '6'
+    explanation: Po prawej jest $2 \cdot 2 = 4$ atomy żelaza.
+
+  - id: reactions-11
+    level: 2
+    question: Która przemiana oddaje ciepło do otoczenia?
+    answer: spalanie gazu w kuchence
+    wrong:
+      - rozkład wapienia w piecu
+      - rozkład wody prądem
+      - fotosynteza
+    explanation: Spalanie jest egzotermiczne. Pozostałe przemiany trzeba stale zasilać energią.
+
+  - id: reactions-12
+    level: 1
+    question: 'Podczas reakcji probówka wyraźnie się ochłodziła. Reakcja jest:'
+    answer: endotermiczna
+    wrong:
+      - egzotermiczna
+      - bardzo szybka
+      - niemożliwa
+    explanation: Reakcja endotermiczna pobiera ciepło z otoczenia, więc probówka staje się chłodniejsza.
+
+  - id: reactions-13
+    level: 2
+    question: Magnez wrzucony do kwasu solnego rozgrzewa probówkę. Co dzieje się z energią?
+    answer: jest oddawana do otoczenia
+    wrong:
+      - jest pobierana z otoczenia
+      - znika podczas reakcji
+      - zamienia się w masę wodoru
+    explanation: To reakcja egzotermiczna. Energia substratów zamienia się częściowo w ciepło.
+
+  - id: reactions-14
+    level: 2
+    question: Jak działa katalizator?
+    answer: przyspiesza reakcję i się nie zużywa
+    wrong:
+      - przyspiesza reakcję, ale się zużywa
+      - zwiększa masę produktów
+      - zawsze spowalnia reakcję
+    explanation: Po reakcji katalizatora jest tyle samo co przed nią. Ilości produktów nie zmienia.
+
+  - id: reactions-15
+    level: 3
+    question: Do wody utlenionej wsypano 1 g tlenku manganu(IV), który jest katalizatorem. Ile go zostanie po reakcji?
+    answer: 1 g
+    wrong:
+      - 0 g
+      - 0,5 g
+      - 2 g
+    explanation: Katalizator nie zużywa się w reakcji. Można go odsączyć i użyć ponownie.
+
+  - id: reactions-16
+    level: 2
+    question: W szczelnie zamkniętym słoju spalono świeczkę. Co stało się z masą słoja z zawartością?
+    answer: nie zmieniła się
+    wrong:
+      - zmniejszyła się
+      - zwiększyła się
+      - zmniejszyła się o masę wosku
+    explanation: Produkty spalania zostały w słoju. Masa substratów jest równa masie produktów.
+
+  - id: reactions-17
+    level: 3
+    question: Kreda reagowała z kwasem w otwartej zlewce i masa zlewki zmalała. Dlaczego?
+    answer: Ulotnił się powstały gaz
+    wrong:
+      - Kreda straciła masę w reakcji
+      - Część kwasu zniknęła
+      - Masa zawsze maleje w reakcji
+    explanation: Tlenek węgla(IV) uciekł do powietrza. W zamkniętym naczyniu masa by się nie zmieniła.
+
+  - id: reactions-18
+    level: 2
+    question: Czy w reakcji chemicznej jeden pierwiastek może zamienić się w inny?
+    answer: false
+    explanation: Atomy tylko łączą się w inny sposób. Dlatego po obu stronach równania musi być ich tyle samo.
+
+  - id: reactions-19
+    level: 3
+    question: Które równanie jonowe jest poprawnie uzgodnione?
+    answer: $Ca^{2+} + 2Cl^- \rightarrow CaCl_2$
+    wrong:
+      - $Ca^{2+} + Cl^- \rightarrow CaCl_2$
+      - $2Ca^{2+} + Cl^- \rightarrow CaCl_2$
+      - $Ca^{2+} + 2Cl^- \rightarrow 2CaCl$
+    explanation: 'Zgadza się liczba atomów i ładunek: jeden jon $2+$ i dwa jony $1-$ dają razem zero.'
+
+  - id: reactions-20
+    level: 1
+    question: Tabletka musująca wrzucona do wody wydziela pęcherzyki. O czym to świadczy?
+    answer: Powstaje gaz
+    wrong:
+      - Woda zaczyna wrzeć
+      - Tabletka topnieje
+      - Woda traci powietrze
+    explanation: Składniki tabletki reagują ze sobą i powstaje tlenek węgla(IV).
+
+  - id: reactions-21
+    level: 1
+    question: 'Które równanie pokazuje rysunek?'
+    figure:
+      alt: 'Przed strzałką dwie cząsteczki złożone z atomu C i atomu O oraz jedna cząsteczka z dwóch atomów O. Za strzałką dwie cząsteczki, każda z jednego atomu C między dwoma atomami O'
+      box: [0, 0, 300, 110]
+      draw:
+        - { circle: [20, 85, 13], fill: true }
+        - { text: [20, 85], is: 'C' }
+        - { circle: [46, 85, 13] }
+        - { text: [46, 85], is: 'O' }
+        - { circle: [20, 25, 13], fill: true }
+        - { text: [20, 25], is: 'C' }
+        - { circle: [46, 25, 13] }
+        - { text: [46, 25], is: 'O' }
+        - { circle: [86, 55, 13] }
+        - { text: [86, 55], is: 'O' }
+        - { circle: [112, 55, 13] }
+        - { text: [112, 55], is: 'O' }
+        - { line: [[135, 55], [175, 55]], arrow: true }
+        - { circle: [208, 85, 13] }
+        - { text: [208, 85], is: 'O' }
+        - { circle: [234, 85, 13], fill: true }
+        - { text: [234, 85], is: 'C' }
+        - { circle: [260, 85, 13] }
+        - { text: [260, 85], is: 'O' }
+        - { circle: [208, 25, 13] }
+        - { text: [208, 25], is: 'O' }
+        - { circle: [234, 25, 13], fill: true }
+        - { text: [234, 25], is: 'C' }
+        - { circle: [260, 25, 13] }
+        - { text: [260, 25], is: 'O' }
+    answer: '$2CO + O_2 \rightarrow 2CO_2$'
+    wrong: ['$CO + O_2 \rightarrow 2CO_2$', '$2CO + 2O \rightarrow 2CO_2$', '$C_2O_2 + O_2 \rightarrow C_2O_4$']
+    explanation: 'Po lewej są 2 cząsteczki $CO$ i jedna $O_2$, a po prawej 2 cząsteczki $CO_2$. Osobne atomy tlenu byłyby zapisane jako $2O$.'
+
+  - id: reactions-22
+    level: 2
+    question: 'Rysunek pokazuje naczynie przed reakcją $H_2 + Cl_2 \rightarrow 2HCl$. Co w nim będzie po reakcji?'
+    figure:
+      alt: 'Naczynie, a w nim trzy cząsteczki H2 i dwie cząsteczki Cl2'
+      box: [0, 0, 300, 110]
+      draw:
+        - { line: [[20, 0], [280, 0], [280, 110], [20, 110], [20, 0]] }
+        - { circle: [49, 82, 11] }
+        - { text: [49, 82], is: 'H' }
+        - { circle: [71, 82, 11] }
+        - { text: [71, 82], is: 'H' }
+        - { circle: [139, 60, 11] }
+        - { text: [139, 60], is: 'H' }
+        - { circle: [161, 60, 11] }
+        - { text: [161, 60], is: 'H' }
+        - { circle: [219, 25, 11] }
+        - { text: [219, 25], is: 'H' }
+        - { circle: [241, 25, 11] }
+        - { text: [241, 25], is: 'H' }
+        - { circle: [65, 28, 15], fill: true }
+        - { text: [65, 28], is: 'Cl' }
+        - { circle: [95, 28, 15], fill: true }
+        - { text: [95, 28], is: 'Cl' }
+        - { circle: [210, 82, 15], fill: true }
+        - { text: [210, 82], is: 'Cl' }
+        - { circle: [240, 82, 15], fill: true }
+        - { text: [240, 82], is: 'Cl' }
+    answer: '$4HCl$ i $H_2$'
+    wrong: ['$2HCl$ i $H_2$', '$6HCl$', '$5HCl$']
+    explanation: 'Dwie cząsteczki $Cl_2$ reagują z dwiema $H_2$ i powstają cztery $HCl$. Trzecia cząsteczka $H_2$ nie ma z czym reagować.'
+
+  - id: reactions-23
+    level: 2
+    question: 'Wykres pokazuje energię podczas reakcji w probówce. Co z niego wynika?'
+    figure:
+      alt: 'Wykres energii podczas reakcji. Linia zaczyna się na poziomie substratów, rośnie do szczytu i opada na poziom produktów, który leży wyżej niż poziom substratów'
+      box: [0, 0, 8, 110]
+      ratio: 0.5
+      axes: ['', 'energia']
+      step: [0, 0]
+      draw:
+        - { line: [[0, 25], [2, 25], [2.7, 36], [3.2, 62], [3.6, 83], [4, 90], [4.4, 87], [4.9, 76], [5.4, 66], [6, 62], [8, 62]], tone: accent }
+        - { text: [1.1, 38], is: 'substraty' }
+        - { text: [6.9, 49], is: 'produkty' }
+    answer: 'Reakcja pobiera energię z otoczenia'
+    wrong: ['Reakcja oddaje energię do otoczenia', 'Reakcja przebiega bez udziału energii', 'Substraty mają więcej energii niż produkty']
+    explanation: 'Produkty mają więcej energii niż substraty. Brakującą energię reakcja zabiera z otoczenia, więc jest endoenergetyczna i ochładza probówkę.'
+
+  - id: reactions-24
+    level: 1
+    question: 'Magnez spala się w tlenie oślepiającym płomieniem. Jaka to reakcja?'
+    answer: 'synteza, egzotermiczna'
+    wrong: ['analiza, egzotermiczna', 'synteza, endotermiczna', 'wymiana, egzotermiczna']
+    explanation: 'Z dwóch substancji powstaje jedna: $2Mg + O_2 \rightarrow 2MgO$. Reakcja oddaje dużo ciepła i światła.'
+
+  - id: reactions-25
+    level: 1
+    question: 'Która reakcja jest analizą, czyli rozkładem?'
+    answer: '$2HgO \rightarrow 2Hg + O_2$'
+    wrong: ['$2Mg + O_2 \rightarrow 2MgO$', '$Mg + H_2O \rightarrow MgO + H_2$', '$CO_2 + C \rightarrow 2CO$']
+    explanation: 'W analizie z jednej substancji powstają co najmniej dwie. Reakcja magnezu z wodą to wymiana, a dwie pozostałe to syntezy.'
+
+  - id: reactions-26
+    level: 3
+    question: 'Stosunek masowy węgla do tlenu w $CO_2$ to 3 : 8. Spalono całkowicie 6 g węgla. Ile powstało $CO_2$?'
+    answer: '22 g'
+    wrong: ['14 g', '16 g', '44 g']
+    explanation: 'Na 6 g węgla przypada $6 \cdot \frac{8}{3} = 16$ g tlenu. Razem to $6 + 16 = 22$ g. 16 g to sama masa tlenu.'
+
+generators:
+  - id: mass-of-product
+    params:
+      k:
+        - 1
+        - 20
+    compute:
+      a: 3*k
+      b: 2*k
+      P: 5*k
+    question: '**<a> g** magnezu przereagowało bez reszty z **<b> g** tlenu. Ile tlenku magnezu powstało?'
+    answer: P
+    wrong:
+      - a - b
+      - P + k
+      - 2*a
+      - P + 1
+      - P + 2
+    option: <value> g
+    explanation: 'Masa produktu jest równa masie substratów: $<a> + <b> = <P>$ g.'
+
+  - id: mass-of-substrate
+    params:
+      k:
+        - 1
+        - 20
+    compute:
+      a: 7*k
+      b: 4*k
+      P: 11*k
+    question: Z **<a> g** żelaza i siarki powstało **<P> g** siarczku żelaza(II). Ile siarki przereagowało?
+    answer: b
+    wrong:
+      - a + P
+      - a
+      - b + 1
+      - b - 1
+    option: <value> g
+    explanation: 'Od masy produktu odejmujemy masę żelaza: $<P> - <a> = <b>$ g.'

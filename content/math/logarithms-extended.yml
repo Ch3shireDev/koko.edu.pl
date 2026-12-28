@@ -1,0 +1,236 @@
+title: 'Logarytmy: rozszerzenie'
+description: Zamiana podstawy logarytmu w obliczeniach i równaniach.
+icon: 🪵
+requires: [real-numbers]
+
+examples:
+  - title: Zamiana podstawy
+    for: [logarithms-extended-01, logarithms-extended-03, logarithms-extended-06, logarithms-extended-09, logarithms-extended-10, logarithms-extended-fraction]
+    problem: 'Oblicz $\log_{8} 32$.'
+    steps:
+      - 'Liczby 8 i 32 to potęgi dwójki, więc przechodzimy na podstawę 2: $\log_8 32 = \frac{\log_2 32}{\log_2 8}$.'
+      - '$\log_2 32 = 5$, bo $2^5 = 32$. $\log_2 8 = 3$, bo $2^3 = 8$.'
+      - 'Wynik: $\frac{5}{3}$.'
+    try:
+      problem: 'Oblicz $\log_{27} 81$.'
+      steps:
+        - 'Przechodzimy na podstawę 3: $\log_{27} 81 = \frac{\log_3 81}{\log_3 27}$.'
+        - '$\log_3 81 = 4$ i $\log_3 27 = 3$, więc wynik to $\boxed{?}$'
+      answer: '$\frac{4}{3}$'
+      wrong: ['$\frac{3}{4}$', '$3$', '$1$']
+      explanation: 'Logarytm liczby jest w liczniku, a logarytm starej podstawy w mianowniku: $\frac{4}{3}$.'
+
+  - title: Iloczyn logarytmów
+    for: [logarithms-extended-04, logarithms-extended-17, logarithms-extended-product]
+    problem: 'Oblicz $\log_3 7 \cdot \log_7 9$.'
+    steps:
+      - 'Drugi czynnik zapisujemy przy podstawie 3: $\log_7 9 = \frac{\log_3 9}{\log_3 7}$.'
+      - '$\log_3 7$ się skraca i zostaje $\log_3 9 = 2$.'
+    try:
+      problem: 'Oblicz $\log_2 5 \cdot \log_5 16$.'
+      steps:
+        - '$\log_5 16 = \frac{\log_2 16}{\log_2 5}$'
+        - 'Po skróceniu zostaje $\log_2 16 = \boxed{?}$'
+      answer: '$4$'
+      wrong: ['$8$', '$16$', '$5$']
+      explanation: '$2^4 = 16$, więc $\log_2 16 = 4$.'
+
+tasks:
+  - id: logarithms-extended-01
+    level: 1
+    question: 'Kalkulator ma tylko logarytm dziesiętny. Jak obliczyć na nim $\log_5 7$?'
+    answer: '$\frac{\log 7}{\log 5}$'
+    wrong: ['$\frac{\log 5}{\log 7}$', '$\log 7 - \log 5$', '$\log \frac{7}{5}$']
+    explanation: 'Zamiana podstawy: $\log_a b = \frac{\log b}{\log a}$. Różnica logarytmów daje logarytm ilorazu, a to co innego.'
+
+  - id: logarithms-extended-02
+    level: 1
+    question: 'Oblicz $\log_4 8$.'
+    answer: '$\frac{3}{2}$'
+    wrong: ['$\frac{2}{3}$', '$2$', '$\frac{1}{2}$']
+    explanation: '$\log_4 8 = \frac{\log_2 8}{\log_2 4} = \frac{3}{2}$. Dzielenie $8 : 4$ to typowy błąd.'
+
+  - id: logarithms-extended-03
+    level: 1
+    question: 'Oblicz $\log_{25} 5$.'
+    answer: '$\frac{1}{2}$'
+    wrong: ['$2$', '$\frac{1}{5}$', '$5$']
+    explanation: '$25^{\frac{1}{2}} = \sqrt{25} = 5$. Wynik 2 to $\log_5 25$.'
+
+  - id: logarithms-extended-04
+    level: 1
+    question: 'Oblicz $\log_2 3 \cdot \log_3 2$.'
+    answer: '$1$'
+    wrong: ['$0$', '$6$', '$2$']
+    explanation: 'Te liczby są odwrotnościami: $\log_3 2 = \frac{1}{\log_2 3}$.'
+
+  - id: logarithms-extended-05
+    level: 1
+    question: 'Wiadomo, że $\log_2 5 = a$. Ile wynosi $\log_5 2$?'
+    answer: '$\frac{1}{a}$'
+    wrong: ['$-a$', '$1 - a$', '$\frac{a}{2}$']
+    explanation: 'Zamiana miejscami podstawy i liczby daje odwrotność: $\log_5 2 = \frac{1}{\log_2 5}$.'
+
+  - id: logarithms-extended-06
+    level: 2
+    question: 'Oblicz $\log_{27} 9$.'
+    answer: '$\frac{2}{3}$'
+    wrong: ['$\frac{3}{2}$', '$\frac{1}{3}$', '$3$']
+    explanation: '$\frac{\log_3 9}{\log_3 27} = \frac{2}{3}$. Wynik $\frac{3}{2}$ to $\log_9 27$.'
+
+  - id: logarithms-extended-21
+    level: 2
+    question: 'Która liczba jest większa od 1?'
+    answer: '$\log_3 4$'
+    wrong:
+      - '$\log_4 3$'
+      - '$\log_7 2$'
+      - '$\log_5 \frac{1}{2}$'
+    explanation: '$\log_3 3 = 1$, a $4 > 3$, więc $\log_3 4 > 1$. W pozostałych liczba logarytmowana jest mniejsza od podstawy.'
+
+  - id: logarithms-extended-08
+    level: 2
+    question: 'Wiadomo, że $\log_2 5 = a$. Ile wynosi $\log_4 5$?'
+    answer: '$\frac{a}{2}$'
+    wrong: ['$2a$', '$a^2$', '$a - 2$']
+    explanation: '$\log_4 5 = \frac{\log_2 5}{\log_2 4} = \frac{a}{2}$.'
+
+  - id: logarithms-extended-09
+    level: 2
+    question: 'Wiadomo, że $\log 2 = a$ i $\log 3 = b$. Ile wynosi $\log_{12} 3$?'
+    answer: '$\frac{b}{2a + b}$'
+    wrong: ['$\frac{b}{2ab}$', '$\frac{b}{a^2 + b}$', '$\frac{b}{a + b}$']
+    explanation: '$12 = 2^2 \cdot 3$, więc $\log 12 = 2a + b$. Potęga daje mnożnik 2, a nie $a^2$.'
+
+  - id: logarithms-extended-10
+    level: 2
+    question: 'W zeszycie jest błąd: $\log_9 5 = 2\log_3 5$. Co powinno być po prawej stronie?'
+    answer: '$\frac{1}{2}\log_3 5$'
+    wrong: ['$\log_3 5 - 2$', '$(\log_3 5)^2$', '$\log_3 10$']
+    explanation: 'Dzielimy przez $\log_3 9 = 2$. Większa podstawa daje tu mniejszy logarytm.'
+
+  - id: logarithms-extended-11
+    level: 2
+    question: 'Oblicz $\frac{1}{\log_2 6} + \frac{1}{\log_3 6}$.'
+    answer: '$1$'
+    wrong: ['$\log_6 5$', '$5$', '$\log_5 6$']
+    explanation: 'Odwrotności to $\log_6 2$ i $\log_6 3$, a ich suma to $\log_6 (2 \cdot 3) = 1$. W sumie logarytmów mnożymy liczby.'
+
+  - id: logarithms-extended-12
+    level: 2
+    question: 'Oblicz $\log_{\sqrt{2}} 8$.'
+    answer: '$6$'
+    wrong: ['$3$', '$\frac{3}{2}$', '$4$']
+    explanation: '$\log_2 8 = 3$ i $\log_2 \sqrt{2} = \frac{1}{2}$, a $3 : \frac{1}{2} = 6$.'
+
+  - id: logarithms-extended-13
+    level: 2
+    question: 'Oblicz $2^{\log_4 25}$.'
+    answer: '$5$'
+    wrong: ['$25$', '$10$', '$625$']
+    explanation: '$\log_4 25 = \frac{\log_2 25}{2} = \log_2 5$, a $2^{\log_2 5} = 5$.'
+
+  - id: logarithms-extended-14
+    level: 2
+    question: 'Która równość zachodzi dla każdego $x > 0$?'
+    answer: '$\log_{\frac{1}{2}} x = -\log_2 x$'
+    wrong: ['$\log_{\frac{1}{2}} x = \frac{1}{2}\log_2 x$', '$\log_{\frac{1}{2}} x = \log_2 \frac{x}{2}$', '$\log_{\frac{1}{2}} x = 2\log_2 x$']
+    explanation: 'Dzielimy przez $\log_2 \frac{1}{2} = -1$, więc zmienia się tylko znak.'
+
+  - id: logarithms-extended-15
+    level: 2
+    question: 'Przyjmij $\log 2 \approx 0{,}301$ i $\log 7 \approx 0{,}845$. Ile w przybliżeniu wynosi $\log_2 7$?'
+    answer: '2,81'
+    wrong: ['0,36', '0,54', '3,50']
+    explanation: '$0{,}845 : 0{,}301 \approx 2{,}81$. To rozsądne, bo $2^2 = 4$, a $2^3 = 8$.'
+
+  - id: logarithms-extended-16
+    level: 3
+    question: 'Wiadomo, że $\log_2 3 = a$. Ile wynosi $\log_{12} 18$?'
+    answer: '$\frac{1 + 2a}{2 + a}$'
+    wrong: ['$\frac{2 + a}{1 + 2a}$', '$\frac{1 + a^2}{2 + a}$', '$\frac{1 + 2a}{2a}$']
+    explanation: '$\log_2 18 = \log_2 (2 \cdot 3^2) = 1 + 2a$, a $\log_2 12 = \log_2 (2^2 \cdot 3) = 2 + a$.'
+
+  - id: logarithms-extended-17
+    level: 3
+    question: 'Oblicz $\log_3 4 \cdot \log_4 5 \cdot \log_5 6 \cdot \log_6 7 \cdot \log_7 8 \cdot \log_8 9$.'
+    answer: '$2$'
+    wrong: ['$3$', '$6$', '$9$']
+    explanation: 'Przy wspólnej podstawie kolejne liczniki i mianowniki się skracają. Zostaje $\log_3 9 = 2$.'
+
+  - id: logarithms-extended-18
+    level: 3
+    question: 'Rozwiąż równanie: $\log_2 x + \log_4 x = 6$'
+    answer: '$x = 16$'
+    wrong: ['$x = 8$', '$x = 64$', '$x = 4$']
+    explanation: '$\log_4 x = \frac{1}{2}\log_2 x$, więc $\frac{3}{2}\log_2 x = 6$. Stąd $\log_2 x = 4$ i $x = 2^4 = 16$.'
+
+  - id: logarithms-extended-19
+    level: 3
+    question: 'Rozwiąż równanie: $\log_2 x + \log_x 16 = 5$'
+    answer: '$x = 2$ lub $x = 16$'
+    wrong: ['$x = 1$ lub $x = 4$', '$x = 2$ lub $x = 8$', '$x = 4$ lub $x = 8$']
+    explanation: 'Dla $t = \log_2 x$ mamy $t + \frac{4}{t} = 5$, więc $t = 1$ lub $t = 4$. Trzeba jeszcze wrócić do $x = 2^t$.'
+
+  - id: logarithms-extended-20
+    level: 3
+    question: 'Wiadomo, że $\log_2 3 = a$ i $\log_3 5 = b$. Ile wynosi $\log_2 15$?'
+    answer: '$a + ab$'
+    wrong: ['$a + b$', '$ab$', '$a^2 + b$']
+    explanation: '$\log_2 15 = \log_2 3 + \log_2 5$, a $\log_2 5 = \log_2 3 \cdot \log_3 5 = ab$.'
+
+generators:
+  - id: logarithms-extended-product
+    params: { x: [11, 20] }
+    variants:
+      - { p: 2, k: 3, y: 8 }
+      - { p: 2, k: 4, y: 16 }
+      - { p: 2, k: 5, y: 32 }
+      - { p: 2, k: 6, y: 64 }
+      - { p: 3, k: 2, y: 9 }
+      - { p: 3, k: 3, y: 27 }
+      - { p: 3, k: 4, y: 81 }
+      - { p: 5, k: 2, y: 25 }
+      - { p: 5, k: 3, y: 125 }
+      - { p: 7, k: 2, y: 49 }
+      - { p: 10, k: 3, y: 1000 }
+    question: 'Oblicz $\log_{<p>} <x> \cdot \log_{<x>} <y>$.'
+    answer: k
+    wrong: [k + 1, k + 2, y, p*k, y/p]
+    option: '$<value>$'
+    explanation: 'Po zamianie podstawy $\log_{<p>} <x>$ się skraca. Zostaje $\log_{<p>} <y> = <k>$, bo $<p>^{<k>} = <y>$.'
+
+  - id: logarithms-extended-fraction
+    params: {}
+    variants:
+      - { b: 4, y: 32, p: 2, n: 5, m: 2, u: 3, v: 7, w: 1 }
+      - { b: 4, y: 128, p: 2, n: 7, m: 2, u: 5, v: 9, w: 3 }
+      - { b: 9, y: 27, p: 3, n: 3, m: 2, u: 1, v: 5, w: 7 }
+      - { b: 9, y: 243, p: 3, n: 5, m: 2, u: 3, v: 7, w: 9 }
+      - { b: 8, y: 4, p: 2, n: 2, m: 3, u: 1, v: 4, w: 5 }
+      - { b: 8, y: 16, p: 2, n: 4, m: 3, u: 2, v: 5, w: 7 }
+      - { b: 8, y: 128, p: 2, n: 7, m: 3, u: 5, v: 8, w: 4 }
+      - { b: 16, y: 8, p: 2, n: 3, m: 4, u: 1, v: 5, w: 7 }
+      - { b: 16, y: 32, p: 2, n: 5, m: 4, u: 3, v: 7, w: 1 }
+      - { b: 25, y: 125, p: 5, n: 3, m: 2, u: 1, v: 5, w: 7 }
+      - { b: 100, y: 1000, p: 10, n: 3, m: 2, u: 1, v: 5, w: 7 }
+    question: 'Oblicz $\log_{<b>} <y>$.'
+    answer: n
+    wrong: [u, v, w]
+    option: '$\frac{<value>}{<m>}$'
+    explanation: 'Przechodzimy na podstawę <p>: $\frac{\log_{<p>} <y>}{\log_{<p>} <b>} = \frac{<n>}{<m>}$, bo $<p>^{<n>} = <y>$ i $<p>^{<m>} = <b>$.'
+
+  - id: logarithms-extended-equation
+    params: { k: [1, 9] }
+    variants:
+      - { p: 2, q: 4 }
+      - { p: 3, q: 9 }
+      - { p: 5, q: 25 }
+      - { p: 6, q: 36 }
+      - { p: 7, q: 49 }
+    compute: { s: 3*k, w: 2*k }
+    question: 'Wiadomo, że $\log_{<p>} x + \log_{<q>} x = <s>$. Ile wynosi $\log_{<p>} x$?'
+    answer: w
+    wrong: [k, s, 4*k, w + 1, 6*k]
+    option: '$<value>$'
+    explanation: '$\log_{<q>} x = \frac{1}{2}\log_{<p>} x$, więc $\frac{3}{2}\log_{<p>} x = <s>$ i $\log_{<p>} x = <w>$.'

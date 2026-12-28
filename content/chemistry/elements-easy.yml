@@ -1,0 +1,7 @@
+title: 'Pierwiastki: proste'
+description: Symbole i nazwy pierwiastków, które spotykasz na co dzień.
+icon: 🎈
+
+# Zadania układa src/elements.ts z danych w content/elements.yml. `cards` to rzeczy, o które pytamy.
+elements: [H, He, Li, C, N, O, F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar, K, Ca, Fe, Cu, Zn, Ag, Au, Pb]
+cards: [nazwa, liczba, masa, miejsce]

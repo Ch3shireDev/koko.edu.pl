@@ -1,0 +1,270 @@
+title: Utlenianie i redukcja
+description: Stopnie utlenienia, utleniacz, reduktor i bilans elektronowy.
+icon: 🔄
+
+examples:
+  - title: Stopień utlenienia
+    for: [redox-01, redox-02, redox-03, redox-04, redox-17, redox-21]
+    problem: 'Jaki stopień utlenienia ma siarka w $H_2SO_4$?'
+    steps:
+      - 'Wodór ma zwykle I, a tlen −II.'
+      - 'W cząsteczce suma wynosi 0: $2 \cdot 1 + x + 4 \cdot (-2) = 0$.'
+      - '$x = 6$, czyli siarka ma stopień utlenienia VI.'
+    try:
+      problem: 'Jaki stopień utlenienia ma chrom w $K_2Cr_2O_7$? Potas ma I.'
+      steps:
+        - 'Suma: $2 \cdot 1 + 2x + 7 \cdot (-2) = 0$, więc $2x = 12$.'
+        - 'Jeden atom chromu ma $\boxed{?}$'
+      answer: VI
+      wrong: ['III', 'VII', 'XII']
+      explanation: 'Dwa atomy chromu mają razem 12, więc jeden ma 6. Najczęstszy błąd to pominięcie tego dzielenia.'
+
+  - title: Bilans elektronowy
+    for: [redox-10, redox-12, redox-19]
+    problem: 'Dobierz współczynniki: $Fe_2O_3 + CO \rightarrow Fe + CO_2$'
+    steps:
+      - 'Żelazo zmienia stopień z III na 0, więc przyjmuje 3 elektrony. Węgiel z II na IV, więc oddaje 2.'
+      - 'Elektronów oddanych i przyjętych ma być tyle samo: $2 \cdot 3 = 3 \cdot 2$. Potrzeba 2 atomów Fe i 3 atomów C.'
+      - '$Fe_2O_3 + 3CO \rightarrow 2Fe + 3CO_2$'
+    try:
+      problem: 'Dobierz współczynniki: $NH_3 + O_2 \rightarrow N_2 + H_2O$. Jaka liczba stanie przed $O_2$, gdy przed $NH_3$ jest 4?'
+      steps:
+        - 'Azot zmienia stopień z −III na 0. Cztery atomy oddają $4 \cdot 3 = 12$ elektronów.'
+        - 'Cząsteczka $O_2$ przyjmuje $2 \cdot 2 = 4$ elektrony, więc potrzeba $12 : 4 = \boxed{?}$'
+      answer: '3'
+      wrong: ['2', '4', '6']
+      explanation: '$4NH_3 + 3O_2 \rightarrow 2N_2 + 6H_2O$. Wynik 6 wychodzi, gdy liczysz elektrony na atom tlenu, a nie na cząsteczkę.'
+
+tasks:
+  - id: redox-01
+    level: 2
+    question: 'Jaki stopień utlenienia ma mangan w $KMnO_4$? Potas ma I, a tlen −II.'
+    answer: VII
+    wrong: ['IV', 'VI', 'VIII']
+    explanation: '$1 + x + 4 \cdot (-2) = 0$, więc $x = 7$. Wynik VIII wychodzi po pominięciu potasu.'
+
+  - id: redox-02
+    level: 2
+    question: 'Jaki stopień utlenienia ma azot w jonie $NH_4^+$?'
+    answer: −III
+    wrong: ['III', '−IV', 'V']
+    explanation: 'Suma ma być równa ładunkowi jonu: $x + 4 \cdot 1 = 1$, więc $x = -3$.'
+
+  - id: redox-03
+    level: 2
+    question: 'Jaki stopień utlenienia ma siarka w jonie $SO_3^{2-}$?'
+    answer: IV
+    wrong: ['VI', 'III', '−II']
+    explanation: '$x + 3 \cdot (-2) = -2$, więc $x = 4$. Wynik VI wychodzi, gdy przyjmiesz sumę równą zero, jak w $SO_3$.'
+
+  - id: redox-04
+    level: 3
+    question: 'Jaki stopień utlenienia ma tlen w nadtlenku wodoru $H_2O_2$?'
+    answer: −I
+    wrong: ['−II', 'I', '0']
+    explanation: 'Dwa wodory mają razem 2, więc dwa atomy tlenu mają razem −2, czyli po −1. Nadtlenki to wyjątek od reguły −II.'
+
+  - id: redox-05
+    level: 1
+    question: 'Co się utlenia w reakcji $Zn + CuSO_4 \rightarrow ZnSO_4 + Cu$?'
+    answer: cynk
+    wrong: ['miedź', 'siarka', 'tlen']
+    explanation: 'Stopień utlenienia cynku rośnie z 0 na II, bo cynk oddaje 2 elektrony. Miedź się redukuje.'
+
+  - id: redox-06
+    level: 2
+    question: 'Płonący magnez pali się dalej w tlenku węgla(IV): $2Mg + CO_2 \rightarrow 2MgO + C$. Co jest utleniaczem?'
+    answer: '$CO_2$'
+    wrong: ['$Mg$', '$MgO$', '$C$']
+    explanation: 'Utleniacz to substrat, który przyjmuje elektrony. Węgiel w $CO_2$ zmienia stopień z IV na 0.'
+
+  - id: redox-07
+    level: 2
+    question: Która reakcja jest reakcją utleniania-redukcji?
+    answer: '$2Na + 2H_2O \rightarrow 2NaOH + H_2$'
+    wrong: ['$NaOH + HNO_3 \rightarrow NaNO_3 + H_2O$', '$SO_3 + H_2O \rightarrow H_2SO_4$', '$MgCO_3 \rightarrow MgO + CO_2$']
+    explanation: 'Sód zmienia stopień z 0 na I, a część wodoru z I na 0. W pozostałych reakcjach stopnie się nie zmieniają.'
+
+  - id: redox-08
+    level: 3
+    question: 'Jaką rolę pełni $SO_2$ w reakcji $SO_2 + 2H_2S \rightarrow 3S + 2H_2O$?'
+    answer: utleniacza
+    wrong: ['reduktora', 'katalizatora', 'utleniacza i reduktora']
+    explanation: 'Siarka w $SO_2$ zmienia stopień z IV na 0, czyli przyjmuje elektrony. Reduktorem jest $H_2S$.'
+
+  - id: redox-09
+    level: 3
+    question: 'Ile elektronów przyjmują razem dwa atomy chromu, gdy z jonu $Cr_2O_7^{2-}$ powstają dwa jony $Cr^{3+}$?'
+    answer: '6'
+    wrong: ['3', '8', '12']
+    explanation: 'Każdy atom zmienia stopień z VI na III, więc przyjmuje 3 elektrony. Dwa atomy to 6.'
+
+  - id: redox-10
+    level: 3
+    question: 'Jaka liczba powinna stać przed $HNO_3$? $3Cu + \boxed{?}HNO_3 \rightarrow 3Cu(NO_3)_2 + 2NO + 4H_2O$'
+    answer: '8'
+    wrong: ['2', '5', '6']
+    explanation: 'Dwa azoty się redukują, a sześć zostaje w $Cu(NO_3)_2$: $2 + 6 = 8$. Sam bilans elektronów daje tylko 2.'
+
+  - id: redox-11
+    level: 3
+    question: 'Jaka liczba powinna stać przed $HCl$? $MnO_2 + \boxed{?}HCl \rightarrow MnCl_2 + Cl_2 + 2H_2O$'
+    answer: '4'
+    wrong: ['2', '3', '6']
+    explanation: 'Dwa atomy chloru się utleniają, a dwa zostają jako $Cl^-$ w soli. Razem jest ich 4.'
+
+  - id: redox-12
+    level: 2
+    question: 'Jaka liczba powinna stać przed $HI$? $\boxed{?}HI + Cl_2 \rightarrow I_2 + 2HCl$'
+    answer: '2'
+    wrong: ['1', '3', '4']
+    explanation: 'Każdy jod oddaje 1 elektron, a cząsteczka $Cl_2$ przyjmuje 2, więc potrzeba dwóch atomów jodu.'
+
+  - id: redox-13
+    level: 2
+    question: 'Sok z cytryny z witaminą C spowalnia brązowienie pokrojonego jabłka. Dlaczego?'
+    answer: Witamina C jest reduktorem i sama się utlenia
+    wrong: ['Witamina C jest utleniaczem i sama się redukuje', 'Witamina C dostarcza jabłku tlenu', 'Witamina C jest katalizatorem brązowienia']
+    explanation: 'Przeciwutleniacz oddaje elektrony łatwiej niż składniki jabłka i w ten sposób je chroni.'
+
+  - id: redox-14
+    level: 3
+    question: 'W którym związku siarka może być tylko utleniaczem?'
+    answer: '$H_2SO_4$'
+    wrong: ['$H_2SO_3$', '$H_2S$', '$SO_2$']
+    explanation: 'Siarka ma tu najwyższy stopień utlenienia VI i nie ma już elektronów walencyjnych do oddania.'
+
+  - id: redox-15
+    level: 1
+    question: W którym związku azot ma najwyższy stopień utlenienia?
+    answer: '$HNO_3$'
+    wrong: ['$NO_2$', '$N_2O_3$', '$NH_3$']
+    explanation: 'Kolejno: V, IV, III i −III.'
+
+  - id: redox-16
+    level: 1
+    question: 'Jaki stopień utlenienia ma tlen w cząsteczce ozonu $O_3$?'
+    answer: '0'
+    wrong: ['−II', '−VI', 'VI']
+    explanation: 'Pierwiastek w stanie wolnym zawsze ma 0. −II ma tlen w większości związków.'
+
+  - id: redox-17
+    level: 2
+    question: 'Jaki stopień utlenienia ma żelazo w $Fe_2(SO_4)_3$?'
+    answer: III
+    wrong: ['II', 'IV', 'VI']
+    explanation: 'Trzy aniony $SO_4^{2-}$ mają razem ładunek $-6$, więc każdy z dwóch jonów żelaza ma $3+$.'
+
+  - id: redox-18
+    level: 1
+    question: Co robi reduktor?
+    answer: oddaje elektrony i się utlenia
+    wrong: ['oddaje elektrony i się redukuje', 'przyjmuje elektrony i się utlenia', 'przyjmuje elektrony i się redukuje']
+    explanation: 'Reduktor redukuje kogoś innego, a sam traci elektrony, więc jego stopień utlenienia rośnie.'
+
+  - id: redox-19
+    level: 2
+    question: 'Ile elektronów oddają razem atomy żelaza w reakcji $4Fe + 3O_2 \rightarrow 2Fe_2O_3$?'
+    answer: '12'
+    wrong: ['3', '4', '6']
+    explanation: 'Każdy z 4 atomów oddaje 3 elektrony. Tyle samo przyjmuje 6 atomów tlenu.'
+
+  - id: redox-20
+    level: 2
+    question: 'Uczeń zapisał: $Al + Cu^{2+} \rightarrow Al^{3+} + Cu$. Co jest źle?'
+    answer: Nie zgadza się suma ładunków
+    wrong: ['Nie zgadza się liczba atomów', 'Glin powinien się redukować', 'Miedź nie może przyjąć elektronów']
+    explanation: 'Po lewej jest $2+$, a po prawej $3+$. Poprawnie: $2Al + 3Cu^{2+} \rightarrow 2Al^{3+} + 3Cu$.'
+
+  - id: redox-21
+    level: 1
+    question: 'Jak zmienia się stopień utlenienia chloru w reakcji $2Na + Cl_2 \rightarrow 2NaCl$?'
+    answer: z 0 na −I
+    wrong: ['z −I na 0', 'z 0 na I', 'z II na I']
+    explanation: 'Każdy atom chloru przyjmuje jeden elektron, więc chlor się redukuje.'
+
+  - id: redox-22
+    level: 2
+    question: 'W której przemianie stopień utlenienia azotu rośnie najbardziej?'
+    figure:
+      alt: 'Szereg przemian: NH3, strzałka A, N2, strzałka B, NO, strzałka C, NO2, strzałka D, HNO3'
+      box: [0, 0, 300, 45]
+      draw:
+        - { text: [14, 12], is: 'NH₃' }
+        - { line: [[32, 12], [65.5, 12]], arrow: true }
+        - { text: [48.75, 30], is: 'A' }
+        - { text: [78, 12], is: 'N₂' }
+        - { line: [[90.5, 12], [124, 12]], arrow: true }
+        - { text: [107.25, 30], is: 'B' }
+        - { text: [139, 12], is: 'NO' }
+        - { line: [[154, 12], [187.5, 12]], arrow: true }
+        - { text: [170.75, 30], is: 'C' }
+        - { text: [205.5, 12], is: 'NO₂' }
+        - { line: [[223.5, 12], [257, 12]], arrow: true }
+        - { text: [240.25, 30], is: 'D' }
+        - { text: [280.5, 12], is: 'HNO₃' }
+    answer: 'w przemianie A'
+    wrong: ['w przemianie B', 'w przemianie C', 'w przemianie D']
+    explanation: 'Kolejne stopnie to −III, 0, II, IV i V. W przemianie A azot zmienia stopień o 3, w B i C o 2, a w D o 1.'
+
+  - id: redox-23
+    level: 1
+    question: 'Która przemiana siarki NIE jest utlenianiem ani redukcją?'
+    figure:
+      alt: 'Szereg przemian: H2S, strzałka A, S, strzałka B, SO2, strzałka C, H2SO3, strzałka D, H2SO4'
+      box: [0, 0, 300, 45]
+      draw:
+        - { text: [14, 12], is: 'H₂S' }
+        - { line: [[32, 12], [59.75, 12]], arrow: true }
+        - { text: [45.88, 30], is: 'A' }
+        - { text: [69.25, 12], is: 'S' }
+        - { line: [[78.75, 12], [106.5, 12]], arrow: true }
+        - { text: [92.62, 30], is: 'B' }
+        - { text: [124.5, 12], is: 'SO₂' }
+        - { line: [[142.5, 12], [170.25, 12]], arrow: true }
+        - { text: [156.38, 30], is: 'C' }
+        - { text: [196.75, 12], is: 'H₂SO₃' }
+        - { line: [[223.25, 12], [251, 12]], arrow: true }
+        - { text: [237.12, 30], is: 'D' }
+        - { text: [277.5, 12], is: 'H₂SO₄' }
+    answer: 'przemiana C'
+    wrong: ['przemiana A', 'przemiana B', 'przemiana D']
+    explanation: 'W $SO_2$ i w $H_2SO_3$ siarka ma ten sam stopień utlenienia IV. W pozostałych przemianach stopień rośnie: −II, 0, IV, VI.'
+
+  - id: redox-24
+    level: 3
+    question: 'Cynk wrzucono do kwasu solnego, a srebro do stężonego kwasu azotowego(V). Jakie gazy się wydzielają?'
+    answer: '$H_2$ i $NO_2$'
+    wrong: ['$H_2$ i $H_2$', '$Cl_2$ i $NO_2$', '$H_2$ i $O_2$']
+    explanation: 'Cynk wypiera wodór. Srebro go nie wypiera, ale utlenia je jon $NO_3^-$, który w stężonym kwasie redukuje się do brunatnego $NO_2$.'
+
+generators:
+  - id: electrons-given
+    params: { n: [2, 12] }
+    variants:
+      - { A: Al, J: 'Al^{3+}', q: '3' }
+      - { A: Fe, J: 'Fe^{3+}', q: '3' }
+      - { A: Fe, J: 'Fe^{2+}', q: '2' }
+      - { A: Cu, J: 'Cu^{2+}', q: '2' }
+      - { A: Sn, J: 'Sn^{4+}', q: '4' }
+    compute: { w: n*q }
+    question: 'Ile moli elektronów odda **<n> mol** atomów w procesie $<A> \rightarrow <J>$?'
+    answer: w
+    wrong: [n, n + q, w + n, w - n, w + 1]
+    option: <value> mol
+    explanation: 'Jeden atom oddaje <q> elektrony, więc $<n> \cdot <q> = <w>$ mol.'
+
+  - id: electron-balance
+    params: { k: [1, 9] }
+    variants:
+      - { M: glinu, K: 'Al^{3+}', J: 'Cu^{2+}', X: Cu, p: '3', r: '2', a: '2', b: '3' }
+      - { M: cynku, K: 'Zn^{2+}', J: 'Ag^+', X: Ag, p: '2', r: '1', a: '1', b: '2' }
+      - { M: glinu, K: 'Al^{3+}', J: 'Ag^+', X: Ag, p: '3', r: '1', a: '1', b: '3' }
+      - { M: cynku, K: 'Zn^{2+}', J: 'Au^{3+}', X: Au, p: '2', r: '3', a: '3', b: '2' }
+      - { M: glinu, K: 'Al^{3+}', J: 'Pb^{2+}', X: Pb, p: '3', r: '2', a: '2', b: '3' }
+    compute: { s: a*k, w: b*k, e: s*p }
+    question: 'Ile moli jonów $<J>$ zredukuje **<s> mol** <M>? Z jonów $<J>$ powstaje metaliczny $<X>$, a z <M> jony $<K>$.'
+    answer: w
+    wrong: [s, e + 1, w + 1, w + 2, s*r + 3]
+    option: <value> mol
+    explanation: 'Oddanych elektronów jest $<s> \cdot <p> = <e>$ mol, a $<e> : <r> = <w>$ mol jonów.'

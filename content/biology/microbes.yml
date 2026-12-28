@@ -1,0 +1,316 @@
+title: Wirusy, bakterie i grzyby
+description: Budowa, tryb życia, znaczenie oraz choroby i ochrona przed nimi.
+icon: 🦠
+requires:
+  - basics
+
+examples:
+  - title: Do jakiego królestwa należy ten organizm?
+    for: [microbes-17]
+    problem: Organizm ma komórki z jądrem i ścianą komórkową, ale bez chloroplastów. Pobiera pokarm z martwego drewna. Co to za organizm?
+    steps:
+      - Ma jądro komórkowe, więc nie jest bakterią.
+      - Ma ścianę komórkową, więc nie jest zwierzęciem.
+      - Nie ma chloroplastów i jest cudzożywny, więc nie jest rośliną.
+      - Zostaje grzyb.
+    try:
+      problem: Organizm składa się z jednej komórki. Ma ścianę komórkową, a jego DNA leży wprost w cytoplazmie. Co to za organizm?
+      steps:
+        - Zbudowany jest z komórki, więc nie jest wirusem.
+        - Nie ma jądra komórkowego, więc nie jest rośliną, zwierzęciem ani grzybem.
+        - 'Jest to $\boxed{?}$'
+      answer: bakteria
+      wrong:
+        - drożdże
+        - wirus
+        - pleśń
+      explanation: Drożdże też są jednokomórkowe, ale jako grzyby mają jądro komórkowe.
+
+tasks:
+  - id: microbes-01
+    level: 1
+    question: Kolega z klasy ma grypę. Jak najłatwiej się od niego zarazić?
+    answer: wdychając kropelki z jego kaszlu
+    wrong:
+      - pijąc nieprzegotowaną wodę z kranu
+      - przez ukłucie kleszcza na spacerze
+      - jedząc niedogotowane jajka
+    explanation: Wirus grypy przenosi się drogą kropelkową. Dlatego kaszlemy w chusteczkę lub zgięcie łokcia.
+
+  - id: microbes-27
+    level: 1
+    question: 'Uczniowie odcisnęli palce na pożywce i policzyli kolonie bakterii: przed myciem 80, po opłukaniu samą wodą 55, po umyciu mydłem 8. Jaki to daje wniosek?'
+    answer: 'Mydło usuwa bakterie lepiej niż sama woda'
+    wrong:
+      - 'Mydło usuwa z palców wszystkie bakterie'
+      - 'Sama woda usuwa prawie wszystkie bakterie'
+      - 'Mycie nie zmienia liczby bakterii na palcach'
+    explanation: 'Po mydle wyrosło najmniej kolonii, ale nie zero. Sama woda usunęła tylko około jednej trzeciej bakterii.'
+
+  - id: microbes-03
+    level: 2
+    question: Tydzień po ukłuciu kleszcza na skórze pojawił się czerwony, powiększający się krąg. Na jaką chorobę to wskazuje?
+    answer: boreliozę
+    wrong:
+      - tężec
+      - gruźlicę
+      - salmonellozę
+    explanation: Rumień wędrujący to typowy objaw boreliozy. Trzeba iść do lekarza, bo tę chorobę leczy się antybiotykiem.
+
+  - id: microbes-04
+    level: 2
+    question: Rana po upadku zabrudziła się ziemią. Dlaczego lekarz pyta o szczepienie przeciw tężcowi?
+    answer: Bakterie tężca żyją w glebie i wnikają przez rany
+    wrong:
+      - Bakterie tężca przenoszą komary
+      - Ziemia zawiera wirusy wywołujące tężec
+      - Tężcem zaraża się od innych ludzi
+    explanation: Tężec wywołują bakterie, których formy przetrwalne są w glebie. Do ciała wnikają przez rany.
+
+  - id: microbes-05
+    level: 2
+    question: Co najlepiej chroni przed salmonellozą?
+    answer: smażenie jajek, aż żółtko się zetnie
+    wrong:
+      - zamrażanie surowego mięsa na noc
+      - płukanie surowego kurczaka pod kranem
+      - krojenie sałaty zaraz po mięsie tym samym nożem
+    explanation: Wysoka temperatura zabija pałeczki salmonelli. Mrożenie ich nie zabija, a płukanie mięsa rozchlapuje je po kuchni.
+
+  - id: microbes-06
+    level: 3
+    question: Lekarz rozpoznał grypę i nie przepisał antybiotyku. Dlaczego?
+    answer: Antybiotyki nie działają na wirusy
+    wrong:
+      - Antybiotyki osłabiają leki na gorączkę
+      - Na bakterie grypy działa tylko szczepionka
+      - Antybiotyk na grypę dostają tylko dorośli
+    explanation: Grypę wywołuje wirus, a antybiotyki zwalczają tylko bakterie.
+
+  - id: microbes-07
+    level: 3
+    question: Uczeń miał brać antybiotyk przez 10 dni, ale po 3 dniach poczuł się lepiej i przestał. Co mu grozi?
+    answer: Część bakterii przeżyje i choroba wróci
+    wrong:
+      - Zakażenie bakteryjne zmieni się w wirusowe
+      - Organizm przestanie wytwarzać białe krwinki
+      - Lek zostanie we krwi i zacznie zatruwać organizm
+    explanation: Najdłużej przeżywają bakterie najmniej wrażliwe na lek. Dlatego o długości kuracji decyduje lekarz.
+
+  - id: microbes-08
+    level: 2
+    question: Wirus poza organizmem nie oddycha, nie odżywia się i nie rośnie. Czego potrzebuje, żeby się namnożyć?
+    answer: żywej komórki
+    wrong:
+      - wilgotnej gleby
+      - dostępu do tlenu
+      - martwych szczątków
+    explanation: Wirus wykorzystuje komórkę do wytworzenia swoich kopii. Sam nie wykonuje czynności życiowych.
+
+  - id: microbes-09
+    level: 2
+    question: Przez co można zakazić się wirusem HIV?
+    answer: używaną igłę do zastrzyków
+    wrong:
+      - ukłucie komara
+      - podanie ręki osobie zakażonej
+      - wspólny talerz z osobą zakażoną
+    explanation: HIV przenosi się przez krew, kontakty seksualne i z matki na dziecko. Zwykły codzienny kontakt nie jest groźny.
+
+  - id: microbes-10
+    level: 2
+    question: Czy porost to grzyb żyjący razem z glonem lub sinicą?
+    answer: true
+    explanation: Glon lub sinica wytwarza cukry, a grzyb daje osłonę i wodę z solami mineralnymi.
+
+  - id: microbes-11
+    level: 2
+    question: Rolnik wysiał łubin, a rok później pszenicę. Co dały pszenicy bakterie żyjące w korzeniach łubinu?
+    answer: więcej związków azotu w glebie
+    wrong:
+      - więcej wody w glebie
+      - mniej soli mineralnych w glebie
+      - mniej dwutlenku węgla w powietrzu
+    explanation: Bakterie brodawkowe wiążą azot z powietrza. Po rozłożeniu resztek łubinu korzysta z niego następna roślina.
+
+  - id: microbes-12
+    level: 1
+    question: Które organizmy zamieniają mleko w jogurt?
+    answer: bakterie
+    wrong:
+      - drożdże
+      - pleśnie
+      - wirusy
+    explanation: Bakterie mlekowe zamieniają cukier z mleka w kwas mlekowy. Drożdże wykorzystujemy do ciasta.
+
+  - id: microbes-13
+    level: 3
+    question: Dlaczego kiszone ogórki muszą być całe zanurzone w wodzie?
+    answer: Fermentacja mlekowa zachodzi bez tlenu
+    wrong:
+      - Bakterie mlekowe potrzebują dużo tlenu
+      - Woda dostarcza bakteriom mlekowym cukru
+      - Woda zabija wszystkie bakterie na ogórkach
+    explanation: Bakterie mlekowe działają bez dostępu powietrza. Na wystających ogórkach rozwija się pleśń, która potrzebuje tlenu.
+
+  - id: microbes-14
+    level: 1
+    question: Co stałoby się w lesie, gdyby zabrakło bakterii i grzybów?
+    answer: Martwe liście by się nie rozkładały
+    wrong:
+      - Drzewa miałyby więcej soli mineralnych
+      - Rośliny przestałyby pobierać wodę z gleby
+      - Zwierzęta roślinożerne nie miałyby czym oddychać
+    explanation: Bakterie i grzyby rozkładają szczątki. Dzięki temu sole mineralne wracają do gleby.
+
+  - id: microbes-15
+    level: 2
+    question: Jedna kromka chleba leżała w wilgotnym pudełku, druga w suchym. Obie były w tej samej temperaturze. Spleśniała tylko pierwsza. Jaki to daje wniosek?
+    answer: Pleśń do rozwoju potrzebuje wilgotnego podłoża
+    wrong:
+      - Pleśń do rozwoju potrzebuje światła
+      - Pleśń rozwija się tylko w cieple
+      - Pleśń sama wytwarza wodę
+    explanation: Kromki różniły się tylko wilgotnością, więc wniosek może dotyczyć tylko jej.
+
+  - id: microbes-16
+    level: 3
+    question: Sprawdzasz, czy temperatura wpływa na rozwój pleśni na chlebie. Które kromki przygotujesz?
+    answer: obie wilgotne, jedną w lodówce, drugą w pokoju
+    wrong:
+      - wilgotną w lodówce i suchą w pokoju
+      - obie wilgotne i obie w pokoju
+      - suchą w lodówce i wilgotną w pokoju
+    explanation: Zmieniamy tylko badany czynnik, czyli temperaturę. Wilgotność musi być taka sama.
+
+  - id: microbes-17
+    level: 2
+    question: Organizm nie ma chloroplastów, a jego ciało tworzą splątane nitki zwane strzępkami. Co to jest?
+    answer: grzyb
+    wrong:
+      - mech
+      - bakteria
+      - glon
+    explanation: Ze strzępek zbudowane są grzyby. Mchy i glony mają chloroplasty, a bakteria to pojedyncza komórka.
+
+  - id: microbes-18
+    level: 1
+    question: 'Zbierasz borowika: kapelusz razem z trzonem. Jaka część grzyba zostaje w ziemi?'
+    answer: grzybnia
+    wrong:
+      - korzeń
+      - owocnik
+      - zarodnik
+    explanation: Kapelusz z trzonem to owocnik. Grzyby nie mają korzeni, a wodę i pokarm pobiera grzybnia.
+
+  - id: microbes-19
+    level: 1
+    question: Który grzyb jest jednokomórkowy?
+    answer: drożdże
+    wrong:
+      - pędzlak
+      - pieczarka
+      - borowik
+    explanation: Drożdże to pojedyncze komórki. Pędzlak to pleśń zbudowana z wielu strzępek.
+
+  - id: microbes-20
+    level: 2
+    question: Jak bezpiecznie sprawdzić, czy zebrany grzyb jest jadalny?
+    answer: pokazać go grzyboznawcy w sanepidzie
+    wrong:
+      - zobaczyć, czy nadgryzły go ślimaki
+      - spróbować, czy nie jest gorzki
+      - ugotować go z cebulą i sprawdzić, czy ściemnieje
+    explanation: Śmiertelnie trujący muchomor zielonawy nie jest gorzki, a ślimaki mogą go jeść. Domowe próby nic nie mówią.
+
+  - id: microbes-21
+    level: 3
+    question: W hodowli bakterii przypadkiem wyrósł pędzlak. Wokół niego bakterie zginęły. Jaki wniosek jest najbardziej prawdopodobny?
+    answer: Pędzlak wydziela substancję, która zabija bakterie
+    wrong:
+      - Pędzlak odżywia się wyłącznie żywymi bakteriami
+      - Pędzlak wytwarza w fotosyntezie trujący tlen
+      - Pędzlak zasłonił bakteriom światło
+    explanation: Tak odkryto penicylinę, pierwszy antybiotyk. Grzyby nie prowadzą fotosyntezy.
+
+  - id: microbes-22
+    level: 1
+    question: Którą chorobę wywołuje wirus?
+    answer: odrę
+    wrong:
+      - gruźlicę
+      - boreliozę
+      - salmonellozę
+    explanation: Odra jest wirusowa i chroni przed nią szczepienie. Pozostałe trzy choroby wywołują bakterie.
+
+  - id: microbes-23
+    level: 3
+    question: Porost rośnie na nagiej skale. Skąd grzyb, który go tworzy, ma cukry?
+    answer: z fotosyntezy żyjących w nim glonów
+    wrong:
+      - z fotosyntezy we własnych komórkach
+      - z rozkładu próchnicy i martwych liści
+      - z soli mineralnych rozpuszczonych w deszczu
+    explanation: Grzyb jest cudzożywny. Na nagiej skale nie ma martwych szczątków, więc cukry daje mu tylko glon lub sinica.
+
+  - id: microbes-24
+    level: 1
+    question: Gdzie w ciele zdrowego człowieka żyje mnóstwo pożytecznych bakterii?
+    answer: w jelicie grubym
+    wrong:
+      - we krwi
+      - w mięśniach
+      - w mózgu
+    explanation: Bakterie jelitowe wytwarzają między innymi witaminę K. Krew, mózg i mięśnie zdrowej osoby są wolne od bakterii.
+
+  - id: microbes-25
+    level: 2
+    question: 'Kreskowana linia otacza miejsce bez bakterii wokół krążka z antybiotykiem. Na który antybiotyk te bakterie są oporne?'
+    figure:
+      alt: 'Okrągła płytka z czterema krążkami. Kreskowana linia wokół A otacza średni obszar, wokół B największy, wokół C nie ma go wcale, a wokół D jest mały'
+      box: [-15, 0, 315, 200]
+      draw:
+        - { circle: [150, 100, 98] }
+        - { circle: [100, 130, 30], dash: true }
+        - { circle: [184, 134, 42], dash: true }
+        - { circle: [195, 62, 24], dash: true }
+        - { circle: [100, 130, 14], fill: true, tone: accent }
+        - { circle: [184, 134, 14], fill: true, tone: accent }
+        - { circle: [115, 62, 14], fill: true, tone: accent }
+        - { circle: [195, 62, 14], fill: true, tone: accent }
+        - { text: [100, 130], is: A }
+        - { text: [184, 134], is: B }
+        - { text: [115, 62], is: C }
+        - { text: [195, 62], is: D }
+    answer: na antybiotyk C
+    wrong: [na antybiotyk B, na antybiotyk D, na antybiotyk A]
+    explanation: Wokół krążka C bakterie rosną tuż przy antybiotyku, czyli on im nie szkodzi. Największy pusty obszar ma antybiotyk B, który działa najsilniej.
+
+  - id: microbes-26
+    level: 2
+    question: 'Po 4 dniach antybiotyku chory chce go odstawić. Ile bakterii ma jeszcze w organizmie?'
+    figure:
+      alt: 'Liczba bakterii w procentach w kolejnych dniach leczenia: dzień 0 100%, 2 60%, 4 30%, 6 10%, 8 5%, 10 0%'
+      box: [0, 0, 10, 110]
+      ratio: 0.57
+      step: [2, 10]
+      axes: [dzień, bakterie w %]
+      draw:
+        - { line: [[0, 100], [2, 60], [4, 30], [6, 10], [8, 5], [10, 0]], tone: accent }
+    answer: 30%
+    wrong: [70%, 0%, 60%]
+    explanation: W 4. dniu zostaje 30% bakterii, choć objawy już minęły. Mogą się znów namnożyć, dlatego antybiotyk bierze się tak długo, jak zalecił lekarz.
+
+generators:
+  - id: bacteria-division
+    params: { n: [ 1, 50 ] }
+    variants:
+      - { t: '40', d: '2', k: '4' }
+      - { t: '60', d: '3', k: '8' }
+      - { t: '80', d: '4', k: '16' }
+    question: Pewne bakterie dzielą się co 20 minut. Teraz jest ich **<n> tys.** Ile będzie ich po **<t> minutach**?
+    compute: { W: n*k }
+    answer: W
+    wrong: [ n*d, n*d + n, W/2, 2*W, n*20, n*t ]
+    option: <value> tys.
+    explanation: 'W tym czasie zajdą <d> podziały, a każdy podwaja liczbę bakterii. Wynik: $<n> \cdot <k> = <W>$ tys.'

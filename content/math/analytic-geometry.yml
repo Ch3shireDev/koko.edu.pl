@@ -1,0 +1,375 @@
+title: Geometria analityczna
+description: Proste, odległości i równanie okręgu.
+icon: 🗺️
+requires: [function-properties, pythagoras]
+
+examples:
+  - title: Prosta prostopadła przez punkt
+    for: [analytic-geometry-02, analytic-geometry-perpendicular-line-intercept, analytic-geometry-perpendicular-from-graph]
+    problem: 'Znajdź prostą prostopadłą do $y = 2x + 1$, która przechodzi przez punkt $(4, 3)$.'
+    steps:
+      - 'Współczynniki prostych prostopadłych dają iloczyn $-1$: $2 \cdot a = -1$, więc $a = -\frac{1}{2}$.'
+      - 'Wstawiamy punkt do $y = -\frac{1}{2}x + b$: $3 = -2 + b$, więc $b = 5$.'
+      - 'Szukana prosta: $y = -\frac{1}{2}x + 5$.'
+    try:
+      problem: 'Znajdź prostą prostopadłą do $y = 3x - 2$, która przechodzi przez punkt $(6, 1)$.'
+      steps:
+        - '$a = -\frac{1}{3}$'
+        - '$1 = -\frac{1}{3} \cdot 6 + b$, więc $b = \boxed{?}$'
+      answer: '$3$'
+      wrong: ['$-1$', '$-17$', '$1$']
+      explanation: '$b = 1 + 2 = 3$, więc prosta to $y = -\frac{1}{3}x + 3$.'
+
+  - title: Odczytywanie równania okręgu
+    for: [analytic-geometry-08, analytic-geometry-09, analytic-geometry-19, analytic-geometry-21, analytic-geometry-circle-diameter, analytic-geometry-circle-from-graph]
+    problem: 'Jaki środek i promień ma okrąg $(x - 3)^2 + (y + 2)^2 = 16$?'
+    steps:
+      - 'Wzór to $(x - a)^2 + (y - b)^2 = r^2$, gdzie $(a, b)$ jest środkiem.'
+      - '$y + 2 = y - (-2)$, więc środek to $(3, -2)$. Znaki są przeciwne niż w nawiasach.'
+      - '$r^2 = 16$, więc $r = 4$.'
+    try:
+      problem: 'Jaki promień ma okrąg $(x + 1)^2 + (y - 5)^2 = 49$?'
+      steps:
+        - 'Środek to $(-1, 5)$, a $r^2 = 49$.'
+        - '$r = \boxed{?}$'
+      answer: '$7$'
+      wrong: ['$49$', '$14$', '$24{,}5$']
+      explanation: 'Po prawej stronie jest kwadrat promienia, więc trzeba wyciągnąć pierwiastek.'
+
+tasks:
+  - id: analytic-geometry-01
+    level: 1
+    question: 'Która prosta jest równoległa do $y = -3x + 2$?'
+    answer: '$y = -3x - 5$'
+    wrong:
+      - '$y = 3x + 2$'
+      - '$y = \frac{1}{3}x + 2$'
+      - '$y = -\frac{1}{3}x + 5$'
+    explanation: 'Proste równoległe mają ten sam współczynnik kierunkowy, tutaj $-3$.'
+
+  - id: analytic-geometry-02
+    level: 1
+    question: 'Która prosta jest prostopadła do $y = \frac{1}{4}x - 3$?'
+    answer: '$y = -4x + 1$'
+    wrong:
+      - '$y = 4x - 3$'
+      - '$y = -\frac{1}{4}x + 3$'
+      - '$y = \frac{1}{4}x + 1$'
+    explanation: 'Iloczyn współczynników musi być równy $-1$: $\frac{1}{4} \cdot (-4) = -1$.'
+
+  - id: analytic-geometry-03
+    level: 1
+    question: 'Prosta przechodzi przez punkty $(0, 4)$ i $(2, 0)$. Jaki ma wzór?'
+    answer: '$y = -2x + 4$'
+    wrong:
+      - '$y = 2x + 4$'
+      - '$y = -\frac{1}{2}x + 4$'
+      - '$y = -2x + 2$'
+    explanation: 'Dla $x = 0$ jest $y = 4$, więc $b = 4$. Gdy $x$ rośnie o 2, $y$ maleje o 4, więc $a = -2$.'
+
+  - id: analytic-geometry-04
+    level: 1
+    question: 'Który punkt leży na okręgu $x^2 + y^2 = 25$?'
+    answer: '$(-3, 4)$'
+    wrong:
+      - '$(5, 5)$'
+      - '$(2, 3)$'
+      - '$(12, 13)$'
+    explanation: '$(-3)^2 + 4^2 = 9 + 16 = 25$. Dla $(5, 5)$ suma to 50.'
+
+  - id: analytic-geometry-05
+    level: 1
+    question: 'Punkt $(3, -5)$ odbito symetrycznie względem osi $x$. Jakie współrzędne ma obraz?'
+    answer: '$(3, 5)$'
+    wrong:
+      - '$(-3, -5)$'
+      - '$(-3, 5)$'
+      - '$(-5, 3)$'
+    explanation: 'Przy odbiciu względem osi $x$ zmienia się znak drugiej współrzędnej.'
+
+  - id: analytic-geometry-06
+    level: 1
+    question: 'Która prosta przechodzi przez punkt $(3, -2)$ i jest równoległa do osi $y$?'
+    answer: '$x = 3$'
+    wrong:
+      - '$y = 3$'
+      - '$x = -2$'
+      - '$y = -2$'
+    explanation: 'Na prostej pionowej wszystkie punkty mają tę samą pierwszą współrzędną.'
+
+  - id: analytic-geometry-07
+    level: 2
+    question: 'Prosta ma równanie $2x - 3y + 6 = 0$. Jaka jest jej postać kierunkowa?'
+    answer: '$y = \frac{2}{3}x + 2$'
+    wrong:
+      - '$y = -\frac{2}{3}x - 2$'
+      - '$y = \frac{3}{2}x + 2$'
+      - '$y = \frac{2}{3}x - 2$'
+    explanation: '$3y = 2x + 6$, a po podzieleniu przez 3: $y = \frac{2}{3}x + 2$.'
+
+  - id: analytic-geometry-08
+    level: 2
+    question: 'Okrąg ma środek $(-2, 3)$ i promień 5. Jakie ma równanie?'
+    answer: '$(x + 2)^2 + (y - 3)^2 = 25$'
+    wrong:
+      - '$(x - 2)^2 + (y + 3)^2 = 25$'
+      - '$(x + 2)^2 + (y - 3)^2 = 5$'
+      - '$(x - 2)^2 + (y - 3)^2 = 25$'
+    explanation: 'W nawiasach odejmujemy współrzędne środka, więc $x - (-2) = x + 2$. Po prawej stoi $r^2$.'
+
+  - id: analytic-geometry-09
+    level: 2
+    question: 'Okrąg $(x - 2)^2 + (y + 1)^2 = 9$ odbito symetrycznie względem początku układu współrzędnych. Jakie równanie ma obraz?'
+    answer: '$(x + 2)^2 + (y - 1)^2 = 9$'
+    wrong:
+      - '$(x + 2)^2 + (y + 1)^2 = 9$'
+      - '$(x - 2)^2 + (y - 1)^2 = 9$'
+      - '$(x - 1)^2 + (y + 2)^2 = 9$'
+    explanation: 'Środek $(2, -1)$ przechodzi na $(-2, 1)$, a promień się nie zmienia.'
+
+  - id: analytic-geometry-10
+    level: 2
+    question: 'Prosta $3x + 4y - 12 = 0$ tworzy z osiami układu trójkąt. Jakie ma on pole?'
+    answer: '$6$'
+    wrong:
+      - '$12$'
+      - '$7$'
+      - '$5$'
+    explanation: 'Prosta przecina osie w punktach $(4, 0)$ i $(0, 3)$, więc pole to $\frac{4 \cdot 3}{2} = 6$.'
+
+  - id: analytic-geometry-11
+    level: 2
+    question: 'Punkt $(a, 7)$ leży na prostej $y = 2x - 3$. Ile wynosi $a$?'
+    answer: '$5$'
+    wrong:
+      - '$11$'
+      - '$4$'
+      - '$2$'
+    explanation: 'Wstawiamy $y = 7$: $7 = 2a - 3$, więc $a = 5$. Wynik 11 to wstawienie 7 za $x$.'
+
+  - id: analytic-geometry-12
+    level: 2
+    question: 'Dla jakiej liczby $m$ proste $y = (m - 1)x + 3$ i $y = 4x - 2$ są równoległe?'
+    answer: '$5$'
+    wrong:
+      - '$4$'
+      - '$3$'
+      - '$\frac{3}{4}$'
+    explanation: 'Współczynniki kierunkowe muszą być równe: $m - 1 = 4$. Dla $m = \frac{3}{4}$ proste są prostopadłe.'
+
+  - id: analytic-geometry-13
+    level: 2
+    question: 'Okrąg o środku $(3, -4)$ jest styczny do osi $x$. Jaki ma promień?'
+    answer: '$4$'
+    wrong:
+      - '$3$'
+      - '$5$'
+      - '$7$'
+    explanation: 'Promień to odległość środka od osi $x$, czyli wartość bezwzględna drugiej współrzędnej.'
+
+  - id: analytic-geometry-14
+    level: 2
+    question: 'W którym punkcie przecinają się proste $2x + y - 7 = 0$ i $x - y + 1 = 0$?'
+    answer: '$(2, 3)$'
+    wrong:
+      - '$(3, 2)$'
+      - '$(3, 1)$'
+      - '$(1, 2)$'
+    explanation: 'Dodajemy równania stronami: $3x - 6 = 0$, więc $x = 2$ i $y = 3$.'
+
+  - id: analytic-geometry-15
+    level: 2
+    question: 'Trójkąt o wierzchołkach $(1, 2)$, $(4, 2)$ i $(4, 6)$ odbito symetrycznie względem osi $y$. Który punkt jest wierzchołkiem obrazu?'
+    answer: '$(-4, 6)$'
+    wrong:
+      - '$(4, -6)$'
+      - '$(-4, -6)$'
+      - '$(6, 4)$'
+    explanation: 'Przy odbiciu względem osi $y$ zmienia się znak pierwszej współrzędnej, więc $(4, 6)$ przechodzi na $(-4, 6)$.'
+
+  - id: analytic-geometry-23
+    level: 2
+    question: 'Ile punktów wspólnych z osią $y$ ma okrąg o środku $(3, 1)$ i promieniu 2?'
+    answer: 'żadnego'
+    wrong:
+      - 'jeden'
+      - 'dwa'
+      - 'trzy'
+    explanation: 'Środek leży 3 jednostki od osi $y$, a promień ma tylko 2.'
+
+  - id: analytic-geometry-17
+    level: 3
+    question: 'Jakie równanie ma symetralna odcinka o końcach $(1, 2)$ i $(5, 4)$?'
+    answer: '$y = -2x + 9$'
+    wrong:
+      - '$y = -2x + 4$'
+      - '$y = 2x - 3$'
+      - '$y = \frac{1}{2}x + \frac{3}{2}$'
+    explanation: 'Środek odcinka to $(3, 3)$, a jego współczynnik kierunkowy $\frac{1}{2}$. Symetralna ma $a = -2$ i $3 = -6 + b$.'
+
+  - id: analytic-geometry-18
+    level: 3
+    question: 'Punkty $(-1, 2)$ i $(3, 6)$ są przeciwległymi wierzchołkami kwadratu. Jakie pole ma ten kwadrat?'
+    answer: '$16$'
+    wrong:
+      - '$32$'
+      - '$8$'
+      - '$4\sqrt{2}$'
+    explanation: 'Przekątna ma długość $\sqrt{16 + 16} = \sqrt{32}$, a pole kwadratu to $\frac{d^2}{2} = 16$.'
+
+  - id: analytic-geometry-19
+    level: 3
+    question: 'Odcinek o końcach $(-2, 0)$ i $(4, 8)$ jest średnicą okręgu. Jakie równanie ma ten okrąg?'
+    answer: '$(x - 1)^2 + (y - 4)^2 = 25$'
+    wrong:
+      - '$(x - 1)^2 + (y - 4)^2 = 100$'
+      - '$(x + 1)^2 + (y + 4)^2 = 25$'
+      - '$(x - 3)^2 + (y - 4)^2 = 25$'
+    explanation: 'Środek odcinka to $(1, 4)$. Średnica ma $\sqrt{36 + 64} = 10$, więc promień to 5.'
+
+  - id: analytic-geometry-20
+    level: 3
+    question: 'Wysokość trójkąta $ABC$ poprowadzono z $C = (1, 6)$ na bok $AB$, gdzie $A = (0, 0)$ i $B = (6, 3)$. Jaki współczynnik kierunkowy ma prosta zawierająca tę wysokość?'
+    answer: '$-2$'
+    wrong:
+      - '$2$'
+      - '$\frac{1}{2}$'
+      - '$-\frac{1}{2}$'
+    explanation: 'Bok $AB$ ma współczynnik $\frac{3}{6} = \frac{1}{2}$, a wysokość jest do niego prostopadła.'
+
+  - id: analytic-geometry-21
+    level: 2
+    question: 'Jakie równanie ma okrąg z rysunku?'
+    figure:
+      alt: 'Okrąg o środku w punkcie (2, -1) i promieniu 3'
+      box: [-4, -5, 7, 3]
+      axes: [x, 'y']
+      draw:
+        - { circle: [2, -1, 3], tone: accent }
+        - { dot: [2, -1] }
+    answer: '$(x - 2)^2 + (y + 1)^2 = 9$'
+    wrong: ['$(x + 2)^2 + (y - 1)^2 = 9$', '$(x - 2)^2 + (y + 1)^2 = 3$', '$(x - 2)^2 + (y + 1)^2 = 6$']
+    explanation: 'Środek to $(2, -1)$, a promień 3. W nawiasach znaki są przeciwne do współrzędnych środka, a po prawej stoi $r^2$.'
+
+  - id: analytic-geometry-22
+    level: 2
+    question: 'Jakie równanie ma prosta z rysunku?'
+    figure:
+      alt: 'Prosta malejąca przechodzi przez punkty (0, 2) i (4, 0)'
+      box: [-4, -3, 7, 5]
+      axes: [x, 'y']
+      draw:
+        - { plot: '2 - x/2' }
+        - { dot: [0, 2] }
+        - { dot: [4, 0] }
+    answer: '$y = -\frac{1}{2}x + 2$'
+    wrong: ['$y = -2x + 2$', '$y = -\frac{1}{2}x + 4$', '$y = \frac{1}{2}x + 2$']
+    explanation: 'Od $(0, 2)$ do $(4, 0)$ idziemy 4 w prawo i 2 w dół, więc $a = -\frac{2}{4}$. Wyraz wolny to 2, czyli przecięcie z osią $y$.'
+
+  - id: analytic-geometry-24
+    level: 2
+    question: 'Dla jakiego $m$ proste $y = (m + 2)x + 1$ i $y = -\frac{1}{3}x + 4$ są prostopadłe?'
+    answer: '1'
+    wrong: ['3', '5', '$-5$']
+    explanation: 'Iloczyn współczynników kierunkowych ma być równy $-1$, więc $m + 2 = 3$ i $m = 1$.'
+
+  - id: analytic-geometry-25
+    level: 2
+    question: 'Okrąg o środku $(3, 1)$ przechodzi przez początek układu współrzędnych. Jakie ma równanie?'
+    answer: '$(x - 3)^2 + (y - 1)^2 = 10$'
+    wrong: ['$(x + 3)^2 + (y + 1)^2 = 10$', '$(x - 3)^2 + (y - 1)^2 = 16$', '$(x - 3)^2 + (y - 1)^2 = \sqrt{10}$']
+    explanation: 'Po prawej stoi kwadrat promienia: $r^2 = 3^2 + 1^2 = 10$.'
+
+  - id: analytic-geometry-26
+    level: 2
+    question: 'Punkt $(5, 1)$ jest wierzchołkiem kwadratu, a $(2, -3)$ to punkt przecięcia jego przekątnych. Jakie pole ma ten kwadrat?'
+    answer: '50'
+    wrong: ['25', '40', '100']
+    explanation: 'Połowa przekątnej: $\sqrt{3^2 + 4^2} = 5$, więc $d = 10$. Pole: $\frac{d^2}{2} = 50$. Liczba 100 to $d^2$ bez dzielenia przez 2.'
+
+  - id: analytic-geometry-27
+    level: 3
+    question: 'W równoległoboku $ABCD$ dane są $A = (-1, 3)$, $B = (6, 1)$ i punkt przecięcia przekątnych $P = (2, 4)$. Jaką długość ma bok $BC$?'
+    answer: '$\sqrt{17}$'
+    wrong: ['$\sqrt{10}$', '$\sqrt{53}$', '$5$']
+    explanation: '$P$ jest środkiem $AC$, więc $C = (5, 5)$. $|BC| = \sqrt{(6 - 5)^2 + (1 - 5)^2} = \sqrt{17}$.'
+
+generators:
+  - id: analytic-geometry-distance-triples
+    params: { x: [-5, 5], y: [-5, 5] }
+    variants:
+      - { p: '3', q: '4', c: '5' }
+      - { p: '-3', q: '4', c: '5' }
+      - { p: '4', q: '-3', c: '5' }
+      - { p: '6', q: '8', c: '10' }
+      - { p: '-8', q: '6', c: '10' }
+      - { p: '5', q: '12', c: '13' }
+      - { p: '12', q: '-5', c: '13' }
+      - { p: '8', q: '15', c: '17' }
+    compute: { u: x + p, v: y + q, pp: p*p, qq: q*q, cc: c*c }
+    question: 'Jaki promień ma okrąg o środku $(<x>, <y>)$, który przechodzi przez punkt $(<u>, <v>)$?'
+    answer: c
+    wrong: [cc, 2*c, c + 1, c - 1, c + 2]
+    option: '$<value>$'
+    explanation: 'Różnice współrzędnych to $<p>$ i $<q>$, więc $r = \sqrt{<pp> + <qq>} = \sqrt{<cc>} = <c>$.'
+
+  - id: analytic-geometry-parallel-line-intercept
+    params: { a: [2, 6], p: [1, 5], q: [1, 9], c: [1, 9] }
+    require: c - q + a*p
+    compute: { h: a*p, w: q - h }
+    question: 'Prosta $y = <a>x + b$ jest równoległa do $y = <a>x + <c>$ i przechodzi przez punkt $(<p>, <q>)$. Ile wynosi $b$?'
+    answer: w
+    wrong: [q + h, c, q, -w, w + 1, w - 1]
+    option: '$<value>$'
+    explanation: 'Wstawiamy punkt: $<q> = <a> \cdot <p> + b$, więc $b = <q> - <h> = <w>$.'
+
+  - id: analytic-geometry-perpendicular-line-intercept
+    params: { a: [2, 6], k: [1, 5], q: [1, 9], c: [1, 9] }
+    compute: { p: a*k, w: q + k }
+    question: 'Prosta $y = -\frac{1}{<a>}x + b$ jest prostopadła do $y = <a>x + <c>$ i przechodzi przez punkt $(<p>, <q>)$. Ile wynosi $b$?'
+    answer: w
+    wrong: [q - k, q + p, q - a*p, q, w + 1]
+    option: '$<value>$'
+    explanation: 'Wstawiamy punkt: $<q> = -\frac{<p>}{<a>} + b = -<k> + b$, więc $b = <w>$.'
+
+  - id: analytic-geometry-circle-diameter
+    params: { r: [3, 12], a: [1, 9], b: [1, 9] }
+    compute: { rr: r*r, w: 2*r }
+    question: 'Jaką **średnicę** ma okrąg $(x - <a>)^2 + (y + <b>)^2 = <rr>$?'
+    answer: w
+    wrong: [r, rr, 2*rr, 4*r, a + b]
+    option: '$<value>$'
+    explanation: '$r^2 = <rr>$, więc $r = <r>$, a średnica ma $2 \cdot <r> = <w>$.'
+
+  - id: analytic-geometry-circle-from-graph
+    params: { p: [-1, 3], q: [-1, 1], r: [2, 4] }
+    compute: { c: r*r }
+    question: 'Okrąg z rysunku ma równanie $(x - a)^2 + (y - b)^2 = c$. Ile wynosi $c$?'
+    figure:
+      alt: 'Okrąg o środku w punkcie (<p>, <q>) i promieniu <r>'
+      box: [-5, -5, 7, 5]
+      axes: [x, 'y']
+      draw:
+        - { circle: [p, q, r], tone: accent }
+        - { dot: [p, q] }
+    answer: c
+    wrong: [r, 2*r, 4*c, c + r, c + 1]
+    option: '$<value>$'
+    explanation: 'Od środka do okręgu jest $<r>$, a w równaniu stoi kwadrat promienia: $<r>^2 = <c>$.'
+
+  - id: analytic-geometry-perpendicular-from-graph
+    params: { a: [2, 5], b: [-2, 2] }
+    compute: { u: b + 1 }
+    question: 'Jaki współczynnik kierunkowy ma prosta **prostopadła** do prostej z rysunku?'
+    figure:
+      alt: 'Prosta rosnąca przechodzi przez punkty (0, <b>) i (<a>, <u>)'
+      box: [-5, -4, 6, 4]
+      axes: [x, 'y']
+      draw:
+        - { plot: 'x/<a> + <b>' }
+        - { dot: [0, b] }
+        - { dot: [a, u] }
+    answer: -a
+    wrong: [a, -a - 1, 1 - a, b, '-1']
+    option: '$<value>$'
+    explanation: 'Prosta z rysunku wznosi się o 1 na każde $<a>$ w prawo, więc $a_1 = \frac{1}{<a>}$. Iloczyn współczynników to $-1$, stąd $-<a>$.'

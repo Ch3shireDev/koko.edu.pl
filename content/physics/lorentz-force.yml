@@ -1,0 +1,405 @@
+title: Siła Lorentza
+description: Siła na ładunek i przewodnik, reguła Lenza i transformator.
+icon: 🧿
+requires:
+  - magnetic-induction
+
+examples:
+  - title: Promień toru cząstki
+    for: [lorentz-force-03, lorentz-force-04, lorentz-force-05, lorentz-force-spectrometer]
+    problem: 'Proton wpada z prędkością $1{,}6 \cdot 10^6$ m/s prostopadle do linii pola o indukcji 0,5 T. Jaki jest promień toru? Przyjmij $m = 1{,}7 \cdot 10^{-27}$ kg i $q = 1{,}6 \cdot 10^{-19}$ C.'
+    steps:
+      - 'Siła Lorentza jest siłą dośrodkową: $qvB = \frac{mv^2}{r}$.'
+      - 'Po przekształceniu $r = \frac{mv}{qB}$.'
+      - '$r = \frac{1{,}7 \cdot 10^{-27} \cdot 1{,}6 \cdot 10^6}{1{,}6 \cdot 10^{-19} \cdot 0{,}5} = 3{,}4 \cdot 10^{-2}$ m, czyli 3,4 cm.'
+    try:
+      problem: Ten sam proton wpada z tą samą prędkością w pole o indukcji 0,2 T. Jaki jest teraz promień?
+      steps:
+        - 'Promień jest odwrotnie proporcjonalny do indukcji: $\frac{0{,}5}{0{,}2} = 2{,}5$.'
+        - '$r = 3{,}4 \cdot 2{,}5 = \boxed{?}$'
+      answer: '8,5 cm'
+      wrong:
+        - '1,4 cm'
+        - '3,4 cm'
+        - '21 cm'
+      explanation: Słabsze pole słabiej zakrzywia tor, więc promień rośnie 2,5 raza.
+
+  - title: Siła elektromotoryczna indukcji
+    for: [lorentz-force-24, lorentz-force-induction]
+    problem: Strumień przez jeden zwój cewki rośnie jednostajnie z 0,01 Wb do 0,04 Wb w ciągu 0,5 s. Cewka ma 200 zwojów. Jaka powstaje siła elektromotoryczna?
+    steps:
+      - 'Zmiana strumienia: $\Delta\Phi = 0{,}04 - 0{,}01 = 0{,}03$ Wb.'
+      - 'Szybkość zmiany w jednym zwoju: $0{,}03 : 0{,}5 = 0{,}06$ V.'
+      - 'Zwoje się sumują: $200 \cdot 0{,}06 = 12$ V.'
+    try:
+      problem: W cewce o 100 zwojach strumień przez jeden zwój maleje z 0,05 Wb do 0,01 Wb w ciągu 0,2 s. Jaka powstaje siła elektromotoryczna?
+      steps:
+        - 'Szybkość zmiany: $0{,}04 : 0{,}2 = 0{,}2$ V na zwój.'
+        - 'Dla 100 zwojów: $100 \cdot 0{,}2 = \boxed{?}$'
+      answer: '20 V'
+      wrong:
+        - '0,2 V'
+        - '4 V'
+        - '25 V'
+      explanation: Liczy się zmiana strumienia, a nie jego końcowa wartość. Wynik 25 V wychodzi, gdy podstawisz 0,05 Wb.
+
+tasks:
+  - id: lorentz-force-01
+    level: 1
+    question: Proton wpada w jednorodne pole magnetyczne dokładnie wzdłuż jego linii. Jak będzie się poruszał?
+    answer: po prostej ze stałą prędkością
+    wrong:
+      - po okręgu ze stałą szybkością
+      - po linii śrubowej
+      - po prostej coraz szybciej
+    explanation: Siła Lorentza to $qvB\sin\alpha$, a kąt wynosi 0°, więc siły nie ma.
+
+  - id: lorentz-force-02
+    level: 1
+    question: Cząstka naładowana krąży w jednorodnym polu magnetycznym. Jaką pracę wykonuje nad nią siła Lorentza podczas pół okrążenia?
+    answer: zerową, bo jest prostopadła do prędkości
+    wrong:
+      - dodatnią, bo cały czas zakrzywia tor
+      - ujemną, bo hamuje ruch cząstki
+      - zerową, bo przemieszczenie jest zerowe
+    explanation: Siła prostopadła do ruchu zmienia tylko kierunek prędkości. Po połowie okrążenia przemieszczenie to dwa promienie, a nie zero.
+
+  - id: lorentz-force-03
+    level: 2
+    question: Prędkość elektronu krążącego w jednorodnym polu magnetycznym wzrosła 2 razy. Jak zmieniły się promień toru i okres obiegu? Pomiń efekty relatywistyczne.
+    answer: promień 2 razy większy, okres bez zmian
+    wrong:
+      - promień bez zmian, okres 2 razy krótszy
+      - promień 2 razy większy, okres 2 razy krótszy
+      - promień 4 razy większy, okres bez zmian
+    explanation: '$r = \frac{mv}{qB}$, a $T = \frac{2\pi m}{qB}$ nie zależy od prędkości: dłuższy okrąg cząstka pokonuje szybciej.'
+
+  - id: lorentz-force-04
+    level: 2
+    question: Proton i cząstka α (4 razy większa masa, 2 razy większy ładunek) wpadają prostopadle w to samo pole z równymi prędkościami. Jaki jest promień toru cząstki α w porównaniu z protonem?
+    answer: '2 razy większy'
+    wrong:
+      - '2 razy mniejszy'
+      - '4 razy większy'
+      - taki sam
+    explanation: '$r = \frac{mv}{qB}$, więc promień rośnie $4 : 2 = 2$ razy.'
+
+  - id: lorentz-force-05
+    level: 3
+    question: Proton i cząstka α (4 razy większa masa, 2 razy większy ładunek) wpadają prostopadle w to samo pole z równymi **energiami kinetycznymi**. Jaki jest promień toru cząstki α w porównaniu z protonem?
+    answer: taki sam
+    wrong:
+      - '2 razy większy'
+      - '2 razy mniejszy'
+      - '4 razy większy'
+    explanation: '$r = \frac{\sqrt{2mE_k}}{qB}$. Pierwiastek z masy rośnie 2 razy i ładunek też 2 razy, więc zmiany się znoszą.'
+
+  - id: lorentz-force-25
+    level: 1
+    question: 'Które urządzenie rozdziela jony o różnych masach dzięki polu magnetycznemu?'
+    answer: 'spektrometr mas'
+    wrong:
+      - 'transformator'
+      - 'prądnica'
+      - 'silnik elektryczny'
+    explanation: 'W polu magnetycznym jony o tej samej prędkości i ładunku krążą po okręgach. Cięższe mają większy promień, więc trafiają w inne miejsce.'
+
+  - id: lorentz-force-07
+    level: 2
+    question: Przewodnik o długości 0,5 m z prądem 4 A tworzy kąt 30° z liniami pola o indukcji 0,5 T. Jaka siła na niego działa?
+    answer: '0,5 N'
+    wrong:
+      - '0 N'
+      - '0,87 N'
+      - '1 N'
+    explanation: '$F = BIl\sin\alpha = 0{,}5 \cdot 4 \cdot 0{,}5 \cdot 0{,}5 = 0{,}5$ N. Wynik 0,87 wychodzi z cosinusa, a 1 N dla kąta prostego.'
+
+  - id: lorentz-force-08
+    level: 1
+    question: W dwóch równoległych przewodach płyną prądy w tę samą stronę. Jak te przewody na siebie działają?
+    answer: przyciągają się
+    wrong:
+      - odpychają się
+      - nie działają na siebie
+      - ustawiają się prostopadle do siebie
+    explanation: Każdy przewód leży w polu drugiego. Przy zgodnych prądach siły są zwrócone do siebie, a przy przeciwnych od siebie.
+
+  - id: lorentz-force-09
+    level: 2
+    question: Prądy w obu równoległych przewodach wzrosły 2 razy. Jak zmieniła się siła, którą na siebie działają?
+    answer: wzrosła 4 razy
+    wrong:
+      - wzrosła 2 razy
+      - wzrosła 8 razy
+      - nie zmieniła się
+    explanation: '$F = \frac{\mu_0 I_1 I_2 l}{2\pi d}$, więc siła zależy od iloczynu prądów: $2 \cdot 2 = 4$.'
+
+  - id: lorentz-force-10
+    level: 2
+    question: Prąd w długim prostym przewodzie wzrósł 2 razy. W jakiej odległości od przewodu indukcja pola jest teraz taka, jak przedtem w odległości 3 cm?
+    answer: '6 cm'
+    wrong:
+      - '1,5 cm'
+      - '3 cm'
+      - '12 cm'
+    explanation: '$B = \frac{\mu_0 I}{2\pi r}$, więc 2 razy większy prąd równoważy 2 razy większa odległość.'
+
+  - id: lorentz-force-11
+    level: 2
+    question: 'Zwojnica o długości 0,5 m ma 1000 zwojów. Płynie przez nią prąd 2 A. Jaka jest indukcja pola w jej wnętrzu? Przyjmij $\mu_0 = 4\pi \cdot 10^{-7}$ T·m/A.'
+    answer: około 5 mT
+    wrong:
+      - około 1,3 mT
+      - około 2,5 mT
+      - około 50 mT
+    explanation: '$B = \frac{\mu_0 NI}{l} = 4\pi \cdot 10^{-7} \cdot \frac{1000 \cdot 2}{0{,}5} \approx 5 \cdot 10^{-3}$ T. Liczy się liczba zwojów na metr.'
+
+  - id: lorentz-force-12
+    level: 2
+    question: Nieruchomą zwojnicę zwarto przewodem i wyciągasz z niej magnes. Jaka siła działa na magnes ze strony zwojnicy?
+    answer: przyciągająca, bo prąd przeciwdziała oddalaniu magnesu
+    wrong:
+      - odpychająca, bo prąd przeciwdziała obecności magnesu
+      - przyciągająca, bo magnes namagnesował miedziane zwoje
+      - żadna, bo w zwojnicy nie ma źródła napięcia
+    explanation: 'Reguła Lenza: prąd indukowany przeciwdziała zmianie strumienia. Przy zbliżaniu magnesu siła byłaby odpychająca.'
+
+  - id: lorentz-force-13
+    level: 2
+    question: Magnes spada wewnątrz pionowej rury miedzianej dużo wolniej niż w plastikowej. Dlaczego?
+    answer: prądy indukowane w miedzi hamują magnes
+    wrong:
+      - miedź jest ferromagnetykiem i przyciąga magnes
+      - powietrze w miedzianej rurze stawia większy opór
+      - pole Ziemi jest wewnątrz miedzi silniejsze
+    explanation: Ruch magnesu zmienia strumień w ściankach rury i wywołuje w nich prądy. Ich pole hamuje magnes, a energia zamienia się w ciepło.
+
+  - id: lorentz-force-14
+    level: 1
+    question: Idealny transformator obniża napięcie 10 razy. Prąd w uzwojeniu wtórnym wynosi 5 A. Jaki płynie w pierwotnym?
+    answer: '0,5 A'
+    wrong:
+      - '5 A'
+      - '15 A'
+      - '50 A'
+    explanation: Moce po obu stronach są równe, $U_1I_1 = U_2I_2$, więc przy 10 razy większym napięciu prąd jest 10 razy mniejszy.
+
+  - id: lorentz-force-15
+    level: 3
+    question: Tę samą moc przesłano linią o tym samym oporze, ale pod napięciem 10 razy wyższym. Jak zmieniły się straty na ciepło w przewodach?
+    answer: zmalały 100 razy
+    wrong:
+      - zmalały 10 razy
+      - wzrosły 10 razy
+      - wzrosły 100 razy
+    explanation: 'Prąd $I = \frac{P}{U}$ zmalał 10 razy, a straty to $I^2R$. Wzór $\frac{U^2}{R}$ myli: wymaga napięcia na samych przewodach, a nie napięcia linii.'
+
+  - id: lorentz-force-16
+    level: 1
+    question: Największa wartość sinusoidalnego napięcia w gniazdku to około 325 V. Jakie jest napięcie skuteczne?
+    answer: około 230 V
+    wrong:
+      - około 163 V
+      - około 325 V
+      - około 460 V
+    explanation: 'Dla przebiegu sinusoidalnego $U_{sk} = \frac{U_{max}}{\sqrt{2}} = \frac{325}{1{,}41} \approx 230$ V.'
+
+  - id: lorentz-force-17
+    level: 3
+    question: Pręt o długości 0,4 m ślizga się po szynach z prędkością 10 m/s prostopadle do pola 0,5 T. Opór obwodu wynosi 2 Ω. Jaką siłą trzeba ciągnąć pręt, żeby jechał ze stałą prędkością? Pomiń tarcie.
+    answer: '0,2 N'
+    wrong:
+      - '0,4 N'
+      - '1 N'
+      - '2 N'
+    explanation: 'Siła elektromotoryczna to $Blv = 2$ V, a prąd 1 A. Ciągnięcie równoważy siłę $BIl = 0{,}5 \cdot 1 \cdot 0{,}4 = 0{,}2$ N.'
+
+  - id: lorentz-force-18
+    level: 3
+    question: 'Jony lecą prosto przez obszar, gdzie prostopadłe do siebie pola mają $E = 2 \cdot 10^4$ V/m i $B = 0{,}1$ T. Jony lecą prostopadle do obu pól. Jaką mają prędkość?'
+    answer: '$2 \cdot 10^5$ m/s'
+    wrong:
+      - '$2 \cdot 10^3$ m/s'
+      - '$5 \cdot 10^4$ m/s'
+      - '$4 \cdot 10^5$ m/s'
+    explanation: 'Siły się równoważą: $qE = qvB$, więc $v = \frac{E}{B} = 2 \cdot 10^5$ m/s. Ładunek i masa się skracają, więc to filtr prędkości.'
+
+  - id: lorentz-force-19
+    level: 3
+    question: Płaska ramka o polu 100 cm² leży w polu o indukcji 0,2 T. Jej płaszczyzna tworzy z liniami pola kąt 30°. Jaki strumień przez nią przechodzi?
+    answer: '1 mWb'
+    wrong:
+      - '1,7 mWb'
+      - '2 mWb'
+      - '10 mWb'
+    explanation: '$\Phi = BS\cos\alpha$, ale $\alpha$ to kąt między liniami a **prostopadłą** do ramki, czyli 60°: $0{,}2 \cdot 0{,}01 \cdot 0{,}5 = 10^{-3}$ Wb.'
+
+  - id: lorentz-force-20
+    level: 2
+    question: Po co w silniku prądu stałego jest komutator?
+    answer: zmienia kierunek prądu w ramce co pół obrotu
+    wrong:
+      - zwiększa natężenie prądu płynącego przez ramkę
+      - odwraca bieguny magnesu co pół obrotu
+      - zmniejsza tarcie między ramką a magnesem
+    explanation: Bez zmiany kierunku prądu moment sił po pół obrotu obracałby ramkę z powrotem. Komutator utrzymuje obrót w jedną stronę.
+
+  - id: lorentz-force-21
+    level: 3
+    question: Ramka prądnicy obraca się w stałym polu magnetycznym. Jej częstotliwość wzrosła 2 razy. Jak zmieniło się największe wytwarzane napięcie?
+    answer: wzrosło 2 razy
+    wrong:
+      - wzrosło 4 razy
+      - 'wzrosło $\sqrt{2}$ razy'
+      - nie zmieniło się
+    explanation: '$\mathcal{E}_{max} = NBS\omega$: ten sam strumień zmienia się 2 razy szybciej. Dwa razy większa jest też częstotliwość napięcia.'
+
+  - id: lorentz-force-22
+    level: 2
+    question: 'Krzyżyki oznaczają pole magnetyczne zwrócone w głąb rysunku. Którym torem poleci elektron?'
+    figure:
+      alt: 'Cząstka wpada z lewej strony poziomo w pole zwrócone w głąb rysunku. Tor 1 zakręca w górę, tor 2 jest prosty, tor 3 zakręca w dół'
+      box: [0, 0, 30, 15]
+      draw:
+        - { line: [[11.6, 1.1], [12.4, 1.9]], tone: muted }
+        - { line: [[11.6, 1.9], [12.4, 1.1]], tone: muted }
+        - { line: [[11.6, 5.1], [12.4, 5.9]], tone: muted }
+        - { line: [[11.6, 5.9], [12.4, 5.1]], tone: muted }
+        - { line: [[11.6, 9.1], [12.4, 9.9]], tone: muted }
+        - { line: [[11.6, 9.9], [12.4, 9.1]], tone: muted }
+        - { line: [[11.6, 13.1], [12.4, 13.9]], tone: muted }
+        - { line: [[11.6, 13.9], [12.4, 13.1]], tone: muted }
+        - { line: [[15.6, 1.1], [16.4, 1.9]], tone: muted }
+        - { line: [[15.6, 1.9], [16.4, 1.1]], tone: muted }
+        - { line: [[15.6, 5.1], [16.4, 5.9]], tone: muted }
+        - { line: [[15.6, 5.9], [16.4, 5.1]], tone: muted }
+        - { line: [[15.6, 9.1], [16.4, 9.9]], tone: muted }
+        - { line: [[15.6, 9.9], [16.4, 9.1]], tone: muted }
+        - { line: [[15.6, 13.1], [16.4, 13.9]], tone: muted }
+        - { line: [[15.6, 13.9], [16.4, 13.1]], tone: muted }
+        - { line: [[19.6, 1.1], [20.4, 1.9]], tone: muted }
+        - { line: [[19.6, 1.9], [20.4, 1.1]], tone: muted }
+        - { line: [[19.6, 5.1], [20.4, 5.9]], tone: muted }
+        - { line: [[19.6, 5.9], [20.4, 5.1]], tone: muted }
+        - { line: [[19.6, 9.1], [20.4, 9.9]], tone: muted }
+        - { line: [[19.6, 9.9], [20.4, 9.1]], tone: muted }
+        - { line: [[19.6, 13.1], [20.4, 13.9]], tone: muted }
+        - { line: [[19.6, 13.9], [20.4, 13.1]], tone: muted }
+        - { line: [[23.6, 1.1], [24.4, 1.9]], tone: muted }
+        - { line: [[23.6, 1.9], [24.4, 1.1]], tone: muted }
+        - { line: [[23.6, 5.1], [24.4, 5.9]], tone: muted }
+        - { line: [[23.6, 5.9], [24.4, 5.1]], tone: muted }
+        - { line: [[23.6, 9.1], [24.4, 9.9]], tone: muted }
+        - { line: [[23.6, 9.9], [24.4, 9.1]], tone: muted }
+        - { line: [[23.6, 13.1], [24.4, 13.9]], tone: muted }
+        - { line: [[23.6, 13.9], [24.4, 13.1]], tone: muted }
+        - { line: [[1, 7.5], [6, 7.5]], arrow: true }
+        - { line: [[6, 7.5], [10, 7.5]] }
+        - { line: [[10, 7.5], [11.04, 7.57], [12.06, 7.77], [13.04, 8.1], [13.98, 8.56], [14.84, 9.13], [15.63, 9.81], [16.32, 10.59], [16.9, 11.45], [17.37, 12.38], [17.71, 13.36]], tone: accent }
+        - { text: [18.8, 14.2], is: '1' }
+        - { line: [[10, 7.5], [26, 7.5]], tone: accent }
+        - { text: [27.3, 7.5], is: '2' }
+        - { line: [[10, 7.5], [11.04, 7.43], [12.06, 7.23], [13.04, 6.9], [13.98, 6.44], [14.84, 5.87], [15.63, 5.19], [16.32, 4.41], [16.9, 3.55], [17.37, 2.62], [17.71, 1.64]], tone: accent }
+        - { text: [18.8, 0.8], is: '3' }
+    answer: 'torem 3'
+    wrong: ['torem 1', 'torem 2', 'zawróci w miejscu']
+    explanation: 'Dla ładunku dodatniego reguła prawej dłoni daje siłę w górę. Elektron ma ładunek ujemny, więc siła jest zwrócona w dół.'
+
+  - id: lorentz-force-23
+    level: 2
+    question: 'Między biegunami magnesu leży przewód. Prąd płynie w nim w głąb rysunku. W którą stronę działa siła?'
+    figure:
+      alt: 'Po lewej biegun N magnesu, po prawej biegun S. Między nimi przekrój przewodu oznaczony kółkiem z krzyżykiem'
+      box: [0, 0, 30, 9]
+      draw:
+        - { area: [[1, 1.5], [8, 1.5], [8, 7.5], [1, 7.5]] }
+        - { text: [4.5, 4.5], is: 'N' }
+        - { line: [[22, 1.5], [29, 1.5], [29, 7.5], [22, 7.5], [22, 1.5]] }
+        - { text: [25.5, 4.5], is: 'S' }
+        - { circle: [15, 4.5, 1.4] }
+        - { line: [[14, 3.5], [16, 5.5]] }
+        - { line: [[14, 5.5], [16, 3.5]] }
+    answer: 'w dół rysunku'
+    wrong: ['w górę rysunku', 'w lewo, ku biegunowi N', 'w prawo, ku biegunowi S']
+    explanation: 'Pole biegnie od N do S, czyli w prawo, a prąd w głąb. Siła jest prostopadła do obu, a reguła lewej dłoni daje kierunek w dół.'
+
+  - id: lorentz-force-24
+    level: 2
+    question: 'Wykres pokazuje strumień magnetyczny przez ramkę. Kiedy siła elektromotoryczna jest największa?'
+    figure:
+      alt: 'Wykres strumienia od czasu: od 0 do 4 s rośnie od 0 do 4 mWb, od 4 do 7 s jest stały, od 7 do 8 s maleje do zera'
+      box: [0, 0, 10, 5]
+      ratio: 0.48
+      axes: ['t [s]', 'Φ [mWb]']
+      draw:
+        - { line: [[0, 0], [4, 4], [7, 4], [8, 0], [10, 0]], tone: accent }
+    answer: 'od 7 s do 8 s'
+    wrong: ['od 0 s do 4 s', 'od 4 s do 7 s', 'od 8 s do 10 s']
+    explanation: 'Siła elektromotoryczna zależy od szybkości zmian strumienia, a nie od jego wartości. Najbardziej stromy jest odcinek od 7 s do 8 s.'
+
+  - id: lorentz-force-26
+    level: 3
+    question: 'Elektron krąży w jednorodnym polu magnetycznym z prędkością dużo mniejszą od prędkości światła. Od czego **nie** zależy okres obiegu?'
+    answer: 'od prędkości elektronu'
+    wrong: ['od masy elektronu', 'od ładunku elektronu', 'od indukcji pola']
+    explanation: '$T = \frac{2\pi m}{qB}$. Szybszy elektron zatacza proporcjonalnie większy okrąg, więc czas jest ten sam.'
+
+  - id: lorentz-force-27
+    level: 2
+    question: 'Punkt P2 leży 4 razy dalej od długiego prostego przewodu z prądem niż P1. Jak ma się indukcja pola w P2 do indukcji w P1?'
+    answer: 'jest 4 razy mniejsza'
+    wrong: ['jest 2 razy mniejsza', 'jest 16 razy mniejsza', 'jest taka sama']
+    explanation: '$B = \frac{\mu_0 I}{2\pi r}$, więc indukcja maleje odwrotnie do odległości. Z kwadratem odległości maleje pole ładunku punktowego.'
+
+generators:
+  - id: lorentz-force-wire
+    params: { B: [ 10, 60 ], I: [ 2, 10 ], l: [ 2, 4 ] }
+    compute: { F: B*I*l }
+    question: Prostopadle do linii pola o indukcji **<B> mT** leży przewodnik o długości **<l> m**. Płynie w nim prąd **<I> A**. Jaka siła na niego działa?
+    answer: F
+    wrong: [ B*I, B*l, F + B, F + 10*I, 2*F ]
+    option: <value> mN
+    explanation: $F = BIl = <B> \cdot <I> \cdot <l> = <F>$ mN
+
+  - id: lorentz-force-induction
+    params: { n: [ 1, 5 ], t: [ 2, 9 ], k: [ 1, 5 ] }
+    compute: { N: 100*n, f: t*k, U: 100*n*k }
+    question: Strumień przez każdy z **<N>** zwojów cewki zmienia się jednostajnie o **<f> mWb** w ciągu **<t> ms**. Jaka powstaje siła elektromotoryczna?
+    answer: U
+    wrong: [ N*f, U + 100, U + 50, 10*U ]
+    option: <value> V
+    explanation: 'W jednym zwoju $<f> : <t> = <k>$ V, a w całej cewce $<N> \cdot <k> = <U>$ V.'
+
+  - id: lorentz-force-spectrometer
+    params: { a: [4, 8], b: [9, 13], u: [2, 6] }
+    compute: { M: a*u, m: b*u }
+    question: 'Jony A i B mają ten sam ładunek i wpadają w pole z tą samą prędkością. Masa jonu A to **<M> u**. Jaką masę ma jon B?'
+    figure:
+      alt: 'Dwa półokręgi zaczynające się w tym samym punkcie, na osi z podziałką. Średnica toru A ma <a> działek, a toru B <b> działek'
+      box: [0, 0, 30, 15.5]
+      draw:
+        - { line: [[1, 1.6], [29, 1.6]] }
+        - { line: [[1, 1.1], [1, 2.1]] }
+        - { line: [[3, 1.1], [3, 2.1]] }
+        - { line: [[5, 1.1], [5, 2.1]] }
+        - { line: [[7, 1.1], [7, 2.1]] }
+        - { line: [[9, 1.1], [9, 2.1]] }
+        - { line: [[11, 1.1], [11, 2.1]] }
+        - { line: [[13, 1.1], [13, 2.1]] }
+        - { line: [[15, 1.1], [15, 2.1]] }
+        - { line: [[17, 1.1], [17, 2.1]] }
+        - { line: [[19, 1.1], [19, 2.1]] }
+        - { line: [[21, 1.1], [21, 2.1]] }
+        - { line: [[23, 1.1], [23, 2.1]] }
+        - { line: [[25, 1.1], [25, 2.1]] }
+        - { line: [[27, 1.1], [27, 2.1]] }
+        - { line: [[29, 1.1], [29, 2.1]] }
+        - { line: [[1 + a - a*1.0000, 1.6 + a*0.0000], [1 + a - a*0.9962, 1.6 + a*0.0872], [1 + a - a*0.9848, 1.6 + a*0.1736], [1 + a - a*0.9659, 1.6 + a*0.2588], [1 + a - a*0.9397, 1.6 + a*0.3420], [1 + a - a*0.9063, 1.6 + a*0.4226], [1 + a - a*0.8660, 1.6 + a*0.5000], [1 + a - a*0.8192, 1.6 + a*0.5736], [1 + a - a*0.7660, 1.6 + a*0.6428], [1 + a - a*0.7071, 1.6 + a*0.7071], [1 + a - a*0.6428, 1.6 + a*0.7660], [1 + a - a*0.5736, 1.6 + a*0.8192], [1 + a - a*0.5000, 1.6 + a*0.8660], [1 + a - a*0.4226, 1.6 + a*0.9063], [1 + a - a*0.3420, 1.6 + a*0.9397], [1 + a - a*0.2588, 1.6 + a*0.9659], [1 + a - a*0.1736, 1.6 + a*0.9848], [1 + a - a*0.0872, 1.6 + a*0.9962], [1 + a - a*0.0000, 1.6 + a*1.0000], [1 + a - a*-0.0872, 1.6 + a*0.9962], [1 + a - a*-0.1736, 1.6 + a*0.9848], [1 + a - a*-0.2588, 1.6 + a*0.9659], [1 + a - a*-0.3420, 1.6 + a*0.9397], [1 + a - a*-0.4226, 1.6 + a*0.9063], [1 + a - a*-0.5000, 1.6 + a*0.8660], [1 + a - a*-0.5736, 1.6 + a*0.8192], [1 + a - a*-0.6428, 1.6 + a*0.7660], [1 + a - a*-0.7071, 1.6 + a*0.7071], [1 + a - a*-0.7660, 1.6 + a*0.6428], [1 + a - a*-0.8192, 1.6 + a*0.5736], [1 + a - a*-0.8660, 1.6 + a*0.5000], [1 + a - a*-0.9063, 1.6 + a*0.4226], [1 + a - a*-0.9397, 1.6 + a*0.3420], [1 + a - a*-0.9659, 1.6 + a*0.2588], [1 + a - a*-0.9848, 1.6 + a*0.1736], [1 + a - a*-0.9962, 1.6 + a*0.0872], [1 + a - a*-1.0000, 1.6 + a*0.0000]], tone: accent }
+        - { line: [[1 + b - b*1.0000, 1.6 + b*0.0000], [1 + b - b*0.9962, 1.6 + b*0.0872], [1 + b - b*0.9848, 1.6 + b*0.1736], [1 + b - b*0.9659, 1.6 + b*0.2588], [1 + b - b*0.9397, 1.6 + b*0.3420], [1 + b - b*0.9063, 1.6 + b*0.4226], [1 + b - b*0.8660, 1.6 + b*0.5000], [1 + b - b*0.8192, 1.6 + b*0.5736], [1 + b - b*0.7660, 1.6 + b*0.6428], [1 + b - b*0.7071, 1.6 + b*0.7071], [1 + b - b*0.6428, 1.6 + b*0.7660], [1 + b - b*0.5736, 1.6 + b*0.8192], [1 + b - b*0.5000, 1.6 + b*0.8660], [1 + b - b*0.4226, 1.6 + b*0.9063], [1 + b - b*0.3420, 1.6 + b*0.9397], [1 + b - b*0.2588, 1.6 + b*0.9659], [1 + b - b*0.1736, 1.6 + b*0.9848], [1 + b - b*0.0872, 1.6 + b*0.9962], [1 + b - b*0.0000, 1.6 + b*1.0000], [1 + b - b*-0.0872, 1.6 + b*0.9962], [1 + b - b*-0.1736, 1.6 + b*0.9848], [1 + b - b*-0.2588, 1.6 + b*0.9659], [1 + b - b*-0.3420, 1.6 + b*0.9397], [1 + b - b*-0.4226, 1.6 + b*0.9063], [1 + b - b*-0.5000, 1.6 + b*0.8660], [1 + b - b*-0.5736, 1.6 + b*0.8192], [1 + b - b*-0.6428, 1.6 + b*0.7660], [1 + b - b*-0.7071, 1.6 + b*0.7071], [1 + b - b*-0.7660, 1.6 + b*0.6428], [1 + b - b*-0.8192, 1.6 + b*0.5736], [1 + b - b*-0.8660, 1.6 + b*0.5000], [1 + b - b*-0.9063, 1.6 + b*0.4226], [1 + b - b*-0.9397, 1.6 + b*0.3420], [1 + b - b*-0.9659, 1.6 + b*0.2588], [1 + b - b*-0.9848, 1.6 + b*0.1736], [1 + b - b*-0.9962, 1.6 + b*0.0872], [1 + b - b*-1.0000, 1.6 + b*0.0000]], tone: accent }
+        - { text: [1 + 2*a, 0.2], is: 'A' }
+        - { text: [1 + 2*b, 0.2], is: 'B' }
+        - { dot: [1, 1.6] }
+    answer: m
+    wrong: [M, b*b*u, M + b - a, 2*m, M + b, m + u]
+    option: '<value> u'
+    explanation: 'Z $r = \frac{mv}{qB}$ wynika, że masa jest proporcjonalna do promienia. Średnice mają <a> i <b> działek, więc $m = <M> \cdot \frac{<b>}{<a>} = <m>$ u.'

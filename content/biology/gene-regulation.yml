@@ -1,0 +1,319 @@
+title: Regulacja genów
+description: Budowa genu, operony, splicing i włączanie genów w komórkach.
+icon: 🎛️
+
+examples:
+  - title: Długość dojrzałego mRNA
+    for: [gene-regulation-01, gene-regulation-22]
+    problem: Pre-mRNA ma 5000 nukleotydów, a jego dwa introny mają 1200 i 2300. Ile nukleotydów z transkrypcji zostanie w dojrzałym mRNA?
+    steps:
+      - 'Podczas splicingu wycina się introny: $1200 + 2300 = 3500$.'
+      - 'Zostają eksony: $5000 - 3500 = 1500$ nukleotydów. Nie liczymy tu dodanego ogona poli-A.'
+    try:
+      problem: Pre-mRNA ma 4000 nukleotydów, a jego introny mają 900 i 1600. Ile nukleotydów mają razem eksony?
+      steps:
+        - Introny mają razem $900 + 1600 = 2500$.
+        - 'Eksony: $4000 - 2500 = \boxed{?}$'
+      answer: '1500'
+      wrong:
+        - '2500'
+        - '3100'
+        - '2400'
+      explanation: 2500 to długość wyciętych intronów. Trzeba odjąć oba introny, a nie jeden.
+
+tasks:
+  - id: gene-regulation-01
+    level: 1
+    question: Pewien fragment genu człowieka jest w pre-mRNA, ale nie ma go w dojrzałym mRNA. Co to za fragment?
+    answer: intron
+    wrong:
+      - ekson
+      - promotor
+      - kodon stop
+    explanation: Introny są przepisywane, a potem wycinane. Promotor w ogóle nie wchodzi w skład transkryptu.
+
+  - id: gene-regulation-02
+    level: 1
+    question: Gen człowieka wstawiono do bakterii bez żadnych zmian. Bakteria wytworzyła mRNA, ale białko było nieprawidłowe. Dlaczego?
+    answer: Bakteria nie wycina intronów
+    wrong:
+      - Bakteria używa innego kodu genetycznego
+      - Bakteria nie ma polimerazy RNA
+      - Bakteria nie ma rybosomów
+    explanation: Introny zostały odczytane jak część sekwencji kodującej. Dlatego do bakterii wprowadza się cDNA bez intronów.
+
+  - id: gene-regulation-03
+    level: 1
+    question: U bakterii rybosomy przyłączają się do mRNA, zanim skończy się jego transkrypcja. Dlaczego u eukariontów to niemożliwe dla genów jądrowych?
+    answer: Oba procesy zachodzą w innych miejscach
+    wrong:
+      - Rybosomy eukariontów powstają bez RNA
+      - Transkrypcja u eukariontów nie wymaga enzymu
+      - mRNA eukariontów jest dwuniciowe
+    explanation: Transkrypcja zachodzi w jądrze, a translacja w cytozolu. Dopiero dojrzały mRNA opuszcza jądro.
+
+  - id: gene-regulation-04
+    level: 1
+    question: Która zmiana dotyczy pre-mRNA eukariontów, a nie mRNA bakterii?
+    answer: dodanie czapeczki, ogona poli-A i wycięcie intronów
+    wrong:
+      - przepisanie U na T i dodanie drugiej nici
+      - przyłączenie aminokwasów do końca 3'
+      - rozdzielenie nici przez helikazę po transkrypcji
+    explanation: Czapeczka i ogon chronią mRNA oraz ułatwiają jego transport i translację.
+
+  - id: gene-regulation-05
+    level: 1
+    question: W komórce ciasno upakowano fragment chromatyny z genem X. Co stanie się z ekspresją tego genu?
+    answer: zmaleje, bo polimeraza nie ma do niego dostępu
+    wrong:
+      - wzrośnie, bo geny leżą wtedy bliżej siebie w jądrze
+      - wzrośnie, bo DNA staje się krótsze i lżejsze
+      - nie zmieni się, bo sekwencja jest taka sama
+    explanation: Zwarta heterochromatyna jest zwykle nieaktywna. Sekwencja się nie zmienia, ale zmienia się dostęp do niej.
+
+  - id: gene-regulation-06
+    level: 1
+    question: Trzy geny bakterii mają jeden promotor i powstaje z nich jeden wspólny mRNA. Jak nazwiesz taki układ?
+    answer: operon
+    wrong:
+      - ekson
+      - plazmid
+      - nukleosom
+    explanation: Dzięki operonowi enzymy jednego szlaku powstają jednocześnie. U eukariontów geny mają zwykle osobne promotory.
+
+  - id: gene-regulation-07
+    level: 2
+    question: W operonie laktozowym represor blokuje geny, dopóki nie przyłączy się do niego laktoza (a dokładniej jej pochodna). Bakterie przeniesiono na pożywkę z samą laktozą. Co się stanie?
+    answer: Represor odpadnie i powstaną enzymy rozkładające laktozę
+    wrong:
+      - Represor zwiąże się z operatorem i zatrzyma transkrypcję
+      - Laktoza zwiąże się z operatorem i zatrzyma transkrypcję
+      - Represor odpadnie, a transkrypcja się zatrzyma
+    explanation: Laktoza jest induktorem. Enzymy powstają tylko wtedy, gdy mają co rozkładać.
+
+  - id: gene-regulation-08
+    level: 2
+    question: Bakteria ma mutację, przez którą represor operonu laktozowego nie łączy się z operatorem. Jak zachowa się operon?
+    answer: Będzie aktywny także bez laktozy
+    wrong:
+      - Będzie nieaktywny także przy laktozie
+      - Będzie aktywny tylko przy laktozie
+      - Będzie aktywny tylko bez laktozy
+    explanation: Nic nie blokuje polimerazy RNA. Bakteria marnuje energię na zbędne enzymy.
+
+  - id: gene-regulation-09
+    level: 2
+    question: W operonie tryptofanowym represor łączy się z DNA dopiero po związaniu tryptofanu. Co zrobi bakteria, gdy tryptofanu jest pod dostatkiem?
+    answer: Zatrzyma wytwarzanie enzymów jego syntezy
+    wrong:
+      - Zwiększy wytwarzanie enzymów jego syntezy
+      - Zamieni tryptofan w induktor laktozy
+      - Zatrzyma transkrypcję wszystkich genów
+    explanation: Produkt końcowy hamuje własną syntezę. To sprzężenie zwrotne ujemne na poziomie genów.
+
+  - id: gene-regulation-10
+    level: 2
+    question: Gen ma 5 eksonów. Pierwszy i ostatni są w każdym mRNA, a każdy z trzech środkowych może zostać albo zostać wycięty. Ile różnych mRNA może powstać?
+    answer: '8'
+    wrong:
+      - '6'
+      - '3'
+      - '9'
+    explanation: 'Dla każdego z trzech eksonów są 2 możliwości: $2 \cdot 2 \cdot 2 = 8$. To alternatywny splicing, dzięki któremu jeden gen daje wiele białek.'
+
+  - id: gene-regulation-11
+    level: 2
+    question: Bliźnięta jednojajowe mają tę samą sekwencję genu, ale u jednego z nich gen jest mocno zmetylowany. Co z tego prawdopodobnie wynika?
+    answer: U niego powstaje mniej białka z tego genu
+    wrong:
+      - U niego powstaje więcej białka z tego genu
+      - U niego zmieniła się kolejność nukleotydów
+      - U niego gen zniknął z chromosomu
+    explanation: Metylacja promotora zwykle wycisza gen. To zmiana epigenetyczna, która nie narusza kolejności nukleotydów.
+
+  - id: gene-regulation-12
+    level: 2
+    question: Acetylacja histonów osłabia ich wiązanie z DNA. Jak wpłynie to na chromatynę?
+    answer: rozluźni ją i ułatwi transkrypcję
+    wrong:
+      - zagęści ją i ułatwi transkrypcję
+      - rozluźni ją i zablokuje transkrypcję
+      - zagęści ją i zablokuje transkrypcję
+    explanation: Rozluźniona chromatyna daje białkom dostęp do promotora.
+
+  - id: gene-regulation-13
+    level: 2
+    question: Hormon steroidowy wchodzi do komórki i łączy się z receptorem. Kompleks przyłącza się do DNA przy promotorze. Co hormon reguluje w ten sposób?
+    answer: transkrypcję genu
+    wrong:
+      - splicing białka
+      - kolejność nukleotydów genu
+      - kopiowanie chromosomu
+    explanation: Kompleks działa jak czynnik transkrypcyjny. Hormony peptydowe działają zwykle z zewnątrz komórki, przez receptory błonowe.
+
+  - id: gene-regulation-14
+    level: 2
+    question: Małe cząsteczki RNA łączą się z mRNA, a komórka rozkłada mRNA lub nie dopuszcza do translacji. Na jakim etapie regulują one ekspresję?
+    answer: po transkrypcji
+    wrong:
+      - podczas replikacji
+      - podczas transkrypcji
+      - po translacji
+    explanation: mRNA już powstał, ale nie daje białka. Zjawisko to nazywa się interferencją RNA.
+
+  - id: gene-regulation-15
+    level: 2
+    question: Insulina powstaje jako jeden długi łańcuch, z którego wycina się środkowy fragment, a dwa końce zostają połączone mostkami. Jaki to proces?
+    answer: modyfikacja potranslacyjna
+    wrong:
+      - obróbka pre-mRNA
+      - alternatywny splicing
+      - regulacja epigenetyczna
+    explanation: Zmienia się gotowe białko, a nie RNA. Dopiero po tej obróbce insulina działa.
+
+  - id: gene-regulation-16
+    level: 3
+    question: W komórkach A gen X jest odczytywany, a w komórkach B nie. Komórki B potraktowano substancją usuwającą metylację DNA i zaczęły wytwarzać białko X. Jaki wniosek jest uzasadniony?
+    answer: Gen X w komórkach B był wyciszony metylacją
+    wrong:
+      - Gen X w komórkach B miał uszkodzoną sekwencję
+      - Komórki B nie miały genu X, dopóki go nie dodano
+      - W komórkach B brakowało rybosomów dla genu X
+    explanation: Skoro bez zmiany sekwencji gen się włączył, był cały, tylko zablokowany.
+
+  - id: gene-regulation-17
+    level: 3
+    question: Mutacja w miejscu splicingu sprawiła, że pominięto ekson o długości 61 nukleotydów. Co stanie się z białkiem?
+    answer: Zmieni się ramka odczytu i białko będzie nieprawidłowe
+    wrong:
+      - Białko będzie tylko o jeden aminokwas krótsze
+      - Białko się nie zmieni, bo ekson nie koduje białka
+      - Białko będzie krótsze dokładnie o 61 aminokwasów
+    explanation: 61 nie dzieli się przez 3, więc wszystkie dalsze kodony odczytane są inaczej, często z wczesnym kodonem stop.
+
+  - id: gene-regulation-18
+    level: 3
+    question: Bakterie hodowano z glukozą i laktozą jednocześnie. Najpierw szybko rosły, potem na krótko stanęły, a następnie znów rosły, wolniej. Jakie jest wyjaśnienie?
+    answer: Zużyły glukozę i dopiero potem włączyły operon laktozowy
+    wrong:
+      - Zużyły laktozę i dopiero potem włączyły operon glukozowy
+      - Oba cukry rozkładały jednocześnie, aż zabrakło tlenu
+      - Operon laktozowy był włączony tylko na początku hodowli
+    explanation: Obecność glukozy osłabia odczyt operonu laktozowego. Przerwa to czas potrzebny na wytworzenie enzymów.
+
+  - id: gene-regulation-19
+    level: 3
+    question: Bakteria jest diploidalna dla operonu laktozowego. Kopia 1 ma uszkodzony gen represora, a kopia 2 prawidłowy. Czy geny operonu w kopii 1 będą wyłączone bez laktozy?
+    answer: Tak, bo represor z kopii 2 zadziała na obie kopie
+    wrong:
+      - Nie, bo represor działa tylko na swoją kopię
+      - Nie, bo uszkodzony represor zniszczy prawidłowy
+      - Tak, bo bez laktozy nie działa żaden promotor
+    explanation: Represor to białko, które swobodnie dyfunduje w komórce. Uszkodzenie operatora działałoby tylko na własną kopię.
+
+  - id: gene-regulation-20
+    level: 3
+    question: Białko powstaje w komórce z genu P. Jego ilość spadła o połowę, choć ilość mRNA genu P się nie zmieniła. Co mogło się stać?
+    answer: Białko jest szybciej rozkładane
+    wrong:
+      - Promotor genu P stał się słabszy
+      - Chromatyna wokół genu P się zagęściła
+      - Czynnik transkrypcyjny genu P przestał działać
+    explanation: 'Skoro mRNA jest tyle samo, transkrypcja jest bez zmian. Zmiana zaszła później: podczas translacji lub rozkładu białka.'
+
+  - id: gene-regulation-21
+    level: 3
+    question: 'Bakteria wytwarza enzymy nawet bez laktozy, choć represor ma prawidłowy. Który odcinek operonu uległ mutacji?'
+    figure:
+      alt: 'Operon jako pasek z czterech odcinków od lewej: A, do którego przyłącza się polimeraza RNA, B, do którego przyłącza się represor, oraz C i D, czyli geny enzymów'
+      box: [0, 0, 300, 160]
+      draw:
+        - { area: [[10, 40], [70, 40], [70, 70], [10, 70]], tone: accent }
+        - { area: [[70, 40], [125, 40], [125, 70], [70, 70]] }
+        - { area: [[125, 40], [210, 40], [210, 70], [125, 70]], tone: accent }
+        - { area: [[210, 40], [290, 40], [290, 70], [210, 70]], tone: accent }
+        - { text: [40, 55], is: A }
+        - { text: [97, 55], is: B }
+        - { text: [167, 55], is: C }
+        - { text: [250, 55], is: D }
+        - { text: [45, 146], is: polimeraza }
+        - { line: [[40, 132], [40, 74]], arrow: true }
+        - { text: [135, 120], is: represor }
+        - { line: [[112, 106], [99, 74]], arrow: true }
+        - { text: [207, 20], is: geny enzymów }
+    answer: odcinek B
+    wrong: [odcinek A, odcinek C, odcinek D]
+    explanation: B to operator. Gdy represor nie może się z nim połączyć, geny są stale odczytywane. Uszkodzony promotor A wyłączyłby je na stałe.
+
+  - id: gene-regulation-22
+    level: 2
+    question: 'Żel pokazuje długość dojrzałego mRNA jednego genu. Ekson 3 ma 300 nukleotydów. W którym narządzie zawsze jest pomijany?'
+    figure:
+      alt: 'Żel z czterema ścieżkami i skalą. Mózg: prążek 1500. Wątroba: prążek 1200. Mięsień: prążki 1500 i 1200. Skóra: brak prążków'
+      box: [-8, 0, 308, 180]
+      draw:
+        - { area: [[55, 5], [298, 5], [298, 155], [55, 155]], tone: muted }
+        - { text: [85, 170], is: mózg }
+        - { text: [148, 170], is: wątroba }
+        - { text: [212, 170], is: mięsień }
+        - { text: [272, 170], is: skóra }
+        - { text: [26, 115], is: '1500' }
+        - { text: [26, 55], is: '1200' }
+        - { line: [[65, 115], [105, 115]] }
+        - { line: [[128, 55], [168, 55]] }
+        - { line: [[192, 115], [232, 115]] }
+        - { line: [[192, 55], [232, 55]] }
+    answer: w wątrobie
+    wrong: [w mózgu, w mięśniu, w skórze]
+    explanation: 'Bez eksonu 3 mRNA ma 1500 − 300 = 1200 nukleotydów i tylko taki jest w wątrobie. W mięśniu są obie wersje, a w skórze gen nie działa.'
+
+  - id: gene-regulation-23
+    level: 2
+    question: 'Komórkom podano lek, który zatrzymuje transkrypcję. Białko A zniknęło po godzinie, a białka B było dużo jeszcze po dobie. Jak to wyjaśnić?'
+    answer: 'Białko B lub jego mRNA rozkłada się wolniej'
+    wrong:
+      - 'Gen B jest w tym czasie transkrybowany szybciej'
+      - 'Białko A powstaje w komórce bez udziału mRNA'
+      - 'Gen białka B nie ma w komórce promotora'
+    explanation: 'Bez nowego mRNA liczy się już tylko trwałość tego, co powstało wcześniej. Nietrwałe cząsteczki pozwalają szybko wyłączyć działanie genu.'
+
+generators:
+  - id: gene-regulation-operon
+    params:
+      a:
+        - 40
+        - 90
+      b:
+        - 95
+        - 140
+    compute:
+      n: 3*a + 3*b + 6
+    question: 'Jeden bakteryjny mRNA koduje dwa białka: o długości **<a>** i **<b>** aminokwasów. Każde ma własny kodon stop. Ile nukleotydów mają razem obie sekwencje kodujące, z kodonami stop?'
+    answer: n
+    wrong:
+      - 3*a + 3*b
+      - 3*a + 3*b + 3
+      - a + b
+      - a + b + 6
+      - 3*a + 3
+    option: <value>
+    explanation: 'Każde białko wymaga 3 nukleotydów na aminokwas i 3 na kodon stop: $3 \cdot <a> + 3 + 3 \cdot <b> + 3 = <n>$.'
+
+  - id: gene-regulation-exon-skip
+    params:
+      k:
+        - 4
+        - 90
+    compute:
+      x: 3*k
+    question: W dojrzałym mRNA sekwencja kodująca jest podzielona na eksony. W neuronie pominięto ekson o długości **<x>** nukleotydów, a ramka odczytu się nie zmieniła. O ile aminokwasów krótsze jest białko?
+    answer: k
+    wrong:
+      - 3*k
+      - k + 1
+      - k - 1
+      - 2*k
+      - 9*k
+    option: <value>
+    explanation: '3 nukleotydy to 1 aminokwas: $<x> : 3 = <k>$.'

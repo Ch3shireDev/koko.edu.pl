@@ -1,0 +1,280 @@
+title: 'Ewolucja: mechanizmy'
+description: Dobór naturalny, specjacja, konwergencja, drzewa filogenetyczne i człowiek.
+icon: 🦎
+
+examples:
+  - title: Czytanie drzewa filogenetycznego
+    for: [evolution-mechanisms-12, evolution-mechanisms-13, evolution-mechanisms-20]
+    problem: 'Zapis ((człowiek, szympans), goryl) oznacza, że człowiek i szympans mają wspólnego przodka, którego nie dzielą z gorylem. Z kim szympans jest bliżej spokrewniony: z człowiekiem czy z gorylem?'
+    steps:
+      - 'Szukamy ostatniego wspólnego przodka każdej pary.'
+      - 'Szympans i człowiek rozeszli się później niż ich wspólna linia i goryl.'
+      - 'Im młodszy wspólny przodek, tym bliższe pokrewieństwo: szympans jest bliżej człowieka.'
+    try:
+      problem: 'Drzewo: (((A, B), C), D). Który gatunek jest najbliżej spokrewniony z C?'
+      steps:
+        - 'C ma najmłodszego wspólnego przodka z grupą (A, B).'
+        - 'Dlatego najbliżej spokrewnione z C są $\boxed{?}$'
+      answer: A i B w równym stopniu
+      wrong:
+        - tylko B, bo stoi obok
+        - D bardziej niż A i B
+        - tylko A, bo jest pierwsze
+      explanation: Kolejność zapisu obok siebie nic nie znaczy. Liczy się tylko miejsce rozgałęzienia.
+
+tasks:
+  - id: evolution-mechanisms-01
+    level: 2
+    question: Kolonie bakterii odciśnięto ze zwykłej pożywki na trzy płytki z antybiotykiem. Na każdej płytce przeżyły kolonie w tych samych miejscach. Czego to dowodzi?
+    answer: Odporność istniała przed użyciem antybiotyku
+    wrong:
+      - Antybiotyk wywołał mutacje odporności na każdej płytce
+      - Bakterie stopniowo przyzwyczaiły się do antybiotyku
+      - Odporność powstała w chwili przenoszenia kolonii
+    explanation: Gdyby odporność powstawała pod wpływem leku, kolonie pojawiałyby się w przypadkowych miejscach. Dobór działa na zmienność, która już jest.
+
+  - id: evolution-mechanisms-02
+    level: 1
+    question: |-
+      Masa urodzeniowa noworodków a przeżywalność (dane historyczne):
+      poniżej 2 kg: niska
+      3-4 kg: najwyższa
+      powyżej 5 kg: niska
+
+      Jaki to rodzaj doboru?
+    answer: stabilizujący
+    wrong:
+      - kierunkowy
+      - różnicujący
+      - sztuczny
+    explanation: Premiowane są wartości średnie, a skrajne są odrzucane. Średnia się nie zmienia, a zmienność maleje.
+
+  - id: evolution-mechanisms-03
+    level: 2
+    question: Przez dziesiątki lat sieci rybackie zatrzymywały tylko duże dorsze. Dziś dorsze dojrzewają przy mniejszych rozmiarach niż dawniej. Jaki dobór zadziałał?
+    answer: kierunkowy
+    wrong:
+      - stabilizujący
+      - różnicujący
+      - sztuczny, celowo prowadzony
+    explanation: Przewagę miały osobniki z jednego krańca zmienności, więc przesunęła się średnia całej populacji. Rybacy nie wybierali ryb do rozrodu.
+
+  - id: evolution-mechanisms-04
+    level: 3
+    question: Wśród ryb w jeziorze przeżywają małe, które żerują przy dnie, i duże, które łowią w toni. Średnie są zjadane częściej. Co będzie z rozkładem wielkości po wielu pokoleniach?
+    answer: 'Powstaną dwie grupy: małe i duże ryby'
+    wrong:
+      - Wszystkie ryby będą średniej wielkości
+      - Wszystkie ryby staną się duże
+      - Rozkład się nie zmieni
+    explanation: To dobór różnicujący. Gdy obie grupy przestaną się krzyżować, mogą powstać dwa gatunki.
+
+  - id: evolution-mechanisms-05
+    level: 1
+    question: Dlaczego populacja o dużej różnorodności genetycznej lepiej znosi nową chorobę?
+    answer: Niektóre osobniki mogą mieć geny odporności
+    wrong:
+      - Wszystkie osobniki mają geny odporności
+      - Osobniki same wytworzą potrzebne geny po zakażeniu
+      - Choroby nie atakują różnych osobników
+    explanation: W populacji jednorodnej jeden patogen może zabić wszystkich. Zmienność jest surowcem dla doboru.
+
+  - id: evolution-mechanisms-06
+    level: 2
+    question: W populacji myszy jedne osobniki żyją długo, inne są silne, a jeszcze inne mają dużo młodych. Które mają największe dostosowanie?
+    answer: te, które zostawiają najwięcej płodnego potomstwa
+    wrong:
+      - te, które żyją najdłużej, ale się nie rozmnażają
+      - te, które wygrywają większość walk z innymi
+      - te, które zjadają najwięcej pokarmu i są największe w stadzie
+    explanation: Liczą się geny przekazane dalej. Siła lub długie życie pomagają tylko wtedy, gdy zwiększają liczbę potomstwa.
+
+  - id: evolution-mechanisms-07
+    level: 2
+    question: Muchówki z dwóch wysp wyglądają podobnie. W hodowli łączą się w pary, ale ich potomstwo jest bezpłodne. Czy to jeden gatunek?
+    answer: Nie, bo ich pule genowe są izolowane
+    wrong:
+      - Tak, bo dochodzi do krzyżowania
+      - Tak, bo różnią się tylko miejscem życia
+      - Nie, bo żyją na różnych wyspach
+    explanation: Gatunek biologiczny to grupa, która krzyżuje się i daje płodne potomstwo. Bezpłodność mieszańców to bariera rozrodcza.
+
+  - id: evolution-mechanisms-08
+    level: 3
+    question: Rzeka podzieliła populację wiewiórek na dwie części. Po 300 tysiącach lat rzeka wyschła, ale osobniki z obu stron nie dają płodnego potomstwa. Co było pierwszym krokiem specjacji?
+    answer: przerwanie przepływu genów między grupami
+    wrong:
+      - zatrzymanie mutacji w obu populacjach
+      - powstanie mieszańców między grupami
+      - identyczne warunki po obu stronach rzeki
+    explanation: Bariera geograficzna izoluje grupy, a mutacje i dobór zmieniają je osobno. To specjacja allopatryczna.
+
+  - id: evolution-mechanisms-09
+    level: 1
+    question: Płetwa rekina i płetwa delfina mają podobny kształt, ale inną budowę wewnętrzną. Skąd bierze się podobieństwo?
+    answer: z życia w podobnym środowisku
+    wrong:
+      - z bliskiego pokrewieństwa
+      - z krzyżowania się przodków
+      - z tej samej budowy szkieletu
+    explanation: 'To konwergencja: dobór wspiera kształt, który ułatwia pływanie. Delfin jest ssakiem, a rekin rybą chrzęstną.'
+
+  - id: evolution-mechanisms-10
+    level: 2
+    question: U zarodków wielorybów pojawiają się zawiązki tylnych kończyn, które potem zanikają. Jak to wyjaśnić?
+    answer: Przodkowie wielorybów mieli nogi
+    wrong:
+      - Przodkowie wielorybów byli rybami kostnymi
+      - Wieloryby są w trakcie wykształcania nóg
+      - Zarodek traci nogi, bo ich nie używa
+    explanation: Wieloryby pochodzą od ssaków lądowych i zachowały część ich programu rozwoju. Nieużywanie narządu nie zmienia genów potomstwa.
+
+  - id: evolution-mechanisms-11
+    level: 2
+    question: Ilość węgla ¹⁴C w szczątkach spada o połowę co około 5700 lat. W kości zostało 25% początkowej ilości. Ile lat ma kość?
+    answer: około 11 400
+    wrong:
+      - około 5700
+      - około 17 100
+      - około 22 800
+    explanation: 100% spada do 50%, a potem do 25%, więc minęły dwa okresy. Datowanie pozwala ustalić kolejność zdarzeń w ewolucji.
+
+  - id: evolution-mechanisms-12
+    level: 3
+    question: |-
+      Różnice w sekwencji pewnego białka w porównaniu z człowiekiem:
+      szympans: 0
+      makak: 1
+      koń: 12
+      karp: 18
+
+      Który wniosek jest uzasadniony?
+    answer: Koń jest spokrewniony z człowiekiem bliżej niż karp
+    wrong:
+      - Człowiek pochodzi od dzisiejszego szympansa
+      - Szympans i człowiek należą do tego samego gatunku
+      - Koń i karp są ze sobą najbliżej spokrewnione
+    explanation: Im mniej różnic, tym później rozeszły się linie. Brak różnic w jednym białku nie oznacza jednego gatunku.
+
+  - id: evolution-mechanisms-13
+    level: 3
+    question: 'Drzewo filogenetyczne: ((A, B), (C, D)). Które zdanie jest prawdziwe?'
+    answer: A jest tak samo spokrewnione z C jak z D
+    wrong:
+      - A jest bliżej spokrewnione z C niż z B
+      - B jest bliżej spokrewnione z C niż z A
+      - D jest przodkiem gatunku C
+    explanation: Linia A i linia (C, D) mają tego samego wspólnego przodka. Gatunki na końcach gałęzi są współczesne.
+
+  - id: evolution-mechanisms-14
+    level: 2
+    question: Człowiek ma 46 chromosomów, a szympans 48. Ludzki chromosom 2 odpowiada dwóm chromosomom szympansa połączonym końcami. Jaki to daje wniosek?
+    answer: Dwa chromosomy przodka człowieka się połączyły
+    wrong:
+      - Człowiek utracił jedną parę chromosomów z genami
+      - Chromosom szympansa pękł, gdy powstał z człowieka
+      - Człowiek i szympans nie mają wspólnego przodka
+    explanation: Prawie wszystkie geny zostały zachowane, tylko w innym ułożeniu. To jeden z dowodów wspólnego pochodzenia.
+
+  - id: evolution-mechanisms-15
+    level: 2
+    question: Szkielet kopalny ma szeroką, krótką miednicę i otwór wielki czaszki pod spodem, a nie z tyłu. O czym to świadczy?
+    answer: o chodzeniu na dwóch nogach
+    wrong:
+      - o życiu na drzewach
+      - o wyłącznie roślinnej diecie
+      - o używaniu mowy
+    explanation: Głowa oparta na szczycie pionowego kręgosłupa i miednica dźwigająca trzewia to cechy istot dwunożnych.
+
+  - id: evolution-mechanisms-16
+    level: 1
+    question: 'Wspólną cechą człowieka i małp człekokształtnych jest:'
+    answer: chwytna dłoń z paznokciami
+    wrong:
+      - stopa z łukiem podłużnym
+      - wysunięty podbródek
+      - kręgosłup w kształcie podwójnego S
+    explanation: Pozostałe cechy to przystosowania człowieka, związane głównie z chodzeniem i mową.
+
+  - id: evolution-mechanisms-17
+    level: 1
+    question: Na archipelag trafił jeden gatunek ptaka. Dziś żyje tam kilkanaście gatunków potomnych, które różnią się dziobami i pokarmem. Jaki to proces?
+    answer: dywergencja
+    wrong:
+      - konwergencja
+      - dobór stabilizujący
+      - dobór sztuczny
+    explanation: Od wspólnego przodka powstały różne formy w różnych warunkach. Konwergencja to upodabnianie się niespokrewnionych gatunków.
+
+  - id: evolution-mechanisms-18
+    level: 3
+    question: Populacja 10 000 ptaków zmniejszyła się po cyklonie do 12, a dziś znów liczy 10 000. Dlaczego jej różnorodność genetyczna jest nadal mała?
+    answer: Wszystkie pochodzą od kilku ocalałych
+    wrong:
+      - Przetrwały tylko najlepiej przystosowane ptaki
+      - Większa populacja ma mniej mutacji
+      - Ptaki krzyżują się teraz z innym gatunkiem
+    explanation: Cyklon przypadkowo usunął większość alleli. Nowe mutacje przybywają bardzo powoli.
+
+  - id: evolution-mechanisms-19
+    level: 2
+    question: 'Linia ciągła to dzioby ptaków dawniej, a przerywana po wielu pokoleniach. Które ptaki przeżywały najrzadziej?'
+    figure:
+      alt: 'Linia ciągła ma jeden szczyt przy średnim rozmiarze. Linia przerywana ma dwa szczyty, przy małym i przy dużym rozmiarze, a dołek pośrodku'
+      box: [0, 0, 10, 10]
+      ratio: 0.42
+      step: [0, 0]
+      axes: [rozmiar dzioba, liczba ptaków]
+      draw:
+        - { line: [[1.5, 0], [2.5, 0.6], [3.2, 2], [4, 5.4], [4.5, 7.4], [5, 8.2], [5.5, 7.4], [6, 5.4], [6.8, 2], [7.5, 0.6], [8.5, 0]], tone: accent }
+        - { line: [[0.4, 0], [1.2, 1.2], [1.8, 3.8], [2.4, 5.8], [2.8, 6.1], [3.3, 5.2], [4, 2.4], [4.5, 1.2], [5, 0.9], [5.5, 1.2], [6, 2.4], [6.7, 5.2], [7.2, 6.1], [7.6, 5.8], [8.2, 3.8], [8.8, 1.2], [9.6, 0]], dash: true }
+    answer: ze średnim dziobem
+    wrong: [z małym dziobem, z dużym dziobem, z małym i z dużym dziobem]
+    explanation: Dwa szczyty i dołek w środku to dobór rozrywający. Dzieje się tak na przykład, gdy są tylko małe i duże nasiona, a brakuje średnich.
+
+  - id: evolution-mechanisms-20
+    level: 2
+    question: 'Kiedy żył ostatni wspólny przodek gatunków A i C?'
+    figure:
+      alt: 'Drzewo ze skalą od 40 mln lat temu do dziś. Gałąź D oddziela się 40 mln lat temu, C 30 mln lat temu, a A i B rozdzielają się 10 mln lat temu'
+      box: [0, 0, 300, 200]
+      draw:
+        - { line: [[20, 30], [280, 30]], tone: muted }
+        - { line: [[30, 25], [30, 35]], tone: muted }
+        - { line: [[90, 25], [90, 35]], tone: muted }
+        - { line: [[150, 25], [150, 35]], tone: muted }
+        - { line: [[210, 25], [210, 35]], tone: muted }
+        - { line: [[270, 25], [270, 35]], tone: muted }
+        - { text: [30, 14], is: '40' }
+        - { text: [90, 14], is: '30' }
+        - { text: [150, 14], is: '20' }
+        - { text: [210, 14], is: '10' }
+        - { text: [270, 14], is: '0' }
+        - { line: [[270, 60], [30, 60], [30, 123], [90, 123]] }
+        - { line: [[270, 100], [90, 100], [90, 145], [210, 145]] }
+        - { line: [[270, 130], [210, 130], [210, 165], [270, 165]] }
+        - { text: [284, 165], is: A }
+        - { text: [284, 130], is: B }
+        - { text: [284, 100], is: C }
+        - { text: [284, 60], is: D }
+        - { text: [100, 190], is: mln lat temu }
+    answer: 30 mln lat temu
+    wrong: [10 mln lat temu, 40 mln lat temu, 20 mln lat temu]
+    explanation: Idziesz od A i od C w głąb czasu, aż linie się spotkają, czyli do 30 mln lat. 10 mln lat to wiek przodka A i B.
+
+generators:
+  - id: evolution-mechanisms-allele-frequency-population
+    params:
+      n: [10, 60]
+      h: [2, 18]
+      r: [1, 9]
+    require: h - r
+    compute:
+      A: 2*r + h
+      T: 2*(n + h + r)
+      N: n + h + r
+    question: 'Liczba osobników w populacji: AA **<n>**, Aa **<h>**, aa **<r>**. Ile alleli a zawiera cała pula genowa?'
+    answer: A
+    wrong: [r + h, 2*r, 2*h + r, T, A + h]
+    option: <value>
+    explanation: 'Każdy osobnik aa ma 2 allele a, a osobnik Aa jeden: $2 \cdot <r> + <h> = <A>$. Wszystkich alleli jest $2 \cdot <N> = <T>$.'

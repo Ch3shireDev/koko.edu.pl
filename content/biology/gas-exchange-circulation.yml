@@ -1,0 +1,268 @@
+title: Wymiana gazowa i krążenie
+description: Wentylacja płuc, transport gazów, serce, naczynia i limfa.
+icon: 🫁
+
+examples:
+  - title: Pojemność minutowa serca
+    for: [gas-exchange-circulation-stroke-volume]
+    problem: 'Serce bije 70 razy na minutę i przy każdym skurczu wyrzuca 80 ml krwi. Ile krwi pompuje lewa komora w ciągu minuty?'
+    steps:
+      - 'Mnożymy tętno przez objętość wyrzutową.'
+      - '$70 \cdot 80 = 5600$ ml.'
+      - 'To 5,6 l, czyli mniej więcej cała krew dorosłej osoby.'
+    try:
+      problem: 'Podczas biegu tętno wynosi 150, a objętość wyrzutowa 100 ml. Ile wynosi pojemność minutowa?'
+      steps:
+        - '$150 \cdot 100 = 15\,000$ ml'
+        - 'Zamieniamy na litry: $15\,000 : 1000 = \boxed{?}$ l'
+      answer: 15 l
+      wrong: ['1,5 l', 150 l, 25 l]
+      explanation: W wysiłku rośnie i tętno, i objętość wyrzutowa.
+
+tasks:
+  - id: gas-exchange-circulation-01
+    level: 1
+    question: Spokojny wydech zwykle nie wymaga pracy mięśni. Dlaczego powietrze i tak wypływa z płuc?
+    answer: Sprężyste płuca się kurczą, a ciśnienie w nich rośnie
+    wrong:
+      - Przepona kurczy się i obniża, a ciśnienie w płucach spada
+      - Mięśnie w ścianach pęcherzyków płucnych wypychają powietrze
+      - Dwutlenek węgla jest lżejszy od tlenu i sam się unosi
+    explanation: Przepona się rozkurcza, a rozciągnięte wcześniej płuca wracają do mniejszej objętości. Pęcherzyki nie mają mięśni.
+
+  - id: gas-exchange-circulation-02
+    level: 3
+    question: Po urazie powietrze dostało się do jamy opłucnej. Płuco po tej stronie się zapadło, choć przepona działa. Dlaczego?
+    answer: Znikło podciśnienie, które rozciągało płuco
+    wrong:
+      - W pęcherzykach zabrakło dwutlenku węgla
+      - Przepona nie dostaje już impulsów
+      - Krew przestała napływać do lewego serca
+    explanation: Podciśnienie w opłucnej utrzymuje płuco przy ścianie klatki. Bez niego sprężyste płuco się kurczy.
+
+  - id: gas-exchange-circulation-03
+    level: 2
+    question: Wysoko w górach powietrze też zawiera 21% tlenu, ale jego ciśnienie jest dużo niższe. Dlaczego krew słabiej się natlenia?
+    answer: Maleje różnica ciśnień tlenu między pęcherzykami a krwią
+    wrong:
+      - Maleje ilość hemoglobiny w krwinkach już pierwszego dnia
+      - Rośnie procent dwutlenku węgla w powietrzu wdychanym
+      - Rośnie grubość ściany pęcherzyków płucnych
+    explanation: O szybkości dyfuzji decyduje ciśnienie parcjalne tlenu, a nie sam jego procent. Po kilku tygodniach krwinek przybywa.
+
+  - id: gas-exchange-circulation-04
+    level: 1
+    question: Ściana pęcherzyka płucnego i ściana naczynia włosowatego mają po jednej warstwie płaskich komórek. Co to ułatwia?
+    answer: dyfuzję gazów na krótkiej drodze
+    wrong:
+      - transport aktywny tlenu do krwi
+      - filtrowanie pyłu z powietrza
+      - ogrzewanie wdychanego powietrza
+    explanation: Im cieńsza bariera i większa powierzchnia, tym szybciej zachodzi dyfuzja. Pył zatrzymują śluz i rzęski w drogach oddechowych.
+
+  - id: gas-exchange-circulation-05
+    level: 2
+    question: 'Ciśnienie parcjalne tlenu: pęcherzyki 100 mmHg, krew dopływająca do płuc 40 mmHg, pracujący mięsień 20 mmHg. W którą stronę dyfunduje tlen?'
+    answer: z pęcherzyków do krwi, a potem z krwi do mięśni
+    wrong:
+      - z krwi do pęcherzyków, a potem z krwi do mięśni
+      - z mięśni do krwi, a potem z krwi do pęcherzyków
+      - z pęcherzyków do krwi, a potem z mięśni do krwi
+    explanation: Gaz dyfunduje od wyższego ciśnienia parcjalnego do niższego.
+
+  - id: gas-exchange-circulation-06
+    level: 2
+    question: Osobie zatrutej tlenkiem węgla (CO) podaje się do oddychania czysty tlen. Dlaczego to pomaga?
+    answer: Tlen wypiera CO z hemoglobiny
+    wrong:
+      - Tlen utlenia CO w płucach do węgla
+      - Tlen pobudza szpik do tworzenia hemoglobiny
+      - Tlen zwiększa ilość CO rozpuszczonego w osoczu
+    explanation: CO i tlen konkurują o to samo miejsce w hemoglobinie, a CO wiąże się dużo mocniej. Potrzeba więc dużego stężenia tlenu.
+
+  - id: gas-exchange-circulation-07
+    level: 1
+    question: W jakiej postaci krew przenosi większość dwutlenku węgla?
+    answer: jako jony wodorowęglanowe
+    wrong:
+      - jako gaz rozpuszczony w osoczu
+      - związany z żelazem hemu
+      - w pęcherzykach leukocytów
+    explanation: W krwinkach czerwonych CO₂ łączy się z wodą i powstają jony $HCO_3^-$. Tylko mała część rozpuszcza się w osoczu.
+
+  - id: gas-exchange-circulation-08
+    level: 2
+    question: Najdrobniejszy pył zawieszony (PM2,5) szkodzi nie tylko płucom, ale też sercu. Co to umożliwia?
+    answer: Przenika z pęcherzyków do krwi
+    wrong:
+      - Zatrzymuje się w całości w nosie
+      - Rozpuszcza się w śluzie tchawicy
+      - Łączy się z żelazem w przeponie
+    explanation: Większe cząstki zatrzymują śluz i rzęski. Najmniejsze docierają do pęcherzyków, a stamtąd do naczyń, gdzie nasilają miażdżycę.
+
+  - id: gas-exchange-circulation-09
+    level: 2
+    question: 'Wynik spirometrii: pojemność życiowa w normie, ale wydech trwa dużo dłużej, niż powinien. Na co wskazuje?'
+    answer: zwężenie oskrzeli, jak w astmie
+    wrong:
+      - zator tętnicy wieńcowej
+      - niedobór hemoglobiny
+      - zapalenie gardła
+    explanation: Spirometria mierzy objętość i szybkość przepływu powietrza. Wąskie oskrzela spowalniają wydech.
+
+  - id: gas-exchange-circulation-10
+    level: 1
+    question: 'Zmierzono ciśnienie skurczowe w dwóch tętnicach zdrowej osoby: X 120 mmHg, Y 25 mmHg. Która to para?'
+    answer: 'X: aorta, Y: tętnica płucna'
+    wrong:
+      - 'X: tętnica płucna, Y: aorta'
+      - 'X: żyła główna, Y: aorta'
+      - 'X: tętnica płucna, Y: żyła płucna'
+    explanation: Lewa komora tłoczy krew do całego ciała, więc wytwarza dużo wyższe ciśnienie niż prawa, która zasila tylko płuca.
+
+  - id: gas-exchange-circulation-11
+    level: 1
+    question: Którym naczyniem płynie krew bogata w tlen?
+    answer: żyłą płucną
+    wrong:
+      - tętnicą płucną
+      - żyłą główną górną
+      - żyłą główną dolną
+    explanation: 'Żyły płucne prowadzą krew z płuc do lewego przedsionka. Tętnica płucna niesie krew odtlenowaną: nazwa zależy od kierunku, a nie od tlenu.'
+
+  - id: gas-exchange-circulation-12
+    level: 2
+    question: Cząsteczka leku wstrzyknięta do żyły ramienia ma trafić do mózgu. Przez które części serca przepłynie kolejno?
+    answer: prawy przedsionek, prawa komora, lewy przedsionek, lewa komora
+    wrong:
+      - lewy przedsionek, lewa komora, prawy przedsionek, prawa komora
+      - prawa komora, prawy przedsionek, lewa komora, lewy przedsionek
+      - tylko lewy przedsionek i lewa komora
+    explanation: Krew z żył najpierw trafia do prawej połowy serca, potem przez płuca do lewej i do aorty.
+
+  - id: gas-exchange-circulation-13
+    level: 3
+    question: Serce przeszczepione bez połączenia z nerwami biorcy nadal bije. Dlaczego to możliwe?
+    answer: Węzeł zatokowy sam wytwarza impulsy
+    wrong:
+      - Mózg pobudza serce przez hormony trzustki
+      - Komory kurczą się pod naciskiem przepony
+      - Zastawki pobudzają mięsień do skurczu
+    explanation: To automatyzm serca. Nerwy tylko przyspieszają lub zwalniają jego rytm.
+
+  - id: gas-exchange-circulation-14
+    level: 2
+    question: W żyłach nóg krew płynie do góry pod małym ciśnieniem. Co zapobiega jej cofaniu się?
+    answer: zastawki i praca mięśni nóg
+    wrong:
+      - gruba warstwa mięśni w ścianie żył
+      - skurcze lewej komory serca
+      - ciśnienie krwi w tętnicach nóg
+    explanation: Mięśnie ściskają żyły, a zastawki przepuszczają krew tylko w stronę serca. Długie stanie bez ruchu sprzyja żylakom.
+
+  - id: gas-exchange-circulation-15
+    level: 3
+    question: Blaszka miażdżycowa zwęziła tętnicę wieńcową. Pacjent czuje ból w klatce piersiowej głównie podczas wchodzenia po schodach. Dlaczego?
+    answer: W wysiłku serce potrzebuje więcej tlenu, niż dostaje
+    wrong:
+      - W wysiłku serce kurczy się wolniej i zużywa mniej tlenu
+      - W spoczynku blaszka miażdżycowa znika z tętnicy
+      - W wysiłku krew omija płuca i nie pobiera tlenu
+    explanation: To objaw choroby wieńcowej. Całkowite zamknięcie tętnicy wieńcowej prowadzi do zawału.
+
+  - id: gas-exchange-circulation-16
+    level: 2
+    question: W zapisie EKG pacjenta z bólem w klatce piersiowej widać zmiany typowe dla zawału. Co bezpośrednio rejestruje to badanie?
+    answer: aktywność elektryczną serca
+    wrong:
+      - ciśnienie krwi w tętnicach
+      - stężenie cholesterolu we krwi
+      - drożność tętnic wieńcowych
+    explanation: Niedotlenione komórki inaczej przewodzą impulsy, więc zmienia się zapis. Drożność tętnic ocenia koronarografia.
+
+  - id: gas-exchange-circulation-17
+    level: 3
+    question: Po usunięciu węzłów chłonnych spod pachy ręka pacjentki puchnie. Co jest przyczyną?
+    answer: Utrudniony odpływ limfy z tkanek ręki
+    wrong:
+      - Zwiększony napływ limfy z serca do ręki
+      - Zatrzymanie krwi tętniczej w dłoni
+      - Nadmierne wytwarzanie krwinek w ręce
+    explanation: Naczynia limfatyczne zbierają płyn tkankowy i odprowadzają go do żył. Gdy droga jest przerwana, powstaje obrzęk.
+
+  - id: gas-exchange-circulation-18
+    level: 3
+    question: 'Ciśnienie tlenu w płucach to 100 mm Hg, a w pracującym mięśniu 20 mm Hg. Jaka część hemoglobiny odda tam tlen?'
+    figure:
+      alt: 'Wysycenie hemoglobiny tlenem: przy 10 mm Hg 10%, 20 mm Hg 35%, 30 mm Hg 58%, 40 mm Hg 75%, 60 mm Hg 90%, 80 mm Hg 96%, 100 mm Hg 98%'
+      box: [0, 0, 100, 110]
+      ratio: 0.49
+      step: [20, 10]
+      axes: [tlen w mm Hg, wysycenie w %]
+      draw:
+        - { line: [[0, 0], [5, 3], [10, 10], [15, 22], [20, 35], [25, 48], [30, 58], [35, 67], [40, 75], [50, 84], [60, 90], [80, 96], [100, 98]], tone: accent }
+    answer: około 63%
+    wrong: [około 35%, około 98%, około 23%]
+    explanation: 'Wysycenie spada z 98% do 35%, więc tlen oddaje 63% hemoglobiny. Samo 35% to ta część, która tlen zatrzymuje.'
+
+generators:
+  - id: gas-exchange-circulation-oxygen-uptake
+    params:
+      v: [5, 30]
+      d: [3, 6]
+    compute:
+      O: 10*v*d
+      I: 210*v
+      R: 210*v - 10*v*d
+      e: 21 - d
+    question: 'Przez płuca przepływa **<v> l** powietrza na minutę. Wdychane zawiera 21% tlenu, a wydychane **<e>%**. Ile mililitrów tlenu pobiera organizm w ciągu minuty?'
+    answer: O
+    wrong: [I, R, v*d, O + 10*v, 100*v*d]
+    option: <value> ml
+    explanation: 'Różnica to $<d>\%$ z $<v>$ l, czyli z $<v>000$ ml: $<O>$ ml. Przyjmujemy, że objętość wydychana jest taka sama.'
+
+  - id: gas-exchange-circulation-stroke-volume
+    params:
+      t: [5, 18]
+      v: [5, 13]
+    compute:
+      T: 10*t
+      V: 10*v
+      Q: 100*t*v
+    question: 'Lewa komora pompuje w ciągu minuty **<Q> ml** krwi przy tętnie **<T>** uderzeń na minutę. Ile krwi wyrzuca przy jednym skurczu?'
+    answer: V
+    wrong: [v, 5*v, 20*v, V + 5, 100*v]
+    option: <value> ml
+    explanation: 'Dzielimy pojemność minutową przez tętno: $<Q> : <T> = <V>$ ml.'
+
+  - id: gas-exchange-circulation-dead-space
+    params:
+      n: [10, 20]
+      v: [4, 8]
+    compute:
+      V: 100*v
+      U: 100*v - 150
+      W: n*(100*v - 150)
+      C: n*100*v
+    question: 'Osoba wykonuje **<n>** wdechów na minutę po **<V> ml**. Z każdego wdechu 150 ml zostaje w drogach oddechowych. Ile powietrza dociera w ciągu minuty do pęcherzyków?'
+    answer: W
+    wrong: [C, C - 150, 150*n, U, C + 150*n]
+    option: <value> ml
+    explanation: 'Do pęcherzyków trafia $<V> - 150 = <U>$ ml z każdego wdechu, więc $<n> \cdot <U> = <W>$ ml na minutę.'
+
+  - id: gas-exchange-circulation-spirogram
+    params: { m: [1, 2], M: [5, 8] }
+    compute: { r: M - m }
+    question: 'Po spokojnych oddechach zrobiono najgłębszy wdech, a potem najgłębszy wydech. Ile wynosi pojemność życiowa płuc?'
+    figure:
+      alt: 'Objętość powietrza w płucach. Przy spokojnych oddechach waha się o pół litra, przy najgłębszym wdechu wynosi <M> l, a po najgłębszym wydechu <m> l'
+      box: [0, 0, 14, 9]
+      ratio: 0.48
+      step: [0, 1]
+      axes: [czas, litry]
+      draw:
+        - { line: [[0, m + 1], [1, m + 1.5], [2, m + 1], [3, m + 1.5], [4, m + 1], [6, M], [9, m], [11, m + 1.5], [12, m + 1], [13, m + 1.5], [14, m + 1]], tone: accent }
+    answer: r
+    wrong: [M, m, M + m, r - 1, r + 2]
+    option: <value> l
+    explanation: 'Pojemność życiowa to różnica między najgłębszym wdechem i wydechem: $<M> - <m> = <r>$ l. Zostające $<m>$ l to powietrze zalegające.'

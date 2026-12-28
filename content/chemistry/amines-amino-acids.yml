@@ -1,0 +1,341 @@
+title: Aminy i aminokwasy
+description: Zasadowość amin, jony obojnacze i wiązanie peptydowe.
+icon: 🐟
+requires:
+  - carboxylic-acids
+
+examples:
+  - title: Tworzenie dipeptydu
+    for: [amines-amino-acids-17, amines-amino-acids-18, amines-amino-acids-19, amines-amino-acids-20, peptide-hydrolysis-water, glycine-peptide-mass]
+    problem: 'Glicyna $H_2NCH_2COOH$ łączy się grupą karboksylową z alaniną $H_2NCH(CH_3)COOH$. Jaki dipeptyd powstaje?'
+    steps:
+      - 'Z grupy $-COOH$ glicyny odchodzi $-OH$, a z grupy $-NH_2$ alaniny odchodzi atom wodoru. Razem dają wodę.'
+      - 'Powstaje wiązanie peptydowe $-CO-NH-$.'
+      - 'Wynik: $H_2NCH_2CONHCH(CH_3)COOH$. Na jednym końcu zostaje $-NH_2$, a na drugim $-COOH$.'
+    try:
+      problem: Jaki dipeptyd powstaje z dwóch cząsteczek glicyny?
+      steps:
+        - 'Odchodzi woda i powstaje fragment $-CO-NH-$.'
+        - 'Dipeptyd ma wzór $\boxed{?}$'
+      answer: $H_2NCH_2CONHCH_2COOH$
+      wrong:
+        - $H_2NCH_2COOCH_2COOH$
+        - $H_2NCH_2CONHCH_2CONH_2$
+        - $HOOCCH_2NHCH_2COOH$
+      explanation: 'Cząsteczka musi mieć jedno wiązanie $-CO-NH-$, jedną wolną grupę $-NH_2$ i jedną $-COOH$.'
+
+  - title: Aminokwas z kwasem i z zasadą
+    for: [amines-amino-acids-14, amines-amino-acids-15]
+    problem: 'Glicyna reaguje z $HCl$. Która grupa bierze w tym udział?'
+    steps:
+      - 'Kwas oddaje jon $H^+$, więc szukasz grupy, która go przyłączy.'
+      - 'To grupa $-NH_2$ z wolną parą elektronową.'
+      - 'Powstaje kation ${}^+H_3NCH_2COOH$, a obok niego jest anion $Cl^-$.'
+    try:
+      problem: 'Jaki anion powstaje z glicyny $H_2NCH_2COOH$ w roztworze $NaOH$?'
+      steps:
+        - 'Jony $OH^-$ odbierają jon $H^+$ grupie $-COOH$.'
+        - 'Zostaje anion $\boxed{?}$'
+      answer: $H_2NCH_2COO^-$
+      wrong:
+        - $H_2NCH_2CO^-$
+        - $HNCH_2COOH^-$
+        - $HOCH_2COO^-$
+      explanation: 'Z zasadą reaguje grupa karboksylowa, a grupa $-NH_2$ zostaje bez zmian.'
+
+tasks:
+  - id: amines-amino-acids-01
+    level: 1
+    question: Który wzór ma metyloamina?
+    answer: $CH_3NH_2$
+    wrong:
+      - $CH_3NO_2$
+      - $CH_3CONH_2$
+      - $NH_4Cl$
+    explanation: To cząsteczka amoniaku, w której grupa $CH_3$ zastąpiła jeden atom wodoru.
+
+  - id: amines-amino-acids-23
+    level: 2
+    question: 'Metyloamina świetnie rozpuszcza się w wodzie, a etan o podobnej masie cząsteczkowej prawie wcale. Dlaczego?'
+    answer: 'Metyloamina tworzy z wodą wiązania wodorowe'
+    wrong:
+      - 'Metyloamina ma cząsteczki niepolarne'
+      - 'Etan reaguje z wodą i wytrąca się'
+      - 'Etan ma dużo większą gęstość niż woda'
+    explanation: 'Grupa $-NH_2$ tworzy wiązania wodorowe z wodą. Cząsteczki etanu są niepolarne, więc woda ich nie przyciąga.'
+
+  - id: amines-amino-acids-03
+    level: 3
+    question: Jaka jest rzędowość aminy $CH_3CH(NH_2)CH_3$?
+    answer: pierwsza, bo azot łączy się z jednym atomem węgla
+    wrong:
+      - druga, bo grupa aminowa jest przy drugim atomie węgla
+      - druga, bo azot łączy się z dwoma atomami wodoru
+      - trzecia, bo cząsteczka ma trzy atomy węgla
+    explanation: W aminach patrzysz na atom azotu, a nie na atom węgla. Położenie grupy w łańcuchu nie ma znaczenia.
+
+  - id: amines-amino-acids-04
+    level: 1
+    question: Czym budowa aniliny (fenyloaminy) różni się od budowy metyloaminy?
+    answer: Azot łączy się z pierścieniem benzenowym
+    wrong:
+      - Azot łączy się z grupą hydroksylową
+      - W cząsteczce są dwie grupy aminowe
+      - Azot nie ma wolnej pary elektronowej
+    explanation: Anilina to $C_6H_5NH_2$, a metyloamina $CH_3NH_2$. Obie mają jedną grupę $-NH_2$ i są zasadami.
+
+  - id: amines-amino-acids-05
+    level: 2
+    question: Co sprawia, że aminy mają właściwości zasadowe?
+    answer: wolna para elektronowa atomu azotu
+    wrong:
+      - obecność grupy hydroksylowej w cząsteczce
+      - łatwe oddawanie jonów wodoru przez azot
+      - wiązanie podwójne między azotem i węglem
+    explanation: Dzięki tej parze azot przyłącza jon $H^+$, tak samo jak w amoniaku. W aminie nie ma grupy $-OH$.
+
+  - id: amines-amino-acids-06
+    level: 1
+    question: Ile wolnych par elektronowych ma atom azotu w cząsteczce metyloaminy?
+    answer: '1'
+    wrong:
+      - '0'
+      - '2'
+      - '3'
+    explanation: Azot ma 5 elektronów walencyjnych. Trzy tworzą wiązania, a dwa zostają jako jedna wolna para.
+
+  - id: amines-amino-acids-07
+    level: 2
+    question: Co powstaje, gdy metyloamina reaguje z wodą? $CH_3NH_2 + H_2O \rightleftarrows$
+    answer: $CH_3NH_3^+ + OH^-$
+    wrong:
+      - $CH_3NH^- + H_3O^+$
+      - $CH_3OH + NH_3$
+      - $CH_3NH_3^+ + H_3O^+$
+    explanation: Amina zabiera wodzie jon $H^+$, więc zostają jony $OH^-$. Dlatego odczyn jest zasadowy.
+
+  - id: amines-amino-acids-08
+    level: 2
+    question: Jaki wzór ma produkt reakcji metyloaminy z kwasem solnym?
+    answer: $CH_3NH_3Cl$
+    wrong:
+      - $CH_3NHCl$
+      - $CH_2ClNH_2$
+      - $CH_3Cl$
+    explanation: 'Amina przyłącza całe $HCl$, tak jak amoniak: $CH_3NH_2 + HCl \rightarrow CH_3NH_3Cl$. To chlorek metyloamoniowy.'
+
+  - id: amines-amino-acids-09
+    level: 3
+    question: Anilina tworzy w wodzie oleiste krople. Po dodaniu kwasu solnego krople znikają. Dlaczego?
+    answer: Powstaje rozpuszczalna w wodzie sól aniliny
+    wrong:
+      - Kwas utlenia anilinę do rozpuszczalnego fenolu
+      - Kwas odrywa grupę aminową od pierścienia
+      - Powstaje rozpuszczalny w wodzie benzen
+    explanation: $C_6H_5NH_2 + HCl \rightarrow C_6H_5NH_3Cl$. Chlorek fenyloamoniowy ma budowę jonową. Benzen nie rozpuszcza się w wodzie.
+
+  - id: amines-amino-acids-10
+    level: 1
+    question: Do roztworu metyloaminy dodano fenoloftaleinę. Jaki kolor zobaczysz?
+    answer: malinowy
+    wrong:
+      - żółty
+      - niebieski
+      - brak koloru
+    explanation: Roztwór jest zasadowy, bo zawiera jony $OH^-$. W kwasie i w wodzie fenoloftaleina jest bezbarwna.
+
+  - id: amines-amino-acids-11
+    level: 2
+    question: Zapach ryb pochodzi od amin. Dlaczego sok z cytryny go osłabia?
+    answer: Kwas zmienia lotne aminy w nielotne sole
+    wrong:
+      - Kwas utlenia aminy do pachnących estrów
+      - Kwas wiąże aminy w długie łańcuchy białek
+      - Kwas rozkłada aminy na azot i wodór
+    explanation: Aminy są zasadami, więc kwas cytrynowy tworzy z nimi sole, które nie parują.
+
+  - id: amines-amino-acids-12
+    level: 1
+    question: Który wzór ogólny mają $\alpha$-aminokwasy?
+    answer: $RCH(NH_2)COOH$
+    wrong:
+      - $RCH(OH)COOH$
+      - $RCH(NH_2)CHO$
+      - $RCH_2CONH_2$
+    explanation: Grupa aminowa i karboksylowa są przy tym samym atomie węgla. Wzór z $-OH$ ma hydroksykwas.
+
+  - id: amines-amino-acids-13
+    level: 2
+    question: Który związek jest $\alpha$-aminokwasem?
+    answer: $CH_3CH(NH_2)COOH$
+    wrong:
+      - $H_2NCH_2CH_2COOH$
+      - $CH_3CH(OH)COOH$
+      - $CH_3CH_2CONH_2$
+    explanation: To alanina. W $H_2NCH_2CH_2COOH$ grupa aminowa jest o jeden atom węgla za daleko od karboksylowej.
+
+  - id: amines-amino-acids-14
+    level: 1
+    question: Glicyna reaguje i z kwasem solnym, i z $NaOH$. Dlaczego?
+    answer: Ma grupę zasadową i kwasową
+    wrong:
+      - Ma dwie grupy karboksylowe
+      - Jest solą kwasu i zasady
+      - Ma grupę hydroksylową i aminową
+    explanation: Grupa $-NH_2$ przyłącza $H^+$, a grupa $-COOH$ go oddaje. Aminokwasy są więc amfoteryczne.
+
+  - id: amines-amino-acids-15
+    level: 2
+    question: Jaki wzór ma jon obojnaczy glicyny?
+    answer: ${}^+H_3NCH_2COO^-$
+    wrong:
+      - $H_2NCH_2COO^-$
+      - ${}^+H_3NCH_2COOH$
+      - ${}^-HNCH_2COOH$
+    explanation: Jon $H^+$ przechodzi z grupy $-COOH$ do $-NH_2$. Oba ładunki są w jednej cząsteczce i się równoważą.
+
+  - id: amines-amino-acids-16
+    level: 3
+    question: Glicyna ma małą cząsteczkę, a jest ciałem stałym o wysokiej temperaturze topnienia. Dlaczego?
+    answer: Występuje w postaci jonów obojnaczych
+    wrong:
+      - Ma cząsteczki całkowicie niepolarne
+      - Tworzy długie łańcuchy połączone kowalencyjnie
+      - Zawiera kationy metalu, jak każda sól
+    explanation: Przeciwne ładunki sąsiednich jonów mocno się przyciągają, podobnie jak w kryształach soli.
+
+  - id: amines-amino-acids-17
+    level: 1
+    question: Który fragment to wiązanie peptydowe?
+    answer: $-CO-NH-$
+    wrong:
+      - $-CO-O-$
+      - $-CH_2-NH-$
+      - $-CH_2-O-$
+    explanation: Powstaje z grupy karboksylowej i aminowej po odejściu wody. $-CO-O-$ to wiązanie estrowe.
+
+  - id: amines-amino-acids-18
+    level: 3
+    question: W roztworze są tylko glicyna i alanina. Ile różnych dipeptydów może z nich powstać?
+    answer: '4'
+    wrong:
+      - '1'
+      - '2'
+      - '3'
+    explanation: Gly-Gly, Ala-Ala, Gly-Ala i Ala-Gly. Dwa ostatnie różnią się tym, która grupa aminowa zostaje wolna.
+
+  - id: amines-amino-acids-19
+    level: 2
+    question: Czy dipeptydy Gly-Ala i Ala-Gly to ten sam związek?
+    answer: Nie, bo mają inną kolejność aminokwasów
+    wrong:
+      - Nie, bo mają inny wzór sumaryczny
+      - Tak, bo mają taki sam wzór sumaryczny
+      - Tak, bo to zapis od drugiego końca
+    explanation: To izomery. W Gly-Ala wolną grupę $-NH_2$ ma glicyna, a w Ala-Gly alanina.
+
+  - id: amines-amino-acids-20
+    level: 2
+    question: Peptyd $H_2NCH_2CONHCH(CH_3)COOH$ poddano hydrolizie. Co powstało?
+    answer: glicyna i alanina
+    wrong:
+      - tylko glicyna
+      - glicyna i kwas propanowy
+      - amoniak i alanina
+    explanation: Woda rozrywa wiązanie $-CO-NH-$ i odtwarza grupy $-COOH$ i $-NH_2$. Prawa część ma w łańcuchu grupę $CH_3$, więc to alanina.
+
+  - id: amines-amino-acids-21
+    level: 2
+    question: 'Które wiązanie pęka podczas hydrolizy tego dipeptydu?'
+    figure:
+      alt: 'Dipeptyd: H2N, wiązanie A, CH z grupą CH3, wiązanie B, C z podwójnie związanym O, wiązanie C, NH, wiązanie D, CH2, COOH'
+      box: [0, 0, 300, 110]
+      draw:
+        - { line: [[20.5, 55], [52, 55]] }
+        - { line: [[66, 45], [66, 20]] }
+        - { line: [[80, 55], [107.5, 55]] }
+        - { line: [[113.2, 65], [113.2, 90]] }
+        - { line: [[118.8, 65], [118.8, 90]] }
+        - { line: [[124.5, 55], [150, 55]] }
+        - { line: [[178, 55], [199, 55]] }
+        - { line: [[233, 55], [255.5, 55]] }
+        - { text: [3.5, 55], is: 'H₂N' }
+        - { text: [66, 55], is: 'CH' }
+        - { text: [66, 10], is: 'CH₃' }
+        - { text: [116, 55], is: 'C' }
+        - { text: [116, 100], is: 'O' }
+        - { text: [164, 55], is: 'NH' }
+        - { text: [216, 55], is: 'CH₂' }
+        - { text: [280.5, 55], is: 'COOH' }
+        - { text: [37, 74], is: 'A' }
+        - { text: [93, 74], is: 'B' }
+        - { text: [138, 74], is: 'C' }
+        - { text: [189, 74], is: 'D' }
+    answer: 'wiązanie C'
+    wrong: ['wiązanie A', 'wiązanie B', 'wiązanie D']
+    explanation: 'Pęka wiązanie peptydowe, czyli to między $C=O$ i $NH$. Powstają alanina i glicyna.'
+
+  - id: amines-amino-acids-22
+    level: 1
+    question: 'Jaka jest rzędowość tej aminy?'
+    figure:
+      alt: 'Wzór: CH3, CH z dołączoną drugą grupą CH3, dalej NH i CH3'
+      box: [0, 0, 300, 75]
+      draw:
+        - { line: [[67, 15], [101, 15]] }
+        - { line: [[115, 25], [115, 50]] }
+        - { line: [[129, 15], [166, 15]] }
+        - { line: [[194, 15], [228, 15]] }
+        - { text: [50, 15], is: 'CH₃' }
+        - { text: [115, 15], is: 'CH' }
+        - { text: [115, 60], is: 'CH₃' }
+        - { text: [180, 15], is: 'NH' }
+        - { text: [245, 15], is: 'CH₃' }
+    answer: 'drugorzędowa'
+    wrong: ['pierwszorzędowa', 'trzeciorzędowa', 'czwartorzędowa']
+    explanation: 'Liczysz grupy węglowe przy atomie azotu, a są dwie. Rzędowość atomu węgla obok azotu nie ma tu znaczenia.'
+
+  - id: amines-amino-acids-24
+    level: 3
+    question: 'Benzokaina to ester z grupą $-NH_2$ przy pierścieniu, słabo rozpuszczalny w wodzie. Dlaczego rozpuszcza się w kwasie solnym?'
+    answer: 'grupa $-NH_2$ przyłącza $H^+$ i powstaje jon'
+    wrong: ['grupa $-NH_2$ oddaje $H^+$ i powstaje jon', 'pierścień przyłącza chlor i staje się polarny', 'kwas natychmiast utlenia grupę estrową']
+    explanation: 'Grupa aminowa ma właściwości zasadowe. Powstaje chlorowodorek, czyli sól, a sole zwykle dobrze się rozpuszczają.'
+
+generators:
+  - id: peptide-hydrolysis-water
+    params:
+      n:
+        - 3
+        - 60
+    compute:
+      x: n - 1
+    question: 'Liczba reszt aminokwasowych w peptydzie o prostym łańcuchu: **<n>**. Ile cząsteczek wody potrzeba do jego całkowitej hydrolizy?'
+    answer: x
+    wrong:
+      - n
+      - n + 1
+      - 2*n
+      - n - 2
+    option: <value>
+    explanation: 'Wiązań peptydowych jest o jedno mniej niż reszt, a każde zużywa jedną cząsteczkę wody: $<n> - 1 = <x>$.'
+
+  - id: glycine-peptide-mass
+    params:
+      n:
+        - 2
+        - 20
+    compute:
+      a: 75*n
+      w: n - 1
+      M: 57*n + 18
+    question: 'Peptyd o prostym łańcuchu powstał z samej glicyny (75 u). Liczba użytych cząsteczek glicyny: **<n>**. Jaką masę ma cząsteczka peptydu (woda: 18 u)?'
+    answer: M
+    wrong:
+      - 75*n
+      - 57*n
+      - 75*n - 18
+      - 57*n + 36
+      - 75*n + 18
+    option: <value> u
+    explanation: 'Cząsteczek wody odchodzi o jedną mniej, niż jest reszt: $<n> \cdot 75 - <w> \cdot 18 = <M>$ u.'

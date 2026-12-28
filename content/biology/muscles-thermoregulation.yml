@@ -1,0 +1,266 @@
+title: Poruszanie się i skóra
+description: Tkanki, włókna mięśniowe, stawy, doping, skóra i termoregulacja.
+icon: 🏋️
+
+examples:
+  - title: Jak działa termoregulacja
+    for: [muscles-thermoregulation-17, muscles-thermoregulation-19, muscles-thermoregulation-sweat-cooling]
+    problem: 'Temperatura ciała biegacza wzrosła do 38 °C. Co zrobi jego organizm?'
+    steps:
+      - 'Receptory temperatury przekazują informację do podwzgórza.'
+      - 'Podwzgórze porównuje ją z wartością prawidłową, około 37 °C.'
+      - 'Naczynia w skórze się rozszerzają i rośnie wydzielanie potu, więc ciało traci więcej ciepła.'
+    try:
+      problem: 'Pływaczka wyszła z zimnej wody, a temperatura jej ciała spadła do 36 °C. Co się stanie?'
+      steps:
+        - 'Podwzgórze wykrywa zbyt niską temperaturę.'
+        - 'Organizm ogranicza straty ciepła i zwiększa jego wytwarzanie: naczynia w skórze się zwężają, a mięśnie $\boxed{?}$'
+      answer: drżą
+      wrong: [wiotczeją, zużywają mniej ATP, wydzielają pot]
+      explanation: Drżenie to szybkie skurcze, przy których dużo energii zamienia się w ciepło.
+
+tasks:
+  - id: muscles-thermoregulation-01
+    level: 2
+    question: Pod mikroskopem widać długie włókna z wieloma jądrami i poprzecznym prążkowaniem. Skąd pochodzi ta tkanka?
+    answer: z mięśnia dwugłowego ramienia
+    wrong:
+      - ze ściany jelita cienkiego
+      - ze ściany lewej komory serca
+      - ze ścięgna Achillesa
+    explanation: To mięsień szkieletowy. Serce też jest prążkowane, ale jego rozgałęzione komórki mają zwykle jedno lub dwa jądra.
+
+  - id: muscles-thermoregulation-02
+    level: 1
+    question: Tkanka ma dużo substancji międzykomórkowej z kolagenem i solami wapnia, a komórki leżą w jamkach. Która to tkanka?
+    answer: kostna
+    wrong:
+      - chrzęstna
+      - nabłonkowa
+      - mięśniowa gładka
+    explanation: Sole wapnia dają twardość, a kolagen elastyczność. Chrząstka też ma komórki w jamkach, ale nie jest wysycona wapniem.
+
+  - id: muscles-thermoregulation-03
+    level: 2
+    question: Skręcona kostka goi się długo, bo uszkodzone jest więzadło. Dlaczego więzadła i ścięgna regenerują się wolniej niż mięśnie?
+    answer: Mają mało naczyń krwionośnych
+    wrong:
+      - Nie zawierają żywych komórek
+      - Są zbudowane głównie z keratyny
+      - Stale wydzielają maź stawową
+    explanation: Naczynia dostarczają tlen i składniki do naprawy. Ścięgna i więzadła są zbudowane głównie z kolagenu i słabo ukrwione.
+
+  - id: muscles-thermoregulation-04
+    level: 1
+    question: Które połączenie kości nie pozwala na ruch i dobrze chroni mózg?
+    answer: szew czaszki
+    wrong:
+      - staw biodrowy
+      - krążek międzykręgowy
+      - spojenie łonowe
+    explanation: Szwy łączą kości czaszki na sztywno. Krążki i spojenie są chrzęstne i pozwalają na niewielki ruch.
+
+  - id: muscles-thermoregulation-05
+    level: 2
+    question: U starszej osoby chrząstka w stawie kolanowym mocno się starła. Co boleśnie się przy tym zmienia?
+    answer: Końce kości ocierają się o siebie
+    wrong:
+      - Mięśnie uda tracą połączenie z nerwami
+      - Kości łączą się trwałym szwem
+      - Więzadła zamieniają się w ścięgna
+    explanation: Chrząstka i maź stawowa zmniejszają tarcie. Pomaga ruch bez przeciążeń i prawidłowa masa ciała.
+
+  - id: muscles-thermoregulation-06
+    level: 2
+    question: Co dzieje się w kurczącym się włóknie mięśniowym?
+    answer: Włókna aktyny wsuwają się między włókna miozyny
+    wrong:
+      - Włókna aktyny i miozyny skracają się o połowę
+      - Włókna aktyny zamieniają się w miozynę
+      - Włókna miozyny rozpadają się na aminokwasy
+    explanation: Długość samych filamentów się nie zmienia, zmienia się ich ułożenie. Ruch wymaga ATP i jonów wapnia.
+
+  - id: muscles-thermoregulation-07
+    level: 3
+    question: Kilka godzin po śmierci mięśnie sztywnieją. Jak to wyjaśnić?
+    answer: Bez ATP miozyna nie odłącza się od aktyny
+    wrong:
+      - Bez ATP miozyna odłącza się od aktyny
+      - Mięśnie wciąż dostają impulsy z rdzenia
+      - Mleczan zamienia się w ATP i napina mięśnie
+    explanation: ATP jest potrzebny nie tylko do skurczu, ale i do rozluźnienia. Stężenie ustępuje, gdy białka zaczynają się rozkładać.
+
+  - id: muscles-thermoregulation-08
+    level: 3
+    question: |-
+      Porównano włókna mięśni nóg:
+      maratonka: 80% wolnych, 20% szybkich
+      sprinterka: 30% wolnych, 70% szybkich
+
+      Czego spodziewasz się w mięśniach maratonki?
+    answer: więcej mitochondriów i mioglobiny
+    wrong:
+      - więcej mleczanu już w spoczynku
+      - mniej naczyń włosowatych
+      - mniejszej zależności od tlenu
+    explanation: Włókna wolne pracują długo i czerpią energię z oddychania tlenowego. Szybkie dają dużą siłę, ale łatwo się męczą.
+
+  - id: muscles-thermoregulation-09
+    level: 1
+    question: Podnosisz się na palcach. Który mięsień się wtedy kurczy?
+    answer: trójgłowy łydki
+    wrong:
+      - piszczelowy przedni
+      - czworogłowy uda
+      - dwugłowy uda
+    explanation: Mięsień łydki przez ścięgno Achillesa unosi piętę. Mięsień piszczelowy przedni działa odwrotnie i zadziera stopę.
+
+  - id: muscles-thermoregulation-10
+    level: 2
+    question: Po 6 tygodniach w gipsie obwód łydki zmalał o 3 cm. Co się stało z mięśniem?
+    answer: Jego włókna stały się cieńsze
+    wrong:
+      - Jego włókna zamieniły się w tłuszcz
+      - Jego włókna rozdzieliły się na dwa brzuśce
+      - Jego włókna wydłużyły się poza ścięgno
+    explanation: Bez pracy organizm ogranicza ilość białek w mięśniu. Rehabilitacja odbudowuje jego grubość.
+
+  - id: muscles-thermoregulation-11
+    level: 3
+    question: Młody mężczyzna bez kontroli lekarza brał sterydy anaboliczne, czyli pochodne testosteronu. Dlaczego jego jądra się zmniejszyły?
+    answer: Przysadka przestała je pobudzać
+    wrong:
+      - Steryd rozpuścił tkankę jąder
+      - Mięśnie odebrały jądrom całą krew
+      - Przysadka zaczęła je zbyt mocno pobudzać
+    explanation: Nadmiar hormonu z zewnątrz przez sprzężenie zwrotne hamuje przysadkę. Grozi to niepłodnością i chorobami serca oraz wątroby.
+
+  - id: muscles-thermoregulation-12
+    level: 2
+    question: Kolarz stosuje niedozwoloną erytropoetynę (EPO), która zwiększa liczbę krwinek czerwonych. Jakie jest główne zagrożenie?
+    answer: Gęstsza krew sprzyja zakrzepom
+    wrong:
+      - Rzadsza krew sprzyja krwotokom
+      - Krew przestaje przenosić tlen
+      - Krwinki niszczą chrząstki stawów
+    explanation: Więcej krwinek to więcej tlenu w mięśniach, ale też większa lepkość krwi. Może to wywołać udar lub zawał.
+
+  - id: muscles-thermoregulation-13
+    level: 1
+    question: Które działanie najlepiej zmniejsza ryzyko osteoporozy w starszym wieku?
+    answer: regularny ruch i dieta z wapniem
+    wrong:
+      - unikanie obciążania kości ruchem
+      - dieta bogata w sól i kawę
+      - kreatyna zamiast zwykłych posiłków
+    explanation: Obciążenie pobudza komórki budujące kość. Największą masę kości zdobywasz do około 30. roku życia.
+
+  - id: muscles-thermoregulation-14
+    level: 2
+    question: Zawodnik pyta, czy odżywka białkowa jest konieczna do rozwoju mięśni. Jego dieta dostarcza dość białka. Co odpowiesz?
+    answer: Nie, bo nadmiar białka nie buduje mięśni
+    wrong:
+      - Tak, bo tylko odżywki zawierają leucynę
+      - Tak, bo białko z posiłków nie trafia do mięśni
+      - Nie, bo mięśnie są zbudowane z cukrów
+    explanation: Nadmiar aminokwasów organizm zużywa na energię lub zamienia w tłuszcz. Mięsień rośnie dzięki treningowi i wystarczającej diecie.
+
+  - id: muscles-thermoregulation-15
+    level: 3
+    question: Osoba o ciemnej karnacji przeprowadziła się z Afryki do Norwegii. Dlaczego częściej grozi jej niedobór witaminy D niż jasnoskórym sąsiadom?
+    answer: Melanina pochłania część promieni UVB
+    wrong:
+      - Melanina zużywa witaminę D w naskórku
+      - Jej skóra nie zawiera cholesterolu
+      - Jej nerki wydalają prowitaminę D
+    explanation: Prowitamina D zmienia się w skórze pod wpływem UVB. Tego promieniowania jest na północy mało, a melanina dodatkowo je zatrzymuje.
+
+  - id: muscles-thermoregulation-16
+    level: 2
+    question: Oglądasz zdjęcia twarzy kierowcy, który 28 lat jeździł z jednym policzkiem przy oknie. Ten policzek ma dużo głębsze zmarszczki. Dlaczego?
+    answer: Promieniowanie UVA niszczy kolagen
+    wrong:
+      - Promieniowanie UVA przyspiesza powstawanie kolagenu
+      - Ciepło z okna zatyka gruczoły potowe
+      - Światło wydłuża życie komórek naskórka
+    explanation: Szyby zatrzymują większość UVB, ale przepuszczają część UVA. To promieniowanie dociera do skóry właściwej i przyspiesza starzenie.
+
+  - id: muscles-thermoregulation-17
+    level: 3
+    question: W saunie parowej (45 °C, wilgotność 100%) trudniej znieść upał niż w suchej saunie o tej samej temperaturze. Dlaczego?
+    answer: Pot nie odparowuje i nie chłodzi ciała
+    wrong:
+      - Pot odparowuje zbyt szybko i wysusza skórę
+      - Naczynia w skórze nie mogą się rozszerzyć
+      - Podwzgórze nie odbiera wilgotnego ciepła
+    explanation: Chłodzi parowanie potu, a nie samo jego wydzielanie. W powietrzu nasyconym parą pot tylko spływa.
+
+  - id: muscles-thermoregulation-18
+    level: 2
+    question: To schemat sarkomeru w rozluźnionym mięśniu. Co się skróci podczas skurczu?
+    figure:
+      alt: 'Sarkomer między dwiema pionowymi liniami. Od linii odchodzą cienkie nici A, a w środku leżą grube nici B, które częściowo na nie zachodzą. C to odległość między pionowymi liniami'
+      box: [0, 0, 300, 180]
+      draw:
+        - { line: [[25, 45], [25, 150]] }
+        - { line: [[275, 45], [275, 150]] }
+        - { line: [[25, 135], [115, 135]], tone: accent }
+        - { line: [[25, 97], [115, 97]], tone: accent }
+        - { line: [[25, 60], [115, 60]], tone: accent }
+        - { line: [[275, 135], [185, 135]], tone: accent }
+        - { line: [[275, 97], [185, 97]], tone: accent }
+        - { line: [[275, 60], [185, 60]], tone: accent }
+        - { area: [[85, 112], [215, 112], [215, 121], [85, 121]] }
+        - { area: [[85, 74], [215, 74], [215, 83], [85, 83]] }
+        - { text: [55, 152], is: A }
+        - { text: [150, 98], is: B }
+        - { line: [[135, 22], [25, 22]], arrow: true }
+        - { line: [[165, 22], [275, 22]], arrow: true }
+        - { text: [150, 22], is: C }
+    answer: tylko odległość C
+    wrong: [tylko nici A, tylko nici B, 'nici A, nici B i odległość C']
+    explanation: Nici aktyny A i miozyny B wsuwają się między siebie, ale same się nie skracają. Dlatego krótszy staje się cały sarkomer.
+
+  - id: muscles-thermoregulation-19
+    level: 2
+    question: 'Linia przerywana to temperatura, którą chce utrzymać mózg, a ciągła to temperatura ciała. Kiedy chory ma dreszcze?'
+    figure:
+      alt: 'Linia przerywana skacze z 37 do 39 °C w godzinie 2 i wraca do 37 °C w godzinie 8. Temperatura ciała rośnie od godziny 2 do 4, od 4 do 8 wynosi 39 °C, a od 8 do 10 spada do 37 °C'
+      box: [0, 36, 12, 40]
+      ratio: 0.42
+      step: [2, 1]
+      axes: [godzina, '°C']
+      draw:
+        - { line: [[0, 37], [2, 37], [2, 39.05], [8, 39.05], [8, 37], [12, 37]], dash: true }
+        - { line: [[0, 36.93], [2, 36.93], [3, 38.1], [4, 38.93], [8, 38.93], [9, 37.9], [10, 37.07], [12, 36.93]], tone: accent }
+    answer: od 2. do 4. godziny
+    wrong: [od 4. do 8. godziny, od 8. do 10. godziny, od 10. do 12. godziny]
+    explanation: Ciało jest wtedy chłodniejsze, niż chce mózg, więc mięśnie drżą i wytwarzają ciepło. Od 8. godziny jest odwrotnie i chory się poci.
+
+generators:
+  - id: muscles-thermoregulation-sweat-cooling
+    params:
+      g: [2, 30]
+    compute:
+      G: 50*g
+      Q: 120*g
+    question: 'Odparowanie 1 g potu zabiera ze skóry około 2,4 kJ ciepła. Ile ciepła odbierze skórze odparowanie **<G> g** potu?'
+    answer: Q
+    wrong: [G, Q/2, 2*Q, Q + 24, 10*Q]
+    option: <value> kJ
+    explanation: 'Mnożymy: $<G> \cdot 2{,}4 = <Q>$ kJ. Tak duże ciepło parowania ma woda dzięki wiązaniom wodorowym.'
+
+  - id: muscles-thermoregulation-muscle-heat
+    params:
+      e: [4, 40]
+      w: [4, 5]
+    compute:
+      E: 100*e
+      P: 5*w
+      W: 5*e*w
+      Q: 100*e - 5*e*w
+    question: 'Mięśnie rowerzysty zużyły **<E> kJ** energii, z czego **<P>%** zamieniło się w ruch. Ile energii rozproszyło się jako ciepło?'
+    answer: Q
+    wrong: [W, E - P, E + W, Q - W, Q + 5*e]
+    option: <value> kJ
+    explanation: 'Na ruch poszło $<P>\%$, czyli $<W>$ kJ. Reszta to ciepło: $<E> - <W> = <Q>$ kJ.'

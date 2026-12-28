@@ -1,0 +1,323 @@
+title: Gęstość i ciśnienie
+description: Gęstość, ciśnienie, siła wyporu i pływanie ciał.
+icon: 🌊
+requires:
+  - dynamics
+
+examples:
+  - title: Gęstość
+    for: [density, mass-from-density, density-pressure-graph]
+    problem: Klocek ma masę 54 g i objętość 20 cm³. Jaka jest jego gęstość?
+    steps:
+      - 'Gęstość to masa podzielona przez objętość: $\rho = \frac{m}{V}$.'
+      - $\rho = \frac{54}{20} = 2{,}7$ g/cm³. Taką gęstość ma aluminium.
+    try:
+      problem: Śruba ma masę 158 g i objętość 20 cm³. Jaka jest jej gęstość?
+      steps:
+        - $\rho = \frac{m}{V}$
+        - $\rho = \frac{158}{20} = \boxed{?}$
+      answer: 7,9 g/cm³
+      wrong:
+        - 0,79 g/cm³
+        - 138 g/cm³
+        - 79 g/cm³
+      explanation: '$158 : 20 = 7{,}9$. To gęstość żelaza.'
+
+  - title: Ciśnienie
+    for: [density-pressure-03, pressure]
+    problem: Człowiek naciska na podłogę siłą 600 N, a jego buty mają powierzchnię 0,03 m². Jakie wywiera ciśnienie?
+    steps:
+      - 'Ciśnienie to siła podzielona przez powierzchnię: $p = \frac{F}{S}$.'
+      - $p = \frac{600}{0{,}03} = 20\,000$ Pa.
+    try:
+      problem: Skrzynia naciska siłą 500 N na powierzchnię 2 m². Jakie wywiera ciśnienie?
+      steps:
+        - $p = \frac{F}{S}$
+        - $p = \frac{500}{2} = \boxed{?}$
+      answer: 250 Pa
+      wrong:
+        - 1000 Pa
+        - 502 Pa
+        - 25 Pa
+      explanation: 'Dzielimy siłę przez powierzchnię: $500 : 2 = 250$ Pa.'
+
+tasks:
+  - id: density-pressure-01
+    level: 1
+    question: Dlaczego lód pływa po wodzie?
+    answer: Ma mniejszą gęstość niż woda
+    wrong:
+      - Ma mniejszą masę niż woda
+      - Jest zimniejszy od wody
+      - Jest twardszy od wody
+    explanation: Woda po zamarznięciu zwiększa objętość, więc jej gęstość maleje.
+
+  - id: density-pressure-02
+    level: 3
+    question: 'Gęstość wody to 1 g/cm³, czyli:'
+    answer: 1000 kg/m³
+    wrong:
+      - 10 kg/m³
+      - 100 kg/m³
+      - 10 000 kg/m³
+    explanation: Metr sześcienny to milion centymetrów sześciennych, a milion gramów to 1000 kg.
+
+  - id: density-pressure-03
+    level: 1
+    question: Dlaczego na nartach nie zapadasz się w śnieg?
+    answer: Narty zmniejszają ciśnienie na śnieg
+    wrong:
+      - Narty zmniejszają ciężar całego narciarza
+      - Narty zwiększają ciśnienie na śnieg
+      - Narty zmniejszają masę
+    explanation: Ten sam ciężar rozkłada się na większą powierzchnię.
+
+  - id: density-pressure-04
+    level: 1
+    question: 'Jednostką ciśnienia jest:'
+    answer: paskal
+    wrong:
+      - niuton
+      - dżul
+      - wat
+    explanation: 1 paskal to 1 niuton na metr kwadratowy.
+
+  - id: density-pressure-05
+    level: 3
+    question: 'Siła wyporu zależy od:'
+    answer: gęstości cieczy i zanurzonej objętości
+    wrong:
+      - masy ciała i gęstości jego materiału
+      - głębokości i kształtu zbiornika
+      - wyłącznie ciężaru ciała
+    explanation: 'To prawo Archimedesa: $F = \rho \cdot g \cdot V$, gdzie $\rho$ to gęstość cieczy, a $V$ to zanurzona objętość.'
+
+  - id: density-pressure-06
+    level: 3
+    question: Czy ciśnienie wody na tej samej głębokości zależy od kształtu naczynia?
+    answer: false
+    explanation: Ciśnienie hydrostatyczne $p = \rho \cdot g \cdot h$ zależy tylko od gęstości cieczy, głębokości i $g$.
+
+  - id: density-pressure-07
+    level: 2
+    question: '1 hPa to:'
+    answer: 100 Pa
+    wrong:
+      - 10 Pa
+      - 1000 Pa
+      - 0,01 Pa
+    explanation: Przedrostek hekto oznacza sto.
+
+  - id: density-pressure-08
+    level: 2
+    question: 'Prawo Pascala wykorzystuje:'
+    answer: prasa hydrauliczna
+    wrong:
+      - barometr rtęciowy
+      - dźwignia dwustronna
+      - balon na gorące powietrze
+    explanation: Ciśnienie wywierane na ciecz rozchodzi się w niej jednakowo we wszystkich kierunkach.
+
+  - id: density-pressure-09
+    level: 2
+    question: 'Ryba wisi nieruchomo w wodzie. Siła wyporu jest:'
+    answer: równa jej ciężarowi
+    wrong:
+      - większa od jej ciężaru
+      - mniejsza od jej ciężaru
+      - równa zeru
+    explanation: Ryba spoczywa, więc siły się równoważą.
+
+  - id: density-pressure-10
+    level: 1
+    question: 'Gdy wchodzisz na wysoką górę, ciśnienie atmosferyczne:'
+    answer: maleje
+    wrong:
+      - rośnie
+      - nie zmienia się
+      - spada do zera
+    explanation: Im wyżej, tym mniej powietrza jest nad tobą.
+
+  - id: density-pressure-11
+    level: 1
+    question: Czy kilogram żelaza ma większą masę niż kilogram waty?
+    answer: false
+    explanation: Masy są równe. Żelazo ma większą gęstość, więc zajmuje mniej miejsca.
+
+  - id: density-pressure-12
+    level: 2
+    question: 'Naczynia są połączone i stoi w nich woda. W którym punkcie ciśnienie wody jest największe?'
+    figure:
+      alt: 'Naczynia połączone: szerokie po lewej i wąskie po prawej, złączone na dole. Woda w obu sięga tej samej wysokości. Punkt A jest głęboko w szerokim naczyniu, B płytko w szerokim, C najniżej w wąskim, D płytko w wąskim'
+      box: [0, 0, 30, 15]
+      draw:
+        - { area: [[2, 4], [15, 4], [15, 1], [26, 1], [26, 12], [23, 12], [23, 5.5], [18, 5.5], [18, 12], [2, 12]], tone: accent }
+        - { line: [[2, 14], [2, 4], [15, 4], [15, 1], [26, 1], [26, 14]] }
+        - { line: [[18, 14], [18, 5.5], [23, 5.5], [23, 14]] }
+        - { dot: [5, 5.5], is: 'A' }
+        - { dot: [12, 10], is: 'B' }
+        - { dot: [24.5, 2], is: 'C' }
+        - { dot: [24.5, 9.5], is: 'D' }
+    answer: 'w C'
+    wrong: ['w A', 'w B', 'w D']
+    explanation: 'Ciśnienie wody zależy tylko od głębokości, a najgłębiej pod powierzchnią jest C. Szerokość naczynia i ilość wody nie mają znaczenia.'
+
+  - id: density-pressure-13
+    level: 1
+    question: 'Kasia stoi najpierw na dwóch nogach, a potem na palcach jednej. Jak zmieniają się nacisk i ciśnienie na podłogę?'
+    answer: 'nacisk jest ten sam, ciśnienie rośnie'
+    wrong: ['nacisk rośnie, ciśnienie jest to samo', 'nacisk i ciśnienie rosną tak samo', 'nacisk maleje, ciśnienie rośnie']
+    explanation: 'Nacisk to ciężar Kasi, który się nie zmienia. Ta sama siła działa na mniejszą powierzchnię, więc ciśnienie jest większe.'
+
+  - id: density-pressure-14
+    level: 2
+    question: 'Skrzynia ma krawędzie $a$, $2a$ i $4a$. Stojąc na najmniejszej ścianie, wywiera ciśnienie 8 kPa. Jakie wywrze na największej?'
+    answer: '2 kPa'
+    wrong: ['1 kPa', '4 kPa', '32 kPa']
+    explanation: 'Najmniejsza ściana ma pole $2a^2$, a największa $8a^2$, czyli 4 razy większe. Przy tym samym ciężarze ciśnienie jest 4 razy mniejsze.'
+
+  - id: density-pressure-15
+    level: 2
+    question: 'Drewniany klocek o masie 200 g pływa w oleju. Jaka siła wyporu na niego działa? Przyjmij $g = 10$ N/kg.'
+    answer: '2 N'
+    wrong: ['0,2 N', '1,6 N', '20 N']
+    explanation: 'Klocek pływa, więc siła wyporu równoważy ciężar: $0{,}2 \cdot 10 = 2$ N. Gęstość oleju wpływa tylko na głębokość zanurzenia.'
+
+  - id: density-pressure-16
+    level: 2
+    question: 'Klocek pływa w wodzie zanurzony do połowy. Jaką ma gęstość?'
+    answer: '500 kg/m³'
+    wrong: ['250 kg/m³', '1000 kg/m³', '2000 kg/m³']
+    explanation: 'Woda wyparta przez połowę klocka waży tyle, co cały klocek. Jego gęstość jest więc połową gęstości wody.'
+
+  - id: density-pressure-17
+    level: 2
+    question: 'Rtęć ma gęstość 13,6 g/cm³, srebro 10,5 g/cm³, ołów 11,3 g/cm³, a złoto 19,3 g/cm³. Które kulki zatoną w rtęci?'
+    answer: 'tylko złota'
+    wrong: ['tylko srebrna', 'złota i ołowiana', 'wszystkie trzy']
+    explanation: 'Tonie ciało o gęstości większej od cieczy. Większą od 13,6 g/cm³ ma tylko złoto.'
+
+  - id: density-pressure-18
+    level: 3
+    question: 'Waga z naczyniem i 25 cm³ cieczy pokazuje 80 g, a po dolaniu jeszcze 20 cm³ pokazuje 96 g. Jaką masę ma puste naczynie?'
+    answer: '60 g'
+    wrong: ['20 g', '40 g', '64 g']
+    explanation: '20 cm³ cieczy ma 16 g, więc gęstość to 0,8 g/cm³. Pierwsze 25 cm³ ma $25 \cdot 0{,}8 = 20$ g, a naczynie $80 - 20 = 60$ g.'
+
+  - id: density-pressure-19
+    level: 2
+    question: 'W prasie hydraulicznej mały tłok ma pole 10 cm², a duży 200 cm². Naciskasz mały siłą 50 N. Jaka siła działa na duży?'
+    answer: '1000 N'
+    wrong: ['50 N', '250 N', '2,5 N']
+    explanation: 'Ciśnienie jest wszędzie takie samo, a pole 20 razy większe, więc siła też: $20 \cdot 50 = 1000$ N.'
+
+  - id: density-pressure-20
+    level: 2
+    question: 'Na jakiej głębokości ciśnienie samej wody jest równe ciśnieniu atmosferycznemu, 1000 hPa? Przyjmij $g = 10$ N/kg.'
+    answer: '10 m'
+    wrong: ['1 m', '5 m', '100 m']
+    explanation: '$h = \frac{p}{dg} = \frac{100\,000}{1000 \cdot 10} = 10$ m. 1000 hPa to 100 000 Pa.'
+
+  - id: density-pressure-21
+    level: 2
+    question: 'Chcesz wyznaczyć gęstość metalowego sześcianu. Który zestaw **nie** wystarczy?'
+    answer: 'linijka i menzurka z wodą'
+    wrong: ['waga i linijka', 'waga i menzurka z wodą', 'siłomierz i linijka']
+    explanation: 'Potrzebne są masa i objętość. Linijka i menzurka dają dwa razy objętość, a masy nie zmierzy żadna. Siłomierz mierzy ciężar, z którego policzysz masę.'
+
+generators:
+  - id: density
+    params: { d: [ 2, 12 ], V: [ 2, 20 ] }
+    compute: { m: d*V }
+    question: Bryłka ma masę **<m> g** i objętość **<V> cm³**. Jaka jest jej gęstość?
+    answer: d
+    wrong: [ m - V, d + 1, d - 1, d + 2 ]
+    option: <value> g/cm³
+    explanation: $\rho = \frac{m}{V} = \frac{<m>}{<V>} = <d>$ g/cm³
+
+  - id: mass-from-density
+    params: { d: [ 2, 12 ], V: [ 3, 20 ] }
+    compute: { m: d*V }
+    question: Metal ma gęstość **<d> g/cm³**. Jaką masę ma **<V> cm³** tego metalu?
+    answer: m
+    wrong: [ d + V, m + d, m + V, m + 10, m + 1 ]
+    option: <value> g
+    explanation: $m = \rho \cdot V = <d> \cdot <V> = <m>$ g
+
+  - id: pressure
+    params: { p: [ 10, 90 ], S: [ 2, 8 ] }
+    compute: { F: p*S }
+    question: Siła **<F> N** naciska na powierzchnię **<S> m²**. Jakie wywiera ciśnienie?
+    answer: p
+    wrong: [ F - S, F*S, p + 10, p - 5 ]
+    option: <value> Pa
+    explanation: $p = \frac{F}{S} = \frac{<F>}{<S>} = <p>$ Pa
+
+  - id: hydrostatic-pressure
+    params: { h: [ 1, 20 ] }
+    compute: { p: 10*h }
+    question: Jakie ciśnienie wywiera sama woda na głębokości **<h> m**? Przyjmij gęstość 1000 kg/m³ i $g = 10$ N/kg.
+    answer: p
+    wrong: [ h, 100*h, p + 10, 5*h ]
+    option: <value> kPa
+    explanation: $p = \rho \cdot g \cdot h = 1000 \cdot 10 \cdot <h>$ Pa, czyli $<p>$ kPa
+
+  - id: density-pressure-graph
+    params: { d: [2, 20] }
+    compute: { m: 4*d }
+    question: 'Wykres pokazuje masę kawałków metalu o różnej objętości. Jaka jest gęstość tego metalu?'
+    figure:
+      alt: 'Wykres masy od objętości to prosta od zera. Dla objętości 4 cm³ masa wynosi <m> g'
+      box: [0, 0, 10, 10*d]
+      ratio: 0.48
+      step: [2, 2*d]
+      axes: ['V [cm³]', 'm [g]']
+      draw:
+        - { line: [[0, 0], [10, 10*d]], tone: accent }
+        - { dot: [4, m], tone: accent }
+    answer: d
+    wrong: [m, 2*d, d + 4, 10*d, d + 1]
+    option: '<value> g/cm³'
+    explanation: 'Gęstość to masa podzielona przez objętość: $<m> : 4 = <d>$ g/cm³.'
+
+  - id: density-pressure-depth
+    params: { a: [5, 9], b: [1, 4] }
+    compute: { h: a - b, p: 10*(a - b) }
+    question: 'Jakie ciśnienie wywiera woda w P? Oś to wysokość nad dnem, a 1 m wody daje 10 kPa.'
+    figure:
+      alt: 'Zbiornik z wodą i osią wysokości nad dnem. Powierzchnia wody jest na wysokości <a> m, a punkt P na wysokości <b> m'
+      box: [0, 0, 10, 10]
+      ratio: 0.5
+      step: [0, 1]
+      axes: ['', 'h [m]']
+      draw:
+        - { area: [[1, 0], [9, 0], [9, a], [1, a]], tone: accent }
+        - { line: [[1, 9.5], [1, 0], [9, 0], [9, 9.5]] }
+        - { dot: [5, b], is: 'P' }
+    answer: p
+    wrong: [10*a, 10*b, 10*(a + b), a - b, p + 10]
+    option: '<value> kPa'
+    explanation: 'Liczy się głębokość pod powierzchnią, a nie wysokość nad dnem: $<a> - <b> = <h>$ m. Daje to <p> kPa.'
+
+  - id: density-pressure-cylinder
+    params: { x: [2, 5], y: [1, 3] }
+    compute: { a: 10*x, b: 10*y, c: 10*(x + y) }
+    question: 'Do menzurki z wodą wrzucono kamień. Rysunek pokazuje ją przed wrzuceniem i po nim. Jaką objętość ma kamień?'
+    figure:
+      alt: 'Menzurka z podziałką. Przed wrzuceniem kamienia woda sięga <a> cm³, a po wrzuceniu <c> cm³'
+      box: [0, 0, 10, 100]
+      ratio: 0.5
+      step: [0, 10]
+      axes: ['', 'V [cm³]']
+      draw:
+        - { area: [[1, 0], [4, 0], [4, a], [1, a]], tone: accent }
+        - { line: [[1, 100], [1, 0], [4, 0], [4, 100]] }
+        - { area: [[6, 0], [9, 0], [9, c], [6, c]], tone: accent }
+        - { line: [[6, 100], [6, 0], [9, 0], [9, 100]] }
+        - { area: [[7, 0], [8, 0], [8.2, 8], [7.4, 12], [6.8, 7]] }
+        - { text: [2.5, 92], is: 'przed' }
+        - { text: [7.5, 92], is: 'po' }
+    answer: b
+    wrong: [a, c, a + c, b + 10, b + 5]
+    option: '<value> cm³'
+    explanation: 'Kamień podniósł poziom wody o swoją objętość: $<c> - <a> = <b>$ cm³.'

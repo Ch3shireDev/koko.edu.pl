@@ -1,0 +1,369 @@
+title: Izomeria i mechanizmy reakcji
+description: Izomeria cis-trans i optyczna, rodniki, elektrofile i nukleofile.
+icon: 🪞
+requires: [organic-intro, molecular-shapes]
+
+examples:
+  - title: Szukanie asymetrycznego atomu węgla
+    for: [isomerism-mechanisms-02, isomerism-mechanisms-03, isomerism-mechanisms-05, isomerism-mechanisms-16]
+    problem: 'Czy kwas mlekowy $CH_3CH(OH)COOH$ jest chiralny?'
+    steps:
+      - 'Szukamy atomu węgla z czterema różnymi podstawnikami.'
+      - 'Pierwszy węgiel ma trzy atomy H, a ostatni wiązanie podwójne z tlenem. Oba odpadają.'
+      - 'Środkowy ma $H$, $OH$, $CH_3$ i $COOH$, czyli cztery różne. Kwas jest chiralny.'
+    try:
+      problem: 'Który atom węgla w 2-bromobutanie $CH_3CHBrCH_2CH_3$ jest asymetryczny?'
+      steps:
+        - 'Atomy nr 1, 3 i 4 mają po co najmniej dwa atomy H.'
+        - 'Podstawniki $H$, $Br$, $CH_3$ i $CH_2CH_3$ ma atom nr $\boxed{?}$'
+      answer: '2'
+      wrong: ['1', '3', '4']
+      explanation: 'Dwa takie same podstawniki wykluczają asymetrię. Grupy $CH_3$ i $CH_2CH_3$ są różne, choć obie są alkilowe.'
+
+  - title: Kiedy istnieją izomery cis i trans
+    for: [isomerism-mechanisms-01, isomerism-mechanisms-15, isomerism-mechanisms-19, isomerism-mechanisms-22]
+    problem: 'Czy but-2-en $CH_3CH{=}CHCH_3$ ma izomery cis i trans?'
+    steps:
+      - 'Sprawdzamy oba atomy węgla przy wiązaniu podwójnym. Każdy musi mieć dwa różne podstawniki.'
+      - 'Lewy ma $H$ i $CH_3$, prawy też $H$ i $CH_3$. Warunek jest spełniony.'
+      - 'W cis grupy $CH_3$ są po tej samej stronie, w trans po przeciwnych.'
+    try:
+      problem: 'Który z alkenów ma izomery cis i trans?'
+      steps:
+        - 'W pent-1-enie, 2-metylopropenie i 2-metylobut-2-enie jeden z atomów przy C=C ma dwa takie same podstawniki.'
+        - 'Warunek spełnia $\boxed{?}$'
+      answer: pent-2-en
+      wrong: [pent-1-en, 2-metylopropen, 2-metylobut-2-en]
+      explanation: 'W $CH_3CH{=}CHCH_2CH_3$ każdy atom przy wiązaniu podwójnym ma wodór i grupę alkilową.'
+
+tasks:
+  - id: isomerism-mechanisms-01
+    level: 1
+    question: Który związek ma izomery cis i trans?
+    answer: 1,2-dichloroeten
+    wrong: ['1,1-dichloroeten', 'chloroeten', '1,1,2-trichloroeten']
+    explanation: 'Każdy atom węgla przy C=C musi mieć dwa różne podstawniki. W pozostałych jeden z nich ma dwa takie same.'
+
+  - id: isomerism-mechanisms-02
+    level: 1
+    question: Który związek jest chiralny?
+    answer: '$CH_3CH(NH_2)COOH$'
+    wrong: ['$CH_3CH_2COOH$', '$HOCH_2COOH$', '$CH_3CH(OH)CH_3$']
+    explanation: 'Tylko w nim jest atom węgla z czterema różnymi podstawnikami: $H$, $CH_3$, $NH_2$ i $COOH$.'
+
+  - id: isomerism-mechanisms-03
+    level: 2
+    question: 'Ile asymetrycznych atomów węgla ma $CH_2(OH)CH(OH)CH(OH)CHO$?'
+    answer: '2'
+    wrong: ['1', '3', '4']
+    explanation: 'To dwa środkowe atomy. Pierwszy ma dwa atomy H, a węgiel grupy $CHO$ ma wiązanie podwójne.'
+
+  - id: isomerism-mechanisms-26
+    level: 2
+    question: 'Cis-1,2-dichloroeten wrze w 60 °C, a trans w 48 °C. Dlaczego?'
+    answer: 'Cząsteczka cis jest polarna, a trans nie'
+    wrong:
+      - 'Cząsteczka cis ma większą masę niż trans'
+      - 'Cząsteczki cis łączą wiązania wodorowe'
+      - 'Cząsteczka trans jest polarna, a cis nie'
+    explanation: 'W izomerze trans polarne wiązania $C{-}Cl$ znoszą się. Cząsteczki cis przyciągają się mocniej, więc trudniej je rozdzielić.'
+
+  - id: isomerism-mechanisms-05
+    level: 3
+    question: 'Ile stereoizomerów ma kwas winowy $HOOC{-}CH(OH){-}CH(OH){-}COOH$?'
+    answer: '3'
+    wrong: ['1', '2', '4']
+    explanation: 'Oba centra mają takie same podstawniki, więc jedna z form ma płaszczyznę symetrii (mezo). Zostaje para enancjomerów i forma mezo.'
+
+  - id: isomerism-mechanisms-06
+    level: 1
+    question: Czym różnią się czyste enancjomery tego samego związku?
+    answer: kierunkiem skręcania światła spolaryzowanego
+    wrong: [temperaturą topnienia i temperaturą wrzenia, 'kolejnością, w jakiej połączone są atomy', gęstością i rozpuszczalnością w wodzie]
+    explanation: 'Enancjomery są jak lewa i prawa dłoń. Skręcają światło o ten sam kąt, ale w przeciwne strony, a zwykłe właściwości fizyczne mają równe.'
+
+  - id: isomerism-mechanisms-07
+    level: 2
+    question: Roztwór zawiera tyle samo obu enancjomerów. Dlaczego nie skręca światła spolaryzowanego?
+    answer: Skręcenia w lewo i w prawo się znoszą
+    wrong: [Enancjomery reagują ze sobą i znikają, Żaden enancjomer sam nie skręca światła, W mieszaninie nie ma chiralnych cząsteczek]
+    explanation: 'Taka mieszanina to racemat. Każda cząsteczka nadal jest chiralna, ale efekty się równoważą.'
+
+  - id: isomerism-mechanisms-08
+    level: 2
+    question: 'D-glukoza i D-galaktoza mają po cztery asymetryczne atomy węgla i różnią się układem tylko przy jednym z nich. Czym są względem siebie?'
+    answer: diastereoizomerami
+    wrong: [enancjomerami, izomerami konstytucyjnymi, tym samym związkiem]
+    explanation: 'Enancjomery różniłyby się układem przy wszystkich czterech centrach. Atomy są połączone w tej samej kolejności.'
+
+  - id: isomerism-mechanisms-09
+    level: 1
+    question: 'Co powstaje z cząsteczki $Cl_2$ pod wpływem światła, gdy zaczyna się chlorowanie metanu?'
+    answer: 'dwa rodniki $Cl\cdot$'
+    wrong: ['jony $Cl^+$ i $Cl^-$', 'dwa jony $Cl^-$', 'dwa jony $Cl^+$']
+    explanation: 'Wiązanie pęka równo i każdy atom zabiera jeden elektron. Rodnik ma niesparowany elektron, więc jest bardzo reaktywny.'
+
+  - id: isomerism-mechanisms-10
+    level: 2
+    question: 'Według jakiego mechanizmu $HBr$ reaguje z etenem?'
+    answer: addycji elektrofilowej
+    wrong: [addycji nukleofilowej, substytucji elektrofilowej, substytucji rodnikowej]
+    explanation: 'Wiązanie $\pi$ jest bogate w elektrony i atakuje dodatnio naładowany wodór. Nic się nie odrywa, więc to addycja.'
+
+  - id: isomerism-mechanisms-11
+    level: 2
+    question: 'Jaki to mechanizm? $CH_3CH_2Br + OH^- \rightarrow CH_3CH_2OH + Br^-$'
+    answer: substytucja nukleofilowa
+    wrong: [substytucja elektrofilowa, substytucja rodnikowa, addycja nukleofilowa]
+    explanation: 'Jon $OH^-$ ma wolną parę elektronową i atakuje częściowo dodatni atom węgla, a wypiera $Br^-$.'
+
+  - id: isomerism-mechanisms-12
+    level: 1
+    question: Która cząstka jest nukleofilem?
+    answer: '$CN^-$'
+    wrong: ['$H^+$', '$NO_2^+$', '$Br^+$']
+    explanation: 'Nukleofil ma wolną parę elektronową i szuka miejsca z niedoborem elektronów. Kationy szukają elektronów, więc są elektrofilami.'
+
+  - id: isomerism-mechanisms-13
+    level: 3
+    question: 'Eten reaguje z $Br_2$ w wodzie z dodatkiem $NaCl$. Oprócz $CH_2BrCH_2Br$ powstaje też $CH_2BrCH_2Cl$. O czym to świadczy?'
+    answer: Najpierw powstaje kation z jednym bromem
+    wrong: ['Oba atomy bromu przyłączają się naraz', 'Reakcja przebiega przez rodniki bromu', 'Jony $Cl^-$ utleniają cząsteczkę etenu']
+    explanation: 'Kation pośredni może przyłączyć dowolny anion lub cząsteczkę z wolną parą, na przykład $Br^-$, $Cl^-$ albo wodę.'
+
+  - id: isomerism-mechanisms-14
+    level: 3
+    question: 'Ile różnych izomerów konstytucyjnych może powstać, gdy jeden atom H w 2-metylobutanie $CH_3CH(CH_3)CH_2CH_3$ zastąpi chlor?'
+    answer: '4'
+    wrong: ['2', '3', '5']
+    explanation: 'Obie grupy $CH_3$ przy atomie nr 2 są równocenne. Różne miejsca to te grupy, atom nr 2, atom nr 3 i atom nr 4.'
+
+  - id: isomerism-mechanisms-15
+    level: 2
+    question: 'Ile jest alkenów o wzorze $C_4H_8$, jeśli liczysz też izomery cis i trans?'
+    answer: '4'
+    wrong: ['2', '3', '5']
+    explanation: 'But-1-en, cis-but-2-en, trans-but-2-en i 2-metylopropen. Wynik 3 pomija izomery geometryczne.'
+
+  - id: isomerism-mechanisms-16
+    level: 2
+    question: 'Który alkohol $C_4H_9OH$ ma enancjomery?'
+    answer: butan-2-ol
+    wrong: [butan-1-ol, 2-metylopropan-1-ol, 2-metylopropan-2-ol]
+    explanation: 'Atom nr 2 ma podstawniki $H$, $OH$, $CH_3$ i $C_2H_5$. W pozostałych alkoholach każdy atom węgla ma co najmniej dwa takie same.'
+
+  - id: isomerism-mechanisms-17
+    level: 3
+    question: Który alkan jest chiralny?
+    answer: 3-metyloheksan
+    wrong: [2-metyloheksan, 3-metylopentan, 3-etylopentan]
+    explanation: 'Przy atomie nr 3 są $H$, metyl, etyl i propyl. W 3-metylopentanie są tam dwie grupy etylowe.'
+
+  - id: isomerism-mechanisms-18
+    level: 2
+    question: Jeden enancjomer leku działa, a drugi nie, choć mają te same grupy funkcyjne. Dlaczego?
+    answer: Receptor w organizmie też jest chiralny
+    wrong: [Drugi enancjomer ma inną masę molową, Drugi enancjomer nie rozpuszcza się w wodzie, Receptor niszczy wszystkie obce cząsteczki]
+    explanation: 'Prawa rękawiczka pasuje tylko na prawą dłoń. Podobnie receptor zbudowany z L-aminokwasów rozróżnia enancjomery.'
+
+  - id: isomerism-mechanisms-19
+    level: 1
+    question: 'Czym różni się cis-but-2-en od trans-but-2-enu?'
+    answer: ułożeniem grup w przestrzeni
+    wrong: [położeniem wiązania podwójnego, liczbą atomów wodoru, kolejnością połączenia atomów]
+    explanation: 'Atomy są połączone tak samo, ale grupy $CH_3$ leżą po tej samej albo po przeciwnych stronach wiązania podwójnego.'
+
+  - id: isomerism-mechanisms-20
+    level: 1
+    question: Co oznaczają poziome kreski w projekcji Fischera?
+    answer: wiązania skierowane do ciebie
+    wrong: [wiązania skierowane od ciebie, wiązania leżące w płaszczyźnie kartki, wiązania podwójne między atomami]
+    explanation: 'Pionowe kreski oznaczają wiązania skierowane za kartkę. Dlatego wzoru nie wolno obracać o 90°.'
+
+  - id: isomerism-mechanisms-21
+    level: 3
+    question: 'Z but-1-enu i $HBr$ otrzymano 2-bromobutan, który ma asymetryczny atom węgla. Czy produkt skręca światło spolaryzowane?'
+    answer: nie, bo powstaje racemat
+    wrong: ['tak, bo ma asymetryczny węgiel', 'tak, bo powstaje jeden enancjomer', 'nie, bo 2-bromobutan jest achiralny']
+    explanation: 'Jon $Br^-$ atakuje płaski karbokation z obu stron z równym prawdopodobieństwem, więc enancjomerów jest po równo.'
+
+  - id: isomerism-mechanisms-22
+    level: 2
+    question: 'Który wzór przedstawia trans-but-2-en?'
+    figure:
+      alt: 'Cztery wzory z wiązaniem podwójnym C=C. A: obie grupy CH3 u góry, przy różnych atomach węgla. B: obie grupy CH3 przy prawym atomie węgla. C: jedna grupa CH3 u góry z lewej, druga u dołu z prawej. D: przy prawym atomie grupa C2H5'
+      box: [0, 0, 300, 190]
+      draw:
+        - { line: [[0, 100], [145, 100], [145, 190], [0, 190], [0, 100]] }
+        - { text: [12, 177], is: 'A' }
+        - { line: [[155, 100], [300, 100], [300, 190], [155, 190], [155, 100]] }
+        - { text: [167, 177], is: 'B' }
+        - { line: [[0, 0], [145, 0], [145, 90], [0, 90], [0, 0]] }
+        - { text: [12, 77], is: 'C' }
+        - { line: [[155, 0], [300, 0], [300, 90], [155, 90], [155, 0]] }
+        - { text: [167, 77], is: 'D' }
+        - { line: [[68.5, 146.8], [89.5, 146.8]] }
+        - { line: [[68.5, 141.2], [89.5, 141.2]] }
+        - { line: [[51.7, 153.4], [45.6, 160.3]] }
+        - { line: [[52.1, 134.3], [44.9, 125.7]] }
+        - { line: [[105.9, 153.7], [111.1, 160.3]] }
+        - { line: [[105.2, 134.4], [111.8, 125.6]] }
+        - { text: [60, 144], is: 'C' }
+        - { text: [98, 144], is: 'C' }
+        - { text: [37, 170], is: 'CH₃' }
+        - { text: [37, 116], is: 'H' }
+        - { text: [119, 170], is: 'CH₃' }
+        - { text: [119, 116], is: 'H' }
+        - { line: [[223.5, 146.8], [244.5, 146.8]] }
+        - { line: [[223.5, 141.2], [244.5, 141.2]] }
+        - { line: [[206.7, 153.4], [200.3, 160.6]] }
+        - { line: [[207.1, 134.3], [199.9, 125.7]] }
+        - { line: [[260.9, 153.7], [266.1, 160.3]] }
+        - { line: [[260.2, 134.4], [266.8, 125.6]] }
+        - { text: [215, 144], is: 'C' }
+        - { text: [253, 144], is: 'C' }
+        - { text: [192, 170], is: 'H' }
+        - { text: [192, 116], is: 'H' }
+        - { text: [274, 170], is: 'CH₃' }
+        - { text: [274, 116], is: 'CH₃' }
+        - { line: [[68.5, 46.8], [89.5, 46.8]] }
+        - { line: [[68.5, 41.2], [89.5, 41.2]] }
+        - { line: [[51.7, 53.4], [45.6, 60.3]] }
+        - { line: [[52.1, 34.3], [44.9, 25.7]] }
+        - { line: [[105.9, 53.7], [111.1, 60.3]] }
+        - { line: [[105.2, 34.4], [111.8, 25.6]] }
+        - { text: [60, 44], is: 'C' }
+        - { text: [98, 44], is: 'C' }
+        - { text: [37, 70], is: 'CH₃' }
+        - { text: [37, 16], is: 'H' }
+        - { text: [119, 70], is: 'H' }
+        - { text: [119, 16], is: 'CH₃' }
+        - { line: [[223.5, 46.8], [244.5, 46.8]] }
+        - { line: [[223.5, 41.2], [244.5, 41.2]] }
+        - { line: [[206.7, 53.4], [200.3, 60.6]] }
+        - { line: [[207.1, 34.3], [199.9, 25.7]] }
+        - { line: [[260.9, 53.7], [266.1, 60.3]] }
+        - { line: [[260.2, 34.4], [266.8, 25.6]] }
+        - { text: [215, 44], is: 'C' }
+        - { text: [253, 44], is: 'C' }
+        - { text: [192, 70], is: 'H' }
+        - { text: [192, 16], is: 'H' }
+        - { text: [274, 70], is: 'C₂H₅' }
+        - { text: [274, 16], is: 'H' }
+    answer: 'wzór C'
+    wrong: ['wzór A', 'wzór B', 'wzór D']
+    explanation: 'Grupy $CH_3$ są przy różnych atomach węgla i po przeciwnych stronach wiązania podwójnego. A to izomer cis.'
+
+  - id: isomerism-mechanisms-23
+    level: 2
+    question: 'Czym są względem siebie te dwie cząsteczki?'
+    figure:
+      alt: 'Dwa wzory w projekcji Fischera, u góry i u dołu COOH. W pierwszym grupy OH są kolejno z prawej i z lewej. W drugim z lewej i z prawej'
+      box: [0, 0, 300, 130]
+      draw:
+        - { line: [[72, 110], [72, 84]] }
+        - { line: [[42.5, 84], [72, 84]] }
+        - { line: [[72, 84], [101.5, 84]] }
+        - { line: [[72, 84], [72, 48]] }
+        - { line: [[42.5, 48], [72, 48]] }
+        - { line: [[72, 48], [101.5, 48]] }
+        - { line: [[72, 48], [72, 22]] }
+        - { text: [88.5, 120], is: 'COOH' }
+        - { text: [88.5, 12], is: 'COOH' }
+        - { text: [34, 84], is: 'H' }
+        - { text: [115.5, 84], is: 'OH' }
+        - { text: [28.5, 48], is: 'HO' }
+        - { text: [110, 48], is: 'H' }
+        - { line: [[222, 110], [222, 84]] }
+        - { line: [[192.5, 84], [222, 84]] }
+        - { line: [[222, 84], [251.5, 84]] }
+        - { line: [[222, 84], [222, 48]] }
+        - { line: [[192.5, 48], [222, 48]] }
+        - { line: [[222, 48], [251.5, 48]] }
+        - { line: [[222, 48], [222, 22]] }
+        - { text: [238.5, 120], is: 'COOH' }
+        - { text: [238.5, 12], is: 'COOH' }
+        - { text: [178.5, 84], is: 'HO' }
+        - { text: [260, 84], is: 'H' }
+        - { text: [184, 48], is: 'H' }
+        - { text: [265.5, 48], is: 'OH' }
+    answer: 'enancjomerami'
+    wrong: ['diastereoizomerami', 'tą samą cząsteczką', 'izomerami konstytucyjnymi']
+    explanation: 'Są jak przedmiot i jego odbicie w lustrze, a obrót o 180° ich nie nakłada. Przy obu atomach układ jest odwrotny.'
+
+  - id: isomerism-mechanisms-24
+    level: 3
+    question: 'Czy roztwór tego związku skręca płaszczyznę światła spolaryzowanego?'
+    figure:
+      alt: 'Wzór w projekcji Fischera. U góry i u dołu COOH, a dwie grupy OH są po prawej stronie'
+      box: [0, 0, 300, 130]
+      draw:
+        - { line: [[145, 110], [145, 84]] }
+        - { line: [[115.5, 84], [145, 84]] }
+        - { line: [[145, 84], [174.5, 84]] }
+        - { line: [[145, 84], [145, 48]] }
+        - { line: [[115.5, 48], [145, 48]] }
+        - { line: [[145, 48], [174.5, 48]] }
+        - { line: [[145, 48], [145, 22]] }
+        - { text: [161.5, 120], is: 'COOH' }
+        - { text: [161.5, 12], is: 'COOH' }
+        - { text: [107, 84], is: 'H' }
+        - { text: [188.5, 84], is: 'OH' }
+        - { text: [107, 48], is: 'H' }
+        - { text: [188.5, 48], is: 'OH' }
+    answer: 'Nie, bo połówki cząsteczki są swoimi odbiciami'
+    wrong: ['Tak, bo ma dwa asymetryczne atomy węgla', 'Nie, bo nie ma asymetrycznych atomów węgla', 'Tak, bo obie grupy $OH$ są po tej samej stronie']
+    explanation: 'To forma mezo: ma dwa asymetryczne atomy węgla i płaszczyznę symetrii między nimi. Wpływy obu połówek się znoszą.'
+
+  - id: isomerism-mechanisms-25
+    level: 2
+    question: '$HBr$ przyłącza się do alkenu i po drodze powstaje karbokation. Który punkt mu odpowiada?'
+    figure:
+      alt: 'Wykres energii z dwoma szczytami. A to pierwszy, wyższy szczyt, B dolina między szczytami, C drugi szczyt, D poziom produktów poniżej poziomu substratów'
+      box: [0, 0, 10, 10]
+      ratio: 0.55
+      axes: ['', 'energia']
+      step: [0, 0]
+      draw:
+        - { line: [[0, 3], [1.5, 3], [2.2, 4.2], [2.9, 7], [3.4, 8.2], [3.8, 8.5], [4.2, 8.1], [4.7, 6.6], [5.2, 5.7], [5.6, 5.6], [6, 6], [6.5, 7], [6.9, 7.2], [7.3, 6.8], [7.9, 4], [8.4, 1.9], [8.9, 1.5], [10, 1.5]], tone: accent }
+        - { dot: [3.8, 8.5], is: 'A' }
+        - { dot: [6.9, 7.2], is: 'C' }
+        - { dot: [9.4, 1.5], is: 'D' }
+        - { dot: [5.5, 5.6] }
+        - { text: [5.5, 4.5], is: 'B' }
+    answer: 'punkt B'
+    wrong: ['punkt A', 'punkt C', 'punkt D']
+    explanation: 'Produkt pośredni istnieje przez chwilę, więc leży w dolinie między dwoma szczytami. Szczyty A i C to stany przejściowe.'
+
+  - id: isomerism-mechanisms-27
+    level: 3
+    question: 'Redukujesz osobno propan-2-on i butan-2-on do alkoholi. W której reakcji powstanie mieszanina enancjomerów?'
+    answer: 'z butan-2-onem'
+    wrong: ['z propan-2-onem']
+    reason:
+      answer: 'w produkcie jest asymetryczny atom węgla'
+      wrong: ['w produkcie jest grupa $-OH$ i 4 atomy węgla', 'w substracie jest asymetryczny atom węgla']
+    explanation: 'W butan-2-olu atom węgla z grupą $-OH$ ma cztery różne podstawniki: $H$, $OH$, $CH_3$ i $C_2H_5$. W propan-2-olu dwie grupy są takie same.'
+
+  - id: isomerism-mechanisms-28
+    level: 2
+    question: '1,4-dimetylobenzen reaguje z bromem raz na świetle, a raz z dodatkiem żelaza. Czym różnią się te reakcje?'
+    answer: 'na świetle rodnikowa, z żelazem elektrofilowa'
+    wrong: ['na świetle elektrofilowa, z żelazem rodnikowa', 'na świetle rodnikowa, z żelazem nukleofilowa', 'na świetle addycja, z żelazem eliminacja']
+    explanation: 'Obie to substytucje. Światło wytwarza rodniki, które atakują grupę $-CH_3$, a $FeBr_3$ pomaga w ataku na pierścień.'
+
+generators:
+  - id: isomerism-mechanisms-stereoisomers
+    params: {}
+    variants:
+      - { n: '2', w: '4' }
+      - { n: '3', w: '8' }
+      - { n: '4', w: '16' }
+      - { n: '5', w: '32' }
+      - { n: '6', w: '64' }
+    compute: { p: w/2 }
+    question: 'Cząsteczka ma asymetryczne atomy węgla w liczbie **<n>** i żaden stereoizomer nie jest formą mezo. Ile ma stereoizomerów?'
+    answer: w
+    wrong: [w/2, 2*n, n*n, 2*w, w - 1]
+    option: '<value>'
+    explanation: 'Każde centrum podwaja liczbę możliwości: $2^<n> = <w>$. Liczba par enancjomerów to <p>.'

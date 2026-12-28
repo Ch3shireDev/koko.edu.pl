@@ -1,0 +1,254 @@
+title: Ochrona Przyrody w Polsce
+description: Parki narodowe, rezerwaty, gatunki chronione oraz formy ochrony środowiska naturalnego w Polsce.
+icon: 🦬
+requires: [ ecology ]
+results:
+  perfect:
+    emoji: 🦅
+    title: Strażnik Przyrody!
+    text: Bezbłędny wynik. Znasz polską przyrodę i formy jej ochrony na wylot.
+  great:
+    emoji: 🌲
+    title: Świetny wynik!
+    text: Posiadasz bardzo rozległą wiedzę o parkach narodowych i gatunkach chronionych.
+  good:
+    emoji: 🌿
+    title: Dobry wynik!
+    text: Znasz podstawy, ale warto powtórzyć informacje o specyficznych rezerwatach i gatunkach.
+  poor:
+    emoji: 🍂
+    title: Wymaga powtórki
+    text: Ochrona przyrody to ważny temat. Przejrzyj wyjaśnienia i spróbuj ponownie.
+tasks:
+  - id: nature-conservation-01
+    level: 2
+    question: Ile parków narodowych znajduje się obecnie w Polsce?
+    answer: '23'
+    wrong:
+      - '16'
+      - '28'
+      - '32'
+    explanation: W Polsce utworzono 23 parki narodowe. Najmłodszy z nich to powołany w 2001 roku Park Narodowy Ujście Warty.
+
+  - id: nature-conservation-02
+    level: 1
+    question: 'Najstarszym parkiem narodowym w Polsce jest:'
+    answer: Białowieski Park Narodowy
+    wrong:
+      - Tatrzański Park Narodowy
+      - Pieniński Park Narodowy
+      - Ojcowski Park Narodowy
+    explanation: Białowieski Park Narodowy wywodzi się z leśnictwa „Rezerwat”, utworzonego w 1921 roku. Parkiem narodowym został w 1932 roku.
+
+  - id: nature-conservation-03
+    level: 2
+    question: Który park narodowy jest największy pod względem powierzchni?
+    answer: Biebrzański Park Narodowy
+    wrong:
+      - Kampinoski Park Narodowy
+      - Tatrzański Park Narodowy
+      - Bieszczadzki Park Narodowy
+    explanation: Biebrzański Park Narodowy zajmuje powierzchnię ponad 59 tys. hektarów i chroni rozległe tereny bagienne.
+
+  - id: nature-conservation-04
+    level: 1
+    question: Co jest symbolem Białowieskiego Parku Narodowego?
+    answer: Żubr
+    wrong:
+      - Bóbr
+      - Ryś
+      - Łoś
+    explanation: Symbol to żubr. Białowieski PN odegrał kluczową rolę w restytucji (przywróceniu do natury) tego gatunku po tym, jak wyginął on na wolności.
+
+  - id: nature-conservation-05
+    level: 1
+    question: Który park narodowy słynie z ruchomych wydm?
+    answer: Słowiński Park Narodowy
+    wrong:
+      - Woliński Park Narodowy
+      - Park Narodowy Bory Tucholskie
+      - Wigierski Park Narodowy
+    explanation: Słowiński Park Narodowy na wybrzeżu Bałtyku chroni m.in. unikalne, wędrujące wydmy.
+
+  - id: nature-conservation-06
+    level: 2
+    question: Jaki jest główny cel tworzenia rezerwatów ścisłych?
+    answer: Ochrona przyrody bez ingerencji człowieka
+    wrong:
+      - Ochrona przyrody przez koszenie i wycinkę
+      - Pokazywanie rzadkich gatunków turystom
+      - Odtwarzanie lasu przez sadzenie drzew
+    explanation: W rezerwacie ścisłym przyroda pozostawiona jest samej sobie. Zabroniona jest jakakolwiek ingerencja człowieka (np. wycinka drzew).
+
+  - id: nature-conservation-07
+    level: 2
+    question: 'Najmniejszy park narodowy w Polsce to:'
+    answer: Ojcowski Park Narodowy
+    wrong:
+      - Pieniński Park Narodowy
+      - Gorczański Park Narodowy
+      - Karkonoski Park Narodowy
+    explanation: Ojcowski Park Narodowy ma powierzchnię zaledwie około 21 km kwadratowych, chroniąc Dolinę Prądnika.
+
+  - id: nature-conservation-08
+    level: 2
+    question: 'Otulina to:'
+    answer: Strefa ochronna wokół parku lub rezerwatu
+    wrong:
+      - Najcenniejsza część parku pod ścisłą ochroną
+      - Korytarz, którym zwierzęta migrują między lasami
+      - Obszar w parku udostępniony turystom
+    explanation: Otulina to wyznaczona strefa wokół obszaru chronionego, która ma go zabezpieczać przed szkodliwym wpływem czynników zewnętrznych (np. przemysłu).
+
+  - id: nature-conservation-09
+    level: 1
+    question: 'Czerwona Księga to:'
+    answer: Wykaz roślin i zwierząt zagrożonych wyginięciem
+    wrong:
+      - Wykaz wszystkich gatunków chronionych prawem
+      - Spis parków narodowych i rezerwatów
+      - Rejestr gatunków inwazyjnych w Polsce
+    explanation: Polska Czerwona Księga Zwierząt oraz Polska Czerwona Księga Roślin to rejestry gatunków zagrożonych wymarciem na terenie kraju.
+
+  - id: nature-conservation-10
+    level: 2
+    question: Co chroni program Natura 2000?
+    answer: Siedliska i gatunki ważne w skali Europy
+    wrong:
+      - Wyłącznie parki narodowe i rezerwaty
+      - Tylko gatunki żyjące w jednym kraju
+      - Lasy, w których nie wolno prowadzić żadnej gospodarki
+    explanation: Natura 2000 to europejska sieć ekologiczna mająca na celu zachowanie określonych typów siedlisk i gatunków ważnych dla różnorodności biologicznej UE.
+
+  - id: nature-conservation-11
+    level: 1
+    question: 'Dąb Bartek to przykład formy ochrony przyrody nazywanej:'
+    answer: Pomnikiem przyrody
+    wrong:
+      - Użytkiem ekologicznym
+      - Stanowiskiem dokumentacyjnym
+      - Zespołem przyrodniczo-krajobrazowym
+    explanation: Pomnikami przyrody najczęściej są pojedyncze, okazałe drzewa, głazy narzutowe, jaskinie czy źródła o szczególnej wartości.
+
+  - id: nature-conservation-12
+    level: 2
+    question: 'Gatunek endemiczny to taki, który:'
+    answer: Występuje tylko na jednym, ograniczonym obszarze
+    wrong:
+      - Występuje powszechnie na całym świecie
+      - Został sprowadzony do kraju przez człowieka
+      - Żyje tylko w parkach narodowych
+    explanation: Endemit to gatunek unikalny dla danego miejsca. W Polsce przykładem jest m.in. warzucha polska występująca na Pustyni Błędowskiej.
+
+  - id: nature-conservation-13
+    level: 1
+    question: Który z tych ssaków jest w Polsce zwierzęciem łownym, a nie gatunkiem chronionym?
+    answer: Dzik
+    wrong:
+      - Niedźwiedź brunatny
+      - Wilk
+      - Ryś
+    explanation: Dzik jest zwierzęciem łownym i nie podlega ochronie gatunkowej. Niedźwiedź brunatny, wilk i ryś są gatunkami chronionymi.
+
+  - id: nature-conservation-14
+    level: 2
+    question: 'Symbolem Tatrzańskiego Parku Narodowego jest:'
+    answer: Kozica
+    wrong:
+      - Niedźwiedź
+      - Świstak
+      - Orzeł przedni
+    explanation: W herbie TPN widnieje kozica tatrzańska na tle górskich szczytów.
+
+  - id: nature-conservation-15
+    level: 2
+    question: 'Parki krajobrazowe różnią się od parków narodowych głównie tym, że:'
+    answer: Można w nich prowadzić działalność gospodarczą
+    wrong:
+      - Są zawsze mniejsze od parków narodowych
+      - Obejmują tylko tereny leśne
+      - Obowiązuje w nich całkowity zakaz uprawiania turystyki
+    explanation: Park krajobrazowy to forma ochrony o niższym rygorze. Ludzie mogą w nich mieszkać i prowadzić działalność, o ile współgra to z ochroną krajobrazu.
+
+  - id: nature-conservation-16
+    level: 3
+    question: 'Gołoborza to charakterystyczne rumowiska skalne chronione w:'
+    answer: Świętokrzyskim Parku Narodowym
+    wrong:
+      - Tatrzańskim Parku Narodowym
+      - Pienińskim Parku Narodowym
+      - Roztoczańskim Parku Narodowym
+    explanation: Świętokrzyski PN słynie z gołoborzy (nagich pól skalnych na zboczach gór) oraz lasów jodłowych.
+
+  - id: nature-conservation-17
+    level: 2
+    question: 'Ochrona czynna polega na:'
+    answer: Wykonywaniu zabiegów, np. koszeniu łąk
+    wrong:
+      - Zostawieniu przyrody samej sobie, bez żadnych działań
+      - Całkowitym zakazie wstępu na dany teren
+      - Karaniu za niszczenie przyrody
+    explanation: W przeciwieństwie do ochrony biernej (ścisłej), ochrona czynna to aktywne działania człowieka niezbędne do utrzymania danego ekosystemu w pożądanym stanie.
+
+  - id: nature-conservation-18
+    level: 3
+    question: 'Mikołajek nadmorski, roślina rosnąca na wydmach Bałtyku:'
+    answer: Jest pod ścisłą ochroną gatunkową
+    wrong:
+      - Jest inwazyjnym gatunkiem obcym
+      - Można go zrywać poza parkami narodowymi
+      - Wymarł w Polsce i rośnie tylko za granicą
+    explanation: Ze względu na niszczenie siedlisk i masowe zrywanie w przeszłości, mikołajek nadmorski objęty jest w Polsce ochroną gatunkową.
+
+  - id: nature-conservation-19
+    level: 2
+    question: Który park narodowy chroni unikalny krajobraz wapiennych ostańców (m.in. Maczugę Herkulesa)?
+    answer: Ojcowski Park Narodowy
+    wrong:
+      - Pieniński Park Narodowy
+      - Tatrzański Park Narodowy
+      - Gór Stołowych Park Narodowy
+    explanation: Ojcowski PN obejmuje Dolinę Prądnika z charakterystycznymi wapiennymi formacjami skalnymi, takimi jak Maczuga Herkulesa czy Brama Krakowska.
+
+  - id: nature-conservation-20
+    level: 3
+    question: 'Relikt to gatunek, który:'
+    answer: Przetrwał na danym terenie z dawnych epok
+    wrong:
+      - Występuje tylko na jednym, małym obszarze
+      - Został przywieziony z innego kontynentu
+      - Wyginął i znamy go tylko ze skamieniałości
+    explanation: Główny zasięg reliktu jest dziś zwykle gdzie indziej. Przykładem reliktu epoki lodowcowej w Polsce jest dębik ośmiopłatkowy lub wierzba zielna w Tatrach.
+
+  - id: nature-conservation-21
+    level: 1
+    question: 'W którym dziesięcioleciu przybyło w Polsce najwięcej żubrów?'
+    figure:
+      alt: 'Liczba żubrów w Polsce: 1980 500, 1990 650, 2000 700, 2010 1200, 2020 2300'
+      box: [1980, 0, 2020, 2.5]
+      ratio: 0.57
+      step: [10, 0.5]
+      axes: [rok, tysiące żubrów]
+      draw:
+        - { line: [[1980, 0.5], [1990, 0.65], [2000, 0.7], [2010, 1.2], [2020, 2.3]], tone: accent }
+    answer: 2010-2020
+    wrong: [2000-2010, 1990-2000, 1980-1990]
+    explanation: Przez te lata przybyło około 1100 żubrów. To skutek ochrony gatunku, który sto lat temu przestał żyć na wolności.
+
+  - id: nature-conservation-22
+    level: 1
+    question: Zamalowany obszar to park narodowy. Który teren jest jego otuliną?
+    figure:
+      alt: 'Mapa. A to mały obszar ochrony ścisłej w środku parku, B to reszta zamalowanego parku, C to pas tuż za granicą, zamknięty linią kreskowaną, a D to teren za tym pasem'
+      box: [-2, 0, 302, 200]
+      draw:
+        - { area: [[70, 60], [110, 40], [180, 45], [225, 75], [220, 130], [175, 160], [105, 155], [65, 115]], tone: accent }
+        - { line: [[30, 40], [100, 8], [200, 12], [262, 55], [258, 150], [190, 192], [90, 188], [28, 135], [30, 40]], dash: true }
+        - { line: [[110, 80], [150, 72], [165, 100], [140, 125], [108, 115], [110, 80]] }
+        - { text: [135, 98], is: A }
+        - { text: [195, 100], is: B }
+        - { text: [241, 100], is: C }
+        - { text: [286, 100], is: D }
+    answer: teren C
+    wrong: [teren A, teren B, teren D]
+    explanation: Otulina to pas wokół parku, który łagodzi szkodliwy wpływ otoczenia. Leży już poza jego granicą.

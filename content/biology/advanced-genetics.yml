@@ -1,0 +1,361 @@
+title: 'Genetyka: rozszerzenie'
+description: Sprzężenia, mapy genów, cechy sprzężone z płcią i mutacje.
+icon: 🧬
+
+examples:
+  - title: Odległość między genami
+    for: [advanced-genetics-07, advanced-genetics-08, advanced-genetics-16, advanced-genetics-23, advanced-genetics-gamete, advanced-genetics-test-cross-chart]
+    problem: 'Muszkę AaBb skrzyżowano z aabb. Potomstwo: 410 Aa Bb, 390 aa bb, 105 Aa bb, 95 aa Bb. Ile centymorganów (cM) dzieli geny?'
+    steps:
+      - 'Najrzadsze klasy to rekombinanty: $105 + 95 = 200$.'
+      - Wszystkich potomków jest $410 + 390 + 105 + 95 = 1000$.
+      - 'Częstość rekombinacji: $\frac{200}{1000} = 20\%$, czyli 20 cM.'
+    try:
+      problem: W krzyżówce testowej otrzymano 500 potomków, w tym 40 rekombinantów. Jaka jest odległość między genami?
+      steps:
+        - 'Rekombinanty dzielimy przez wszystkich potomków: $40 : 500$.'
+        - W procentach to $\boxed{?}$, a 1% rekombinacji odpowiada 1 cM.
+      answer: 8 cM
+      wrong:
+        - 40 cM
+        - 92 cM
+        - 16 cM
+      explanation: '40 to liczba rekombinantów, a nie procent. $40 : 500 = 8\%$.'
+
+  - title: Kolejność genów
+    for: [advanced-genetics-09, advanced-genetics-17]
+    problem: 'Odległości wynoszą: A-B 5 cM, B-C 12 cM, A-C 17 cM. W jakiej kolejności leżą geny?'
+    steps:
+      - 'Największa odległość dzieli geny skrajne: A i C.'
+      - 'Suma pozostałych się zgadza: $5 + 12 = 17$, więc B leży w środku: A, B, C.'
+    try:
+      problem: 'Odległości wynoszą: K-L 14 cM, L-M 4 cM, K-M 10 cM. Który gen jest w środku?'
+      steps:
+        - 'Skrajne są geny o największej odległości: K i L.'
+        - W środku leży $\boxed{?}$
+      answer: M
+      wrong:
+        - K
+        - L
+        - nie da się ustalić
+      explanation: $10 + 4 = 14$, więc M leży między K i L.
+
+tasks:
+  - id: advanced-genetics-01
+    level: 1
+    question: Dwa geny leżą na tym samym chromosomie, bardzo blisko siebie. Jak zwykle się dziedziczą?
+    answer: razem, bo rzadko rozdziela je crossing-over
+    wrong:
+      - niezależnie, bo każdy ma własny promotor
+      - niezależnie, bo leżą na różnych chromatydach
+      - razem, bo zawsze są allelami tego samego genu
+    explanation: To geny sprzężone. Im bliżej siebie leżą, tym rzadziej crossing-over zajdzie między nimi.
+
+  - id: advanced-genetics-02
+    level: 1
+    question: Daltonizm to cecha recesywna sprzężona z chromosomem X. Matka jest zdrową nosicielką, a ojciec rozróżnia barwy prawidłowo. Jakie jest ryzyko, że ich syn będzie daltonistą?
+    answer: 50%
+    wrong:
+      - 25%
+      - 100%
+      - 0%
+    explanation: Syn dostaje od matki jeden z jej dwóch chromosomów X, a od ojca Y. Córki nie będą daltonistkami.
+
+  - id: advanced-genetics-03
+    level: 1
+    question: Ojciec ma hemofilię, chorobę recesywną sprzężoną z X, a matka nie ma allelu choroby. Co wynika z tego dla ich dzieci?
+    answer: Każda córka będzie nosicielką
+    wrong:
+      - Wszyscy synowie będą chorzy
+      - Połowa córek będzie chora
+      - Połowa synów będzie nosicielami
+    explanation: Córka zawsze dostaje jedyny X ojca. Syn dostaje od niego Y, więc nie odziedziczy choroby po ojcu.
+
+  - id: advanced-genetics-22
+    level: 1
+    question: 'Arbuz bezpestkowy ma w komórkach trzy zestawy chromosomów. Dlaczego nie tworzy normalnych nasion?'
+    answer: 'Chromosomy nie dobierają się równo w pary w mejozie'
+    wrong:
+      - 'Komórki z trzema zestawami nie dzielą się przez mitozę'
+      - 'Trzeci zestaw chromosomów usuwa geny barwy kwiatów'
+      - 'Pyłek innych roślin nie dociera do kwiatów arbuza'
+    explanation: 'Do mejozy potrzebne są pary chromosomów homologicznych. Przy trzech zestawach gamety dostają przypadkową ich liczbę.'
+
+  - id: advanced-genetics-05
+    level: 1
+    question: Od chromosomu odłączył się kawałek z 20 genami i komórka go utraciła. Jaka to zmiana?
+    answer: delecja
+    wrong:
+      - inwersja
+      - duplikacja
+      - translokacja
+    explanation: Delecja oznacza utratę odcinka. W inwersji odcinek się odwraca, a w translokacji trafia na inny chromosom.
+
+  - id: advanced-genetics-06
+    level: 1
+    question: Mitochondria dziecka pochodzą od matki. Matka ma chorobę mitochondrialną, a ojciec jest zdrowy. Kto może ją odziedziczyć?
+    answer: dzieci obu płci
+    wrong:
+      - tylko synowie
+      - tylko córki
+      - żadne z dzieci
+    explanation: Komórka jajowa przekazuje mitochondria wszystkim dzieciom. Chory ojciec zwykle nie przekaże ich nikomu.
+
+  - id: advanced-genetics-07
+    level: 2
+    question: 'W krzyżówce testowej AaBb × aabb uzyskano: 45% AaBb, 45% aabb, 5% Aabb, 5% aaBb. Jak przekazano allele do podwójnej heterozygoty?'
+    answer: AB na jednym chromosomie, ab na drugim
+    wrong:
+      - Ab na jednym chromosomie, aB na drugim
+      - A i B na różnych parach chromosomów
+      - A i a na tym samym chromosomie
+    explanation: 'Najliczniejsze klasy mają układ rodzicielski: AB i ab. Rzadkie Ab i aB powstały przez crossing-over.'
+
+  - id: advanced-genetics-08
+    level: 2
+    question: Geny A i B dzieli 10 cM, a układ alleli w heterozygocie to AB/ab. Jaki procent jej gamet będzie miał zestaw Ab?
+    answer: 5%
+    wrong:
+      - 10%
+      - 20%
+      - 45%
+    explanation: 10% to wszystkie gamety rekombinowane. Dzielą się po równo na Ab i aB.
+
+  - id: advanced-genetics-09
+    level: 2
+    question: 'Odległości między genami: P-R 8 cM, R-S 6 cM, P-S 14 cM. W jakiej kolejności leżą geny?'
+    answer: P, R, S
+    wrong:
+      - R, P, S
+      - P, S, R
+      - S, P, R
+    explanation: 'Najdalej od siebie są P i S, więc leżą na krańcach, a R jest między nimi: $8 + 6 = 14$.'
+
+  - id: advanced-genetics-10
+    level: 2
+    question: W genie hemoglobiny zamiana jednego nukleotydu sprawiła, że walina zastąpiła kwas glutaminowy. Białko ma tę samą długość, ale się zlepia. Jaka to mutacja?
+    answer: zmiany sensu
+    wrong:
+      - nonsensowna
+      - cicha
+      - zmiany ramki odczytu
+    explanation: Zmienił się jeden aminokwas, a to wystarczyło, żeby erytrocyty przybierały kształt sierpa. Mutacja cicha nie zmienia białka, a nonsensowna je skraca.
+
+  - id: advanced-genetics-11
+    level: 2
+    question: W środku sekwencji kodującej ubyły 3 kolejne nukleotydy, które tworzyły jeden kodon. Jaki będzie skutek?
+    answer: białko krótsze o jeden aminokwas
+    wrong:
+      - białko krótsze o trzy aminokwasy
+      - zmiana wszystkich dalszych aminokwasów
+      - brak mRNA, bo gen straci promotor
+    explanation: Ubytek podzielny przez 3 nie przesuwa ramki odczytu. Taka delecja jest częstą przyczyną mukowiscydozy.
+
+  - id: advanced-genetics-12
+    level: 2
+    question: 'U kota gen barwy leży na X: allel rudy i allel czarny. Szylkretowa kotka ma rude i czarne plamy. Skąd się biorą?'
+    answer: W różnych komórkach nieaktywny jest inny X
+    wrong:
+      - W różnych komórkach zaszły mutacje genu rudego
+      - W jednych komórkach są dwa X, a w innych Y
+      - W jednych komórkach rude futro jest dominujące
+    explanation: U samic ssaków jeden z X jest losowo wyłączany. Kocur ma jeden X, więc zwykle jest jednobarwny.
+
+  - id: advanced-genetics-13
+    level: 2
+    question: U groszku pachnącego barwny kwiat powstaje tylko przy obecności alleli A i B. Skrzyżowano białe rośliny AAbb i aaBB. Jakie będzie pierwsze pokolenie?
+    answer: wszystkie barwne
+    wrong:
+      - wszystkie białe
+      - połowa barwna, połowa biała
+      - 'barwne i białe w stosunku 3 : 1'
+    explanation: 'Potomstwo ma genotyp AaBb, więc oba geny dają działające enzymy. W następnym pokoleniu barwnych do białych będzie 9 : 7.'
+
+  - id: advanced-genetics-14
+    level: 2
+    question: Sadzonki o identycznym genotypie posadzono na dwóch glebach. Na żyznej miały średnio 60 cm, a na ubogiej 35 cm. Jaka to zmienność?
+    answer: środowiskowa, której potomstwo nie odziedziczy
+    wrong:
+      - środowiskowa, którą potomstwo odziedziczy
+      - rekombinacyjna, bo sadzonki się krzyżowały
+      - mutacyjna, bo gleba zmieniła ich geny
+    explanation: Genotyp jest ten sam, więc różnicę wywołały warunki. Nasiona obu grup dadzą na tej samej glebie podobne rośliny.
+
+  - id: advanced-genetics-15
+    level: 2
+    question: 'Rodowód: choroba występuje w każdym pokoleniu, a chorzy mężczyźni mają chore wszystkie córki i zdrowych wszystkich synów. Matki tych dzieci są zdrowe. Jak dziedziczy się choroba?'
+    answer: dominująco, w sprzężeniu z chromosomem X
+    wrong:
+      - recesywnie, w sprzężeniu z chromosomem X
+      - dominująco, autosomalnie
+      - dominująco, w sprzężeniu z chromosomem Y
+    explanation: Ojciec przekazuje X tylko córkom. Skoro wszystkie chorują, wystarczy jeden allel, a choroba nie leży na Y.
+
+  - id: advanced-genetics-16
+    level: 3
+    question: Skrzyżowano muszki AaBb i aabb. Otrzymano 1000 potomków, a wśród nich około 250 osobników w każdej z czterech klas. Co z tego wynika?
+    answer: Geny nie są sprzężone albo leżą bardzo daleko od siebie
+    wrong:
+      - Geny są sprzężone i leżą 25 cM od siebie
+      - Geny są sprzężone i leżą 5 cM od siebie
+      - To allele jednego genu, który leży na chromosomie X w dwóch kopiach
+    explanation: Częstość rekombinacji wynosi 50%. Tyle samo dają geny na różnych chromosomach i bardzo odległe na jednym.
+
+  - id: advanced-genetics-17
+    level: 3
+    question: 'Trzy geny leżą na jednym chromosomie. Częstości rekombinacji: A-B 6%, B-C 21%, A-C 26%. Dlaczego 6 + 21 jest większe od 26?'
+    answer: Podwójny crossing-over przywraca układ rodzicielski
+    wrong:
+      - W obliczeniach pomylono dwie heterozygoty
+      - Gen B nie leży na tym chromosomie, tylko obok
+      - Crossing-over w ogóle nie zachodzi między odległymi genami
+    explanation: Dwa crossing-over między A i C nie dają rekombinantów A-C, więc odległość dla dalekich genów jest zaniżona.
+
+  - id: advanced-genetics-18
+    level: 3
+    question: U ptaków samiec ma ZZ, a samica ZW. Gen barwy leży na Z, a barwa A dominuje nad a. Skrzyżowano samca aa z samicą A. Jaka będzie barwa potomstwa?
+    answer: samce A, samice a
+    wrong:
+      - samce a, samice A
+      - wszystkie osobniki A
+      - wszystkie osobniki a
+    explanation: Samice dostają Z tylko od ojca, a samce Z od obojga rodziców. U ptaków to samica jest heterogametyczna.
+
+  - id: advanced-genetics-19
+    level: 3
+    question: W komórkach pewnej białaczki translokacja połączyła dwa geny. Powstał enzym, który stale pobudza podziały. Jaki lek ma największy sens?
+    answer: blokujący centrum aktywne tego enzymu
+    wrong:
+      - przyspieszający transkrypcję połączonych genów
+      - blokujący naprawę DNA w zdrowych komórkach
+      - zwiększający liczbę sygnałów do podziału
+    explanation: Połączony gen działa jak onkogen. Lek, który pasuje do jego produktu, hamuje podziały komórek białaczki, a zdrowym szkodzi mniej.
+
+  - id: advanced-genetics-20
+    level: 3
+    question: 'Zdrowy rodzic ma translokację: fragment chromosomu 21 jest przyłączony do chromosomu 14, a liczba genów się zgadza. Jego dziecko ma zespół Downa. Dlaczego?'
+    answer: Dziecko dostało trzy kopie fragmentu chromosomu 21
+    wrong:
+      - Dziecko dostało tylko jedną kopię chromosomu 21
+      - Translokacja uszkodziła allel dominujący na 21
+      - Rodzic przekazał dziecku chromosom Y zamiast 21
+    explanation: U rodzica nic nie brakuje ani nie przybyło. Gamety mogą jednak zawierać nadmiar materiału chromosomu 21.
+
+  - id: advanced-genetics-21
+    level: 3
+    question: 'Kwadraty to mężczyźni, a zamalowane osoby są chore. Co najlepiej wyjaśnia ten rodowód?'
+    figure:
+      alt: 'Rodowód. Zdrowy ojciec i chora matka mają chorą córkę i chorego syna. Córka ze zdrowym mężczyzną ma chorą córkę i chorego syna. Syn ze zdrową kobietą ma zdrową córkę i zdrowego syna'
+      box: [-8, 0, 308, 210]
+      draw:
+        - { line: [[106, 176], [134, 176], [134, 204], [106, 204], [106, 176]] }
+        - { circle: [180, 190, 14], fill: true, tone: accent }
+        - { line: [[134, 190], [166, 190]] }
+        - { line: [[150, 190], [150, 150]] }
+        - { line: [[100, 124], [100, 150], [200, 150], [200, 124]] }
+        - { circle: [100, 110, 14], fill: true, tone: accent }
+        - { line: [[26, 96], [54, 96], [54, 124], [26, 124], [26, 96]] }
+        - { line: [[54, 110], [86, 110]] }
+        - { area: [[186, 96], [214, 96], [214, 124], [186, 124]], tone: accent }
+        - { circle: [260, 110, 14] }
+        - { line: [[214, 110], [246, 110]] }
+        - { line: [[70, 110], [70, 68]] }
+        - { line: [[40, 42], [40, 68], [100, 68], [100, 42]] }
+        - { circle: [40, 28, 14], fill: true, tone: accent }
+        - { area: [[86, 14], [114, 14], [114, 42], [86, 42]], tone: accent }
+        - { line: [[230, 110], [230, 68]] }
+        - { line: [[200, 42], [200, 68], [260, 68], [260, 42]] }
+        - { circle: [200, 28, 14] }
+        - { line: [[246, 14], [274, 14], [274, 42], [246, 42], [246, 14]] }
+    answer: mutacja w DNA mitochondrialnym
+    wrong: [allel dominujący na chromosomie X, allel recesywny na chromosomie X, allel na chromosomie Y]
+    explanation: Chorują wszystkie dzieci chorych kobiet i żadne dziecko chorego mężczyzny. Dominujący allel z X chory ojciec przekazałby córce.
+
+  - id: advanced-genetics-23
+    level: 2
+    question: 'Dwie rośliny AaBb skrzyżowano z aabb. Potomstwo pierwszej: 40 AaBb, 40 aabb, 10 Aabb, 10 aaBb. Potomstwo drugiej: 10 AaBb, 10 aabb, 40 Aabb, 40 aaBb. Czym różnią się te rośliny?'
+    answer: 'układem alleli na chromosomach'
+    wrong:
+      - 'odległością między genami A i B'
+      - 'liczbą chromosomów w gametach'
+      - 'tym, które allele są dominujące'
+    explanation: 'W obu krzyżówkach jest 20% rekombinantów, więc odległość jest taka sama. Pierwsza roślina ma układ AB/ab, a druga Ab/aB.'
+
+generators:
+  - id: advanced-genetics-gamete
+    params:
+      k:
+        - 2
+        - 18
+    compute:
+      d: 2*k
+    question: Heterozygota ma allele ułożone AB/ab, a geny dzieli **<d> cM**. Jaki procent gamet będzie miał zestaw AB?
+    answer: 50 - k
+    wrong:
+      - 100 - 2*k
+      - k
+      - 2*k
+      - '50'
+      - 50 + k
+    option: <value>%
+    explanation: Rekombinanty to $<d>\%$ gamet, a pozostałe dzielą się po równo na AB i ab.
+
+  - id: advanced-genetics-epistasis
+    params:
+      k:
+        - 2
+        - 40
+    compute:
+      N: 16*k
+    question: 'Kwiat jest barwny tylko wtedy, gdy roślina ma allel A i allel B. Skrzyżowano dwie rośliny AaBb, a geny nie są sprzężone. Liczba potomstwa: **<N>**. Ilu roślin o białych kwiatach można się spodziewać?'
+    answer: 7*k
+    wrong:
+      - 9*k
+      - k
+      - 3*k
+      - 4*k
+      - 6*k
+    option: <value>
+    explanation: Barwne są tylko rośliny A_B_, czyli $\frac{9}{16}$. Białych jest $\frac{7}{16}$ z <N>, bo wystarczy brak jednego z alleli dominujących.
+
+  - id: advanced-genetics-polygenic
+    params:
+      b:
+        - 4
+        - 12
+      c:
+        - 2
+        - 9
+      x:
+        - 1
+        - 5
+    compute:
+      B: 10*b
+      H: 10*b + c*x
+    question: Wysokość rośliny zależy od trzech genów. Roślina aabbcc ma **<B> cm**, a każdy allel dominujący dodaje **<c> cm**. Ile cm ma roślina, w której liczba alleli dominujących wynosi **<x>**?
+    answer: H
+    wrong:
+      - B + c
+      - B + 6*c
+      - B
+      - B + 3*c
+      - B + 2*c*x
+    option: <value> cm
+    explanation: 'Efekty alleli się sumują: $<B> + <x> \cdot <c> = <H>$ cm.'
+
+  - id: advanced-genetics-test-cross-chart
+    params: { j: [1, 7] }
+    compute: { r: 10*j, p: 200 - 10*j, d: 5*j, s: 20*j }
+    question: Z krzyżówki testowej AaBb × aabb otrzymano 400 potomków. Jaka jest odległość między genami A i B?
+    figure:
+      alt: 'Liczba potomków: AaBb <p>, Aabb <r>, aaBb <r>, aabb <p>'
+      box: [0, 0, 4, 200]
+      ratio: 0.53
+      step: [1, 20]
+      axes: ['', liczba potomków]
+      draw:
+        - { bars: { AaBb: p, Aabb: r, aaBb: r, aabb: p }, tone: accent }
+    answer: d
+    wrong: [r, s, d + 5, 100 - d]
+    option: <value> cM
+    explanation: 'Rekombinanty to dwie rzadsze klasy: $<r> + <r> = <s>$. Z 400 potomków to $<d>\%$, czyli $<d>$ cM.'

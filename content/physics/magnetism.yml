@@ -1,0 +1,312 @@
+title: Magnetyzm
+description: Bieguny magnesów, kompas i elektromagnes.
+icon: 🧭
+requires:
+  - electricity
+
+examples:
+  - title: Jaki to biegun?
+    for: [magnetism-01, magnetism-07, magnetism-25]
+    problem: Magnes wisi na nitce. Zbliżasz do niego biegun N drugiego magnesu i bliższy koniec się odpycha. Jaki to biegun?
+    steps:
+      - Bieguny jednoimienne (N i N albo S i S) się odpychają, a różnoimienne przyciągają.
+      - Koniec odpycha się od bieguna N, więc to też biegun N.
+    try:
+      problem: Do magnesu na nitce zbliżasz biegun S drugiego magnesu i bliższy koniec się przyciąga. Jaki to biegun?
+      steps:
+        - Przyciągają się bieguny różnoimienne.
+        - Bliższy koniec to biegun $\boxed{?}$
+      answer: N
+      wrong: [S, dodatni, ujemny]
+      explanation: S przyciąga N. Dodatnie i ujemne są ładunki elektryczne, a nie bieguny magnesu.
+
+  - title: Mocniejszy elektromagnes
+    for: [magnetism-11, magnetism-12, magnetism-22]
+    problem: Elektromagnes z drutu nawiniętego na ołówek przyciąga tylko jeden spinacz. Jak go wzmocnić?
+    steps:
+      - Zamiast ołówka wkładamy do środka gwóźdź, czyli rdzeń z żelaza.
+      - Nawijamy więcej zwojów albo zwiększamy natężenie prądu.
+    try:
+      problem: Elektromagnes trzyma kilka spinaczy. Co się stanie po odłączeniu baterii?
+      steps:
+        - Pole magnetyczne wytwarzał prąd płynący w drucie.
+        - Bez prądu większość spinaczy $\boxed{?}$
+      answer: odpadnie
+      wrong: [zostanie, zacznie się odpychać, zmieni bieguny]
+      explanation: Elektromagnes działa, dopóki płynie prąd. Żelazny rdzeń prawie całkowicie traci wtedy właściwości magnetyczne.
+
+tasks:
+  - id: magnetism-01
+    level: 1
+    question: Zbliżasz do siebie bieguny S dwóch magnesów. Co się dzieje?
+    answer: Magnesy się odpychają
+    wrong:
+      - Magnesy się przyciągają
+      - Magnesy na siebie nie działają
+      - Magnesy zamieniają się biegunami
+    explanation: Bieguny jednoimienne się odpychają, a różnoimienne przyciągają.
+
+  - id: magnetism-02
+    level: 1
+    question: Co przyciągnie magnes?
+    answer: stalowy spinacz
+    wrong: [miedziany drut, aluminiową puszkę, złoty pierścionek]
+    explanation: Magnes przyciąga żelazo i stal. Miedzi, aluminium i złota nie przyciąga, choć to też metale.
+
+  - id: magnetism-03
+    level: 1
+    question: Magnes sztabkowy przełamano na pół. Co powstało?
+    answer: Dwa magnesy, a każdy z nich ma biegun N i S
+    wrong:
+      - Jeden magnes z biegunem N, a drugi z S
+      - Dwa kawałki, które już nie są magnesami
+      - Jeden magnes i jeden zwykły kawałek stali
+    explanation: Bieguny zawsze występują parami. Nie da się otrzymać samego bieguna N.
+
+  - id: magnetism-04
+    level: 2
+    question: Dlaczego biegun N igły kompasu wskazuje północ?
+    answer: Na północy Ziemi leży jej biegun magnetyczny S
+    wrong:
+      - Na północy Ziemi leży jej biegun magnetyczny N
+      - Na północy Ziemi są największe złoża rud żelaza
+      - Igłę kompasu ustawia obrót Ziemi wokół własnej osi
+    explanation: Ziemia działa jak wielki magnes, a N jest przyciągane przez S.
+
+  - id: magnetism-05
+    level: 2
+    question: Obok stalowej szafy kompas pokazuje zły kierunek. Dlaczego?
+    answer: Stal zmienia pole magnetyczne wokół igły
+    wrong:
+      - Stal elektryzuje igłę i ją przyciąga
+      - Stal osłabia grawitację działającą na igłę
+      - Stal odbija pole magnetyczne Słońca na igłę
+    explanation: Igła ustawia się zgodnie z polem, w którym się znajduje. Blisko stali nie jest to tylko pole Ziemi.
+
+  - id: magnetism-06
+    level: 3
+    question: Koniec metalowego pręta przyciąga się do bieguna N magnesu. Co na pewno wiadomo o pręcie?
+    answer: Jest magnesem albo kawałkiem żelaza
+    wrong:
+      - Jest magnesem i ma tam biegun S
+      - Jest żelazny, ale nie jest magnesem
+      - Jest naelektryzowany ładunkiem ujemnym
+    explanation: Samo przyciąganie nie rozstrzyga. Zwykłe żelazo też jest przyciągane przez magnes.
+
+  - id: magnetism-07
+    level: 3
+    question: Która obserwacja dowodzi, że stalowy pręt jest magnesem?
+    answer: Jeden jego koniec odpycha biegun N
+    wrong:
+      - Oba jego końce przyciągają biegun N
+      - Przyciąga go magnes z lodówki
+      - Po podłączeniu do baterii przewodzi prąd
+    explanation: Odpychać się mogą tylko dwa magnesy. Zwykła stal jest zawsze przyciągana.
+
+  - id: magnetism-08
+    level: 1
+    question: Nad kompasem jest prosty przewód ułożony w kierunku północ-południe. Co zrobi igła, gdy popłynie w nim duży prąd?
+    answer: Odchyli się od kierunku północy
+    wrong:
+      - Pozostanie nieruchoma
+      - Straci namagnesowanie
+      - Przyklei się do przewodu
+    explanation: Wokół przewodu z prądem powstaje pole magnetyczne. Nie ma znaczenia, że miedź nie przyciąga magnesu.
+
+  - id: magnetism-09
+    level: 2
+    question: Igła kompasu odchyliła się obok przewodu z prądem. Co się stanie, gdy zmienisz kierunek prądu na przeciwny?
+    answer: Igła odchyli się w drugą stronę
+    wrong:
+      - Igła zostanie w tym samym położeniu
+      - Igła przestanie się odchylać
+      - Igła zacznie się bez przerwy kręcić
+    explanation: Razem z kierunkiem prądu odwraca się kierunek pola magnetycznego.
+
+  - id: magnetism-10
+    level: 1
+    question: Prąd w przewodzie obok kompasu odchylał igłę. Jak zachowa się igła po wyłączeniu prądu?
+    answer: Znowu wskaże północ
+    wrong:
+      - Zostanie odchylona
+      - Będzie się stale obracać
+      - Odchyli się w drugą stronę
+    explanation: Pole przewodu znika i na igłę działa już tylko pole Ziemi.
+
+  - id: magnetism-11
+    level: 1
+    question: Co wzmocni elektromagnes?
+    answer: Większa liczba zwojów na tym rdzeniu
+    wrong:
+      - Zamiana biegunów baterii
+      - Drewniany rdzeń zamiast żelaznego
+      - Mniejsze natężenie prądu
+    explanation: Pola kolejnych zwojów się dodają. Zamiana biegunów baterii zmienia tylko bieguny elektromagnesu.
+
+  - id: magnetism-12
+    level: 3
+    question: Rdzeń elektromagnesu robi się z miękkiego żelaza, a nie ze stali hartowanej. Dlaczego?
+    answer: Bez prądu traci właściwości magnetyczne
+    wrong:
+      - Bez prądu pozostaje silnym magnesem
+      - Nie przewodzi prądu, więc jest bezpieczne
+      - Nie jest przyciągane przez inne magnesy
+    explanation: Elektromagnes ma się dać wyłączyć. Stal hartowana zostałaby magnesem na dłużej.
+
+  - id: magnetism-13
+    level: 2
+    question: Dlaczego dźwig na złomowisku ma elektromagnes, a nie zwykły magnes?
+    answer: Można go wyłączyć i wtedy upuścić złom
+    wrong:
+      - Przyciąga też miedź i aluminium
+      - Działa bez żadnego źródła prądu
+      - Ma tylko jeden biegun magnetyczny
+    explanation: Od silnego magnesu trwałego trudno byłoby złom oderwać. Miedzi elektromagnes też nie przyciąga.
+
+  - id: magnetism-26
+    level: 2
+    question: 'Namagnesowaną igłę mocno rozżarzono w płomieniu. Po ostygnięciu nie przyciąga już szpilek. Dlaczego?'
+    answer: 'Jej małe magnesiki ustawiły się w różne strony'
+    wrong:
+      - 'Z igły wyparowało całe żelazo'
+      - 'Został w niej tylko jeden biegun'
+      - 'Igła naelektryzowała się w płomieniu'
+    explanation: 'Magnes działa, gdy jego maleńkie obszary są ustawione zgodnie. Silne ogrzanie psuje to uporządkowanie, ale igła nadal jest z żelaza.'
+
+  - id: magnetism-15
+    level: 2
+    question: Włączony elektromagnes odpycha magnes trwały. Co się stanie po zmianie kierunku prądu w elektromagnesie?
+    answer: Zacznie przyciągać ten magnes trwały
+    wrong:
+      - Nadal będzie go odpychać
+      - Przestanie na niego działać
+      - Odepchnie go dużo mocniej
+    explanation: Bieguny elektromagnesu się zamienią, więc naprzeciw siebie będą bieguny różnoimienne.
+
+  - id: magnetism-16
+    level: 1
+    question: Na jakim oddziaływaniu opiera się działanie silnika elektrycznego?
+    answer: na magnetycznym
+    wrong: [na grawitacyjnym, na elektryzowaniu ciał, na sprężystym]
+    explanation: W silniku magnes i zwojnica z prądem działają na siebie siłami, które obracają wirnik.
+
+  - id: magnetism-17
+    level: 2
+    question: Dlaczego wirnik silnika elektrycznego się obraca?
+    answer: Magnes działa siłami na zwojnicę, w której płynie prąd
+    wrong:
+      - Prąd ogrzewa powietrze, a ono pcha wirnik
+      - Elektrony uderzają w wirnik i go popychają
+      - Naelektryzowany wirnik odpycha się od obudowy
+    explanation: Zwojnica z prądem zachowuje się jak elektromagnes, więc magnes ją przyciąga i odpycha.
+
+  - id: magnetism-18
+    level: 2
+    question: Które urządzenie działa bez elektromagnesu?
+    answer: grzałka w czajniku
+    wrong: [dzwonek elektryczny, głośnik w słuchawkach, zamek otwierany domofonem]
+    explanation: W grzałce wykorzystujemy tylko ogrzewanie przewodnika przez prąd. W pozostałych prąd wytwarza pole, które coś porusza.
+
+  - id: magnetism-19
+    level: 1
+    question: Czy magnes przyciąga stalowy gwóźdź dopiero wtedy, gdy go dotknie?
+    answer: false
+    explanation: Magnes działa na odległość, także przez papier lub szkło. Im bliżej, tym siła jest większa.
+
+  - id: magnetism-20
+    level: 2
+    question: Czy stalową igłę można namagnesować, pocierając ją magnesem w jedną stronę?
+    answer: true
+    explanation: Stal potrafi zachować namagnesowanie. Taka igła położona na pływającym korku działa jak kompas.
+
+  - id: magnetism-21
+    level: 3
+    question: Na magnesie wisi żelazny gwóźdź, a na nim drugi. Gdy odrywasz pierwszy od magnesu, drugi odpada. Dlaczego?
+    answer: Pierwszy był magnesem tylko przy magnesie
+    wrong:
+      - Pierwszy stał się na stałe magnesem
+      - Pierwszy naelektryzował się od magnesu
+      - Drugi zmienił biegun i zaczął się odpychać
+    explanation: Żelazo w pobliżu magnesu samo się magnesuje, ale po oddaleniu szybko traci tę właściwość.
+
+  - id: magnetism-22
+    level: 3
+    question: Badasz, czy siła elektromagnesu zależy od liczby zwojów. Co musi być takie samo w każdej próbie?
+    answer: natężenie prądu i rdzeń
+    wrong:
+      - liczba zwojów i rdzeń
+      - liczba zwojów i natężenie prądu
+      - liczba przyciągniętych spinaczy
+    explanation: Zmieniamy tylko badaną wielkość, czyli liczbę zwojów. Liczba przyciągniętych spinaczy to wynik pomiaru.
+
+  - id: magnetism-23
+    level: 2
+    question: 'Obok magnesu stoi kompas. W którą stronę wskaże biegun N jego igły?'
+    figure:
+      alt: 'Poziomy magnes sztabkowy: po lewej biegun N, po prawej biegun S. Kompas stoi na prawo od bieguna S'
+      box: [0, 0, 30, 6]
+      draw:
+        - { area: [[2, 1.5], [9.5, 1.5], [9.5, 4.5], [2, 4.5]] }
+        - { text: [5.75, 3], is: 'N' }
+        - { line: [[9.5, 1.5], [17, 1.5], [17, 4.5], [9.5, 4.5], [9.5, 1.5]] }
+        - { text: [13.25, 3], is: 'S' }
+        - { circle: [23, 3, 2] }
+        - { text: [23, 3], is: '?' }
+    answer: 'w lewo'
+    wrong: ['w prawo', 'w górę rysunku', 'w dół rysunku']
+    explanation: 'Biegun S magnesu przyciąga biegun N igły, więc igła wskaże w jego stronę, czyli w lewo.'
+
+  - id: magnetism-24
+    level: 3
+    question: 'Kompas stoi nad środkiem magnesu. W którą stronę wskaże biegun N jego igły?'
+    figure:
+      alt: 'Poziomy magnes sztabkowy: po lewej biegun S, po prawej biegun N. Kompas leży nad środkiem magnesu'
+      box: [0, 0, 30, 11]
+      draw:
+        - { line: [[6, 1], [15, 1], [15, 4], [6, 4], [6, 1]] }
+        - { text: [10.5, 2.5], is: 'S' }
+        - { area: [[15, 1], [24, 1], [24, 4], [15, 4]] }
+        - { text: [19.5, 2.5], is: 'N' }
+        - { circle: [15, 8.3, 2] }
+        - { text: [15, 8.3], is: '?' }
+    answer: 'w lewo'
+    wrong: ['w prawo', 'w górę rysunku', 'w dół rysunku']
+    explanation: 'Na zewnątrz magnesu linie pola biegną od N do S, więc nad magnesem prowadzą w lewo. Biegun N igły ustawia się zgodnie z nimi.'
+
+  - id: magnetism-25
+    level: 1
+    question: 'W której parze magnesy się odpychają?'
+    figure:
+      alt: 'Trzy pary magnesów. Para A: N S oraz N S. Para B: N S oraz S N. Para C: S N oraz S N'
+      box: [0, 0, 30, 12]
+      draw:
+        - { text: [2, 10.25], is: 'A' }
+        - { area: [[4, 9], [9.5, 9], [9.5, 11.5], [4, 11.5]] }
+        - { text: [6.75, 10.25], is: 'N' }
+        - { line: [[9.5, 9], [15, 9], [15, 11.5], [9.5, 11.5], [9.5, 9]] }
+        - { text: [12.25, 10.25], is: 'S' }
+        - { area: [[18, 9], [23.5, 9], [23.5, 11.5], [18, 11.5]] }
+        - { text: [20.75, 10.25], is: 'N' }
+        - { line: [[23.5, 9], [29, 9], [29, 11.5], [23.5, 11.5], [23.5, 9]] }
+        - { text: [26.25, 10.25], is: 'S' }
+        - { text: [2, 6], is: 'B' }
+        - { area: [[4, 4.75], [9.5, 4.75], [9.5, 7.25], [4, 7.25]] }
+        - { text: [6.75, 6], is: 'N' }
+        - { line: [[9.5, 4.75], [15, 4.75], [15, 7.25], [9.5, 7.25], [9.5, 4.75]] }
+        - { text: [12.25, 6], is: 'S' }
+        - { line: [[18, 4.75], [23.5, 4.75], [23.5, 7.25], [18, 7.25], [18, 4.75]] }
+        - { text: [20.75, 6], is: 'S' }
+        - { area: [[23.5, 4.75], [29, 4.75], [29, 7.25], [23.5, 7.25]] }
+        - { text: [26.25, 6], is: 'N' }
+        - { text: [2, 1.75], is: 'C' }
+        - { line: [[4, 0.5], [9.5, 0.5], [9.5, 3], [4, 3], [4, 0.5]] }
+        - { text: [6.75, 1.75], is: 'S' }
+        - { area: [[9.5, 0.5], [15, 0.5], [15, 3], [9.5, 3]] }
+        - { text: [12.25, 1.75], is: 'N' }
+        - { line: [[18, 0.5], [23.5, 0.5], [23.5, 3], [18, 3], [18, 0.5]] }
+        - { text: [20.75, 1.75], is: 'S' }
+        - { area: [[23.5, 0.5], [29, 0.5], [29, 3], [23.5, 3]] }
+        - { text: [26.25, 1.75], is: 'N' }
+    answer: 'w parze B'
+    wrong: ['w parze A', 'w parze C', 'w żadnej']
+    explanation: 'Liczą się bieguny, które są naprzeciwko siebie. W parze B są to dwa bieguny S, więc się odpychają.'

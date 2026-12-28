@@ -1,0 +1,65 @@
+title: Matematyka
+color: '#c2185b'
+icon: 🧮
+stages:
+  - name: Klasy 4-6
+    topics:
+      - natural-numbers
+      - natural-operations
+      - integers
+      - fractions
+      - simple-equations
+      - lines-segments
+      - angles
+      - polygons-circles
+      - solids-nets
+      - geometry-calculations
+      - practical-calculations
+      - tables-charts
+      - word-problems
+  - name: Klasy 7-8
+    topics:
+      - powers
+      - expressions
+      - percentages
+      - linear-equations
+      - proportions
+      - plane-geometry
+      - pythagoras
+      - areas
+      - coordinates
+      - prisms-pyramids
+      - statistics
+      - symmetry
+      - egzamin-2025
+  - name: 'Liceum i technikum: zakres podstawowy'
+    topics:
+      - real-numbers
+      - algebraic-expressions
+      - equations-inequalities
+      - equation-systems
+      - function-properties
+      - sequences
+      - trigonometry
+      - circles-similarity
+      - analytic-geometry
+      - solid-geometry
+      - combinatorics
+      - probability-averages
+      - quadratic-optimization
+  - name: 'Liceum i technikum: rozszerzenie i matura'
+    advanced: true
+    topics:
+      - logarithms-extended
+      - polynomials
+      - parameter-equations
+      - quadratic-systems
+      - function-transformations
+      - sequence-limits
+      - trigonometric-functions
+      - cyclic-quadrilaterals
+      - vectors-tangents
+      - solid-sections
+      - permutations-combinations
+      - conditional-probability
+      - derivatives

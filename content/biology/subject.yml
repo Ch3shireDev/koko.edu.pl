@@ -1,0 +1,69 @@
+title: Biologia
+color: '#0b7a5e'
+icon: 🌱
+stages:
+  - name: 'Klasa 4: przyroda'
+    topics:
+      - nature-study
+      - orientation
+      - weather
+      - my-body
+      - health-safety
+      - local-nature
+      - landscape
+  - name: Klasy 5-8
+    topics:
+      - basics
+      - microbes
+      - plants
+      - invertebrates
+      - vertebrates
+      - skin-movement
+      - nutrition
+      - blood-immunity
+      - breathing-excretion
+      - nervous-senses
+      - hormones-reproduction
+      - genetics
+      - evolution
+      - ecology
+      - ecosystems
+      - environment
+      - nature-conservation
+  - name: 'Liceum i technikum: zakres podstawowy'
+    topics:
+      - life-chemistry
+      - eukaryotic-cell
+      - enzymes-respiration
+      - cell-division
+      - human-digestion-physiology
+      - immune-response
+      - gas-exchange-circulation
+      - kidney-osmoregulation
+      - hormonal-regulation
+      - neural-regulation
+      - muscles-thermoregulation
+      - human-reproduction-ontogeny
+      - gene-expression
+      - mendelian-genetics
+      - gene-technology
+      - evolution-mechanisms
+      - population-dynamics
+      - biodiversity-threats
+  - name: 'Liceum i technikum: rozszerzenie i matura'
+    advanced: true
+    topics:
+      - metabolic-pathways
+      - classification
+      - prokaryotes
+      - fungi-protists
+      - plant-water
+      - plant-reproduction
+      - animal-diversity
+      - animal-physiology
+      - viruses
+      - gene-regulation
+      - advanced-genetics
+      - molecular-biotechnology
+      - population-genetics
+      - element-cycles

@@ -1,0 +1,291 @@
+title: Budowa cukrów
+description: Wzory Fischera i Hawortha, anomery i wiązanie O-glikozydowe.
+icon: 🍯
+requires: [proteins-sugars, isomerism-mechanisms]
+
+examples:
+  - title: Od wzoru Fischera do Hawortha
+    for: [sugar-structure-06, sugar-structure-21]
+    problem: 'W projekcji Fischera D-glukozy grupa $OH$ przy atomie nr 2 jest po prawej. Gdzie jest we wzorze Hawortha?'
+    steps:
+      - 'Łańcuch zamyka się w pierścień: atom nr 1 łączy się z tlenem przy atomie nr 5.'
+      - 'Grupy, które we wzorze Fischera są po prawej, trafiają pod pierścień, a te z lewej nad pierścień.'
+      - 'Grupa $OH$ przy atomie nr 2 jest pod pierścieniem.'
+    try:
+      problem: 'W projekcji Fischera D-glukozy grupa $OH$ przy atomie nr 3 jest po lewej. Gdzie jest we wzorze Hawortha?'
+      steps:
+        - 'Lewa strona wzoru Fischera odpowiada górze pierścienia.'
+        - 'Grupa $OH$ jest $\boxed{?}$'
+      answer: nad pierścieniem
+      wrong: [pod pierścieniem, w płaszczyźnie pierścienia, przy atomie nr 6]
+      explanation: 'Prawa strona to dół, a lewa to góra. Dlatego w glukozie grupy przy atomach 2 i 3 są po przeciwnych stronach.'
+
+  - title: Czy dwucukier jest redukujący
+    for: [sugar-structure-09, sugar-structure-11, sugar-structure-19]
+    problem: 'W maltozie atom nr 1 pierwszej reszty glukozy łączy się przez tlen z atomem nr 4 drugiej reszty. Czy maltoza da lustro srebrne?'
+    steps:
+      - 'Pierwsza reszta ma zablokowany atom nr 1, więc nie otworzy pierścienia.'
+      - 'Druga reszta ma wolną grupę $OH$ przy atomie nr 1. Pierścień się otwiera i pojawia się grupa $CHO$.'
+      - 'Maltoza jest cukrem redukującym i da lustro srebrne.'
+    try:
+      problem: 'W sacharozie atom nr 1 glukozy łączy się przez tlen z atomem nr 2 fruktozy, a oba są anomeryczne. Jaki będzie wynik próby Tollensa?'
+      steps:
+        - Oba anomeryczne atomy węgla są zablokowane, więc żaden pierścień się nie otworzy.
+        - 'Wynik próby jest $\boxed{?}$'
+      answer: ujemny
+      wrong: [dodatni, dodatni tylko na zimno, dodatni po dodaniu jodu]
+      explanation: 'Bez wolnej grupy przy anomerycznym atomie węgla nie powstanie grupa redukująca.'
+
+tasks:
+  - id: sugar-structure-01
+    level: 1
+    question: 'Ile asymetrycznych atomów węgla ma łańcuchowa cząsteczka glukozy $CHO(CHOH)_4CH_2OH$?'
+    answer: '4'
+    wrong: ['3', '5', '6']
+    explanation: 'To atomy z grup $CHOH$. Węgiel grupy $CHO$ ma wiązanie podwójne, a $CH_2OH$ dwa atomy H.'
+
+  - id: sugar-structure-02
+    level: 1
+    question: 'Położenie grupy $OH$ przy którym atomie węgla decyduje, że glukoza należy do szeregu D?'
+    answer: przy atomie nr 5
+    wrong: [przy atomie nr 1, przy atomie nr 2, przy atomie nr 6]
+    explanation: 'Liczy się asymetryczny atom najdalszy od grupy $CHO$. W szeregu D jego grupa $OH$ jest we wzorze Fischera po prawej.'
+
+  - id: sugar-structure-03
+    level: 2
+    question: 'Ile asymetrycznych atomów węgla ma łańcuchowa cząsteczka fruktozy $CH_2OHCO(CHOH)_3CH_2OH$?'
+    answer: '3'
+    wrong: ['2', '4', '5']
+    explanation: 'Grupa ketonowa przy atomie nr 2 odbiera jedno centrum w porównaniu z glukozą.'
+
+  - id: sugar-structure-04
+    level: 2
+    question: 'Glukoza zamyka się w sześcioczłonowy pierścień z atomem tlenu. Która grupa $OH$ reaguje z grupą $CHO$?'
+    answer: ta przy atomie nr 5
+    wrong: [ta przy atomie nr 2, ta przy atomie nr 4, ta przy atomie nr 6]
+    explanation: 'Pierścień tworzą atomy węgla nr 1-5 i tlen, razem 6. Grupa przy atomie nr 4 dałaby pierścień pięcioczłonowy.'
+
+  - id: sugar-structure-05
+    level: 1
+    question: 'Czym różnią się $\alpha$- i $\beta$-D-glukopiranoza?'
+    answer: 'położeniem grupy $OH$ przy atomie nr 1'
+    wrong: ['położeniem grupy $OH$ przy atomie nr 5', 'liczbą atomów tworzących pierścień', 'położeniem grupy $CH_2OH$ w pierścieniu']
+    explanation: 'Przy zamykaniu pierścienia na atomie nr 1 powstaje nowe centrum asymetrii. Takie izomery to anomery.'
+
+  - id: sugar-structure-06
+    level: 1
+    question: 'Gdzie leży grupa $OH$ przy atomie nr 1 we wzorze Hawortha $\alpha$-D-glukopiranozy? Grupa $CH_2OH$ jest nad pierścieniem.'
+    answer: pod pierścieniem
+    wrong: [nad pierścieniem, wewnątrz pierścienia, w grupie $CH_2OH$]
+    explanation: 'W formie $\alpha$ grupa $OH$ leży po przeciwnej stronie niż $CH_2OH$, a w formie $\beta$ po tej samej.'
+
+  - id: sugar-structure-07
+    level: 2
+    question: 'We wzorze Fischera D-galaktozy grupa $OH$ przy atomie nr 4 jest po lewej, a w D-glukozie po prawej. Co to oznacza we wzorach Hawortha?'
+    answer: 'W galaktozie ta grupa jest nad pierścieniem'
+    wrong: ['W galaktozie ta grupa jest pod pierścieniem', 'W galaktozie pierścień jest pięcioczłonowy', 'W obu cukrach ta grupa jest nad pierścieniem']
+    explanation: 'Lewa strona wzoru Fischera to góra pierścienia. To jedyna różnica między tymi cukrami w szeregu D.'
+
+  - id: sugar-structure-08
+    level: 1
+    question: Jakie wiązanie łączy reszty glukozy w maltozie?
+    answer: '$\alpha$-1,4-O-glikozydowe'
+    wrong: ['$\beta$-1,4-O-glikozydowe', '$\alpha$-1,6-O-glikozydowe', '$\beta$-1,6-O-glikozydowe']
+    explanation: 'Maltoza powstaje z rozpadu skrobi i ma takie samo wiązanie. Wiązanie $\beta$-1,4 jest w celulozie.'
+
+  - id: sugar-structure-09
+    level: 2
+    question: Dlaczego sacharoza nie daje próby Trommera z ceglastym osadem, choć zawiera glukozę?
+    answer: Oba anomeryczne atomy węgla są związane
+    wrong: ['Nie ma w cząsteczce żadnych grup $OH$', 'Glukoza ma w niej konfigurację L', 'Wiązanie glikozydowe jest typu 1,4']
+    explanation: 'Żaden z pierścieni nie może się otworzyć i odsłonić grupy redukującej. Dopiero hydroliza uwalnia cukry redukujące.'
+
+  - id: sugar-structure-10
+    level: 1
+    question: 'Roztwór sacharozy ogrzano z kwasem i zobojętniono. Teraz daje dodatnią próbę Tollensa. Co powstało?'
+    answer: glukoza i fruktoza
+    wrong: [dwie cząsteczki glukozy, glukoza i galaktoza, dwie cząsteczki fruktozy]
+    explanation: 'Hydroliza przecięła wiązanie glikozydowe. Dwie cząsteczki glukozy daje maltoza, a glukozę z galaktozą laktoza.'
+
+  - id: sugar-structure-11
+    level: 2
+    question: 'W laktozie atom nr 1 galaktozy łączy się z atomem nr 4 glukozy. Czy laktoza ma właściwości redukujące?'
+    answer: 'tak, bo atom nr 1 glukozy jest wolny'
+    wrong: ['tak, bo atom nr 1 galaktozy jest wolny', 'nie, bo oba atomy nr 1 są związane', 'nie, bo dwucukry nigdy nie redukują']
+    explanation: 'Pierścień glukozy może się otworzyć i odsłonić grupę $CHO$. Tak samo zachowuje się maltoza.'
+
+  - id: sugar-structure-12
+    level: 2
+    question: Czym różnią się wiązania między resztami glukozy w amylozie i w celulozie?
+    answer: 'amyloza ma $\alpha$-1,4, a celuloza $\beta$-1,4'
+    wrong: ['amyloza ma $\beta$-1,4, a celuloza $\alpha$-1,4', 'amyloza ma $\alpha$-1,6, a celuloza $\alpha$-1,4', 'amyloza ma $\alpha$-1,4, a celuloza $\beta$-1,6']
+    explanation: 'Przez to amyloza zwija się w spiralę, a celuloza tworzy proste łańcuchy, które łączą się w mocne włókna.'
+
+  - id: sugar-structure-13
+    level: 2
+    question: 'Amylopektyna, czyli składnik skrobi, ma rozgałęzione łańcuchy. Jakie wiązanie tworzy rozgałęzienie?'
+    answer: '$\alpha$-1,6-O-glikozydowe'
+    wrong: ['$\alpha$-1,4-O-glikozydowe', '$\beta$-1,4-O-glikozydowe', '$\alpha$-1,2-O-glikozydowe']
+    explanation: 'Grupa $OH$ przy atomie nr 4 jest już zajęta w łańcuchu, więc boczna gałąź przyłącza się do atomu nr 6.'
+
+  - id: sugar-structure-14
+    level: 2
+    question: Masz roztwory glukozy i fruktozy. Czym je odróżnisz?
+    answer: 'wodą bromową z $NaHCO_3$'
+    wrong: ['odczynnikiem Tollensa', 'zasadową zawiesiną $Cu(OH)_2$', 'roztworem jodu w $KI$']
+    explanation: 'Brom utlenia grupę $CHO$ glukozy i się odbarwia, a grupy ketonowej nie rusza. Próby Tollensa i Trommera dają oba cukry.'
+
+  - id: sugar-structure-15
+    level: 3
+    question: 'Czystą $\alpha$-D-glukozę rozpuszczono w wodzie. Kąt skręcania światła spolaryzowanego powoli się zmienia, a potem ustala. Dlaczego?'
+    answer: 'Ustala się równowaga form $\alpha$ i $\beta$'
+    wrong: ['Glukoza zmienia się we fruktozę', 'Forma D zmienia się w formę L', 'Glukoza powoli się utlenia']
+    explanation: 'Pierścień otwiera się i zamyka na dwa sposoby. Oba anomery skręcają światło o inny kąt. To mutarotacja.'
+
+  - id: sugar-structure-16
+    level: 3
+    question: 'Grupę $CHO$ glukozy zredukowano wodorem. Ile grup $OH$ ma cząsteczka produktu, sorbitolu?'
+    answer: '6'
+    wrong: ['4', '5', '7']
+    explanation: 'Glukoza w formie łańcuchowej ma 5 grup $OH$, a grupa $CHO$ zmienia się w $CH_2OH$. Sorbitol to słodzik.'
+
+  - id: sugar-structure-17
+    level: 3
+    question: 'Ile stereoizomerów ma aldoheksoza o wzorze łańcuchowym $CHO(CHOH)_4CH_2OH$?'
+    answer: '16'
+    wrong: ['4', '8', '32']
+    explanation: 'Są 4 centra asymetrii, więc $2^4 = 16$. Połowa należy do szeregu D, a połowa do szeregu L.'
+
+  - id: sugar-structure-18
+    level: 3
+    question: 'Czym wzór Fischera L-glukozy różni się od wzoru D-glukozy?'
+    answer: 'Każda grupa $OH$ z atomów 2-5 jest po drugiej stronie'
+    wrong: ['Tylko grupa $OH$ przy atomie nr 5 jest po drugiej stronie', 'Tylko grupa $OH$ przy atomie nr 2 jest po drugiej stronie', 'Zamiast grupy aldehydowej jest grupa ketonowa']
+    explanation: 'L-glukoza to lustrzane odbicie. Zmiana przy samym atomie nr 5 dałaby inny cukier, a nie enancjomer glukozy.'
+
+  - id: sugar-structure-19
+    level: 3
+    question: 'W trehalozie dwie reszty glukozy łączy wiązanie 1,1-O-glikozydowe. Jaki będzie wynik próby Tollensa?'
+    answer: 'ujemny, bo oba atomy nr 1 są związane'
+    wrong: ['dodatni, bo jeden atom nr 1 jest wolny', 'dodatni, bo trehaloza zawiera glukozę', 'ujemny, bo trehaloza nie ma grup $OH$']
+    explanation: 'Wiązanie zajmuje anomeryczne atomy węgla obu reszt, więc żaden pierścień się nie otworzy. Tak samo jest w sacharozie.'
+
+  - id: sugar-structure-20
+    level: 2
+    question: 'Reszta fruktozy w sacharozie ma pierścień z 4 atomów węgla i 1 atomu tlenu. Jak nazywa się taka forma?'
+    answer: furanozowa
+    wrong: [piranozowa, pentozowa, anomeryczna]
+    explanation: 'Furanoza to pierścień pięcioczłonowy, a piranoza sześcioczłonowy. Pentoza to cukier o 5 atomach węgla, a fruktoza ma ich 6.'
+
+  - id: sugar-structure-21
+    level: 2
+    question: 'Atomów H przy pierścieniu nie narysowano. Jaki to cukier?'
+    figure:
+      alt: 'Wzór Hawortha: sześcioczłonowy pierścień z atomem O z tyłu po prawej. Grupa CH2OH nad pierścieniem. Od prawego atomu węgla zgodnie z ruchem wskazówek zegara grupy OH są: nad, pod, nad i pod pierścieniem'
+      box: [0, 0, 300, 160]
+      draw:
+        - { line: [[225, 85], [193.4, 108.7]] }
+        - { line: [[176.5, 115], [105, 115]] }
+        - { line: [[105, 115], [65, 85]] }
+        - { line: [[65, 85], [105, 55]] }
+        - { line: [[105, 55], [185, 55]] }
+        - { line: [[185, 55], [225, 85]] }
+        - { line: [[225, 85], [225, 110]] }
+        - { line: [[185, 55], [185, 28]] }
+        - { line: [[105, 55], [105, 76]] }
+        - { line: [[65, 85], [65, 60]] }
+        - { line: [[105, 115], [105, 140]] }
+        - { text: [185, 115], is: 'O' }
+        - { text: [230.5, 120], is: 'OH' }
+        - { text: [190.5, 18], is: 'OH' }
+        - { text: [110.5, 86], is: 'OH' }
+        - { text: [59.5, 50], is: 'HO' }
+        - { text: [124.5, 150], is: 'CH₂OH' }
+    answer: '$\beta$-D-glukopiranoza'
+    wrong: ['$\alpha$-D-glukopiranoza', '$\beta$-D-galaktopiranoza', '$\alpha$-D-galaktopiranoza']
+    explanation: 'Grupa $OH$ przy atomie nr 1, po prawej, jest po tej samej stronie co $CH_2OH$, więc to $\beta$. W galaktozie $OH$ przy atomie nr 4 byłaby nad pierścieniem.'
+
+  - id: sugar-structure-22
+    level: 2
+    question: 'Pominięto grupy $OH$. Jakie wiązanie O-glikozydowe łączy te dwie reszty D-glukozy?'
+    figure:
+      alt: 'Dwa pierścienie Hawortha obok siebie, każdy z atomem O z tyłu po prawej i grupą CH2OH nad pierścieniem. Prawy atom węgla lewego pierścienia i lewy atom węgla prawego łączy atom O leżący pod pierścieniami'
+      box: [0, 0, 300, 120]
+      draw:
+        - { line: [[118, 58], [101.1, 74.9]] }
+        - { line: [[84.5, 83], [43, 83]] }
+        - { line: [[43, 83], [18, 58]] }
+        - { line: [[18, 58], [43, 33]] }
+        - { line: [[43, 33], [93, 33]] }
+        - { line: [[93, 33], [118, 58]] }
+        - { line: [[43, 83], [43, 104]] }
+        - { line: [[278, 58], [261.1, 74.9]] }
+        - { line: [[244.5, 83], [203, 83]] }
+        - { line: [[203, 83], [178, 58]] }
+        - { line: [[178, 58], [203, 33]] }
+        - { line: [[203, 33], [253, 33]] }
+        - { line: [[253, 33], [278, 58]] }
+        - { line: [[203, 83], [203, 104]] }
+        - { line: [[118, 58], [141.5, 23.5]] }
+        - { line: [[154.5, 23.5], [178, 58]] }
+        - { text: [93, 83], is: 'O' }
+        - { text: [62.5, 114], is: 'CH₂OH' }
+        - { text: [253, 83], is: 'O' }
+        - { text: [222.5, 114], is: 'CH₂OH' }
+        - { text: [148, 14], is: 'O' }
+    answer: '$\alpha$-1,4'
+    wrong: ['$\beta$-1,4', '$\alpha$-1,6', '$\alpha$-1,1']
+    explanation: 'Atom nr 1 leży zaraz za tlenem pierścienia, tu po prawej, a nr 4 naprzeciwko. Mostek odchodzi od atomu nr 1 w dół, więc to $\alpha$.'
+
+  - id: sugar-structure-23
+    level: 2
+    question: 'W D-glukozie grupy $OH$ przy atomach 2-5 są kolejno: z prawej, lewej, prawej i prawej. Gdzie różni się ten cukier?'
+    figure:
+      alt: 'Projekcja Fischera. U góry CHO, u dołu CH2OH. Grupy OH przy atomach od 2 do 5 są kolejno: z prawej, z lewej, z lewej, z prawej'
+      box: [0, 0, 300, 165]
+      draw:
+        - { line: [[145, 145], [145, 126]] }
+        - { line: [[115.5, 126], [145, 126]] }
+        - { line: [[145, 126], [174.5, 126]] }
+        - { line: [[145, 126], [145, 97]] }
+        - { line: [[115.5, 97], [145, 97]] }
+        - { line: [[145, 97], [174.5, 97]] }
+        - { line: [[145, 97], [145, 68]] }
+        - { line: [[115.5, 68], [145, 68]] }
+        - { line: [[145, 68], [174.5, 68]] }
+        - { line: [[145, 68], [145, 39]] }
+        - { line: [[115.5, 39], [145, 39]] }
+        - { line: [[145, 39], [174.5, 39]] }
+        - { line: [[145, 39], [145, 20]] }
+        - { text: [156, 155], is: 'CHO' }
+        - { text: [164.5, 10], is: 'CH₂OH' }
+        - { text: [107, 126], is: 'H' }
+        - { text: [188.5, 126], is: 'OH' }
+        - { text: [101.5, 97], is: 'HO' }
+        - { text: [183, 97], is: 'H' }
+        - { text: [101.5, 68], is: 'HO' }
+        - { text: [183, 68], is: 'H' }
+        - { text: [107, 39], is: 'H' }
+        - { text: [188.5, 39], is: 'OH' }
+    answer: 'przy atomie nr 4'
+    wrong: ['przy atomie nr 2', 'przy atomie nr 3', 'przy atomie nr 5']
+    explanation: 'Atom nr 1 to węgiel grupy $CHO$ u góry. Różnica jest w trzecim rzędzie pod nim, czyli przy atomie nr 4. To D-galaktoza.'
+
+generators:
+  - id: sugar-structure-oligosaccharide-mass
+    params: { n: [3, 20] }
+    compute: { s: 180*n, q: n - 1, w: 162*n + 18 }
+    question: 'Łańcuch powstał z cząsteczek glukozy (180 u) w liczbie **<n>**. Jaką ma masę cząsteczkową? Masa wody: 18 u.'
+    answer: w
+    wrong: [180*n, 162*n, 180*n - 18, w + 18]
+    option: <value> u
+    explanation: 'Wiązań glikozydowych jest <q>, a przy każdym odchodzi woda: $<s> - <q> \cdot 18 = <w>$ u.'
+
+  - id: sugar-structure-maltose-hydrolysis
+    params: { k: [1, 12] }
+    compute: { m: 342*k, n: 2*k, w: 360*k }
+    question: 'Ile gramów glukozy (180 g/mol) powstanie z całkowitej hydrolizy **<m> g** maltozy (342 g/mol)?'
+    answer: w
+    wrong: [342*k, 180*k, 324*k, 720*k]
+    option: <value> g
+    explanation: 'Z 1 mola maltozy powstają 2 mole glukozy, tu $<n> \cdot 180 = <w>$ g. Masa rośnie, bo przyłącza się woda.'

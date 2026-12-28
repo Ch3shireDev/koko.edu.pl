@@ -1,0 +1,411 @@
+title: Kompresja i protokoły
+description: Kompresja stratna i bezstratna, podsieci, przełączniki i protokoły.
+icon: 🗜️
+requires: [systems-internet]
+
+examples:
+  - title: Kod Huffmana
+    for: [compression-protocols-24, compression-protocols-09, compression-protocols-huffman, compression-protocols-tree-bits]
+    problem: W tekście AAAABBC kody liter to A = 0, B = 10, C = 11. Ile bitów zajmie tekst?
+    steps:
+      - 'Cztery litery A po 1 bicie: 4 bity.'
+      - 'Dwie litery B po 2 bity i jedna C po 2 bity: 6 bitów.'
+      - $4 + 6 = 10$ bitów. W kodzie ASCII po 8 bitów byłoby ich 56.
+    try:
+      problem: Te same kody. Ile bitów zajmie tekst AAAAABCC?
+      steps:
+        - 'Pięć liter A po 1 bicie: 5 bitów.'
+        - Trzy pozostałe litery po 2 bity dają 6 bitów.
+        - $5 + 6 = \boxed{?}$
+      answer: '11'
+      wrong:
+        - '8'
+        - '16'
+        - '13'
+      explanation: Najczęstsza litera ma najkrótszy kod, więc tekst zajmuje mniej niż przy 2 bitach na każdą literę.
+
+  - title: Rozmiar podsieci
+    for: [compression-protocols-14, compression-protocols-15, compression-protocols-16, compression-protocols-subnet]
+    problem: Ile urządzeń można zaadresować w podsieci z maską /28?
+    steps:
+      - Adres IPv4 ma 32 bity, więc na urządzenia zostaje $32 - 28 = 4$ bity.
+      - 4 bity dają $2^4 = 16$ adresów.
+      - Odejmujemy adres sieci i adres rozgłoszeniowy. Zostaje 14.
+    try:
+      problem: Ile urządzeń można zaadresować w podsieci z maską /27?
+      steps:
+        - 'Na urządzenia zostaje 5 bitów: $2^5 = 32$ adresy.'
+        - $32 - 2 = \boxed{?}$
+      answer: '30'
+      wrong:
+        - '32'
+        - '27'
+        - '62'
+      explanation: Pierwszy adres oznacza sieć, a ostatni służy do rozgłaszania, więc nie dostaje ich żadne urządzenie.
+
+tasks:
+  - id: compression-protocols-01
+    level: 1
+    question: Kompresja RLE zapisuje serię jednakowych znaków jako ich liczbę i znak. Jak zapisze AAAABBBCC?
+    answer: 4A3B2C
+    wrong:
+      - A4BBBCC
+      - 9ABC
+      - 3A3B3C
+    explanation: Są cztery litery A, trzy B i dwie C. Zamiast 9 znaków wystarczy 6.
+
+  - id: compression-protocols-02
+    level: 2
+    question: RLE zapisuje każdą serię jako liczbę i znak. Który tekst po takiej kompresji będzie dłuższy niż przed nią?
+    answer: KOTKOT
+    wrong:
+      - AAAKKK
+      - OOOOOO
+      - TTKKOO
+    explanation: Każda seria ma tu jeden znak, więc powstaje 1K1O1T1K1O1T. TTKKOO zachowa długość, a pozostałe się skrócą.
+
+  - id: compression-protocols-03
+    level: 1
+    question: Które dane trzeba skompresować bezstratnie?
+    answer: kod programu
+    wrong:
+      - zdjęcie z wakacji
+      - piosenkę na telefon
+      - film do obejrzenia w sieci
+    explanation: Zmiana jednego znaku może zepsuć program. W zdjęciu lub piosence drobnych różnic zwykle nie widać i nie słychać.
+
+  - id: compression-protocols-04
+    level: 1
+    question: Dlaczego plik MP3 jest dużo mniejszy od nagrania bez kompresji?
+    answer: Pomija dźwięki, których prawie nie słychać
+    wrong:
+      - Skraca nagranie o początek i koniec
+      - Zapisuje tylko głos, bez instrumentów
+      - Odtwarza nagranie dwa razy szybciej
+    explanation: To kompresja stratna. Usuniętych dźwięków nie da się potem odzyskać.
+
+  - id: compression-protocols-05
+    level: 2
+    question: Otwierasz zdjęcie JPG, zmieniasz drobiazg i zapisujesz znowu jako JPG. Robisz tak 30 razy. Co się stanie?
+    answer: Obraz będzie coraz gorszy
+    wrong:
+      - Rozdzielczość zmaleje 30 razy
+      - Nic, bo JPG jest bezstratny
+      - Zdjęcie zmieni się w grafikę wektorową
+    explanation: Każdy zapis JPG ponownie odrzuca część szczegółów. Do pracy lepiej używać formatu bezstratnego, np. PNG.
+
+  - id: compression-protocols-06
+    level: 2
+    question: Pakujesz do ZIP folder z 500 zdjęciami JPG i archiwum jest prawie tak samo duże. Dlaczego?
+    answer: Zdjęcia są już skompresowane
+    wrong:
+      - ZIP nie obsługuje obrazów
+      - ZIP działa tylko dla jednego pliku
+      - Zdjęć jest za mało na kompresję
+    explanation: Kompresja szuka powtórzeń, a w plikach JPG prawie ich już nie ma. Tekst zmniejszyłby się kilka razy.
+
+  - id: compression-protocols-07
+    level: 2
+    question: W zestawie kodów o różnej długości żaden kod nie może być początkiem innego. Który zestaw to spełnia?
+    answer: 0, 10, 11
+    wrong:
+      - 0, 01, 11
+      - 1, 10, 00
+      - 0, 1, 10
+    explanation: Wtedy każdy ciąg bitów da się odczytać tylko w jeden sposób. W pozostałych zestawach 0 lub 1 zaczyna inny kod.
+
+  - id: compression-protocols-24
+    level: 1
+    question: 'W tekście litera E występuje bardzo często, a F rzadko. Jakie kody dostaną w kompresji Huffmana?'
+    answer: 'E krótszy niż F'
+    wrong:
+      - 'E dłuższy niż F'
+      - 'oba tej samej długości'
+      - 'tylko E dostanie kod'
+    explanation: 'Krótkie kody dla częstych liter zmniejszają cały tekst. Każda litera musi mieć kod, żeby dało się ją odczytać.'
+
+  - id: compression-protocols-09
+    level: 3
+    question: Słowo ABRAKADABRA ma litery A 5 razy, B i R po 2, K i D po 1. Ile bitów zajmie najkrótszy zapis kodem Huffmana (bez tabeli kodów)?
+    answer: '23'
+    wrong:
+      - '33'
+      - '22'
+      - '88'
+    explanation: 'Łączymy najrzadsze: 1 + 1 = 2, 2 + 2 = 4, 2 + 4 = 6, 5 + 6 = 11. Suma 2 + 4 + 6 + 11 to 23 bity. Stały kod 3-bitowy zajmie 33.'
+
+  - id: compression-protocols-10
+    level: 3
+    question: Firma reklamuje program, który bezstratnie zmniejszy każdy plik. Dlaczego to niemożliwe?
+    answer: Krótszych plików jest za mało dla wszystkich dłuższych
+    wrong:
+      - Procesory są jeszcze za wolne na takie obliczenia
+      - Bezstratnie można zmniejszyć tylko pliki graficzne
+      - Prawo zabrania kompresji plików innych osób
+    explanation: Dwa różne pliki dostałyby tę samą krótką postać i nie dałoby się ich rozróżnić przy rozpakowaniu.
+
+  - id: compression-protocols-11
+    level: 3
+    question: Człowiek słyszy dźwięki do około 20 kHz. Dlaczego na płytach CD zapisuje się aż 44 100 próbek na sekundę?
+    answer: Próbek musi być ponad dwa razy więcej niż drgań
+    wrong:
+      - Druga połowa próbek to zapasowa kopia nagrania
+      - Tyle próbek wymaga kompresja MP3
+      - Jedna próbka opisuje dwa instrumenty naraz
+    explanation: Żeby odtworzyć drgania o danej częstotliwości, trzeba próbkować ponad 2 razy częściej, czyli ponad 40 000 razy na sekundę.
+
+  - id: compression-protocols-12
+    level: 1
+    question: W pracowni 20 komputerów łączysz kablami w jedną sieć lokalną. Które urządzenie prześle ramkę tylko do właściwego komputera?
+    answer: przełącznik (switch)
+    wrong:
+      - modem
+      - drukarka sieciowa
+      - serwer DNS
+    explanation: Przełącznik pamięta, przy którym gnieździe jest dany adres MAC. Dawny koncentrator wysyłał ramki do wszystkich.
+
+  - id: compression-protocols-13
+    level: 2
+    question: Podczas rozmowy wideo ginie kilka pakietów. Dlaczego program zwykle używa UDP, a nie TCP?
+    answer: Spóźniony obraz jest już bezużyteczny
+    wrong:
+      - UDP zawsze odzyskuje zgubione pakiety
+      - TCP nie potrafi przesyłać dźwięku
+      - UDP szyfruje rozmowę, a TCP nie
+    explanation: TCP wstrzymałoby transmisję i wysyłało zgubione dane od nowa. W rozmowie lepszy jest drobny ubytek niż opóźnienie.
+
+  - id: compression-protocols-14
+    level: 2
+    question: Komputer ma adres 192.168.1.20 i maskę 255.255.255.0. Który komputer jest w tej samej podsieci?
+    answer: 192.168.1.200
+    wrong:
+      - 192.168.2.20
+      - 192.168.0.20
+      - 192.169.1.20
+    explanation: Przy tej masce trzy pierwsze liczby adresu muszą być takie same, a ostatnia może być różna.
+
+  - id: compression-protocols-15
+    level: 3
+    question: Jaki jest adres sieci dla komputera 192.168.1.70 z maską /26?
+    answer: 192.168.1.64
+    wrong:
+      - 192.168.1.0
+      - 192.168.1.26
+      - 192.168.1.127
+    explanation: Maska /26 dzieli ostatnią liczbę na bloki po 64 adresy. 70 leży w bloku od 64 do 127, a jego początek to adres sieci.
+
+  - id: compression-protocols-16
+    level: 2
+    question: Sieć z maską /24 dzielisz na równe podsieci z maską /26. Ile ich powstanie?
+    answer: '4'
+    wrong:
+      - '2'
+      - '64'
+      - '26'
+    explanation: Dwa dodatkowe bity maski dają 2 · 2 = 4 podsieci. Każda ma po 64 adresy.
+
+  - id: compression-protocols-17
+    level: 1
+    question: Na jednym komputerze działają serwer WWW i serwer poczty. Skąd system wie, któremu programowi przekazać dane z sieci?
+    answer: z numeru portu
+    wrong:
+      - z adresu MAC
+      - z maski podsieci
+      - z rozmiaru pakietu
+    explanation: Adres IP prowadzi do komputera, a port do konkretnego programu.
+
+  - id: compression-protocols-18
+    level: 2
+    question: 'Przeglądarka wysyła zapytanie. W jakiej kolejności dane są pakowane, od aplikacji do karty sieciowej?'
+    order:
+      - 'HTTP'
+      - 'TCP'
+      - 'IP'
+      - 'Ethernet'
+    explanation: 'Każda warstwa dodaje swój nagłówek. Odbiorca rozpakowuje je w odwrotnej kolejności.'
+
+  - id: compression-protocols-19
+    level: 2
+    question: Przez błąd w ustawieniach dwa routery odsyłają sobie ten sam pakiet w kółko. Co go w końcu zatrzyma?
+    answer: licznik TTL, który spadnie do zera
+    wrong:
+      - serwer DNS, który skasuje jego adres
+      - nadawca, który wyśle polecenie powrotu
+      - przełącznik, który zmieni jego adres MAC
+    explanation: Każdy router zmniejsza TTL o 1. Pakiet z zerem zostaje usunięty, więc nie krąży bez końca.
+
+  - id: compression-protocols-20
+    level: 3
+    question: Komputer zna adres IP drukarki w tej samej sieci, ale żeby wysłać ramkę, potrzebuje jej adresu MAC. Który protokół go ustali?
+    answer: ARP
+    wrong:
+      - DNS
+      - DHCP
+      - SMTP
+    explanation: ARP pyta całą sieć lokalną, kto ma dany adres IP. DNS zamienia nazwy na adresy IP, a DHCP je przydziela.
+
+  - id: compression-protocols-21
+    level: 2
+    question: 'Kod litery to cyfry na drodze od góry drzewa do tej litery. Jakie słowo zapisano jako 11111010?'
+    figure:
+      alt: 'Drzewo Huffmana. Krok w lewo to 0, a w prawo 1. Od góry w lewo jest E. W prawo i w lewo jest T. W prawo, w prawo i w lewo jest A. Trzy razy w prawo jest K'
+      box: [0, 0.3, 10, 6.2]
+      draw:
+        - { line: [[3.31, 5.92], [1.82, 4.66]] }
+        - { text: [2.15, 5.44], is: '0' }
+        - { line: [[3.49, 5.92], [5.11, 4.38]] }
+        - { text: [4.56, 5.43], is: '1' }
+        - { line: [[5.12, 4.21], [3.98, 3]] }
+        - { text: [4.12, 3.71], is: '0' }
+        - { line: [[5.29, 4.22], [6.91, 2.68]] }
+        - { text: [6.36, 3.73], is: '1' }
+        - { line: [[6.92, 2.51], [5.95, 1.32]] }
+        - { text: [6.01, 1.99], is: '0' }
+        - { line: [[7.08, 2.51], [8.05, 1.32]] }
+        - { text: [7.99, 1.99], is: '1' }
+        - { circle: [3.4, 6, 0.12] }
+        - { circle: [5.2, 4.3, 0.12] }
+        - { circle: [7, 2.6, 0.12] }
+        - { circle: [1.4, 4.3, 0.55] }
+        - { text: [1.4, 4.3], is: E }
+        - { circle: [3.6, 2.6, 0.55] }
+        - { text: [3.6, 2.6], is: T }
+        - { circle: [5.6, 0.9, 0.55] }
+        - { text: [5.6, 0.9], is: A }
+        - { circle: [8.4, 0.9, 0.55] }
+        - { text: [8.4, 0.9], is: K }
+    answer: KAT
+    wrong: [KTA, AKT, 'TAK']
+    explanation: 'Trzy jedynki prowadzą do K, potem 110 do A i 10 do T. Po każdej literze wracasz na górę drzewa.'
+
+  - id: compression-protocols-22
+    level: 1
+    question: 'Wiersz obrazka zapisujesz jako długości kolejnych serii, zawsze zaczynając od pustych pikseli. Jaki będzie zapis?'
+    figure:
+      alt: 'Wiersz 12 pikseli. Od lewej: 3 puste, 4 zamalowane, 2 puste i 3 zamalowane'
+      box: [0, 0, 12, 1]
+      draw:
+        - { line: [[0, 0], [12, 0], [12, 1], [0, 1]], tone: muted }
+        - { line: [[0, 0], [0, 1], [1, 1], [1, 0], [2, 0], [2, 1], [3, 1], [3, 0], [4, 0], [4, 1], [5, 1], [5, 0], [6, 0], [6, 1], [7, 1], [7, 0], [8, 0], [8, 1], [9, 1], [9, 0], [10, 0], [10, 1], [11, 1], [11, 0], [12, 0], [12, 1]], tone: muted }
+        - { area: [[3, 0], [7, 0], [7, 1], [3, 1]] }
+        - { area: [[9, 0], [12, 0], [12, 1], [9, 1]] }
+    answer: '3, 4, 2, 3'
+    wrong: ['4, 2, 3', '3, 4, 3, 2', '5, 7']
+    explanation: 'Od lewej są 3 puste, 4 zamalowane, 2 puste i 3 zamalowane piksele. Liczby 5 i 7 to łączna liczba pustych i zamalowanych.'
+
+  - id: compression-protocols-23
+    level: 2
+    question: 'W tej sieci wszyscy mają maskę 255.255.255.0. Jedno urządzenie ma zły adres i nie łączy się z resztą. Które?'
+    figure:
+      alt: 'Router ma adres 10.0.1.1. Łączą się z nim trzy komputery. A: 10.0.1.15, B: 10.0.2.20, C: 10.0.1.200'
+      box: [0, 0, 10, 4.4]
+      draw:
+        - { line: [[3.1, 2.85], [6.9, 2.85], [6.9, 4.35], [3.1, 4.35], [3.1, 2.85]] }
+        - { text: [5, 3.93], is: router }
+        - { text: [5, 3.27], is: '10.0.1.1' }
+        - { line: [[3.1, 3.6], [1.6, 3.6], [1.6, 1.55]] }
+        - { line: [[5, 2.85], [5, 1.55]] }
+        - { line: [[6.9, 3.6], [8.4, 3.6], [8.4, 1.55]] }
+        - { line: [[0.05, 0.05], [3.15, 0.05], [3.15, 1.55], [0.05, 1.55], [0.05, 0.05]] }
+        - { text: [1.6, 1.13], is: A }
+        - { text: [1.6, 0.47], is: '10.0.1.15' }
+        - { line: [[3.45, 0.05], [6.55, 0.05], [6.55, 1.55], [3.45, 1.55], [3.45, 0.05]] }
+        - { text: [5, 1.13], is: B }
+        - { text: [5, 0.47], is: '10.0.2.20' }
+        - { line: [[6.85, 0.05], [9.95, 0.05], [9.95, 1.55], [6.85, 1.55], [6.85, 0.05]] }
+        - { text: [8.4, 1.13], is: C }
+        - { text: [8.4, 0.47], is: '10.0.1.200' }
+    answer: komputer B
+    wrong: [komputer A, komputer C, router]
+    explanation: 'Przy tej masce trzy pierwsze liczby muszą być takie same jak u routera, a B ma 10.0.2. Ostatnia liczba może sięgać 254.'
+
+  - id: compression-protocols-25
+    level: 2
+    question: 'Przeglądarka otwiera połączenie TCP z serwerem, żeby pobrać stronę bez szyfrowania. Ułóż, co dzieje się po kolei.'
+    order:
+      - 'przeglądarka wysyła SYN'
+      - 'serwer odpowiada SYN-ACK'
+      - 'przeglądarka potwierdza: ACK'
+      - 'serwer wysyła dane strony'
+    explanation: 'Trzy pierwsze kroki to uzgadnianie połączenia. Dzięki nim obie strony wiedzą, że druga je słyszy, zanim popłyną dane.'
+
+  - id: compression-protocols-26
+    level: 2
+    question: 'Program pocztowy wysyła twoją wiadomość na serwer. Którego protokołu używa?'
+    answer: 'SMTP'
+    wrong: ['HTTP', 'FTP', 'DHCP']
+    explanation: 'SMTP służy do wysyłania poczty. HTTP przesyła strony, FTP pliki, a DHCP przydziela adresy IP.'
+
+generators:
+  - id: compression-protocols-subnet
+    params: {k: [1, 20]}
+    variants:
+      - {p: '24', b: '8', n: '256'}
+      - {p: '25', b: '7', n: '128'}
+      - {p: '26', b: '6', n: '64'}
+      - {p: '27', b: '5', n: '32'}
+      - {p: '28', b: '4', n: '16'}
+    compute: {w: n - 2, m: 1*n}
+    question: Sieć numer <k> w firmie ma maskę /<p>. Ile urządzeń można w niej zaadresować?
+    answer: w
+    wrong: [n, n - 1, 2*n - 2, n/2 - 2, n + 2]
+    option: <value>
+    explanation: 'Na urządzenia zostaje 32 - <p> = <b> bitów, czyli <m> adresów. Dwa z nich to adres sieci i rozgłoszeniowy, więc zostaje <w>.'
+
+  - id: compression-protocols-huffman
+    params: {c: [2, 9], d: [1, 6], e: [1, 6]}
+    compute: {b: c + d, a: c + d + e, n: 3*c + 2*d + e, w: c + d + e + 2*(c + d) + 2*c}
+    question: 'W tekście litera A występuje <a> razy, B <b> razy, a C <c> razy. Kody to A = 0, B = 10, C = 11. Ile bitów zajmie tekst?'
+    answer: w
+    wrong: [2*n, n, 8*n, w + c, w - b, 3*n]
+    option: <value>
+    explanation: 'Litera A zajmuje 1 bit, a B i C po 2 bity: <a> + 2 · <b> + 2 · <c> = <w>.'
+
+  - id: compression-protocols-audio
+    params: {f: [8, 48], b: [1, 2], s: [3, 20]}
+    compute: {p: f*b, w: f*b*s, r: 8*b}
+    question: 'Nagranie mono bez kompresji ma <f> tys. próbek na sekundę, a każda próbka zajmuje <r> bitów. Ile kB zajmie nagranie trwające <s> s? Przyjmij 1 kB = 1000 bajtów.'
+    answer: w
+    wrong: [f*b*s*8, f*s*4, f*b*s*2, f*b*s + f, f*b + s]
+    option: <value> kB
+    explanation: '<r> bitów to <b> B, więc sekunda zajmuje <f> · <b> = <p> kB. Całość to <p> · <s> = <w> kB.'
+
+  - id: compression-protocols-tree-bits
+    params: {a: [5, 9], b: [3, 6], c: [1, 3], d: [1, 3]}
+    compute: {n: a + b + c + d, w: a + 2*b + 3*c + 3*d}
+    question: 'Liczba przy literze mówi, ile razy występuje ona w tekście. Ile bitów zajmie tekst zapisany kodem z tego drzewa?'
+    figure:
+      alt: 'Drzewo Huffmana. E: jeden krok od góry, występuje <a> razy. T: dwa kroki, <b> razy. A: trzy kroki, <c> razy. K: trzy kroki, <d> razy'
+      box: [0, 0.3, 10, 6.2]
+      draw:
+        - { line: [[3.31, 5.92], [1.82, 4.66]] }
+        - { text: [2.15, 5.44], is: '0' }
+        - { line: [[3.49, 5.92], [5.11, 4.38]] }
+        - { text: [4.56, 5.43], is: '1' }
+        - { line: [[5.12, 4.21], [3.98, 3]] }
+        - { text: [4.12, 3.71], is: '0' }
+        - { line: [[5.29, 4.22], [6.91, 2.68]] }
+        - { text: [6.36, 3.73], is: '1' }
+        - { line: [[6.92, 2.51], [5.95, 1.32]] }
+        - { text: [6.01, 1.99], is: '0' }
+        - { line: [[7.08, 2.51], [8.05, 1.32]] }
+        - { text: [7.99, 1.99], is: '1' }
+        - { circle: [3.4, 6, 0.12] }
+        - { circle: [5.2, 4.3, 0.12] }
+        - { circle: [7, 2.6, 0.12] }
+        - { circle: [1.4, 4.3, 0.55] }
+        - { text: [1.4, 4.3], is: E }
+        - { circle: [3.6, 2.6, 0.55] }
+        - { text: [3.6, 2.6], is: T }
+        - { circle: [5.6, 0.9, 0.55] }
+        - { text: [5.6, 0.9], is: A }
+        - { circle: [8.4, 0.9, 0.55] }
+        - { text: [8.4, 0.9], is: K }
+        - { text: [0.4, 4.3], is: '<a>' }
+        - { text: [2.6, 2.6], is: '<b>' }
+        - { text: [4.6, 0.9], is: '<c>' }
+        - { text: [9.4, 0.9], is: '<d>' }
+    answer: w
+    wrong: [2*n, a + 2*b + 3*c + 4*d, 3*n, n, w + 1, w - 2]
+    option: '<value>'
+    explanation: 'Długość kodu to liczba kroków od góry: <a> · 1 + <b> · 2 + (<c> + <d>) · 3 = <w>.'

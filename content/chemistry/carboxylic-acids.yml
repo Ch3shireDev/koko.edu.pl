@@ -1,0 +1,345 @@
+title: Kwasy karboksylowe
+description: Otrzymywanie, dysocjacja, moc, sole i hydroksykwasy.
+icon: 🍋
+requires:
+  - alcohols-phenols
+
+examples:
+  - title: Wzór soli kwasu organicznego
+    for: [carboxylic-acids-05, carboxylic-acids-16]
+    problem: Jaki wzór ma propanian wapnia?
+    steps:
+      - 'Kwas propanowy to $CH_3CH_2COOH$, a jego anion to $CH_3CH_2COO^-$.'
+      - 'Kation wapnia to $Ca^{2+}$, więc potrzebne są dwa aniony.'
+      - 'Wzór to $(CH_3CH_2COO)_2Ca$.'
+    try:
+      problem: Jaki wzór ma etanian magnezu?
+      steps:
+        - 'Anion etanianowy to $CH_3COO^-$, a kation to $Mg^{2+}$.'
+        - 'Wzór to $\boxed{?}$'
+      answer: $(CH_3COO)_2Mg$
+      wrong:
+        - $CH_3COOMg$
+        - $CH_3COOMg_2$
+        - $(CH_3CH_2COO)_2Mg$
+      explanation: Dwa ładunki ujemne równoważą ładunek $2+$. Etanian ma 2 atomy węgla, a nie 3.
+
+  - title: Który kwas jest mocniejszy
+    for: [carboxylic-acids-07, carboxylic-acids-20]
+    problem: 'Ocet wlany do roztworu $NaHCO_3$ daje pęcherzyki $CO_2$. Co z tego wynika?'
+    steps:
+      - 'Pęcherzyki pochodzą z rozkładu kwasu węglowego: $H_2CO_3 \rightarrow H_2O + CO_2$.'
+      - Kwas etanowy wyparł więc kwas węglowy z jego soli.
+      - Mocniejszy kwas wypiera słabszy, więc kwas etanowy jest mocniejszy.
+    try:
+      problem: Do roztworu etanianu sodu dodano kwas solny i poczuto zapach octu. Który kwas jest mocniejszy?
+      steps:
+        - 'Zapach octu to kwas etanowy, który uwolnił się z soli.'
+        - 'Mocniejszy jest kwas, który go wyparł, czyli $\boxed{?}$'
+      answer: kwas solny
+      wrong:
+        - kwas etanowy
+        - kwas węglowy
+        - oba są równie mocne
+      explanation: Słabszy jest ten kwas, który zostaje wyparty z soli i się wydziela.
+
+tasks:
+  - id: carboxylic-acids-01
+    level: 1
+    question: Który związek jest kwasem karboksylowym?
+    answer: $CH_3CH_2COOH$
+    wrong:
+      - $CH_3COOCH_3$
+      - $CH_3CH_2CHO$
+      - $CH_3CH(OH)CH_3$
+    explanation: Kwas ma grupę $-COOH$. W estrze zamiast wodoru z tej grupy jest reszta węglowodorowa.
+
+  - id: carboxylic-acids-02
+    level: 1
+    question: Jaki anion powstaje, gdy dysocjuje kwas propanowy $CH_3CH_2COOH$?
+    answer: $CH_3CH_2COO^-$
+    wrong:
+      - $CH_3COO^-$
+      - $CH_3CH_2CO^-$
+      - $CH_3CH_2O^-$
+    explanation: Odrywa się jon $H^+$ z grupy $-COOH$, a reszta cząsteczki zostaje bez zmian.
+
+  - id: carboxylic-acids-03
+    level: 2
+    question: Jak nazywa się jon $HCOO^-$?
+    answer: metanianowy
+    wrong:
+      - etanianowy
+      - metanolanowy
+      - węglanowy
+    explanation: Pochodzi od kwasu metanowego (mrówkowego) $HCOOH$. Etanianowy to $CH_3COO^-$.
+
+  - id: carboxylic-acids-04
+    level: 2
+    question: Które równanie opisuje dysocjację kwasu etanowego?
+    answer: $CH_3COOH \rightleftarrows CH_3COO^- + H^+$
+    wrong:
+      - $CH_3COOH \rightleftarrows CH_3CO^+ + OH^-$
+      - $CH_3COOH \rightleftarrows CH_3^+ + HCOO^-$
+      - $CH_3COOH \rightleftarrows CH_2COOH^- + H^+$
+    explanation: Jon $H^+$ odchodzi tylko z grupy $-COOH$. Podwójna strzałka pokazuje, że to słaby kwas.
+
+  - id: carboxylic-acids-05
+    level: 2
+    question: Co powstaje w reakcji magnezu z kwasem etanowym?
+    answer: $(CH_3COO)_2Mg + H_2$
+    wrong:
+      - $(CH_3COO)_2Mg + H_2O$
+      - $CH_3COOMg + H_2$
+      - $(CH_3COO)_2Mg + CO_2$
+    explanation: 'Aktywny metal wypiera wodór: $2CH_3COOH + Mg \rightarrow (CH_3COO)_2Mg + H_2$. Woda powstałaby z $MgO$.'
+
+  - id: carboxylic-acids-06
+    level: 2
+    question: Z którą substancją kwas etanowy nie zareaguje?
+    answer: z miedzią
+    wrong:
+      - z cynkiem
+      - z tlenkiem miedzi(II)
+      - z węglanem wapnia
+    explanation: Miedź jest za mało aktywna, żeby wyprzeć wodór. Jej tlenek reaguje i daje niebieski roztwór soli.
+
+  - id: carboxylic-acids-07
+    level: 3
+    question: Ocet uwalnia $CO_2$ z sody, a kwas solny uwalnia kwas etanowy z etanianu sodu. Jak uszeregujesz kwasy od najsłabszego?
+    answer: węglowy, etanowy, solny
+    wrong:
+      - etanowy, węglowy, solny
+      - solny, etanowy, węglowy
+      - węglowy, solny, etanowy
+    explanation: 'Mocniejszy kwas wypiera słabszy: etanowy wypiera węglowy, a solny wypiera etanowy.'
+
+  - id: carboxylic-acids-08
+    level: 3
+    question: Kwas solny i kwas etanowy mają to samo stężenie 0,1 mol/dm³. Co powiesz o ich pH?
+    answer: Etanowy ma wyższe pH, bo słabo dysocjuje
+    wrong:
+      - Etanowy ma niższe pH, bo słabo dysocjuje
+      - Oba mają takie samo pH, bo stężenia są równe
+      - Etanowy ma niższe pH, bo ma więcej atomów wodoru
+    explanation: Mniej jonów $H^+$ oznacza wyższe pH. Liczy się stężenie jonów, a nie samego kwasu.
+
+  - id: carboxylic-acids-09
+    level: 1
+    question: Otwarte wino po kilku tygodniach skwaśniało. Co się stało?
+    answer: Etanol utlenił się do kwasu etanowego
+    wrong:
+      - Etanol rozłożył się na eten i wodę
+      - Etanol zmienił się w kwas mlekowy
+      - Etanol przyłączył wodór z powietrza
+    explanation: 'Bakterie octowe wykorzystują tlen z powietrza: $C_2H_5OH + O_2 \rightarrow CH_3COOH + H_2O$.'
+
+  - id: carboxylic-acids-10
+    level: 1
+    question: Z którego związku otrzymasz przez utlenienie kwas butanowy?
+    answer: z butanalu
+    wrong:
+      - z butanonu
+      - z propanalu
+      - z butan-2-olu
+    explanation: Aldehyd o 4 atomach węgla utlenia się do kwasu o 4 atomach węgla. Butan-2-ol daje keton.
+
+  - id: carboxylic-acids-11
+    level: 2
+    question: Który wzór ma najprostszy kwas karboksylowy z pierścieniem aromatycznym?
+    answer: $C_6H_5COOH$
+    wrong:
+      - $C_6H_5OH$
+      - $C_6H_5CHO$
+      - $C_5H_{11}COOH$
+    explanation: To kwas benzoesowy (benzenokarboksylowy). $C_6H_5OH$ to fenol, a $C_5H_{11}COOH$ nie ma pierścienia.
+
+  - id: carboxylic-acids-12
+    level: 3
+    question: Kwas mlekowy to $CH_3CH(OH)COOH$. Ile moli $NaOH$ zobojętni 1 mol tego kwasu?
+    answer: 1 mol
+    wrong:
+      - 2 mole
+      - 3 mole
+      - 0,5 mola
+    explanation: Z zasadą reaguje tylko grupa $-COOH$. Grupa $-OH$ jest tu alkoholowa, więc reaguje z sodem, ale nie z $NaOH$.
+
+  - id: carboxylic-acids-13
+    level: 1
+    question: Kwasy mlekowy, winowy i cytrynowy mają w cząsteczkach grupy $-OH$ i $-COOH$. Do której grupy należą?
+    answer: do hydroksykwasów
+    wrong:
+      - do kwasów tłuszczowych
+      - do aminokwasów
+      - do estrów
+    explanation: 'Nazwa łączy obie grupy: hydroksylową i karboksylową. Występują w kwaśnym mleku, winogronach i cytrynach.'
+
+  - id: carboxylic-acids-14
+    level: 2
+    question: Kwas etanowy miesza się z wodą, a stearynowy $C_{17}H_{35}COOH$ się w niej nie rozpuszcza. Dlaczego?
+    answer: Długi łańcuch węglowodorowy jest hydrofobowy
+    wrong:
+      - Kwas stearynowy nie ma grupy karboksylowej
+      - Kwas stearynowy tworzy z wodą nierozpuszczalną sól
+      - Krótki łańcuch kwasu etanowego jest zbudowany z jonów
+    explanation: Grupa $-COOH$ przyciąga wodę, ale przy 17 atomach węgla przeważa niepolarny łańcuch.
+
+  - id: carboxylic-acids-23
+    level: 3
+    question: 'Do zobojętnienia 0,6 g kwasu z jedną grupą $-COOH$ zużyto 0,01 mol $NaOH$. Jaki to kwas? Masy molowe: metanowy 46, etanowy 60, propanowy 74, butanowy 88 g/mol.'
+    answer: 'etanowy'
+    wrong:
+      - 'metanowy'
+      - 'propanowy'
+      - 'butanowy'
+    explanation: 'Kwas i zasada reagują w stosunku 1 : 1, więc kwasu było 0,01 mol. $0{,}6 : 0{,}01 = 60$ g/mol.'
+
+  - id: carboxylic-acids-16
+    level: 2
+    question: Jak nazywa się sól $(HCOO)_2Ca$?
+    answer: metanian wapnia
+    wrong:
+      - etanian wapnia
+      - metanolan wapnia
+      - węglan wapnia
+    explanation: Anion $HCOO^-$ ma jeden atom węgla i pochodzi od kwasu metanowego. Dwa aniony nie zmieniają go w etanian.
+
+  - id: carboxylic-acids-17
+    level: 1
+    question: Co powstaje w reakcji kwasu propanowego z wodorotlenkiem potasu?
+    answer: propanian potasu i woda
+    wrong:
+      - propanian potasu i wodór
+      - propanolan potasu i woda
+      - etanian potasu i woda
+    explanation: 'To zobojętnianie: $C_2H_5COOH + KOH \rightarrow C_2H_5COOK + H_2O$. Propanolan pochodzi od propanolu.'
+
+  - id: carboxylic-acids-18
+    level: 3
+    question: Jaki to kwas? $CH_3CH(CH_3)CH_2COOH$
+    answer: 3-metylobutanowy
+    wrong:
+      - 2-metylobutanowy
+      - 3-metylopropanowy
+      - pentanowy
+    explanation: Numerujesz od węgla grupy $-COOH$. Łańcuch główny ma 4 atomy węgla, a grupa metylowa jest przy trzecim.
+
+  - id: carboxylic-acids-19
+    level: 1
+    question: Po co dodaje się do napojów benzoesan sodu (E211)?
+    answer: Hamuje rozwój pleśni i bakterii
+    wrong:
+      - Nadaje napojowi słodki smak
+      - Barwi napój na pomarańczowo
+      - Wytwarza w napoju bąbelki gazu
+    explanation: To sól kwasu benzoesowego, używana jako konserwant.
+
+  - id: carboxylic-acids-20
+    level: 2
+    question: Co powstaje w reakcji kwasu etanowego z wodorowęglanem sodu?
+    answer: $CH_3COONa + H_2O + CO_2$
+    wrong:
+      - $CH_3COONa + H_2 + CO_2$
+      - $CH_3COONa + H_2O + CO$
+      - $C_2H_5ONa + H_2O + CO_2$
+    explanation: $CH_3COOH + NaHCO_3 \rightarrow CH_3COONa + H_2O + CO_2$. Wyparty kwas węglowy rozkłada się na wodę i $CO_2$.
+
+  - id: carboxylic-acids-21
+    level: 2
+    question: 'Niektóre atomy wodoru ponumerowano. Który z nich kwas mlekowy oddaje, gdy dysocjuje w wodzie?'
+    figure:
+      alt: 'Wzór: atom węgla z trzema atomami H, jeden z nich ma numer 1. Dalej atom węgla z atomem H numer 2 i grupą O-H numer 3. Dalej atom węgla z podwójnie związanym O oraz grupą O-H numer 4'
+      box: [0, 0, 300, 155]
+      draw:
+        - { line: [[61.5, 80], [36.5, 80]] }
+        - { line: [[70, 90], [70, 115]] }
+        - { line: [[70, 70], [70, 45]] }
+        - { line: [[78.5, 80], [121.5, 80]] }
+        - { line: [[130, 90], [130, 115]] }
+        - { line: [[130, 70], [130, 45]] }
+        - { line: [[138.3, 30.4], [160.6, 18.2]] }
+        - { line: [[138.5, 80], [181.5, 80]] }
+        - { line: [[187.2, 90], [187.2, 115]] }
+        - { line: [[192.8, 90], [192.8, 115]] }
+        - { line: [[198.5, 80], [231.5, 80]] }
+        - { line: [[248.5, 80], [273.5, 80]] }
+        - { text: [70, 80], is: 'C' }
+        - { text: [25, 80], is: 'H¹' }
+        - { text: [70, 125], is: 'H' }
+        - { text: [70, 35], is: 'H' }
+        - { text: [130, 80], is: 'C' }
+        - { text: [130, 125], is: 'H²' }
+        - { text: [130, 35], is: 'O' }
+        - { text: [172, 12], is: 'H³' }
+        - { text: [190, 80], is: 'C' }
+        - { text: [190, 125], is: 'O' }
+        - { text: [240, 80], is: 'O' }
+        - { text: [285, 80], is: 'H⁴' }
+    answer: 'atom nr 4'
+    wrong: ['atom nr 1', 'atom nr 2', 'atom nr 3']
+    explanation: 'Kwasowy jest wodór z grupy $-COOH$. Atom nr 3 należy do zwykłej grupy $-OH$, takiej jak w alkoholach.'
+
+  - id: carboxylic-acids-22
+    level: 1
+    question: 'Końce i załamania linii to atomy węgla. Jak nazywa się ten kwas?'
+    figure:
+      alt: 'Zygzak z czterech atomów węgla. Z ostatnim połączone są podwójnie atom O i pojedynczo grupa OH'
+      box: [0, 0, 300, 90]
+      draw:
+        - { line: [[60, 20], [100, 42]] }
+        - { line: [[100, 42], [140, 20]] }
+        - { line: [[140, 20], [180, 42]] }
+        - { line: [[177.2, 42], [177.2, 75]] }
+        - { line: [[182.8, 42], [182.8, 75]] }
+        - { line: [[180, 42], [211.7, 24.6]] }
+        - { text: [180, 85], is: 'O' }
+        - { text: [225.5, 20], is: 'OH' }
+    answer: 'kwas butanowy'
+    wrong: ['kwas propanowy', 'kwas pentanowy', 'kwas 2-metylopropanowy']
+    explanation: 'Łańcuch ma 4 atomy węgla razem z tym z grupy $-COOH$. Pominięcie go daje błędną nazwę kwasu propanowego.'
+
+  - id: carboxylic-acids-24
+    level: 3
+    question: 'Cząsteczka ma cztery atomy węgla i dwie grupy funkcyjne. Obie reagują z sodem, a tylko jedna z $NaOH$. Jakie to grupy?'
+    answer: '$-OH$ alkoholowa i $-COOH$'
+    wrong: ['dwie grupy $-COOH$', 'dwie grupy $-OH$ alkoholowe', '$-CHO$ i $-COOH$']
+    explanation: 'Sód reaguje i z alkoholami, i z kwasami. Z $NaOH$ reaguje kwas, a alkohol nie. Aldehyd nie reaguje z sodem w ten sposób.'
+
+generators:
+  - id: acetic-acid-neutralisation
+    params:
+      k:
+        - 1
+        - 20
+    compute:
+      m: 30*k
+      x: 20*k
+    question: 'Ile gramów $NaOH$ (40 g/mol) zobojętni **<m> g** kwasu etanowego (60 g/mol)?'
+    answer: x
+    wrong:
+      - 30*k
+      - 40*k
+      - 45*k
+      - 10*k
+      - 20*k + 5
+    option: <value> g
+    explanation: '1 mol kwasu (60 g) reaguje z 1 molem $NaOH$ (40 g), więc potrzeba $<m> \cdot 40 : 60 = <x>$ g.'
+
+  - id: carboxylic-acid-molar-mass
+    params:
+      n:
+        - 2
+        - 18
+    compute:
+      h: 2*n
+      c: 12*n
+      M: 14*n + 32
+    question: 'Nasycony kwas z jedną grupą $-COOH$ ma w cząsteczce łącznie tyle atomów węgla: **<n>**. Jaka jest jego masa molowa (C: 12, H: 1, O: 16)?'
+    answer: M
+    wrong:
+      - 14*n + 46
+      - 14*n + 16
+      - 14*n + 34
+      - 14*n + 30
+    option: <value> g/mol
+    explanation: 'Wzór ogólny to $C_nH_{2n}O_2$: $<c> + <h> + 32 = <M>$ g/mol. Węgiel z grupy $-COOH$ jest już policzony.'

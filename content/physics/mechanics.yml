@@ -1,0 +1,399 @@
+title: Mechanika
+description: Ruch prostoliniowy i po okręgu, siły, praca i energia.
+icon: 🎢
+
+examples:
+  - title: Droga w ruchu przyspieszonym
+    for: [mechanics-05, mechanics-distance]
+    problem: Samochód rusza z miejsca ze stałym przyspieszeniem 2 m/s². Jaką drogę pokona w 6 s?
+    steps:
+      - 'Prędkość początkowa jest zerem, więc $s = \frac{at^2}{2}$.'
+      - 'Najpierw kwadrat czasu: $6^2 = 36$.'
+      - $s = \frac{2 \cdot 36}{2} = 36$ m
+    try:
+      problem: Rower rusza z miejsca ze stałym przyspieszeniem 1 m/s². Jaką drogę pokona w 8 s?
+      steps:
+        - $s = \frac{at^2}{2}$
+        - $s = \frac{1 \cdot 8^2}{2} = \boxed{?}$
+      answer: 32 m
+      wrong:
+        - 64 m
+        - 8 m
+        - 4 m
+      explanation: 'Kwadrat czasu to 64, a połowa z tego to 32. Częsty błąd to pominięcie dzielenia przez 2.'
+
+  - title: Siły prostopadłe
+    for: [mechanics-16, mechanics-vector-sum]
+    problem: Na ciało działają dwie prostopadłe siły, 3 N i 4 N. Jaką wartość ma siła wypadkowa?
+    steps:
+      - Siła wypadkowa to przekątna prostokąta zbudowanego na obu siłach.
+      - 'Z twierdzenia Pitagorasa: $F^2 = 3^2 + 4^2 = 25$.'
+      - $F = \sqrt{25} = 5$ N
+    try:
+      problem: Na ciało działają dwie prostopadłe siły, 6 N i 8 N. Jaką wartość ma siła wypadkowa?
+      steps:
+        - $F^2 = 6^2 + 8^2 = 100$
+        - $F = \boxed{?}$
+      answer: 10 N
+      wrong:
+        - 14 N
+        - 2 N
+        - 100 N
+      explanation: Wartości sił dodajemy wprost tylko wtedy, gdy siły mają ten sam zwrot. Tu liczymy przekątną.
+
+tasks:
+  - id: mechanics-01
+    level: 1
+    question: Biegniesz jedno pełne okrążenie stadionu o długości 400 m i wracasz na linię startu. Ile wynoszą droga i przemieszczenie?
+    answer: Droga 400 m, przemieszczenie 0 m
+    wrong:
+      - Droga 0 m, przemieszczenie 400 m
+      - Droga 400 m, przemieszczenie 400 m
+      - Droga 0 m, przemieszczenie 0 m
+    explanation: Droga to długość toru. Przemieszczenie łączy początek z końcem, a te punkty są tu w jednym miejscu.
+
+  - id: mechanics-02
+    level: 1
+    question: Która z tych wielkości jest wektorem?
+    answer: przyspieszenie
+    wrong:
+      - droga
+      - praca
+      - energia kinetyczna
+    explanation: Przyspieszenie ma wartość, kierunek i zwrot. Droga, praca i energia mają tylko wartość.
+
+  - id: mechanics-03
+    level: 2
+    question: Samochód jedzie po prostej drodze i hamuje. Jaki zwrot ma jego przyspieszenie?
+    answer: przeciwny do prędkości
+    wrong:
+      - zgodny z prędkością
+      - prostopadły do prędkości
+      - pionowo w dół, jak ciężar
+    explanation: Prędkość maleje, więc przyspieszenie jest zwrócone przeciwnie do niej. Tak samo jak siła hamująca.
+
+  - id: mechanics-04
+    level: 1
+    question: Wykres prędkości od czasu to pozioma linia na wysokości 5 m/s. Co robi ciało?
+    answer: porusza się ruchem jednostajnym
+    wrong:
+      - spoczywa 5 m od startu
+      - przyspiesza o 5 m/s²
+      - zwalnia, aż się zatrzyma
+    explanation: Pozioma linia na wykresie prędkości oznacza stałą prędkość. Spoczynek to pozioma linia na wykresie położenia.
+
+  - id: mechanics-05
+    level: 3
+    question: Ciało rusza z miejsca ze stałym przyspieszeniem. W pierwszej sekundzie pokonuje 2 m. Ile metrów pokona łącznie przez pierwsze 3 sekundy?
+    answer: 18 m
+    wrong:
+      - 6 m
+      - 10 m
+      - 12 m
+    explanation: Droga rośnie z kwadratem czasu, więc po 3 s jest 9 razy większa niż po 1 s. Wynik 10 m to droga w samej trzeciej sekundzie.
+
+  - id: mechanics-06
+    level: 3
+    question: Przez 4 s prędkość wózka rośnie jednostajnie od 0 do 12 m/s. Przez następne 2 s jest stała. Jaką drogę pokonał wózek?
+    answer: 48 m
+    wrong:
+      - 24 m
+      - 36 m
+      - 72 m
+    explanation: 'Przyspieszanie: $\frac{12 \cdot 4}{2} = 24$ m. Jazda ze stałą prędkością: $12 \cdot 2 = 24$ m. Razem 48 m.'
+
+  - id: mechanics-07
+    level: 1
+    question: Karuzela wykonuje jeden pełny obrót w 5 s. Jaka jest częstotliwość tego ruchu?
+    answer: 0,2 Hz
+    wrong:
+      - 0,5 Hz
+      - 2 Hz
+      - 5 Hz
+    explanation: 'Częstotliwość to odwrotność okresu: $f = \frac{1}{5} = 0{,}2$ Hz.'
+
+  - id: mechanics-08
+    level: 2
+    question: Ciało porusza się po okręgu z prędkością o stałej wartości. Czy jego przyspieszenie jest równe zeru?
+    answer: false
+    explanation: Zmienia się kierunek prędkości, więc jest przyspieszenie. Jest skierowane do środka okręgu.
+
+  - id: mechanics-09
+    level: 2
+    question: Samochód jedzie po płaskim zakręcie ze stałą prędkością. Co pełni rolę siły dośrodkowej?
+    answer: tarcie opon o jezdnię
+    wrong:
+      - ciężar samochodu
+      - siła ciągu silnika do przodu
+      - nacisk samochodu na jezdnię
+    explanation: Tylko tarcie działa tu w stronę środka zakrętu. Dlatego na lodzie samochód wypada z łuku.
+
+  - id: mechanics-10
+    level: 1
+    question: Kręcisz kulką na sznurku po poziomym okręgu i nagle sznurek pęka. Patrzysz na kulkę z góry. W którą stronę poleci?
+    answer: po prostej stycznej do okręgu
+    wrong:
+      - prosto od środka okręgu
+      - dalej po okręgu
+      - prosto do środka okręgu
+    explanation: Bez siły dośrodkowej kulka zachowuje prędkość, którą miała w chwili pęknięcia, a ta jest styczna do okręgu.
+
+  - id: mechanics-11
+    level: 3
+    question: 'Rowerzysta pokonuje ten sam zakręt z 2 razy większą prędkością. Siła dośrodkowa potrzebna do skrętu jest:'
+    answer: 4 razy większa
+    wrong:
+      - 2 razy większa
+      - taka sama
+      - 2 razy mniejsza
+    explanation: $F = \frac{mv^2}{r}$, więc siła rośnie z kwadratem prędkości. Dlatego przed zakrętem się zwalnia.
+
+  - id: mechanics-12
+    level: 2
+    question: Przyjmij, że układ związany z ziemią jest inercjalny. Który układ odniesienia jest nieinercjalny?
+    answer: autobus, który hamuje przed czerwonym światłem
+    wrong:
+      - pociąg na prostym torze ze stałą prędkością
+      - winda jadąca w górę ze stałą prędkością
+      - samochód stojący na parkingu
+    explanation: Hamujący autobus ma przyspieszenie. Układy w spoczynku lub w ruchu jednostajnym prostoliniowym są inercjalne.
+
+  - id: mechanics-13
+    level: 1
+    question: Na podłodze stojącego wagonu leży piłka. Pociąg rusza do przodu. Co robi piłka względem wagonu?
+    answer: toczy się do tyłu
+    wrong:
+      - toczy się do przodu
+      - nie zmienia położenia
+      - toczy się w bok
+    explanation: Piłka przez bezwładność zostaje w tyle, a wagon odjeżdża spod niej. Nikt jej nie popycha do tyłu.
+
+  - id: mechanics-14
+    level: 3
+    question: 'Idziesz po chodniku. W chwili odpychania się stopą tarcie chodnika działa na but:'
+    answer: do przodu, zgodnie z kierunkiem marszu
+    wrong:
+      - do tyłu, przeciwnie do kierunku marszu
+      - pionowo w górę, przeciwnie do ciężaru
+      - wcale, bo but się nie ślizga
+    explanation: But pcha chodnik do tyłu, więc chodnik pcha but do przodu. Bez tego tarcia nie da się iść, co czuć na lodzie.
+
+  - id: mechanics-15
+    level: 1
+    question: Jedziesz rowerem po płaskiej drodze coraz szybciej. Który opór rośnie przy tym najbardziej?
+    answer: opór powietrza
+    wrong:
+      - tarcie w łożyskach kół
+      - opór toczenia opon
+      - tarcie łańcucha
+    explanation: Opór powietrza szybko rośnie z prędkością. Dlatego kolarze pochylają się i jadą jeden za drugim.
+
+  - id: mechanics-16
+    level: 2
+    question: Na ciało działają siły 5 N i 7 N, ustawione pod dowolnym kątem. Jakiej wartości **nie może** mieć siła wypadkowa?
+    answer: 13 N
+    wrong:
+      - 2 N
+      - 7 N
+      - 12 N
+    explanation: 'Najmniej jest przy przeciwnych zwrotach: 2 N, a najwięcej przy zgodnych: 12 N. Każda wartość pomiędzy jest możliwa.'
+
+  - id: mechanics-17
+    level: 2
+    question: Kamień rzucono pionowo w górę z prędkością 20 m/s. Jak wysoko doleci bez oporu powietrza? Przyjmij $g = 10$ m/s².
+    answer: 20 m
+    wrong:
+      - 2 m
+      - 10 m
+      - 40 m
+    explanation: Z zasady zachowania energii $h = \frac{v^2}{2g} = \frac{400}{20} = 20$ m.
+
+  - id: mechanics-18
+    level: 2
+    question: 'Z tej samej wysokości prowadzą na dół dwa śliskie stoki: stromy i łagodny. Zjeżdżasz bez tarcia i oporu powietrza. Na którym stoku masz na dole większą prędkość?'
+    answer: na obu taką samą
+    wrong:
+      - na stromym, bo przyspieszenie jest większe
+      - na łagodnym, bo droga jest dłuższa
+      - na stromym, bo zjazd trwa krócej
+    explanation: Cała energia potencjalna zamienia się w kinetyczną, a ta zależy tylko od wysokości. Różni się czas zjazdu.
+
+  - id: mechanics-19
+    level: 3
+    question: Winda o masie 500 kg rusza w górę z przyspieszeniem 2 m/s². Jaką siłą ciągnie ją lina? Pomiń opory, przyjmij $g = 10$ m/s².
+    answer: 6000 N
+    wrong:
+      - 1000 N
+      - 4000 N
+      - 5000 N
+    explanation: 'Lina równoważy ciężar 5000 N i dodatkowo nadaje przyspieszenie: $500 \cdot 2 = 1000$ N. Razem 6000 N.'
+
+  - id: mechanics-20
+    level: 2
+    question: Wykres pokazuje prędkość roweru. Jaką drogę pokonał w ciągu 10 s?
+    figure:
+      alt: 'Wykres prędkości od czasu: od 0 do 4 s rośnie od 0 do 8 m/s, do 8 s jest stała, a do 10 s maleje do zera'
+      box: [0, 0, 10, 10]
+      ratio: 0.65
+      step: [2, 2]
+      axes: ['t [s]', 'v [m/s]']
+      draw:
+        - { line: [[0, 0], [4, 8], [8, 8], [10, 0]], tone: accent }
+    answer: 56 m
+    wrong: [80 m, 64 m, 40 m]
+    explanation: 'Droga to pole pod wykresem: $16 + 32 + 8 = 56$ m. Wynik 80 m byłby przy stałej prędkości 8 m/s.'
+
+  - id: mechanics-21
+    level: 1
+    question: Wykres pokazuje prędkość roweru. Kiedy rower hamuje?
+    figure:
+      alt: 'Wykres prędkości od czasu: od 0 do 4 s rośnie od 0 do 8 m/s, do 8 s jest stała, a do 10 s maleje do zera'
+      box: [0, 0, 10, 10]
+      ratio: 0.65
+      step: [2, 2]
+      axes: ['t [s]', 'v [m/s]']
+      draw:
+        - { line: [[0, 0], [4, 8], [8, 8], [10, 0]], tone: accent }
+    answer: od 8 s do 10 s
+    wrong: [od 0 s do 4 s, od 4 s do 8 s, przez całe 10 s]
+    explanation: Podczas hamowania prędkość maleje, więc wykres opada. Pozioma linia to jazda ze stałą prędkością.
+
+  - id: mechanics-22
+    level: 2
+    question: 'Kulka krąży ze stałą szybkością, przeciwnie do ruchu wskazówek zegara. Która strzałka pokazuje jej przyspieszenie?'
+    figure:
+      alt: 'Okrąg i kulka po jego prawej stronie. Od kulki biegną strzałki: 1 w górę, wzdłuż stycznej, 2 w prawo, na zewnątrz okręgu, 3 w dół, wzdłuż stycznej, 4 w lewo, do środka okręgu'
+      box: [0, 0, 30, 15.5]
+      draw:
+        - { circle: [10, 7.75, 6] }
+        - { dot: [10, 7.75], is: 'środek', tone: muted }
+        - { line: [[16, 7.75], [16, 13]], arrow: true, tone: accent }
+        - { text: [17.4, 12.5], is: '1' }
+        - { line: [[16, 7.75], [21.2, 7.75]], arrow: true, tone: accent }
+        - { text: [22.4, 7.75], is: '2' }
+        - { line: [[16, 7.75], [16, 2.5]], arrow: true, tone: accent }
+        - { text: [17.4, 3], is: '3' }
+        - { line: [[16, 7.75], [11.8, 7.75]], arrow: true, tone: accent }
+        - { text: [13.8, 6.4], is: '4' }
+        - { dot: [16, 7.75] }
+    answer: 'strzałka 4'
+    wrong: ['strzałka 1', 'strzałka 2', 'strzałka 3']
+    explanation: 'Przyspieszenie dośrodkowe wskazuje środek okręgu, bo zmienia się tylko kierunek prędkości. Strzałka 1 to kierunek prędkości.'
+
+  - id: mechanics-23
+    level: 2
+    question: 'Biedronka siedzi 10 cm od środka obracającej się tarczy i porusza się 20 cm/s. Mrówka siedzi 8 cm od środka. Jaką ma prędkość?'
+    answer: '16 cm/s'
+    wrong: ['20 cm/s', '18 cm/s', '25 cm/s']
+    explanation: 'Obie zataczają okrąg w tym samym czasie, więc prędkość jest proporcjonalna do promienia: $20 \cdot \frac{8}{10} = 16$ cm/s.'
+
+  - id: mechanics-24
+    level: 2
+    question: 'Ciało wyrzucono pionowo w górę w próżni. Od czego zależy jego przyspieszenie w czasie lotu?'
+    answer: 'ani od masy, ani od prędkości początkowej'
+    wrong: ['od masy, ale nie od prędkości początkowej', 'od prędkości początkowej, ale nie od masy', 'i od masy, i od prędkości początkowej']
+    explanation: 'Przyspieszenie to cały czas $g$, zwrócone w dół, także w najwyższym punkcie. Prędkość początkowa zmienia tylko czas i wysokość lotu.'
+
+  - id: mechanics-25
+    level: 3
+    question: 'Samochód rusza z przyspieszeniem 5 m/s² i przebywa 90 m. Ile to trwa?'
+    answer: '6 s'
+    wrong: ['3 s', '9 s', '18 s']
+    explanation: '$s = \frac{at^2}{2}$, więc $t = \sqrt{\frac{2 \cdot 90}{5}} = \sqrt{36} = 6$ s. Dzielenie 90 przez 5 miesza przyspieszenie z prędkością.'
+
+generators:
+  - id: mechanics-final-velocity
+    params: { u: [ 2, 12 ], a: [ 1, 5 ], t: [ 2, 9 ] }
+    compute: { v: u + a*t }
+    question: Samochód jedzie z prędkością **<u> m/s** i zaczyna przyspieszać. Stałe przyspieszenie wynosi **<a> m/s²**. Jaką ma prędkość po **<t> s**?
+    answer: v
+    wrong: [ a*t, v + a, v + 2*a, u + a + t, (u + a)*t ]
+    option: <value> m/s
+    explanation: $v = v_0 + at = <u> + <a> \cdot <t> = <v>$ m/s
+
+  - id: mechanics-distance
+    params: { n: [ 1, 3 ], t: [ 2, 10 ] }
+    compute: { a: 2*n, s: n*t*t }
+    question: Motocykl rusza z miejsca ze stałym przyspieszeniem **<a> m/s²**. Jaką drogę pokona w **<t> s**?
+    answer: s
+    wrong: [ 2*s, a*t, n*t, s + a, s + t ]
+    option: <value> m
+    explanation: $s = \frac{at^2}{2} = \frac{<a> \cdot <t>^2}{2} = <s>$ m
+
+  - id: mechanics-fall-speed
+    params: { k: [ 1, 6 ] }
+    compute: { h: 5*k*k, v: 10*k, d: 100*k*k }
+    question: Kamień spada swobodnie z wysokości **<h> m**. Jaką ma prędkość tuż nad ziemią? Pomiń opór powietrza, przyjmij $g = 10$ m/s².
+    answer: v
+    wrong: [ 5*k, v + 10, v + 5, 10*h ]
+    option: <value> m/s
+    explanation: 'Energia potencjalna zamienia się w kinetyczną, więc $v^2 = 2gh = <d>$, a $v = <v>$ m/s.'
+
+  - id: mechanics-crane-power
+    params: { k: [ 2, 20 ], v: [ 1, 4 ] }
+    compute: { m: 10*k, F: 100*k, P: 100*k*v }
+    question: Dźwig podnosi ładunek o masie **<m> kg** ze stałą prędkością **<v> m/s**. Z jaką mocą pracuje? Przyjmij $g = 10$ m/s².
+    answer: P
+    wrong: [ m*v, P + F, P/2, P + m ]
+    option: <value> W
+    explanation: 'Siła równa się ciężarowi: $<F>$ N. Moc to siła razy prędkość: $<F> \cdot <v> = <P>$ W.'
+
+  - id: mechanics-graph-acceleration
+    params: { n: [1, 3], a: [1, 2], m: [1, 4] }
+    compute: { u: 2*n, t: 2*m, w: 2*n + 2*a*m }
+    question: 'Wykres pokazuje prędkość samochodu. Jakie ma przyspieszenie?'
+    figure:
+      alt: 'Wykres prędkości od czasu to odcinek prostej. Na początku prędkość wynosi <u> m/s, a po <t> s <w> m/s'
+      box: [0, 0, 10, 22]
+      ratio: 0.58
+      step: [1, 2]
+      axes: ['t [s]', 'v [m/s]']
+      draw:
+        - { line: [[0, u], [t, w]], tone: accent }
+        - { dot: [t, w], tone: accent }
+    answer: a
+    wrong: [w, u, 2*a*m, a + n, w + t, a + 1]
+    option: '<value> m/s²'
+    explanation: 'Przyspieszenie to przyrost prędkości podzielony przez czas: $(<w> - <u>) : <t> = <a>$ m/s². Prędkość początkową trzeba odjąć.'
+
+  - id: mechanics-graph-distance
+    params: { n: [1, 3], a: [1, 2], m: [1, 4] }
+    compute: { u: 2*n, t: 2*m, w: 2*n + 2*a*m, s: (u + w)*m }
+    question: 'Wykres pokazuje prędkość samochodu. Jaką drogę pokonał przez cały pokazany ruch?'
+    figure:
+      alt: 'Wykres prędkości od czasu to odcinek prostej. Na początku prędkość wynosi <u> m/s, a po <t> s <w> m/s'
+      box: [0, 0, 10, 22]
+      ratio: 0.58
+      step: [1, 2]
+      axes: ['t [s]', 'v [m/s]']
+      draw:
+        - { line: [[0, u], [t, w]], tone: accent }
+        - { dot: [t, w], tone: accent }
+    answer: s
+    wrong: [w*t, u*t, a*m*t, s + t, w, w + t]
+    option: '<value> m'
+    explanation: 'Droga to pole trapezu pod wykresem: $\frac{<u> + <w>}{2} \cdot <t> = <s>$ m.'
+
+  - id: mechanics-vector-sum
+    params: { k: [1, 9] }
+    variants:
+      - { x: 3, y: 4, z: 5, d: 3 }
+      - { x: 4, y: 3, z: 5, d: 3 }
+      - { x: 6, y: 8, z: 10, d: 1.5 }
+      - { x: 8, y: 6, z: 10, d: 1.5 }
+    compute: { p: k*x, r: k*y, w: k*z }
+    question: 'Na ciało działają dwie prostopadłe siły. Jaką wartość ma ich siła wypadkowa?'
+    figure:
+      alt: 'Dwie siły z jednego punktu: <p> N w prawo i <r> N w górę'
+      box: [0, 0, 30, 15]
+      draw:
+        - { dot: [8, 1.5] }
+        - { line: [[8, 1.5], [8 + d*x, 1.5]], arrow: true, tone: accent }
+        - { line: [[8, 1.5], [8, 1.5 + d*y]], arrow: true, tone: accent }
+        - { line: [[8 + d*x, 1.5], [8 + d*x, 1.5 + d*y], [8, 1.5 + d*y]], tone: muted, dash: true }
+        - { text: [8 + d*x/2, 0.2], is: '<p> N' }
+        - { text: [5, 1.5 + d*y/2], is: '<r> N' }
+    answer: w
+    wrong: [p + r, p, r, sqrt((p - r)*(p - r)), w + k, p + r - k]
+    option: '<value> N'
+    explanation: 'Siły tworzą prostokąt, a wypadkowa jest jego przekątną: $\sqrt{<p>^2 + <r>^2} = <w>$ N.'

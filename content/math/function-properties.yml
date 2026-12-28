@@ -1,0 +1,480 @@
+title: Funkcje
+description: Własności i wykresy funkcji, w tym liniowej i kwadratowej.
+icon: 📈
+requires: [equations-inequalities]
+
+examples:
+  - title: Wzór funkcji liniowej z dwóch punktów
+    for: [function-properties-line-slope-two-points, function-properties-line-graph]
+    problem: 'Prosta przechodzi przez punkty $(1, 3)$ i $(3, 7)$. Jaki ma wzór?'
+    steps:
+      - 'Szukamy wzoru $y = ax + b$. Gdy $x$ rośnie o 2, $y$ rośnie o 4.'
+      - 'Współczynnik kierunkowy: $a = \frac{7 - 3}{3 - 1} = 2$.'
+      - 'Wstawiamy punkt $(1, 3)$: $3 = 2 \cdot 1 + b$, więc $b = 1$.'
+      - 'Wzór: $y = 2x + 1$.'
+    try:
+      problem: 'Prosta przechodzi przez punkty $(2, 5)$ i $(4, 11)$. Jaki ma wzór?'
+      steps:
+        - '$a = \frac{11 - 5}{4 - 2} = 3$'
+        - '$5 = 3 \cdot 2 + b$, więc $b = \boxed{?}$'
+      answer: '$-1$'
+      wrong: ['$1$', '$11$', '$5$']
+      explanation: '$b = 5 - 6 = -1$, więc $y = 3x - 1$. Sprawdzenie: $3 \cdot 4 - 1 = 11$.'
+
+  - title: Wierzchołek paraboli
+    for: [function-properties-03, function-properties-09, function-properties-21, function-properties-26, function-properties-parabola-minimum-value, function-properties-parabola-axis, function-properties-parabola-graph-argmax]
+    problem: 'Znajdź wierzchołek paraboli $y = x^2 - 6x + 5$'
+    steps:
+      - 'Pierwsza współrzędna to $p = \frac{-b}{2a} = \frac{6}{2} = 3$.'
+      - 'Drugą dostajemy, wstawiając $p$ do wzoru: $q = 3^2 - 6 \cdot 3 + 5 = -4$.'
+      - 'Wierzchołek to $(3, -4)$, więc postać kanoniczna to $y = (x - 3)^2 - 4$.'
+    try:
+      problem: 'Znajdź wierzchołek paraboli $y = x^2 - 4x + 7$'
+      steps:
+        - '$p = \frac{4}{2} = 2$'
+        - '$q = 2^2 - 4 \cdot 2 + 7 = 3$, więc wierzchołek to $\boxed{?}$'
+      answer: '$(2, 3)$'
+      wrong: ['$(-2, 3)$', '$(4, 7)$', '$(3, 2)$']
+      explanation: 'Pierwsza współrzędna to $p$, a druga to wartość funkcji dla $p$.'
+
+tasks:
+  - id: function-properties-01
+    level: 1
+    question: 'Funkcja ma wzór $f(x) = x^2 - 3x$. Ile wynosi $f(-2)$?'
+    answer: '$10$'
+    wrong:
+      - '$-2$'
+      - '$2$'
+      - '$-10$'
+    explanation: '$(-2)^2 - 3 \cdot (-2) = 4 + 6 = 10$.'
+
+  - id: function-properties-02
+    level: 1
+    question: 'Jakie jest miejsce zerowe funkcji $f(x) = -2x + 8$?'
+    answer: '$4$'
+    wrong:
+      - '$-4$'
+      - '$8$'
+      - '$6$'
+    explanation: '$-2x + 8 = 0$, więc $x = 4$. Liczba 8 to wartość funkcji dla $x = 0$.'
+
+  - id: function-properties-03
+    level: 1
+    question: 'Jaki zbiór wartości ma funkcja $f(x) = (x - 3)^2 + 2$?'
+    answer: '$\langle 2, \infty)$'
+    wrong:
+      - '$\langle 3, \infty)$'
+      - '$(-\infty, 2 \rangle$'
+      - '$(2, \infty)$'
+    explanation: 'Kwadrat jest najmniejszy dla $x = 3$ i wynosi wtedy 0, więc najmniejsza wartość to 2.'
+
+  - id: function-properties-04
+    level: 1
+    question: 'Taksówka kosztuje 8 zł za start i 3 zł za każdy kilometr. Który wzór podaje cenę za $x$ km?'
+    answer: '$f(x) = 3x + 8$'
+    wrong:
+      - '$f(x) = 8x + 3$'
+      - '$f(x) = 11x$'
+      - '$f(x) = 3(x + 8)$'
+    explanation: 'Opłata za start jest stała, a 3 zł mnożymy przez liczbę kilometrów.'
+
+  - id: function-properties-05
+    level: 1
+    question: 'Wykres funkcji wykładniczej $f(x) = a^x$ przechodzi przez punkt $(2, 9)$. Ile wynosi $a$?'
+    answer: '$3$'
+    wrong:
+      - '$4{,}5$'
+      - '$7$'
+      - '$18$'
+    explanation: '$a^2 = 9$ i $a > 0$, więc $a = 3$.'
+
+  - id: function-properties-06
+    level: 1
+    question: 'Wykres funkcji $f$ to łamana o kolejnych wierzchołkach $(-4, 1)$, $(0, 5)$ i $(3, -1)$. Jaka jest dziedzina tej funkcji?'
+    answer: '$\langle -4, 3 \rangle$'
+    wrong:
+      - '$\langle -1, 5 \rangle$'
+      - '$\langle 1, -1 \rangle$'
+      - '$\langle -4, 5 \rangle$'
+    explanation: 'Dziedzina to argumenty, czyli współrzędne $x$ od $-4$ do $3$. Od $-1$ do $5$ sięga zbiór wartości.'
+
+  - id: function-properties-07
+    level: 2
+    question: 'Wykres funkcji $f$ to łamana o kolejnych wierzchołkach $(-4, 1)$, $(0, 5)$ i $(3, -1)$. Ile rozwiązań ma równanie $f(x) = 2$?'
+    answer: '2'
+    wrong:
+      - '1'
+      - '3'
+      - '0'
+    explanation: 'Na pierwszym odcinku wartości rosną od 1 do 5, a na drugim maleją od 5 do $-1$. Na każdym raz trafiają na 2.'
+
+  - id: function-properties-08
+    level: 2
+    question: 'Dla jakich $m$ funkcja $f(x) = (m - 2)x + 1$ jest rosnąca?'
+    answer: '$m > 2$'
+    wrong:
+      - '$m < 2$'
+      - '$m > 0$'
+      - '$m > -2$'
+    explanation: 'Funkcja liniowa rośnie, gdy współczynnik kierunkowy jest dodatni: $m - 2 > 0$.'
+
+  - id: function-properties-09
+    level: 2
+    question: 'Jaki zbiór wartości ma funkcja $f(x) = -2(x + 1)^2 + 5$?'
+    answer: '$(-\infty, 5 \rangle$'
+    wrong:
+      - '$\langle 5, \infty)$'
+      - '$(-\infty, -1 \rangle$'
+      - '$\langle -1, \infty)$'
+    explanation: 'Ramiona idą w dół, więc 5 to największa wartość. Funkcja przyjmuje ją dla $x = -1$.'
+
+  - id: function-properties-10
+    level: 2
+    question: 'W którym przedziale funkcja $f(x) = x^2 - 8x + 3$ jest malejąca?'
+    answer: '$(-\infty, 4 \rangle$'
+    wrong:
+      - '$\langle 4, \infty)$'
+      - '$(-\infty, -4 \rangle$'
+      - '$(-\infty, 8 \rangle$'
+    explanation: '$p = \frac{8}{2} = 4$, a ramiona idą w górę. Do wierzchołka funkcja maleje, a potem rośnie.'
+
+  - id: function-properties-11
+    level: 2
+    question: 'Parabolę $y = x^2$ przesunięto o 3 jednostki w prawo i o 1 w górę. Jaki wzór ma nowa parabola?'
+    answer: '$y = (x - 3)^2 + 1$'
+    wrong:
+      - '$y = (x + 3)^2 + 1$'
+      - '$y = (x - 1)^2 + 3$'
+      - '$y = (x - 3)^2 - 1$'
+    explanation: 'Nowy wierzchołek to $(3, 1)$. Przesunięcie w prawo daje w nawiasie minus.'
+
+  - id: function-properties-12
+    level: 2
+    question: 'Jak z wykresu funkcji $y = f(x)$ otrzymać wykres $y = f(x + 2)$?'
+    answer: 'przesunąć o 2 w lewo'
+    wrong:
+      - 'przesunąć o 2 w prawo'
+      - 'przesunąć o 2 w górę'
+      - 'przesunąć o 2 w dół'
+    explanation: 'Tę samą wartość funkcja przyjmuje teraz dla argumentu mniejszego o 2, więc wykres idzie w lewo.'
+
+  - id: function-properties-13
+    level: 2
+    question: 'Miejscem zerowym funkcji $f$ jest 5. Jakie miejsce zerowe ma funkcja $g(x) = f(x - 3)$?'
+    answer: '$8$'
+    wrong:
+      - '$2$'
+      - '$5$'
+      - '$15$'
+    explanation: '$g(8) = f(8 - 3) = f(5) = 0$. Wykres przesunął się o 3 w prawo.'
+
+  - id: function-properties-14
+    level: 2
+    question: 'Osiem osób maluje płot 15 dni. Ile dni zajęłoby to sześciu osobom pracującym w tym samym tempie?'
+    answer: '20 dni'
+    wrong:
+      - '12 dni'
+      - '17 dni'
+      - '10 dni'
+    explanation: 'To wielkości odwrotnie proporcjonalne: $8 \cdot 15 = 120$, a $120 : 6 = 20$. Mniej osób potrzebuje więcej czasu.'
+
+  - id: function-properties-15
+    level: 2
+    question: 'W hodowli jest 100 bakterii, a ich liczba podwaja się co 3 godziny. Ile będzie ich po 12 godzinach?'
+    answer: '1600'
+    wrong:
+      - '800'
+      - '400'
+      - '1200'
+    explanation: 'To 4 podwojenia: $100 \cdot 2^4 = 1600$.'
+
+  - id: function-properties-16
+    level: 2
+    question: 'Który punkt leży na wykresie funkcji $f(x) = \log_3 x$?'
+    answer: '$(9, 2)$'
+    wrong:
+      - '$(2, 9)$'
+      - '$(3, 0)$'
+      - '$(0, 1)$'
+    explanation: '$f(9) = \log_3 9 = 2$. Dla 3 wartość to 1, a dla 0 logarytm nie istnieje.'
+
+  - id: function-properties-17
+    level: 2
+    question: 'Funkcja $f$ ma wzór $f(x) = x + 4$ dla $x < 1$ oraz $f(x) = x^2$ dla $x \ge 1$. Ile wynosi $f(0) + f(1)$?'
+    answer: '$5$'
+    wrong:
+      - '$9$'
+      - '$1$'
+      - '$6$'
+    explanation: '$f(0) = 0 + 4 = 4$, ale $f(1) = 1^2 = 1$, bo 1 należy do drugiego przedziału.'
+
+  - id: function-properties-18
+    level: 2
+    question: 'Parabola ma ramiona skierowane w dół i przecina oś $x$ w punktach 1 i 4. Co wiadomo o tej funkcji?'
+    answer: '$f(0) < 0$ i $f(2) > 0$'
+    wrong:
+      - '$f(0) > 0$ i $f(2) < 0$'
+      - '$f(0) < 0$ i $f(2) < 0$'
+      - '$f(0) > 0$ i $f(2) > 0$'
+    explanation: 'Przy ramionach w dół wartości są dodatnie między miejscami zerowymi, a ujemne poza nimi.'
+
+  - id: function-properties-19
+    level: 2
+    question: 'Pacjent dostał 80 mg leku. Co 6 godzin w organizmie zostaje połowa poprzedniej ilości. Ile leku zostanie po 24 godzinach?'
+    answer: '5 mg'
+    wrong:
+      - '10 mg'
+      - '20 mg'
+      - '2,5 mg'
+    explanation: 'W ciągu 24 godzin ilość zmniejsza się o połowę 4 razy: $80 \cdot \left(\frac{1}{2}\right)^4 = 5$ mg.'
+
+  - id: function-properties-20
+    level: 3
+    question: 'Funkcja kwadratowa ma miejsca zerowe $-1$ i $3$, a jej wykres przechodzi przez punkt $(0, -6)$. Jaki ma wzór?'
+    answer: '$f(x) = 2(x + 1)(x - 3)$'
+    wrong:
+      - '$f(x) = 2(x - 1)(x + 3)$'
+      - '$f(x) = -2(x + 1)(x - 3)$'
+      - '$f(x) = 6(x + 1)(x - 3)$'
+    explanation: '$f(x) = a(x + 1)(x - 3)$ i $f(0) = -3a = -6$, więc $a = 2$.'
+
+  - id: function-properties-21
+    level: 3
+    question: 'Parabola $y = ax^2 + bx + c$ ma wierzchołek $(1, 4)$ i przechodzi przez punkt $(3, 0)$. Ile wynosi $a$?'
+    answer: '$-1$'
+    wrong:
+      - '$1$'
+      - '$-2$'
+      - '$4$'
+    explanation: '$y = a(x - 1)^2 + 4$. Wstawiamy punkt: $0 = 4a + 4$, więc $a = -1$.'
+
+  - id: function-properties-22
+    level: 3
+    question: 'Funkcja $f(x) = x^2 + bx + c$ maleje w przedziale $(-\infty, 3 \rangle$, rośnie w $\langle 3, \infty)$, a $f(0) = 5$. Jaka jest jej najmniejsza wartość?'
+    answer: '$-4$'
+    wrong:
+      - '$5$'
+      - '$3$'
+      - '$-9$'
+    explanation: 'Wierzchołek ma $p = 3$, więc $b = -6$, a z $f(0) = 5$ mamy $c = 5$. Zatem $f(3) = 9 - 18 + 5 = -4$.'
+
+  - id: function-properties-23
+    level: 1
+    question: Na rysunku jest wykres funkcji $f$. Ile wynosi $f(2)$?
+    figure:
+      alt: Wykres funkcji f to łamana przez punkty (-4, 1), (-1, 4), (2, -2) i (5, 1)
+      box: [-5, -3, 6, 5]
+      axes: [x, y]
+      draw:
+        - { line: [[-4, 1], [-1, 4], [2, -2], [5, 1]], tone: accent }
+        - { dot: [-4, 1], tone: accent }
+        - { dot: [5, 1], tone: accent }
+    answer: '$-2$'
+    wrong: ['$0$', '$-3$', '$4$']
+    explanation: Szukasz 2 na osi $x$ i odczytujesz wysokość wykresu. Zero i $-3$ to argumenty, dla których wartość jest równa 2.
+
+  - id: function-properties-24
+    level: 2
+    question: Na rysunku jest wykres funkcji $f$. W którym przedziale ta funkcja jest malejąca?
+    figure:
+      alt: Wykres funkcji f to łamana przez punkty (-4, 1), (-1, 4), (2, -2) i (5, 1)
+      box: [-5, -3, 6, 5]
+      axes: [x, y]
+      draw:
+        - { line: [[-4, 1], [-1, 4], [2, -2], [5, 1]], tone: accent }
+        - { dot: [-4, 1], tone: accent }
+        - { dot: [5, 1], tone: accent }
+    answer: '$\langle -1, 2 \rangle$'
+    wrong: ['$\langle -2, 4 \rangle$', '$\langle -4, -1 \rangle$', '$\langle 2, 5 \rangle$']
+    explanation: Wykres opada od $x = -1$ do $x = 2$. Przedział podajemy dla argumentów, a nie dla wartości od $-2$ do 4.
+
+  - id: function-properties-25
+    level: 2
+    question: Na rysunku jest cały wykres funkcji $f$. Jaki jest jej zbiór wartości?
+    figure:
+      alt: Wykres funkcji f to łamana przez punkty (-4, 1), (-1, 4), (2, -2) i (5, 1)
+      box: [-5, -3, 6, 5]
+      axes: [x, y]
+      draw:
+        - { line: [[-4, 1], [-1, 4], [2, -2], [5, 1]], tone: accent }
+        - { dot: [-4, 1], tone: accent }
+        - { dot: [5, 1], tone: accent }
+    answer: '$\langle -2, 4 \rangle$'
+    wrong: ['$\langle -4, 5 \rangle$', '$\langle 1, 4 \rangle$', '$\langle -2, 1 \rangle$']
+    explanation: Najniższy punkt ma wysokość $-2$, a najwyższy 4. Przedział od $-4$ do 5 to dziedzina.
+
+  - id: function-properties-26
+    level: 2
+    question: Który wzór opisuje parabolę z rysunku?
+    figure:
+      alt: Parabola z ramionami w górę i wierzchołkiem w punkcie (1, -4), przechodzi przez (-1, 0) i (3, 0)
+      box: [-3, -5, 5, 4]
+      axes: [x, y]
+      draw:
+        - { plot: '(x - 1)*(x - 1) - 4' }
+        - { dot: [1, -4], tone: accent }
+    answer: '$y = (x - 1)^2 - 4$'
+    wrong: ['$y = (x + 1)^2 - 4$', '$y = (x - 4)^2 + 1$', '$y = -(x - 1)^2 - 4$']
+    explanation: Wierzchołek $(1, -4)$ daje $(x - 1)^2 - 4$. Znak przy 1 w nawiasie jest przeciwny do współrzędnej.
+
+  - id: function-properties-27
+    level: 2
+    question: 'Na rysunku jest cały wykres funkcji $f$. Ile rozwiązań ma równanie $f(x) = 3$?'
+    figure:
+      alt: 'Wykres to łamana przez punkty (-4, -2), (-2, 3), (1, 0), (3, 4) i (5, -2)'
+      box: [-5, -3, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { line: [[-4, -2], [-2, 3], [1, 0], [3, 4], [5, -2]], tone: accent }
+        - { dot: [-4, -2], tone: accent }
+        - { dot: [5, -2], tone: accent }
+    answer: '$3$'
+    wrong: ['$1$', '$2$', '$4$']
+    explanation: 'Prosta $y = 3$ dotyka wykresu w wierzchołku $(-2, 3)$ i przecina go jeszcze w dwóch miejscach. Liczymy punkty na wysokości 3.'
+
+  - id: function-properties-28
+    level: 2
+    question: 'Na rysunku jest cały wykres funkcji $f$. Dla jakich $x$ zachodzi $f(x) \ge 0$?'
+    figure:
+      alt: 'Wykres to łamana przez punkty (-4, -2), (1, 3), (3, 0) i (5, -2)'
+      box: [-5, -3, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { line: [[-4, -2], [1, 3], [3, 0], [5, -2]], tone: accent }
+        - { dot: [-4, -2], tone: accent }
+        - { dot: [5, -2], tone: accent }
+    answer: '$\langle -2, 3\rangle$'
+    wrong: ['$\langle 0, 3\rangle$', '$\langle -4, 1\rangle$', '$\langle 0, 5\rangle$']
+    explanation: 'Wykres jest nad osią $x$ lub na niej od $x = -2$ do $x = 3$. Przedział $\langle 0, 3\rangle$ na osi $y$ podaje nieujemne wartości.'
+
+  - id: function-properties-29
+    level: 2
+    question: 'Funkcje $f(x) = 2x + 8$ i $g(x) = ax - 6$ mają to samo miejsce zerowe. Ile wynosi $a$?'
+    answer: '$-\frac{3}{2}$'
+    wrong: ['$\frac{3}{2}$', '$-\frac{2}{3}$', '$\frac{2}{3}$']
+    explanation: 'Miejsce zerowe $f$ to $-4$. Z $g(-4) = 0$ mamy $-4a - 6 = 0$, więc $a = -\frac{3}{2}$.'
+
+  - id: function-properties-30
+    level: 1
+    question: 'Dla jakiego $m$ funkcja $f(x) = (4 - m)x + 5$ **nie** ma miejsca zerowego?'
+    answer: '4'
+    wrong: ['0', '$-4$', '5']
+    explanation: 'Gdy współczynnik przy $x$ jest zerem, funkcja jest stała i równa 5. Jej wykres to prosta pozioma, która nie przecina osi $x$.'
+
+  - id: function-properties-31
+    level: 2
+    question: 'Parabola o wierzchołku $(2, -3)$ przecina oś $x$ w punkcie $(5, 0)$. Jakie jest drugie miejsce zerowe tej funkcji?'
+    answer: '$-1$'
+    wrong: ['1', '$-2$', '$-5$']
+    explanation: 'Miejsca zerowe leżą symetrycznie względem prostej $x = 2$. Punkt 5 jest o 3 w prawo, więc drugi jest o 3 w lewo: $2 - 3 = -1$.'
+
+  - id: function-properties-32
+    level: 2
+    question: 'Osią symetrii paraboli, która jest wykresem funkcji $f$, jest prosta $x = 3$. Która wartość jest równa $f(-1)$?'
+    answer: '$f(7)$'
+    wrong: ['$f(1)$', '$f(5)$', '$f(6)$']
+    explanation: 'Liczba $-1$ leży 4 jednostki na lewo od osi. Tę samą wartość funkcja ma 4 jednostki na prawo, czyli dla 7.'
+
+  - id: function-properties-33
+    level: 2
+    question: 'Funkcja $f$ ma miejsca zerowe $-4$ i $1$. Jakie miejsca zerowe ma funkcja $g(x) = f(-x)$?'
+    answer: '$-1$ i $4$'
+    wrong: ['$-4$ i $1$', '$1$ i $4$', '$-4$ i $-1$']
+    explanation: 'Wykres odbija się względem osi $y$, więc oba miejsca zerowe zmieniają znak.'
+
+  - id: function-properties-34
+    level: 2
+    question: 'Liczba bakterii rośnie wykładniczo. Po 2 godzinach z 10 000 zrobiło się 14 400. O ile procent rosła w ciągu każdej godziny?'
+    answer: '20%'
+    wrong: ['12%', '22%', '44%']
+    explanation: 'Przez dwie godziny mnożymy dwa razy przez tę samą liczbę: $k^2 = 1{,}44$, więc $k = 1{,}2$. Dzielenie 44% na pół daje błędne 22%.'
+
+generators:
+  - id: function-properties-line-slope-two-points
+    params: { a: [-5, 5], x: [-3, 4], d: [1, 4], y: [1, 6] }
+    require: a
+    compute: { u: x + d, h: a*d, v: y + h }
+    question: 'Prosta przechodzi przez punkty $(<x>, <y>)$ i $(<u>, <v>)$. Jaki ma współczynnik kierunkowy?'
+    answer: a
+    wrong: [-a, a + 1, a - 1, h, a + 2]
+    option: '$<value>$'
+    explanation: 'Gdy $x$ rośnie o $<d>$, $y$ zmienia się o $<h>$. Współczynnik to $<h> : <d> = <a>$.'
+
+  - id: function-properties-parabola-minimum-value
+    params: { p: [3, 8], q: [-8, 9] }
+    compute: { b: 2*p, pp: p*p, bp: b*p, c: pp + q }
+    question: 'Jaka jest najmniejsza wartość funkcji $f(x) = x^2 - <b>x + <c>$?'
+    answer: q
+    wrong: [p, c, -p, q + p, c + pp, q - pp]
+    option: '$<value>$'
+    explanation: 'Wierzchołek ma $p = \frac{<b>}{2} = <p>$. Najmniejsza wartość to $f(<p>) = <pp> - <bp> + <c> = <q>$.'
+
+  - id: function-properties-parabola-axis
+    params: { r: [-6, 6], k: [1, 6] }
+    compute: { s: r + 2*k, t: r + s, w: r + k }
+    question: 'Funkcja kwadratowa ma miejsca zerowe $<r>$ i $<s>$. Jaka jest pierwsza współrzędna wierzchołka jej wykresu?'
+    answer: w
+    wrong: [t, k, -w, w + 1, w - 1, w + 2]
+    option: '$<value>$'
+    explanation: 'Wierzchołek leży dokładnie w połowie między miejscami zerowymi. Ich suma to $<t>$, a połowa z niej to $<w>$.'
+
+  - id: function-properties-inverse-proportion-value
+    params: { p: [2, 6], r: [2, 6], t: [2, 7] }
+    require: p - r
+    compute: { q: r*t, a: p*q, w: p*t }
+    question: 'Dla funkcji $f(x) = \frac{a}{x}$ jest $f(<p>) = <q>$. Ile wynosi $f(<r>)$?'
+    answer: w
+    wrong: [q, t, q + r - p, a, w + 1, w + 2]
+    option: '$<value>$'
+    explanation: 'Iloczyn $x \cdot f(x)$ jest stały: $a = <p> \cdot <q> = <a>$. Zatem $f(<r>) = \frac{<a>}{<r>} = <w>$.'
+
+  - id: function-properties-line-graph
+    params: { a: [-3, 3], b: [-2, 2] }
+    require: a
+    compute: { y: a + b }
+    question: Na rysunku jest prosta. Ile wynosi jej współczynnik kierunkowy?
+    figure:
+      alt: Prosta przechodzi przez punkty (0, <b>) i (1, <y>)
+      box: [-4, -5, 5, 5]
+      axes: [x, y]
+      draw:
+        - { plot: '<a>*x + <b>' }
+        - { dot: [0, b], tone: accent }
+        - { dot: [1, y], tone: accent }
+    answer: a
+    wrong: [-a, a + 1, a - 1, b, y]
+    option: $<value>$
+    explanation: 'Gdy $x$ rośnie o 1, wartość zmienia się z $<b>$ na $<y>$, czyli o $<a>$. Liczba $<b>$ to wyraz wolny.'
+
+  - id: function-properties-parabola-graph-argmax
+    params: { p: [-3, 3], q: [1, 4] }
+    require: p - q
+    question: 'Na rysunku jest parabola. Dla jakiego $x$ funkcja przyjmuje największą wartość?'
+    figure:
+      alt: 'Parabola z ramionami w dół i wierzchołkiem w punkcie (<p>, <q>)'
+      box: [-6, -4, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { plot: '<q> - (x - <p>)*(x - <p>)' }
+        - { dot: [p, q], tone: accent }
+    answer: p
+    wrong: [q, -p, -q, p + q, 2*q, q + 1]
+    option: '$x = <value>$'
+    explanation: 'Najwyższy punkt to $(<p>, <q>)$. Największa wartość to $<q>$, a funkcja przyjmuje ją dla $x = <p>$.'
+
+  - id: function-properties-hyperbola-graph
+    params: { p: [1, 5], q: [1, 4] }
+    require: p + q - 2
+    compute: { a: p*q }
+    question: 'Na rysunku jest fragment wykresu funkcji $f(x) = \frac{a}{x}$ z zaznaczonym punktem. Ile wynosi $a$?'
+    figure:
+      alt: 'Gałąź hiperboli w pierwszej ćwiartce. Zaznaczony punkt ma współrzędne (<p>, <q>)'
+      box: [0, 0, 6, 4.4]
+      axes: [x, 'y']
+      draw:
+        - { plot: '<a>/x' }
+        - { dot: [p, q] }
+    answer: a
+    wrong: [p, q, p + q, a + q, 2*a]
+    option: '$<value>$'
+    explanation: 'Punkt $(<p>, <q>)$ leży na wykresie, więc $\frac{a}{<p>} = <q>$ i $a = <p> \cdot <q> = <a>$.'

@@ -1,0 +1,365 @@
+title: Pole elektryczne
+description: Potencjał, ruch ładunków w polu i kondensator płaski.
+icon: 🌩️
+requires:
+  - electrostatics
+
+examples:
+  - title: Pole między płytami
+    for: [electric-potential-plates, electric-potential-potential-graph]
+    problem: Między równoległymi płytami odległymi o 2 cm jest napięcie 600 V. Jakie jest natężenie pola elektrycznego?
+    steps:
+      - 'Pole między płytami jest jednorodne, więc $E = \frac{U}{d}$.'
+      - 'Zamieniamy na metry: 2 cm = 0,02 m.'
+      - '$E = \frac{600}{0{,}02} = 30\,000$ V/m.'
+    try:
+      problem: Między płytami odległymi o 5 mm jest napięcie 200 V. Jakie jest natężenie pola?
+      steps:
+        - 'Zamieniamy na metry: 5 mm = 0,005 m.'
+        - '$E = \frac{200}{0{,}005} = \boxed{?}$'
+      answer: '40 000 V/m'
+      wrong:
+        - '1 V/m'
+        - '40 V/m'
+        - '4000 V/m'
+      explanation: Dzielimy napięcie przez odległość w metrach. Wynik 40 wychodzi, gdy zostawisz milimetry.
+
+  - title: Energia z napięcia
+    for: [electric-potential-06, electric-potential-08, electric-potential-15, electric-potential-ion, electric-potential-equipotential]
+    problem: Kulka o ładunku 2 μC przechodzi w próżni między punktami o napięciu 500 V. Jaką energię kinetyczną zyskuje dzięki polu?
+    steps:
+      - 'Praca pola to iloczyn ładunku i napięcia: $W = qU$.'
+      - '$W = 2 \cdot 10^{-6} \cdot 500 = 1 \cdot 10^{-3}$ J, czyli 1 mJ.'
+    try:
+      problem: Kulka o ładunku 3 μC przechodzi między punktami o napięciu 400 V. Jaką energię kinetyczną zyskuje?
+      steps:
+        - 'Korzystamy z tego samego wzoru: $W = qU$.'
+        - '$W = 3 \cdot 10^{-6} \cdot 400 = \boxed{?}$'
+      answer: '1,2 mJ'
+      wrong:
+        - '0,12 mJ'
+        - '12 mJ'
+        - '1,2 J'
+      explanation: '$3 \cdot 400 = 1200$ μJ, czyli 1,2 mJ.'
+
+tasks:
+  - id: electric-potential-01
+    level: 1
+    question: Odległość od ładunku punktowego wzrosła 2 razy. Jak zmieniło się natężenie pola?
+    answer: zmalało 4 razy
+    wrong:
+      - zmalało 2 razy
+      - wzrosło 2 razy
+      - zmalało 8 razy
+    explanation: '$E = \frac{kq}{r^2}$, więc natężenie maleje z kwadratem odległości.'
+
+  - id: electric-potential-02
+    level: 1
+    question: Odległość od dodatniego ładunku punktowego wzrosła 2 razy. Jak zmienił się potencjał pola?
+    answer: zmalał 2 razy
+    wrong:
+      - zmalał 4 razy
+      - wzrósł 2 razy
+      - nie zmienił się
+    explanation: '$V = \frac{kq}{r}$, więc potencjał maleje wolniej niż natężenie, które zależy od $r^2$.'
+
+  - id: electric-potential-03
+    level: 2
+    question: Dwa jednakowe dodatnie ładunki leżą w pewnej odległości od siebie. Jakie są natężenie i potencjał pola dokładnie w połowie między nimi?
+    answer: natężenie jest zerowe, a potencjał dodatni
+    wrong:
+      - natężenie i potencjał są zerowe
+      - natężenie jest różne od zera, a potencjał zerowy
+      - natężenie i potencjał są różne od zera
+    explanation: Natężenia to wektory o przeciwnych zwrotach, więc się znoszą. Potencjały to liczby i tu się dodają.
+
+  - id: electric-potential-04
+    level: 2
+    question: Ładunki $+q$ i $-q$ leżą w pewnej odległości od siebie. Jakie jest pole dokładnie w połowie między nimi?
+    answer: potencjał jest zerowy, a natężenie zwrócone do ładunku ujemnego
+    wrong:
+      - potencjał i natężenie są zerowe, bo ładunki się znoszą
+      - potencjał jest dodatni, a natężenie zwrócone do ładunku ujemnego
+      - potencjał jest zerowy, a natężenie zwrócone do ładunku dodatniego
+    explanation: 'Potencjały $\frac{kq}{r}$ i $-\frac{kq}{r}$ dają zero. Natężenia obu ładunków mają ten sam zwrot, więc się dodają.'
+
+  - id: electric-potential-05
+    level: 1
+    question: Kondensator po naładowaniu do napięcia 100 V ma na okładkach ładunek 2 mC. Jaką ma pojemność?
+    answer: '20 μF'
+    wrong:
+      - '50 μF'
+      - '0,2 F'
+      - '200 μF'
+    explanation: '$C = \frac{Q}{U} = \frac{2 \cdot 10^{-3}}{100} = 2 \cdot 10^{-5}$ F, czyli 20 μF.'
+
+  - id: electric-potential-06
+    level: 2
+    question: Elektron przyspieszony napięciem 100 V uzyskuje energię 100 eV. Jaką energię uzyska po przejściu tego samego napięcia cząstka α?
+    answer: '200 eV'
+    wrong:
+      - '50 eV'
+      - '100 eV'
+      - '400 eV'
+    explanation: Energia $qU$ zależy od ładunku, a nie od masy. Cząstka α ma ładunek $2e$. Liczba 400 pomyliłaby ładunek z liczbą nukleonów.
+
+  - id: electric-potential-07
+    level: 2
+    question: Elektron przyspieszany jest od spoczynku. Napięcie zwiększono 4 razy. Jak zmieniła się końcowa prędkość, jeśli jest dużo mniejsza od prędkości światła?
+    answer: wzrosła 2 razy
+    wrong:
+      - wzrosła 4 razy
+      - wzrosła 8 razy
+      - wzrosła 16 razy
+    explanation: '$\frac{1}{2}mv^2 = eU$, więc prędkość rośnie jak pierwiastek z napięcia.'
+
+  - id: electric-potential-08
+    level: 3
+    question: 'Do jakiej prędkości przyspieszy elektron ze spoczynku napięcie 182 V? Przyjmij $e = 1{,}6 \cdot 10^{-19}$ C i $m = 9{,}1 \cdot 10^{-31}$ kg.'
+    answer: '$8 \cdot 10^6$ m/s'
+    wrong:
+      - '$8 \cdot 10^3$ m/s'
+      - '$5{,}7 \cdot 10^6$ m/s'
+      - '$6{,}4 \cdot 10^{13}$ m/s'
+    explanation: '$v = \sqrt{\frac{2eU}{m}} = \sqrt{6{,}4 \cdot 10^{13}} = 8 \cdot 10^6$ m/s. Wynik $6{,}4 \cdot 10^{13}$ to kwadrat prędkości i przekracza prędkość światła.'
+
+  - id: electric-potential-09
+    level: 2
+    question: Odległość między okładkami kondensatora płaskiego zmniejszono 2 razy. Jak zmieniła się jego pojemność?
+    answer: wzrosła 2 razy
+    wrong:
+      - zmalała 2 razy
+      - wzrosła 4 razy
+      - nie zmieniła się
+    explanation: '$C = \frac{\varepsilon_0 \varepsilon_r S}{d}$, więc pojemność jest odwrotnie proporcjonalna do odległości okładek.'
+
+  - id: electric-potential-10
+    level: 3
+    question: Naładowany kondensator płaski odłączono od źródła i rozsunięto okładki na 2 razy większą odległość. Co stało się z napięciem i natężeniem pola?
+    answer: napięcie wzrosło 2 razy, natężenie bez zmian
+    wrong:
+      - napięcie bez zmian, natężenie zmalało 2 razy
+      - napięcie zmalało 2 razy, natężenie bez zmian
+      - napięcie wzrosło 2 razy, natężenie wzrosło 2 razy
+    explanation: 'Ładunek nie ma jak odpłynąć, a pojemność zmalała 2 razy, więc $U = \frac{Q}{C}$ rośnie. Stosunek $\frac{U}{d}$ się nie zmienia.'
+
+  - id: electric-potential-11
+    level: 3
+    question: Kondensator płaski jest cały czas podłączony do baterii. Okładki rozsunięto na 2 razy większą odległość. Co stało się z ładunkiem?
+    answer: zmalał 2 razy
+    wrong:
+      - wzrósł 2 razy
+      - zmalał 4 razy
+      - nie zmienił się
+    explanation: Bateria utrzymuje stałe napięcie, a pojemność maleje 2 razy, więc $Q = CU$ też. Ładunek byłby stały po odłączeniu baterii.
+
+  - id: electric-potential-12
+    level: 2
+    question: Do kondensatora podłączonego do baterii wsunięto dielektryk o $\varepsilon_r = 4$, który wypełnił całą przestrzeń między okładkami. Jak zmienił się ładunek na okładkach?
+    answer: wzrósł 4 razy
+    wrong:
+      - zmalał 4 razy
+      - wzrósł 2 razy
+      - nie zmienił się
+    explanation: Pojemność rośnie 4 razy, a napięcie ustala bateria. Dodatkowy ładunek dopływa ze źródła.
+
+  - id: electric-potential-13
+    level: 2
+    question: Kondensator o pojemności 10 μF naładowano do napięcia 200 V. Jaką energię zgromadził?
+    answer: '0,2 J'
+    wrong:
+      - '0,001 J'
+      - '0,4 J'
+      - '20 J'
+    explanation: '$E = \frac{1}{2}CU^2 = \frac{1}{2} \cdot 10^{-5} \cdot 40\,000 = 0{,}2$ J. Wynik 0,001 wychodzi, gdy zapomnisz o kwadracie napięcia.'
+
+  - id: electric-potential-14
+    level: 1
+    question: Ładunek przesunięto między dwoma punktami o takim samym potencjale. Jaką pracę wykonało pole elektryczne?
+    answer: zerową
+    wrong:
+      - dodatnią
+      - ujemną
+      - zależną od długości drogi
+    explanation: '$W = q(V_1 - V_2) = 0$. Praca pola elektrostatycznego nie zależy od drogi, tylko od potencjałów na jej końcach.'
+
+  - id: electric-potential-15
+    level: 2
+    question: Ładunek +2 μC przeszedł z punktu o potencjale 300 V do punktu o potencjale 100 V. Jaką pracę wykonało pole?
+    answer: '$4 \cdot 10^{-4}$ J'
+    wrong:
+      - '$-4 \cdot 10^{-4}$ J'
+      - '$6 \cdot 10^{-4}$ J'
+      - '$8 \cdot 10^{-4}$ J'
+    explanation: '$W = q(V_1 - V_2) = 2 \cdot 10^{-6} \cdot 200 = 4 \cdot 10^{-4}$ J. Dodatni ładunek zbliża się do niższego potencjału, więc pole mu pomaga.'
+
+  - id: electric-potential-16
+    level: 3
+    question: 'Naelektryzowana kropelka oleju o masie $1{,}6 \cdot 10^{-15}$ kg wisi nieruchomo w pionowym polu o natężeniu $2 \cdot 10^4$ V/m. Ile ładunków elementarnych ma? Przyjmij $g = 10$ m/s² i $e = 1{,}6 \cdot 10^{-19}$ C.'
+    answer: '5'
+    wrong:
+      - '2'
+      - '8'
+      - '50'
+    explanation: 'Z równowagi sił $qE = mg$ wynika $q = \frac{1{,}6 \cdot 10^{-14}}{2 \cdot 10^4} = 8 \cdot 10^{-19}$ C, czyli $5e$. Tak ładunek elektronu mierzył Millikan.'
+
+  - id: electric-potential-17
+    level: 1
+    question: Elektron wpada do jednorodnego pola elektrycznego prostopadle do linii pola. Po jakim torze porusza się w polu?
+    answer: po paraboli
+    wrong:
+      - po okręgu
+      - po linii prostej
+      - po linii śrubowej
+    explanation: Stała siła działa w jednym kierunku, tak jak ciężar w rzucie poziomym. Po okręgu cząstka krążyłaby w polu magnetycznym.
+
+  - id: electric-potential-18
+    level: 3
+    question: Elektron przelatuje między płytami prostopadle do linii pola i odchyla się o 8 mm. Jakie będzie odchylenie, gdy wleci 2 razy szybciej, a nadal nie trafi w płytę?
+    answer: '2 mm'
+    wrong:
+      - '4 mm'
+      - '16 mm'
+      - '32 mm'
+    explanation: 'Czas przelotu jest 2 razy krótszy, a odchylenie $\frac{at^2}{2}$ zależy od kwadratu czasu, więc maleje 4 razy.'
+
+  - id: electric-potential-19
+    level: 2
+    question: Metalową kulę naładowano. Jaki jest potencjał w jej środku?
+    answer: taki sam jak na powierzchni kuli
+    wrong:
+      - zerowy, bo wewnątrz nie ma pola
+      - większy niż na powierzchni kuli
+      - mniejszy niż na powierzchni kuli
+    explanation: Wewnątrz natężenie jest zerowe, więc przesunięcie ładunku nie wymaga pracy. Potencjał jest tam stały, ale nie zerowy.
+
+  - id: electric-potential-20
+    level: 3
+    question: Naładowana metalowa kula ma promień 10 cm, a tuż przy jej powierzchni natężenie pola wynosi 400 V/m. Jakie jest natężenie 10 cm nad powierzchnią?
+    answer: '100 V/m'
+    wrong:
+      - '0 V/m'
+      - '200 V/m'
+      - '400 V/m'
+    explanation: Na zewnątrz kula działa jak ładunek punktowy w jej środku. Odległość od środka rośnie z 10 cm do 20 cm, więc natężenie maleje 4 razy.
+
+  - id: electric-potential-21
+    level: 1
+    question: Natężenie pola elektrycznego to siła na jednostkę ładunku, czyli N/C. Jak inaczej zapiszesz tę jednostkę?
+    answer: V/m
+    wrong:
+      - V·m
+      - J/m
+      - J/C
+    explanation: 'W polu jednorodnym $E = \frac{U}{d}$, więc jednostką jest też wolt na metr. J/C to po prostu wolt.'
+
+  - id: electric-potential-22
+    level: 1
+    question: W polu o natężeniu $2 \cdot 10^4$ N/C umieszczono ładunek 3 μC. Jaka siła na niego działa?
+    answer: '0,06 N'
+    wrong:
+      - '0,006 N'
+      - '0,6 N'
+      - '60 N'
+    explanation: '$F = qE = 3 \cdot 10^{-6} \cdot 2 \cdot 10^4 = 6 \cdot 10^{-2}$ N.'
+
+  - id: electric-potential-23
+    level: 2
+    question: 'Ładunki $+q$ i $-q$ mają równe wartości. Która strzałka pokazuje natężenie pola w punkcie P?'
+    figure:
+      alt: 'Ładunek dodatni po lewej, ujemny po prawej. Punkt P leży nad środkiem odcinka między nimi. Strzałka 1 biegnie w górę, 2 w prawo, 3 w dół, 4 w lewo'
+      box: [0, 0, 30, 15]
+      draw:
+        - { circle: [6, 1.8, 1.3], fill: true }
+        - { text: [6, 1.8], is: '+' }
+        - { circle: [24, 1.8, 1.3], fill: true }
+        - { text: [24, 1.8], is: '−' }
+        - { line: [[7.3, 1.8], [22.7, 1.8]], tone: muted, dash: true }
+        - { line: [[15, 9], [15, 13.6]], arrow: true, tone: accent }
+        - { text: [16.4, 13.2], is: '1' }
+        - { line: [[15, 9], [20, 9]], arrow: true, tone: accent }
+        - { text: [21.3, 9], is: '2' }
+        - { line: [[15, 9], [15, 4.4]], arrow: true, tone: accent }
+        - { text: [16.4, 4.8], is: '3' }
+        - { line: [[15, 9], [10, 9]], arrow: true, tone: accent }
+        - { text: [8.7, 9], is: '4' }
+        - { dot: [15, 9] }
+        - { text: [13.7, 10.3], is: 'P' }
+    answer: 'strzałka 2'
+    wrong: ['strzałka 1', 'strzałka 3', 'strzałka 4']
+    explanation: 'Pole ładunku dodatniego w P jest zwrócone od niego, a ujemnego do niego. Składowe pionowe się znoszą, a poziome dodają w prawo.'
+
+  - id: electric-potential-24
+    level: 3
+    question: 'W trzech wierzchołkach kwadratu są jednakowe ładunki $+q$, a w czwartym punkt P. Każdy z sąsiednich ładunków daje w P pole $E$. Ile daje ładunek z przeciwległego wierzchołka?'
+    answer: '$\frac{E}{2}$'
+    wrong: ['$\frac{E}{4}$', '$\frac{E}{\sqrt{2}}$', '$\sqrt{2}E$']
+    explanation: 'Przekątna jest $\sqrt{2}$ razy dłuższa od boku, a pole maleje z kwadratem odległości: $\frac{E}{(\sqrt{2})^2} = \frac{E}{2}$.'
+
+generators:
+  - id: electric-potential-plates
+    params: { d: [ 2, 20 ], e: [ 2, 30 ] }
+    compute: { U: d*e }
+    question: Między równoległymi płytami odległymi o **<d> mm** jest napięcie **<U> V**. Jakie jest natężenie pola?
+    answer: e
+    wrong: [ U*d, U, e + 1, e + 2, e + 3 ]
+    option: <value> kV/m
+    explanation: '$E = \frac{U}{d} = <U> : <d> = <e>$ V/mm, a 1 V/mm to 1 kV/m.'
+
+  - id: electric-potential-distance
+    params: { e: [ 2, 20 ], n: [ 2, 5 ] }
+    compute: { F: n*n*e, k: n*n }
+    question: W pewnym punkcie natężenie pola ładunku punktowego wynosi **<F> V/m**. Jakie jest w punkcie położonym **<n> razy** dalej od ładunku?
+    answer: e
+    wrong: [ n*e, F, e + 1, e + 2 ]
+    option: <value> V/m
+    explanation: '$E$ jest odwrotnie proporcjonalne do kwadratu odległości, więc maleje $<n>^2 = <k>$ razy: $<F> : <k> = <e>$ V/m.'
+
+  - id: electric-potential-ion
+    params: { z: [ 2, 4 ], u: [ 5, 60 ] }
+    compute: { U: 10*u, E: 10*u*z }
+    question: Jon o ładunku **+<z>e** przyspieszono ze spoczynku napięciem **<U> V**. Jaką energię kinetyczną uzyskał?
+    answer: E
+    wrong: [ U, U*z*z, U*(z + 1), E + 10 ]
+    option: <value> eV
+    explanation: $E = qU = <z> \cdot <U> = <E>$ eV. Masa jonu wpływa na prędkość, ale nie na energię.
+
+  - id: electric-potential-equipotential
+    params: { q: [2, 9], v: [1, 5], d: [1, 5] }
+    compute: { U: 10*v + 10*d, V: 10*v, W: 10*q*d }
+    question: 'Ładunek **<q> μC** przeszedł z A do B po torze z rysunku. Jaką pracę wykonało pole?'
+    figure:
+      alt: 'Dwie okrągłe linie jednakowego potencjału wokół ładunku: wewnętrzna <U> V, zewnętrzna <V> V. Punkt A leży na wewnętrznej, B na zewnętrznej, a łączący je tor jest kręty'
+      box: [0, 0, 30, 16.6]
+      draw:
+        - { line: [[14.22, 6], [14.51, 6.31], [14.75, 6.66], [14.94, 7.03], [15.08, 7.43], [15.17, 7.84], [15.2, 8.26], [15.18, 8.68], [15.1, 9.1], [14.97, 9.5], [14.78, 9.88], [14.55, 10.23], [14.28, 10.55], [13.96, 10.83], [13.61, 11.07], [13.23, 11.25], [12.83, 11.39], [12.42, 11.47], [12, 11.5], [11.58, 11.47], [11.17, 11.39], [10.77, 11.25], [10.39, 11.07], [10.04, 10.83], [9.72, 10.55], [9.45, 10.23], [9.22, 9.88], [9.03, 9.5], [8.9, 9.1], [8.82, 8.68], [8.8, 8.26], [8.83, 7.84], [8.92, 7.43], [9.06, 7.03], [9.25, 6.66], [9.49, 6.31], [9.78, 6]], tone: muted }
+        - { line: [[14.22, 1.03], [15.07, 1.35], [15.87, 1.76], [16.61, 2.26], [17.3, 2.85], [17.9, 3.51], [18.43, 4.24], [18.86, 5.03], [19.2, 5.87], [19.44, 6.74], [19.57, 7.63], [19.6, 8.53], [19.52, 9.42], [19.33, 10.3], [19.04, 11.16], [18.66, 11.97], [18.17, 12.73], [17.61, 13.43], [16.96, 14.06], [16.25, 14.6], [15.47, 15.06], [14.65, 15.42], [13.78, 15.69], [12.9, 15.85], [12, 15.9], [11.1, 15.85], [10.22, 15.69], [9.35, 15.42], [8.53, 15.06], [7.75, 14.6], [7.04, 14.06], [6.39, 13.43], [5.83, 12.73], [5.34, 11.97], [4.96, 11.16], [4.67, 10.3], [4.48, 9.42], [4.4, 8.53], [4.43, 7.63], [4.56, 6.74], [4.8, 5.87], [5.14, 5.03], [5.57, 4.24], [6.1, 3.51], [6.7, 2.85], [7.39, 2.26], [8.13, 1.76], [8.93, 1.35], [9.78, 1.03]], tone: muted }
+        - { dot: [12, 8.3] }
+        - { line: [[12, 11.5], [14, 12.9], [16.3, 11.6], [17.2, 9], [19.6, 8.3]], tone: accent }
+        - { dot: [12, 11.5], tone: accent }
+        - { text: [10.6, 12.7], is: 'A' }
+        - { dot: [19.6, 8.3], tone: accent }
+        - { text: [21, 8.3], is: 'B' }
+        - { text: [12, 5.1], is: '<U> V' }
+        - { text: [12, 0.8], is: '<V> V' }
+    answer: W
+    wrong: [q*U, q*V, q*(U + V), U - V, W + q*10]
+    option: '<value> μJ'
+    explanation: 'Praca zależy tylko od różnicy potencjałów, a nie od kształtu toru: $<q> \cdot (<U> - <V>) = <W>$ μJ.'
+
+  - id: electric-potential-potential-graph
+    params: { d: [2, 5], k: [1, 2] }
+    compute: { e: 5*k, U: 5*k*d, E: 500*k }
+    question: 'Wykres pokazuje potencjał między dwiema równoległymi płytami. Jakie jest natężenie pola?'
+    figure:
+      alt: 'Wykres potencjału od odległości to prosta malejąca. Dla 0 cm potencjał wynosi <U> V, a dla <d> cm zero'
+      box: [0, 0, 6, 60]
+      ratio: 0.48
+      step: [1, 5]
+      axes: ['x [cm]', 'potencjał [V]']
+      draw:
+        - { line: [[0, U], [d, 0]], tone: accent }
+    answer: E
+    wrong: [e, U, U*d, 100*U, 10*e, E + 100]
+    option: '<value> V/m'
+    explanation: 'Natężenie to spadek potencjału na metr: $<U> : 0{,}0<d> = <E>$ V/m. Odległość trzeba zamienić na metry.'

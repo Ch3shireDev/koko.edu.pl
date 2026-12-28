@@ -1,0 +1,341 @@
+title: Procenty
+description: Procent liczby, obniżki i podwyżki, punkty procentowe oraz stężenia.
+icon: 🏷️
+requires:
+  - fractions
+
+examples:
+  - title: Procent liczby
+    for: [percentages-06, percentages-10, percent-of]
+    problem: Ile to jest $15\%$ liczby 80?
+    steps:
+      - Procent to setna część, więc $15\% = \frac{15}{100} = 0{,}15$.
+      - 'Mnożymy: $0{,}15 \cdot 80 = 12$.'
+      - 'Sprawdzamy inaczej: $10\%$ to 8, a $5\%$ to 4. Razem 12.'
+    try:
+      problem: Ile to jest $30\%$ liczby 50?
+      steps:
+        - $30\% = 0{,}3$
+        - $0{,}3 \cdot 50 = \boxed{?}$
+      answer: '15'
+      wrong:
+        - 1,5
+        - '150'
+        - '20'
+      explanation: $10\%$ z 50 to 5, więc $30\%$ to $3 \cdot 5 = 15$.
+
+  - title: Obniżka ceny
+    for: [percentages-03, percent-discount]
+    problem: Buty kosztowały 150 zł. Cenę obniżono o 20%. Ile kosztują teraz?
+    steps:
+      - 'Liczymy obniżkę: $0{,}2 \cdot 150 = 30$ zł.'
+      - 'Odejmujemy ją od starej ceny: $150 - 30 = 120$ zł.'
+    try:
+      problem: Plecak kosztował 120 zł. Cenę obniżono o 25%. Ile kosztuje teraz?
+      steps:
+        - 'Obniżka: $0{,}25 \cdot 120 = 30$ zł.'
+        - 'Nowa cena: $120 - 30 = \boxed{?}$'
+      answer: 90 zł
+      wrong:
+        - 30 zł
+        - 150 zł
+        - 95 zł
+      explanation: 30 zł to sama obniżka. Nowa cena to $120 - 30 = 90$ zł.
+
+tasks:
+  - id: percentages-01
+    level: 2
+    question: Cena wzrosła z 80 zł do 100 zł. O ile procent wzrosła?
+    answer: 25%
+    wrong:
+      - 20%
+      - 80%
+      - 125%
+    explanation: 'Wzrost o 20 zł porównujemy z ceną początkową: $\frac{20}{80} = 25\%$.'
+
+  - id: percentages-02
+    level: 2
+    question: Cena spadła ze 100 zł do 80 zł. O ile procent spadła?
+    answer: 20%
+    wrong:
+      - 25%
+      - 80%
+      - 18%
+    explanation: 'Spadek o 20 zł porównujemy z ceną początkową: $\frac{20}{100} = 20\%$.'
+
+  - id: percentages-03
+    level: 2
+    question: Rower kosztował 200 zł. Cenę podniesiono o 10%, a potem nową cenę obniżono o 10%. Ile kosztuje teraz?
+    answer: 198 zł
+    wrong:
+      - 200 zł
+      - 202 zł
+      - 180 zł
+    explanation: 'Po podwyżce: $200 + 20 = 220$ zł. Obniżka liczy się od 220 zł: $220 - 22 = 198$ zł.'
+
+  - id: percentages-04
+    level: 1
+    question: 'Ułamek $\frac{3}{5}$ to:'
+    answer: 60%
+    wrong:
+      - 35%
+      - 53%
+      - 30%
+    explanation: $\frac{3}{5} = \frac{60}{100} = 60\%$.
+
+  - id: percentages-05
+    level: 1
+    question: 'Liczba $0{,}07$ to:'
+    answer: 7%
+    wrong:
+      - 70%
+      - 0,7%
+      - 0,07%
+    explanation: $0{,}07 = \frac{7}{100} = 7\%$.
+
+  - id: percentages-06
+    level: 1
+    question: Na lokatę wpłacono 2000 zł na 5% rocznie. Ile odsetek będzie po roku, bez podatku?
+    answer: 100 zł
+    wrong:
+      - 10 zł
+      - 50 zł
+      - 200 zł
+    explanation: $5\%$ z 2000 zł to $0{,}05 \cdot 2000 = 100$ zł.
+
+  - id: percentages-07
+    level: 3
+    question: W 180 g wody rozpuszczono 20 g soli. Jakie jest stężenie procentowe roztworu?
+    answer: 10%
+    wrong:
+      - 20%
+      - 11%
+      - 9%
+    explanation: Roztwór waży $180 + 20 = 200$ g, więc stężenie to $\frac{20}{200} = 10\%$.
+
+  - id: percentages-08
+    level: 1
+    question: Czy 150% liczby dodatniej jest większe od tej liczby?
+    answer: true
+    explanation: $150\%$ to $1{,}5$ liczby, czyli cała liczba i jeszcze połowa.
+
+  - id: percentages-09
+    level: 3
+    question: 'Poparcie wzrosło z 20% do 25%. Wzrosło o:'
+    answer: 5 punktów procentowych
+    wrong:
+      - 5%
+      - 20 punktów procentowych
+      - 25 punktów procentowych
+    explanation: 'Różnica procentów to punkty procentowe: $25 - 20 = 5$. W procentach byłby to wzrost o $\frac{5}{20} = 25\%$.'
+
+  - id: percentages-10
+    level: 2
+    question: W klasie jest 25 osób, a 40% z nich to chłopcy. Ile jest dziewczyn?
+    answer: '15'
+    wrong:
+      - '10'
+      - '12'
+      - '20'
+    explanation: 'Dziewczyny to $100\% - 40\% = 60\%$ klasy: $0{,}6 \cdot 25 = 15$.'
+
+  - id: percentages-11
+    level: 2
+    question: 'O ile procent wzrosła liczba czytelników od marca do kwietnia?'
+    figure:
+      alt: 'Diagram słupkowy liczby czytelników: luty 30, marzec 40, kwiecień 50, maj 45'
+      box: [0, 0, 4, 60]
+      ratio: 0.6
+      axes: ['', osoby]
+      step: [1, 10]
+      draw:
+        - { bars: { luty: 30, marz.: 40, kwi.: 50, maj: 45 }, tone: accent }
+    answer: 25%
+    wrong: [10%, 20%, 50%]
+    explanation: 'Wzrosła z 40 do 50, czyli o 10. Porównujemy z marcem: $\frac{10}{40} = 25\%$. Wynik 20% wychodzi, gdy dzielisz przez 50.'
+
+  - id: percentages-12
+    level: 2
+    question: 'Plecak kosztuje w sklepie A 200 zł. Cena w sklepie B to 80% ceny z A, a cena w C to 120% ceny z B. Ile kosztuje w C?'
+    answer: '192 zł'
+    wrong: ['200 zł', '240 zł', '160 zł']
+    explanation: 'W B: $0{,}8 \cdot 200 = 160$ zł. W C: $1{,}2 \cdot 160 = 192$ zł. Te 20% liczymy od mniejszej kwoty, więc cena nie wraca do 200 zł.'
+
+  - id: percentages-13
+    level: 2
+    question: 'Dziewczyn w klubie jest o 25% więcej niż chłopców, czyli o 15 więcej. Ilu jest chłopców?'
+    answer: '60'
+    wrong: ['40', '45', '75']
+    explanation: '25% liczby chłopców to 15, więc 100% to $4 \cdot 15 = 60$. Dziewczyn jest 75.'
+
+  - id: percentages-14
+    level: 2
+    question: 'W pudełku jest 6 guzików czarnych, 10 białych i kilka czerwonych. Czerwone stanowią 20% wszystkich. Ile ich jest?'
+    answer: '4'
+    wrong: ['3', '5', '20']
+    explanation: 'Czarne i białe to 80%, czyli 16 guzików. Cała setka procent to 20 guzików, więc czerwonych jest 4.'
+
+  - id: percentages-15
+    level: 3
+    question: 'W 270 g musli było 20% rodzynek. Dosypano jeszcze 30 g rodzynek. Ile procent mieszanki to teraz rodzynki?'
+    answer: '28%'
+    wrong: ['22%', '30%', '50%']
+    explanation: 'Na początku było $0{,}2 \cdot 270 = 54$ g. Teraz jest 84 g w 300 g mieszanki: $\frac{84}{300} = 28\%$.'
+
+  - id: percentages-16
+    level: 2
+    question: 'Kurtka kosztuje $a$ zł, a buty $b$ zł. Kurtkę przeceniono o 30%, a buty o 10%. Ile razem zapłacisz?'
+    answer: '$0{,}7a + 0{,}9b$'
+    wrong: ['$0{,}3a + 0{,}1b$', '$0{,}9a + 0{,}7b$', '$0{,}8a + 0{,}8b$']
+    explanation: 'Po obniżce o 30% płacisz 70% ceny, a po obniżce o 10% płacisz 90%.'
+
+  - id: percentages-17
+    level: 1
+    question: 'W zawodach startuje 40 osób w biegu, 24 w skoku i 16 w rzucie. Każdy startuje raz. Ile procent osób skacze?'
+    answer: '30%'
+    wrong: ['24%', '40%', '60%']
+    explanation: 'Wszystkich jest 80, więc $\frac{24}{80} = \frac{3}{10} = 30\%$. Porównujemy z całością, a nie z biegaczami.'
+
+  - id: percentages-18
+    level: 2
+    question: 'W ankiecie 45% osób wybrało basen, a 25% kino. Basen wskazało 36 osób. Ile osób wybrało kino?'
+    answer: '20'
+    wrong: ['9', '16', '25']
+    explanation: '1% to $36 : 45 = 0{,}8$ osoby, więc 25% to $25 \cdot 0{,}8 = 20$ osób.'
+
+  - id: percentages-19
+    level: 2
+    question: 'Cenę obniżono o 20%. O ile procent trzeba podnieść nową cenę, żeby wróciła do początkowej?'
+    answer: '25%'
+    wrong: ['16%', '20%', '40%']
+    explanation: 'Ze 100 zł robi się 80 zł. Brakuje 20 zł, a to $\frac{20}{80} = 25\%$ nowej ceny.'
+
+  - id: percentages-20
+    level: 3
+    question: 'Jeden bok prostokąta wydłużono o 20%, a drugi skrócono o 20%. Co stało się z polem?'
+    answer: 'zmalało o 4%'
+    wrong: ['wzrosło o 4%', 'nie zmieniło się', 'zmalało o 40%']
+    explanation: 'Nowe pole to $1{,}2 \cdot 0{,}8 = 0{,}96$ starego, czyli o 4% mniej.'
+
+generators:
+  - id: percent-of
+    params: { k: [ 2, 20 ] }
+    variants:
+      - { p: '10' }
+      - { p: '20' }
+      - { p: '25' }
+      - { p: '30' }
+      - { p: '40' }
+      - { p: '60' }
+      - { p: '75' }
+    compute: { n: 20*k, w: p*n/100 }
+    question: Ile to jest $<p>\%$ liczby $<n>$?
+    answer: w
+    wrong: [ n - w, w + k, w + 10, 2*w, w + 5 ]
+    option: $<value>$
+    explanation: $<p>\%$ to $\frac{<p>}{100}$, więc $\frac{<p>}{100} \cdot <n> = <w>$.
+
+  - id: percent-discount
+    params: { k: [ 2, 20 ] }
+    variants:
+      - { p: '10' }
+      - { p: '20' }
+      - { p: '25' }
+      - { p: '30' }
+      - { p: '40' }
+    compute: { n: 20*k, d: p*n/100, w: n - d }
+    question: Bluza kosztowała **<n> zł**. Obniżono cenę o **<p>%**. Ile kosztuje teraz?
+    answer: w
+    wrong: [ d, n + d, w + 10, w - 5 ]
+    option: <value> zł
+    explanation: |-
+      Obniżka: $\frac{<p>}{100} \cdot <n> = <d>$ zł.
+      Nowa cena: $<n> - <d> = <w>$ zł.
+
+  - id: percent-what
+    params: { k: [ 2, 20 ] }
+    variants:
+      - { p: '10' }
+      - { p: '20' }
+      - { p: '25' }
+      - { p: '30' }
+      - { p: '40' }
+      - { p: '60' }
+      - { p: '75' }
+    compute: { n: 20*k, w: p*n/100 }
+    question: Jakim procentem liczby $<n>$ jest liczba $<w>$?
+    answer: p
+    wrong: [ 100 - p, p + 5, p - 5, p + 10 ]
+    option: <value>%
+    explanation: 'Dzielimy część przez całość: $\frac{<w>}{<n>} = \frac{<p>}{100} = <p>\%$.'
+
+  - id: percent-whole
+    params: { k: [ 2, 20 ] }
+    variants:
+      - { p: '10' }
+      - { p: '20' }
+      - { p: '25' }
+      - { p: '30' }
+      - { p: '40' }
+      - { p: '60' }
+      - { p: '75' }
+    compute: { n: 20*k, w: p*n/100 }
+    question: $<p>\%$ pewnej liczby to $<w>$. Jaka to liczba?
+    answer: n
+    wrong: [ n + 20, n - 20, 2*n, n + w ]
+    option: $<value>$
+    explanation: '$1\%$ tej liczby to $<w> : <p>$, więc cała liczba to $<w> : <p> \cdot 100 = <n>$.'
+
+  - id: percentages-shaded-figure
+    params: { r: [0, 3], c: [1, 4] }
+    compute: { n: 5*r + c, w: 5*n, z: 100 - w }
+    question: 'Ile procent prostokąta jest zamalowane?'
+    figure:
+      alt: 'Prostokąt z 4 rzędów po 5 kratek. Zamalowane kratki: <n>'
+      box: [-1.5, 0, 6.5, 4]
+      draw:
+        - { area: [[0, 0], [5, 0], [5, r], [c, r], [c, r + 1], [0, r + 1]], tone: accent }
+        - { line: [[0, 0], [0, 4]] }
+        - { line: [[1, 0], [1, 4]] }
+        - { line: [[2, 0], [2, 4]] }
+        - { line: [[3, 0], [3, 4]] }
+        - { line: [[4, 0], [4, 4]] }
+        - { line: [[5, 0], [5, 4]] }
+        - { line: [[0, 0], [5, 0]] }
+        - { line: [[0, 1], [5, 1]] }
+        - { line: [[0, 2], [5, 2]] }
+        - { line: [[0, 3], [5, 3]] }
+        - { line: [[0, 4], [5, 4]] }
+    answer: w
+    wrong: ['n', z, 4*n, w + 5, 2*n, w + 10]
+    option: '<value>%'
+    explanation: 'Kratek jest 20, więc jedna to $100\% : 20 = 5\%$. Zamalowano ich $<n>$: $<n> \cdot 5\% = <w>\%$.'
+
+  - id: percentages-strip-figure
+    params: { p: [2, 8], u: [3, 20] }
+    require: p - 5
+    compute: { w: p*u, c: 10*u, o: p*10, r: c - w }
+    question: 'Podpisano zamalowaną część paska. Ile złotych to cały pasek?'
+    figure:
+      alt: 'Pasek podzielony na 10 równych części. Zamalowano ich <p>, a pod nimi jest podpis <w> zł'
+      box: [0, -1.3, 10, 1.6]
+      draw:
+        - { area: [[0, 0], [p, 0], [p, 1.6], [0, 1.6]], tone: accent }
+        - { line: [[0, 0], [10, 0], [10, 1.6], [0, 1.6], [0, 0]] }
+        - { line: [[1, 0], [1, 1.6]] }
+        - { line: [[2, 0], [2, 1.6]] }
+        - { line: [[3, 0], [3, 1.6]] }
+        - { line: [[4, 0], [4, 1.6]] }
+        - { line: [[5, 0], [5, 1.6]] }
+        - { line: [[6, 0], [6, 1.6]] }
+        - { line: [[7, 0], [7, 1.6]] }
+        - { line: [[8, 0], [8, 1.6]] }
+        - { line: [[9, 0], [9, 1.6]] }
+        - { line: [[0, -0.35], [p, -0.35]] }
+        - { line: [[0, -0.5], [0, -0.2]] }
+        - { line: [[p, -0.5], [p, -0.2]] }
+        - { text: [p/2 + 0.2, -0.95], is: '<w> zł' }
+    answer: c
+    wrong: [10*w, r, c + u, c - u, w + 10]
+    option: '<value> zł'
+    explanation: 'Zamalowano $<o>\%$, czyli <p> z 10 części. Jedna to $<w> : <p> = <u>$ zł, a całość $10 \cdot <u> = <c>$ zł.'

@@ -1,0 +1,383 @@
+title: Ciągi
+description: Ciąg arytmetyczny i geometryczny.
+icon: 🪜
+requires: [linear-equations, powers]
+
+examples:
+  - title: Wyraz ciągu arytmetycznego
+    for: [sequences-16, sequences-21, sequences-arithmetic-nth-term, sequences-arithmetic-difference, sequences-arithmetic-dots]
+    problem: 'W ciągu arytmetycznym $a_1 = 5$ i $r = 3$. Oblicz $a_{20}$.'
+    steps:
+      - 'Od pierwszego wyrazu do dwudziestego jest 19 kroków, a każdy dodaje 3.'
+      - 'Stąd wzór: $a_n = a_1 + (n - 1) \cdot r$.'
+      - '$a_{20} = 5 + 19 \cdot 3 = 62$'
+    try:
+      problem: 'W ciągu arytmetycznym $a_1 = 7$ i $r = 4$. Oblicz $a_{11}$.'
+      steps:
+        - 'Od pierwszego wyrazu do jedenastego jest 10 kroków.'
+        - '$a_{11} = 7 + 10 \cdot 4 = \boxed{?}$'
+      answer: '$47$'
+      wrong: ['$51$', '$44$', '$40$']
+      explanation: 'Wynik 51 to $7 + 11 \cdot 4$, czyli o jeden krok za dużo.'
+
+  - title: Wyraz ciągu geometrycznego
+    for: [sequences-13, sequences-22, sequences-geometric-nth-term]
+    problem: 'W ciągu geometrycznym $a_1 = 3$ i $q = 2$. Oblicz $a_6$.'
+    steps:
+      - 'Każdy następny wyraz to poprzedni pomnożony przez 2.'
+      - 'Do szóstego wyrazu mnożymy 5 razy: $a_n = a_1 \cdot q^{n - 1}$.'
+      - '$a_6 = 3 \cdot 2^5 = 96$'
+    try:
+      problem: 'W ciągu geometrycznym $a_1 = 5$ i $q = 2$. Oblicz $a_5$.'
+      steps:
+        - 'Do piątego wyrazu mnożymy 4 razy.'
+        - '$a_5 = 5 \cdot 2^4 = \boxed{?}$'
+      answer: '$80$'
+      wrong: ['$160$', '$40$', '$10000$']
+      explanation: 'Najpierw potęga: $2^4 = 16$, a potem $5 \cdot 16 = 80$.'
+
+tasks:
+  - id: sequences-01
+    level: 1
+    question: 'Ciąg ma wzór $a_n = n^2 - 2n$. Ile wynosi $a_5$?'
+    answer: '$15$'
+    wrong:
+      - '$20$'
+      - '$35$'
+      - '$0$'
+    explanation: '$a_5 = 25 - 10 = 15$.'
+
+  - id: sequences-02
+    level: 1
+    question: 'Pierwszy wyraz ciągu to $a_1 = 2$, a każdy następny spełnia $a_{n+1} = 3a_n - 1$. Ile wynosi $a_3$?'
+    answer: '$14$'
+    wrong:
+      - '$5$'
+      - '$17$'
+      - '$41$'
+    explanation: '$a_2 = 3 \cdot 2 - 1 = 5$, a $a_3 = 3 \cdot 5 - 1 = 14$.'
+
+  - id: sequences-03
+    level: 1
+    question: 'Które liczby są kolejnymi wyrazami ciągu arytmetycznego?'
+    answer: '2, 5, 8, 11'
+    wrong:
+      - '2, 4, 8, 16'
+      - '1, 4, 9, 16'
+      - '3, 4, 6, 9'
+    explanation: 'Różnica między sąsiednimi wyrazami jest stała i wynosi 3.'
+
+  - id: sequences-04
+    level: 1
+    question: 'Ciąg arytmetyczny zaczyna się od liczb 17, 12, 7. Ile wynosi piąty wyraz?'
+    answer: '$-3$'
+    wrong:
+      - '$2$'
+      - '$-8$'
+      - '$3$'
+    explanation: 'Różnica to $-5$, więc kolejne wyrazy to 2 i $-3$.'
+
+  - id: sequences-05
+    level: 1
+    question: 'Które liczby są kolejnymi wyrazami ciągu geometrycznego?'
+    answer: '$4, -8, 16, -32$'
+    wrong:
+      - '$4, 8, 12, 16$'
+      - '$4, 0, -4, -8$'
+      - '$4, 9, 16, 25$'
+    explanation: 'Każdy wyraz to poprzedni pomnożony przez $-2$. Iloraz może być ujemny.'
+
+  - id: sequences-06
+    level: 2
+    question: 'Który ciąg jest malejący?'
+    answer: '$a_n = \frac{1}{n}$'
+    wrong:
+      - '$a_n = (-2)^n$'
+      - '$a_n = n^2 - 10$'
+      - '$a_n = 2n - 7$'
+    explanation: '$1, \frac{1}{2}, \frac{1}{3}, \ldots$ to coraz mniejsze liczby. Ciąg $(-2)^n$ na przemian rośnie i maleje.'
+
+  - id: sequences-07
+    level: 2
+    question: 'Ile wyrazów ujemnych ma ciąg $a_n = 3n - 14$?'
+    answer: '4'
+    wrong:
+      - '5'
+      - '14'
+      - '3'
+    explanation: '$3n - 14 < 0$, gdy $n < 4\frac{2}{3}$. Pasują $n = 1, 2, 3, 4$.'
+
+  - id: sequences-08
+    level: 2
+    question: 'Liczby $4$, $x$, $25$ są kolejnymi wyrazami ciągu geometrycznego o wyrazach dodatnich. Ile wynosi $x$?'
+    answer: '$10$'
+    wrong:
+      - '$14{,}5$'
+      - '$50$'
+      - '$21$'
+    explanation: 'Środkowy wyraz spełnia $x^2 = 4 \cdot 25 = 100$, więc $x = 10$. Średnia $14{,}5$ pasuje do ciągu arytmetycznego.'
+
+  - id: sequences-09
+    level: 2
+    question: 'Ile wynosi suma $1 + 3 + 5 + \ldots + 39$?'
+    answer: '$400$'
+    wrong:
+      - '$800$'
+      - '$380$'
+      - '$780$'
+    explanation: 'To 20 wyrazów ciągu arytmetycznego: $\frac{1 + 39}{2} \cdot 20 = 400$.'
+
+  - id: sequences-10
+    level: 2
+    question: 'W ciągu geometrycznym $a_2 = 6$ i $a_3 = -18$. Ile wynosi $a_1$?'
+    answer: '$-2$'
+    wrong:
+      - '$2$'
+      - '$-3$'
+      - '$30$'
+    explanation: 'Iloraz to $q = -18 : 6 = -3$, więc $a_1 = 6 : (-3) = -2$.'
+
+  - id: sequences-11
+    level: 2
+    question: 'W ciągu geometrycznym $a_1 = 1$ i $q = 3$. Ile wynosi suma pięciu początkowych wyrazów?'
+    answer: '$121$'
+    wrong:
+      - '$81$'
+      - '$40$'
+      - '$243$'
+    explanation: '$1 + 3 + 9 + 27 + 81 = 121$. Ze wzoru: $\frac{1 - 3^5}{1 - 3} = 121$.'
+
+  - id: sequences-12
+    level: 2
+    question: 'Do skarbonki w pierwszym miesiącu trafia 50 zł, a w każdym następnym o 10 zł więcej niż w poprzednim. Ile będzie w niej po 12 miesiącach?'
+    answer: '1260 zł'
+    wrong:
+      - '1200 zł'
+      - '1320 zł'
+      - '660 zł'
+    explanation: 'W dwunastym miesiącu trafia tam $50 + 11 \cdot 10 = 160$ zł, więc suma to $\frac{50 + 160}{2} \cdot 12 = 1260$ zł.'
+
+  - id: sequences-13
+    level: 2
+    question: 'Piłkę upuszczono z wysokości 2 m. Po każdym odbiciu wznosi się na połowę poprzedniej wysokości. Jak wysoko wzniesie się po czwartym odbiciu?'
+    answer: '12,5 cm'
+    wrong:
+      - '25 cm'
+      - '50 cm'
+      - '6,25 cm'
+    explanation: 'Wysokości to 100, 50, 25 i 12,5 cm, czyli $200 \cdot \left(\frac{1}{2}\right)^4$ cm.'
+
+  - id: sequences-14
+    level: 2
+    question: 'Czynsz wynosi w pierwszym roku 1200 zł i co roku rośnie o 5%. Który wzór podaje czynsz w roku numer $n$?'
+    answer: '$1200 \cdot 1{,}05^{n - 1}$'
+    wrong:
+      - '$1200 \cdot 1{,}05^n$'
+      - '$1200 + 60(n - 1)$'
+      - '$1200 \cdot 1{,}05(n - 1)$'
+    explanation: 'To ciąg geometryczny o ilorazie $1{,}05$. W pierwszym roku podwyżki jeszcze nie ma, więc wykładnik to $n - 1$.'
+
+  - id: sequences-15
+    level: 2
+    question: 'Suma trzech kolejnych wyrazów ciągu arytmetycznego to 24. Ile wynosi środkowy z nich?'
+    answer: '$8$'
+    wrong:
+      - '$6$'
+      - '$12$'
+      - 'nie da się ustalić'
+    explanation: '$(x - r) + x + (x + r) = 3x = 24$, więc $x = 8$. Różnica $r$ się skraca.'
+
+  - id: sequences-16
+    level: 2
+    question: 'W ciągu arytmetycznym $a_1 = 20$ i $r = -3$. Który wyraz jest pierwszym ujemnym?'
+    answer: 'ósmy'
+    wrong:
+      - 'siódmy'
+      - 'szósty'
+      - 'dziewiąty'
+    explanation: '$20 - 3(n - 1) < 0$, gdy $n > 7\frac{2}{3}$. Siódmy wyraz to 2, a ósmy $-1$.'
+
+  - id: sequences-17
+    level: 3
+    question: 'Ile wyrazów ma ciąg arytmetyczny $7, 11, 15, \ldots, 99$?'
+    answer: '24'
+    wrong:
+      - '23'
+      - '25'
+      - '92'
+    explanation: '$99 = 7 + (n - 1) \cdot 4$, więc $n - 1 = 23$ i $n = 24$.'
+
+  - id: sequences-18
+    level: 3
+    question: 'Suma $n$ początkowych wyrazów ciągu to $S_n = n^2 + 3n$. Ile wynosi $a_5$?'
+    answer: '$12$'
+    wrong:
+      - '$40$'
+      - '$28$'
+      - '$8$'
+    explanation: 'Piąty wyraz to różnica sum: $S_5 - S_4 = 40 - 28 = 12$.'
+
+  - id: sequences-19
+    level: 3
+    question: 'Liczby $x - 1$, $2x$, $4x - 1$ są kolejnymi wyrazami ciągu arytmetycznego. Ile wynosi $x$?'
+    answer: '$2$'
+    wrong:
+      - '$1$'
+      - '$-2$'
+      - '$4$'
+    explanation: 'Podwojony środkowy wyraz to suma sąsiednich: $4x = 5x - 2$, więc $x = 2$. Wyrazy to 1, 4, 7.'
+
+  - id: sequences-20
+    level: 3
+    question: 'W ciągu geometrycznym o wyrazach dodatnich $a_2 = 12$ i $a_4 = 48$. Ile wynosi suma $a_1 + a_2 + a_3$?'
+    answer: '$42$'
+    wrong:
+      - '$84$'
+      - '$36$'
+      - '$90$'
+    explanation: '$q^2 = 48 : 12 = 4$, więc $q = 2$. Wyrazy to 6, 12 i 24.'
+
+  - id: sequences-21
+    level: 2
+    question: 'Na rysunku jest początek wykresu ciągu arytmetycznego. Który to ciąg?'
+    figure:
+      alt: 'Punkty (1, 5), (2, 3), (3, 1), (4, -1) i (5, -3)'
+      box: [0, -4, 7, 6]
+      ratio: 0.8
+      axes: [n, a]
+      draw:
+        - { dot: [1, 5], tone: accent }
+        - { dot: [2, 3], tone: accent }
+        - { dot: [3, 1], tone: accent }
+        - { dot: [4, -1], tone: accent }
+        - { dot: [5, -3], tone: accent }
+    answer: '$a_n = 7 - 2n$'
+    wrong: ['$a_n = 5 - 2n$', '$a_n = 6 - n$', '$a_n = 7 - n$']
+    explanation: 'Pierwszy wyraz to 5, a różnica $-2$, więc $a_n = 5 - 2(n - 1) = 7 - 2n$. Wzór $5 - 2n$ daje $a_1 = 3$.'
+
+  - id: sequences-22
+    level: 2
+    question: 'Na rysunku jest początek wykresu ciągu geometrycznego. Ile wynosi $a_6$?'
+    figure:
+      alt: 'Punkty (1, 8), (2, 4), (3, 2) i (4, 1) leżą coraz niżej'
+      box: [0, 0, 7, 9]
+      ratio: 0.75
+      axes: [n, a]
+      draw:
+        - { dot: [1, 8], tone: accent }
+        - { dot: [2, 4], tone: accent }
+        - { dot: [3, 2], tone: accent }
+        - { dot: [4, 1], tone: accent }
+    answer: '$\frac{1}{4}$'
+    wrong: ['$\frac{1}{2}$', '$0$', '$\frac{1}{8}$']
+    explanation: 'Każdy wyraz jest połową poprzedniego: 8, 4, 2, 1, $\frac{1}{2}$, $\frac{1}{4}$. Taki ciąg nigdy nie dochodzi do zera.'
+
+  - id: sequences-23
+    level: 2
+    question: 'W ciągu geometrycznym $a_4 \cdot a_9 = 20$. Ile wynosi $a_5 \cdot a_8$?'
+    answer: '20'
+    wrong: ['10', '25', '40']
+    explanation: '$a_5 \cdot a_8 = (a_4 \cdot q) \cdot (a_9 : q) = a_4 \cdot a_9$. Suma numerów jest taka sama: $4 + 9 = 5 + 8$.'
+
+  - id: sequences-24
+    level: 1
+    question: 'Ciąg ma wzór $a_n = (-1)^n \cdot (n - 4)$. Ile wynosi $a_3$?'
+    answer: '1'
+    wrong: ['$-1$', '7', '$-7$']
+    explanation: '$(-1)^3 \cdot (3 - 4) = -1 \cdot (-1) = 1$.'
+
+  - id: sequences-25
+    level: 2
+    question: 'Ciąg jest określony tak: $a_1 = 1$ oraz $a_{n+1} = 2a_n + 3$. Jaki to ciąg?'
+    answer: 'ani arytmetyczny, ani geometryczny'
+    wrong: ['arytmetyczny, ale nie geometryczny', 'geometryczny, ale nie arytmetyczny', 'i arytmetyczny, i geometryczny']
+    explanation: 'Wyrazy to 1, 5, 13. Różnice 4 i 8 nie są równe, a ilorazy 5 i 2,6 też nie.'
+
+  - id: sequences-26
+    level: 3
+    question: 'Ciąg ma wzór $a_n = 2n + 1$. Liczby $a_1$, $a_4$, $a_k$ tworzą ciąg geometryczny. Ile wynosi $k$?'
+    answer: '13'
+    wrong: ['7', '9', '27']
+    explanation: '$a_1 = 3$ i $a_4 = 9$, więc iloraz to 3 i $a_k = 27$. Z $2k + 1 = 27$ mamy $k = 13$. Pytanie jest o numer, a nie o wyraz.'
+
+  - id: sequences-27
+    level: 2
+    question: 'Ciąg $(18, 6, m + 1)$ jest geometryczny. Ile wynosi $m$?'
+    answer: '1'
+    wrong: ['2', '3', '$-7$']
+    explanation: 'Iloraz to $\frac{6}{18} = \frac{1}{3}$, więc trzeci wyraz to 2. Z $m + 1 = 2$ mamy $m = 1$. Wynik $-7$ wychodzi z ciągu arytmetycznego.'
+
+generators:
+  - id: sequences-arithmetic-nth-term
+    params: { a: [1, 20], r: [-6, 9], n: [5, 20] }
+    require: r
+    compute: { m: n - 1, w: a + m*r }
+    question: 'W ciągu arytmetycznym $a_1 = <a>$, a różnica to $r = <r>$. Oblicz $a_{<n>}$.'
+    answer: w
+    wrong: [w + r, w - r, m*r, n*r, a + m + r, w + 2*r]
+    option: '$<value>$'
+    explanation: 'Do pierwszego wyrazu dodajemy różnicę $<m>$ razy, a nie $<n>$ razy. Wychodzi $a_{<n>} = <w>$.'
+
+  - id: sequences-arithmetic-difference
+    params: { k: [2, 5], d: [2, 6], r: [-6, 8], a: [1, 9] }
+    require: r
+    compute: { m: k + d, u: a + (k - 1)*r, h: d*r, v: u + h }
+    question: 'W ciągu arytmetycznym $a_{<k>} = <u>$ i $a_{<m>} = <v>$. Jaka jest różnica tego ciągu?'
+    answer: r
+    wrong: [h, -r, r + 1, r - 1, r + 2]
+    option: '$r = <value>$'
+    explanation: 'Od jednego wyrazu do drugiego wartość zmienia się o $<h>$, a liczba kroków to $<m> - <k> = <d>$. Jeden krok to $<h> : <d> = <r>$.'
+
+  - id: sequences-arithmetic-sum
+    params: { a: [1, 10], r: [1, 6], n: [5, 15] }
+    compute: { m: n - 1, z: a + m*r, w: (a + z)*n/2 }
+    question: 'W ciągu arytmetycznym $a_1 = <a>$ i $r = <r>$. Oblicz sumę $<n>$ początkowych wyrazów.'
+    answer: w
+    wrong: [2*w, w - z, w + z, n*z, z]
+    option: '$<value>$'
+    explanation: '$a_{<n>} = <a> + <m> \cdot <r> = <z>$. Suma: $\frac{<a> + <z>}{2} \cdot <n> = <w>$.'
+
+  - id: sequences-geometric-nth-term
+    params: { a: [2, 9] }
+    variants:
+      - { q: '2', n: '4', p: '8' }
+      - { q: '2', n: '5', p: '16' }
+      - { q: '2', n: '6', p: '32' }
+      - { q: '2', n: '7', p: '64' }
+      - { q: '3', n: '4', p: '27' }
+      - { q: '3', n: '5', p: '81' }
+      - { q: '5', n: '4', p: '125' }
+      - { q: '-2', n: '4', p: '-8' }
+      - { q: '-2', n: '5', p: '16' }
+      - { q: '-2', n: '6', p: '-32' }
+      - { q: '-3', n: '4', p: '-27' }
+    compute: { m: n - 1, w: a*p }
+    question: 'W ciągu geometrycznym $a_1 = <a>$, a iloraz to $q = <q>$. Oblicz $a_{<n>}$.'
+    answer: w
+    wrong: [w*q, w/q, a + m*q, a*m*q, -w]
+    option: '$<value>$'
+    explanation: 'Mnożymy przez iloraz $<m>$ razy. To razem mnożenie przez $<p>$, więc $a_{<n>} = <w>$.'
+
+  - id: sequences-arithmetic-dots
+    variants:
+      - { r: 2, s: -2 }
+      - { r: 1, s: 1 }
+      - { r: -1, s: 4 }
+      - { r: -2, s: 6 }
+    params: { k: [0, 2], m: [7, 12] }
+    compute: { a: s + k, b: a + r, c: b + r, d: c + r, j: m - 1, w: a + j*r }
+    question: 'Na rysunku są cztery pierwsze wyrazy ciągu arytmetycznego. Ile wynosi $a_{<m>}$?'
+    figure:
+      alt: 'Punkty (1, <a>), (2, <b>), (3, <c>) i (4, <d>)'
+      box: [0, -3, 6, 9]
+      ratio: 0.85
+      axes: [n, a]
+      draw:
+        - { dot: [1, a], tone: accent }
+        - { dot: [2, b], tone: accent }
+        - { dot: [3, c], tone: accent }
+        - { dot: [4, d], tone: accent }
+    answer: w
+    wrong: [w + r, w - r, d + (m - 1)*r, -w, a + w]
+    option: '$<value>$'
+    explanation: 'Pierwszy wyraz to $<a>$, a różnica $<r>$. Od $a_1$ do $a_{<m>}$ jest $<j>$ kroków, więc $a_{<m>} = <w>$.'

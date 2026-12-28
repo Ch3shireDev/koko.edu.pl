@@ -1,0 +1,277 @@
+title: 'Trening: Równania liniowe'
+description: Równania z jedną niewiadomą, przekształcanie wzorów i zadania tekstowe.
+icon: ⚖️
+requires: [expressions]
+
+examples:
+  - title: Równanie krok po kroku
+    for: [linear-plus, linear-minus]
+    problem: 'Rozwiąż równanie: $3x + 5 = 20$'
+    steps:
+      - 'Chcemy zostawić samo $x$. Odejmujemy 5 od obu stron: $3x = 15$.'
+      - 'Dzielimy obie strony przez 3: $x = 5$.'
+      - 'Sprawdzamy: $3 \cdot 5 + 5 = 20$. Zgadza się.'
+    try:
+      problem: 'Rozwiąż równanie: $4x - 6 = 10$'
+      steps:
+        - 'Dodajemy 6 do obu stron: $4x = 16$.'
+        - 'Dzielimy obie strony przez 4: $x = \boxed{?}$'
+      answer: $x = 4$
+      wrong:
+        - $x = 1$
+        - $x = 12$
+        - $x = 64$
+      explanation: '$16 : 4 = 4$. Sprawdzenie: $4 \cdot 4 - 6 = 10$.'
+
+  - title: Niewiadoma po obu stronach
+    for: [linear-equations-04, linear-equations-06, linear-equations-07, linear-both-sides]
+    problem: 'Rozwiąż równanie: $2(x + 4) = 5x - 1$'
+    steps:
+      - 'Usuwamy nawias, mnożąc przez 2 oba składniki: $2x + 8 = 5x - 1$.'
+      - 'Zbieramy $x$ po jednej stronie. Odejmujemy $2x$: $8 = 3x - 1$.'
+      - 'Dodajemy 1 i dzielimy przez 3: $9 = 3x$, więc $x = 3$.'
+    try:
+      problem: 'Rozwiąż równanie: $6x - 4 = 2x + 16$'
+      steps:
+        - 'Odejmujemy $2x$: $4x - 4 = 16$.'
+        - 'Dodajemy 4: $4x = 20$.'
+        - 'Dzielimy przez 4: $x = \boxed{?}$'
+      answer: $x = 5$
+      wrong: [$x = 3$, $x = 4$, $x = 16$]
+      explanation: 'Sprawdzenie: $6 \cdot 5 - 4 = 26$ i $2 \cdot 5 + 16 = 26$.'
+
+tasks:
+  - id: linear-equations-01
+    level: 1
+    question: 'Dwa kąty tworzą kąt półpełny. Które równanie pozwala obliczyć $x$?'
+    figure:
+      alt: 'Z punktu na prostej wychodzi półprosta. Kąt po prawej ma miarę 2x, a kąt po lewej x + 30 stopni'
+      box: [0, -0.1, 10, 4.8]
+      draw:
+        - { line: [[0, 0], [10, 0]] }
+        - { line: [[5, 0], [4.201, 4.53]] }
+        - { angle: [[10, 0], [5, 0], [4.201, 4.53]], is: 2x }
+        - { angle: [[4.201, 4.53], [5, 0], [0, 0]], tone: muted }
+        - { text: [3.1, 1.25], is: x + 30° }
+    answer: '$3x + 30 = 180$'
+    wrong: ['$3x + 30 = 90$', '$3x + 30 = 360$', '$2x = x + 30$']
+    explanation: 'Kąty przyległe mają razem 180°: $2x + x + 30 = 180$, więc $x = 50$.'
+
+  - id: linear-equations-02
+    level: 2
+    question: 'Figura jest prostokątem. Ile wynosi $x$?'
+    figure:
+      alt: 'Prostokąt. Dolny bok ma długość 3x - 2, a górny x + 8'
+      box: [-1.5, -1.6, 14.5, 7.6]
+      draw:
+        - { area: [[0, 0], [13, 0], [13, 6], [0, 6]] }
+        - { text: [6.5, -0.9], is: 3x − 2 }
+        - { text: [6.5, 6.9], is: x + 8 }
+    answer: '5'
+    wrong: ['4', '6', '13']
+    explanation: 'Przeciwległe boki są równe: $3x - 2 = x + 8$, więc $2x = 10$ i $x = 5$. Liczba 13 to długość tego boku.'
+
+  - id: linear-equations-03
+    level: 2
+    question: 'Ile stopni ma największy kąt trójkąta?'
+    figure:
+      alt: 'Trójkąt, w którym kąty przy podstawie to x i x + 20 stopni, a kąt u góry to 2x'
+      box: [-0.5, 0, 10.5, 5.753]
+      draw:
+        - { area: [[0, 0], [10, 0], [6.7365, 5.6526]] }
+        - { angle: [[10, 0], [0, 0], [6.7365, 5.6526]], is: x }
+        - { angle: [[0, 0], [10, 0], [6.7365, 5.6526]] }
+        - { text: [7.95, 0.8], is: x + 20° }
+        - { angle: [[0, 0], [6.7365, 5.6526], [10, 0]], is: 2x }
+    answer: 80°
+    wrong: [40°, 60°, 20°]
+    explanation: 'Suma kątów: $x + 2x + x + 20 = 180$, więc $4x = 160$ i $x = 40$. Największy kąt to $2x = 80°$.'
+
+  - id: linear-equations-04
+    level: 1
+    question: 'Która liczba jest rozwiązaniem równania $4x - 3 = x + 9$?'
+    answer: '4'
+    wrong: ['2', '3', '6']
+    explanation: 'Sprawdzamy: $4 \cdot 4 - 3 = 13$ i $4 + 9 = 13$. Obie strony są równe.'
+
+  - id: linear-equations-05
+    level: 1
+    question: 'Ułóż kolejne kroki rozwiązania równania $3(x - 2) = x + 8$.'
+    order:
+      - '$3x - 6 = x + 8$'
+      - '$2x - 6 = 8$'
+      - '$2x = 14$'
+      - '$x = 7$'
+    explanation: 'Najpierw znika nawias, potem $x$ z prawej strony, na końcu liczba $-6$ i mnożnik 2.'
+
+  - id: linear-equations-06
+    level: 2
+    question: 'Rozwiąż równanie: $5(x - 2) = 3x + 8$'
+    answer: '$x = 9$'
+    wrong: ['$x = 5$', '$x = 1$', '$x = 18$']
+    explanation: 'Mnożymy przez 5 oba składniki: $5x - 10 = 3x + 8$. Stąd $2x = 18$ i $x = 9$.'
+
+  - id: linear-equations-07
+    level: 2
+    question: 'Rozwiąż równanie: $7 - 2(x + 1) = x - 4$'
+    answer: '$x = 3$'
+    wrong: ['$x = 1$', '$x = 4$', '$x = 9$']
+    explanation: 'Minus przed nawiasem zmienia oba znaki: $7 - 2x - 2 = x - 4$. Stąd $9 = 3x$ i $x = 3$.'
+
+  - id: linear-equations-08
+    level: 3
+    question: 'Rozwiąż równanie: $4 + \frac{x - 1}{3} = x - 1$'
+    answer: '$x = 7$'
+    wrong: ['$x = 4$', '$x = 5$', '$x = 10$']
+    explanation: 'Mnożymy obie strony przez 3: $12 + x - 1 = 3x - 3$. Stąd $14 = 2x$ i $x = 7$. Czwórkę też trzeba pomnożyć.'
+
+  - id: linear-equations-09
+    level: 2
+    question: 'Które równanie ma nieskończenie wiele rozwiązań?'
+    answer: '$5x - (2x + 1) = 3x - 1$'
+    wrong: ['$3x - 5 = 3x$', '$2(x + 1) = 2x + 1$', '$4x = 0$']
+    explanation: 'Po uproszczeniu obie strony są takie same: $3x - 1 = 3x - 1$, więc pasuje każda liczba. $4x = 0$ ma jedno rozwiązanie, a dwa pozostałe równania żadnego.'
+
+  - id: linear-equations-10
+    level: 3
+    question: 'Pole trapezu to $P = \frac{(a + b) \cdot h}{2}$. Wyznacz $a$.'
+    answer: '$a = \frac{2P}{h} - b$'
+    wrong: ['$a = \frac{2P - b}{h}$', '$a = \frac{P}{2h} - b$', '$a = 2Ph - b$']
+    explanation: 'Mnożymy przez 2 i dzielimy przez $h$: $\frac{2P}{h} = a + b$. Na końcu odejmujemy $b$.'
+
+  - id: linear-equations-11
+    level: 2
+    question: 'Z równości $\frac{a}{3b} = c$ wyznacz $b$. Żadna z liczb nie jest zerem.'
+    answer: '$b = \frac{a}{3c}$'
+    wrong: ['$b = \frac{3a}{c}$', '$b = \frac{ac}{3}$', '$b = \frac{3c}{a}$']
+    explanation: 'Mnożymy obie strony przez $3b$: $a = 3bc$. Potem dzielimy przez $3c$.'
+
+  - id: linear-equations-12
+    level: 2
+    question: 'Ola ma o 20 naklejek więcej niż Jan, a Zuza 2 razy mniej niż Jan. Razem mają ich 120. Ile naklejek ma Jan?'
+    answer: '40'
+    wrong: ['20', '48', '60']
+    explanation: 'Jan ma $x$: $x + 20 + x + \frac{1}{2}x = 120$, więc $2{,}5x = 100$ i $x = 40$.'
+
+  - id: linear-equations-13
+    level: 3
+    question: 'Bilet do zoo jest o 18 zł droższy niż do muzeum. Za 3 bilety do zoo i 4 do muzeum zapłacono 229 zł. Ile kosztuje bilet do zoo?'
+    answer: '43 zł'
+    wrong: ['25 zł', '33 zł', '40 zł']
+    explanation: 'Bilet do muzeum kosztuje $x$: $3(x + 18) + 4x = 229$, więc $7x = 175$ i $x = 25$. To jeszcze nie odpowiedź: zoo kosztuje $25 + 18 = 43$ zł.'
+
+  - id: linear-equations-14
+    level: 3
+    question: 'Grupę można podzielić na trójki. Gdyby było o 2 osoby mniej, dałoby się ją podzielić na czwórki i byłoby ich o 3 mniej niż trójek. Ile osób liczy grupa?'
+    answer: '30'
+    wrong: ['24', '36', '42']
+    explanation: '$\frac{n}{3} - \frac{n - 2}{4} = 3$. Mnożymy przez 12: $4n - 3n + 6 = 36$, więc $n = 30$. Sprawdzenie: 10 trójek i 7 czwórek.'
+
+  - id: linear-equations-15
+    level: 2
+    question: 'Liczba zmniejszona o 20% jest o 12 większa od połowy liczby początkowej. Jaka to liczba?'
+    answer: '40'
+    wrong: ['24', '30', '60']
+    explanation: '$0{,}8x = 0{,}5x + 12$, więc $0{,}3x = 12$ i $x = 40$.'
+
+  - id: linear-equations-16
+    level: 2
+    question: 'Boki trójkąta mają długości $2x + 3$, $4x - 5$ i $x + 7$. Dla jakiego $x$ jest on równoboczny?'
+    answer: '4'
+    wrong: ['2', '3', '6']
+    explanation: '$2x + 3 = 4x - 5$, więc $x = 4$. Trzeci bok też pasuje: wszystkie mają po 11.'
+
+  - id: linear-equations-17
+    level: 3
+    question: 'Ola przeczytała w piątek ćwierć książki, a w sobotę połowę reszty. Zostały jej 72 strony. Które równanie to opisuje?'
+    answer: '$\frac{1}{2}\left(x - \frac{1}{4}x\right) = 72$'
+    wrong: ['$x - \frac{1}{4}x - \frac{1}{2}x = 72$', '$\frac{1}{4}x + \frac{1}{2}x = 72$', '$\frac{1}{2}x - \frac{1}{4}x = 72$']
+    explanation: 'Po piątku zostało $x - \frac{1}{4}x$, a po sobocie połowa tego. W sobotę ubyła połowa reszty, a nie połowa całej książki.'
+
+  - id: linear-equations-18
+    level: 1
+    question: 'Rozwiąż równanie: $x - 7 = -3$'
+    answer: '$x = 4$'
+    wrong: ['$x = -4$', '$x = 10$', '$x = -10$']
+    explanation: 'Dodajemy 7 do obu stron: $x = -3 + 7 = 4$.'
+
+  - id: linear-equations-19
+    level: 1
+    question: 'Rozwiąż równanie: $\frac{x}{4} = 3$'
+    answer: '$x = 12$'
+    wrong: ['$x = 1$', '$x = 7$', '$x = 16$']
+    explanation: 'Mnożymy obie strony przez 4: $x = 3 \cdot 4 = 12$.'
+
+  - id: linear-equations-20
+    level: 1
+    question: 'Rozwiąż równanie: $7x = 5x + 8$'
+    answer: '$x = 4$'
+    wrong: ['$x = 2$', '$x = 3$', '$x = 16$']
+    explanation: 'Odejmujemy $5x$ od obu stron: $2x = 8$, więc $x = 4$.'
+
+  - id: linear-equations-21
+    level: 1
+    question: 'Rozwiąż równanie: $-3x = 12$'
+    answer: '$x = -4$'
+    wrong: ['$x = 4$', '$x = 15$', '$x = -36$']
+    explanation: 'Dzielimy obie strony przez $-3$, a nie przez 3: $x = 12 : (-3) = -4$.'
+
+  - id: linear-equations-22
+    level: 1
+    question: 'Liczba o 9 większa od $x$ jest 4 razy większa od $x$. Które równanie to opisuje?'
+    answer: '$x + 9 = 4x$'
+    wrong: ['$4(x + 9) = x$', '$x = 4x + 9$', '$9x = 4x$']
+    explanation: 'Liczba o 9 większa to $x + 9$, a 4 razy większa to $4x$. To ta sama liczba, więc łączy je znak równości.'
+
+generators:
+  - id: linear-plus
+    params: { a: [2, 9], x: [-10, 10], b: [1, 20] }
+    require: x
+    compute: { c: a*x + b, d: c - b }
+    question: 'Rozwiąż równanie: $<a>x + <b> = <c>$'
+    answer: x
+    wrong: [-x, x + 1, x - 1, x + 2, x - 2, d]
+    option: '$x = <value>$'
+    explanation: |-
+      **Krok 1.** Odejmujemy $<b>$ od obu stron:
+      $<a>x = <c> - <b> = <d>$
+      **Krok 2.** Dzielimy obie strony przez $<a>$:
+      $x = <x>$
+
+  - id: linear-minus
+    params: { a: [2, 9], x: [-10, 10], b: [1, 20] }
+    require: x
+    compute: { c: a*x - b, d: c + b }
+    question: 'Rozwiąż równanie: $<a>x - <b> = <c>$'
+    answer: x
+    wrong: [-x, x + 1, x - 1, x + 2, x - 2, d]
+    option: '$x = <value>$'
+    explanation: |-
+      **Krok 1.** Dodajemy $<b>$ do obu stron:
+      $<a>x = <c> + <b> = <d>$
+      **Krok 2.** Dzielimy obie strony przez $<a>$:
+      $x = <x>$
+
+  - id: linear-both-sides
+    params: { d: [2, 6], k: [2, 5], x: [-9, 9], b: [1, 15] }
+    require: x*(k*x + b + sqrt((k*x + b)*(k*x + b)))
+    compute: { a: d + k, c: k*x + b, m: k*x }
+    question: 'Rozwiąż równanie: $<a>x + <b> = <d>x + <c>$'
+    answer: x
+    wrong: [-x, x + 1, x - 1, x + 2, x - 2, m]
+    option: '$x = <value>$'
+    explanation: |-
+      **Krok 1.** Odejmujemy $<d>x$ od obu stron: $<k>x + <b> = <c>$
+      **Krok 2.** Odejmujemy $<b>$: $<k>x = <m>$
+      **Krok 3.** Dzielimy przez $<k>$: $x = <x>$
+
+  - id: linear-bracket
+    params: { a: [2, 9], b: [1, 9], y: [1, 9] }
+    compute: { x: y + b, c: a*y, e: a*b }
+    question: 'Rozwiąż równanie: $<a>(x - <b>) = <c>$'
+    answer: x
+    wrong: [y, x + 1, x - 1, x + a, x + 2]
+    option: '$x = <value>$'
+    explanation: |-
+      Dzielimy obie strony przez $<a>$: $x - <b> = <y>$, więc $x = <x>$.
+      Można też usunąć nawias: $<a>x - <e> = <c>$.

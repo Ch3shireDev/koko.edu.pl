@@ -1,0 +1,398 @@
+title: Optyka falowa
+description: Siatka dyfrakcyjna, polaryzacja, cienkie warstwy i soczewki.
+icon: 💿
+requires:
+  - waves-and-optics
+
+examples:
+  - title: Siatka dyfrakcyjna
+    for: [wave-optics-01, wave-optics-02, wave-optics-03, wave-optics-21, wave-optics-grating]
+    problem: Na siatkę o stałej 2 μm pada prostopadle światło o długości fali 500 nm. Pod jakim kątem widać maksimum drugiego rzędu?
+    steps:
+      - 'Warunek wzmocnienia: $d\sin\alpha = n\lambda$.'
+      - 'Zamieniamy jednostki: 2 μm = 2000 nm.'
+      - '$\sin\alpha = \frac{2 \cdot 500}{2000} = 0{,}5$, więc $\alpha = 30°$.'
+    try:
+      problem: Na siatkę o stałej 1200 nm pada inne światło. Maksimum **pierwszego** rzędu widać pod kątem 30°. Jaka jest długość fali?
+      steps:
+        - 'Podstawiamy $n = 1$: $\lambda = d\sin 30°$.'
+        - '$\lambda = 1200 \cdot 0{,}5 = \boxed{?}$'
+      answer: '600 nm'
+      wrong:
+        - '300 nm'
+        - '1040 nm'
+        - '2400 nm'
+      explanation: Sinus 30° to 0,5. Wynik 300 nm pasuje do drugiego rzędu, a 1040 nm wychodzi z cosinusa.
+
+  - title: Równanie soczewki
+    for: [wave-optics-15, wave-optics-18, wave-optics-lens, wave-optics-image-distance]
+    problem: Przedmiot stoi 15 cm od soczewki skupiającej o ogniskowej 10 cm. W jakiej odległości od soczewki powstaje obraz?
+    steps:
+      - 'Równanie soczewki: $\frac{1}{f} = \frac{1}{x} + \frac{1}{y}$.'
+      - '$\frac{1}{y} = \frac{1}{10} - \frac{1}{15} = \frac{1}{30}$.'
+      - 'Odwracamy ułamek: $y = 30$ cm.'
+    try:
+      problem: Przedmiot stoi 30 cm od soczewki skupiającej o ogniskowej 20 cm. Gdzie powstaje obraz?
+      steps:
+        - '$\frac{1}{y} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60}$.'
+        - 'Odległość obrazu od soczewki to $\boxed{?}$'
+      answer: '60 cm'
+      wrong:
+        - '10 cm'
+        - '12 cm'
+        - '50 cm'
+      explanation: Trzeba jeszcze odwrócić ułamek. Wynik 12 cm wychodzi, gdy dodasz odwrotności, zamiast je odjąć.
+
+tasks:
+  - id: wave-optics-01
+    level: 1
+    question: Białe światło pada na siatkę dyfrakcyjną. Która barwa w widmie pierwszego rzędu odchyla się najbardziej?
+    answer: czerwona
+    wrong:
+      - fioletowa
+      - zielona
+      - żółta
+    explanation: '$\sin\alpha = \frac{\lambda}{d}$, a czerwone światło ma najdłuższą falę. W pryzmacie jest odwrotnie: tam najbardziej odchyla się fioletowe.'
+
+  - id: wave-optics-02
+    level: 2
+    question: Siatkę dyfrakcyjną zamieniono na inną, która ma 2 razy więcej rys na milimetr. Co stanie się z prążkami na ekranie?
+    answer: oddalą się od siebie, bo stała siatki zmalała
+    wrong:
+      - zbliżą się do siebie, bo stała siatki zmalała
+      - oddalą się od siebie, bo stała siatki wzrosła
+      - pozostaną na miejscu, bo światło jest to samo
+    explanation: 'Stała siatki to odległość rys: im jest ich więcej, tym jest mniejsza. Z $\sin\alpha = \frac{n\lambda}{d}$ kąty rosną.'
+
+  - id: wave-optics-03
+    level: 3
+    question: Światło o długości fali 600 nm pada prostopadle na siatkę o stałej 2 μm. Ile jasnych prążków powstaje łącznie, razem z prążkiem zerowym?
+    answer: '7'
+    wrong:
+      - '3'
+      - '4'
+      - '6'
+    explanation: '$n \le \frac{d}{\lambda} = \frac{2000}{600} \approx 3{,}3$, więc najwyższy rząd to 3. Po trzy prążki z obu stron i zerowy dają 7.'
+
+  - id: wave-optics-04
+    level: 1
+    question: Białe światło przechodzi przez siatkę dyfrakcyjną. Jaki kolor ma prążek zerowego rzędu?
+    answer: biały
+    wrong:
+      - czerwony
+      - fioletowy
+      - tęczowy
+    explanation: Na wprost wszystkie długości fal wzmacniają się w tym samym miejscu, więc barwy się nie rozdzielają.
+
+  - id: wave-optics-05
+    level: 2
+    question: Z dwóch szczelin wychodzi w zgodnych fazach światło o długości fali 500 nm. Jaka różnica dróg daje wygaszenie?
+    answer: '750 nm'
+    wrong:
+      - '500 nm'
+      - '1000 nm'
+      - '1500 nm'
+    explanation: 'Wygaszenie jest dla nieparzystej liczby połówek fali: $750 = 3 \cdot 250$. Pozostałe różnice to całkowite wielokrotności długości fali.'
+
+  - id: wave-optics-06
+    level: 2
+    question: Światło lasera pada na dwie bardzo wąskie szczeliny. Co zrobić, żeby prążki na ekranie były dalej od siebie?
+    answer: zmniejszyć odległość między szczelinami
+    wrong:
+      - zwiększyć odległość między szczelinami
+      - przysunąć ekran bliżej szczelin
+      - użyć światła o krótszej fali
+    explanation: 'Odstęp prążków to w przybliżeniu $\frac{\lambda L}{d}$, gdzie $L$ to odległość ekranu, a $d$ szczelin.'
+
+  - id: wave-optics-07
+    level: 1
+    question: Bańka mydlana mieni się barwami, choć jest z bezbarwnego roztworu. Dlaczego?
+    answer: interferują fale odbite od obu powierzchni błonki
+    wrong:
+      - błonka pochłania różne barwy w różnych miejscach
+      - światło rozszczepia się w błonce tak jak w pryzmacie
+      - mydło świeci pod wpływem światła słonecznego
+    explanation: W zależności od grubości błonki wzmacniają się inne długości fali. Dlatego barwy zmieniają się, gdy roztwór spływa.
+
+  - id: wave-optics-08
+    level: 3
+    question: Szkło pokryto warstwą o współczynniku załamania 1,38, mniejszym niż szkła. Jaka najmniejsza grubość wygasza odbicie światła o długości fali 552 nm przy prostopadłym padaniu?
+    answer: '100 nm'
+    wrong:
+      - '138 nm'
+      - '200 nm'
+      - '400 nm'
+    explanation: 'Obie fale odbijają się od ośrodka gęstszego optycznie, więc wystarczy różnica dróg pół fali: $2nd = \frac{\lambda}{2}$, czyli $d = \frac{552}{4 \cdot 1{,}38} = 100$ nm.'
+
+  - id: wave-optics-09
+    level: 3
+    question: Górna część pionowej błonki mydlanej, dużo cieńsza od długości fali światła, w świetle odbitym jest ciemna. Dlaczego?
+    answer: odbicie od przedniej powierzchni odwraca fazę, a od tylnej nie
+    wrong:
+      - tak cienka błonka pochłania całe padające światło
+      - obie fale odbite mają zgodne fazy i się wzmacniają
+      - światło nie może wejść do warstwy cieńszej od swojej fali
+    explanation: Różnica dróg jest prawie zerowa, a odwrócenie fazy przy odbiciu od gęstszego ośrodka odpowiada połowie fali. Fale odbite się wygaszają.
+
+  - id: wave-optics-10
+    level: 1
+    question: Patrzysz przez jeden polaryzator na słońce odbite od jeziora i obracasz go. Odblask raz słabnie, raz się wzmacnia. Co z tego wynika?
+    answer: światło odbite od wody jest częściowo spolaryzowane
+    wrong:
+      - światło odbite od wody zmieniło długość fali
+      - woda zamienia światło w falę podłużną
+      - polaryzator działa tylko na światło lustrzane
+    explanation: Światło niespolaryzowane miałoby za polaryzatorem zawsze takie samo natężenie. Z tego korzystają okulary polaryzacyjne.
+
+  - id: wave-optics-11
+    level: 2
+    question: Światło spolaryzowane pada na polaryzator, którego oś tworzy z kierunkiem polaryzacji kąt 60°. Jaka część natężenia przechodzi, jeśli $I = I_0\cos^2\alpha$?
+    answer: '$\frac{1}{4}$'
+    wrong:
+      - '$\frac{1}{2}$'
+      - '$\frac{3}{4}$'
+      - '$\frac{1}{3}$'
+    explanation: '$\cos 60° = \frac{1}{2}$, a kwadrat to $\frac{1}{4}$. Połowa opisuje amplitudę, a nie natężenie.'
+
+  - id: wave-optics-12
+    level: 3
+    question: Światło niespolaryzowane o natężeniu $I_0$ przechodzi przez dwa idealne polaryzatory o osiach ustawionych pod kątem 60°. Jakie natężenie ma za drugim, jeśli drugi przepuszcza część równą $\cos^2\alpha$?
+    answer: '$\frac{1}{8}I_0$'
+    wrong:
+      - '$\frac{1}{4}I_0$'
+      - '$\frac{1}{2}I_0$'
+      - '$\frac{3}{8}I_0$'
+    explanation: 'Pierwszy polaryzator przepuszcza połowę światła niespolaryzowanego, a drugi $\frac{1}{4}$ reszty: $\frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8}$.'
+
+  - id: wave-optics-13
+    level: 1
+    question: Soczewka skupiająca ma ogniskową 25 cm. Jaka jest jej zdolność skupiająca?
+    answer: '4 D'
+    wrong:
+      - '0,25 D'
+      - '2,5 D'
+      - '25 D'
+    explanation: '$D = \frac{1}{f}$, a ogniskową podajemy w metrach: $1 : 0{,}25 = 4$ dioptrie.'
+
+  - id: wave-optics-14
+    level: 2
+    question: Przedmiot stoi między ogniskiem a soczewką skupiającą. Jaki obraz powstaje?
+    answer: pozorny, prosty i powiększony
+    wrong:
+      - pozorny, prosty i pomniejszony
+      - rzeczywisty, odwrócony i powiększony
+      - rzeczywisty, odwrócony i pomniejszony
+    explanation: 'Tak działa lupa: promienie za soczewką się rozchodzą, a przecinają się tylko ich przedłużenia.'
+
+  - id: wave-optics-15
+    level: 2
+    question: Przedmiot stoi 20 cm od soczewki skupiającej o ogniskowej 10 cm. Jaki obraz powstaje?
+    answer: rzeczywisty, tej samej wielkości co przedmiot
+    wrong:
+      - rzeczywisty, 2 razy większy od przedmiotu
+      - pozorny, tej samej wielkości co przedmiot
+      - rzeczywisty, 2 razy mniejszy od przedmiotu
+    explanation: Przedmiot jest w odległości $2f$, więc z równania soczewki obraz też powstaje w odległości 20 cm. Powiększenie wynosi 1.
+
+  - id: wave-optics-16
+    level: 2
+    question: Szklaną soczewkę skupiającą przeniesiono z powietrza do wody. Co stało się z jej ogniskową?
+    answer: wydłużyła się, bo szkło mniej różni się od wody niż od powietrza
+    wrong:
+      - skróciła się, bo woda dodatkowo skupia promienie światła
+      - nie zmieniła się, bo krzywizna soczewki jest taka sama
+      - wydłużyła się, bo w wodzie światło biegnie szybciej niż w powietrzu
+    explanation: O załamaniu decyduje stosunek współczynników załamania szkła i otoczenia. W wodzie jest bliższy 1, więc promienie załamują się słabiej.
+
+  - id: wave-optics-17
+    level: 1
+    question: Dwie soczewki dwuwypukłe są z tego samego szkła. Pierwsza ma bardziej wypukłe powierzchnie. Która ma krótszą ogniskową?
+    answer: pierwsza, bo mocniej załamuje promienie
+    wrong:
+      - druga, bo jest bardziej płaska
+      - obie taką samą, bo szkło jest to samo
+      - pierwsza, bo przechodzi przez nią więcej światła
+    explanation: Mniejszy promień krzywizny oznacza większą zdolność skupiającą, a więc krótszą ogniskową.
+
+  - id: wave-optics-18
+    level: 3
+    question: Soczewka o ogniskowej 12 cm daje obraz rzeczywisty 3 razy większy od przedmiotu. W jakiej odległości od soczewki stoi przedmiot?
+    answer: '16 cm'
+    wrong:
+      - '8 cm'
+      - '36 cm'
+      - '48 cm'
+    explanation: 'Obraz jest w odległości $y = 3x$, więc $\frac{1}{12} = \frac{1}{x} + \frac{1}{3x} = \frac{4}{3x}$ i $x = 16$ cm. Dla 8 cm powiększenie też wynosi 3, ale obraz jest pozorny.'
+
+  - id: wave-optics-19
+    level: 2
+    question: Światło biegnie z przezroczystego materiału o współczynniku załamania 2 do powietrza. Jaki jest kąt graniczny?
+    answer: '30°'
+    wrong:
+      - '45°'
+      - '60°'
+      - '90°'
+    explanation: '$\sin\alpha_{gr} = \frac{1}{n} = \frac{1}{2}$, więc kąt graniczny ma 30°. Przy większych kątach padania światło w całości się odbija.'
+
+  - id: wave-optics-20
+    level: 2
+    question: Odległość od małego głośnika, który wysyła dźwięk równomiernie we wszystkie strony, wzrosła 3 razy. Jak zmieniła się **amplituda** fali?
+    answer: zmalała 3 razy
+    wrong:
+      - zmalała 9 razy
+      - zmalała 6 razy
+      - nie zmieniła się
+    explanation: Natężenie maleje 9 razy, bo energia rozkłada się na większą sferę. Natężenie jest proporcjonalne do kwadratu amplitudy, więc amplituda maleje 3 razy.
+
+  - id: wave-optics-21
+    level: 3
+    question: Siatkę dyfrakcyjną i ekran zanurzono w wodzie. Światło lasera jest to samo. Co stało się z prążkami?
+    answer: zbliżyły się, bo w wodzie fala jest krótsza
+    wrong:
+      - oddaliły się, bo w wodzie fala jest dłuższa
+      - zbliżyły się, bo w wodzie światło ma większą częstotliwość
+      - nie zmieniły się, bo stała siatki jest taka sama
+    explanation: W wodzie światło zwalnia przy tej samej częstotliwości, więc $\lambda$ maleje $n$ razy, a z nią $\sin\alpha$.
+
+  - id: wave-optics-22
+    level: 3
+    question: 'Dwie szczeliny odległe o 0,2 mm oświetla laser. Wykres pokazuje natężenie światła na ekranie 2 m dalej. Jaka jest długość fali?'
+    figure:
+      alt: 'Wykres natężenia światła od położenia na ekranie. Jasne prążki są w miejscach 0, 5, 10 i 15 mm, a ciemne w połowie między nimi'
+      box: [0, 0, 16, 1.2]
+      ratio: 0.4
+      step: [5, 0]
+      axes: ['x [mm]', 'natężenie']
+      draw:
+        - { plot: '0.5 + 0.5*sin(1.256637*x + 1.570796)' }
+    answer: '500 nm'
+    wrong: ['250 nm', '1000 nm', '1500 nm']
+    explanation: 'Odległość sąsiednich jasnych prążków to $\Delta x = \frac{\lambda L}{d}$, więc $\lambda = \frac{5 \cdot 0{,}2}{2000}$ mm = 500 nm. Od prążka jasnego do ciemnego jest tylko połowa tej odległości.'
+
+  - id: wave-optics-23
+    level: 2
+    question: 'Na soczewkę rozpraszającą pada promień równoległy do osi. Którędy pobiegnie dalej? F to ognisko.'
+    figure:
+      alt: 'Soczewka rozpraszająca z ogniskami F po obu stronach. Promień równoległy do osi trafia w soczewkę nad osią. Dalej są trzy drogi: 1 odchyla się od osi, 2 biegnie równolegle, 3 przecina prawe ognisko'
+      box: [0, 0, 30, 15]
+      draw:
+        - { line: [[1, 5], [29, 5]], tone: muted }
+        - { line: [[15, 1.2], [15, 8.8]] }
+        - { line: [[15, 9.9], [15, 8.8]], arrow: true }
+        - { line: [[15, 0.1], [15, 1.2]], arrow: true }
+        - { line: [[1, 8], [8, 8]], arrow: true, tone: accent }
+        - { line: [[8, 8], [15, 8]], tone: accent }
+        - { line: [[15, 8], [27, 12.5]], arrow: true }
+        - { text: [28.3, 12.9], is: '1' }
+        - { line: [[15, 8], [27, 8]], arrow: true }
+        - { text: [28.3, 8], is: '2' }
+        - { line: [[15, 8], [26, 3.88]], arrow: true }
+        - { text: [27.3, 3.3], is: '3' }
+        - { dot: [7, 5] }
+        - { text: [7, 3.4], is: 'F' }
+        - { dot: [23, 5] }
+        - { text: [22.4, 3.4], is: 'F' }
+    answer: 'drogą 1'
+    wrong: ['drogą 2', 'drogą 3', 'żadną z nich']
+    explanation: 'Promień odchyla się tak, jakby wyszedł z ogniska po lewej stronie. Drogą 3 skierowałaby go soczewka skupiająca.'
+
+  - id: wave-optics-24
+    level: 3
+    question: 'Ultradźwięk biegnie w powietrzu (340 m/s) i pada na taflę wody (1450 m/s) pod kątem 45°. Co się z nim stanie?'
+    answer: 'całkowicie się odbije'
+    wrong: ['częściowo wejdzie do wody']
+    reason:
+      answer: 'kąt padania jest większy od granicznego'
+      wrong: ['kąt padania jest mniejszy od granicznego', 'dźwięk nie może rozchodzić się w wodzie']
+    explanation: '$\sin\beta = \frac{1450}{340} \cdot \sin 45° \approx 3$, a sinus nie może być większy od 1. Dla dźwięku to woda jest ośrodkiem „rzadszym”.'
+
+  - id: wave-optics-25
+    level: 3
+    question: 'Szklaną kulę ze świecącą w środku diodą przeniesiono z powietrza do wody. Jak zmieni się kąt graniczny dla szkła?'
+    answer: 'wzrośnie'
+    wrong: ['zmaleje']
+    reason:
+      answer: 'współczynniki załamania szkła i wody mniej się różnią'
+      wrong: ['światło w wodzie biegnie szybciej niż w powietrzu', 'współczynnik załamania szkła maleje w wodzie']
+    explanation: '$\sin\alpha_{gr} = \frac{n_2}{n_1}$. Dla granicy z powietrzem to $\frac{1}{1{,}5}$, a z wodą $\frac{1{,}33}{1{,}5}$. Światło wychodzi więc przez większą część powierzchni.'
+
+  - id: wave-optics-26
+    level: 3
+    question: 'Mały głośnik wysyła równomiernie we wszystkie strony 50 mJ energii w każdej sekundzie. Jakie jest natężenie dźwięku 10 m od niego?'
+    answer: '$4 \cdot 10^{-5}$ W/m²'
+    wrong: ['$5 \cdot 10^{-3}$ W/m²', '$5 \cdot 10^{-4}$ W/m²', '$1{,}6 \cdot 10^{-4}$ W/m²']
+    explanation: 'Energia rozkłada się na powierzchnię kuli $4\pi r^2 \approx 1257$ m². $0{,}05 : 1257 \approx 4 \cdot 10^{-5}$ W/m².'
+
+  - id: wave-optics-27
+    level: 3
+    question: 'Równoległa wiązka o szerokości 2 mm przechodzi przez soczewkę skupiającą o ogniskowej 10 cm, a potem przez drugą, o ogniskowej 30 cm. Ogniska się pokrywają. Jaką szerokość ma wiązka na końcu?'
+    answer: '6 mm'
+    wrong: ['2 mm', '3 mm', '8 mm']
+    explanation: 'Promienie krzyżują się we wspólnym ognisku. Z trójkątów podobnych $d_2 = 2 \cdot \frac{30}{10} = 6$ mm.'
+
+generators:
+  - id: wave-optics-lens
+    params: { n: [ 1, 6 ], k: [ 2, 10 ] }
+    compute: { x: (n + 1)*k, f: n*k, y: n*(n + 1)*k }
+    question: Przedmiot stoi **<x> cm** od soczewki skupiającej o ogniskowej **<f> cm**. W jakiej odległości od soczewki powstaje obraz?
+    answer: y
+    wrong: [ x, f, x + f, y + k, y + 1 ]
+    option: <value> cm
+    explanation: $\frac{1}{y} = \frac{1}{<f>} - \frac{1}{<x>} = \frac{1}{<y>}$, więc $y = <y>$ cm.
+
+  - id: wave-optics-grating
+    params: { m: [ 1, 3 ], l: [ 8, 14 ] }
+    compute: { L: 50*l, d: 100*m*l, h: 50*m*l }
+    question: 'Na siatkę o stałej **<d> nm** pada prostopadle światło lasera. Kąt 30° odpowiada maksimum, którego rząd wynosi **<m>**. Jaka jest długość fali?'
+    answer: L
+    wrong: [ d, 2*L, m*L, L + 50, L - 50 ]
+    option: <value> nm
+    explanation: 'Z $d\sin\alpha = n\lambda$ mamy $\lambda = \frac{<d> \cdot 0{,}5}{<m>} = \frac{<h>}{<m>} = <L>$ nm.'
+
+  - id: wave-optics-image-distance
+    params: { k: [1, 10] }
+    variants:
+      - { f: 2, x: 3, y: 6 }
+      - { f: 2, x: 4, y: 4 }
+      - { f: 2, x: 6, y: 3 }
+      - { f: 3, x: 4, y: 12 }
+      - { f: 3, x: 6, y: 6 }
+      - { f: 3, x: 12, y: 4 }
+      - { f: 4, x: 6, y: 12 }
+      - { f: 4, x: 8, y: 8 }
+      - { f: 4, x: 12, y: 6 }
+      - { f: 5, x: 10, y: 10 }
+      - { f: 6, x: 9, y: 18 }
+      - { f: 6, x: 10, y: 15 }
+      - { f: 6, x: 12, y: 12 }
+    compute: { Y: y*k }
+    question: 'Jedna działka to **<k> cm**. Jak daleko od soczewki powstanie obraz strzałki?'
+    figure:
+      alt: 'Soczewka skupiająca na osi z podziałką. Strzałka stoi <x> działek przed soczewką, a ogniska F są <f> działek od niej'
+      box: [0, 0, 30, 12]
+      draw:
+        - { line: [[0.5, 5], [29.5, 5]], tone: muted }
+        - { line: [[1, 4.6], [1, 5.4]] }
+        - { line: [[3, 4.6], [3, 5.4]] }
+        - { line: [[5, 4.6], [5, 5.4]] }
+        - { line: [[7, 4.6], [7, 5.4]] }
+        - { line: [[9, 4.6], [9, 5.4]] }
+        - { line: [[11, 4.6], [11, 5.4]] }
+        - { line: [[13, 4.6], [13, 5.4]] }
+        - { line: [[15, 4.6], [15, 5.4]] }
+        - { line: [[17, 4.6], [17, 5.4]] }
+        - { line: [[19, 4.6], [19, 5.4]] }
+        - { line: [[21, 4.6], [21, 5.4]] }
+        - { line: [[23, 4.6], [23, 5.4]] }
+        - { line: [[25, 4.6], [25, 5.4]] }
+        - { line: [[27, 4.6], [27, 5.4]] }
+        - { line: [[29, 4.6], [29, 5.4]] }
+        - { line: [[25, 5], [25, 9.9]], arrow: true }
+        - { line: [[25, 5], [25, 0.1]], arrow: true }
+        - { line: [[25 - 2*x, 5], [25 - 2*x, 8.5]], arrow: true, tone: accent }
+        - { dot: [25 - 2*f, 5], tone: accent }
+        - { text: [25 - 2*f, 3.2], is: 'F' }
+    answer: Y
+    wrong: [x*k, f*k, (x + y)*k, y*k + f*k, x*k + f*k, Y + 5]
+    option: '<value> cm'
+    explanation: 'Z $\frac{1}{f} = \frac{1}{x} + \frac{1}{y}$ dla $f = <f>$ i $x = <x>$ działek wychodzi $y = <y>$. To $<y> \cdot <k> = <Y>$ cm.'

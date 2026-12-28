@@ -1,0 +1,311 @@
+title: Kwasy Tlenowe
+description: Struktura, otrzymywanie i dysocjacja kwasów zawierających tlen w reszcie kwasowej (np. H₂SO₄, HNO₃).
+icon: ⚗️
+results:
+  perfect:
+    emoji: 💎
+    title: Mistrzostwo!
+    text: Perfekcyjny wynik! Jesteś ekspertem od kwasów tlenowych.
+  great:
+    emoji: 🏆
+    title: Świetny wynik!
+    text: Brakuje Ci bardzo niewiele do 100%. Spróbuj jeszcze raz, aby wyeliminować ostatnie błędy!
+  good:
+    emoji: 🥈
+    title: Dobry początek!
+    text: Masz solidne podstawy, ale możesz uzyskać znacznie lepszy wynik. Rozwiąż test ponownie, by utrwalić wiedzę.
+  poor:
+    emoji: 📖
+    title: Wymaga powtórki
+    text: Kwasy tlenowe wymagają jeszcze trochę nauki. Przeczytaj wyjaśnienia i spróbuj uzyskać lepszy wynik w kolejnym podejściu.
+
+examples:
+  - title: Wartościowość niemetalu
+    for: [oxyacids-12, oxyacids-25]
+    problem: Jaką wartościowość ma siarka w $H_2SO_4$?
+    steps:
+      - 'Tlen jest dwuwartościowy: $4 \cdot 2 = 8$.'
+      - 'Wodór jest jednowartościowy, a są dwa atomy: 2.'
+      - 'Siarka: $8 - 2 = 6$, czyli VI. To kwas siarkowy(VI).'
+    try:
+      problem: Jaką wartościowość ma azot w $HNO_3$?
+      steps:
+        - 'Tlen: $3 \cdot 2 = 6$. Wodór: 1.'
+        - 'Azot: $6 - 1 = \boxed{?}$'
+      answer: V
+      wrong:
+        - III
+        - IV
+        - VI
+      explanation: $6 - 1 = 5$, więc jest to kwas azotowy(V).
+
+tasks:
+  - id: oxyacids-01
+    level: 1
+    question: Jaki jest wzór sumaryczny kwasu siarkowego(VI)?
+    answer: $H_2SO_4$
+    wrong:
+      - $H_2SO_3$
+      - $H_2S$
+      - $H_2SO_2$
+    explanation: Kwas siarkowy(VI) ma wzór $H_2SO_4$. Jest to silny kwas tlenowy, silnie higroskopijny.
+
+  - id: oxyacids-02
+    level: 2
+    question: 'Sole kwasu azotowego(V) to:'
+    answer: Azotany(V)
+    wrong:
+      - Azotany(III)
+      - Azotyny
+      - Azotki
+    explanation: Sole kwasów tlenowych mają końcówkę '-an'. Dla kwasu azotowego(V) są to azotany(V).
+
+  - id: oxyacids-03
+    level: 3
+    question: Który tlenek po reakcji z wodą tworzy kwas fosforowy(V)?
+    answer: $P_4O_{10}$
+    wrong:
+      - $P_2O_3$
+      - $PO_2$
+      - $SO_3$
+    explanation: Kwas fosforowy(V) powstaje w reakcji tlenku fosforu(V) z wodą. Cząsteczka tego tlenku ma wzór $P_4O_{10}$, a często zapisuje się go w uproszczeniu jako $P_2O_5$.
+
+  - id: oxyacids-04
+    level: 1
+    question: 'Wzór sumaryczny kwasu węglowego to:'
+    answer: $H_2CO_3$
+    wrong:
+      - $HCO_3$
+      - $H_2C$
+      - $H_2CO_2$
+    explanation: Kwas węglowy ma wzór $H_2CO_3$. Jest on kwasem nietrwałym i łatwo rozkłada się na wodę i dwutlenek węgla.
+
+  - id: oxyacids-05
+    level: 2
+    question: Jaką wartościowość ma reszta kwasowa w kwasie siarkowym(IV)?
+    answer: II
+    wrong:
+      - I
+      - III
+      - IV
+    explanation: Wzór kwasu to $H_2SO_3$. Ponieważ są dwa atomy wodoru, reszta kwasowa ($SO_3$) jest dwuwartościowa.
+
+  - id: oxyacids-06
+    level: 3
+    question: 'Kwas tlenowy, który zabarwia białko na żółto (reakcja ksantoproteinowa) to:'
+    answer: $HNO_3$
+    wrong:
+      - $H_2SO_4$
+      - $H_3PO_4$
+      - $H_2CO_3$
+    explanation: Kwas azotowy(V) ($HNO_3$) reaguje z białkami, tworząc charakterystyczne żółte zabarwienie.
+
+  - id: oxyacids-07
+    level: 3
+    question: 'Nazwa systematyczna soli o wzorze $Na_2SO_3$ to:'
+    answer: Siarczan(IV) sodu
+    wrong:
+      - Siarczan(VI) sodu
+      - Siarczek sodu
+      - Siarczyn sodu
+    explanation: Sól pochodzi od kwasu siarkowego(IV) ($H_2SO_3$), więc poprawna nazwa systematyczna to siarczan(IV) sodu.
+
+  - id: oxyacids-08
+    level: 2
+    question: Który z wymienionych kwasów jest składnikiem napojów typu 'Cola'?
+    answer: $H_3PO_4$
+    wrong:
+      - $HNO_3$
+      - $H_2SO_4$
+      - $H_2SO_3$
+    explanation: Kwas fosforowy(V) ($H_3PO_4$) jest stosowany w przemyśle spożywczym jako regulator kwasowości, np. w napojach gazowanych.
+
+  - id: oxyacids-09
+    level: 2
+    question: 'Wzór tlenku kwasowego dla kwasu siarkowego(VI) to:'
+    answer: $SO_3$
+    wrong:
+      - $SO_2$
+      - $S_2O_3$
+      - $SO_4$
+    explanation: Tlenek siarki(VI) ($SO_3$) po połączeniu z wodą tworzy kwas siarkowy(VI).
+
+  - id: oxyacids-10
+    level: 1
+    question: Jaki kwas powstaje w wyniku reakcji tlenku węgla(IV) z wodą?
+    answer: Kwas węglowy
+    wrong:
+      - Kwas octowy
+      - Kwas solny
+      - Kwas azotowy
+    explanation: $CO_2 + H_2O \rightarrow H_2CO_3$. Jest to reakcja odwracalna.
+
+  - id: oxyacids-11
+    level: 3
+    question: 'Właściwość kwasu siarkowego(VI), polegająca na zwęglaniu substancji organicznych (np. cukru), to:'
+    answer: Zdolność odbierania wody
+    wrong:
+      - Lotność
+      - Zdolność oddawania elektronów
+      - Zasadowość
+    explanation: Stężony $H_2SO_4$ odbiera wodę z cząsteczek cukru i zostawia czarny węgiel. Jest też higroskopijny, czyli pochłania wodę z powietrza.
+
+  - id: oxyacids-12
+    level: 1
+    question: 'Wartościowość azotu w kwasie azotowym(V) wynosi:'
+    answer: V
+    wrong:
+      - III
+      - IV
+      - I
+    explanation: Jak sama nazwa wskazuje, azot w kwasie azotowym(V) jest pięciowartościowy.
+
+  - id: oxyacids-14
+    level: 1
+    question: Jaka jest złota zasada przy rozcieńczaniu kwasu siarkowego(VI)?
+    answer: Wlewaj kwas do wody
+    wrong:
+      - Wlewaj wodę do kwasu
+      - Wlewaj oba naraz do zlewki
+      - Wlewaj wrzątek do kwasu
+    explanation: "'Pamiętaj chemiku młody, wlewaj zawsze kwas do wody'. Reakcja jest silnie egzotermiczna."
+
+  - id: oxyacids-15
+    level: 2
+    question: Który kwas łatwo rozkłada się na wodę i tlenek węgla(IV)?
+    answer: $H_2CO_3$
+    wrong:
+      - $H_2SO_4$
+      - $H_3PO_4$
+      - $HNO_3$
+    explanation: Kwas węglowy rozkłada się nawet w temperaturze pokojowej, co obserwujemy jako bąbelki gazu w napojach gazowanych.
+
+  - id: oxyacids-16
+    level: 3
+    question: 'Wzór soli: azotan(V) wapnia to:'
+    answer: $Ca(NO_3)_2$
+    wrong:
+      - $CaNO_3$
+      - $Ca(NO_2)_2$
+      - $Ca_2NO_3$
+    explanation: Reszta kwasowa $NO_3$ jest I-wartościowa, a wapń II-wartościowy, stąd wzór $Ca(NO_3)_2$.
+
+  - id: oxyacids-17
+    level: 2
+    question: Jaki kolor przyjmuje oranż metylowy w roztworach kwasów?
+    answer: Czerwony
+    wrong:
+      - Niebieski
+      - Żółty
+      - Bezbarwny
+    explanation: Oranż metylowy w środowisku kwasowym zmienia barwę z pomarańczowej na czerwoną.
+
+  - id: oxyacids-19
+    level: 1
+    question: Ile atomów tlenu znajduje się w cząsteczce kwasu fosforowego(V)?
+    answer: '4'
+    wrong:
+      - '2'
+      - '3'
+      - '5'
+    explanation: Wzór kwasu to $H_3PO_4$, więc w cząsteczce są 4 atomy tlenu.
+
+  - id: oxyacids-20
+    level: 2
+    question: 'Sole kwasu węglowego to:'
+    answer: Węglany
+    wrong:
+      - Węgliki
+      - Wodorotlenki
+      - Mrówczany
+    explanation: Sole kwasu węglowego nazywamy węglanami, a w pełnej nazwie węglanami(IV).
+
+  - id: oxyacids-21
+    level: 2
+    question: Które równanie opisuje dysocjację kwasu azotowego(V)?
+    answer: $HNO_3 \rightarrow H^+ + NO_3^-$
+    wrong:
+      - $HNO_3 \rightarrow H^+ + 3NO^-$
+      - $HNO_3 \rightarrow 3H^+ + NO^{3-}$
+      - $HNO_3 \rightarrow H^- + NO_3^+$
+    explanation: Odrywa się jeden kation wodoru, a reszta kwasowa $NO_3^-$ pozostaje w całości.
+
+  - id: oxyacids-22
+    level: 2
+    question: Z którego tlenku i wody powstaje kwas siarkowy(IV)?
+    answer: $SO_2$
+    wrong:
+      - $SO_3$
+      - $CO_2$
+      - $N_2O_5$
+    explanation: W $SO_2$ siarka ma wartościowość IV, tak jak w kwasie siarkowym(IV).
+
+  - id: oxyacids-23
+    level: 2
+    question: Jaki jest skutek kwaśnych opadów?
+    answer: zakwaszenie gleby i jezior
+    wrong:
+      - ocieplenie wód gruntowych
+      - użyźnienie gleby w lasach
+      - powiększenie dziury ozonowej
+    explanation: Kwaśne opady szkodzą lasom i rybom, a także niszczą budynki z wapienia i marmuru.
+
+  - id: oxyacids-24
+    level: 1
+    question: 'Jaki kwas przedstawia ten wzór strukturalny?'
+    figure:
+      alt: 'Wzór strukturalny. Atom S łączy się podwójną kreską z jednym atomem O i pojedynczymi kreskami z dwoma atomami O, a do każdego z tych dwóch dołączony jest atom H'
+      box: [0, 0, 300, 110]
+      draw:
+        - { line: [[38.5, 30], [76.5, 30]] }
+        - { line: [[93.5, 30], [141.5, 30]] }
+        - { line: [[147.2, 40], [147.2, 80]] }
+        - { line: [[152.8, 40], [152.8, 80]] }
+        - { line: [[158.5, 30], [206.5, 30]] }
+        - { line: [[223.5, 30], [261.5, 30]] }
+        - { text: [30, 30], is: 'H' }
+        - { text: [85, 30], is: 'O' }
+        - { text: [150, 30], is: 'S' }
+        - { text: [215, 30], is: 'O' }
+        - { text: [270, 30], is: 'H' }
+        - { text: [150, 90], is: 'O' }
+    answer: 'kwas siarkowy(IV)'
+    wrong: ['kwas siarkowy(VI)', 'kwas siarkowodorowy', 'kwas węglowy']
+    explanation: 'Wzór sumaryczny to $H_2SO_3$, a od siarki odchodzą 4 kreski. W kwasie siarkowym(VI) byłby jeszcze jeden atom tlenu.'
+
+  - id: oxyacids-25
+    level: 2
+    question: 'Kreska to jedno wiązanie. Jaką wartościowość ma fosfor w tym kwasie?'
+    figure:
+      alt: 'Wzór strukturalny. Atom P łączy się podwójną kreską z jednym atomem O i pojedynczymi kreskami z trzema atomami O. Do każdego z tych trzech dołączony jest atom H'
+      box: [0, 0, 300, 170]
+      draw:
+        - { line: [[38.5, 85], [76.5, 85]] }
+        - { line: [[93.5, 85], [141.5, 85]] }
+        - { line: [[147.2, 95], [147.2, 135]] }
+        - { line: [[152.8, 95], [152.8, 135]] }
+        - { line: [[158.5, 85], [206.5, 85]] }
+        - { line: [[223.5, 85], [261.5, 85]] }
+        - { line: [[150, 75], [150, 45]] }
+        - { line: [[158.2, 31.3], [196.8, 13.7]] }
+        - { text: [30, 85], is: 'H' }
+        - { text: [85, 85], is: 'O' }
+        - { text: [150, 85], is: 'P' }
+        - { text: [215, 85], is: 'O' }
+        - { text: [270, 85], is: 'H' }
+        - { text: [150, 145], is: 'O' }
+        - { text: [150, 35], is: 'O' }
+        - { text: [205, 10], is: 'H' }
+    answer: 'V'
+    wrong: ['III', 'IV', 'VI']
+    explanation: 'Od fosforu odchodzi 5 kresek: 3 pojedyncze i jedna podwójna. Liczba IV to liczba atomów tlenu, a nie wartościowość.'
+
+  - id: oxyacids-26
+    level: 2
+    question: 'Siarkę spalono w kolbie, na której dnie była woda z oranżem metylowym. Ułóż kolejne etapy doświadczenia.'
+    order:
+      - '$S + O_2 \rightarrow SO_2$'
+      - 'gaz rozpuszcza się w wodzie i z nią reaguje'
+      - '$H_2SO_3$ dysocjuje i pojawiają się jony $H^+$'
+      - 'oranż metylowy zmienia barwę na czerwoną'
+    explanation: 'Najpierw powstaje tlenek siarki(IV), potem kwas siarkowy(IV), a dopiero jego jony zmieniają barwę wskaźnika.'

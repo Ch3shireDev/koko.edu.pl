@@ -1,0 +1,301 @@
+title: Przekroje brył
+description: Przekroje sześcianu i ostrosłupów, twierdzenie o trzech prostych prostopadłych.
+icon: 🔪
+requires: [solid-geometry]
+
+examples:
+  - title: Przekrój sześcianu
+    for: [solid-sections-09, solid-sections-11, solid-sections-20, solid-sections-diagonal]
+    problem: 'Sześcian $ABCDEFGH$ ma krawędź 6. Oblicz pole przekroju płaszczyzną przechodzącą przez przekątną podstawy $BD$ i wierzchołek $G$ leżący nad $C$.'
+    steps:
+      - 'Boki przekroju to $BD$, $BG$ i $DG$. Każdy jest przekątną kwadratu o boku 6.'
+      - 'Przekrój to trójkąt równoboczny o boku $6\sqrt{2}$.'
+      - 'Pole: $\frac{(6\sqrt{2})^2 \cdot \sqrt{3}}{4} = \frac{72\sqrt{3}}{4} = 18\sqrt{3}$.'
+    try:
+      problem: 'Sześcian ma krawędź 2. Jakie pole ma taki sam przekrój?'
+      steps:
+        - 'Bok trójkąta to $2\sqrt{2}$, a jego kwadrat to 8.'
+        - '$\frac{8 \cdot \sqrt{3}}{4} = \boxed{?}$'
+      answer: '$2\sqrt{3}$'
+      wrong: ['$\sqrt{3}$', '$4\sqrt{3}$', '$2\sqrt{2}$']
+      explanation: 'Boki przekroju to przekątne ścian, a nie krawędzie. Dla krawędzi 2 wyszłoby $\sqrt{3}$.'
+
+  - title: Trzy proste prostopadłe
+    for: [solid-sections-06, solid-sections-07, solid-sections-08, solid-sections-distance]
+    problem: 'Odcinek $PO$ jest prostopadły do płaszczyzny i ma długość 4. W płaszczyźnie leży prosta $k$, a odcinek $OA$ o długości 3 jest do niej prostopadły ($A$ leży na $k$). Jaka jest odległość punktu $P$ od prostej $k$?'
+    steps:
+      - '$OA$ to rzut prostokątny odcinka $PA$ na płaszczyznę.'
+      - 'Rzut jest prostopadły do $k$, więc $PA$ też jest prostopadły do $k$. Szukana odległość to $PA$.'
+      - 'Trójkąt $POA$ jest prostokątny: $PA = \sqrt{4^2 + 3^2} = 5$.'
+    try:
+      problem: 'W takiej samej sytuacji $PO = 12$ i $OA = 5$. Jaka jest odległość punktu $P$ od prostej $k$?'
+      steps:
+        - '$PA^2 = 12^2 + 5^2 = 169$'
+        - '$PA = \boxed{?}$'
+      answer: '$13$'
+      wrong: ['$12$', '$17$', '$7$']
+      explanation: '12 to odległość punktu $P$ od płaszczyzny, a nie od prostej $k$.'
+
+tasks:
+  - id: solid-sections-23
+    level: 1
+    question: 'Sześcian przecięto płaszczyzną równoległą do podstawy. Jaki kształt ma przekrój?'
+    answer: 'kwadrat'
+    wrong:
+      - 'trójkąt równoboczny'
+      - 'sześciokąt foremny'
+      - 'prostokąt o różnych bokach'
+    explanation: 'Przekrój jest taki sam jak podstawa. Pozostałe kształty też są możliwe, ale przy płaszczyźnie nachylonej.'
+
+  - id: solid-sections-02
+    level: 1
+    question: 'Którym wielokątem nie może być przekrój sześcianu płaszczyzną?'
+    answer: 'siedmiokątem'
+    wrong: ['sześciokątem', 'pięciokątem', 'trójkątem']
+    explanation: 'Każdy bok przekroju leży w innej ścianie, a sześcian ma tylko 6 ścian.'
+
+  - id: solid-sections-03
+    level: 1
+    question: 'Ostrosłup prawidłowy czworokątny ma krawędź podstawy 6 i wysokość 4. Płaszczyzna przechodzi przez wierzchołek i środki dwóch przeciwległych krawędzi podstawy. Jakie pole ma przekrój?'
+    answer: '$12$'
+    wrong: ['$24$', '$12\sqrt{2}$', '$15$']
+    explanation: 'Przekrój to trójkąt o podstawie 6 i wysokości 4. Wynik 15 to pole ściany bocznej o wysokości 5.'
+
+  - id: solid-sections-04
+    level: 1
+    question: 'Chcesz sprawdzić, czy prosta jest prostopadła do płaszczyzny. Do czego wystarczy sprawdzić jej prostopadłość?'
+    answer: 'do dwóch przecinających się prostych tej płaszczyzny'
+    wrong: ['do dwóch różnych prostych równoległych tej płaszczyzny', 'do jednej dowolnie wybranej prostej tej płaszczyzny', 'do trzech różnych prostych równoległych tej płaszczyzny']
+    explanation: 'Proste równoległe wyznaczają tylko jeden kierunek, więc prosta mogłaby być nachylona do płaszczyzny.'
+
+  - id: solid-sections-24
+    level: 1
+    question: 'Walec ma promień podstawy 3 i wysokość 5. Płaszczyzna przechodzi przez jego oś. Jakie pole ma przekrój?'
+    answer: '$30$'
+    wrong:
+      - '$15$'
+      - '$15\pi$'
+      - '$45\pi$'
+    explanation: 'Przekrój osiowy to prostokąt o bokach równych średnicy i wysokości: $6 \cdot 5 = 30$.'
+
+  - id: solid-sections-06
+    level: 1
+    question: 'Odcinek $PO$ jest prostopadły do płaszczyzny, a prosta $k$ leży w tej płaszczyźnie. Punkt $A$ leży na $k$ i $OA \perp k$. $PO = 8$, $OA = 6$. Jak daleko od prostej $k$ leży $P$?'
+    answer: '$10$'
+    wrong: ['$8$', '$14$', '$6$']
+    explanation: 'Z twierdzenia o trzech prostych prostopadłych $PA \perp k$, a $PA = \sqrt{64 + 36} = 10$.'
+
+  - id: solid-sections-07
+    level: 2
+    question: 'Podstawą ostrosłupa $ABCDS$ jest prostokąt $ABCD$, a krawędź $SA$ jest prostopadła do podstawy. Przy którym wierzchołku trójkąt $SBC$ ma kąt prosty?'
+    answer: 'przy $B$'
+    wrong: ['przy $C$', 'przy $S$', 'przy żadnym']
+    explanation: '$AB$ to rzut odcinka $SB$ na podstawę i $AB \perp BC$, więc także $SB \perp BC$.'
+
+  - id: solid-sections-08
+    level: 2
+    question: 'Podstawą ostrosłupa jest prostokąt $ABCD$, w którym $AB = 4$ i $BC = 6$. Krawędź $SA$ jest prostopadła do podstawy i ma długość 3. Jakie pole ma ściana $SBC$?'
+    answer: '$15$'
+    wrong: ['$9$', '$12$', '$30$']
+    explanation: '$SB = \sqrt{3^2 + 4^2} = 5$ i $SB \perp BC$, więc pole to $\frac{5 \cdot 6}{2} = 15$.'
+
+  - id: solid-sections-09
+    level: 2
+    question: 'Ostrosłup prawidłowy czworokątny ma krawędź podstawy 6 i wysokość 5. Płaszczyzna przechodzi przez wierzchołek i przekątną podstawy. Jakie pole ma przekrój?'
+    answer: '$15\sqrt{2}$'
+    wrong: ['$30\sqrt{2}$', '$15$', '$15\sqrt{3}$']
+    explanation: 'Podstawa trójkąta to $6\sqrt{2}$, a wysokość 5: $\frac{6\sqrt{2} \cdot 5}{2} = 15\sqrt{2}$.'
+
+  - id: solid-sections-10
+    level: 2
+    question: 'Sześcian ma krawędź 4. Płaszczyzna przechodzi przez krawędź dolnej podstawy i środki dwóch pionowych krawędzi przeciwległej ściany. Jakie pole ma przekrój?'
+    answer: '$8\sqrt{5}$'
+    wrong: ['$4\sqrt{5}$', '$16\sqrt{2}$', '$16$']
+    explanation: 'Przekrój to prostokąt o bokach 4 i $\sqrt{4^2 + 2^2} = 2\sqrt{5}$.'
+
+  - id: solid-sections-11
+    level: 2
+    question: 'Płaszczyzna przechodzi przez przekątną $BD$ podstawy sześcianu i wierzchołek leżący nad $C$. Ile wynosi tangens kąta między tą płaszczyzną a podstawą?'
+    answer: '$\sqrt{2}$'
+    wrong: ['$1$', '$\frac{\sqrt{2}}{2}$', '$\sqrt{3}$']
+    explanation: 'Od środka podstawy do $C$ jest $\frac{a\sqrt{2}}{2}$, a w górę $a$. Kąta nie mierzymy wzdłuż krawędzi, bo wtedy wyszłoby 1.'
+
+  - id: solid-sections-12
+    level: 2
+    question: 'Wszystkie krawędzie ostrosłupa prawidłowego czworokątnego $ABCDS$ są równe. Płaszczyzna przechodzi przez $AB$ oraz środki krawędzi $SC$ i $SD$. Jaki kształt ma przekrój?'
+    answer: 'trapez równoramienny'
+    wrong: ['trójkąt równoramienny', 'równoległobok', 'prostokąt']
+    explanation: 'Odcinek łączący środki $SC$ i $SD$ jest równoległy do $CD$, czyli do $AB$, ale dwa razy od niej krótszy.'
+
+  - id: solid-sections-13
+    level: 2
+    question: 'Czworościan foremny ma krawędź 4. Płaszczyzna przechodzi przez jedną krawędź i środek krawędzi przeciwległej. Jakie pole ma przekrój?'
+    answer: '$4\sqrt{2}$'
+    wrong: ['$4\sqrt{3}$', '$8\sqrt{2}$', '$2\sqrt{2}$']
+    explanation: 'Boki trójkąta to 4, $2\sqrt{3}$ i $2\sqrt{3}$. Wysokość to $\sqrt{12 - 4} = 2\sqrt{2}$, a pole $\frac{4 \cdot 2\sqrt{2}}{2}$.'
+
+  - id: solid-sections-14
+    level: 2
+    question: 'Przekrojem sześcianu płaszczyzną może być pięciokąt.'
+    answer: true
+    explanation: 'Płaszczyzna może przeciąć 5 z 6 ścian. Taki pięciokąt nigdy nie jest foremny, bo ma dwie pary boków równoległych.'
+
+  - id: solid-sections-15
+    level: 2
+    question: 'Sześcian ma krawędź 6. Odcięto od niego naroże płaszczyzną przechodzącą przez końce trzech krawędzi wychodzących z jednego wierzchołka. Jaką objętość ma odcięta bryła?'
+    answer: '$36$'
+    wrong: ['$72$', '$108$', '$54$']
+    explanation: 'To ostrosłup o podstawie $\frac{6 \cdot 6}{2} = 18$ i wysokości 6: $\frac{18 \cdot 6}{3} = 36$.'
+
+  - id: solid-sections-16
+    level: 3
+    question: 'Ostrosłup ma objętość 54. Płaszczyzna równoległa do podstawy dzieli jego wysokość w stosunku $1 : 2$, licząc od wierzchołka. Jaką objętość ma dolna część?'
+    answer: '$52$'
+    wrong: ['$36$', '$48$', '$18$']
+    explanation: 'Górna część jest podobna do całości w skali $\frac{1}{3}$, więc ma objętość $54 : 27 = 2$.'
+
+  - id: solid-sections-17
+    level: 3
+    question: 'Sześcian ma krawędź 2. Przekrój przechodzi przez środki sześciu krawędzi i jest sześciokątem foremnym. Jakie ma pole?'
+    answer: '$3\sqrt{3}$'
+    wrong: ['$6\sqrt{3}$', '$\frac{3\sqrt{3}}{2}$', '$3\sqrt{2}$']
+    explanation: 'Bok łączy środki sąsiednich krawędzi, więc ma $\sqrt{1 + 1} = \sqrt{2}$. Pole to $6 \cdot \frac{2\sqrt{3}}{4} = 3\sqrt{3}$.'
+
+  - id: solid-sections-18
+    level: 3
+    question: 'Sześcian ma krawędź 4. Płaszczyzna przechodzi przez przekątną $BD$ podstawy i środek krawędzi bocznej wychodzącej z $C$. Jakie pole ma przekrój?'
+    answer: '$4\sqrt{6}$'
+    wrong: ['$8\sqrt{6}$', '$8\sqrt{2}$', '$8\sqrt{3}$']
+    explanation: 'Podstawa trójkąta to $4\sqrt{2}$, a wysokość $\sqrt{(2\sqrt{2})^2 + 2^2} = 2\sqrt{3}$. Pole to połowa iloczynu.'
+
+  - id: solid-sections-19
+    level: 3
+    question: 'Wszystkie krawędzie ostrosłupa prawidłowego czworokątnego $ABCDS$ mają długość 4. Jakie pole ma przekrój przechodzący przez $AB$ oraz środki krawędzi $SC$ i $SD$?'
+    answer: '$3\sqrt{11}$'
+    wrong: ['$6\sqrt{11}$', '$6\sqrt{3}$', '$4\sqrt{11}$']
+    explanation: 'Podstawy trapezu to 4 i 2, a ramiona $2\sqrt{3}$. Wysokość: $\sqrt{12 - 1} = \sqrt{11}$, pole: $\frac{4 + 2}{2} \cdot \sqrt{11}$.'
+
+  - id: solid-sections-20
+    level: 3
+    question: 'Wysoki graniastosłup prawidłowy czworokątny ma krawędź podstawy 6. Płaszczyzna przechodzi przez przekątną podstawy, jest do niej nachylona pod kątem $60°$ i przecina jedną krawędź boczną. Jakie pole ma przekrój?'
+    answer: '$36$'
+    wrong: ['$18$', '$18\sqrt{3}$', '$12\sqrt{3}$']
+    explanation: 'Rzutem przekroju na podstawę jest jej połowa o polu 18, więc pole przekroju to $18 : \cos 60° = 36$.'
+
+  - id: solid-sections-21
+    level: 3
+    question: 'Płaszczyzna przechodzi przez wierzchołek $H$ sześcianu oraz środki krawędzi $K$ i $L$. Jakim wielokątem jest przekrój?'
+    figure:
+      alt: 'Sześcian o dolnej podstawie ABCD i górnej EFGH, przy czym H leży nad D. Punkt K to środek krawędzi AB, a L to środek krawędzi BC'
+      box: [-2.2, -0.8, 7.8, 5.9]
+      draw:
+        - { line: [[0, 0], [4, 0], [4, 4], [0, 4], [0, 0]] }
+        - { line: [[4, 0], [5.53, 1.19], [5.53, 5.19], [4, 4]] }
+        - { line: [[0, 4], [1.53, 5.19], [5.53, 5.19]] }
+        - { line: [[0, 0], [1.53, 1.19], [5.53, 1.19]], tone: muted, dash: true }
+        - { line: [[1.53, 1.19], [1.53, 5.19]], tone: muted, dash: true }
+        - { dot: [2, 0], tone: accent }
+        - { dot: [4.77, 0.59], tone: accent }
+        - { dot: [1.53, 5.19], tone: accent }
+        - { text: [-0.35, -0.3], is: 'A' }
+        - { text: [4.3, -0.35], is: 'B' }
+        - { text: [5.98, 1.14], is: 'C' }
+        - { text: [1.43, 1.61], is: 'D' }
+        - { text: [-0.4, 4.1], is: 'E' }
+        - { text: [3.7, 4.35], is: 'F' }
+        - { text: [5.93, 5.39], is: 'G' }
+        - { text: [1.33, 5.59], is: 'H' }
+        - { text: [2, -0.5], is: 'K' }
+        - { text: [5.12, 0.29], is: 'L' }
+    answer: 'pięciokątem'
+    wrong: ['trójkątem', 'czworokątem', 'sześciokątem']
+    explanation: 'Prosta $KL$ przecina przedłużenia $DA$ i $DC$, więc płaszczyzna tnie też krawędzie $AE$ i $CG$. Wierzchołki przekroju to $K$, $L$, $H$ i dwa punkty na tych krawędziach.'
+
+  - id: solid-sections-22
+    level: 2
+    question: 'Na rysunku jest sześcian. Ile stopni ma kąt $DBG$?'
+    figure:
+      alt: 'Sześcian o dolnej podstawie ABCD i górnej EFGH, przy czym G leży nad C. Zamalowano trójkąt BDG z przekątnych trzech ścian'
+      box: [-2.2, -0.7, 7.8, 5.9]
+      draw:
+        - { line: [[0, 0], [4, 0], [4, 4], [0, 4], [0, 0]] }
+        - { line: [[4, 0], [5.53, 1.19], [5.53, 5.19], [4, 4]] }
+        - { line: [[0, 4], [1.53, 5.19], [5.53, 5.19]] }
+        - { line: [[0, 0], [1.53, 1.19], [5.53, 1.19]], tone: muted, dash: true }
+        - { line: [[1.53, 1.19], [1.53, 5.19]], tone: muted, dash: true }
+        - { area: [[4, 0], [1.53, 1.19], [5.53, 5.19]], tone: accent }
+        - { text: [-0.35, -0.3], is: 'A' }
+        - { text: [4.3, -0.35], is: 'B' }
+        - { text: [5.98, 1.14], is: 'C' }
+        - { text: [1.43, 1.61], is: 'D' }
+        - { text: [-0.4, 4.1], is: 'E' }
+        - { text: [3.7, 4.35], is: 'F' }
+        - { text: [5.93, 5.39], is: 'G' }
+        - { text: [1.33, 5.59], is: 'H' }
+    answer: '$60°$'
+    wrong: ['$90°$', '$45°$', '$75°$']
+    explanation: '$BD$, $BG$ i $DG$ to przekątne przystających kwadratów, więc trójkąt $BDG$ jest równoboczny. Rysunek w rzucie zniekształca kąty.'
+
+generators:
+  - id: solid-sections-diagonal
+    params: { a: [2, 15] }
+    compute: { w: a*a }
+    question: 'Sześcian ma krawędź $<a>$. Jakie pole ma przekrój zawierający przekątne obu podstaw?'
+    answer: w
+    wrong: [a, 2*w, w + a, 6*w, 4*a]
+    option: '$<value>\sqrt{2}$'
+    explanation: 'Przekrój to prostokąt o bokach $<a>$ i $<a>\sqrt{2}$, więc pole to $<w>\sqrt{2}$.'
+
+  - id: solid-sections-distance
+    params: { k: [1, 5] }
+    variants:
+      - { p: 3, q: 4, c: 5 }
+      - { p: 4, q: 3, c: 5 }
+      - { p: 5, q: 12, c: 13 }
+      - { p: 12, q: 5, c: 13 }
+      - { p: 8, q: 15, c: 17 }
+      - { p: 15, q: 8, c: 17 }
+    compute: { h: k*p, r: k*q, w: k*c }
+    question: 'Podstawą ostrosłupa jest prostokąt $ABCD$, a krawędź $SA$ jest do niej prostopadła. $SA = <h>$ i $AB = <r>$. Jaka jest odległość punktu $S$ od prostej $BC$?'
+    answer: w
+    wrong: [h, r, h + r, w + 1, w + 2]
+    option: '$<value>$'
+    explanation: 'Z twierdzenia o trzech prostych prostopadłych $SB \perp BC$, więc szukamy $SB = \sqrt{<h>^2 + <r>^2} = <w>$.'
+
+  - id: solid-sections-parallel
+    params: { k: [3, 12], n: [2, 5] }
+    compute: { s: n*n, p: k*s }
+    question: 'Podstawa ostrosłupa ma pole $<p>$. Płaszczyzna równoległa do podstawy przecina wysokość w $\frac{1}{<n>}$ jej długości, licząc od wierzchołka. Jakie pole ma przekrój?'
+    answer: k
+    wrong: [k*n, p - k, k + n, 2*k + 1, p]
+    option: '$<value>$'
+    explanation: 'Przekrój jest podobny do podstawy w skali $\frac{1}{<n>}$, więc jego pole jest $<s>$ razy mniejsze: $<p> : <s> = <k>$.'
+
+  - id: solid-sections-slanted-rectangle
+    variants:
+      - { d: 3, h: 4, x: 5, f: 1.0, o: 3 }
+      - { d: 4, h: 3, x: 5, f: 1.0, o: 3 }
+      - { d: 6, h: 8, x: 10, f: 2.0, o: 6 }
+      - { d: 8, h: 6, x: 10, f: 2.0, o: 6 }
+      - { d: 5, h: 12, x: 13, f: 3.0, o: 9 }
+      - { d: 12, h: 5, x: 13, f: 3.0, o: 9 }
+    params: { j: [0, 3] }
+    compute: { a: o + j, w: a*x }
+    question: 'Jakie pole ma zamalowany przekrój prostopadłościanu?'
+    figure:
+      alt: 'Prostopadłościan o krawędziach podstawy <a> i <d> oraz wysokości <h>. Przekrój przechodzi przez dolną przednią krawędź długości <a> i przeciwległą górną krawędź tylną'
+      box: [(a + 0.45*d)/f/2 - 4.8, -0.8, (a + 0.45*d)/f/2 + 4.8, (h + 0.35*d)/f]
+      draw:
+        - { line: [[0, 0], [a/f, 0], [a/f, h/f], [0, h/f], [0, 0]] }
+        - { line: [[a/f, 0], [a/f + 0.45*d/f, 0.35*d/f], [a/f + 0.45*d/f, 0.35*d/f + h/f], [a/f, h/f]] }
+        - { line: [[0, h/f], [0.45*d/f, 0.35*d/f + h/f], [a/f + 0.45*d/f, 0.35*d/f + h/f]] }
+        - { line: [[0, 0], [0.45*d/f, 0.35*d/f], [a/f + 0.45*d/f, 0.35*d/f]], tone: muted, dash: true }
+        - { line: [[0.45*d/f, 0.35*d/f], [0.45*d/f, 0.35*d/f + h/f]], tone: muted, dash: true }
+        - { area: [[0, 0], [a/f, 0], [a/f + 0.45*d/f, 0.35*d/f + h/f], [0.45*d/f, 0.35*d/f + h/f]], tone: accent }
+        - { text: [a/f/2, -0.5], is: '<a>' }
+        - { text: [a/f + 0.4 + 0.225*d/f, 0.175*d/f - 0.2], is: '<d>' }
+        - { text: [a/f + 0.45 + 0.45*d/f, 0.35*d/f + 0.5*h/f], is: '<h>' }
+    answer: w
+    wrong: [a*h, a*d, a*(d + h), w + a, w - a]
+    option: '$<value>$'
+    explanation: 'Przekrój to prostokąt. Jeden bok to $<a>$, a drugi to przekątna ściany bocznej: $\sqrt{<d>^2 + <h>^2} = <x>$. Pole to $<a> \cdot <x> = <w>$.'

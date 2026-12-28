@@ -1,0 +1,452 @@
+title: Techniki algorytmiczne
+description: Metoda połowienia, podejście zachłanne i programowanie dynamiczne.
+icon: 🧩
+requires: [computational-thinking]
+
+examples:
+  - title: Reszta metodą zachłanną
+    for: [algorithm-techniques-04, algorithm-techniques-05, algorithm-techniques-06, algorithm-techniques-greedy-coins]
+    problem: Wydaj 18 zł monetami 1, 2, 5 i 10 zł. Zawsze bierz największą monetę, która się mieści.
+    steps:
+      - Bierzemy 10 zł, zostaje 8 zł.
+      - Bierzemy 5 zł, zostaje 3 zł.
+      - Bierzemy 2 zł i 1 zł. Razem 4 monety.
+    try:
+      problem: Wydaj tak samo 27 zł monetami 1, 2, 5 i 10 zł. Ile monet wydasz?
+      steps:
+        - Dwie monety po 10 zł, zostaje 7 zł.
+        - Moneta 5 zł, zostaje 2 zł, czyli jeszcze jedna moneta.
+        - $2 + 1 + 1 = \boxed{?}$
+      answer: '4'
+      wrong:
+        - '3'
+        - '5'
+        - '6'
+      explanation: 27 = 10 + 10 + 5 + 2, czyli cztery monety.
+
+  - title: Programowanie dynamiczne
+    for: [algorithm-techniques-04, algorithm-techniques-05, algorithm-techniques-06, algorithm-techniques-14, algorithm-techniques-15, algorithm-techniques-23]
+    problem: Są monety 1, 3 i 4 zł. Niech d[k] to najmniejsza liczba monet dla kwoty k. Wiesz, że d[2] = 2, d[3] = 1, d[5] = 2. Ile wynosi d[6]?
+    steps:
+      - Ostatnią monetą jest 1, 3 albo 4. Zostaje więc kwota 5, 3 albo 2.
+      - Porównujemy d[5] = 2, d[3] = 1 i d[2] = 2. Najmniej jest dla kwoty 3.
+      - 'Dodajemy ostatnią monetę: d[6] = 1 + 1 = 2.'
+    try:
+      problem: Dla tych samych monet d[4] = 1, d[5] = 2, d[7] = 2. Ile wynosi d[8]?
+      steps:
+        - Przed ostatnią monetą zostaje kwota 7, 5 albo 4.
+        - Najmniejsza z liczb 2, 2 i 1 to 1.
+        - $1 + 1 = \boxed{?}$
+      answer: '2'
+      wrong:
+        - '1'
+        - '3'
+        - '5'
+      explanation: 8 = 4 + 4, czyli dwie monety. Trzeba pamiętać o doliczeniu ostatniej monety.
+
+tasks:
+  - id: algorithm-techniques-01
+    level: 1
+    question: Zgadujesz liczbę od 1 do 100, a po każdej próbie słyszysz „za mało” albo „za dużo”. Od jakiej liczby najlepiej zacząć?
+    answer: '50'
+    wrong:
+      - '1'
+      - '10'
+      - '99'
+    explanation: Każda odpowiedź odrzuca wtedy około połowy liczb. To metoda połowienia.
+
+  - id: algorithm-techniques-02
+    level: 1
+    question: 'Program liczy sumę dużej tablicy tak: dzieli ją na połowy, sumuje każdą osobno i dodaje oba wyniki. Jaka to technika?'
+    answer: dziel i zwyciężaj
+    wrong:
+      - podejście zachłanne
+      - programowanie dynamiczne
+      - metoda naiwna
+    explanation: Problem dzielimy na mniejsze niezależne części, a potem łączymy ich wyniki.
+
+  - id: algorithm-techniques-24
+    level: 1
+    question: 'Jak działa metoda zachłanna?'
+    answer: 'w każdym kroku wybiera to, co teraz najlepsze'
+    wrong:
+      - 'sprawdza po kolei wszystkie rozwiązania'
+      - 'dzieli dane na połowy i łączy wyniki'
+      - 'zapisuje wyniki mniejszych zadań w tabeli'
+    explanation: 'Nie wraca do wcześniejszych decyzji, dlatego jest szybka, ale nie zawsze daje najlepszy wynik.'
+
+  - id: algorithm-techniques-04
+    level: 2
+    question: W pewnym kraju są monety 1, 3 i 4. Ile monet wyda metoda zachłanna dla kwoty 6?
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '6'
+    explanation: 'Weźmie 4, a potem 1 i 1. Lepiej jest 3 + 3: metoda zachłanna nie zawsze daje najlepszy wynik.'
+
+  - id: algorithm-techniques-05
+    level: 3
+    question: Są monety 1, 5 i 8. Dla której kwoty metoda zachłanna wyda więcej monet, niż trzeba?
+    answer: '10'
+    wrong:
+      - '9'
+      - '13'
+      - '16'
+    explanation: Metoda zachłanna wyda 8 + 1 + 1, a wystarczy 5 + 5. Pozostałe kwoty to 8 + 1, 8 + 5 i 8 + 8.
+
+  - id: algorithm-techniques-06
+    level: 2
+    question: Automat ma monety 1, 7 i 10 i zawsze ma wydać jak najmniej sztuk. Którą technikę wybrać?
+    answer: programowanie dynamiczne
+    wrong:
+      - podejście zachłanne
+      - sortowanie monet malejąco
+      - wyszukiwanie połówkowe
+    explanation: Dla 14 metoda zachłanna wyda 10 i cztery jedynki, a wystarczy 7 + 7. Programowanie dynamiczne sprawdza wszystkie ostatnie monety.
+
+  - id: algorithm-techniques-07
+    level: 2
+    question: W jednej sali chcesz zmieścić jak najwięcej zajęć, które się nie nakładają. Które zajęcia wybierać jako następne?
+    answer: kończące się najwcześniej
+    wrong:
+      - trwające najdłużej
+      - zaczynające się najwcześniej
+      - z największą liczbą osób
+    explanation: Im wcześniej zwolni się sala, tym więcej czasu zostaje. Zajęcia zaczęte najwcześniej mogą trwać cały dzień.
+
+  - id: algorithm-techniques-08
+    level: 2
+    question: |-
+      W jednej sali chcesz zmieścić jak najwięcej z tych zajęć. Ile się uda?
+      8-12, 9-10, 10-11, 10-13, 11-13
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '1'
+    explanation: 'Wybieramy według końca: 9-10, 10-11 i 11-13. Zajęcia 8-12 zablokowałyby prawie cały dzień.'
+
+  - id: algorithm-techniques-09
+    level: 2
+    question: |-
+      Plecak mieści 10 kg. Każdy przedmiot jest jeden:
+      kask 6 kg za 66 zł
+      lampa 5 kg za 50 zł
+      namiot 5 kg za 50 zł
+      Ile złotych jest wart najlepszy wybór?
+    answer: '100'
+    wrong:
+      - '66'
+      - '116'
+      - '50'
+    explanation: Najlepsze są lampa i namiot. Wybór według ceny za kilogram zacząłby od kasku i nic więcej by się nie zmieściło.
+
+  - id: algorithm-techniques-10
+    level: 3
+    question: Do jednej kasy stoją trzy osoby, a ich obsługa trwa 5, 1 i 3 minuty. Ustawiasz je tak, żeby suma czasów czekania była najmniejsza. Ile minut wynosi ta suma?
+    answer: '5'
+    wrong:
+      - '9'
+      - '4'
+      - '11'
+    explanation: Najkrótsza obsługa idzie pierwsza, czyli 1, 3, 5. Kolejne osoby czekają 0, 1 i 4 minuty.
+
+  - id: algorithm-techniques-11
+    level: 2
+    question: Kurier zawsze jedzie do najbliższego nieodwiedzonego adresu. Dlaczego jego trasa bywa daleka od najkrótszej?
+    answer: Na koniec może zostać bardzo daleki adres
+    wrong:
+      - Musi odwiedzić niektóre adresy dwa razy
+      - Najbliższy adres zawsze leży w złym kierunku
+      - Trasa zależy od tego, kto prowadzi samochód
+    explanation: Metoda zachłanna patrzy tylko na najbliższy krok. Nie wie, ile będzie kosztować później.
+
+  - id: algorithm-techniques-12
+    level: 3
+    question: Dokładny program sprawdza wszystkie trasy przez 30 miast i liczyłby latami. Trasa ma być gotowa dziś. Co wybrać?
+    answer: metodę, która szybko da dobrą, choć niepewną trasę
+    wrong:
+      - ten sam program, ale na komputerze dwa razy szybszym
+      - sortowanie miast według alfabetu i odwiedzenie ich po kolei
+      - rezygnację, bo bez pełnego sprawdzenia nie ma trasy
+    explanation: To podejście heurystyczne. Tras jest tak dużo, że dwa razy szybszy komputer niczego nie zmieni.
+
+  - id: algorithm-techniques-13
+    level: 1
+    question: Zwykła rekurencja dla ciągu Fibonacciego wiele razy liczy te same wyrazy. Co pomaga?
+    answer: zapisywanie obliczonych wyrazów
+    wrong:
+      - liczenie od największego wyrazu
+      - użycie dłuższych nazw zmiennych
+      - sortowanie wyrazów po obliczeniu
+    explanation: Zapamiętane wyniki podproblemów wystarczy odczytać. Na tym opiera się programowanie dynamiczne.
+
+  - id: algorithm-techniques-14
+    level: 2
+    question: Program ma podać d[50]. Najpierw liczy d[1], potem d[2], d[3] i tak dalej, za każdym razem korzystając z wcześniejszych wartości. Jak działa?
+    answer: metodą wstępującą
+    wrong:
+      - metodą zstępującą
+      - metodą zachłanną
+      - metodą połowienia
+    explanation: Zaczyna od najmniejszych podproblemów i idzie w górę. Metoda zstępująca zaczyna od d[50] i schodzi do mniejszych.
+
+  - id: algorithm-techniques-15
+    level: 2
+    question: Schody mają 6 stopni. Wchodzisz po 1 lub 2 stopnie naraz. Na ile sposobów możesz wejść?
+    answer: '13'
+    wrong:
+      - '8'
+      - '12'
+      - '21'
+    explanation: 'Na stopień wchodzisz z poprzedniego lub sprzed dwóch, więc dodajesz dwa ostatnie wyniki: 1, 2, 3, 5, 8, 13.'
+
+  - id: algorithm-techniques-16
+    level: 3
+    question: |-
+      Idziesz z lewego górnego pola na prawe dolne, tylko w prawo lub w dół, i sumujesz liczby. Jaką największą sumę zbierzesz?
+      1 5 2
+      4 1 6
+    answer: '14'
+    wrong:
+      - '13'
+      - '12'
+      - '19'
+    explanation: Najlepiej iść 1, 5, 2, 6. W każdym polu wystarczy pamiętać lepszy z wyników z góry i z lewej.
+
+  - id: algorithm-techniques-17
+    level: 1
+    question: Podciąg powstaje przez wykreślenie liter bez zmiany kolejności. Co jest podciągiem słowa PROGRAM?
+    answer: PGA
+    wrong:
+      - PAG
+      - MAR
+      - GPR
+    explanation: P, G i A stoją w słowie w tej kolejności. Nie muszą ze sobą sąsiadować.
+
+  - id: algorithm-techniques-18
+    level: 3
+    question: Jaką długość ma najdłuższy wspólny podciąg słów ABCBD i BDCB? Litery podciągu nie muszą sąsiadować.
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '1'
+    explanation: To BCB, bo w obu słowach te litery są w tej kolejności. Szukając tylko sąsiednich liter, znajdziesz najwyżej CB.
+
+  - id: algorithm-techniques-19
+    level: 2
+    question: |-
+      Wybierasz z ciągu sąsiednie liczby o największej sumie. Ile wynosi ta suma?
+      3, -5, 4, -1, 2
+    answer: '5'
+    wrong:
+      - '4'
+      - '9'
+      - '6'
+    explanation: Najlepiej wziąć 4, -1, 2. Liczbę ujemną warto zachować, gdy to, co za nią, ją przewyższa.
+
+  - id: algorithm-techniques-20
+    level: 1
+    question: |-
+      Szukasz najdłuższego fragmentu, w którym liczby nie maleją. Jaką ma długość?
+      3, 5, 5, 2, 4, 6, 7, 1
+    answer: '4'
+    wrong:
+      - '3'
+      - '5'
+      - '7'
+    explanation: To 2, 4, 6, 7. Fragment 3, 5, 5 ma tylko trzy liczby.
+
+  - id: algorithm-techniques-21
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      s = m = 0
+      for x in [2, -4, 3, 2, -1]:
+        s = max(0, s + x)
+        m = max(m, s)
+      print(m)
+      ```
+    answer: '5'
+    wrong:
+      - '4'
+      - '7'
+      - '2'
+    explanation: Zmienna s przyjmuje wartości 2, 0, 3, 5, 4. Program szuka największej sumy sąsiednich liczb.
+
+  - id: algorithm-techniques-22
+    level: 2
+    question: 'Prostokąty pokazują, kiedy trwają zajęcia. Które trzy zmieszczą się w jednej sali?'
+    figure:
+      alt: 'Zajęcia na osi czasu w godzinach. A: od 1 do 4, B: od 3 do 6, C: od 0 do 6, D: od 5 do 7, E: od 6 do 9, F: od 8 do 10'
+      box: [0, 0, 10, 6]
+      ratio: 0.65
+      axes: [godz., '']
+      step: [1, 0]
+      draw:
+        - { area: [[1, 5.1], [4, 5.1], [4, 5.8], [1, 5.8]], tone: accent }
+        - { text: [2.5, 5.45], is: A }
+        - { area: [[3, 4.1], [6, 4.1], [6, 4.8], [3, 4.8]], tone: accent }
+        - { text: [4.5, 4.45], is: B }
+        - { area: [[0, 3.1], [6, 3.1], [6, 3.8], [0, 3.8]], tone: accent }
+        - { text: [3, 3.45], is: C }
+        - { area: [[5, 2.1], [7, 2.1], [7, 2.8], [5, 2.8]], tone: accent }
+        - { text: [6, 2.45], is: D }
+        - { area: [[6, 1.1], [9, 1.1], [9, 1.8], [6, 1.8]], tone: accent }
+        - { text: [7.5, 1.45], is: E }
+        - { area: [[8, 0.1], [10, 0.1], [10, 0.8], [8, 0.8]], tone: accent }
+        - { text: [9, 0.45], is: F }
+    answer: 'A, D i F'
+    wrong: ['A, B i F', 'C, E i F', 'B, D i F']
+    explanation: 'A kończy się przed D, a D przed F. Zawsze wybieraj zajęcia, które kończą się najwcześniej i nie kolidują z poprzednimi.'
+
+  - id: algorithm-techniques-23
+    level: 3
+    question: 'Idziesz z pola S na pole M, za każdym razem o jedno pole w prawo albo w dół. Przez zamalowane pole nie można przejść. Ile jest różnych dróg?'
+    figure:
+      alt: 'Plansza ma 4 kolumny i 3 wiersze. S to lewy górny róg, M to prawy dolny. Zamalowane jest pole w drugiej kolumnie i drugim wierszu'
+      box: [-1, 0, 7, 4.5]
+      draw:
+        - { line: [[0, 0], [6, 0], [6, 1.5], [0, 1.5], [0, 3], [6, 3], [6, 4.5], [0, 4.5]], tone: muted }
+        - { line: [[0, 0], [0, 4.5], [1.5, 4.5], [1.5, 0], [3, 0], [3, 4.5], [4.5, 4.5], [4.5, 0], [6, 0], [6, 4.5]], tone: muted }
+        - { area: [[1.5, 1.5], [3, 1.5], [3, 3], [1.5, 3]] }
+        - { text: [0.75, 3.75], is: S }
+        - { text: [5.25, 0.75], is: M }
+    answer: '4'
+    wrong: ['10', '3', '6']
+    explanation: 'Do pola wchodzi się z góry lub z lewej, więc liczby dróg się dodają. Przez zamalowane pole prowadzi 0 dróg. Bez niego byłoby 10.'
+
+  - id: algorithm-techniques-25
+    level: 2
+    question: 'Liczysz n-ty wyraz ciągu Fibonacciego metodą wstępującą (n > 1). Ułóż program.'
+    code: true
+    order:
+      - 'd = [0, 1]'
+      - 'for i in range(2, n + 1):'
+      - '  d.append(d[i-1] + d[i-2])'
+      - 'print(d[n])'
+    explanation: 'Najpierw dwa znane wyrazy, potem każdy następny z dwóch poprzednich. Wynik czeka na końcu tablicy.'
+
+  - id: algorithm-techniques-26
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      a, b = 578, 647
+      c, p = 0, 0
+      while a > 0:
+        s = a % 10 + b % 10 + c
+        c = s // 10
+        p = p + c
+        a, b = a // 10, b // 10
+      print(p)
+      ```
+    answer: '3'
+    wrong: ['1', '2', '1225']
+    explanation: 'Program liczy przeniesienia w dodawaniu pisemnym: 8 + 7 = 15, 7 + 4 + 1 = 12, 5 + 6 + 1 = 12. Przy każdej kolumnie jest jedno.'
+
+  - id: algorithm-techniques-27
+    level: 3
+    question: |-
+      Program ma usunąć z liczby n cyfry parzyste, np. z 38521 zrobić 351. Co wstawić zamiast ???
+      ```
+      m, p = 0, 1
+      while n > 0:
+        c = n % 10
+        if c % 2 == 1:
+          ???
+          p = p * 10
+        n = n // 10
+      ```
+    answer: 'm = m + c * p'
+    wrong: ['m = m * 10 + c', 'm = m + c', 'm = m * p + c']
+    explanation: 'Cyfry czytamy od końca, więc każda następna trafia na wyższą pozycję, czyli razy p. Zapis m * 10 + c odwróciłby kolejność cyfr.'
+
+  - id: algorithm-techniques-28
+    level: 3
+    question: 'Pionek idzie po planszy 5 na 5 z lewego górnego rogu do prawego dolnego, tylko w prawo lub w dół i tylko po białych polach. Ile najwięcej pól może być czarnych, żeby droga istniała?'
+    answer: '16'
+    wrong: ['9', '15', '20']
+    explanation: 'Każda droga ma $5 + 5 - 1 = 9$ pól i tylko one muszą być białe: $25 - 9 = 16$.'
+
+  - id: algorithm-techniques-29
+    level: 2
+    question: 'Tablica P mówi, na które pola planszy da się dojść z lewego górnego rogu, idąc tylko w prawo lub w dół. Kiedy na białe pole ze środka planszy da się wejść?'
+    answer: 'gdy da się dojść na pole nad nim lub z lewej'
+    wrong: ['gdy da się dojść na pole nad nim i z lewej', 'gdy pola nad nim i z lewej są białe', 'gdy pole pod nim lub z prawej jest białe']
+    explanation: 'Wystarczy jedna droga, więc łączy je „lub”. Samo to, że sąsiednie pole jest białe, nie znaczy, że da się na nie dojść.'
+
+generators:
+  - id: algorithm-techniques-min-max
+    params: {k: [3, 40]}
+    compute: {n: 2*k, p: 2*(k - 1), w: 3*k - 2}
+    question: 'Szukasz naraz najmniejszej i największej liczby. Liczb jest <n>. Najpierw porównujesz je parami, a potem mniejsze między sobą i większe między sobą. Ile porównań wykonasz?'
+    answer: w
+    wrong: [4*k - 2, 2*k - 1, 3*k, 4*k, 3*k - 1, w - 1]
+    option: <value>
+    explanation: 'Pary to <k> porównań, a szukanie w dwóch grupach po <k> liczb to razem <p>. Suma to <w>.'
+
+  - id: algorithm-techniques-halving
+    params: {k: [2, 9]}
+    variants:
+      - {n: '15', w: '4'}
+      - {n: '31', w: '5'}
+      - {n: '63', w: '6'}
+      - {n: '127', w: '7'}
+      - {n: '255', w: '8'}
+      - {n: '511', w: '9'}
+      - {n: '1023', w: '10'}
+    compute: {m: n, a: k, b: k + n - 1, h: (n - 1)/2}
+    question: Zgadujesz liczbę całkowitą od <a> do <b>, zawsze wybierając środkową z możliwych. Po każdej próbie słyszysz „mniej”, „więcej” albo „trafione”. Ile prób na pewno wystarczy?
+    answer: w
+    wrong: [w + 1, w - 1, w + 2, h + 1, w - 2]
+    option: <value>
+    explanation: 'Możliwych liczb jest <m>. Każda nietrafiona próba zostawia mniej niż połowę, najpierw <h>. Po kolejnych podziałach zostaje jedna i zgadujesz ją w próbie numer <w>.'
+
+  - id: algorithm-techniques-greedy-coins
+    params: {a: [1, 5], r: [1, 3]}
+    compute: {k: 10*a + 5 + r, w: a + 1 + r, z: 5 + r}
+    question: Automat ma monety 10, 5 i 1. Zawsze wydaje największą monetę, która się mieści. Ile monet wyda dla kwoty <k>?
+    answer: w
+    wrong: [a + r, a + 5 + r, w + 1, a + 1, w + 2, w - 2]
+    option: <value>
+    explanation: 'Najpierw dziesiątki (sztuk: <a>), zostaje <z>. Potem jedna piątka i jedynki (sztuk: <r>). Razem <w>.'
+
+  - id: algorithm-techniques-greedy-tree
+    params: {r: [1, 5], y: [1, 5], k: [1, 3], p: [1, 4], j: [1, 3], e: [1, 4]}
+    variants:
+      - {m: '1'}
+      - {m: '-1'}
+    compute: {x: y + k, q: p + j, t: p + j + k + e, u: p + 1, w: r + x + q, b: r + y + t}
+    question: 'Idziesz z góry na dół i sumujesz liczby. Metoda zachłanna zawsze wybiera większą z dwóch liczb poniżej. Jaką sumę da?'
+    figure:
+      alt: 'Drzewo liczb. Na górze <r>. Pod nią <x> i <y>. Pod liczbą <x> są <p> i <q>, a pod liczbą <y> są <u> i <t>'
+      box: [0, 0.4, 10, 5.6]
+      draw:
+        - { line: [[4.53, 4.63], [2.97, 3.37]] }
+        - { line: [[5.47, 4.63], [7.03, 3.37]] }
+        - { line: [[2.17, 2.5], [1.53, 1.5]] }
+        - { line: [[2.83, 2.5], [3.47, 1.5]] }
+        - { line: [[7.17, 2.5], [6.53, 1.5]] }
+        - { line: [[7.83, 2.5], [8.47, 1.5]] }
+        - { circle: [5, 5, 0.6] }
+        - { circle: [2.5, 3, 0.6] }
+        - { circle: [7.5, 3, 0.6] }
+        - { circle: [1.2, 1, 0.6] }
+        - { circle: [3.8, 1, 0.6] }
+        - { circle: [6.2, 1, 0.6] }
+        - { circle: [8.8, 1, 0.6] }
+        - { text: [5, 5], is: '<r>' }
+        - { text: [5 - 2.5*m, 3], is: '<y>' }
+        - { text: [5 + 2.5*m, 3], is: '<x>' }
+        - { text: [5 - 3.8*m, 1], is: '<t>' }
+        - { text: [5 - 1.2*m, 1], is: '<u>' }
+        - { text: [5 + 1.2*m, 1], is: '<p>' }
+        - { text: [5 + 3.8*m, 1], is: '<q>' }
+    answer: w
+    wrong: [b, r + x + p, r + y + u, w - r, w + 1, w - 1, w + 2]
+    option: '<value>'
+    explanation: 'Droga zachłanna to <r> + <x> + <q> = <w>. Najlepsza jest inna: <r> + <y> + <t> = <b>, ale <y> odpada już na starcie.'

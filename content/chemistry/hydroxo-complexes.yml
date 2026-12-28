@@ -1,0 +1,235 @@
+title: Hydroksokompleksy
+description: Charakter amfoteryczny tlenków i wodorotlenków glinu, cynku i chromu.
+icon: 🎭
+requires: [salts]
+
+examples:
+  - title: Ładunek jonu kompleksowego
+    for: [hydroxo-complexes-03, hydroxo-complexes-23]
+    problem: 'Jon $Al^{3+}$ łączy się z czterema jonami $OH^-$. Jaki wzór ma powstały jon?'
+    steps:
+      - 'Dodajemy ładunki: $+3 + 4 \cdot (-1) = -1$.'
+      - 'Kompleks zapisujemy w nawiasie kwadratowym: $[Al(OH)_4]^-$.'
+      - 'Do zobojętnienia wystarczy jeden jon $Na^+$: $Na[Al(OH)_4]$.'
+    try:
+      problem: 'Jon $Zn^{2+}$ łączy się z czterema jonami $OH^-$. Jaki wzór ma sól sodowa tego kompleksu?'
+      steps:
+        - 'Ładunek jonu: $+2 + 4 \cdot (-1) = -2$, czyli $[Zn(OH)_4]^{2-}$.'
+        - 'Potrzebne są dwa jony $Na^+$, więc wzór to $\boxed{?}$'
+      answer: '$Na_2[Zn(OH)_4]$'
+      wrong: ['$Na[Zn(OH)_4]$', '$Na_4[Zn(OH)_4]$', '$Na_2[Zn(OH)_2]$']
+      explanation: 'Liczba jonów sodu musi zrównoważyć ładunek $-2$, a nie liczbę grup $OH$.'
+
+  - title: Osad, który znika
+    for: [hydroxo-complexes-04, hydroxo-complexes-19, hydroxo-complexes-precipitate-left, hydroxo-complexes-precipitate-plot]
+    problem: 'Do roztworu z 0,1 mol $AlCl_3$ dodano 0,35 mol $NaOH$. Ile osadu $Al(OH)_3$ zostało?'
+    steps:
+      - 'Strącanie: $Al^{3+} + 3OH^- \rightarrow Al(OH)_3$. Zużywa 0,3 mol $OH^-$ i daje 0,1 mol osadu.'
+      - 'Zostaje 0,05 mol $OH^-$, które rozpuszcza osad: $Al(OH)_3 + OH^- \rightarrow [Al(OH)_4]^-$.'
+      - 'Rozpuszcza się 0,05 mol osadu, więc zostaje $0{,}1 - 0{,}05 = 0{,}05$ mol.'
+    try:
+      problem: 'Do roztworu z 0,2 mol $AlCl_3$ dodano 0,65 mol $NaOH$. Ile osadu $Al(OH)_3$ zostało?'
+      steps:
+        - 'Na strącenie 0,2 mol osadu idzie 0,6 mol $OH^-$. Zostaje 0,05 mol.'
+        - 'Osadu zostaje $0{,}2 - 0{,}05 = \boxed{?}$ mol'
+      answer: 0,15 mol
+      wrong: ['0,05 mol', '0,20 mol', '0,25 mol']
+      explanation: 'Wynik 0,05 mol to osad, który się rozpuścił, a nie ten, który został.'
+
+tasks:
+  - id: hydroxo-complexes-01
+    level: 1
+    question: 'Do osadów $Zn(OH)_2$ i $Mg(OH)_2$ dodano nadmiar roztworu $NaOH$. Co się stało?'
+    answer: 'Zniknął tylko $Zn(OH)_2$'
+    wrong: ['Zniknął tylko $Mg(OH)_2$', 'Zniknęły oba osady', 'Oba osady zostały']
+    explanation: 'Wodorotlenek cynku jest amfoteryczny i tworzy rozpuszczalny hydroksokompleks. $Mg(OH)_2$ jest zasadowy.'
+
+  - id: hydroxo-complexes-02
+    level: 1
+    question: Który tlenek jest amfoteryczny?
+    answer: '$Al_2O_3$'
+    wrong: ['$MgO$', '$SO_3$', '$Na_2O$']
+    explanation: 'Reaguje z kwasami i z mocnymi zasadami. $MgO$ i $Na_2O$ są zasadowe, a $SO_3$ kwasowy.'
+
+  - id: hydroxo-complexes-03
+    level: 2
+    question: 'Co powstaje, gdy tlenek cynku rozpuszcza się w stężonym roztworze $NaOH$?'
+    answer: '$Na_2[Zn(OH)_4]$'
+    wrong: ['$Na[Zn(OH)_4]$', '$Na_2[Zn(OH)_6]$', '$Zn(OH)_2$']
+    explanation: '$ZnO + 2NaOH + H_2O \rightarrow Na_2[Zn(OH)_4]$. Cynk ma stopień utlenienia II, więc jon ma ładunek $2-$.'
+
+  - id: hydroxo-complexes-04
+    level: 1
+    question: 'Do roztworu $AlCl_3$ dodajesz po kropli roztwór $NaOH$ aż do nadmiaru. Co widzisz?'
+    answer: biały osad, który potem znika
+    wrong: ['biały osad, który już zostaje', 'niebieski osad, który już zostaje', brak zmian przez cały czas]
+    explanation: 'Najpierw strąca się $Al(OH)_3$. W nadmiarze zasady przechodzi w rozpuszczalny $Na[Al(OH)_4]$.'
+
+  - id: hydroxo-complexes-23
+    level: 2
+    question: 'Jon kompleksowy składa się z jonu $Al^{3+}$ i sześciu jonów $OH^-$. Jaki ma ładunek?'
+    answer: '$3-$'
+    wrong:
+      - '$3+$'
+      - '$6-$'
+      - '$9-$'
+    explanation: 'Dodajemy ładunki: $3 + 6 \cdot (-1) = -3$.'
+
+  - id: hydroxo-complexes-06
+    level: 2
+    question: 'Po dodaniu $NaOH$ powstał szarozielony osad, który w nadmiarze zasady rozpuścił się i dał zielony roztwór. Jaki kation był w próbce?'
+    answer: '$Cr^{3+}$'
+    wrong: ['$Fe^{2+}$', '$Cu^{2+}$', '$Al^{3+}$']
+    explanation: '$Cr(OH)_3$ jest amfoteryczny i daje zielony hydroksokompleks. $Fe(OH)_2$ też jest zielonkawy, ale w $NaOH$ się nie rozpuszcza.'
+
+  - id: hydroxo-complexes-07
+    level: 2
+    question: 'Które równanie pokazuje, że $Al(OH)_3$ zachowuje się jak zasada?'
+    answer: '$Al(OH)_3 + 3H^+ \rightarrow Al^{3+} + 3H_2O$'
+    wrong: ['$Al(OH)_3 + OH^- \rightarrow [Al(OH)_4]^-$', '$Al^{3+} + 3OH^- \rightarrow Al(OH)_3$', '$2Al(OH)_3 \rightarrow Al_2O_3 + 3H_2O$']
+    explanation: 'Zasada reaguje z kwasem, czyli z jonami $H^+$. Reakcja z $OH^-$ pokazuje charakter kwasowy.'
+
+  - id: hydroxo-complexes-08
+    level: 3
+    question: 'Do roztworu $Na[Al(OH)_4]$ powoli wkraplasz kwas solny. Która reakcja zachodzi najpierw?'
+    answer: '$[Al(OH)_4]^- + H^+ \rightarrow Al(OH)_3 + H_2O$'
+    wrong: ['$[Al(OH)_4]^- + 4H^+ \rightarrow Al^{3+} + 4H_2O$', '$Al(OH)_3 + 3H^+ \rightarrow Al^{3+} + 3H_2O$', '$Al^{3+} + 3OH^- \rightarrow Al(OH)_3$']
+    explanation: 'Przy małej ilości kwasu strąca się biały osad. Dopiero nadmiar kwasu go rozpuszcza i daje $Al^{3+}$.'
+
+  - id: hydroxo-complexes-09
+    level: 3
+    question: 'Do roztworu $Na[Al(OH)_4]$ wprowadzano $CO_2$ i powstał osad $Al(OH)_3$. Dlaczego nadmiar $CO_2$ go nie rozpuszcza?'
+    answer: 'Kwas węglowy jest na to za słaby'
+    wrong: ['$Al(OH)_3$ nie reaguje z żadnym kwasem', 'Osad reaguje tylko z mocną zasadą', '$CO_2$ jest tlenkiem zasadowym']
+    explanation: 'Kwas solny w nadmiarze rozpuściłby osad. Dlatego $CO_2$ to dobry sposób na wydzielenie $Al(OH)_3$ z roztworu.'
+
+  - id: hydroxo-complexes-10
+    level: 1
+    question: 'Dlaczego roztworu $NaOH$ nie wolno trzymać w pojemniku z aluminium?'
+    answer: Reaguje z glinem i powstaje wodór
+    wrong: [Reaguje z glinem i powstaje tlen, 'Glin wypiera z niego metaliczny sód', 'Glin zobojętnia roztwór jak kwas']
+    explanation: '$2Al + 2NaOH + 6H_2O \rightarrow 2Na[Al(OH)_4] + 3H_2$. Warstwa $Al_2O_3$ nie chroni, bo też jest amfoteryczna.'
+
+  - id: hydroxo-complexes-11
+    level: 3
+    question: 'Ile wodoru (warunki normalne, 22,4 dm³/mol) powstanie z 5,4 g glinu (27 g/mol) w nadmiarze $NaOH$? $2Al + 2NaOH + 6H_2O \rightarrow 2Na[Al(OH)_4] + 3H_2$'
+    answer: 6,72 dm³
+    wrong: ['4,48 dm³', '2,99 dm³', '13,44 dm³']
+    explanation: 'To 0,2 mol glinu, więc $0{,}2 \cdot \frac{3}{2} = 0{,}3$ mol wodoru. Wynik 4,48 pomija stosunek 2 : 3.'
+
+  - id: hydroxo-complexes-12
+    level: 2
+    question: 'Jaka liczba powinna stać przed $H_2O$? $Zn + 2NaOH + \boxed{?}H_2O \rightarrow Na_2[Zn(OH)_4] + H_2$'
+    answer: '2'
+    wrong: ['1', '3', '4']
+    explanation: 'W kompleksie są 4 grupy $OH$: dwie z $NaOH$ i dwie z wody. Pozostałe 2 atomy H z wody tworzą $H_2$.'
+
+  - id: hydroxo-complexes-13
+    level: 2
+    question: 'Do roztworu z jonami $Fe^{3+}$ i $Al^{3+}$ dodano nadmiar $NaOH$ i mieszaninę przesączono. Co zostało na sączku?'
+    answer: 'tylko $Fe(OH)_3$'
+    wrong: ['tylko $Al(OH)_3$', '$Fe(OH)_3$ i $Al(OH)_3$', '$Na[Al(OH)_4]$']
+    explanation: 'Glin przeszedł do roztworu jako $[Al(OH)_4]^-$. Tak oczyszcza się boksyt przy produkcji glinu.'
+
+  - id: hydroxo-complexes-14
+    level: 1
+    question: 'Jak nazywa się $K_2[Zn(OH)_4]$?'
+    answer: tetrahydroksocynkan potasu
+    wrong: [dihydroksocynkan potasu, heksahydroksocynkan potasu, wodorotlenek cynku i potasu]
+    explanation: 'Tetra to 4 grupy $OH$, a nie liczba jonów potasu. Cynk w anionie daje końcówkę cynkan.'
+
+  - id: hydroxo-complexes-15
+    level: 1
+    question: 'Ile wynosi liczba koordynacyjna cynku w jonie $[Zn(OH)_4]^{2-}$?'
+    answer: '4'
+    wrong: ['1', '2', '8']
+    explanation: 'Jon cynku otaczają 4 ligandy $OH^-$. Liczba 2 to jego stopień utlenienia.'
+
+  - id: hydroxo-complexes-16
+    level: 2
+    question: 'Chrom tworzy tlenki $CrO$, $Cr_2O_3$ i $CrO_3$. Jaki mają charakter, w tej kolejności?'
+    answer: zasadowy, amfoteryczny, kwasowy
+    wrong: ['kwasowy, amfoteryczny, zasadowy', 'zasadowy, zasadowy, amfoteryczny', 'amfoteryczny, zasadowy, kwasowy']
+    explanation: Im wyższy stopień utlenienia metalu, tym bardziej kwasowy jest jego tlenek.
+
+  - id: hydroxo-complexes-17
+    level: 2
+    question: 'Który wodorotlenek metalu z 2. grupy reaguje z roztworem $NaOH$?'
+    answer: '$Be(OH)_2$'
+    wrong: ['$Mg(OH)_2$', '$Ca(OH)_2$', '$Ba(OH)_2$']
+    explanation: 'Beryl jest wyjątkiem w swojej grupie: jego wodorotlenek jest amfoteryczny i daje $[Be(OH)_4]^{2-}$.'
+
+  - id: hydroxo-complexes-22
+    level: 3
+    question: 'Do roztworu z 0,1 mol $Na[Al(OH)_4]$ dodano 0,4 mol $HCl$. W jakiej postaci jest teraz glin?'
+    answer: 'jonów $Al^{3+}$'
+    wrong:
+      - 'osadu $Al(OH)_3$'
+      - 'jonów $[Al(OH)_4]^-$'
+      - 'osadu $Al_2O_3$'
+    explanation: 'Pierwsze 0,1 mol $H^+$ wytrąca $Al(OH)_3$, a kolejne 0,3 mol całkowicie rozpuszcza ten osad.'
+
+  - id: hydroxo-complexes-19
+    level: 2
+    question: 'Ile najmniej moli $NaOH$ trzeba dodać do roztworu z 0,1 mol $AlCl_3$, żeby powstały osad całkiem zniknął?'
+    answer: 0,4 mol
+    wrong: ['0,1 mol', '0,3 mol', '0,6 mol']
+    explanation: 'Trzy jony $OH^-$ strącają $Al(OH)_3$, a czwarty zmienia go w $[Al(OH)_4]^-$.'
+
+  - id: hydroxo-complexes-20
+    level: 3
+    question: 'Tlenek X rozpuszcza się w $HCl$ i w $NaOH$, tlenek Y tylko w $HCl$, a tlenek Z tylko w $NaOH$. Co to za tlenki, w kolejności X, Y, Z?'
+    answer: '$ZnO$, $CuO$, $SiO_2$'
+    wrong: ['$CuO$, $ZnO$, $SiO_2$', '$SiO_2$, $CuO$, $ZnO$', '$ZnO$, $SiO_2$, $CuO$']
+    explanation: 'X jest amfoteryczny, Y zasadowy, a Z kwasowy. $SiO_2$ reaguje ze stężonym, gorącym roztworem $NaOH$.'
+
+  - id: hydroxo-complexes-21
+    level: 3
+    question: 'Do roztworu z 0,1 mol jonów metalu dodawano $NaOH$. Jakie to jony?'
+    figure:
+      alt: 'Wykres ilości osadu od ilości dodanego NaOH. Osad rośnie od zera do największej ilości przy 0,3 mol, a potem maleje do zera przy 0,4 mol'
+      box: [0, 0, 0.6, 1.2]
+      ratio: 0.55
+      axes: ['mol NaOH', 'osad']
+      step: [0.1, 0]
+      draw:
+        - { line: [[0, 0], [0.3, 1], [0.4, 0], [0.6, 0]], tone: accent }
+    answer: '$Al^{3+}$'
+    wrong: ['$Zn^{2+}$', '$Fe^{3+}$', '$Mg^{2+}$']
+    explanation: 'Najwięcej osadu jest przy 3 mol $OH^-$ na mol jonów, a czwarty mol go rozpuszcza. Dla $Zn^{2+}$ szczyt byłby przy 0,2 mol, a pozostałe osady by nie zniknęły.'
+
+generators:
+  - id: hydroxo-complexes-precipitate-left
+    params: { r: [1, 6], d: [1, 6] }
+    compute: { a: r + d, b: 3*a + r, t: 3*a }
+    question: 'Do roztworu z **<a> mol** $AlCl_3$ dodano **<b> mol** $NaOH$. Ile moli osadu $Al(OH)_3$ zostało?'
+    answer: d
+    wrong: [a, r, a + r, d + 1, b]
+    option: <value> mol
+    explanation: 'Strącenie zużyło <t> mol $OH^-$. Pozostałe <r> mol rozpuściło tyle samo osadu, więc zostało $<a> - <r> = <d>$ mol.'
+
+  - id: hydroxo-complexes-hydrogen-from-aluminium
+    params: { k: [1, 20] }
+    compute: { n: 2*k, w: 3*k }
+    question: 'Ile moli wodoru powstanie z **<n> mol** glinu w nadmiarze roztworu $NaOH$? $2Al + 2NaOH + 6H_2O \rightarrow 2Na[Al(OH)_4] + 3H_2$'
+    answer: w
+    wrong: [2*k, 6*k, k, 4*k]
+    option: <value> mol
+    explanation: 'Z 2 mol glinu powstają 3 mol wodoru: $<n> : 2 \cdot 3 = <w>$.'
+
+  - id: hydroxo-complexes-precipitate-plot
+    params: { n: [1, 5] }
+    compute: { p: 3*n, k: 4*n }
+    question: 'Do roztworu $AlCl_3$ dodawano $NaOH$ i powstawał osad. Ile $AlCl_3$ było na początku?'
+    figure:
+      alt: 'Wykres ilości osadu od ilości dodanego NaOH. Osad jest największy przy <p> mmol i znika przy <k> mmol'
+      box: [0, 0, 24, 7]
+      ratio: 0.49
+      axes: ['mmol NaOH', 'osad']
+      step: [2, 0]
+      draw:
+        - { line: [[0, 0], [3*n, n], [4*n, 0], [24, 0]], tone: accent }
+    answer: n
+    wrong: [3*n, 4*n, n + 1, n + 2]
+    option: '<value> mmol'
+    explanation: 'Osadu $Al(OH)_3$ jest najwięcej przy <p> mmol $NaOH$, a na 1 mol jonów $Al^{3+}$ potrzeba 3 mol $OH^-$: $<p> : 3 = <n>$.'

@@ -1,0 +1,272 @@
+title: Aminy i peptydy
+description: Zasadowość amin, ładunek aminokwasów, sekwencje di- i tripeptydów.
+icon: 📿
+requires: [amines-amino-acids, acid-base-theory]
+
+examples:
+  - title: Ile peptydów można ułożyć
+    for: [amines-peptides-tripeptide-count]
+    problem: Ile różnych tripeptydów zbudujesz z glicyny, alaniny i seryny, jeśli każdego aminokwasu użyjesz raz?
+    steps:
+      - Kolejność ma znaczenie, bo jeden koniec łańcucha ma wolną grupę aminową, a drugi karboksylową.
+      - Na pierwsze miejsce są 3 możliwości, na drugie 2, a na trzecie 1.
+      - 'Razem $3 \cdot 2 \cdot 1 = 6$ tripeptydów.'
+    try:
+      problem: Ile różnych tripeptydów zbudujesz z glicyny i alaniny, jeśli aminokwasy mogą się powtarzać?
+      steps:
+        - Na każde z trzech miejsc są 2 możliwości.
+        - '$2 \cdot 2 \cdot 2 = \boxed{?}$'
+      answer: '8'
+      wrong: ['4', '6', '9']
+      explanation: 'Liczymy też tripeptydy z jednego rodzaju aminokwasu, np. Gly-Gly-Gly. Wynik 9 to pomylone $3^2$.'
+
+  - title: Ładunek aminokwasu a pH
+    for: [amines-peptides-15, amines-peptides-16, amines-peptides-17, amines-peptides-23]
+    problem: 'W jakiej postaci jest glicyna w roztworze o pH 1?'
+    steps:
+      - 'W środku skali glicyna jest jonem obojnaczym $^+H_3NCH_2COO^-$.'
+      - 'W kwasie jest dużo jonów $H^+$, więc grupa $COO^-$ przyjmuje proton.'
+      - 'Powstaje kation $^+H_3NCH_2COOH$.'
+    try:
+      problem: 'W jakiej postaci jest glicyna w roztworze o pH 13?'
+      steps:
+        - 'Jony $OH^-$ zabierają proton grupie $NH_3^+$.'
+        - 'Zostaje jon $\boxed{?}$'
+      answer: '$H_2NCH_2COO^-$'
+      wrong: ['$^+H_3NCH_2COO^-$', '$^+H_3NCH_2COOH$', '$H_2NCH_2COOH$']
+      explanation: 'W zasadzie aminokwas jest anionem. Cząsteczek bez ładunków w roztworze praktycznie nie ma.'
+
+tasks:
+  - id: amines-peptides-01
+    level: 1
+    question: 'Która amina o wzorze $C_3H_9N$ jest trzeciorzędowa?'
+    answer: '$(CH_3)_3N$'
+    wrong: ['$CH_3CH_2NHCH_3$', '$CH_3CH_2CH_2NH_2$', '$CH_3CH(NH_2)CH_3$']
+    explanation: 'Rzędowość aminy to liczba grup węglowodorowych przy azocie, a nie rzędowość atomu węgla.'
+
+  - id: amines-peptides-02
+    level: 2
+    question: 'Uszereguj związki od najsłabszej do najmocniejszej zasady: $NH_3$, $CH_3NH_2$, $C_6H_5NH_2$'
+    answer: '$C_6H_5NH_2 < NH_3 < CH_3NH_2$'
+    wrong: ['$NH_3 < CH_3NH_2 < C_6H_5NH_2$', '$CH_3NH_2 < NH_3 < C_6H_5NH_2$', '$C_6H_5NH_2 < CH_3NH_2 < NH_3$']
+    explanation: 'Grupa metylowa zwiększa gęstość elektronową na azocie, a pierścień ją zmniejsza.'
+
+  - id: amines-peptides-03
+    level: 2
+    question: Dlaczego anilina jest dużo słabszą zasadą niż metyloamina?
+    answer: Pierścień częściowo wciąga wolną parę azotu
+    wrong: [Azot w anilinie nie ma wolnej pary, 'Pierścień przekazuje azotowi swoje elektrony', 'Azot w anilinie ma ładunek dodatni']
+    explanation: 'Wolna para azotu nakłada się z elektronami $\pi$ pierścienia, więc trudniej przyłącza proton.'
+
+  - id: amines-peptides-04
+    level: 1
+    question: 'Masz roztwór chlorku metyloamoniowego $CH_3NH_3Cl$. Co dodasz, żeby uwolnić metyloaminę?'
+    answer: '$NaOH$'
+    wrong: ['$HCl$', '$NaCl$', '$CO_2$']
+    explanation: 'Mocniejsza zasada zabiera proton: $CH_3NH_3^+ + OH^- \rightarrow CH_3NH_2 + H_2O$. Kwas by tylko utrwalił sól.'
+
+  - id: amines-peptides-05
+    level: 3
+    question: 'Stałe $K_b$: metyloamina $4 \cdot 10^{-4}$, amoniak $2 \cdot 10^{-5}$, anilina $4 \cdot 10^{-10}$. Który roztwór soli o stężeniu 0,1 mol/dm³ ma najniższe pH?'
+    answer: '$C_6H_5NH_3Cl$'
+    wrong: ['$CH_3NH_3Cl$', '$NH_4Cl$', wszystkie mają równe pH]
+    explanation: 'Im słabsza zasada, tym mocniejszy sprzężony z nią kwas. Najsłabszą zasadą jest anilina.'
+
+  - id: amines-peptides-06
+    level: 2
+    question: Zmieszano w temperaturze pokojowej kwas etanowy i metyloaminę. Co powstało?
+    answer: 'sól $CH_3COO^-\,CH_3NH_3^+$'
+    wrong: ['amid $CH_3CONHCH_3$', 'ester $CH_3COOCH_3$', 'aminokwas $H_2NCH_2COOH$']
+    explanation: 'Na zimno kwas po prostu oddaje proton aminie. Amid powstaje dopiero po mocnym ogrzaniu i oderwaniu wody.'
+
+  - id: amines-peptides-07
+    level: 2
+    question: 'Etanoamid $CH_3CONH_2$ ogrzano z roztworem $NaOH$. Co powstało?'
+    answer: '$CH_3COONa$ i $NH_3$'
+    wrong: ['$CH_3COOH$ i $NH_3$', '$CH_3CH_2ONa$ i $NH_3$', '$CH_3NH_2$ i $NaHCO_3$']
+    explanation: 'Pęka wiązanie między C i N. W zasadzie zamiast kwasu powstaje jego sól, a amoniak się ulatnia.'
+
+  - id: amines-peptides-08
+    level: 1
+    question: 'Który aminokwas w tripeptydzie Ala-Ser-Gly ma wolną grupę $NH_2$ przy atomie węgla $\alpha$?'
+    answer: alanina
+    wrong: [seryna, glicyna, alanina i glicyna]
+    explanation: 'Zapis zaczynamy od końca z wolną grupą aminową. Glicyna ma na drugim końcu wolną grupę $COOH$.'
+
+  - id: amines-peptides-24
+    level: 2
+    question: 'Amidy, np. $CH_3CONH_2$, są dużo słabszymi zasadami niż aminy. Dlaczego?'
+    answer: 'Grupa $CO$ osłabia dostępność wolnej pary azotu'
+    wrong:
+      - 'Azot w amidach nie ma wolnej pary elektronowej'
+      - 'Grupa $CO$ łatwo oddaje proton cząsteczce wody'
+      - 'Azot w amidach nie łączy się z atomami wodoru'
+    explanation: 'Wolna para azotu jest częściowo przesunięta w stronę grupy $CO$, więc trudniej przyłącza proton.'
+
+  - id: amines-peptides-10
+    level: 2
+    question: 'Który wzór przedstawia dipeptyd Ala-Gly? Alanina: $H_2NCH(CH_3)COOH$, glicyna: $H_2NCH_2COOH$.'
+    answer: '$H_2NCH(CH_3)CONHCH_2COOH$'
+    wrong: ['$H_2NCH_2CONHCH(CH_3)COOH$', '$H_2NCH(CH_3)COOCH_2NH_2$', '$H_2NCH_2COCH(CH_3)NHCOOH$']
+    explanation: 'Alanina jest pierwsza, więc to ona ma wolną grupę $NH_2$. Pierwszy błędny wzór to Gly-Ala.'
+
+  - id: amines-peptides-11
+    level: 2
+    question: 'Tripeptyd z alaniny, glicyny i seryny częściowo zhydrolizowano. Wśród produktów były dipeptydy Ser-Gly i Gly-Ala. Jaka była sekwencja?'
+    answer: Ser-Gly-Ala
+    wrong: [Gly-Ala-Ser, Ala-Gly-Ser, Gly-Ser-Ala]
+    explanation: 'Glicyna występuje w obu fragmentach, więc leży pośrodku: po serynie i przed alaniną.'
+
+  - id: amines-peptides-12
+    level: 3
+    question: 'Tetrapeptyd z czterech różnych aminokwasów dał po częściowej hydrolizie: Ala-Gly, Val-Ala i Gly-Ser. Jaka była sekwencja?'
+    answer: Val-Ala-Gly-Ser
+    wrong: [Ala-Gly-Ser-Val, Gly-Ser-Val-Ala, Val-Ala-Ser-Gly]
+    explanation: 'Fragmenty nakładają się na siebie: Val-Ala, potem Ala-Gly, potem Gly-Ser.'
+
+  - id: amines-peptides-13
+    level: 2
+    question: 'Próba biuretowa wymaga co najmniej dwóch wiązań peptydowych w cząsteczce. Co da fioletową barwę z $NaOH$ i $CuSO_4$?'
+    answer: Gly-Ala-Gly
+    wrong: [Gly-Ala, glicyna, alanina]
+    explanation: 'Tripeptyd ma dwa wiązania peptydowe, dipeptyd tylko jedno, a aminokwas żadnego.'
+
+  - id: amines-peptides-14
+    level: 1
+    question: Który aminokwas nie ma enancjomerów?
+    answer: '$H_2NCH_2COOH$'
+    wrong: ['$H_2NCH(CH_3)COOH$', '$H_2NCH(CH_2OH)COOH$', '$H_2NCH(CH_2SH)COOH$']
+    explanation: 'W glicynie atom węgla $\alpha$ ma dwa atomy H, więc nie jest asymetryczny.'
+
+  - id: amines-peptides-15
+    level: 3
+    question: 'Kwas asparaginowy $HOOCCH_2CH(NH_2)COOH$ rozpuszczono w roztworze o pH 13. Jaki ładunek ma jego jon?'
+    answer: '$2-$'
+    wrong: ['$1-$', '$1+$', '$0$']
+    explanation: 'W mocnej zasadzie obie grupy $COOH$ tracą protony, a grupa $NH_2$ pozostaje bez ładunku.'
+
+  - id: amines-peptides-16
+    level: 2
+    question: 'Jaki odczyn ma wodny roztwór lizyny $H_2N(CH_2)_4CH(NH_2)COOH$?'
+    answer: 'zasadowy, bo ma dwie grupy $NH_2$'
+    wrong: ['kwasowy, bo ma grupę $COOH$', 'obojętny, jak każdy aminokwas', 'obojętny, bo ma i $NH_2$, i $COOH$']
+    explanation: 'Grup aminowych jest więcej niż karboksylowych, więc przyłączają protony z wody. Kwas asparaginowy, z dwiema grupami $COOH$, dałby odczyn kwasowy.'
+
+  - id: amines-peptides-17
+    level: 2
+    question: 'Dipeptyd Gly-Ala całkowicie zhydrolizowano w nadmiarze kwasu solnego. W jakiej postaci są aminokwasy?'
+    answer: 'kationów z grupą $NH_3^+$'
+    wrong: ['anionów z grupą $COO^-$', 'jonów obojnaczych', 'cząsteczek bez ładunku']
+    explanation: 'W kwasie protonowana jest każda grupa aminowa. Aniony powstałyby przy hydrolizie w $NaOH$.'
+
+  - id: amines-peptides-18
+    level: 3
+    question: 'Ile moli $NaOH$ zużyje całkowita hydroliza zasadowa 1 mol tripeptydu Gly-Ala-Gly?'
+    answer: 3 mol
+    wrong: ['1 mol', '2 mol', '4 mol']
+    explanation: 'Powstają 3 mole soli aminokwasów, a każda ma jedną grupę $COO^-$. Wynik 2 liczy tylko wiązania peptydowe i pomija końcową grupę $COOH$.'
+
+  - id: amines-peptides-19
+    level: 1
+    question: 'W projekcji Fischera grupa $COOH$ alaniny jest na górze, a $CH_3$ na dole. Gdzie jest grupa $NH_2$ w L-alaninie?'
+    answer: po lewej stronie
+    wrong: [po prawej stronie, na górze wzoru, w dowolnym miejscu]
+    explanation: 'L oznacza grupę $NH_2$ po lewej, a D po prawej. Białka są zbudowane z L-aminokwasów.'
+
+  - id: amines-peptides-20
+    level: 3
+    question: Jak z benzenu otrzymać anilinę w dwóch etapach?
+    answer: 'nitrowanie, potem redukcja'
+    wrong: ['nitrowanie, potem hydroliza', 'redukcja, potem nitrowanie', 'chlorowanie, potem utlenianie']
+    explanation: 'Najpierw powstaje nitrobenzen, a wodór z reakcji metalu z kwasem redukuje grupę $NO_2$ do $NH_2$.'
+
+  - id: amines-peptides-21
+    level: 2
+    question: 'Jaki aminokwas przedstawia ta projekcja Fischera?'
+    figure:
+      alt: 'Projekcja Fischera: u góry COOH, z lewej H2N, z prawej H, u dołu CH2OH'
+      box: [0, 0, 300, 95]
+      draw:
+        - { line: [[145, 75], [145, 48]] }
+        - { line: [[113.5, 48], [145, 48]] }
+        - { line: [[145, 48], [176.5, 48]] }
+        - { line: [[145, 48], [145, 20]] }
+        - { text: [161.5, 85], is: 'COOH' }
+        - { text: [96.5, 48], is: 'H₂N' }
+        - { text: [185, 48], is: 'H' }
+        - { text: [164.5, 10], is: 'CH₂OH' }
+    answer: 'L-seryna'
+    wrong: ['D-seryna', 'L-alanina', 'D-alanina']
+    explanation: 'Grupa $NH_2$ po lewej, gdy $COOH$ jest na górze, oznacza szereg L. Alanina miałaby na dole $CH_3$, a nie $CH_2OH$.'
+
+  - id: amines-peptides-22
+    level: 2
+    question: 'Jaka jest sekwencja tego peptydu? Boczne grupy: Ser $CH_2OH$, Ala $CH_3$, Gly tylko H.'
+    figure:
+      alt: 'Łańcuch od lewej: H2N, CH z grupą CH2OH, CO, NH, CH z grupą CH3, CO, NH, CH2, COOH'
+      box: [0, 0, 300, 128]
+      draw:
+        - { line: [[18.1, 53.8], [34.2, 71.4]] }
+        - { line: [[51.8, 71.4], [67.9, 53.8]] }
+        - { line: [[84.1, 53.8], [100.2, 71.4]] }
+        - { line: [[117.8, 71.4], [133.2, 54.6]] }
+        - { line: [[150.8, 54.6], [166.9, 72.2]] }
+        - { line: [[183.1, 72.2], [199.2, 54.6]] }
+        - { line: [[216.8, 54.6], [232.2, 71.4]] }
+        - { line: [[249.8, 71.4], [265.9, 53.8]] }
+        - { line: [[43, 91], [43, 112]] }
+        - { line: [[78.8, 35], [78.8, 16]] }
+        - { line: [[73.2, 35], [73.2, 16]] }
+        - { line: [[142, 35], [142, 16]] }
+        - { line: [[172.2, 91], [172.2, 112]] }
+        - { line: [[177.8, 91], [177.8, 112]] }
+        - { text: [1.5, 45], is: 'H₂N' }
+        - { text: [43, 81], is: 'CH' }
+        - { text: [76, 45], is: 'C' }
+        - { text: [109, 81], is: 'NH' }
+        - { text: [142, 45], is: 'CH' }
+        - { text: [175, 81], is: 'C' }
+        - { text: [208, 45], is: 'NH' }
+        - { text: [241, 81], is: 'CH₂' }
+        - { text: [290.5, 45], is: 'COOH' }
+        - { text: [62.5, 122], is: 'CH₂OH' }
+        - { text: [76, 6], is: 'O' }
+        - { text: [142, 6], is: 'CH₃' }
+        - { text: [175, 122], is: 'O' }
+    answer: 'Ser-Ala-Gly'
+    wrong: ['Gly-Ala-Ser', 'Ala-Ser-Gly', 'Ser-Gly-Ala']
+    explanation: 'Czytasz od końca z wolną grupą $NH_2$ do końca z $COOH$. Od drugiej strony wyszłoby błędnie Gly-Ala-Ser.'
+
+  - id: amines-peptides-23
+    level: 3
+    question: 'Do 1 mol chlorowodorku glicyny dodawano $NaOH$. Jaki jest punkt izoelektryczny glicyny?'
+    figure:
+      alt: 'Krzywa miareczkowania o dwóch skokach. Płaskie odcinki leżą przy pH 2,4 i 9,8. Pierwszy skok jest przy 1 mol zasady, w połowie ma pH 6,1, a drugi, mniejszy, przy 2 mol i pH 11,5'
+      box: [0, 0, 2.5, 14]
+      ratio: 0.58
+      axes: ['mol NaOH', 'pH']
+      step: [0.5, 2]
+      draw:
+        - { line: [[0, 1.4], [0.1, 1.6], [0.25, 1.9], [0.5, 2.4], [0.75, 2.9], [0.9, 3.4], [0.96, 3.9], [1, 6.1], [1.04, 8.3], [1.1, 8.8], [1.25, 9.3], [1.5, 9.8], [1.75, 10.3], [1.9, 10.8], [2, 11.5], [2.1, 11.9], [2.5, 12.4]], tone: accent }
+    answer: 'około 6,1'
+    wrong: ['około 2,4', 'około 9,8', 'około 11,5']
+    explanation: 'Po dodaniu 1 mol zasady prawie cała glicyna jest jonem obojnaczym. To także średnia z 2,4 i 9,8.'
+
+generators:
+  - id: amines-peptides-tripeptide-count
+    params: { n: [2, 9] }
+    compute: { w: n*n*n }
+    question: 'Masz aminokwasy w liczbie rodzajów: **<n>**. Ile różnych tripeptydów o prostym łańcuchu zbudujesz, jeśli aminokwasy mogą się powtarzać?'
+    answer: w
+    wrong: [3*n, n*n, w - n, n + 3, 2*n*n]
+    option: '<value>'
+    explanation: 'Na każde z trzech miejsc jest <n> możliwości: $<n> \cdot <n> \cdot <n> = <w>$.'
+
+  - id: amines-peptides-mass
+    params: { a: [1, 5], b: [2, 5] }
+    compute: { s: 75*a + 89*b, m: a + b, q: a + b - 1, w: 75*a + 89*b - 18*(a + b - 1) }
+    question: 'Peptyd o prostym łańcuchu powstał z glicyny (75 u, sztuk: **<a>**) i alaniny (89 u, sztuk: **<b>**). Jaką ma masę cząsteczkową? Masa wody: 18 u.'
+    answer: w
+    wrong: [s, s - 18, w - 18]
+    option: <value> u
+    explanation: 'Aminokwasów jest <m>, więc wiązań peptydowych <q>. Przy każdym odchodzi woda: $<s> - <q> \cdot 18 = <w>$ u.'

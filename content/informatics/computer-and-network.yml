@@ -1,0 +1,341 @@
+title: Komputer i sieć
+description: Urządzenia, pliki, foldery, wyszukiwanie i dobór programu do zadania.
+icon: 🖥️
+
+examples:
+  - title: Ile plików się zmieści
+    for: [files-on-card]
+    problem: Na karcie jest 200 MB wolnego miejsca. Jedno zdjęcie zajmuje 4 MB. Ile takich zdjęć się zmieści?
+    steps:
+      - Sprawdzamy, ile razy 4 MB mieści się w 200 MB.
+      - 'Dzielimy: $200 : 4 = 50$ zdjęć.'
+    try:
+      problem: Na pendrivie jest 240 MB wolnego miejsca. Jedna piosenka zajmuje 6 MB. Ile piosenek się zmieści?
+      steps:
+        - Dzielimy wolne miejsce przez rozmiar jednego pliku.
+        - '$240 : 6 = \boxed{?}$'
+      answer: '40'
+      wrong:
+        - '4'
+        - '234'
+        - '246'
+      explanation: Każda piosenka zabiera 6 MB, a 40 · 6 = 240.
+
+tasks:
+  - id: computer-and-network-01
+    level: 1
+    question: Które urządzenie wprowadza dane do komputera?
+    answer: mikrofon
+    wrong:
+      - głośnik
+      - drukarka
+      - projektor
+    explanation: Mikrofon zamienia dźwięk na dane. Pozostałe urządzenia pokazują lub odtwarzają wyniki.
+
+  - id: computer-and-network-02
+    level: 1
+    question: Masz rysunek na kartce i chcesz go mieć w komputerze. Czego użyjesz?
+    answer: skanera
+    wrong:
+      - drukarki
+      - monitora
+      - projektora
+    explanation: Skaner zamienia papier na plik. Drukarka działa w drugą stronę.
+
+  - id: computer-and-network-03
+    level: 2
+    question: Które urządzenie jednocześnie pokazuje wyniki i przyjmuje polecenia?
+    answer: ekran dotykowy
+    wrong:
+      - klawiatura
+      - skaner
+      - głośnik
+    explanation: Ekran dotykowy wyświetla obraz i odbiera dotyk. Klawiatura i skaner tylko wprowadzają dane, a głośnik tylko je odtwarza.
+
+  - id: computer-and-network-04
+    level: 1
+    question: Który plik jest zdjęciem?
+    answer: wakacje.jpg
+    wrong:
+      - wakacje.mp3
+      - wakacje.txt
+      - wakacje.mp4
+    explanation: Rozszerzenie JPG oznacza obraz, MP3 dźwięk, TXT tekst, a MP4 film.
+
+  - id: computer-and-network-05
+    level: 1
+    question: Masz 200 zdjęć z 4 wycieczek. Jak je ułożyć, żeby łatwo znaleźć te z gór?
+    answer: osobny folder dla każdej wycieczki
+    wrong:
+      - jeden folder na wszystkie zdjęcia
+      - osobny folder dla każdego zdjęcia
+      - wszystkie zdjęcia razem na pulpicie
+    explanation: Folder o nazwie wycieczki od razu prowadzi do właściwych zdjęć. Dwieście folderów to taki sam bałagan jak jeden.
+
+  - id: computer-and-network-06
+    level: 2
+    question: Po której nazwie za rok od razu poznasz, co jest w pliku?
+    answer: biologia-liscie-klasa5.docx
+    wrong:
+      - praca-nowa-ostateczna-wersja2.docx
+      - dokument.docx
+      - zadanie-do-szkoly-na-jutro.docx
+    explanation: Dobra nazwa mówi, czego dotyczy plik. „Jutro” i „nowa” po roku nic nie znaczą.
+
+  - id: computer-and-network-07
+    level: 2
+    question: Wycinasz plik z pulpitu i wklejasz go do folderu Szkoła. Gdzie jest teraz?
+    answer: tylko w folderze Szkoła
+    wrong:
+      - tylko na pulpicie
+      - na pulpicie i w folderze Szkoła
+      - tylko w schowku
+    explanation: Wycięcie i wklejenie przenosi plik. Na pulpicie zostałby po kopiowaniu.
+
+  - id: computer-and-network-08
+    level: 2
+    question: Kopiujesz plik do innego folderu i zmieniasz kopię. Co dzieje się z oryginałem?
+    answer: nie zmienia się
+    wrong:
+      - zmienia się tak samo
+      - zostaje usunięty
+      - staje się skrótem do kopii
+    explanation: Kopia to osobny plik. Dlatego przed dużymi zmianami warto ją zrobić.
+
+  - id: computer-and-network-09
+    level: 1
+    question: Chcesz wiedzieć, ile waży słoń afrykański. Co wpiszesz w wyszukiwarkę?
+    answer: słoń afrykański masa
+    wrong:
+      - słoń
+      - zwierzęta Afryki
+      - ile waży
+    explanation: Najlepiej działa kilka konkretnych słów. Samo „słoń” albo „ile waży” daje zbyt ogólne wyniki.
+
+  - id: computer-and-network-10
+    level: 2
+    question: Wpisujesz „zamek” i widzisz zamki do kurtek, a szukasz budowli w Malborku. Co zrobisz?
+    answer: dopiszesz słowo Malbork
+    wrong:
+      - wpiszesz „zamki”
+      - otworzysz pierwszy wynik
+      - przejdziesz na dalsze strony wyników
+    explanation: Słowo „zamek” ma kilka znaczeń. Dodatkowe słowo mówi wyszukiwarce, o które chodzi.
+
+  - id: computer-and-network-11
+    level: 3
+    question: Wpisujesz w wyszukiwarkę zdanie w cudzysłowie. Jakich stron szukasz?
+    answer: z dokładnie takim zdaniem
+    wrong:
+      - z dowolnym słowem z tego zdania
+      - bez słów z tego zdania
+      - z cytatami dowolnych autorów
+    explanation: Cudzysłów wymaga tych samych słów w tej samej kolejności. Przydaje się przy szukaniu tytułu lub cytatu.
+
+  - id: computer-and-network-12
+    level: 2
+    question: Jedna strona się nie otwiera, a wszystkie inne działają. Jaka jest najbardziej prawdopodobna przyczyna?
+    answer: awaria tej jednej strony
+    wrong:
+      - wyłączony router
+      - brak Internetu
+      - popsuta karta sieciowa
+    explanation: Przy wyłączonym routerze lub braku Internetu nie działałaby żadna strona.
+
+  - id: computer-and-network-13
+    level: 1
+    question: Klasa mierzyła temperaturę przez miesiąc i chce zrobić z liczb wykres. Który program wybrać?
+    answer: arkusz kalkulacyjny
+    wrong:
+      - edytor grafiki
+      - edytor tekstu
+      - przeglądarkę internetową
+    explanation: Arkusz przechowuje liczby w tabeli i sam rysuje z nich wykres.
+
+  - id: computer-and-network-14
+    level: 2
+    question: Zapisujesz w edytorze przepis, w którym ważna jest kolejność kroków. Czego użyjesz?
+    answer: listy numerowanej
+    wrong:
+      - listy punktowanej
+      - nagłówków
+      - wyśrodkowania tekstu
+    explanation: Numery pokazują kolejność i same się poprawiają, gdy dodasz krok w środku.
+
+  - id: computer-and-network-15
+    level: 2
+    question: Mówisz przed klasą o pandach. Który slajd najlepiej ci pomoże?
+    answer: duże zdjęcie pandy i kilka krótkich haseł
+    wrong:
+      - cały tekst, który odczytasz na głos
+      - dziesięć małych zdjęć bez podpisów
+      - długi opis zapisany drobnym drukiem
+    explanation: Slajd ma wspierać mówienie. Przy długim tekście klasa czyta zamiast słuchać.
+
+  - id: computer-and-network-16
+    level: 2
+    question: Na zdjęciu po bokach widać niepotrzebne tło. Którego narzędzia użyjesz, żeby się go pozbyć?
+    answer: kadrowania
+    wrong:
+      - skalowania
+      - obracania
+      - rozjaśniania
+    explanation: Kadrowanie odcina brzegi. Skalowanie zmniejszyłoby całe zdjęcie razem z tłem.
+
+  - id: computer-and-network-17
+    level: 2
+    question: W komórkach A1, A2 i A3 są liczby 4, 5 i 6. W A4 wpisujesz =A1+A3. Co zobaczysz w A4?
+    answer: '10'
+    wrong:
+      - '15'
+      - '9'
+      - 4+6
+    explanation: Formuła bierze tylko A1 i A3, więc 4 + 6 = 10. Liczby z A2 w niej nie ma.
+
+  - id: computer-and-network-18
+    level: 3
+    question: W A1 jest 7, w A2 jest 3, a w B1 formuła =A1+A2. Zmieniasz A1 na 12. Co pokaże B1?
+    answer: '15'
+    wrong:
+      - '10'
+      - '22'
+      - '19'
+    explanation: 'Arkusz sam przelicza formułę po każdej zmianie: 12 + 3 = 15.'
+
+  - id: computer-and-network-19
+    level: 2
+    question: Po co przed wyjęciem pendrive’a wybrać „bezpieczne usuwanie”?
+    answer: Zapis plików mógł się jeszcze nie skończyć
+    wrong:
+      - Pliki muszą się najpierw skopiować
+      - Pendrive musi się najpierw wyczyścić
+      - Pendrive mógł się jeszcze nie naładować
+    explanation: Komputer czasem kończy zapis z opóźnieniem. Zbyt szybkie wyjęcie może uszkodzić plik.
+
+  - id: computer-and-network-20
+    level: 3
+    question: Na dysku brakuje miejsca. Usunięcie czego zwolni go najwięcej?
+    answer: jednego godzinnego filmu
+    wrong:
+      - stu krótkich plików tekstowych
+      - dziesięciu zdjęć z telefonu
+      - trzech piosenek w MP3
+    explanation: Film to tysiące obrazów i dźwięk, więc zajmuje setki megabajtów lub więcej. Liczy się rozmiar plików, a nie ich liczba.
+
+  - id: computer-and-network-21
+    level: 3
+    question: Duży plik trafił z dysku do kosza, ale wolnego miejsca nie przybyło. Dlaczego?
+    answer: Plik w koszu nadal zajmuje dysk
+    wrong:
+      - Plik przeniósł się do pamięci RAM
+      - Kosz trzyma pliki w Internecie
+      - Miejsce wraca dopiero po tygodniu
+    explanation: Kosz to miejsce na tym samym dysku. Miejsce zwolni się po jego opróżnieniu.
+
+  - id: computer-and-network-22
+    level: 3
+    question: Tekst nie był nigdzie zapisany, gdy zabrakło prądu i komputer się wyłączył. Co się z nim stało?
+    answer: Zniknął, bo był tylko w pamięci RAM
+    wrong:
+      - Został na dysku jako ostatnia wersja
+      - Został w pamięci RAM do włączenia
+      - Trafił do kosza, skąd można go odzyskać
+    explanation: Pamięć RAM traci dane bez prądu. Dysk przechowuje tylko to, co zostało zapisane.
+
+  - id: computer-and-network-23
+    level: 1
+    question: Czy dysk przechowuje pliki także po wyłączeniu komputera?
+    answer: true
+    explanation: Dysk pamięta dane bez prądu. Inaczej działa pamięć RAM, która po wyłączeniu jest pusta.
+
+  - id: computer-and-network-24
+    level: 1
+    question: Czy przeglądarka i Internet to to samo?
+    answer: false
+    explanation: Internet to sieć połączonych urządzeń, a przeglądarka to program do oglądania stron.
+
+  - id: computer-and-network-25
+    level: 2
+    question: 'Kasujesz folder Szkoła. Ile plików zniknie razem z nim?'
+    figure:
+      alt: 'Drzewo folderów. W folderze Dokumenty są foldery Szkoła i Gry. W folderze Szkoła: plik plan.docx i folder Biologia, a w nim pliki liście.jpg i notatki.docx. W folderze Gry: plik wyniki.txt'
+      box: [0, 0, 10, 7.4]
+      draw:
+        - { text: [1.34, 6.86], is: Dokumenty }
+        - { line: [[0.45, 6.48], [0.45, 5.94], [1.08, 5.94]], tone: muted }
+        - { text: [2.04, 5.94], is: Szkoła }
+        - { line: [[1.55, 5.56], [1.55, 5.02], [2.18, 5.02]], tone: muted }
+        - { text: [3.54, 5.02], is: plan.docx }
+        - { line: [[1.55, 5.56], [1.55, 4.1], [2.18, 4.1]], tone: muted }
+        - { text: [3.41, 4.1], is: Biologia }
+        - { line: [[2.65, 3.72], [2.65, 3.18], [3.28, 3.18]], tone: muted }
+        - { text: [4.78, 3.18], is: liście.jpg }
+        - { line: [[2.65, 3.72], [2.65, 2.26], [3.28, 2.26]], tone: muted }
+        - { text: [5.04, 2.26], is: notatki.docx }
+        - { line: [[0.45, 6.48], [0.45, 1.34], [1.08, 1.34]], tone: muted }
+        - { text: [1.65, 1.34], is: Gry }
+        - { line: [[1.55, 0.96], [1.55, 0.42], [2.18, 0.42]], tone: muted }
+        - { text: [3.68, 0.42], is: wyniki.txt }
+    answer: '3'
+    wrong: ['1', '2', '4']
+    explanation: 'Znika też wszystko, co jest głębiej. W folderze Szkoła leży 1 plik, a w folderze Biologia, który jest w środku, jeszcze 2.'
+
+  - id: computer-and-network-26
+    level: 2
+    question: 'Na dysku brakuje 30 GB na nową grę. Chcesz skasować jeden folder, i to taki, żeby stracić jak najmniej danych. Który wybierzesz?'
+    figure:
+      alt: 'Diagram słupkowy zajętego miejsca w GB: zdjęcia 20, filmy 60, gry 40, muzyka 10'
+      box: [0, 0, 4, 70]
+      ratio: 0.6
+      axes: ['', GB]
+      step: [1, 10]
+      draw:
+        - { bars: { zdjęcia: 20, filmy: 60, gry: 40, muzyka: 10 }, tone: accent }
+    answer: gry
+    wrong: [filmy, zdjęcia, muzyka]
+    explanation: 'Wystarczą foldery, które mają co najmniej 30 GB: filmy i gry. Mniejszy z nich to gry, 40 GB.'
+
+generators:
+  - id: files-on-card
+    params: {s: [2, 9], n: [5, 40]}
+    compute: {f: s*n}
+    question: Na karcie jest <f> MB wolnego miejsca. Jedno zdjęcie zajmuje <s> MB. Ile takich zdjęć się zmieści?
+    answer: n
+    wrong: [f - s, f + s, n + s, n + 10, n*2, n - 1]
+    option: <value>
+    explanation: 'Dzielimy wolne miejsce przez rozmiar zdjęcia: <f> : <s> = <n>.'
+
+  - id: files-in-folders
+    params: {a: [2, 8], b: [3, 12], c: [2, 9]}
+    compute: {p: a*b, w: a*b + c}
+    question: 'W folderze Szkoła są podfoldery (liczba: <a>). W każdym podfolderze są pliki (liczba: <b>). Obok podfolderów leżą jeszcze pliki (liczba: <c>). Ile plików jest razem?'
+    answer: w
+    wrong: [a + b + c, a*b, a*c + b, a*b + c + a, w + b, w - 1]
+    option: <value>
+    explanation: W podfolderach jest <a> · <b> = <p> plików, a obok nich jeszcze <c>, więc razem <w>. Podfolderów nie liczymy jako plików.
+
+  - id: computer-and-network-cells
+    params: {a: [2, 12], b: [2, 12], c: [2, 12], d: [2, 12]}
+    compute: {w: b + c}
+    question: 'W komórce C3 wpisujesz =B1+A2. Jaka liczba pojawi się w miejscu znaku zapytania?'
+    figure:
+      alt: 'Arkusz z liczbami. A1: <a>, B1: <b>, A2: <c>, B2: <d>. W C3 jest znak zapytania'
+      box: [0, 0, 8.2, 4.1]
+      draw:
+        - { line: [[1, 0], [8.2, 0], [8.2, 1.1], [1, 1.1], [1, 2.2], [8.2, 2.2], [8.2, 3.3], [1, 3.3]], tone: muted }
+        - { line: [[1, 0], [1, 3.3], [3.4, 3.3], [3.4, 0], [5.8, 0], [5.8, 3.3], [8.2, 3.3], [8.2, 0]], tone: muted }
+        - { text: [2.2, 3.75], is: A }
+        - { text: [4.6, 3.75], is: B }
+        - { text: [7, 3.75], is: C }
+        - { text: [0.55, 2.75], is: '1' }
+        - { text: [2.2, 2.75], is: '<a>' }
+        - { text: [4.6, 2.75], is: '<b>' }
+        - { text: [0.55, 1.65], is: '2' }
+        - { text: [2.2, 1.65], is: '<c>' }
+        - { text: [4.6, 1.65], is: '<d>' }
+        - { text: [0.55, 0.55], is: '3' }
+        - { text: [7, 0.55], is: '?' }
+    answer: w
+    wrong: [a + d, b + d, a + c, a + b, w + 1, w - 1, w + 2]
+    option: '<value>'
+    explanation: 'Litera to kolumna, a liczba to wiersz. W B1 jest <b>, w A2 jest <c>, razem <w>.'

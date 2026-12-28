@@ -1,0 +1,318 @@
+title: Obiegi pierwiastków i sukcesja
+description: Obieg węgla i azotu, przemiany ekosystemów i metapopulacje.
+icon: ♻️
+
+examples:
+  - title: Bilans węgla w lesie
+    for: [element-cycles-carbon]
+    problem: Rośliny lasu wiążą w ciągu roku 20 t węgla. Same oddychają i oddają 9 t, a reducenci i zwierzęta oddają 8 t. Ile ton węgla las zatrzymuje?
+    steps:
+      - 'Dodajemy wszystko, co wraca do atmosfery: $9 + 8 = 17$ t.'
+      - 'Odejmujemy od węgla związanego: $20 - 17 = 3$ t.'
+    try:
+      problem: Torfowisko wiąże 6 t węgla, a rośliny i inne organizmy oddają razem 4 t. Ile ton węgla odkłada się w torfie?
+      steps:
+        - Od węgla związanego odejmujemy oddany.
+        - $6 - 4 = \boxed{?}$ t
+      answer: '2'
+      wrong:
+        - '10'
+        - '4'
+        - '6'
+      explanation: Odkłada się tylko różnica między związaniem a oddychaniem.
+
+tasks:
+  - id: element-cycles-01
+    level: 1
+    question: Która grupa organizmów przeprowadza reakcję $N_2 \rightarrow NH_3$?
+    answer: niektóre bakterie i archeowce
+    wrong:
+      - grzyby mikoryzowe
+      - rośliny motylkowate same, w liściach
+      - zwierzęta roślinożerne w jelitach
+    explanation: Rośliny motylkowate korzystają z azotu, bo w brodawkach na korzeniach żyją bakterie, które go wiążą.
+
+  - id: element-cycles-02
+    level: 1
+    question: Bakterie nitryfikacyjne zamieniają jony amonowe w azotany. Co z tego ma roślina?
+    answer: dostępny azot w postaci $NO_3^-$
+    wrong:
+      - tlen do oddychania korzeni
+      - energię chemiczną w postaci ATP
+      - azot cząsteczkowy $N_2$ dla liści
+    explanation: Nitryfikacja przebiega w dwóch krokach, przez azotyny. Rośliny pobierają też jony amonowe.
+
+  - id: element-cycles-03
+    level: 1
+    question: Co wprowadza do atmosfery węgiel, który był z niej wyłączony przez miliony lat?
+    answer: spalanie węgla kamiennego
+    wrong:
+      - oddychanie roślin i zwierząt
+      - rozkład opadłych liści
+      - fotosynteza glonów morskich
+    explanation: Oddychanie i rozkład oddają węgiel związany niedawno. Paliwa kopalne uwalniają dawny zapas.
+
+  - id: element-cycles-04
+    level: 1
+    question: Na świeżo zastygłej lawie najpierw pojawiają się porosty, a gleba jeszcze nie istnieje. Jaki to początek sukcesji?
+    answer: pierwotnej
+    wrong:
+      - wtórnej
+      - cofającej się
+      - klimaksowej
+    explanation: Sukcesja pierwotna zaczyna się tam, gdzie nie ma gleby. Wtórna zachodzi tam, gdzie gleba została.
+
+  - id: element-cycles-05
+    level: 1
+    question: Co oznacza, że gatunek tworzy metapopulację?
+    answer: Żyje w kilku populacjach połączonych migracją
+    wrong:
+      - Żyje w jednej populacji na ogromnym obszarze
+      - Ma kilka populacji, które nigdy się nie kontaktują
+      - Jest mieszanką dwóch gatunków w jednym siedlisku
+    explanation: Lokalne populacje mogą wymierać, a ich siedliska są ponownie zasiedlane przez migrantów z innych.
+
+  - id: element-cycles-23
+    level: 2
+    question: 'Fosfor nie ma w przyrodzie ważnej formy gazowej. Jak fosfor z osadów na dnie oceanu może wrócić na ląd?'
+    answer: 'po wypiętrzeniu i zwietrzeniu skał'
+    wrong:
+      - 'po związaniu z powietrza przez bakterie'
+      - 'po wyparowaniu razem z wodą morską'
+      - 'po uwolnieniu przez glony jako gaz'
+    explanation: 'Trwa to miliony lat, dlatego fosfor często ogranicza wzrost roślin. Azot wraca szybciej, bo krąży też w powietrzu.'
+
+  - id: element-cycles-24
+    level: 2
+    question: 'Las wycięto, z drewna zbudowano domy, a na jego miejscu posadzono młode drzewa. Gdzie jest teraz węgiel, który był w pniach?'
+    answer: 'w belkach, dopóki nie spłoną lub nie zgniją'
+    wrong:
+      - 'w powietrzu, bo uwolniło go samo ścięcie'
+      - 'w młodych drzewach, bo przejęły go z korzeni'
+      - 'w glebie, bo spłynął do niej razem z sokiem'
+    explanation: 'Węgiel wraca do powietrza dopiero wtedy, gdy drewno spłonie lub rozłożą je reducenci. Młode drzewa pobierają $CO_2$ z powietrza.'
+
+  - id: element-cycles-08
+    level: 2
+    question: Wycięto drzewa w dolinie i przez kilka lat blokowano odrastanie roślin. Stężenie azotanów w strumieniu gwałtownie wzrosło. Dlaczego?
+    answer: Zabrakło roślin, które pobierały azotany z gleby
+    wrong:
+      - Drzewa przestały wydzielać azotany z liści
+      - Bakterie przestały rozkładać martwe szczątki
+      - W wodzie zaczęły masowo żyć rośliny motylkowate
+    explanation: Rozkład szczątków trwał dalej, a jony wypłukiwała woda. Gleba traciła zapas składników.
+
+  - id: element-cycles-09
+    level: 2
+    question: Do doniczki z roślinami dodano jony amonowe ze znakowanym azotem $^{15}N$. Po tygodniu znaleziono go w azotanach w glebie. Jaki proces to pokazał?
+    answer: nitryfikację
+    wrong:
+      - denitryfikację
+      - wiązanie azotu
+      - amonifikację
+    explanation: Znakowany azot przeszedł z $NH_4^+$ do $NO_3^-$. Amonifikacja zamienia związki organiczne w jony amonowe.
+
+  - id: element-cycles-10
+    level: 2
+    question: Z gleby usunięto wszystkie bakterie nitryfikacyjne, a resztki roślin nadal się rozkładały. Czego będzie przybywać w glebie?
+    answer: jonów amonowych
+    wrong:
+      - jonów azotanowych
+      - jonów azotynowych
+      - cząsteczek $N_2$
+    explanation: Amonifikacja działa, ale nic nie utlenia jonów amonowych.
+
+  - id: element-cycles-11
+    level: 2
+    question: Bagno osuszono, a torf leżący w wodzie od wieków zetknął się z powietrzem. Co stało się z obiegiem węgla?
+    answer: Reducenci szybciej utleniają torf do $CO_2$
+    wrong:
+      - Torf zaczyna wiązać $CO_2$ bez udziału roślin
+      - Torf zamienia się w węgiel kamienny w kilka lat
+      - Torf wydziela wtedy tylko tlen i parę wodną
+    explanation: W zalanej glebie brak tlenu hamował rozkład. Dlatego ochrona torfowisk ogranicza emisję $CO_2$.
+
+  - id: element-cycles-12
+    level: 2
+    question: Pierwsze gatunki zasiedlające nagą skałę zwykle ustępują potem krzewom i drzewom. Dlaczego?
+    answer: Zmieniają glebę i zacieniają podłoże
+    wrong:
+      - Giną z powodu starości po jednym roku
+      - Zużywają cały tlen potrzebny drzewom
+      - Tworzą z drzewami jeden gatunek
+    explanation: Organizmy zmieniają środowisko. Pionierzy znoszą trudne warunki, ale słabiej konkurują o światło.
+
+  - id: element-cycles-13
+    level: 2
+    question: 'W ciągu 40 lat zarastała łąka. Zanotowano liczbę gatunków roślin: rok 1: 12, rok 10: 31, rok 25: 38, rok 40: 29. Jaki wniosek pasuje do danych?'
+    answer: Najwięcej gatunków było w środkowej fazie sukcesji
+    wrong:
+      - Liczba gatunków stale rosła aż do lasu
+      - Najwięcej gatunków było w pierwszym roku
+      - Sukcesja nie wpłynęła na liczbę gatunków
+    explanation: W fazie środkowej występują razem gatunki terenów otwartych i zacienionych. Potem drzewa wypierają część roślin światłolubnych.
+
+  - id: element-cycles-14
+    level: 2
+    question: Dolinę przecięła autostrada, a dwie populacje żaby przestały się kontaktować. Która zmiana pomoże metapopulacji najbardziej?
+    answer: przepusty pod drogą na trasach wędrówek
+    wrong:
+      - wyższe ogrodzenie po obu stronach drogi
+      - wypuszczenie żab obcego gatunku
+      - zwiększenie liczby drapieżników przy drodze
+    explanation: Migracja przywraca przepływ genów i pozwala zasiedlić miejsca, w których populacja wymarła.
+
+  - id: element-cycles-15
+    level: 2
+    question: Duża populacja żyje na stałym lądzie, a mała na odległej wyspie. Na wyspie populacja wymiera co kilka lat, ale wciąż się odnawia. Dlaczego?
+    answer: Z lądu co jakiś czas przybywają nowe osobniki
+    wrong:
+      - Na wyspie nie ma żadnej konkurencji
+      - Na wyspie rodzi się więcej osobników niż umiera
+      - Mała populacja nie podlega dryfowi genetycznemu
+    explanation: Ląd jest źródłem migrantów. Bez nich wyspa stałaby się siedliskiem niezasiedlonym.
+
+  - id: element-cycles-16
+    level: 3
+    question: Na powierzchni oceanu przybyło fitoplanktonu, który tonie i zostaje w osadach dna. Jak wpłynie to na $CO_2$ w atmosferze w długim czasie?
+    answer: zmaleje, bo węgiel zostaje uwięziony w osadach
+    wrong:
+      - wzrośnie, bo fitoplankton tylko oddycha
+      - zmaleje, bo glony zamieniają $CO_2$ w azot
+      - nie zmieni się, bo węgiel z morza nie wraca do obiegu
+    explanation: To pompa biologiczna. Węgiel, który nie zostanie szybko utleniony, wychodzi z krótkiego obiegu.
+
+  - id: element-cycles-17
+    level: 3
+    question: Do jeziora z brakiem azotu dodano dużo fosforanów. Potem zakwitły sinice wiążące $N_2$. Dlaczego wygrały z innymi glonami?
+    answer: Potrafią korzystać z azotu cząsteczkowego
+    wrong:
+      - Nie potrzebują fosforu do budowy DNA
+      - Rosną bez światła w głębi jeziora
+      - Zjadają inne glony, gdy brakuje azotanów
+    explanation: Po dodaniu fosforu azot stał się czynnikiem ograniczającym. Sinice omijają to ograniczenie.
+
+  - id: element-cycles-18
+    level: 3
+    question: W dwóch siedliskach żyje ten sam gatunek motyla. W A ginie więcej osobników niż się rodzi, ale populacja trwa. W B rodzi się więcej, niż ginie. Co wyjaśnia trwanie populacji A?
+    answer: Stały dopływ osobników z siedliska B
+    wrong:
+      - Większa pojemność siedliska A
+      - Mniejsza liczba drapieżników w A
+      - Ewolucja nowego gatunku w B
+    explanation: A to siedlisko ujściowe, a B źródłowe. Zniszczenie B zagroziłoby także populacji A.
+
+  - id: element-cycles-19
+    level: 3
+    question: Las klimaksowy i młode pole porównano. W lesie biomasa się nie zmienia, choć fotosynteza jest intensywna. Dlaczego?
+    answer: Prawie tyle samo węgla uwalnia oddychanie organizmów
+    wrong:
+      - Drzewa w lesie prawie nie prowadzą fotosyntezy
+      - W lesie nie ma reducentów rozkładających drewno
+      - Cały węgiel jest zamieniany w azot atmosferyczny
+    explanation: W młodym ekosystemie produkcja przewyższa oddychanie i biomasa rośnie. W dojrzałym bilans jest bliski zera.
+
+  - id: element-cycles-20
+    level: 3
+    question: 'W kopcu kompostu mierzono stężenia: najpierw szybko rosło stężenie $NH_4^+$, a dwa tygodnie później spadało, gdy rosło stężenie $NO_3^-$. Co opóźniało drugi proces?'
+    answer: Bakterie nitryfikacyjne potrzebują najpierw jonów amonowych
+    wrong:
+      - Bakterie nitryfikacyjne działają tylko w ciemności i bez tlenu
+      - Azotany powstają bezpośrednio z cząsteczek $N_2$ w powietrzu
+      - Grzyby zamieniają jony amonowe w cząsteczki tlenu
+    explanation: Nitryfikacja zużywa produkt amonifikacji i wymaga tlenu. Przerzucanie kompostu ją przyspiesza.
+
+  - id: element-cycles-21
+    level: 2
+    question: 'Na zalanym polu w glebie zabrakło tlenu. Które przejście w obiegu azotu się nasiliło?'
+    figure:
+      alt: 'Schemat: azot z powietrza, strzałka A do jonów amonowych, strzałka B do azotanów, strzałka C z azotanów z powrotem do azotu w powietrzu, strzałka D z azotanów do roślin'
+      box: [-2, 0, 302, 200]
+      draw:
+        - { text: [150, 186], is: N₂ w powietrzu }
+        - { text: [52, 100], is: jony NH₄⁺ }
+        - { text: [240, 100], is: jony NO₃⁻ }
+        - { text: [240, 14], is: rośliny }
+        - { line: [[118, 172], [66, 118]], arrow: true, tone: accent }
+        - { line: [[96, 100], [194, 100]], arrow: true, tone: accent }
+        - { line: [[232, 118], [182, 172]], arrow: true, tone: accent }
+        - { line: [[240, 84], [240, 28]], arrow: true, tone: accent }
+        - { text: [74, 150], is: A }
+        - { text: [145, 116], is: B }
+        - { text: [224, 150], is: C }
+        - { text: [258, 56], is: D }
+    answer: przejście C
+    wrong: [przejście A, przejście B, przejście D]
+    explanation: C to denitryfikacja. Bez tlenu bakterie używają azotanów do oddychania i gleba traci azot. Nitryfikacja B wymaga tlenu, więc słabnie.
+
+  - id: element-cycles-22
+    level: 2
+    question: 'Wycięto las, a drewno zostawiono. Która strzałka w obiegu węgla od razu najbardziej osłabnie?'
+    figure:
+      alt: 'Schemat: dwutlenek węgla w powietrzu, strzałka A do roślin, strzałka B od roślin do martwej materii, strzałka C od martwej materii do dwutlenku węgla, strzałka D od paliw kopalnych do dwutlenku węgla'
+      box: [-15, 0, 315, 200]
+      draw:
+        - { text: [150, 186], is: CO₂ w powietrzu }
+        - { text: [40, 60], is: rośliny }
+        - { text: [160, 22], is: martwa materia }
+        - { text: [262, 78], is: paliwa }
+        - { text: [262, 60], is: kopalne }
+        - { line: [[106, 172], [46, 76]], arrow: true, tone: accent }
+        - { line: [[52, 46], [86, 32]], arrow: true, tone: accent }
+        - { line: [[156, 38], [150, 170]], arrow: true, tone: accent }
+        - { line: [[250, 94], [194, 172]], arrow: true, tone: accent }
+        - { text: [62, 130], is: A }
+        - { text: [66, 26], is: B }
+        - { text: [168, 104], is: C }
+        - { text: [238, 138], is: D }
+    answer: strzałka A
+    wrong: [strzałka B, strzałka C, strzałka D]
+    explanation: A to fotosynteza, która wiąże dwutlenek węgla. Martwej materii przybywa, więc strzałka C, czyli rozkład, się nasili.
+
+generators:
+  - id: element-cycles-carbon
+    params:
+      p:
+        - 30
+        - 90
+      r:
+        - 5
+        - 12
+      h:
+        - 3
+        - 12
+    compute:
+      n: p - r - h
+    question: Rośliny ekosystemu związały w ciągu roku **<p> t** węgla. Same oddały w oddychaniu **<r> t**, a zwierzęta i reducenci **<h> t**. O ile ton przybyło węgla w ekosystemie?
+    answer: n
+    wrong:
+      - p - r
+      - p - h
+      - p + r + h
+      - p
+      - r + h
+    option: <value> t
+    explanation: 'Odejmujemy oba oddychania: $<p> - <r> - <h> = <n>$ t.'
+
+  - id: element-cycles-fertiliser
+    params:
+      a:
+        - 2
+        - 20
+      c:
+        - 2
+        - 8
+    compute:
+      N: 10*a
+      u: a*c
+      z: 10*a - a*c
+    question: Na pole trafiło **<N> kg** azotu w nawozie. Rośliny pobrały **<c>0%** tej ilości. Ile kg azotu mogło zostać w glebie, wypłukać się lub ulotnić?
+    answer: z
+    wrong:
+      - a*c
+      - 10*a
+      - 10*a - c
+      - 10*a + a*c
+      - 10*a - 10*c
+    option: <value> kg
+    explanation: Rośliny pobrały <u> kg, a reszta to $<N> - <u> = <z>$ kg. Ten azot może zanieczyścić wodę.

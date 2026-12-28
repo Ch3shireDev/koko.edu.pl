@@ -1,0 +1,401 @@
+title: Tlen, wodór i powietrze
+description: Otrzymywanie i wykrywanie gazów, skład powietrza, tlenki, korozja i ozon.
+icon: 🌬️
+requires:
+  - reactions
+
+examples:
+  - title: Rozpoznawanie gazów
+    for: [gases-02, gases-27]
+    problem: W trzech probówkach są tlen, wodór i tlenek węgla(IV). Jak je rozpoznać?
+    steps:
+      - Żarzące się łuczywko zapala się płomieniem w tlenie.
+      - Wodór zapalony u wylotu probówki spala się z krótkim trzaskiem.
+      - Tlenek węgla(IV) powoduje mętnienie wody wapiennej.
+    try:
+      problem: Kreda reaguje z kwasem solnym i wydziela gaz, od którego mętnieje woda wapienna. Jaki to gaz?
+      steps:
+        - Wodę wapienną mąci tylko jeden z trzech gazów z przykładu.
+        - Jest to $\boxed{?}$
+      answer: tlenek węgla(IV)
+      wrong:
+        - tlen
+        - wodór
+        - para wodna
+      explanation: Z wodą wapienną tworzy trudno rozpuszczalny węglan wapnia, dlatego woda mętnieje.
+
+  - title: Ile gazu jest w powietrzu?
+    for: [gases-26, oxygen-in-air]
+    problem: Ile tlenu jest w 500 dm³ powietrza? Tlen to 21% jego objętości.
+    steps:
+      - $21\% = 0{,}21$
+      - $0{,}21 \cdot 500 = 105$ dm³
+    try:
+      problem: Ile tlenu jest w 200 dm³ powietrza?
+      steps:
+        - $21\% = 0{,}21$
+        - $0{,}21 \cdot 200 = \boxed{?}$
+      answer: 42 dm³
+      wrong:
+        - 21 dm³
+        - 158 dm³
+        - 4,2 dm³
+      explanation: W każdych 100 dm³ jest 21 dm³ tlenu, więc w 200 dm³ są $2 \cdot 21 = 42$ dm³.
+
+tasks:
+  - id: gases-01
+    level: 1
+    question: Którego gazu jest w powietrzu najwięcej?
+    answer: azotu
+    wrong:
+      - tlenu
+      - argonu
+      - wodoru
+    explanation: Azot zajmuje około 78% objętości powietrza, a tlen około 21%.
+
+  - id: gases-02
+    level: 1
+    question: Żarzące się łuczywko włożone do probówki zapaliło się płomieniem. Jaki gaz jest w probówce?
+    answer: tlen
+    wrong:
+      - azot
+      - wodór
+      - tlenek węgla(IV)
+    explanation: Tlen podtrzymuje spalanie. W azocie i tlenku węgla(IV) łuczywko by zgasło.
+
+  - id: gases-03
+    level: 3
+    question: Które równanie opisuje reakcję węglanu wapnia z kwasem solnym?
+    answer: $CaCO_3 + 2HCl \rightarrow CaCl_2 + H_2O + CO_2$
+    wrong:
+      - $CaCO_3 + 2HCl \rightarrow CaCl_2 + H_2 + CO_2$
+      - $CaCO_3 + HCl \rightarrow CaCl + H_2O + CO_2$
+      - $CaCO_3 + 2HCl \rightarrow CaCl_2 + 2H_2O + CO_2$
+    explanation: Po obu stronach jest po jednym atomie wapnia i węgla, 3 atomy tlenu, 2 wodoru i 2 chloru.
+
+  - id: gases-04
+    level: 2
+    question: Co powstaje, gdy wapień $CaCO_3$ mocno ogrzewa się w piecu?
+    answer: $CaO$ i $CO_2$
+    wrong:
+      - $Ca$ i $CO_2$
+      - $CaO$ i $O_2$
+      - $Ca$, $C$ i $O_2$
+    explanation: Węglan rozkłada się na tlenek metalu i tlenek węgla(IV). $CaO$ to wapno palone.
+
+  - id: gases-05
+    level: 2
+    question: Dlaczego tlenkiem węgla(IV) można gasić ogień?
+    answer: Odcina ogień od tlenu
+    wrong:
+      - Jest lżejszy od powietrza
+      - Reaguje z drewnem w wodę
+      - Zamienia płomień w azot
+    explanation: Ma większą gęstość niż powietrze, więc opada na ogień i sam się nie pali.
+
+  - id: gases-06
+    level: 1
+    question: Dlaczego balon napełniony wodorem się unosi?
+    answer: Wodór ma mniejszą gęstość niż powietrze
+    wrong:
+      - Wodór jest zawsze cieplejszy od powietrza
+      - Wodór reaguje z azotem w powietrzu
+      - Wodór nie ma żadnej masy
+    explanation: Wodór to gaz o najmniejszej gęstości.
+
+  - id: gases-07
+    level: 2
+    question: Dlaczego balony napełnia się helem, a nie wodorem?
+    answer: Hel jest niepalny
+    wrong:
+      - Hel jest lżejszy od wodoru
+      - Hel otrzymuje się z wody
+      - Hel ma większą gęstość
+    explanation: Wodór zmieszany z powietrzem może wybuchnąć. Hel to gaz szlachetny i nie reaguje.
+
+  - id: gases-08
+    level: 1
+    question: Czego potrzeba, żeby żelazo zardzewiało?
+    answer: tlenu i wody
+    wrong:
+      - tylko tlenu
+      - tylko wody
+      - azotu i wody
+    explanation: W suchym powietrzu i w wodzie bez tlenu żelazo prawie nie rdzewieje.
+
+  - id: gases-09
+    level: 3
+    question: 'Gwoździe leżą: A w słonej wodzie, B w wodzie z kranu, C w suchym powietrzu, D w przegotowanej wodzie pod warstwą oleju. Gdzie rdza pojawi się najszybciej?'
+    answer: w A
+    wrong:
+      - w B
+      - w C
+      - w D
+    explanation: Sól przyspiesza korozję. W C brakuje wody, a w D tlenu.
+
+  - id: gases-10
+    level: 2
+    question: Dlaczego ocynkowane wiadro nie rdzewieje?
+    answer: Cynk odcina żelazo od wody i tlenu
+    wrong:
+      - Cynk zamienia żelazo w stal
+      - Cynk pochłania rdzę z powierzchni
+      - Cynk zwiększa gęstość żelaza w całym wiadrze
+    explanation: Warstwa cynku działa jak ochrona. Podobnie działa farba lub lakier.
+
+  - id: gases-11
+    level: 2
+    question: Do czego używa się tlenku wapnia?
+    answer: do zaprawy murarskiej
+    wrong:
+      - do wyrobu szkła okiennego
+      - do gazowania napojów
+      - do napełniania balonów
+    explanation: Z wodą tworzy wodorotlenek wapnia, czyli wapno gaszone. Szkło robi się z tlenku krzemu(IV).
+
+  - id: gases-12
+    level: 1
+    question: Co jest głównym składnikiem piasku?
+    answer: tlenek krzemu(IV)
+    wrong:
+      - tlenek wapnia
+      - tlenek glinu
+      - tlenek żelaza(III)
+    explanation: Z piasku i kilku dodatków wytapia się szkło.
+
+  - id: gases-13
+    level: 1
+    question: Które substancje najbardziej zniszczyły warstwę ozonową?
+    answer: freony
+    wrong:
+      - pyły z pieców
+      - nawozy
+      - spaliny z aut
+    explanation: Freony były w lodówkach i aerozolach. Po zakazie ich używania warstwa ozonowa się odbudowuje.
+
+  - id: gases-14
+    level: 2
+    question: Dlaczego ubytek ozonu w stratosferze jest groźny?
+    answer: Dociera więcej promieniowania UV
+    wrong:
+      - W powietrzu ubywa tlenu
+      - Powstaje więcej kwaśnych deszczów
+      - Ziemia traci ciepło i zamarza
+    explanation: Ozon pochłania promieniowanie UV, które uszkadza skórę i wzrok.
+
+  - id: gases-15
+    level: 1
+    question: Który gaz szlachetny świeci w kolorowych reklamach?
+    answer: neon
+    wrong:
+      - azot
+      - ozon
+      - wodór
+    explanation: Neon świeci na czerwono, gdy płynie przez niego prąd. Azot, ozon i wodór nie są gazami szlachetnymi.
+
+  - id: gases-16
+    level: 2
+    question: Dlaczego żarówki wypełnia się argonem?
+    answer: Nie reaguje z rozgrzanym drucikiem
+    wrong:
+      - Dostarcza tlenu do spalania
+      - Świeci zamiast drucika
+      - Zamienia ciepło drucika w prąd
+    explanation: W tlenie drucik szybko by się spalił. Argon jako gaz szlachetny nie wchodzi w reakcje.
+
+  - id: gases-17
+    level: 2
+    question: Które równanie opisuje reakcję wodoru z chlorem?
+    answer: $H_2 + Cl_2 \rightarrow 2HCl$
+    wrong:
+      - $H_2 + Cl_2 \rightarrow HCl$
+      - $2H + Cl_2 \rightarrow H_2Cl_2$
+      - $H_2 + Cl_2 \rightarrow H_2Cl_2$
+    explanation: Wodór i chlor występują jako cząsteczki dwuatomowe. Powstają dwie cząsteczki chlorowodoru.
+
+  - id: gases-18
+    level: 2
+    question: Z którego wodorku produkuje się nawozy azotowe?
+    answer: $NH_3$
+    wrong:
+      - $HCl$
+      - $H_2S$
+      - $CH_4$
+    explanation: To amoniak, jedyny z tych związków, który zawiera azot.
+
+  - id: gases-19
+    level: 1
+    question: Jaki trujący gaz powstaje, gdy w piecu brakuje tlenu?
+    answer: tlenek węgla(II)
+    wrong:
+      - tlenek węgla(IV)
+      - tlenek azotu(V)
+      - ozon
+    explanation: To czad. Nie ma barwy ani zapachu, dlatego warto mieć czujnik.
+
+  - id: gases-20
+    level: 2
+    question: Dlaczego czad jest tak niebezpieczny?
+    answer: Blokuje transport tlenu we krwi
+    wrong:
+      - Ma duszący zapach i drapie w gardło
+      - Zamienia się w płucach w kwas
+      - Wypiera azot z powietrza w domu
+    explanation: Łączy się z hemoglobiną mocniej niż tlen. Zapachu nie ma, więc łatwo go nie zauważyć.
+
+  - id: gases-21
+    level: 2
+    question: Co świadczy o tym, że powietrze jest mieszaniną?
+    answer: Jego skład może się zmieniać
+    wrong:
+      - Nie ma zapachu ani barwy
+      - Można je sprężyć w butli
+      - Zajmuje całą objętość naczynia
+    explanation: W dusznej sali jest więcej tlenku węgla(IV) niż na dworze. Związek chemiczny ma stały skład.
+
+  - id: gases-22
+    level: 2
+    question: Tlen można zbierać w probówce wypełnionej wodą. Dlaczego?
+    answer: Słabo rozpuszcza się w wodzie
+    wrong:
+      - Dobrze rozpuszcza się w wodzie
+      - Szybko reaguje z wodą
+      - Ma większą gęstość niż woda
+    explanation: Gaz wypiera wodę z probówki. Gdyby dobrze się rozpuszczał, zostałby w wodzie.
+
+  - id: gases-23
+    level: 1
+    question: Co powstaje, gdy siarka spala się w tlenie?
+    answer: tlenek siarki(IV)
+    wrong:
+      - siarkowodór
+      - kwas siarkowy(VI)
+      - siarczek żelaza(II)
+    explanation: $S + O_2 \rightarrow SO_2$. Ten gaz przyczynia się do kwaśnych opadów.
+
+  - id: gases-24
+    level: 2
+    question: 'Amoniak jest lżejszy od powietrza i dobrze rozpuszcza się w wodzie. Jak go zbierzesz?'
+    figure:
+      alt: 'Cztery sposoby zbierania gazu. A: rurka sięga dna probówki ustawionej otworem do góry. B: rurka wchodzi od dołu do probówki ustawionej otworem w dół. C: rurka prowadzi pod wodą do probówki z wodą, odwróconej otworem w dół. D: rurka sięga dna probówki z wodą, ustawionej otworem do góry'
+      box: [0, 0, 300, 197]
+      draw:
+        - { area: [[30, 6], [125, 6], [125, 32], [30, 32]] }
+        - { area: [[70, 32], [96, 32], [96, 52], [70, 52]] }
+        - { area: [[215, 10], [241, 10], [241, 62], [215, 62]] }
+        - { line: [[60, 177], [60, 112], [86, 112], [86, 177]] }
+        - { line: [[20, 192], [73, 192], [73, 122]], arrow: true }
+        - { text: [25, 147], is: 'A' }
+        - { line: [[215, 75], [215, 10], [241, 10], [241, 75]] }
+        - { line: [[175, 90], [228, 90], [228, 20]], arrow: true }
+        - { text: [180, 45], is: 'D' }
+        - { line: [[215, 119], [215, 187], [241, 187], [241, 119]] }
+        - { line: [[175, 105], [228, 105], [228, 167]], arrow: true }
+        - { text: [180, 147], is: 'B' }
+        - { line: [[30, 45], [30, 6], [125, 6], [125, 45]] }
+        - { line: [[70, 16], [70, 85], [96, 85], [96, 16]] }
+        - { line: [[5, 62], [48, 62], [48, 11], [83, 11], [83, 42]], arrow: true }
+        - { text: [20, 83], is: 'C' }
+    answer: 'sposobem B'
+    wrong: ['sposobem A', 'sposobem C', 'sposobem D']
+    explanation: 'Lekki gaz zbiera się u góry odwróconej probówki. Nad wodą by się rozpuścił, a z probówki otwartej u góry uciekł.'
+
+  - id: gases-25
+    level: 2
+    question: 'Którym sposobem zbierzesz tlen, żeby było w nim jak najmniej powietrza?'
+    figure:
+      alt: 'Cztery sposoby zbierania gazu. A: rurka sięga dna probówki ustawionej otworem do góry. B: rurka wchodzi od dołu do probówki ustawionej otworem w dół. C: rurka prowadzi pod wodą do probówki z wodą, odwróconej otworem w dół. D: rurka sięga dna probówki z wodą, ustawionej otworem do góry'
+      box: [0, 0, 300, 197]
+      draw:
+        - { area: [[30, 6], [125, 6], [125, 32], [30, 32]] }
+        - { area: [[70, 32], [96, 32], [96, 52], [70, 52]] }
+        - { area: [[215, 10], [241, 10], [241, 62], [215, 62]] }
+        - { line: [[60, 177], [60, 112], [86, 112], [86, 177]] }
+        - { line: [[20, 192], [73, 192], [73, 122]], arrow: true }
+        - { text: [25, 147], is: 'A' }
+        - { line: [[215, 75], [215, 10], [241, 10], [241, 75]] }
+        - { line: [[175, 90], [228, 90], [228, 20]], arrow: true }
+        - { text: [180, 45], is: 'D' }
+        - { line: [[215, 119], [215, 187], [241, 187], [241, 119]] }
+        - { line: [[175, 105], [228, 105], [228, 167]], arrow: true }
+        - { text: [180, 147], is: 'B' }
+        - { line: [[30, 45], [30, 6], [125, 6], [125, 45]] }
+        - { line: [[70, 16], [70, 85], [96, 85], [96, 16]] }
+        - { line: [[5, 62], [48, 62], [48, 11], [83, 11], [83, 42]], arrow: true }
+        - { text: [20, 83], is: 'C' }
+    answer: 'sposobem C'
+    wrong: ['sposobem A', 'sposobem B', 'sposobem D']
+    explanation: 'Probówka pełna wody nie zawiera powietrza, a tlen wypiera z niej wodę. W sposobie D gaz uciekłby górą.'
+
+  - id: gases-26
+    level: 2
+    question: 'Wełna żelazna zardzewiała w cylindrze ze 100 cm³ powietrza. Jaki gaz ubył i ile?'
+    figure:
+      alt: 'Cylinder odwrócony dnem do góry w naczyniu z wodą, w środku wełna żelazna. Skala od 0 u góry do 100 przy powierzchni wody na zewnątrz. Woda w cylindrze sięga kreski 80'
+      box: [0, 0, 300, 185]
+      draw:
+        - { area: [[60, 5], [250, 5], [250, 35], [60, 35]] }
+        - { area: [[130, 35], [180, 35], [180, 63], [130, 63]] }
+        - { line: [[60, 55], [60, 5], [250, 5], [250, 55]] }
+        - { line: [[130, 15], [130, 175], [180, 175], [180, 15]] }
+        - { line: [[172, 175], [180, 175]] }
+        - { text: [203, 175], is: '0' }
+        - { line: [[172, 147], [180, 147]] }
+        - { text: [203, 147], is: '20' }
+        - { line: [[172, 119], [180, 119]] }
+        - { text: [203, 119], is: '40' }
+        - { line: [[172, 91], [180, 91]] }
+        - { text: [203, 91], is: '60' }
+        - { line: [[172, 63], [180, 63]] }
+        - { text: [203, 63], is: '80' }
+        - { line: [[172, 35], [180, 35]] }
+        - { text: [203, 35], is: '100' }
+        - { line: [[136, 168], [144, 158], [150, 169], [156, 157], [162, 168], [168, 158]], tone: muted }
+        - { line: [[122, 163], [132, 163]] }
+        - { text: [75, 163], is: 'wełna Fe' }
+    answer: '20 cm³ tlenu'
+    wrong: ['80 cm³ tlenu', '20 cm³ azotu', '80 cm³ azotu']
+    explanation: 'Zostało 80 cm³ gazu, więc ubyło $100 - 80 = 20$ cm³. Żelazo rdzewieje, bo łączy się z tlenem, a tlen to około $\frac{1}{5}$ powietrza.'
+
+  - id: gases-27
+    level: 1
+    question: 'Nieznany gaz przepuszczono przez wodę wapienną i woda zmętniała. Jaki to gaz?'
+    answer: 'tlenek węgla(IV)'
+    wrong:
+      - 'tlen'
+      - 'wodór'
+      - 'azot'
+    explanation: 'Powstaje trudno rozpuszczalny $CaCO_3$. Pozostałe gazy nie reagują z wodą wapienną.'
+
+  - id: gases-28
+    level: 2
+    question: 'Cztery zdania opisują wodór. Które jest **fałszywe**?'
+    answer: 'Bardzo dobrze rozpuszcza się w wodzie.'
+    wrong: ['Spala się w tlenie i powstaje woda.', 'Jest surowcem do produkcji amoniaku.', 'Może odebrać tlen tlenkowi miedzi(II).']
+    explanation: 'Wodór słabo rozpuszcza się w wodzie, dlatego można go nad nią zbierać. Jest palny i redukuje tlenki niektórych metali.'
+
+  - id: gases-29
+    level: 2
+    question: 'Gaz jest bezbarwny, nie pali się, stanowi około 0,9% powietrza i wypełnia żarówki. Co to za gaz?'
+    answer: 'argon'
+    wrong: ['azot', 'hel', 'tlenek węgla(IV)']
+    explanation: 'Argonu jest w powietrzu około 0,93%. Azotu jest 78%, a helu i $CO_2$ dużo mniej niż pół procent.'
+
+generators:
+  - id: oxygen-in-air
+    params:
+      k:
+        - 1
+        - 15
+    compute:
+      V: 100*k
+      w: 21*k
+    question: Ile tlenu jest w **<V> dm³** powietrza? Tlen to 21% objętości.
+    answer: w
+    wrong:
+      - V - w
+      - 78*k
+      - w + 10
+      - w + k
+    option: <value> dm³
+    explanation: $0{,}21 \cdot <V> = <w>$ dm³

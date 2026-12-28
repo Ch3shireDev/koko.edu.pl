@@ -1,0 +1,236 @@
+title: Bezpieczeństwo i prawo
+description: Hasła, prywatność, oszustwa w sieci, zdrowie i cudza własność.
+icon: 🛡️
+
+tasks:
+  - id: online-safety-01
+    level: 1
+    question: Które hasło najtrudniej odgadnąć?
+    answer: zupa-Rower-7-chmura
+    wrong:
+      - AnnaKowalska2014!
+      - qwertyuiop123456
+      - '1234567890123456'
+    explanation: Kilka przypadkowych słów trudno zgadnąć. Imię z rokiem i kolejne klawisze programy sprawdzają na początku.
+
+  - id: online-safety-02
+    level: 1
+    question: Nowa gra prosi o imię, nazwisko, adres i nazwę szkoły. Co zrobisz?
+    answer: użyjesz pseudonimu i pominiesz adres
+    wrong:
+      - podasz wszystko, bo gra jest darmowa
+      - podasz tylko adres i nazwę szkoły
+      - podasz dane kolegi zamiast swoich
+    explanation: Do grania adres nie jest potrzebny. Cudzych danych też nie wolno podawać bez zgody.
+
+  - id: online-safety-03
+    level: 2
+    question: 'Przychodzi SMS: „Paczka wstrzymana, dopłać 1 zł” i link. Co zrobisz?'
+    answer: nie klikniesz i pokażesz go dorosłemu
+    wrong:
+      - klikniesz, żeby sprawdzić, czy to prawda
+      - dopłacisz, bo to tylko 1 zł
+      - odpiszesz z pytaniem, kto to wysłał
+    explanation: Mała kwota ma uśpić czujność. Oszuści chcą zdobyć dane karty na fałszywej stronie.
+
+  - id: online-safety-04
+    level: 2
+    question: 'Na telefon przychodzi kod logowania, o który nie prosisz. Zaraz potem kolega pisze na czacie: „Wyślij mi ten kod”. Co to najpewniej znaczy?'
+    answer: Ktoś próbuje wejść na twoje konto
+    wrong:
+      - Kolega nie może wejść na swoje konto
+      - Kod przyszedł z powodu aktualizacji
+      - Twoje konto zostało już usunięte
+    explanation: Ktoś mógł przejąć konto kolegi. Kodów logowania nie podajemy nikomu.
+
+  - id: online-safety-05
+    level: 1
+    question: Osoba poznana w sieci chce się spotkać i prosi, żeby nie mówić o tym rodzicom. Co zrobisz?
+    answer: powiesz o tym rodzicom
+    wrong:
+      - spotkasz się w miejscu pełnym ludzi
+      - pójdziesz razem z kolegą z klasy
+      - poprosisz najpierw o jej zdjęcie
+    explanation: Prośba o tajemnicę to sygnał ostrzegawczy. Zdjęcie można ukraść, a kolega cię nie ochroni.
+
+  - id: online-safety-06
+    level: 2
+    question: Na czacie klasy kilka osób wyśmiewa jedną osobę. Co pomoże jej najbardziej?
+    answer: zrzuty ekranu i szybka rozmowa z dorosłym
+    wrong:
+      - tak samo ostre odpowiedzi w jej obronie
+      - wyjście z czatu bez mówienia nikomu
+      - rada, żeby się tym nie przejmowała
+    explanation: Zrzuty są dowodem, a dorosły może przerwać przemoc. Ostre odpowiedzi tylko ją nakręcają.
+
+  - id: online-safety-07
+    level: 1
+    question: Masz zdjęcie, na którym widać kolegę, i chcesz je opublikować. Czego potrzebujesz?
+    answer: jego zgody
+    wrong:
+      - jego podpisu na zdjęciu
+      - ładnego filtra
+      - jego nazwy użytkownika
+    explanation: Każdy decyduje o swoim wizerunku. W przypadku dziecka zgodę wyraża też rodzic.
+
+  - id: online-safety-08
+    level: 1
+    question: Do prezentacji w szkole bierzesz zdjęcie z Internetu. Co pod nim podpiszesz?
+    answer: autora i źródło
+    wrong:
+      - nazwę wyszukiwarki
+      - swoje imię i nazwisko
+      - datę zrobienia prezentacji
+    explanation: Wyszukiwarka tylko znajduje zdjęcia. Autorem jest osoba, która je zrobiła.
+
+  - id: online-safety-09
+    level: 2
+    question: Ktoś wkleja do referatu cudzy tekst i podpisuje go swoim nazwiskiem. Co to jest?
+    answer: plagiat
+    wrong:
+      - cytat
+      - streszczenie
+      - licencja
+    explanation: Plagiat to przypisanie sobie cudzej pracy. Cytat ma cudzysłów i podanego autora.
+
+  - id: online-safety-10
+    level: 3
+    question: Kiedy możesz wstawić do referatu cudze zdanie słowo w słowo?
+    answer: gdy jest w cudzysłowie i podasz autora
+    wrong:
+      - gdy zmienisz w nim choć jedno słowo
+      - gdy strona, z której pochodzi, jest darmowa
+      - gdy autor nie napisał, że nie wolno
+    explanation: To prawo cytatu. Darmowy dostęp do strony nie oznacza, że tekst jest niczyj.
+
+  - id: online-safety-11
+    level: 1
+    question: Kończysz pracę na szkolnym komputerze, na którym używasz swojej poczty. Co jest najważniejsze?
+    answer: wylogowanie się z poczty
+    wrong:
+      - zamknięcie karty z pocztą
+      - wyłączenie monitora
+      - usunięcie plików z pulpitu
+    explanation: Po zamknięciu karty konto może nadal być otwarte. Następna osoba wejdzie na nie bez hasła.
+
+  - id: online-safety-12
+    level: 1
+    question: Po długiej pracy przy komputerze pieką cię oczy. Co zrobisz?
+    answer: przerwę i popatrzysz w dal
+    wrong:
+      - przysuniesz się do ekranu
+      - zgasisz światło w pokoju
+      - ustawisz największą jasność
+    explanation: Patrzenie w dal daje oczom odpocząć. Jasny ekran w ciemnym pokoju męczy je jeszcze bardziej.
+
+  - id: online-safety-13
+    level: 2
+    question: Jak ustawić monitor do dłuższej pracy?
+    answer: na wprost, z górą ekranu na wysokości oczu
+    wrong:
+      - na wprost, z dołem ekranu na wysokości oczu
+      - z boku, żeby obok zmieścił się zeszyt
+      - najbliżej, jak się da, żeby lepiej widzieć
+    explanation: Patrzysz wtedy lekko w dół i nie wyginasz szyi. Od oczu do ekranu powinno być około 50-70 cm.
+
+  - id: online-safety-14
+    level: 2
+    question: Telefon proponuje aktualizację systemu. Dlaczego warto ją zainstalować?
+    answer: Naprawia luki, przez które można się włamać
+    wrong:
+      - Zmienia stare hasła na nowe i silniejsze
+      - Robi kopię zapasową wszystkich zdjęć
+      - Usuwa aplikacje, których nie używasz
+    explanation: Przestępcy szukają znanych błędów w starych wersjach. Aktualizacja je usuwa.
+
+  - id: online-safety-15
+    level: 3
+    question: Wirus zaszyfrował wszystkie pliki w komputerze. Co pozwoli je odzyskać?
+    answer: kopia na odłączonym dysku
+    wrong:
+      - kopia w drugim folderze tego komputera
+      - zmiana hasła do komputera na silniejsze
+      - ponowne uruchomienie komputera
+    explanation: Wirus szyfruje też kopie w tym samym komputerze. Bezpieczna jest tylko taka, do której nie miał dostępu.
+
+  - id: online-safety-16
+    level: 2
+    question: Ktoś poznał twoje hasło, ale masz włączone logowanie dwuetapowe. Czego mu jeszcze brakuje?
+    answer: kodu z twojego telefonu
+    wrong:
+      - nazwy twojego konta
+      - twojego adresu e-mail
+      - twojej daty urodzenia
+    explanation: Drugi etap wymaga czegoś, co masz tylko ty. Nazwę konta i e-mail łatwo znaleźć.
+
+  - id: online-safety-17
+    level: 2
+    question: Masz to samo hasło w grze, w poczcie i w dzienniku. Z gry wyciekły hasła. Które konta są zagrożone?
+    answer: wszystkie trzy
+    wrong:
+      - tylko konto w grze
+      - konto w grze i dziennik
+      - żadne, jeśli hasło jest długie
+    explanation: Przestępcy sprawdzają wykradzione hasła na innych stronach. Dlatego każde konto powinno mieć inne.
+
+  - id: online-safety-18
+    level: 3
+    question: Który adres prowadzi do prawdziwej strony gov.pl?
+    answer: www.gov.pl/zdrowie
+    wrong:
+      - www.g0v.pl/zdrowie
+      - gov.pl.zdrowie-info.com
+      - gov-pl.com/zdrowie
+    explanation: 'Liczy się to, co stoi tuż przed pierwszym ukośnikiem: gov.pl. W pozostałych adresach są tam inne nazwy, a w jednym zero zamiast litery o.'
+
+  - id: online-safety-19
+    level: 3
+    question: Czy kłódka przy adresie strony oznacza, że stronie można zaufać?
+    answer: false
+    explanation: Kłódka mówi tylko, że połączenie jest szyfrowane. Oszust też może mieć ją na swojej stronie.
+
+  - id: online-safety-20
+    level: 1
+    question: Czy wpis usunięty z twojego profilu może nadal gdzieś istnieć?
+    answer: true
+    explanation: Ktoś mógł zrobić zrzut ekranu lub przesłać go dalej. Dlatego warto pomyśleć przed publikacją.
+
+  - id: online-safety-21
+    level: 2
+    question: Co piątek wrzucasz publicznie zdjęcie z treningu z nazwą klubu. Czego dowie się o tobie obca osoba?
+    answer: gdzie i kiedy można cię spotkać
+    wrong:
+      - jakie masz hasło do konta klubu
+      - jaki masz numer telefonu
+      - kto ogląda twoje zdjęcia
+    explanation: Kilka zwykłych wpisów razem zdradza twój plan dnia. Pomaga profil prywatny.
+
+  - id: online-safety-22
+    level: 1
+    question: Skąd najbezpieczniej pobrać grę?
+    answer: ze strony producenta
+    wrong:
+      - z linku w opisie filmu
+      - z reklamy w wyszukiwarce
+      - z pliku od osoby z forum
+    explanation: Producent udostępnia oryginał. Pliki z przypadkowych linków mogą zawierać wirusy.
+
+  - id: online-safety-23
+    level: 2
+    question: Kolega ma płatną grę z licencją na jeden komputer i chce ci zrobić kopię. Jak to ocenisz?
+    answer: Nie wolno, bo licencja jest na jeden komputer
+    wrong:
+      - Wolno, bo gra jest już opłacona
+      - Wolno, jeśli nie weźmie za to pieniędzy
+      - Wolno, jeśli zagrasz tylko kilka razy
+    explanation: Kupując grę, kolega dostał prawo do używania jej na jednym komputerze, a nie do rozdawania.
+
+  - id: online-safety-24
+    level: 2
+    question: 'Reklama krzyczy: „Telefon za 1 zł! Zostały 2 minuty!”. Po co jest w niej odliczanie?'
+    answer: Ma skłonić do decyzji bez namysłu
+    wrong:
+      - Pokazuje, ile potrwa ładowanie strony
+      - Chroni sklep przed zbyt dużym ruchem
+      - Pomaga porównać cenę z innymi sklepami
+    explanation: Pośpiech to częsta sztuczka oszustów. Im bardziej ktoś cię pogania, tym bardziej warto się zatrzymać.

@@ -1,0 +1,346 @@
+title: Genetyka
+description: DNA, chromosomy, podziały komórek, dziedziczenie cech i grup krwi oraz mutacje.
+icon: 🎲
+requires:
+  - basics
+
+examples:
+  - title: Krzyżówka genetyczna
+    for: [genetics-12, genetics-13, genetics-17, genetics-27, recessive-offspring]
+    problem: Fioletowy kolor kwiatów grochu (A) dominuje nad białym (a). Skrzyżowano dwie rośliny o genotypach Aa. Jaka część potomstwa będzie miała białe kwiaty?
+    steps:
+      - 'Każda roślina daje gamety dwóch rodzajów: A oraz a.'
+      - 'Łączymy je na wszystkie sposoby: AA, Aa, Aa, aa.'
+      - Biały kolor jest recesywny, więc białe kwiaty ma tylko aa.
+      - To 1 z 4 możliwości, czyli 25%.
+    try:
+      problem: Skrzyżowano roślinę Aa z rośliną aa. Jaka część potomstwa będzie miała białe kwiaty?
+      steps:
+        - Pierwsza roślina daje gamety A oraz a, a druga tylko a.
+        - 'Możliwe połączenia to Aa, Aa, aa, aa. Białe kwiaty ma $\boxed{?}$'
+      answer: '50%'
+      wrong: ['25%', '75%', '100%']
+      explanation: Dwa z czterech połączeń to aa, a tylko takie rośliny mają białe kwiaty.
+
+tasks:
+  - id: genetics-01
+    level: 2
+    question: Fragment jednej nici DNA ma kolejność ATTGC. Jaką kolejność ma druga nić?
+    answer: TAACG
+    wrong:
+      - ATTGC
+      - GCCAT
+      - CGGTA
+    explanation: Naprzeciw A zawsze leży T, a naprzeciw G zawsze C. Nici nie są jednakowe, tylko do siebie pasują.
+
+  - id: genetics-02
+    level: 1
+    question: Dlaczego przed podziałem komórki DNA musi się podwoić?
+    answer: by obie nowe komórki dostały pełną informację
+    wrong:
+      - by obie nowe komórki były dwa razy większe
+      - by obie nowe komórki miały różne geny
+      - by w komórkach zmniejszyła się liczba chromosomów
+    explanation: Podwojenie DNA to replikacja. Bez niej z każdym podziałem komórki miałyby coraz mniej genów.
+
+  - id: genetics-03
+    level: 3
+    question: Z jednej cząsteczki DNA w replikacji powstają dwie. Z czego składa się każda z nich?
+    answer: z jednej nici starej i jednej całkiem nowej
+    wrong:
+      - z dwóch nici starych albo dwóch nowych
+      - z dwóch nici całkiem nowych
+      - z krótkich kawałków starych nici
+    explanation: Nici się rozdzielają, a do każdej dobudowuje się pasująca nowa. Dzięki temu kopie są wierne.
+
+  - id: genetics-04
+    level: 1
+    question: Ile chromosomów ma plemnik człowieka?
+    answer: '23'
+    wrong:
+      - '46'
+      - '22'
+      - '92'
+    explanation: Gamety są haploidalne, czyli mają po jednym chromosomie z każdej pary. Po zapłodnieniu zygota ma 46.
+
+  - id: genetics-05
+    level: 3
+    question: Wyobraź sobie, że ludzkie gamety powstają przez mitozę zamiast mejozy. Ile chromosomów miałaby zygota?
+    answer: '92'
+    wrong:
+      - '46'
+      - '23'
+      - '69'
+    explanation: Każda gameta miałaby 46 chromosomów, więc zygota 92. Mejoza zmniejsza liczbę chromosomów o połowę i temu zapobiega.
+
+  - id: genetics-06
+    level: 2
+    question: Gdzie w ciele człowieka zachodzi mejoza?
+    answer: w jądrach i jajnikach
+    wrong:
+      - w skórze i szpiku kostnym
+      - w mózgu i rdzeniu kręgowym
+      - we wszystkich rosnących narządach
+    explanation: Mejoza służy tylko powstawaniu gamet. Skóra i inne narządy rosną i goją się dzięki mitozie.
+
+  - id: genetics-07
+    level: 2
+    question: Od czego zależy płeć dziecka?
+    answer: od tego, czy plemnik ma chromosom X, czy Y
+    wrong:
+      - od tego, czy komórka jajowa ma chromosom X, czy Y
+      - od tego, który z rodziców jest starszy
+      - od tego, czy ojciec ma dominujące geny
+    explanation: Komórka jajowa ma zawsze X. Plemnik z X daje dziewczynkę, a z Y chłopca.
+
+  - id: genetics-08
+    level: 2
+    question: Pewna para ma trzy córki i spodziewa się czwartego dziecka. Jaka jest szansa, że będzie to chłopiec?
+    answer: około 50%
+    wrong:
+      - około 25%
+      - około 75%
+      - około 100%
+    explanation: Każde zapłodnienie jest niezależne od poprzednich. Połowa plemników ma chromosom X, a połowa Y.
+
+  - id: genetics-09
+    level: 1
+    question: Roślina ma genotyp Aa i czerwone kwiaty. Co jest jej fenotypem?
+    answer: czerwona barwa kwiatów
+    wrong:
+      - zapis Aa
+      - allel A
+      - chromosom z allelem a
+    explanation: Fenotyp to widoczna cecha, a genotyp to zestaw alleli, czyli Aa.
+
+  - id: genetics-10
+    level: 1
+    question: Która para zawiera same homozygoty?
+    answer: AA i aa
+    wrong:
+      - AA i Aa
+      - Aa i aa
+      - Aa i Aa
+    explanation: Homozygota ma dwa jednakowe allele, dominujące albo recesywne. Aa to heterozygota.
+
+  - id: genetics-28
+    level: 2
+    question: 'Bliźnięta jednojajowe wychowały się w różnych domach. Jedno waży 62 kg, a drugie 75 kg. Grupę krwi mają tę samą. Jaki to daje wniosek?'
+    answer: 'Na masę ciała wpływa też środowisko'
+    wrong:
+      - 'Masa ciała w ogóle nie zależy od genów'
+      - 'Bliźnięta jednojajowe mają różne geny'
+      - 'Grupa krwi zależy od sposobu odżywiania'
+    explanation: 'Geny mają takie same, więc różnica wynika z trybu życia i diety. Grupa krwi zależy tylko od genów.'
+
+  - id: genetics-12
+    level: 2
+    question: Mukowiscydoza ujawnia się u osób aa. Oboje rodzice są zdrowi i mają genotyp Aa. Jakie jest ryzyko, że ich dziecko będzie chore?
+    answer: '25%'
+    wrong:
+      - '50%'
+      - '75%'
+      - '0%'
+    explanation: Możliwe połączenia to AA, Aa, Aa i aa. Chore jest tylko aa, czyli jedno z czterech.
+
+  - id: genetics-13
+    level: 1
+    question: Żółty kolor nasion grochu (A) dominuje nad zielonym (a). Skrzyżowano rośliny AA i aa. Jakie nasiona powstaną?
+    answer: wszystkie żółte
+    wrong:
+      - wszystkie zielone
+      - połowa żółtych i połowa zielonych
+      - wszystkie żółtozielone
+    explanation: Każde nasiono ma genotyp Aa. Allel dominujący całkowicie zakrywa działanie recesywnego.
+
+  - id: genetics-14
+    level: 2
+    question: Matka ma grupę krwi 0, a ojciec AB. Jaką grupę może mieć dziecko?
+    answer: A lub B
+    wrong:
+      - AB lub 0
+      - tylko AB
+      - każdą z czterech
+    explanation: Od matki dziecko dostaje allel 0, a od ojca A albo B. Nie może mieć grupy żadnego z rodziców.
+
+  - id: genetics-15
+    level: 3
+    question: Matka ma grupę krwi A, a ojciec B. Oboje są heterozygotami. Jakie grupy krwi mogą mieć ich dzieci?
+    answer: A, B, AB lub 0
+    wrong:
+      - A, B lub AB
+      - A lub B
+      - tylko AB
+    explanation: Matka przekazuje allel A lub 0, a ojciec B lub 0. Dziecko z dwoma allelami 0 ma grupę 0.
+
+  - id: genetics-16
+    level: 3
+    question: Matka i dziecko mają grupę krwi 0. Której grupy krwi na pewno nie ma biologiczny ojciec?
+    answer: AB
+    wrong:
+      - A
+      - B
+      - '0'
+    explanation: Dziecko dostało allel 0 także od ojca. Osoba z grupą AB ma allele A i B, więc nie może go przekazać.
+
+  - id: genetics-17
+    level: 2
+    question: Oboje rodzice mają krew Rh+ (cecha dominująca), a ich dziecko Rh−. Jak to możliwe?
+    answer: Oboje rodzice są heterozygotami
+    wrong:
+      - Oboje rodzice są homozygotami dominującymi
+      - Jedno z rodziców jest homozygotą recesywną
+      - U dziecka ujawnił się allel dominujący
+    explanation: Każde z rodziców ma genotyp Dd i przekazało dziecku allel d. Homozygota recesywna miałaby krew Rh−.
+
+  - id: genetics-18
+    level: 2
+    question: Komórka skóry człowieka ma 46 chromosomów. Ile z nich to autosomy?
+    answer: '44'
+    wrong:
+      - '46'
+      - '23'
+      - '22'
+    explanation: 'Dwa chromosomy to chromosomy płci: XX lub XY. Pozostałe 44, czyli 22 pary, to autosomy.'
+
+  - id: genetics-19
+    level: 1
+    question: Co najbardziej zwiększa ryzyko mutacji w komórkach skóry?
+    answer: częste opalanie się w solarium
+    wrong:
+      - praca przy monitorze komputera
+      - pływanie w chlorowanej wodzie
+      - mycie skóry gorącą wodą
+    explanation: Promieniowanie UV uszkadza DNA. Do czynników mutagennych należą też promieniowanie X i dym tytoniowy.
+
+  - id: genetics-20
+    level: 2
+    question: Co jest przyczyną zespołu Downa?
+    answer: dodatkowy chromosom 21
+    wrong:
+      - brak chromosomu 21
+      - dodatkowy chromosom X
+      - mutacja jednego genu na chromosomie 21
+    explanation: Osoby z zespołem Downa mają 47 chromosomów. Mutacja jednego genu wywołuje na przykład mukowiscydozę.
+
+  - id: genetics-21
+    level: 2
+    question: Czy dziecko odziedziczy opaleniznę po rodzicach?
+    answer: false
+    explanation: Dziedziczymy geny, a opalenizna to cecha nabyta. Odziedziczyć można naturalną barwę skóry.
+
+  - id: genetics-22
+    level: 2
+    question: Dlaczego palenie papierosów może prowadzić do raka płuca?
+    answer: Składniki dymu wywołują mutacje w komórkach płuc
+    wrong:
+      - Składniki dymu zatrzymują wszystkie podziały komórek
+      - Nikotyna zmniejsza w komórkach liczbę chromosomów
+      - Nikotyna zamienia mitozę w płucach w mejozę
+    explanation: Gdy mutacje uszkodzą geny kontrolujące podziały, komórka dzieli się bez ograniczeń i powstaje nowotwór.
+
+  - id: genetics-23
+    level: 3
+    question: W komórce skóry na ramieniu matki zaszła mutacja. Czy jej przyszłe dziecko ją odziedziczy?
+    answer: Nie, bo nie zaszła w komórkach rozrodczych
+    wrong:
+      - Nie, bo mutacji nigdy się nie dziedziczy
+      - Tak, bo dziecko dostaje od matki połowę genów
+      - Tak, bo mutacja przechodzi z krwią do gamet
+    explanation: Dziecko powstaje z gamet, więc dziedziczy tylko mutacje obecne w ich DNA.
+
+  - id: genetics-24
+    level: 3
+    question: Tuż przed podziałem każdy z 46 chromosomów człowieka składa się z dwóch chromatyd. Ile chromatyd dostanie każda komórka po mitozie?
+    answer: '46'
+    wrong:
+      - '23'
+      - '92'
+      - '184'
+    explanation: Komórka ma wtedy 92 chromatydy. Rozchodzą się one po równo, więc każda nowa komórka dostaje 46.
+
+  - id: genetics-25
+    level: 2
+    question: Rodowód pokazuje chorobę zależną od jednego genu, niesprzężoną z płcią. Zamalowany symbol to osoba chora. Jakie genotypy mają rodzice?
+    figure:
+      alt: Rodowód. Zdrowy ojciec i zdrowa matka mają zdrową córkę i chorego syna
+      box: [0, 0, 8, 5]
+      draw:
+        - { line: [[2.5, 4.6], [2.5, 3.6], [1.5, 3.6], [1.5, 4.6], [2.5, 4.6]] }
+        - { circle: [6, 4.1, 0.55] }
+        - { line: [[2.5, 4.1], [5.45, 4.1]] }
+        - { line: [[4, 4.1], [4, 2.4]] }
+        - { line: [[2, 1.3], [2, 2.4], [6, 2.4], [6, 1.3]] }
+        - { circle: [2, 0.75, 0.55] }
+        - { area: [[5.5, 0.3], [6.5, 0.3], [6.5, 1.3], [5.5, 1.3]], tone: accent }
+    answer: Aa i Aa
+    wrong: [AA i Aa, AA i AA, Aa i aa]
+    explanation: Chory syn ma genotyp aa, więc dostał allel a od każdego z rodziców. Oni są zdrowi, czyli mają też allel A.
+
+  - id: genetics-26
+    level: 2
+    question: W lewej ramce jest komórka ciała pewnego owada. Która komórka może być jego prawidłową gametą?
+    figure:
+      alt: 'Komórka ciała ma dwa długie i dwa krótkie chromosomy. Komórka A ma dwa długie, komórka B jeden długi i jeden krótki, a komórka C dwa długie i dwa krótkie'
+      box: [0, 0, 300, 170]
+      draw:
+        - { area: [[4, 30], [96, 30], [96, 140], [4, 140]] }
+        - { line: [[22, 60], [22, 120]], tone: accent }
+        - { line: [[40, 60], [40, 120]], tone: accent }
+        - { line: [[60, 78], [60, 102]] }
+        - { line: [[78, 78], [78, 102]] }
+        - { text: [50, 14], is: komórka ciała }
+        - { circle: [140, 90, 29] }
+        - { circle: [206, 90, 29] }
+        - { circle: [271, 90, 28] }
+        - { line: [[132, 68], [132, 112]], tone: accent }
+        - { line: [[148, 68], [148, 112]], tone: accent }
+        - { line: [[198, 68], [198, 112]], tone: accent }
+        - { line: [[215, 78], [215, 102]] }
+        - { line: [[254, 74], [254, 106]], tone: accent }
+        - { line: [[265, 68], [265, 112]], tone: accent }
+        - { line: [[277, 78], [277, 102]] }
+        - { line: [[288, 78], [288, 102]] }
+        - { text: [142, 42], is: A }
+        - { text: [208, 42], is: B }
+        - { text: [270, 42], is: C }
+    answer: komórka B
+    wrong: [komórka A, komórka C, żadna z nich]
+    explanation: Gameta ma po jednym chromosomie z każdej pary, czyli jeden długi i jeden krótki. A też ma dwa chromosomy, ale oba z tej samej pary.
+
+  - id: genetics-27
+    level: 1
+    question: To krzyżówka genetyczna z pustymi polami. Jaka jest szansa na potomka z cechą recesywną?
+    figure:
+      alt: 'Tabela krzyżówki dwa na dwa. Gamety jednego rodzica nad tabelą: A i a. Gamety drugiego rodzica z boku: a i a. Pola są puste'
+      box: [0, 0, 300, 180]
+      draw:
+        - { area: [[90, 10], [230, 10], [230, 130], [90, 130]] }
+        - { line: [[160, 10], [160, 130]] }
+        - { line: [[90, 70], [230, 70]] }
+        - { text: [125, 150], is: A }
+        - { text: [195, 150], is: a }
+        - { text: [68, 100], is: a }
+        - { text: [68, 40], is: a }
+    answer: 50%
+    wrong: [25%, 75%, 100%]
+    explanation: 'Po wypełnieniu pól masz dwa razy Aa i dwa razy aa, czyli połowę potomstwa aa. Wynik 25% wychodzi z krzyżówki Aa i Aa.'
+
+generators:
+  - id: gamete-chromosomes
+    params: { n: [ 4, 39 ] }
+    compute: { c: 2*n }
+    question: 'Liczba chromosomów w komórce skóry pewnego zwierzęcia: **<c>**. Ile chromosomów ma jego gameta?'
+    answer: n
+    wrong: [ c, 2*c, n - 1, n + 1, n + 2 ]
+    option: <value>
+    explanation: 'Gameta powstaje w mejozie i ma o połowę mniej chromosomów: $<c> : 2 = <n>$.'
+
+  - id: recessive-offspring
+    params: { k: [ 6, 60 ] }
+    compute: { N: 4*k, D: 3*k }
+    question: 'Skrzyżowano dwie rośliny grochu o genotypach Aa. Liczba potomstwa: **<N>**. Ilu roślin o genotypie aa można się spodziewać?'
+    answer: k
+    wrong: [ 2*k, 3*k, 4*k, k + 5 ]
+    option: około <value>
+    explanation: 'Genotyp aa ma średnio jedna roślina na cztery: $<N> : 4 = <k>$. Cechę dominującą pokaże około <D> roślin.'

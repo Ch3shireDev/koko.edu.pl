@@ -1,0 +1,381 @@
+title: Wstęp do chemii organicznej
+description: Grupy związków, nazwy systematyczne, izomery i typy reakcji.
+icon: 🧩
+
+examples:
+  - title: Nazwa węglowodoru rozgałęzionego
+    for: [organic-intro-14, organic-intro-22, organic-intro-24, organic-intro-25]
+    problem: 'Jak nazywa się związek $CH_3CH(CH_3)CH_2CH_3$?'
+    steps:
+      - Najdłuższy łańcuch ma 4 atomy węgla, więc podstawą nazwy jest butan.
+      - 'W nawiasie jest grupa $CH_3$, czyli metylowa.'
+      - Numerujesz od końca bliższego podstawnikowi. Grupa metylowa jest przy atomie nr 2.
+      - Nazwa to 2-metylobutan.
+    try:
+      problem: 'Jak nazywa się związek $CH_3CH_2CH(CH_3)CH_2CH_3$?'
+      steps:
+        - Najdłuższy łańcuch ma 5 atomów węgla, więc podstawą nazwy jest pentan.
+        - Grupa metylowa jest przy środkowym atomie.
+        - 'Nazwa to $\boxed{?}$'
+      answer: 3-metylopentan
+      wrong:
+        - 2-etylobutan
+        - 3-metylobutan
+        - 2-metylopentan
+      explanation: Łańcuch główny ma 5 atomów węgla. 2-etylobutan wychodzi, gdy przeoczysz najdłuższy łańcuch.
+
+  - title: Szukanie izomerów
+    for: [organic-intro-10]
+    problem: Czy butan i 2-metylopropan są izomerami?
+    steps:
+      - 'Butan $CH_3CH_2CH_2CH_3$ ma wzór sumaryczny $C_4H_{10}$.'
+      - '2-metylopropan $CH_3CH(CH_3)CH_3$ też ma wzór $C_4H_{10}$.'
+      - Wzór sumaryczny jest ten sam, a budowa inna. To izomery.
+    try:
+      problem: 'Który związek jest izomerem pentanu $C_5H_{12}$?'
+      steps:
+        - Izomer musi mieć 5 atomów węgla i 12 atomów wodoru, ale inną budowę.
+        - 'Szukany związek to $\boxed{?}$'
+      answer: 2-metylobutan
+      wrong:
+        - 2-metylopropan
+        - 2-metylopentan
+        - pent-1-en
+      explanation: '2-metylobutan ma 4 atomy węgla w łańcuchu i 1 w podstawniku, razem $C_5H_{12}$. Pent-1-en ma o 2 atomy wodoru mniej.'
+
+tasks:
+  - id: organic-intro-01
+    level: 1
+    question: Do której grupy związków należy $CH_3CH_2CHO$?
+    answer: do aldehydów
+    wrong:
+      - do alkoholi
+      - do ketonów
+      - do kwasów karboksylowych
+    explanation: Grupa $-CHO$ na końcu łańcucha to grupa aldehydowa. W kwasach jest $-COOH$, a w alkoholach $-OH$.
+
+  - id: organic-intro-02
+    level: 1
+    question: Który wzór przedstawia ester?
+    answer: $CH_3COOCH_3$
+    wrong:
+      - $CH_3CH_2COOH$
+      - $CH_3COCH_3$
+      - $CH_3CH(OH)CH_3$
+    explanation: W estrze grupa $-COO-$ łączy dwa fragmenty węglowodorowe. Gdy na końcu jest $-COOH$, to kwas.
+
+  - id: organic-intro-03
+    level: 1
+    question: Który związek jest aminą?
+    answer: $CH_3CH_2NH_2$
+    wrong:
+      - $CH_3CH_2NO_2$
+      - $CH_3CONH_2$
+      - $CH_3CH_2OH$
+    explanation: W aminie atom azotu z wodorem łączy się wprost z grupą węglowodorową. W $CH_3CONH_2$ sąsiaduje z grupą $CO$, więc to nie amina.
+
+  - id: organic-intro-04
+    level: 2
+    question: Cząsteczka $CH_3CH(OH)COOH$ ma dwie różne grupy funkcyjne. Do której grupy związków należy?
+    answer: do hydroksykwasów
+    wrong:
+      - do aminokwasów
+      - do estrów
+      - do cukrów
+    explanation: Ma grupę hydroksylową $-OH$ i karboksylową $-COOH$. To kwas mlekowy.
+
+  - id: organic-intro-05
+    level: 2
+    question: Węglowodór ma łańcuch otwarty i wzór $C_6H_{12}$. Do której grupy należy?
+    answer: do alkenów
+    wrong:
+      - do alkanów
+      - do alkinów
+      - do aromatycznych
+    explanation: Wzór pasuje do $C_nH_{2n}$. Alkan miałby 14 atomów wodoru, a alkin 10.
+
+  - id: organic-intro-06
+    level: 1
+    question: Który związek jest homologiem etanu?
+    answer: propan
+    wrong:
+      - eten
+      - etyn
+      - etanol
+    explanation: Homologi mają ten sam typ budowy i różnią się o grupy $CH_2$. Eten i etyn mają wiązania wielokrotne.
+
+  - id: organic-intro-07
+    level: 2
+    question: Jaki wzór ma następny po propan-1-olu homolog w szeregu alkoholi?
+    answer: $C_4H_9OH$
+    wrong:
+      - $C_3H_5OH$
+      - $C_4H_7OH$
+      - $C_3H_6(OH)_2$
+    explanation: Kolejny homolog ma o jedną grupę $CH_2$ więcej niż $C_3H_7OH$, a liczba grup $-OH$ się nie zmienia.
+
+  - id: organic-intro-08
+    level: 2
+    question: Jaka izomeria łączy propan-1-ol i propan-2-ol?
+    answer: położenia
+    wrong:
+      - szkieletowa
+      - grup funkcyjnych
+      - żadna, to homologi
+    explanation: Szkielet i grupa funkcyjna są te same. Inny jest tylko numer atomu węgla, przy którym stoi $-OH$.
+
+  - id: organic-intro-09
+    level: 2
+    question: Propanal i propanon mają wzór $C_3H_6O$. Jaka izomeria je łączy?
+    answer: grup funkcyjnych
+    wrong:
+      - położenia
+      - szkieletowa
+      - żadna, to homologi
+    explanation: Jeden związek jest aldehydem, a drugi ketonem, więc należą do różnych grup.
+
+  - id: organic-intro-10
+    level: 3
+    question: Ile izomerów konstytucyjnych ma alkan o wzorze $C_5H_{12}$?
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '5'
+    explanation: To pentan, 2-metylobutan i 2,2-dimetylopropan. Łańcuch zapisany od drugiego końca to nadal ten sam związek.
+
+  - id: organic-intro-11
+    level: 3
+    question: Która para to izomery?
+    answer: kwas etanowy i metanian metylu
+    wrong:
+      - propan-1-ol i propanal
+      - but-1-en i butan
+      - etanol i etano-1,2-diol
+    explanation: Kwas $CH_3COOH$ i ester $HCOOCH_3$ mają wzór $C_2H_4O_2$. W pozostałych parach wzory sumaryczne są różne.
+
+  - id: organic-intro-12
+    level: 1
+    question: Jak nazywa się związek $CH_3CH_2CH=CH_2$?
+    answer: but-1-en
+    wrong:
+      - but-3-en
+      - but-2-en
+      - but-1-yn
+    explanation: Numerujesz od końca bliższego wiązaniu podwójnemu, więc zaczyna się ono przy atomie nr 1, a nie 3.
+
+  - id: organic-intro-13
+    level: 2
+    question: Jak nazywa się związek $CH_3CHClCH_2CH_3$?
+    answer: 2-chlorobutan
+    wrong:
+      - 3-chlorobutan
+      - 2-chloropropan
+      - 1-chlorobutan
+    explanation: Łańcuch ma 4 atomy węgla. Licząc od lewej, chlor jest przy atomie nr 2, a wybieramy najmniejszy numer.
+
+  - id: organic-intro-14
+    level: 3
+    question: Jak nazywa się związek $CH_3C(CH_3)_2CH_2CH(CH_3)CH_3$?
+    answer: 2,2,4-trimetylopentan
+    wrong:
+      - 2,4,4-trimetylopentan
+      - 2,2,4-trimetyloheksan
+      - 2,4-dimetyloheksan
+    explanation: Łańcuch ma 5 atomów węgla, a podstawniki są trzy. Zestaw 2,2,4 jest niższy niż 2,4,4.
+
+  - id: organic-intro-15
+    level: 2
+    question: Który wzór ma pentan-2-on?
+    answer: $CH_3COCH_2CH_2CH_3$
+    wrong:
+      - $CH_3CH_2COCH_2CH_3$
+      - $CH_3CH_2CH_2CH_2CHO$
+      - $CH_3COCH_2CH_3$
+    explanation: Końcówka -on oznacza keton, a grupa $CO$ jest drugim z pięciu atomów węgla..
+
+  - id: organic-intro-16
+    level: 3
+    question: Porównaj pentan, jego dwa izomery i butan. Który związek wrze w najwyższej temperaturze?
+    answer: pentan
+    wrong:
+      - 2-metylobutan
+      - 2,2-dimetylopropan
+      - butan
+    explanation: Długie, proste cząsteczki przyciągają się na większej powierzchni. Rozgałęzienie i krótszy łańcuch obniżają temperaturę wrzenia.
+
+  - id: organic-intro-17
+    level: 1
+    question: Jaki to typ reakcji? $CH_2=CH_2 + Br_2 \rightarrow CH_2BrCH_2Br$
+    answer: addycja
+    wrong:
+      - substytucja
+      - eliminacja
+      - kondensacja
+    explanation: Wiązanie podwójne pęka i cały brom się przyłącza. Powstaje jeden produkt.
+
+  - id: organic-intro-18
+    level: 2
+    question: Jaki to typ reakcji? $CH_3CH_2OH \rightarrow CH_2=CH_2 + H_2O$
+    answer: eliminacja
+    wrong:
+      - addycja
+      - substytucja
+      - polimeryzacja
+    explanation: Od jednej cząsteczki odrywa się woda i powstaje wiązanie podwójne. To odwrotność addycji.
+
+  - id: organic-intro-19
+    level: 1
+    question: Jaki to typ reakcji? $CH_4 + Cl_2 \rightarrow CH_3Cl + HCl$
+    answer: substytucja
+    wrong:
+      - addycja
+      - eliminacja
+      - polimeryzacja
+    explanation: Atom chloru zastępuje atom wodoru. Metan nie ma wiązania wielokrotnego, więc nic nie może się do niego przyłączyć.
+
+  - id: organic-intro-20
+    level: 3
+    question: Czym kondensacja różni się od addycji?
+    answer: Odszczepia się w niej mała cząsteczka
+    wrong:
+      - Pęka w niej wiązanie podwójne między atomami węgla
+      - Zachodzi tylko między węglowodorami
+      - Powstaje w niej tylko jeden produkt
+    explanation: W kondensacji dwie cząsteczki łączą się i oddają na przykład wodę. W addycji cały substrat trafia do jednego produktu.
+
+  - id: organic-intro-21
+    level: 3
+    question: Pentan (72 g/mol) i butan-1-ol (74 g/mol) mają podobne masy molowe, ale alkohol wrze o około 80 °C wyżej. Dlaczego?
+    answer: Jego cząsteczki łączą wiązania wodorowe
+    wrong:
+      - Jego cząsteczki mają dłuższy łańcuch węglowy
+      - Jego cząsteczki są zbudowane z jonów
+      - Jego wiązania w łańcuchu węglowym są znacznie mocniejsze
+    explanation: Grupy $-OH$ sąsiednich cząsteczek przyciągają się wiązaniami wodorowymi. Podczas wrzenia nie pękają wiązania w łańcuchu.
+
+  - id: organic-intro-22
+    level: 2
+    question: Jak nazywa się związek z rysunku?
+    figure:
+      alt: Łańcuch CH3, CH, CH2, CH3, a do drugiego atomu węgla dołączona jest grupa CH3
+      box: [0, 0, 10, 4]
+      draw:
+        - { line: [[1, 1], [9, 1]] }
+        - { line: [[3.7, 1], [3.7, 3.3]] }
+        - { text: [1, 1], is: CH₃ }
+        - { text: [3.7, 1], is: CH }
+        - { text: [6.3, 1], is: CH₂ }
+        - { text: [9, 1], is: CH₃ }
+        - { text: [3.7, 3.3], is: CH₃ }
+    answer: 2-metylobutan
+    wrong: [3-metylobutan, pentan, 2-metylopropan]
+    explanation: Najdłuższy łańcuch ma 4 atomy węgla, a numerujesz go od końca bliższego grupie $CH_3$. Dlatego 2, a nie 3.
+
+  - id: organic-intro-23
+    level: 1
+    question: W narożach rysunku są atomy węgla, a atomów wodoru nie narysowano. Jaki wzór sumaryczny ma ten związek?
+    figure:
+      alt: Sześciokąt foremny, w którym wiązania pojedyncze i podwójne występują na przemian
+      box: [-2.4, -1.2, 2.4, 1.2]
+      draw:
+        - { line: [[0, 1], [0.866, 0.5], [0.866, -0.5], [0, -1], [-0.866, -0.5], [-0.866, 0.5], [0, 1]] }
+        - { line: [[0.1, 0.8], [0.64, 0.49]] }
+        - { line: [[0.1, -0.8], [0.64, -0.49]] }
+        - { line: [[-0.7, 0.36], [-0.7, -0.36]] }
+    answer: '$C_6H_6$'
+    wrong: ['$C_6H_{12}$', '$C_6H_{10}$', '$C_6H_{14}$']
+    explanation: Każdy węgiel ma 4 wiązania. Trzy łączą go z sąsiadami, więc zostaje miejsce na jeden atom wodoru. To benzen.
+
+  - id: organic-intro-24
+    level: 2
+    question: 'Końce i załamania linii to atomy węgla. Jak nazywa się ten alkan?'
+    figure:
+      alt: 'Zygzak z pięciu atomów węgla. Od drugiego atomu odchodzi w górę odgałęzienie z dwóch atomów węgla'
+      box: [0, 0, 300, 90]
+      draw:
+        - { line: [[70, 5], [105, 25]] }
+        - { line: [[105, 25], [140, 5]] }
+        - { line: [[140, 5], [175, 25]] }
+        - { line: [[175, 25], [210, 5]] }
+        - { line: [[105, 25], [105, 65]] }
+        - { line: [[105, 65], [70, 85]] }
+    answer: '3-metyloheksan'
+    wrong: ['2-etylopentan', '4-metyloheksan', '2-metyloheksan']
+    explanation: 'Najdłuższy łańcuch ma 6 atomów i skręca w odgałęzienie. Grupa $CH_3$ jest przy trzecim atomie, licząc od bliższego końca.'
+
+  - id: organic-intro-25
+    level: 2
+    question: 'Końce i załamania linii to atomy węgla. Który wzór przedstawia 2-metylobutan?'
+    figure:
+      alt: 'Cztery wzory szkieletowe. A: pięć atomów węgla bez rozgałęzień, łańcuch wygięty w łuk. B: łańcuch z czterech atomów z odgałęzieniem przy trzecim. C: łańcuch z pięciu atomów z odgałęzieniem przy drugim. D: atom węgla połączony z czterema innymi'
+      box: [0, 0, 300, 180]
+      draw:
+        - { line: [[0, 95], [145, 95], [145, 180], [0, 180], [0, 95]] }
+        - { text: [12, 167], is: 'A' }
+        - { line: [[155, 95], [300, 95], [300, 180], [155, 180], [155, 95]] }
+        - { text: [167, 167], is: 'B' }
+        - { line: [[0, 0], [145, 0], [145, 85], [0, 85], [0, 0]] }
+        - { text: [12, 72], is: 'C' }
+        - { line: [[155, 0], [300, 0], [300, 85], [155, 85], [155, 0]] }
+        - { text: [167, 72], is: 'D' }
+        - { line: [[45, 160], [40, 125]] }
+        - { line: [[40, 125], [72, 110]] }
+        - { line: [[72, 110], [104, 125]] }
+        - { line: [[104, 125], [99, 160]] }
+        - { line: [[190, 115], [221, 133]] }
+        - { line: [[221, 133], [252, 115]] }
+        - { line: [[252, 115], [283, 133]] }
+        - { line: [[252, 115], [252, 167]] }
+        - { line: [[12, 18], [43, 36]] }
+        - { line: [[43, 36], [74, 18]] }
+        - { line: [[74, 18], [105, 36]] }
+        - { line: [[105, 36], [136, 18]] }
+        - { line: [[43, 36], [43, 70]] }
+        - { line: [[227, 42], [227, 74]] }
+        - { line: [[227, 42], [227, 10]] }
+        - { line: [[227, 42], [195, 42]] }
+        - { line: [[227, 42], [259, 42]] }
+    answer: 'wzór B'
+    wrong: ['wzór A', 'wzór C', 'wzór D']
+    explanation: 'Łańcuch ma 4 atomy, a grupa $CH_3$ jest przy drugim, licząc od bliższego końca. Wzór A to wygięty pentan, a C ma o jeden atom węgla za dużo.'
+
+generators:
+  - id: hydrogen-count-general-formula
+    params:
+      n:
+        - 2
+        - 20
+    variants:
+      - { nazwa: alkanu, wzor: 'C_nH_{2n+2}', d: 2 }
+      - { nazwa: alkenu, wzor: 'C_nH_{2n}', d: 0 }
+      - { nazwa: alkinu, wzor: 'C_nH_{2n-2}', d: -2 }
+    compute:
+      h: 2*n + d
+    question: 'Cząsteczka <nazwa> o łańcuchu otwartym ma tyle atomów węgla: **<n>**. Ile ma atomów wodoru?'
+    answer: h
+    wrong:
+      - 2*n + 2
+      - 2*n
+      - 2*n - 2
+      - 2*n + 1
+      - n + 2
+    option: <value>
+    explanation: 'Wzór ogólny to $<wzor>$, więc dla $n = <n>$ atomów wodoru jest $<h>$.'
+
+  - id: carbon-count-from-alkene-mass
+    params:
+      n:
+        - 2
+        - 20
+    compute:
+      M: 14*n
+    question: 'Alken ma masę molową **<M> g/mol** (C: 12, H: 1). Ile atomów węgla ma jego cząsteczka?'
+    answer: n
+    wrong:
+      - n + 1
+      - n - 1
+      - 2*n
+      - n + 2
+    option: <value>
+    explanation: 'Alken $C_nH_{2n}$ ma masę molową $12n + 2n = 14n$, więc $n = <M> : 14 = <n>$.'

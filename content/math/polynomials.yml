@@ -1,0 +1,285 @@
+title: Wielomiany i wyrażenia wymierne
+description: Dzielenie i rozkład wielomianów, trójkąt Pascala.
+icon: 🧩
+requires: [algebraic-expressions]
+
+examples:
+  - title: Pierwiastek całkowity i rozkład
+    for: [polynomials-02, polynomials-05, polynomials-07, polynomials-08]
+    problem: 'Rozłóż na czynniki $W(x) = x^3 - 7x + 6$.'
+    steps:
+      - 'Pierwiastki całkowite są wśród dzielników wyrazu wolnego: $\pm 1, \pm 2, \pm 3, \pm 6$.'
+      - '$W(1) = 1 - 7 + 6 = 0$, więc $W(x)$ dzieli się przez $x - 1$.'
+      - 'Po podzieleniu: $W(x) = (x - 1)(x^2 + x - 6)$.'
+      - 'Rozkładamy trójmian: $W(x) = (x - 1)(x - 2)(x + 3)$.'
+    try:
+      problem: 'Rozłóż na czynniki $W(x) = x^3 - 2x^2 - 5x + 6$. Wiadomo, że $W(1) = 0$.'
+      steps:
+        - 'Dzielimy przez $x - 1$: $W(x) = (x - 1)(x^2 - x - 6)$.'
+        - 'Trójmian to $(x + 2) \cdot \boxed{?}$'
+      answer: '$(x - 3)$'
+      wrong: ['$(x + 3)$', '$(x - 4)$', '$(x - 6)$']
+      explanation: '$(x + 2)(x - 3) = x^2 - x - 6$.'
+
+  - title: Potęga dwumianu
+    for: [polynomials-03, polynomials-24, polynomials-binomial]
+    problem: 'Rozwiń $(x + 2)^3$.'
+    steps:
+      - 'Wiersz trójkąta Pascala dla potęgi 3 to 1, 3, 3, 1.'
+      - 'Potęgi $x$ maleją, a potęgi dwójki rosną: $x^3 + 3 \cdot x^2 \cdot 2 + 3 \cdot x \cdot 4 + 8$.'
+      - 'Wynik: $x^3 + 6x^2 + 12x + 8$.'
+    try:
+      problem: 'Jaki współczynnik stoi przy $x^2$ po rozwinięciu $(x + 5)^3$?'
+      steps:
+        - 'Szukany składnik to $3 \cdot x^2 \cdot 5$.'
+        - 'Współczynnik: $3 \cdot 5 = \boxed{?}$'
+      answer: '$15$'
+      wrong: ['$5$', '$75$', '$25$']
+      explanation: 'Przy $x^2$ piątka jest w pierwszej potędze. $75$ stoi przy $x$.'
+
+tasks:
+  - id: polynomials-23
+    level: 1
+    question: 'Ile pierwiastków rzeczywistych ma wielomian $W(x) = x(x - 2)(x^2 + 1)$?'
+    answer: '$2$'
+    wrong:
+      - '$1$'
+      - '$3$'
+      - '$4$'
+    explanation: 'Pierwiastki to 0 i 2. Czynnik $x^2 + 1$ jest zawsze dodatni.'
+
+  - id: polynomials-02
+    level: 1
+    question: 'Która liczba jest pierwiastkiem wielomianu $W(x) = x^3 - 4x^2 + x + 6$?'
+    answer: '$3$'
+    wrong: ['$1$', '$-2$', '$6$']
+    explanation: '$W(3) = 27 - 36 + 3 + 6 = 0$. Dla pozostałych liczb wynik jest różny od zera.'
+
+  - id: polynomials-03
+    level: 1
+    question: 'Jakie są kolejne współczynniki w rozwinięciu $(a + b)^4$?'
+    answer: '1, 4, 6, 4, 1'
+    wrong: ['1, 4, 8, 4, 1', '1, 3, 6, 3, 1', '1, 5, 10, 5, 1']
+    explanation: 'Dodajemy sąsiednie liczby z wiersza 1, 3, 3, 1: $1 + 3 = 4$, $3 + 3 = 6$, $3 + 1 = 4$.'
+
+  - id: polynomials-04
+    level: 1
+    question: 'Który iloczyn jest równy $x^3 + 8$?'
+    answer: '$(x + 2)(x^2 - 2x + 4)$'
+    wrong: ['$(x + 2)(x^2 + 2x + 4)$', '$(x + 2)(x^2 - 4x + 4)$', '$(x + 2)(x^2 + 4)$']
+    explanation: '$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. W środku jest $ab$, a nie $2ab$.'
+
+  - id: polynomials-05
+    level: 1
+    question: 'Rozłóż na czynniki: $x^4 - 8x$'
+    answer: '$x(x - 2)(x^2 + 2x + 4)$'
+    wrong: ['$x(x - 2)(x^2 + 4x + 4)$', '$x(x - 2)(x + 2)^2$', '$x(x - 2)(x^2 + 4)$']
+    explanation: 'Najpierw wyłączamy $x$: $x(x^3 - 8)$, a potem stosujemy wzór na różnicę sześcianów.'
+
+  - id: polynomials-06
+    level: 1
+    question: 'Skróć ułamek $\frac{x^2 - 4}{x^2 + 2x}$ dla $x \neq 0$ i $x \neq -2$.'
+    answer: '$\frac{x - 2}{x}$'
+    wrong: ['$\frac{x + 2}{x}$', '$\frac{-4}{2x}$', '$\frac{x - 4}{x + 2}$']
+    explanation: '$\frac{(x - 2)(x + 2)}{x(x + 2)}$. Skracamy czynniki, a nie pojedyncze składniki $x^2$.'
+
+  - id: polynomials-07
+    level: 2
+    question: 'Rozłóż na czynniki: $x^3 - 2x^2 - 9x + 18$'
+    answer: '$(x - 2)(x - 3)(x + 3)$'
+    wrong: ['$(x + 2)(x - 3)(x + 3)$', '$(x - 2)(x^2 + 9)$', '$(x - 2)(x - 3)^2$']
+    explanation: 'Grupujemy: $x^2(x - 2) - 9(x - 2) = (x - 2)(x^2 - 9)$.'
+
+  - id: polynomials-08
+    level: 2
+    question: 'Szukasz pierwiastków całkowitych wielomianu $2x^3 - 5x^2 + x - 3$. Które liczby wystarczy sprawdzić?'
+    answer: '$\pm 1, \pm 3$'
+    wrong: ['$1, 3$', '$\pm 1, \pm 2$', '$\pm 1, \pm 2, \pm 3$']
+    explanation: 'Pierwiastek całkowity musi być dzielnikiem wyrazu wolnego $-3$. Liczą się też dzielniki ujemne.'
+
+  - id: polynomials-09
+    level: 2
+    question: 'Wykonaj dzielenie: $(x^3 - 3x^2 + 4) : (x - 2)$'
+    answer: '$x^2 - x - 2$'
+    wrong: ['$x^2 - 5x - 10$', '$x^2 + x - 2$', '$x^2 - x + 2$']
+    explanation: 'Schemat Hornera dla 2 i współczynników 1, $-3$, 0, 4 daje 1, $-1$, $-2$ i resztę 0. Pamiętaj o zerze przy $x$.'
+
+  - id: polynomials-24
+    level: 2
+    question: 'Ile wyrazów ma rozwinięcie $(a + b)^7$ po redukcji?'
+    answer: '$8$'
+    wrong:
+      - '$7$'
+      - '$14$'
+      - '$128$'
+    explanation: 'Wykładnik przy $a$ zmienia się od 7 do 0, co daje 8 wyrazów. $128$ to suma ich współczynników.'
+
+  - id: polynomials-11
+    level: 2
+    question: 'Rozwiń: $(x - 2)^3$'
+    answer: '$x^3 - 6x^2 + 12x - 8$'
+    wrong: ['$x^3 - 6x^2 + 12x + 8$', '$x^3 - 2x^2 + 4x - 8$', '$x^3 - 6x^2 - 12x - 8$']
+    explanation: '$(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$. Znaki idą na przemian.'
+
+  - id: polynomials-12
+    level: 2
+    question: 'Oblicz $\frac{1}{x - 1} - \frac{1}{x + 1}$ dla $x \neq \pm 1$.'
+    answer: '$\frac{2}{x^2 - 1}$'
+    wrong: ['$\frac{2x}{x^2 - 1}$', '$\frac{-2}{x^2 - 1}$', '$\frac{1}{x^2 - 1}$']
+    explanation: 'Licznik to $(x + 1) - (x - 1) = 2$. Minus dotyczy całego drugiego licznika.'
+
+  - id: polynomials-13
+    level: 2
+    question: 'Oblicz $\frac{2}{x} + \frac{3}{x + 1}$ dla $x \neq 0$ i $x \neq -1$.'
+    answer: '$\frac{5x + 2}{x(x + 1)}$'
+    wrong: ['$\frac{5}{2x + 1}$', '$\frac{5}{x(x + 1)}$', '$\frac{5x + 3}{x(x + 1)}$']
+    explanation: 'Wspólny mianownik to $x(x + 1)$, a licznik $2(x + 1) + 3x = 5x + 2$.'
+
+  - id: polynomials-14
+    level: 2
+    question: 'Któremu symbolowi jest równa suma $\binom{9}{4} + \binom{9}{5}$?'
+    answer: '$\binom{10}{5}$'
+    wrong: ['$\binom{18}{9}$', '$\binom{10}{9}$', '$\binom{10}{4}$']
+    explanation: 'Suma sąsiadów w wierszu daje liczbę pod nimi: $\binom{n}{k} + \binom{n}{k+1} = \binom{n+1}{k+1}$.'
+
+  - id: polynomials-25
+    level: 2
+    question: 'Wielomian $W$ dzieli się przez $(x - 2)(x + 3)$. Co na pewno zachodzi?'
+    answer: '$W(2) = 0$ i $W(-3) = 0$'
+    wrong:
+      - '$W(-2) = 0$ i $W(3) = 0$'
+      - '$W(2) = -3$ i $W(-3) = 2$'
+      - '$W(0) = 2$ i $W(1) = -3$'
+    explanation: 'Wielomian dzieli się przez $x - p$ dokładnie wtedy, gdy $W(p) = 0$. Dla $x + 3$ jest $p = -3$.'
+
+  - id: polynomials-16
+    level: 3
+    question: 'Wielomian ma postać $W(x) = (x - 1)(x + 2) \cdot Q(x) + ax + b$. Wiadomo, że $W(1) = 3$ i $W(-2) = -3$. Ile wynoszą $a$ i $b$?'
+    answer: '$a = 2$, $b = 1$'
+    wrong: ['$a = 1$, $b = 2$', '$a = 2$, $b = -1$', '$a = 3$, $b = -3$']
+    explanation: 'Dla $x = 1$ i $x = -2$ iloczyn znika, więc $a + b = 3$ i $-2a + b = -3$. Stąd $a = 2$ i $b = 1$.'
+
+  - id: polynomials-17
+    level: 3
+    question: 'Jaka jest suma wszystkich współczynników wielomianu $W(x) = (3x - 2)^{10}$ po rozwinięciu?'
+    answer: '$1$'
+    wrong: ['$0$', '$2^{10}$', '$5^{10}$']
+    explanation: 'Suma współczynników to $W(1) = (3 - 2)^{10} = 1$.'
+
+  - id: polynomials-18
+    level: 3
+    question: 'Liczba 1 jest pierwiastkiem dwukrotnym wielomianu $x^3 + ax + b$. Ile wynoszą $a$ i $b$?'
+    answer: '$a = -3$, $b = 2$'
+    wrong: ['$a = -2$, $b = 1$', '$a = -4$, $b = 3$', '$a = -1$, $b = 0$']
+    explanation: 'Bez składnika z $x^2$ suma pierwiastków jest zerem, więc trzeci to $-2$: $(x - 1)^2(x + 2) = x^3 - 3x + 2$.'
+
+  - id: polynomials-19
+    level: 3
+    question: 'Wiadomo, że $a + b = 5$ i $ab = 3$. Ile wynosi $a^3 + b^3$?'
+    answer: '$80$'
+    wrong: ['$125$', '$110$', '$170$']
+    explanation: '$a^3 + b^3 = (a + b)^3 - 3ab(a + b) = 125 - 45 = 80$.'
+
+  - id: polynomials-20
+    level: 3
+    question: 'Wiadomo, że $x + \frac{1}{x} = 3$. Ile wynosi $x^3 + \frac{1}{x^3}$?'
+    answer: '$18$'
+    wrong: ['$27$', '$24$', '$36$']
+    explanation: '$\left(x + \frac{1}{x}\right)^3 = x^3 + \frac{1}{x^3} + 3\left(x + \frac{1}{x}\right)$, więc wynik to $27 - 9 = 18$.'
+
+  - id: polynomials-21
+    level: 2
+    question: 'Który wzór może opisywać wielomian z rysunku?'
+    figure:
+      alt: 'Wykres wielomianu trzeciego stopnia. Przecina oś x w punkcie -2, a w punkcie 1 tylko jej dotyka. Z lewej strony biegnie od dołu'
+      box: [-5, -3, 5, 5]
+      axes: [x, 'y']
+      draw:
+        - { plot: '(x + 2)*(x - 1)*(x - 1)' }
+    answer: '$W(x) = (x + 2)(x - 1)^2$'
+    wrong: ['$W(x) = (x + 2)^2(x - 1)$', '$W(x) = (x - 2)(x + 1)^2$', '$W(x) = (x + 2)(x - 1)$']
+    explanation: 'W punkcie $-2$ wykres przecina oś, a w 1 tylko jej dotyka, więc 1 to pierwiastek dwukrotny. Pierwiastek $-2$ daje czynnik $x + 2$.'
+
+  - id: polynomials-22
+    level: 3
+    question: 'Na rysunku jest wykres wielomianu $W(x) = {a(x + 1)(x - 1)(x - 3)}$. Ile wynosi $a$?'
+    figure:
+      alt: 'Wykres przecina oś x w punktach -1, 1 i 3, a oś y w punkcie -2'
+      box: [-4, -4, 6, 4]
+      axes: [x, 'y']
+      draw:
+        - { plot: '-2*(x + 1)*(x - 1)*(x - 3)/3' }
+        - { dot: [0, -2] }
+    answer: '$-\frac{2}{3}$'
+    wrong: ['$\frac{2}{3}$', '$-2$', '$-\frac{3}{2}$']
+    explanation: 'Z wykresu $W(0) = -2$, a ze wzoru $W(0) = a \cdot 1 \cdot (-1) \cdot (-3) = 3a$. Zatem $a = -\frac{2}{3}$.'
+
+generators:
+  - id: polynomials-remainder
+    params: { a: [2, 5], b: [2, 6], c: [1, 9], p: [1, 4] }
+    compute: { r: p*p*p + a*p*p - b*p + c }
+    question: 'Jaka jest reszta z dzielenia $W(x) = x^3 + <a>x^2 - <b>x + <c>$ przez $x - <p>$?'
+    answer: r
+    wrong: [a*p*p - p*p*p + b*p + c, r - c, c, r + 2*b*p, r + 1]
+    option: '$<value>$'
+    explanation: 'Reszta to wartość wielomianu dla $x = <p>$: $W(<p>) = <r>$. Nie trzeba wykonywać całego dzielenia.'
+
+  - id: polynomials-binomial
+    params: { a: [2, 9] }
+    variants:
+      - { n: 3, j: x, c: 3 }
+      - { n: 4, j: x^2, c: 6 }
+      - { n: 5, j: x^3, c: 10 }
+      - { n: 6, j: x^4, c: 15 }
+    compute: { k: a*a, w: c*k }
+    question: 'Jaki współczynnik stoi przy $<j>$ po rozwinięciu $(x + <a>)^<n>$?'
+    answer: w
+    wrong: [k, c*a, c, w + k, 2*w]
+    option: '$<value>$'
+    explanation: 'Liczba z trójkąta Pascala to <c>, a $<a>$ jest w drugiej potędze: $<c> \cdot <k> = <w>$.'
+
+  - id: polynomials-divisible
+    params: { b: [2, 9], p: [2, 5] }
+    require: b - p
+    compute: { c: p*p*p, d: b*p*p, k: d - c }
+    question: 'Dla jakiego $k$ wielomian $x^3 - <b>x^2 + k$ dzieli się przez $x - <p>$?'
+    answer: k
+    wrong: [-k, c + d, -c - d, k + p, k - p]
+    option: '$k = <value>$'
+    explanation: 'Musi być $W(<p>) = 0$, czyli $<c> - <d> + k = 0$. Stąd $k = <k>$.'
+
+  - id: polynomials-remainder-from-graph
+    variants:
+      - { s: 1, p: 1, t: 'x - 1' }
+      - { s: 1, p: 2, t: 'x - 2' }
+      - { s: 1, p: 3, t: 'x - 3' }
+      - { s: 1, p: -1, t: 'x + 1' }
+      - { s: 1, p: -2, t: 'x + 2' }
+      - { s: 1, p: -3, t: 'x + 3' }
+      - { s: -1, p: 1, t: 'x - 1' }
+      - { s: -1, p: 2, t: 'x - 2' }
+      - { s: -1, p: 3, t: 'x - 3' }
+      - { s: -1, p: -1, t: 'x + 1' }
+      - { s: -1, p: -2, t: 'x + 2' }
+      - { s: -1, p: -3, t: 'x + 3' }
+    params: { q: [-2, 2] }
+    compute: { a: q - 2*s, b: q + 2*s, c: q - 2*s, d: q + 2*s, w: q + s*p*(p*p - 7)/3 }
+    question: 'Na rysunku jest wykres wielomianu $W$. Ile wynosi reszta z dzielenia $W(x)$ przez $<t>$?'
+    figure:
+      alt: 'Wykres wielomianu trzeciego stopnia. Dla x równego -3, -2, -1, 0, 1, 2, 3 wartości to kolejno <a>, <b>, <b>, <q>, <c>, <c>, <d>'
+      box: [-5, -5, 5, 5]
+      ratio: 0.8
+      axes: [x, 'y']
+      draw:
+        - { plot: '<s>*x*(x*x - 7)/3 + <q>' }
+        - { dot: [-3, a] }
+        - { dot: [-2, b] }
+        - { dot: [-1, b] }
+        - { dot: [0, q] }
+        - { dot: [1, c] }
+        - { dot: [2, c] }
+        - { dot: [3, d] }
+    answer: w
+    wrong: [2*q - w, q, p, -w, w + 1]
+    option: '$<value>$'
+    explanation: 'Z twierdzenia o reszcie to $W(<p>)$. Z wykresu odczytujemy $W(<p>) = <w>$.'

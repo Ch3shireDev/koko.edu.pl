@@ -1,0 +1,479 @@
+title: Bazy danych i arkusz
+description: Zapytania SQL, relacje między tabelami i obliczenia w arkuszu.
+icon: 🗄️
+requires: [programming-apps]
+
+examples:
+  - title: Zapytanie z warunkiem
+    for: [databases-sheets-01, databases-sheets-02, databases-sheets-03, databases-sheets-13, databases-sheets-between]
+    problem: |-
+      Tabela psy (imie, wiek):
+      Azor, 3
+      Burek, 7
+      Figa, 5
+      Co zwróci zapytanie?
+      ```
+      SELECT imie FROM psy
+      WHERE wiek > 4 ORDER BY wiek
+      ```
+    steps:
+      - Warunek wiek > 4 spełniają Burek i Figa.
+      - ORDER BY wiek układa je rosnąco według wieku, czyli 5 przed 7.
+      - 'SELECT imie zostawia tylko imiona: Figa, Burek.'
+    try:
+      problem: |-
+        Ta sama tabela psy. Ile wierszy zwróci zapytanie?
+        ```
+        SELECT imie FROM psy
+        WHERE wiek < 7
+        ```
+      steps:
+        - Azor ma 3 lata, Figa 5, a Burek 7.
+        - 'Warunek wiek < 7 spełnia tyle psów: $\boxed{?}$'
+      answer: '2'
+      wrong:
+        - '1'
+        - '3'
+        - '8'
+      explanation: Burek ma dokładnie 7 lat, więc ostry warunek go odrzuca.
+
+  - title: Łączenie tabel
+    for: [databases-sheets-05, databases-sheets-20, databases-sheets-cross-join]
+    problem: 'Tabela autorzy (id, nazwisko): 1 Lem, 2 Prus. Tabela ksiazki (tytul, autor_id): Solaris 1, Cyberiada 1, Lalka 2. Co powstanie po połączeniu tabel przez autorzy.id = ksiazki.autor_id?'
+    steps:
+      - Solaris i Cyberiada mają autor_id = 1, więc dostają nazwisko Lem.
+      - Lalka ma autor_id = 2, więc dostaje nazwisko Prus.
+      - Powstają 3 wiersze, po jednym dla każdej pasującej pary.
+    try:
+      problem: Do tabeli ksiazki dochodzi Faraon z autor_id = 2. Ile wierszy będzie miało połączenie?
+      steps:
+        - Lem ma dwie książki, a Prus też dwie.
+        - Razem wierszy jest $\boxed{?}$
+      answer: '4'
+      wrong:
+        - '2'
+        - '6'
+        - '8'
+      explanation: Liczą się tylko pary o zgodnym identyfikatorze. Wynik 8 dałoby zestawienie każdego autora z każdą książką.
+
+tasks:
+  - id: databases-sheets-01
+    level: 1
+    question: |-
+      Tabela oceny (imie, przedmiot, ocena):
+      Ola, mat, 5
+      Jan, mat, 3
+      Ola, fiz, 4
+      Ewa, mat, 4
+      Jan, fiz, 2
+      Co zwróci zapytanie?
+      ```
+      SELECT COUNT(*) FROM oceny
+      WHERE ocena >= 4
+      ```
+    answer: '3'
+    wrong:
+      - '2'
+      - '13'
+      - '5'
+    explanation: Warunek spełniają oceny 5, 4 i 4. COUNT liczy wiersze, a sumę 13 dałoby SUM(ocena).
+
+  - id: databases-sheets-02
+    level: 1
+    question: Tabela wyniki ma kolumny imie i punkty. Która końcówka zapytania ustawi najlepsze wyniki na początku?
+    answer: ORDER BY punkty DESC
+    wrong:
+      - ORDER BY punkty ASC
+      - GROUP BY punkty
+      - WHERE punkty > 0
+    explanation: DESC to kolejność malejąca. Bez tego słowa baza sortuje rosnąco.
+
+  - id: databases-sheets-03
+    level: 2
+    question: |-
+      Tabela oceny (imie, przedmiot, ocena):
+      Ola, mat, 5
+      Jan, mat, 3
+      Ola, fiz, 4
+      Ewa, mat, 4
+      Jan, fiz, 2
+      Ile wierszy zwróci zapytanie?
+      ```
+      SELECT imie, AVG(ocena)
+      FROM oceny GROUP BY imie
+      ```
+    answer: '3'
+    wrong:
+      - '5'
+      - '1'
+      - '2'
+    explanation: Powstaje po jednym wierszu dla każdej osoby, czyli dla Oli, Jana i Ewy. Średnia jest liczona osobno w każdej grupie.
+
+  - id: databases-sheets-04
+    level: 3
+    question: Które zapytanie pokaże klasy, w których jest więcej niż 20 uczniów? Tabela uczniowie ma kolumny nazwisko i klasa.
+    answer: SELECT klasa FROM uczniowie GROUP BY klasa HAVING COUNT(*) > 20
+    wrong:
+      - SELECT klasa FROM uczniowie WHERE COUNT(*) > 20 GROUP BY klasa
+      - SELECT klasa FROM uczniowie WHERE klasa > 20 ORDER BY klasa
+      - SELECT COUNT(*) FROM uczniowie GROUP BY klasa ORDER BY klasa
+    explanation: WHERE odrzuca pojedyncze wiersze przed grupowaniem. Warunek dla całej grupy podaje się w HAVING.
+
+  - id: databases-sheets-05
+    level: 3
+    question: |-
+      Tabela autorzy (id, nazwisko):
+      1 Lem, 2 Prus, 3 Reymont
+      Tabela ksiazki (tytul, autor_id):
+      Solaris 1, Cyberiada 1, Lalka 2
+      Ile wierszy zwróci zapytanie?
+      ```
+      SELECT nazwisko, tytul
+      FROM autorzy LEFT JOIN ksiazki
+      ON autorzy.id = autor_id
+      ```
+    answer: '4'
+    wrong:
+      - '3'
+      - '6'
+      - '9'
+    explanation: LEFT JOIN zostawia też autora bez książek, a w tytule wpisuje NULL. Zwykłe JOIN dałoby 3 wiersze.
+
+  - id: databases-sheets-06
+    level: 2
+    question: |-
+      Ktoś wykonał polecenie
+      ```
+      UPDATE uczniowie SET klasa = '3a'
+      ```
+      i zapomniał o WHERE. Co się stało?
+    answer: Wszyscy uczniowie są teraz w 3a
+    wrong:
+      - Zmienił się tylko pierwszy wiersz tabeli
+      - Baza odrzuciła niepełne polecenie
+      - Powstała nowa, pusta klasa 3a
+    explanation: Bez warunku polecenie dotyczy każdego wiersza. Najpierw warto sprawdzić warunek w zapytaniu SELECT.
+
+  - id: databases-sheets-07
+    level: 1
+    question: 'Tabela czytelników ma kolumny: nr karty, nazwisko, data urodzenia, miasto. Która najlepiej nadaje się na klucz główny?'
+    answer: nr karty
+    wrong:
+      - nazwisko
+      - data urodzenia
+      - miasto
+    explanation: Klucz główny musi być inny w każdym wierszu. Nazwisko i data mogą się powtórzyć.
+
+  - id: databases-sheets-08
+    level: 2
+    question: Książka w bazie ma autor_id = 7, a relacja pilnuje więzów integralności. Co zwykle się stanie, gdy spróbujesz usunąć autora numer 7?
+    answer: Baza odmówi usunięcia
+    wrong:
+      - Książka dostanie losowego autora
+      - Autor zniknie, a książka będzie wskazywać na numer 7
+      - Baza usunie całą tabelę książek
+    explanation: Klucz obcy nie może wskazywać na nieistniejący wiersz. Można też ustawić usuwanie kaskadowe, ale trzeba to zrobić świadomie.
+
+  - id: databases-sheets-09
+    level: 2
+    question: Uczeń może chodzić na wiele kółek, a na kółko chodzi wielu uczniów. Jak to zapisać w relacyjnej bazie?
+    answer: w trzeciej tabeli z parami uczeń i kółko
+    wrong:
+      - w kolumnie „kółka” z listą nazw po przecinku
+      - 'w dziesięciu kolumnach: kółko1, kółko2 i dalej'
+      - w osobnej tabeli dla każdego ucznia w szkole
+    explanation: To relacja wiele do wielu. Tabela łącząca pozwala dodawać pary i łatwo je wyszukiwać.
+
+  - id: databases-sheets-10
+    level: 3
+    question: Strona wkleja login wprost do zapytania SQL. Ktoś wpisuje ' OR '1'='1 i loguje się bez hasła. Jak temu zapobiec?
+    answer: używać zapytań z parametrami
+    wrong:
+      - ukryć pole hasła gwiazdkami
+      - skrócić login do 20 znaków
+      - zmienić nazwę tabeli z hasłami
+    explanation: To atak SQL injection. Parametr jest traktowany zawsze jak dane, a nigdy jak część polecenia.
+
+  - id: databases-sheets-11
+    level: 1
+    question: Który warunek znajdzie nazwiska zaczynające się na Kow?
+    answer: nazwisko LIKE 'Kow%'
+    wrong:
+      - nazwisko LIKE '%Kow'
+      - nazwisko = 'Kow%'
+      - nazwisko LIKE '%Kow%ski'
+    explanation: Znak % zastępuje dowolny ciąg znaków, także pusty. Przy znaku = jest zwykłym znakiem.
+
+  - id: databases-sheets-12
+    level: 2
+    question: Niektórzy uczniowie nie mają wpisanego telefonu (NULL). Który warunek ich znajdzie?
+    answer: telefon IS NULL
+    wrong:
+      - telefon = NULL
+      - telefon = 0
+      - telefon LIKE 'NULL'
+    explanation: NULL oznacza brak wartości, więc porównanie znakiem = nigdy nie jest prawdziwe.
+
+  - id: databases-sheets-13
+    level: 2
+    question: |-
+      Tabela zakupy (klient, kwota):
+      Ala, 20
+      Ela, 50
+      Ala, 30
+      Iza, 10
+      Co zwróci zapytanie?
+      ```
+      SELECT COUNT(DISTINCT klient)
+      FROM zakupy
+      ```
+    answer: '3'
+    wrong:
+      - '4'
+      - '2'
+      - '110'
+    explanation: DISTINCT liczy każdego klienta raz, a Ala występuje w dwóch wierszach.
+
+  - id: databases-sheets-14
+    level: 3
+    question: 'Program przenosi pieniądze: najpierw odejmuje 100 zł z konta A, potem dodaje 100 zł do konta B. Co ochroni dane, gdy między tymi krokami zabraknie prądu?'
+    answer: połączenie obu kroków w transakcję
+    wrong:
+      - zamiana kolejności obu kroków
+      - zapisywanie obu kont w jednym wierszu
+      - wykonanie obu kroków dwa razy dla pewności
+    explanation: Transakcja wykonuje się cała albo wcale. Po awarii baza cofnie pierwszy krok.
+
+  - id: databases-sheets-15
+    level: 1
+    question: |-
+      Co pokaże formuła, gdy w A1 jest 45?
+      =JEŻELI(A1>=50;"zdane";
+      JEŻELI(A1>=40;"poprawka";"niezdane"))
+    answer: poprawka
+    wrong:
+      - zdane
+      - niezdane
+      - zdane i poprawka
+    explanation: '45 nie spełnia pierwszego warunku, więc sprawdzany jest drugi: 45 >= 40.'
+
+  - id: databases-sheets-16
+    level: 2
+    question: |-
+      W arkuszu są kolumny A, B, C (nr, produkt, cena):
+      101, zeszyt, 4
+      102, linijka, 6
+      103, gumka, 3
+      Co pokaże formuła?
+      =WYSZUKAJ.PIONOWO(102;A1:C3;3;FAŁSZ)
+    answer: '6'
+    wrong:
+      - linijka
+      - '3'
+      - '102'
+    explanation: Funkcja szuka 102 w pierwszej kolumnie i zwraca wartość z trzeciej. FAŁSZ oznacza dokładne dopasowanie.
+
+  - id: databases-sheets-17
+    level: 2
+    question: Co tydzień wykonujesz te same 15 kroków formatowania raportu. Co zrobi to jednym kliknięciem?
+    answer: nagrane makro
+    wrong:
+      - tabela przestawna
+      - filtr zaawansowany
+      - wykres przestawny
+    explanation: Makro zapisuje czynności jako program i je powtarza. Obcych plików z makrami lepiej nie uruchamiać.
+
+  - id: databases-sheets-18
+    level: 3
+    question: W zbiorniku jest 1000 l wody. Każdego dnia ubywa 10% wody, a wieczorem dolewa się 50 l. Arkusz liczy to wiersz po wierszu. Ile litrów będzie po dwóch dniach?
+    answer: '905'
+    wrong:
+      - '900'
+      - '910'
+      - '855'
+    explanation: Po pierwszym dniu jest 900 + 50 = 950, a po drugim 855 + 50 = 905. Drugie 10% liczymy już z 950.
+
+  - id: databases-sheets-19
+    level: 1
+    question: 'W A1 jest numer dnia liczony od poniedziałku: 1, 2, 3 i dalej bez końca. Dla których dni formuła =MOD(A1;7) da 0?'
+    answer: dla niedziel
+    wrong:
+      - dla poniedziałków
+      - dla sobót
+      - dla ostatnich dni miesiąca
+    explanation: Niedziele mają numery 7, 14, 21, czyli podzielne przez 7. MOD zwraca resztę z dzielenia.
+
+  - id: databases-sheets-20
+    level: 2
+    question: 'Chcesz znaleźć nazwiska klientów, którzy kupili zeszyt. Które tabele trzeba połączyć w zapytaniu?'
+    figure:
+      alt: 'Trzy tabele. Klienci: id, nazwisko. Zakupy: klient_id, produkt_id. Produkty: id, nazwa. Pole klient_id wskazuje id klienta, a produkt_id wskazuje id produktu'
+      box: [0, 0, 10, 5.6]
+      draw:
+        - { area: [[0.1, 4.6], [3.3, 4.6], [3.3, 5.5], [0.1, 5.5]] }
+        - { text: [1.7, 5.05], is: klienci }
+        - { line: [[0.1, 3], [3.3, 3], [3.3, 4.6], [0.1, 4.6], [0.1, 3]] }
+        - { text: [1.7, 4.15], is: id }
+        - { text: [1.7, 3.45], is: nazwisko }
+        - { area: [[6.7, 4.6], [9.9, 4.6], [9.9, 5.5], [6.7, 5.5]] }
+        - { text: [8.3, 5.05], is: produkty }
+        - { line: [[6.7, 3], [9.9, 3], [9.9, 4.6], [6.7, 4.6], [6.7, 3]] }
+        - { text: [8.3, 4.15], is: id }
+        - { text: [8.3, 3.45], is: nazwa }
+        - { area: [[3.2, 1.7], [6.8, 1.7], [6.8, 2.6], [3.2, 2.6]] }
+        - { text: [5, 2.15], is: zakupy }
+        - { line: [[3.2, 0.1], [6.8, 0.1], [6.8, 1.7], [3.2, 1.7], [3.2, 0.1]] }
+        - { text: [5, 1.25], is: klient_id }
+        - { text: [5, 0.55], is: produkt_id }
+        - { line: [[3.2, 1.35], [1.7, 1.35], [1.7, 3]], arrow: true }
+        - { line: [[6.8, 0.65], [8.3, 0.65], [8.3, 3]], arrow: true }
+    answer: wszystkie trzy
+    wrong: [klienci i produkty, klienci i zakupy, zakupy i produkty]
+    explanation: 'Nazwisko jest w tabeli klienci, a nazwa „zeszyt” w tabeli produkty. Łączy je tylko tabela zakupy, bo zna id z obu stron.'
+
+  - id: databases-sheets-21
+    level: 1
+    question: 'Schemat bazy szkoły pokazuje, ile wierszy może się ze sobą łączyć. Co z niego wynika?'
+    figure:
+      alt: 'Dwie tabele połączone linią: klasy i uczniowie. Przy tabeli klasy stoi 1, a przy tabeli uczniowie napis wiele'
+      box: [0, 0, 10, 2.4]
+      draw:
+        - { area: [[0.1, 1.4], [3.3, 1.4], [3.3, 2.3], [0.1, 2.3]] }
+        - { text: [1.7, 1.85], is: klasy }
+        - { line: [[0.1, 0.5], [3.3, 0.5], [3.3, 1.4], [0.1, 1.4], [0.1, 0.5]] }
+        - { text: [1.7, 0.95], is: 'id, nazwa' }
+        - { area: [[6.65, 1.4], [9.95, 1.4], [9.95, 2.3], [6.65, 2.3]] }
+        - { text: [8.3, 1.85], is: uczniowie }
+        - { line: [[6.65, 0.5], [9.95, 0.5], [9.95, 1.4], [6.65, 1.4], [6.65, 0.5]] }
+        - { text: [8.3, 0.95], is: 'id, klasa_id' }
+        - { line: [[3.3, 1], [6.65, 1]] }
+        - { text: [3.7, 1.45], is: '1' }
+        - { text: [5.8, 1.5], is: wiele }
+    answer: 'klasa ma wielu uczniów, uczeń jedną klasę'
+    wrong: ['uczeń ma wiele klas, klasa jednego ucznia', 'uczeń ma wiele klas, klasa wielu uczniów', 'klasa ma jednego ucznia, uczeń jedną klasę']
+    explanation: 'Przy uczniach stoi „wiele”, a przy klasach 1. Dlatego klasa_id zapisuje się w tabeli uczniowie.'
+
+  - id: databases-sheets-22
+    level: 2
+    question: 'Ułóż zapytanie: klasy, w których jest więcej niż 20 pełnoletnich uczniów, w kolejności alfabetycznej.'
+    code: true
+    order:
+      - 'SELECT klasa'
+      - 'FROM uczniowie'
+      - 'WHERE wiek >= 18'
+      - 'GROUP BY klasa'
+      - 'HAVING COUNT(*) > 20'
+      - 'ORDER BY klasa'
+    explanation: 'WHERE wybiera uczniów przed grupowaniem, a HAVING dopiero gotowe grupy. Sortowanie jest na końcu.'
+
+  - id: databases-sheets-23
+    level: 2
+    question: 'W A1 jest powierzchnia roślin w stawie rano. W dzień ryby zjadają 20 m², a w nocy to, co zostało, rośnie o 10%. Która formuła w A2 poda powierzchnię następnego ranka?'
+    answer: '=(A1-20)*1,1'
+    wrong: ['=A1*1,1-20', '=A1-20*1,1', '=(A1-20)*0,1']
+    explanation: 'Najpierw odejmowanie, potem wzrost reszty. W =A1*1,1-20 kolejność jest odwrotna, a w =A1-20*1,1 rośnie tylko to, co zjadły ryby.'
+
+  - id: databases-sheets-24
+    level: 3
+    question: 'Magazyn jest pusty. Codziennie dochodzi kolejno 40, 70, 30 i 80 kg towaru. Gdy pod koniec dnia jest co najmniej 100 kg, wyjeżdża dokładnie 100 kg. Ile zostanie po czwartym dniu?'
+    answer: '20 kg'
+    wrong: ['0 kg', '120 kg', '220 kg']
+    explanation: 'Stan na koniec dnia: 40, potem 110 i zostaje 10, potem 40, na końcu 120 i zostaje 20. Były dwa transporty.'
+
+  - id: databases-sheets-25
+    level: 3
+    question: 'Rabat 10 gr za każdy kilogram zakupu dostaje klient, który razem z tym zakupem kupił już co najmniej 1000 kg. Wcześniej kupił 950 kg, a teraz bierze 80 kg. Ile wynosi rabat?'
+    answer: '8 zł'
+    wrong: ['0 zł', '3 zł', '103 zł']
+    explanation: '$950 + 80 = 1030$, więc próg jest osiągnięty, a rabat dotyczy całego zakupu: $80 \cdot 0{,}10 = 8$ zł, nie tylko 30 kg ponad próg.'
+
+  - id: databases-sheets-26
+    level: 2
+    question: 'Tabela zakupy ma kolumny klient, sklep, kwota. Co wpisać po SELECT, żeby policzyć, w ilu **różnych** sklepach były zakupy?'
+    answer: 'COUNT(DISTINCT sklep)'
+    wrong: ['COUNT(sklep)', 'DISTINCT COUNT(sklep)', 'SUM(sklep)']
+    explanation: 'DISTINCT w nawiasie usuwa powtórzenia przed liczeniem. Samo COUNT(sklep) policzy wszystkie zakupy.'
+
+  - id: databases-sheets-27
+    level: 2
+    question: 'Który warunek znajdzie produkty, które mają w opisie słowo kawa w dowolnym miejscu?'
+    answer: 'opis LIKE ''%kawa%'''
+    wrong: ['opis LIKE ''kawa%''', 'opis LIKE ''%kawa''', 'opis = ''%kawa%''']
+    explanation: 'Znak % zastępuje dowolny tekst, także pusty. Znak = porównuje dosłownie, razem ze znakami procentu.'
+
+  - id: databases-sheets-28
+    level: 3
+    question: |-
+      Która końcówka zapytania zostawi klienta z największą liczbą transakcji?
+      ```
+      SELECT klient, COUNT(*)
+      FROM transakcje
+      ???
+      ```
+    answer: 'GROUP BY klient ORDER BY COUNT(*) DESC LIMIT 1'
+    wrong: ['GROUP BY klient ORDER BY COUNT(*) LIMIT 1', 'ORDER BY COUNT(*) DESC GROUP BY klient LIMIT 1', 'GROUP BY klient HAVING COUNT(*) = 1 LIMIT 1']
+    explanation: 'Najpierw grupowanie, potem sortowanie malejąco i pierwszy wiersz. Bez DESC wyszedłby klient z najmniejszą liczbą transakcji.'
+
+generators:
+  - id: databases-sheets-between
+    params: {a: [5, 40], d: [3, 40]}
+    compute: {b: a + d, w: d + 1}
+    question: |-
+      W tabeli bilety kolumna id ma liczby 1, 2, 3, ..., 100. Co zwróci zapytanie?
+      ```
+      SELECT COUNT(*) FROM bilety
+      WHERE id BETWEEN <a> AND <b>
+      ```
+    answer: w
+    wrong: [d, d - 1, b, w + 1, a + b]
+    option: <value>
+    explanation: 'BETWEEN obejmuje oba końce, więc <b> - <a> + 1 = <w>.'
+
+  - id: databases-sheets-cross-join
+    params: {a: [3, 12], b: [4, 15]}
+    compute: {w: a*b}
+    question: |-
+      Tabela k ma tyle wierszy: <a>, a tabela p tyle: <b>. Zapytanie nie ma warunku łączenia. Ile wierszy zwróci?
+      ```
+      SELECT * FROM k, p
+      ```
+    answer: w
+    wrong: [a + b, a*b - a, a*b + b, w + 1, a*b + a]
+    option: <value>
+    explanation: 'Bez warunku każdy wiersz łączy się z każdym: <a> · <b> = <w>. To częsty błąd, gdy zapomnisz o ON lub WHERE.'
+
+  - id: databases-sheets-iteration
+    params: {a: [5, 30], d: [2, 9], n: [5, 20]}
+    compute: {m: n - 1, w: a + d*(n - 1)}
+    question: W A1 jest <a>, a w A2 formuła =A1+<d>. Kopiujesz ją w dół aż do A<n>. Jaka liczba będzie w A<n>?
+    answer: w
+    wrong: [a + d*n, a + d, a + d*(n - 2), d*(n - 1), w + 1]
+    option: <value>
+    explanation: 'Od A1 do A<n> jest tyle kroków: <m>. Wynik to <a> + <m> · <d> = <w>.'
+
+  - id: databases-sheets-mixed
+    params: {p: [2, 9], q: [2, 9], r: [2, 9], s: [2, 9]}
+    compute: {v: r*p, w: s*q}
+    question: 'Formuła w B2 mnoży A2 przez B1. Zablokowano w niej kolumnę A i wiersz 1. Kopiujesz ją do C3. Jaka liczba się tam pojawi?'
+    figure:
+      alt: 'Arkusz. W wierszu 1: B1 to <p>, C1 to <q>. W kolumnie A: A2 to <r>, A3 to <s>. W B2 jest wynik <v>, a w C3 znak zapytania'
+      box: [0, 0, 8.2, 4.1]
+      draw:
+        - { line: [[1, 0], [8.2, 0], [8.2, 1.1], [1, 1.1], [1, 2.2], [8.2, 2.2], [8.2, 3.3], [1, 3.3]], tone: muted }
+        - { line: [[1, 0], [1, 3.3], [3.4, 3.3], [3.4, 0], [5.8, 0], [5.8, 3.3], [8.2, 3.3], [8.2, 0]], tone: muted }
+        - { text: [2.2, 3.75], is: A }
+        - { text: [4.6, 3.75], is: B }
+        - { text: [7, 3.75], is: C }
+        - { text: [0.55, 2.75], is: '1' }
+        - { text: [4.6, 2.75], is: '<p>' }
+        - { text: [7, 2.75], is: '<q>' }
+        - { text: [0.55, 1.65], is: '2' }
+        - { text: [2.2, 1.65], is: '<r>' }
+        - { text: [4.6, 1.65], is: '<v>' }
+        - { text: [0.55, 0.55], is: '3' }
+        - { text: [2.2, 0.55], is: '<s>' }
+        - { text: [7, 0.55], is: '?' }
+    answer: w
+    wrong: [v, s*p, r*q, v*q, w + 1, w + s, w - 1]
+    option: '<value>'
+    explanation: 'Kolumna A i wiersz 1 się nie zmieniają, a reszta przesuwa się z formułą: A3 razy C1, czyli <s> · <q> = <w>.'

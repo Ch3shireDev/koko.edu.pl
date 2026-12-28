@@ -1,0 +1,337 @@
+title: Prawdopodobieństwo i statystyka
+description: Prawdopodobieństwo klasyczne, średnia ważona, mediana.
+icon: 🎲
+requires: [combinatorics, statistics]
+
+examples:
+  - title: Dwie kostki
+    for: [probability-averages-01, probability-averages-02, probability-averages-07, probability-averages-08, probability-averages-09]
+    problem: 'Rzucasz dwiema kostkami. Jakie jest prawdopodobieństwo, że suma oczek to 4?'
+    steps:
+      - 'Wszystkich wyników jest $6 \cdot 6 = 36$, bo rozróżniamy kostki.'
+      - 'Suma 4 wychodzi dla $(1, 3)$, $(2, 2)$ i $(3, 1)$, czyli 3 razy.'
+      - '$P = \frac{3}{36} = \frac{1}{12}$'
+    try:
+      problem: 'Rzucasz dwiema kostkami. Jakie jest prawdopodobieństwo, że suma oczek to 9?'
+      steps:
+        - 'Pasują $(3, 6)$, $(4, 5)$, $(5, 4)$ i $(6, 3)$.'
+        - '$P = \frac{4}{36} = \boxed{?}$'
+      answer: '$\frac{1}{9}$'
+      wrong: ['$\frac{1}{18}$', '$\frac{1}{6}$', '$\frac{1}{11}$']
+      explanation: 'Wyniki $(3, 6)$ i $(6, 3)$ są różne, więc liczymy oba.'
+
+  - title: Średnia ważona
+    for: [probability-averages-05, probability-averages-14, probability-averages-weighted-mean]
+    problem: 'Masz ocenę 5 z wagą 3 i ocenę 3 z wagą 2. Jaka jest średnia ważona?'
+    steps:
+      - 'Każdą ocenę mnożymy przez jej wagę: $5 \cdot 3 + 3 \cdot 2 = 21$.'
+      - 'Dzielimy przez sumę wag, a nie przez liczbę ocen: $21 : 5 = 4{,}2$.'
+    try:
+      problem: 'Masz ocenę 4 z wagą 3 i ocenę 2 z wagą 1. Jaka jest średnia ważona?'
+      steps:
+        - '$4 \cdot 3 + 2 \cdot 1 = 14$'
+        - 'Suma wag to 4, więc średnia to $14 : 4 = \boxed{?}$'
+      answer: '3,5'
+      wrong: ['3', '7', '2,5']
+      explanation: 'Zwykła średnia to 3, ale czwórka ma większą wagę, więc przyciąga wynik do siebie.'
+
+tasks:
+  - id: probability-averages-01
+    level: 1
+    question: 'Rzucasz dwiema kostkami. Jakie jest prawdopodobieństwo, że na obu wypadnie tyle samo oczek?'
+    answer: '$\frac{1}{6}$'
+    wrong:
+      - '$\frac{1}{36}$'
+      - '$\frac{1}{3}$'
+      - '$\frac{1}{12}$'
+    explanation: 'Pasuje 6 wyników z 36: $(1, 1), (2, 2), \ldots, (6, 6)$.'
+
+  - id: probability-averages-02
+    level: 1
+    question: 'Rzucasz dwiema kostkami i dodajesz oczka. Która suma jest najbardziej prawdopodobna?'
+    answer: '7'
+    wrong:
+      - '6'
+      - '8'
+      - '12'
+    explanation: 'Suma 7 wychodzi na 6 sposobów, a 6 i 8 tylko na 5.'
+
+  - id: probability-averages-23
+    level: 1
+    question: 'Siedem różnych liczb ustawiono rosnąco. Która z nich jest medianą?'
+    answer: 'czwarta'
+    wrong:
+      - 'trzecia'
+      - 'piąta'
+      - 'siódma'
+    explanation: 'Przed czwartą liczbą są trzy i za nią też trzy, więc stoi ona w środku.'
+
+  - id: probability-averages-04
+    level: 1
+    question: 'Jaka jest dominanta zestawu 3, 5, 5, 2, 3, 5, 4?'
+    answer: '5'
+    wrong:
+      - '3'
+      - '4'
+      - '7'
+    explanation: 'Dominanta to najczęstsza wartość. Piątka występuje 3 razy, a trójka 2 razy. Mediana to 4.'
+
+  - id: probability-averages-05
+    level: 1
+    question: 'Oceny z testu: dwójka 1 raz, trójka 4 razy, czwórka 3 razy, piątka 2 razy. Jaka jest średnia?'
+    answer: '3,6'
+    wrong:
+      - '3,5'
+      - '3,0'
+      - '4,0'
+    explanation: '$\frac{2 \cdot 1 + 3 \cdot 4 + 4 \cdot 3 + 5 \cdot 2}{10} = 3{,}6$. Wynik 3,5 pomija to, ile razy padła każda ocena.'
+
+  - id: probability-averages-06
+    level: 1
+    question: 'Do każdej liczby w zestawie dodano 4. Co stało się ze średnią i medianą?'
+    answer: 'obie wzrosły o 4'
+    wrong:
+      - 'wzrosła tylko średnia'
+      - 'wzrosła tylko mediana'
+      - 'żadna się nie zmieniła'
+    explanation: 'Cały zestaw przesunął się o 4, więc środek i średnia też.'
+
+  - id: probability-averages-07
+    level: 2
+    question: 'Rzucasz dwiema kostkami. Jakie jest prawdopodobieństwo, że suma oczek będzie nie mniejsza niż 11?'
+    answer: '$\frac{1}{12}$'
+    wrong:
+      - '$\frac{1}{18}$'
+      - '$\frac{1}{36}$'
+      - '$\frac{1}{6}$'
+    explanation: 'Pasują $(5, 6)$, $(6, 5)$ i $(6, 6)$, czyli 3 wyniki z 36.'
+
+  - id: probability-averages-08
+    level: 2
+    question: 'Rzucasz dwiema kostkami. Jakie jest prawdopodobieństwo, że iloczyn oczek będzie nieparzysty?'
+    answer: '$\frac{1}{4}$'
+    wrong:
+      - '$\frac{1}{2}$'
+      - '$\frac{3}{4}$'
+      - '$\frac{1}{3}$'
+    explanation: 'Obie liczby muszą być nieparzyste: $3 \cdot 3 = 9$ wyników z 36.'
+
+  - id: probability-averages-09
+    level: 2
+    question: 'Rzucasz dwiema kostkami. Jakie jest prawdopodobieństwo, że wypadnie co najmniej jedna szóstka?'
+    answer: '$\frac{11}{36}$'
+    wrong:
+      - '$\frac{1}{3}$'
+      - '$\frac{5}{18}$'
+      - '$\frac{25}{36}$'
+    explanation: 'Bez szóstki jest $5 \cdot 5 = 25$ wyników, więc zostaje $36 - 25 = 11$. Dodanie $\frac{1}{6} + \frac{1}{6}$ liczy parę szóstek dwa razy.'
+
+  - id: probability-averages-10
+    level: 2
+    question: 'Rzucasz trzy razy monetą. Jakie jest prawdopodobieństwo dokładnie dwóch orłów?'
+    answer: '$\frac{3}{8}$'
+    wrong:
+      - '$\frac{1}{4}$'
+      - '$\frac{1}{2}$'
+      - '$\frac{2}{3}$'
+    explanation: 'Z 8 wyników pasują \inftyR, ORO i R\infty.'
+
+  - id: probability-averages-11
+    level: 2
+    question: 'Z talii 52 kart losujesz jedną. Jakie jest prawdopodobieństwo, że będzie to król lub kier?'
+    answer: '$\frac{4}{13}$'
+    wrong:
+      - '$\frac{17}{52}$'
+      - '$\frac{1}{4}$'
+      - '$\frac{1}{13}$'
+    explanation: 'Jest 13 kierów i 3 króle innych kolorów, razem 16 kart z 52. Króla kier nie wolno policzyć dwa razy.'
+
+  - id: probability-averages-12
+    level: 2
+    question: 'Losujesz jedną liczbę dwucyfrową. Jakie jest prawdopodobieństwo, że dzieli się przez 15?'
+    answer: '$\frac{1}{15}$'
+    wrong:
+      - '$\frac{2}{33}$'
+      - '$\frac{7}{90}$'
+      - '$\frac{1}{18}$'
+    explanation: 'Pasują 15, 30, 45, 60, 75, 90, czyli 6 liczb z 90. Wszystkich liczb dwucyfrowych nie jest 99.'
+
+  - id: probability-averages-13
+    level: 2
+    question: 'Pięć osób zarabia kolejno 4, 4, 5, 5 i 6 tysięcy zł. Najlepiej opłacana osoba dostaje podwyżkę do 20 tysięcy. Co się zmieni?'
+    answer: 'średnia wzrośnie, a mediana zostanie taka sama'
+    wrong:
+      - 'mediana wzrośnie, a średnia zostanie taka sama'
+      - 'średnia i mediana wzrosną o tyle samo'
+      - 'średnia i mediana zostaną takie same'
+    explanation: 'Środkowa wartość to nadal 5 tysięcy. Średnia rośnie z 4,8 do 7,6 tysiąca, choć pozostałe osoby zarabiają tyle samo.'
+
+  - id: probability-averages-14
+    level: 2
+    question: 'W klasie jest 10 dziewczyn ze średnią 4,2 i 15 chłopców ze średnią 3,7. Jaka jest średnia całej klasy?'
+    answer: '3,9'
+    wrong:
+      - '3,95'
+      - '4,0'
+      - '3,8'
+    explanation: '$\frac{10 \cdot 4{,}2 + 15 \cdot 3{,}7}{25} = \frac{97{,}5}{25} = 3{,}9$. Chłopców jest więcej, więc wynik leży bliżej 3,7.'
+
+  - id: probability-averages-15
+    level: 2
+    question: 'Liczby 2, 5, $x$, 11 są ustawione rosnąco, a ich mediana to 7. Ile wynosi $x$?'
+    answer: '9'
+    wrong:
+      - '7'
+      - '10'
+      - '8'
+    explanation: '$\frac{5 + x}{2} = 7$, więc $x = 9$.'
+
+  - id: probability-averages-16
+    level: 2
+    question: 'Trzy osoby siadają losowo na trzech miejscach w rzędzie. Jakie jest prawdopodobieństwo, że Ala usiądzie w środku?'
+    answer: '$\frac{1}{3}$'
+    wrong:
+      - '$\frac{1}{6}$'
+      - '$\frac{1}{2}$'
+      - '$\frac{2}{3}$'
+    explanation: 'Wszystkich ustawień jest $3 \cdot 2 \cdot 1 = 6$, a z Alą w środku 2.'
+
+  - id: probability-averages-17
+    level: 3
+    question: 'Ze zbioru $\{1, 2, 3, 4, 5\}$ losujesz kolejno dwie liczby bez zwracania. Jakie jest prawdopodobieństwo, że ich suma będzie parzysta?'
+    answer: '$\frac{2}{5}$'
+    wrong:
+      - '$\frac{1}{2}$'
+      - '$\frac{13}{25}$'
+      - '$\frac{3}{10}$'
+    explanation: 'Dwie nieparzyste: $3 \cdot 2 = 6$, dwie parzyste: $2 \cdot 1 = 2$. Razem 8 z $5 \cdot 4 = 20$.'
+
+  - id: probability-averages-18
+    level: 3
+    question: 'W urnie jest 6 kul czerwonych i pewna liczba niebieskich. Prawdopodobieństwo wylosowania czerwonej to $\frac{2}{5}$. Ile jest kul niebieskich?'
+    answer: '9'
+    wrong:
+      - '15'
+      - '4'
+      - '10'
+    explanation: '$\frac{6}{n} = \frac{2}{5}$, więc wszystkich kul jest 15, a niebieskich $15 - 6 = 9$.'
+
+  - id: probability-averages-19
+    level: 3
+    question: 'Z cyfr 1, 2, 3, 4, 5 tworzysz losowo liczbę trzycyfrową o różnych cyfrach. Jakie jest prawdopodobieństwo, że będzie parzysta?'
+    answer: '$\frac{2}{5}$'
+    wrong:
+      - '$\frac{1}{2}$'
+      - '$\frac{3}{5}$'
+      - '$\frac{2}{3}$'
+    explanation: 'Wszystkich liczb jest $5 \cdot 4 \cdot 3 = 60$. Ostatnią cyfrą musi być 2 lub 4, więc parzystych jest $2 \cdot 4 \cdot 3 = 24$.'
+
+  - id: probability-averages-20
+    level: 3
+    question: 'Zestaw 4, 6, 7, $x$ ma średnią równą medianie, a $x$ jest największą z liczb. Ile wynosi $x$?'
+    answer: '9'
+    wrong:
+      - '8'
+      - '10'
+      - '7'
+    explanation: 'Mediana to $\frac{6 + 7}{2} = 6{,}5$, więc suma liczb to $4 \cdot 6{,}5 = 26$ i $x = 26 - 17 = 9$.'
+
+  - id: probability-averages-21
+    level: 2
+    question: 'Diagram pokazuje oceny z klasówki. Jaka jest ich mediana?'
+    figure:
+      alt: 'Diagram słupkowy liczby ocen: dwójka 3 razy, trójka 5 razy, czwórka 2 razy, piątka 4 razy, szóstka 1 raz'
+      box: [0, 0, 5, 6]
+      ratio: 0.65
+      axes: ['', 'liczba ocen']
+      draw:
+        - { bars: { '2': 3, '3': 5, '4': 2, '5': 4, '6': 1 } }
+    answer: '$3$'
+    wrong: ['$4$', '$3{,}5$', '$5$']
+    explanation: 'Ocen jest 15, więc mediana to ósma z kolei. Pierwsze trzy to dwójki, a oceny od czwartej do ósmej to trójki.'
+
+  - id: probability-averages-22
+    level: 2
+    question: 'Kręcisz kołem fortuny z rysunku. Jakie jest prawdopodobieństwo, że wypadnie liczba parzysta?'
+    figure:
+      alt: 'Koło podzielone na cztery pola. Pole 1 zajmuje połowę koła, pole 2 ćwierć, a pola 3 i 4 po jednej ósmej'
+      box: [-5.5, -3.2, 5.5, 3.2]
+      draw:
+        - { circle: [0, 0, 3] }
+        - { line: [[0, 3], [0, -3]] }
+        - { line: [[0, 0], [3, 0]] }
+        - { line: [[0, 0], [2.12, -2.12]] }
+        - { text: [-1.5, 0], is: '1' }
+        - { text: [1.2, 1.2], is: '2' }
+        - { text: [1.94, -0.8], is: '3' }
+        - { text: [0.8, -1.94], is: '4' }
+    answer: '$\frac{3}{8}$'
+    wrong: ['$\frac{1}{2}$', '$\frac{1}{4}$', '$\frac{1}{8}$']
+    explanation: 'Pole 2 to $\frac{1}{4}$ koła, a pole 4 to $\frac{1}{8}$, razem $\frac{3}{8}$. Pola nie są równe, więc 2 z 4 nie daje połowy.'
+
+  - id: probability-averages-24
+    level: 2
+    question: 'Losujesz cyfrę dziesiątek ze zbioru $\{2, 4, 6\}$ i cyfrę jedności ze zbioru $\{1, 3, 5\}$. Jaka jest szansa, że powstała liczba dzieli się przez 3?'
+    answer: '$\frac{1}{3}$'
+    wrong: ['$\frac{1}{9}$', '$\frac{2}{9}$', '$\frac{4}{9}$']
+    explanation: 'Możliwych liczb jest 9. Przez 3 dzielą się 21, 45 i 63.'
+
+  - id: probability-averages-25
+    level: 1
+    question: 'Średnia liczb $a$, $b$, $c$ to 6. Ile wynosi średnia liczb $a$, $a$, $b$, $b$, $c$, $c$?'
+    answer: '6'
+    wrong: ['3', '12', '18']
+    explanation: 'Suma rośnie 2 razy, ale liczb też jest 2 razy więcej: $36 : 6 = 6$.'
+
+generators:
+  - id: probability-averages-weighted-mean
+    params: { a: [20, 60], t: [2, 6], u: [1, 4], v: [1, 4] }
+    compute: { s: u + v, b: a + s*t, w: a + v*t, z: a*u + b*v }
+    question: 'Wynik pierwszego testu to **<a> pkt** z wagą **<u>**, a drugiego **<b> pkt** z wagą **<v>**. Jaka jest średnia ważona?'
+    answer: w
+    wrong: [a + u*t, w + 1, w - 1, b - 1, w + 2]
+    option: '<value> pkt'
+    explanation: '$\frac{<a> \cdot <u> + <b> \cdot <v>}{<u> + <v>} = \frac{<z>}{<s>} = <w>$. Dzielimy przez sumę wag.'
+
+  - id: probability-averages-median-of-four
+    params: { q: [5, 15], d: [1, 5], e: [1, 4], f: [1, 6] }
+    compute: { p: q - e, r: q + 2*d, s: r + f, w: q + d }
+    question: 'Jaka jest mediana liczb $<r>$, $<p>$, $<s>$, $<q>$?'
+    answer: w
+    wrong: [q, r, w + 1, w - 1, p, s]
+    option: '$<value>$'
+    explanation: 'Ustawiamy rosnąco: $<p>, <q>, <r>, <s>$. Mediana to średnia dwóch środkowych: $\frac{<q> + <r>}{2} = <w>$.'
+
+  - id: probability-averages-two-balls-no-return
+    params: { a: [2, 7], b: [2, 7] }
+    compute: { n: a + b, m: n - 1, k: a - 1, w: a*k, z: n*m }
+    question: 'Liczba kul w urnie to **<n>**, w tym białych jest **<a>**. Losujesz kolejno dwie kule bez zwracania. Jakie jest prawdopodobieństwo, że obie będą białe?'
+    answer: w
+    wrong: [a*a, a*m, a*b, b*(b - 1), 2*a, w + 1]
+    option: '$\frac{<value>}{<z>}$'
+    explanation: 'Pierwszą kulę losujemy z $<n>$, a drugą z $<m>$, więc wyników jest $<n> \cdot <m> = <z>$. Sprzyjających: $<a> \cdot <k> = <w>$.'
+
+  - id: probability-averages-mean-after-adding
+    params: { n: [3, 9], m: [5, 20], t: [1, 5] }
+    compute: { c: n + 1, x: m + c*t, w: m + t, s: n*m, z: s + x }
+    question: 'Średnia wyników z <n> testów to **<m> pkt**. W kolejnym teście wynik to **<x> pkt**. Jaka jest nowa średnia?'
+    answer: w
+    wrong: [m, w + 1, w - 1, w + t, x, w + 2]
+    option: '<value> pkt'
+    explanation: 'Suma punktów to $<n> \cdot <m> + <x> = <z>$, a testów jest teraz $<c>$: $<z> : <c> = <w>$.'
+
+  - id: probability-averages-goals-bar-chart
+    params: { a: [1, 5], b: [1, 8], c: [1, 7], d: [1, 5] }
+    compute: { n: a + b + c + d, w: b + 2*c + 3*d }
+    question: 'Diagram pokazuje, w ilu meczach drużyna strzeliła 0, 1, 2 lub 3 gole. Ile goli strzeliła łącznie?'
+    figure:
+      alt: 'Diagram słupkowy liczby meczów: bez goli <a>, z jednym golem <b>, z dwoma <c>, z trzema <d>'
+      box: [0, 0, 4, 9]
+      ratio: 0.7
+      axes: ['', mecze]
+      draw:
+        - { bars: { '0': a, '1': b, '2': c, '3': d } }
+    answer: w
+    wrong: [n, w + a, n + w, '6', w + n - a - b, w - 1]
+    option: '$<value>$'
+    explanation: 'Mnożymy liczbę goli przez liczbę meczów: $<b> \cdot 1 + <c> \cdot 2 + <d> \cdot 3 = <w>$. Wszystkich meczów jest $<n>$.'

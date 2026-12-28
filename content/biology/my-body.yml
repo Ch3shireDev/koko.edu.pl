@@ -1,0 +1,335 @@
+title: Moje ciało
+description: Układy organizmu, zmysły, higiena i dojrzewanie.
+icon: 🧍
+
+examples:
+  - title: Pomiar tętna
+    for: [pulse-per-minute]
+    problem: Jak zmierzyć, ile razy na minutę uderza serce?
+    steps:
+      - Kładziesz dwa palce na nadgarstku, po stronie kciuka, i szukasz pulsowania.
+      - Liczysz uderzenia przez 15 sekund. Na przykład jest ich 20.
+      - 'Minuta to cztery razy po 15 sekund, więc mnożysz: $20 \cdot 4 = 80$ uderzeń na minutę.'
+    try:
+      problem: Liczysz uderzenia serca przez 30 sekund i masz wynik 45. Ile to uderzeń na minutę?
+      steps:
+        - Minuta to dwa razy po 30 sekund.
+        - $45 \cdot 2 = \boxed{?}$
+      answer: '90'
+      wrong:
+        - '45'
+        - '180'
+        - '75'
+      explanation: Mnożymy przez 2, bo 30 sekund to pół minuty. Przez 4 mnożymy tylko wynik z 15 sekund.
+
+tasks:
+  - id: my-body-01
+    level: 1
+    question: Która część szkieletu chroni mózg, gdy uderzysz się w głowę?
+    answer: czaszka
+    wrong:
+      - kręgosłup
+      - mostek
+      - łopatka
+    explanation: Kości czaszki osłaniają mózg. Przy silnym uderzeniu to za mało, dlatego na rower zakładasz kask.
+
+  - id: my-body-02
+    level: 1
+    question: Dokąd trafia powietrze, które wdychasz nosem?
+    answer: przez tchawicę do płuc
+    wrong:
+      - przez przełyk do płuc
+      - przez tchawicę do serca
+      - przez przełyk do żołądka
+    explanation: Tchawicą płynie powietrze, a przełykiem wędruje jedzenie. W płucach tlen przechodzi do krwi.
+
+  - id: my-body-03
+    level: 1
+    question: Który układ roznosi tlen i składniki pokarmu po całym ciele?
+    answer: krwionośny
+    wrong:
+      - oddechowy
+      - pokarmowy
+      - nerwowy
+    explanation: Serce pompuje krew, a ona dociera do wszystkich części ciała. Układ oddechowy tylko pobiera tlen z powietrza.
+
+  - id: my-body-04
+    level: 2
+    question: Dlaczego podczas biegu serce bije szybciej?
+    answer: Mięśnie potrzebują więcej tlenu
+    wrong:
+      - Mięśnie potrzebują mniej tlenu
+      - Płuca przestają pobierać tlen
+      - Krew płynie wtedy wolniej
+    explanation: Szybsza praca serca dostarcza mięśniom więcej krwi z tlenem i składnikami pokarmu.
+
+  - id: my-body-05
+    level: 2
+    question: W jakiej kolejności wędruje przez ciało zjedzone jabłko?
+    answer: usta, przełyk, żołądek, jelita
+    wrong:
+      - usta, żołądek, przełyk, jelita
+      - usta, przełyk, jelita, żołądek
+      - usta, jelita, przełyk, żołądek
+    explanation: Przełyk łączy gardło z żołądkiem. Z żołądka pokarm przechodzi do jelit.
+
+  - id: my-body-06
+    level: 2
+    question: Gdzie większość składników strawionego pokarmu przechodzi do krwi?
+    answer: w jelicie cienkim
+    wrong:
+      - w żołądku
+      - w przełyku
+      - w jamie ustnej
+    explanation: W żołądku pokarm jest dopiero trawiony. Do krwi składniki trafiają głównie przez ściany jelita cienkiego.
+
+  - id: my-body-07
+    level: 2
+    question: Dlaczego warto długo żuć każdy kęs?
+    answer: Rozdrobniony pokarm łatwiej strawić
+    wrong:
+      - Pokarm omija wtedy jelita
+      - Pokarm trafia wtedy od razu do krwi
+      - Żołądek nie musi wtedy pracować
+    explanation: Zęby rozdrabniają jedzenie, a ślina zaczyna jego trawienie. Potem pracują jeszcze żołądek i jelita.
+
+  - id: my-body-08
+    level: 1
+    question: Dotykasz gorącego garnka i natychmiast cofasz rękę. Który układ odebrał sygnał i pokierował ruchem?
+    answer: nerwowy
+    wrong:
+      - kostny
+      - krwionośny
+      - oddechowy
+    explanation: Nerwy przekazują sygnały ze skóry i do mięśni.
+
+  - id: my-body-09
+    level: 2
+    question: W którym zestawie wszystkie narządy należą do jednego układu?
+    answer: tchawica, oskrzela, płuca
+    wrong:
+      - serce, żyły, żołądek
+      - żołądek, jelita, płuca
+      - mózg, nerwy, przełyk
+    explanation: Tchawica, oskrzela i płuca tworzą układ oddechowy. W pozostałych zestawach jeden narząd jest z innego układu.
+
+  - id: my-body-10
+    level: 2
+    question: Z zawiązanymi oczami i zatkanym nosem jesz kawałek jabłka i kawałek gruszki. Trudno je odróżnić. Bez zatkanego nosa jest łatwo. Co z tego wynika?
+    answer: Węch pomaga rozpoznać smak jedzenia
+    wrong:
+      - Język działa tylko przy otwartych oczach
+      - Smak i węch działają zupełnie osobno
+      - Nos wyczuwa słodycz, a język zapach
+    explanation: Smak potrawy to wspólna praca języka i nosa. Dlatego podczas kataru jedzenie wydaje się mdłe.
+
+  - id: my-body-11
+    level: 3
+    question: Badasz, czy bez węchu da się odróżnić jabłko od gruszki. Osoba badana ma zatkany nos. Po co zasłania też oczy?
+    answer: Żeby nie rozpoznać owocu po wyglądzie
+    wrong:
+      - Żeby język mocniej wyczuł słodki smak
+      - Żeby węch na pewno przestał działać
+      - Żeby owoc dłużej zachował swój smak
+    explanation: W doświadczeniu badasz tylko smak bez węchu. Wzrok zdradziłby odpowiedź.
+
+  - id: my-body-12
+    level: 1
+    question: Jak najlepiej czytać książkę, żeby dbać o wzrok?
+    answer: w dobrym świetle, 30 cm od oczu
+    wrong:
+      - w dobrym świetle, 10 cm od oczu
+      - w słabym świetle, 30 cm od oczu
+      - w słabym świetle, 10 cm od oczu
+    explanation: Słabe światło i zbyt mała odległość męczą oczy.
+
+  - id: my-body-13
+    level: 2
+    question: Od godziny patrzysz w ekran i pieką cię oczy. Co zrobisz?
+    answer: Zrobisz przerwę i popatrzysz w dal
+    wrong:
+      - Przybliżysz ekran do oczu
+      - Potrzesz mocno oczy palcami
+      - Zgasisz światło i popatrzysz dalej
+    explanation: Patrzenie w dal pozwala oczom odpocząć. Przy ekranie rzadziej mrugasz, więc oczy wysychają.
+
+  - id: my-body-14
+    level: 1
+    question: Często słuchasz muzyki przez słuchawki. Co chroni słuch?
+    answer: cicha muzyka i przerwy
+    wrong:
+      - głośna muzyka, ale tylko rano
+      - jedna głośna słuchawka zamiast dwóch
+      - podgłaśnianie muzyki w hałasie
+    explanation: Głośny dźwięk uszkadza słuch, a zniszczenia często nie da się naprawić.
+
+  - id: my-body-15
+    level: 2
+    question: Jak bezpiecznie dbasz o czystość uszu?
+    answer: Myjesz tylko małżowinę uszną
+    wrong:
+      - Czyścisz ucho głęboko patyczkiem
+      - Usuwasz woskowinę spinką do włosów
+      - Wlewasz mydło do środka ucha
+    explanation: Małżowina to widoczna część ucha. Patyczek wpycha woskowinę głębiej i może uszkodzić błonę bębenkową.
+
+  - id: my-body-16
+    level: 2
+    question: Która zmiana pojawia się w okresie dojrzewania i u dziewcząt, i u chłopców?
+    answer: rosną włosy pod pachami
+    wrong:
+      - zaczyna się miesiączka
+      - pojawia się zarost na brodzie
+      - powiększają się piersi i biodra
+    explanation: Owłosienie pod pachami i szybki wzrost to zmiany wspólne. Miesiączkę mają dziewczęta, a zarost na brodzie rośnie chłopcom.
+
+  - id: my-body-17
+    level: 1
+    question: W okresie dojrzewania skóra mocniej się poci. Jak o nią dbasz?
+    answer: Myjesz się codziennie i zmieniasz bieliznę
+    wrong:
+      - Używasz dezodorantu zamiast się myć
+      - Myjesz się rzadziej, żeby skóra odpoczęła
+      - Myjesz się raz w tygodniu, ale bardzo długo
+    explanation: Woda i mydło usuwają pot i bakterie, które powodują zapach. Dezodorant ich nie zmywa.
+
+  - id: my-body-18
+    level: 2
+    question: Kolega z klasy szybko urósł i już dojrzewa, a ty jeszcze nie. Co to oznacza?
+    answer: Każdy dojrzewa we własnym tempie
+    wrong:
+      - Kto dojrzewa później, jest chory
+      - Wszyscy powinni zacząć w tym samym wieku
+      - Trzeba więcej jeść, żeby szybciej dojrzeć
+    explanation: Dojrzewanie zaczyna się u różnych osób w różnym wieku. Gdy coś cię niepokoi, zapytaj rodzica lub lekarza.
+
+  - id: my-body-19
+    level: 1
+    question: Dzięki któremu układowi ludzie mogą mieć dzieci?
+    answer: rozrodczemu
+    wrong:
+      - nerwowemu
+      - krwionośnemu
+      - pokarmowemu
+    explanation: Układ rozrodczy kobiety i mężczyzny różni się budową. Zaczyna w pełni działać w okresie dojrzewania.
+
+  - id: my-body-20
+    level: 1
+    question: W okresie dojrzewania łatwo o nagłe zmiany nastroju. Jest ci smutno od wielu dni. Co najlepiej zrobić?
+    answer: Porozmawiać z zaufanym dorosłym
+    wrong:
+      - Udawać, że nic się nie dzieje
+      - Unikać spotkań z rodziną i kolegami
+      - Grać co noc, żeby o tym nie myśleć
+    explanation: Zmiany nastroju są w tym czasie częste, ale nikt nie musi radzić sobie z nimi sam.
+
+  - id: my-body-21
+    level: 2
+    question: Jak najlepiej nosić ciężki plecak?
+    answer: na obu ramionach, blisko pleców
+    wrong:
+      - na jednym ramieniu, blisko pleców
+      - na obu ramionach, luźno i nisko
+      - na jednym ramieniu, zmieniając je co chwilę
+    explanation: Ciężar rozkłada się wtedy równo i kręgosłup się nie wygina.
+
+  - id: my-body-22
+    level: 3
+    question: Biegniesz. Tlen z powietrza musi dotrzeć do mięśni nóg. Które układy kolejno go przenoszą?
+    answer: oddechowy, potem krwionośny
+    wrong:
+      - krwionośny, potem oddechowy
+      - oddechowy, potem pokarmowy
+      - pokarmowy, potem krwionośny
+    explanation: Najpierw tlen trafia do płuc, a tam przechodzi do krwi. Krew niesie go do mięśni.
+
+  - id: my-body-23
+    level: 3
+    question: Złamana ręka w gipsie po kilku tygodniach znów jest cała. O czym to świadczy?
+    answer: Kość jest żywa i może się zrastać
+    wrong:
+      - Gips wrasta w kość i ją skleja
+      - Kość zastępują w tym miejscu mięśnie
+      - Kość jest martwa, ale bardzo twarda
+    explanation: Kości są żywe, rosną i się odnawiają. Gips tylko unieruchamia rękę.
+
+  - id: my-body-24
+    level: 3
+    question: Czy szkielet służy tylko do podtrzymywania ciała?
+    answer: false
+    explanation: Szkielet także chroni narządy, na przykład żebra osłaniają serce i płuca. Razem z mięśniami umożliwia ruch.
+
+  - id: my-body-25
+    level: 2
+    question: 'Bieg skończył się w 6. minucie. Po ilu minutach od jego końca tętno wróciło do tego sprzed biegu?'
+    figure:
+      alt: 'Tętno w kolejnych minutach: od 0 do 2 równe 80, w 4 minucie 140, w 6 minucie 160, w 8 minucie 110, w 10 minucie 90, od 12 minuty 80'
+      box: [0, 60, 14, 180]
+      ratio: 0.48
+      step: [2, 20]
+      axes: [minuta, tętno]
+      draw:
+        - { line: [[0, 80], [2, 80], [4, 140], [6, 160], [8, 110], [10, 90], [12, 80], [14, 80]], tone: accent }
+    answer: po 6 minutach
+    wrong: [po 12 minutach, po 2 minutach, po 4 minutach]
+    explanation: Tętno znów wynosi 80 w 12. minucie, a bieg skończył się w 6. Od końca biegu minęło więc 6 minut.
+
+  - id: my-body-26
+    level: 1
+    question: W jakim wieku dziewczęta są przeciętnie wyższe od chłopców?
+    figure:
+      alt: 'Średni wzrost. Dziewczęta: 8 lat 128 cm, 10 lat 139, 12 lat 153, 14 lat 161, 16 lat 164, 18 lat 165. Chłopcy: 128, 138, 148, 163, 174 i 178 cm'
+      box: [8, 120, 18, 190]
+      ratio: 0.67
+      step: [2, 10]
+      axes: [wiek, wzrost w cm]
+      draw:
+        - { line: [[8, 128], [10, 139], [12, 153], [14, 161], [16, 164], [18, 165]], tone: accent }
+        - { line: [[8, 128], [10, 138], [12, 148], [14, 163], [16, 174], [18, 178]], dash: true }
+        - { text: [15.2, 180], is: chłopcy }
+        - { text: [15.7, 154], is: dziewczęta }
+    answer: 12 lat
+    wrong: [14 lat, 16 lat, 18 lat]
+    explanation: Tylko w wieku 12 lat linia dziewcząt biegnie wyraźnie nad linią chłopców. Dziewczęta zwykle wcześniej zaczynają szybko rosnąć.
+
+generators:
+  - id: pulse-per-minute
+    params:
+      a:
+        - 15
+        - 40
+    compute:
+      w: 4*a
+    question: 'Liczba uderzeń serca w ciągu 15 sekund: **<a>**. Ile to uderzeń na minutę?'
+    answer: w
+    wrong:
+      - 2*a
+      - 3*a
+      - a + 15
+      - a + 60
+      - 15*a
+      - w + 10
+    option: <value>
+    explanation: 'Minuta to 4 razy po 15 sekund: $4 \cdot <a> = <w>$.'
+
+  - id: pulse-after-run
+    params:
+      a:
+        - 65
+        - 90
+      b:
+        - 30
+        - 80
+    compute:
+      w: a + b
+    question: 'Tętno w spoczynku: **<a>** uderzeń na minutę. Tętno po biegu: **<w>** uderzeń na minutę. O ile wzrosło?'
+    answer: b
+    wrong:
+      - a
+      - w
+      - b + 10
+      - b - 10
+      - w + a
+      - b + 1
+    option: o <value>
+    explanation: 'Odejmujemy tętno spoczynkowe od tętna po biegu: $<w> - <a> = <b>$.'

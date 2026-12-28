@@ -1,0 +1,304 @@
+title: Chemia a środowisko
+description: Gleba, zanieczyszczenia i zielona chemia.
+icon: 🌍
+
+examples:
+  - title: Stężenie zanieczyszczenia
+    for: [nitrate-concentration]
+    problem: 'W 0,2 dm³ wody ze studni jest 12 mg azotanów(V). Norma dla wody pitnej to 50 mg/dm³. Czy jest przekroczona?'
+    steps:
+      - 'Stężenie to masa podzielona przez objętość: $12 : 0{,}2 = 60$ mg/dm³.'
+      - 'Porównujesz z normą: $60 > 50$.'
+      - Norma jest przekroczona.
+    try:
+      problem: W 0,25 dm³ innej próbki jest 10 mg azotanów(V). Jakie jest ich stężenie?
+      steps:
+        - 'W 1 dm³ mieszczą się cztery takie próbki.'
+        - 'Stężenie to $4 \cdot 10 = \boxed{?}$'
+      answer: 40 mg/dm³
+      wrong:
+        - 2,5 mg/dm³
+        - 10 mg/dm³
+        - 25 mg/dm³
+      explanation: 'Dzielisz masę przez objętość: $10 : 0{,}25 = 40$ mg/dm³. Mnożenie przez 0,25 daje błędne 2,5.'
+
+tasks:
+  - id: environmental-chemistry-01
+    level: 1
+    question: Przez warstwę gleby przelano rozcieńczony atrament. Wyciekła ciecz dużo jaśniejsza. Co to pokazuje?
+    answer: Gleba zatrzymuje cząsteczki barwnika
+    wrong:
+      - Gleba rozkłada barwnik na pierwiastki
+      - Gleba zobojętnia kwaśny barwnik
+      - Gleba odparowuje wodę z atramentu
+    explanation: To właściwości sorpcyjne gleby. Podobnie gleba zatrzymuje jony z nawozów i część zanieczyszczeń.
+
+  - id: environmental-chemistry-02
+    level: 2
+    question: Dlaczego nawozy z piaszczystego pola szybciej trafiają do rzek niż z pola na glebie próchniczej?
+    answer: Piasek słabo zatrzymuje jony
+    wrong:
+      - Piasek mocno zatrzymuje jony
+      - Piasek zamienia nawozy w gazy
+      - Piasek utrudnia rozpuszczanie nawozów
+    explanation: Niezatrzymane jony, zwłaszcza $NO_3^-$, wypłukuje deszcz. Próchnica ma dużą powierzchnię i lepiej wiąże jony.
+
+  - id: environmental-chemistry-03
+    level: 1
+    question: Która gleba ma najlepsze właściwości sorpcyjne?
+    answer: gliniasta, bogata w próchnicę
+    wrong:
+      - piaszczysta, uboga w próchnicę
+      - żwirowa, bez próchnicy
+      - piaszczysta, często podlewana
+    explanation: Drobne cząstki gliny i próchnicy mają łącznie ogromną powierzchnię, na której zatrzymują się jony.
+
+  - id: environmental-chemistry-04
+    level: 2
+    question: Chcesz zbadać odczyn gleby z ogródka. Co robisz?
+    answer: Mieszasz ją z wodą destylowaną, sączysz i mierzysz pH
+    wrong:
+      - Mieszasz ją z octem, sączysz i mierzysz pH
+      - Mieszasz ją z roztworem $NaOH$, sączysz i mierzysz pH
+      - Przykładasz suchy papierek do suchej gleby
+    explanation: Woda destylowana jest prawie obojętna, więc nie zmienia wyniku. Ocet i zasada same mają silny odczyn.
+
+  - id: environmental-chemistry-05
+    level: 2
+    question: Gleba ma pH 4,5, a rośliny potrzebują 6,5. Czym ją poprawisz?
+    answer: tlenkiem wapnia
+    wrong:
+      - mieloną siarką
+      - siarczanem(VI) amonu
+      - kwasem fosforowym(V)
+    explanation: 'Tlenek wapnia jest zasadowy i zobojętnia kwas: $CaO + 2H^+ \rightarrow Ca^{2+} + H_2O$. Pozostałe środki zakwaszają glebę.'
+
+  - id: environmental-chemistry-06
+    level: 1
+    question: Dlaczego rtęć i ołów są groźne nawet w małych ilościach, gdy trafiają do żywności przez lata?
+    answer: Gromadzą się w organizmie
+    wrong:
+      - Szybko rozkładają się w organizmie
+      - Zmieniają się w organizmie w tlen
+      - Od razu wychodzą z organizmu
+    explanation: Metali ciężkich organizm nie rozkłada i słabo je usuwa, więc ich ilość stale rośnie.
+
+  - id: environmental-chemistry-07
+    level: 1
+    question: Dlaczego pył PM2,5 jest groźniejszy od większych ziaren PM10?
+    answer: Wnika głębiej do płuc
+    wrong:
+      - Szybciej opada na ziemię
+      - Łatwiej rozpuszcza się w wodzie
+      - Zatrzymuje się w nosie
+    explanation: Ziarna do 2,5 mikrometra docierają do pęcherzyków płucnych, a najmniejsze nawet do krwi.
+
+  - id: environmental-chemistry-08
+    level: 2
+    question: Co powstaje w katalizatorze samochodu z trujących $CO$ i $NO$? $2CO + 2NO \rightarrow$
+    answer: $2CO_2 + N_2$
+    wrong:
+      - $CO_2 + N_2O$
+      - $2C + 2NO_2$
+      - $2CO_2 + 2NH_3$
+    explanation: Tlenek węgla(II) utlenia się, a tlenek azotu(II) redukuje. Azot jest zwykłym składnikiem powietrza.
+
+  - id: environmental-chemistry-09
+    level: 3
+    question: Upalny, słoneczny dzień i korki w mieście. Stężenie którego zanieczyszczenia najbardziej wzrośnie po południu?
+    answer: ozonu przy ziemi
+    wrong:
+      - freonów przy ziemi
+      - pyłu z pieców
+      - tlenku siarki(IV)
+    explanation: Ozon powstaje pod wpływem światła z tlenków azotu i resztek paliwa ze spalin. To smog fotochemiczny.
+
+  - id: environmental-chemistry-10
+    level: 2
+    question: Elektrownia przepuszcza spaliny przez zawiesinę $CaCO_3$ w wodzie i otrzymuje gips. Co usuwa ze spalin?
+    answer: tlenek siarki(IV)
+    wrong:
+      - tlenek węgla(IV)
+      - tlenek węgla(II)
+      - tlenek azotu(II)
+    explanation: $2CaCO_3 + 2SO_2 + O_2 \rightarrow 2CaSO_4 + 2CO_2$. Siarka w gipsie pochodzi z węgla kamiennego lub brunatnego.
+
+  - id: environmental-chemistry-11
+    level: 3
+    question: Zakład może wypuścić metan do powietrza albo go spalić. Dlaczego lepiej spalić?
+    answer: Metan ociepla klimat silniej niż powstały $CO_2$
+    wrong:
+      - Ze spalania metanu nie powstaje $CO_2$
+      - Metan niszczy warstwę ozonową, a $CO_2$ ją odbudowuje
+      - Metan zakwasza deszcze silniej niż powstały $CO_2$
+    explanation: $CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O$. Najlepiej przy tym odzyskać ciepło ze spalania.
+
+  - id: environmental-chemistry-12
+    level: 2
+    question: Olej silnikowy rozlał się cienką warstwą na stawie. Jak szkodzi rybom i roślinom?
+    answer: Utrudnia dostęp tlenu i światła
+    wrong:
+      - Zakwasza wodę jak silny kwas
+      - Użyźnia wodę i wywołuje zakwit glonów
+      - Opada na dno i tworzy z wapniem osad
+    explanation: Olej nie miesza się z wodą i ma od niej mniejszą gęstość, więc pokrywa dużą powierzchnię.
+
+  - id: environmental-chemistry-13
+    level: 1
+    question: Który rozpuszczalnik najlepiej pasuje do zasad zielonej chemii?
+    answer: woda
+    wrong:
+      - benzen
+      - chloroform
+      - heksan
+    explanation: Woda jest nietoksyczna, niepalna i łatwo dostępna. Benzen jest rakotwórczy, a heksan łatwopalny.
+
+  - id: environmental-chemistry-14
+    level: 1
+    question: Z którego surowca zrobisz tworzywo zgodnie z zasadą używania surowców odnawialnych?
+    answer: ze skrobi kukurydzianej
+    wrong:
+      - z gazu ziemnego
+      - z ropy naftowej
+      - z węgla kamiennego
+    explanation: Kukurydza odrasta co roku. Złoża ropy, gazu i węgla powstawały miliony lat.
+
+  - id: environmental-chemistry-15
+    level: 2
+    question: Reakcja wymaga 400 °C. Z enzymem zachodzi w 40 °C. Co zyskuje środowisko?
+    answer: Zużywa się mniej energii
+    wrong:
+      - Zużywa się mniej substratów, niż wynika z równania
+      - Powstaje większa masa produktu niż substratów
+      - Wydziela się więcej ciepła do otoczenia
+    explanation: Katalizator obniża energię aktywacji. Nie zmienia jednak ilości substratów i produktów z równania reakcji.
+
+  - id: environmental-chemistry-16
+    level: 3
+    question: Zielona chemia dąży do tego, żeby wszystkie atomy substratów trafiły do produktu. Celem jest etanol. Która reakcja spełnia to najlepiej?
+    answer: $C_2H_4 + H_2O \rightarrow C_2H_5OH$
+    wrong:
+      - $C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2$
+      - $C_2H_5Br + NaOH \rightarrow C_2H_5OH + NaBr$
+      - $CH_3CHO + H_2O + Zn \rightarrow C_2H_5OH + ZnO$
+    explanation: W addycji powstaje jeden produkt, więc nie ma odpadów. W pozostałych część atomów trafia do produktów ubocznych.
+
+  - id: environmental-chemistry-17
+    level: 3
+    question: Fabryka używa katalizatora z rtęcią i zanieczyszcza ścieki. Które rozwiązanie jest najbliższe zielonej chemii?
+    answer: zmiana katalizatora na taki bez rtęci
+    wrong:
+      - dokładniejsze oczyszczanie ścieków z rtęci
+      - rozcieńczanie ścieków przed wylaniem do rzeki
+      - składowanie ścieków w szczelnych zbiornikach
+    explanation: Lepiej nie wytwarzać niebezpiecznych odpadów, niż je potem usuwać. Rozcieńczanie nie zmniejsza ilości rtęci.
+
+  - id: environmental-chemistry-18
+    level: 1
+    question: Po malowaniu zostało trochę rozpuszczalnika. Co z nim zrobisz?
+    answer: Oddasz do punktu zbiórki odpadów
+    wrong:
+      - Wylejesz do zlewu z dużą ilością wody
+      - Wylejesz na trawnik z dala od domu
+      - Spalisz w domowym piecu
+    explanation: Rozpuszczalniki są toksyczne i łatwopalne. Punkty zbiórki (PSZOK) przyjmują je od mieszkańców.
+
+  - id: environmental-chemistry-19
+    level: 2
+    question: 'Wykres pokazuje powietrze w mieście w upalny dzień. Co z niego wynika o ozonie?'
+    figure:
+      alt: 'Stężenia od godziny 4 do 20. Dwutlenek azotu ma szczyt 80 o godzinie 8 i spada do 25 po południu. Ozon rośnie od 10 rano do szczytu 110 o godzinie 14 i wieczorem spada'
+      box: [4, 0, 20, 120]
+      ratio: 0.6
+      axes: ['godzina', 'µg/m³']
+      step: [2, 20]
+      draw:
+        - { line: [[4, 20], [6, 45], [7, 70], [8, 80], [9, 74], [10, 58], [12, 34], [14, 25], [16, 30], [18, 36], [20, 32]], tone: accent }
+        - { line: [[4, 12], [6, 10], [8, 14], [9, 24], [10, 42], [12, 88], [13, 105], [14, 110], [15, 107], [16, 95], [18, 60], [20, 32]], tone: accent }
+        - { text: [7.4, 95], is: 'NO₂' }
+        - { text: [16.6, 105], is: 'O₃' }
+    answer: 'Ma szczyt kilka godzin po spalinach'
+    wrong: ['Ma szczyt razem ze spalinami', 'Jest go najwięcej wcześnie rano', 'Jest go najwięcej wieczorem']
+    explanation: 'Auta wypuszczają tlenki azotu, a ozon powstaje z nich dopiero w mocnym słońcu. Dlatego jego szczyt przypada około 14:00.'
+
+generators:
+  - id: nitrate-concentration
+    params:
+      m:
+        - 4
+        - 40
+    variants:
+      - { v: 100, f: 10 }
+      - { v: 200, f: 5 }
+      - { v: 250, f: 4 }
+      - { v: 500, f: 2 }
+    compute:
+      x: m*f
+    question: 'W **<v> cm³** wody jest **<m> mg** azotanów(V). Jakie jest ich stężenie?'
+    answer: x
+    wrong:
+      - m
+      - 2*x
+      - x + m
+      - x + 10
+      - m*20
+    option: <value> mg/dm³
+    explanation: '1 dm³ to 1000 cm³, czyli $1000 : <v> = <f>$ takich próbek. Stężenie to $<f> \cdot <m> = <x>$ mg/dm³.'
+
+  - id: sulfur-dioxide-from-coal
+    params:
+      p:
+        - 1
+        - 4
+      t:
+        - 1
+        - 25
+    compute:
+      s: 10*p*t
+      x: 20*p*t
+    question: 'Spalono **<t> t** węgla, który zawiera **<p>%** siarki. Ile kilogramów $SO_2$ powstało (S: 32, O: 16)?'
+    answer: x
+    wrong:
+      - 10*p*t
+      - 30*p*t
+      - 40*p*t
+      - 2*p*t
+      - 15*p*t
+    option: <value> kg
+    explanation: 'Siarki było <s> kg. Z 32 g siarki powstają 64 g $SO_2$, czyli dwa razy więcej: <x> kg.'
+
+  - id: carbon-dioxide-from-carbon
+    params:
+      k:
+        - 1
+        - 30
+    compute:
+      m: 12*k
+      x: 44*k
+    question: 'Ile kilogramów $CO_2$ powstaje z całkowitego spalenia **<m> kg** czystego węgla (C: 12, O: 16)?'
+    answer: x
+    wrong:
+      - 12*k
+      - 32*k
+      - 28*k
+      - 24*k
+      - 56*k
+    option: <value> kg
+    explanation: 'Z 12 kg węgla powstają 44 kg $CO_2$, bo dołącza 32 kg tlenu. Z <m> kg powstaje <x> kg.'
+
+  - id: environmental-chemistry-liming-plot
+    params: { d: [2, 6], h: [2, 9] }
+    compute: { w: d*h }
+    question: 'Wykres pokazuje pH gleby po dawce wapna. Ile ton trzeba na **<h> ha**, żeby mieć pH 6,5?'
+    figure:
+      alt: 'Wykres pH gleby od dawki wapna: prosta rosnąca od 4,5. Dawka <d> t/ha daje pH 6,5'
+      box: [0, 4, 10, 8]
+      ratio: 0.52
+      axes: ['t/ha', 'pH']
+      step: [1, 0.5]
+      draw:
+        - { line: [[0, 4.5], [1.5*d, 7.5]], tone: accent }
+    answer: d*h
+    wrong: [d, d + h, d*h + h, d*h + d, 2*d*h]
+    option: '<value> t'
+    explanation: 'Dla pH 6,5 odczytujesz dawkę <d> t na hektar, więc na całe pole: $<d> \cdot <h> = <w>$ t.'

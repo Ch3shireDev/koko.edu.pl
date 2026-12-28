@@ -1,0 +1,407 @@
+title: Fizyka jądrowa
+description: Rozpady, czas połowicznego rozpadu, energetyka jądrowa.
+icon: ☢️
+
+examples:
+  - title: Rozpad alfa
+    for: [nuclear-physics-03, nuclear-physics-04, nuclear-physics-alpha-neutrons]
+    problem: 'Rad $^{226}_{88}Ra$ wysyła cząstkę alfa, czyli jądro $^{4}_{2}He$. Jakie jądro powstaje?'
+    steps:
+      - 'Suma liczb masowych się nie zmienia: $226 - 4 = 222$.'
+      - 'Suma liczb atomowych też: $88 - 2 = 86$.'
+      - 'Liczbę atomową 86 ma radon, więc powstaje $^{222}_{86}Rn$.'
+    try:
+      problem: 'Uran $^{238}_{92}U$ wysyła cząstkę alfa. Jaką liczbę masową ma powstałe jądro toru?'
+      steps:
+        - 'Liczba atomowa: $92 - 2 = 90$, czyli tor.'
+        - 'Liczba masowa: $238 - 4 = \boxed{?}$'
+      answer: '234'
+      wrong:
+        - '236'
+        - '238'
+        - '242'
+      explanation: Cząstka alfa zabiera 2 protony i 2 neutrony, razem 4 nukleony.
+
+  - title: Czas połowicznego rozpadu
+    for: [nuclear-physics-08, nuclear-physics-10, nuclear-physics-remaining, nuclear-physics-half-life, nuclear-physics-graph-half-life, nuclear-physics-graph-decayed]
+    problem: Izotop ma czas połowicznego rozpadu 5 dni. Ile zostanie po 15 dniach z 80 g?
+    steps:
+      - 'Liczba okresów: $15 : 5 = 3$.'
+      - 'Po każdym zostaje połowa: $80 \rightarrow 40 \rightarrow 20 \rightarrow 10$.'
+      - Zostanie 10 g izotopu.
+    try:
+      problem: Izotop ma czas połowicznego rozpadu 2 h. Ile zostanie po 8 h z 48 g?
+      steps:
+        - 'Liczba okresów: $8 : 2 = 4$.'
+        - 'Cztery razy dzielimy przez 2: $48 \rightarrow 24 \rightarrow 12 \rightarrow 6 \rightarrow \boxed{?}$'
+      answer: 3 g
+      wrong:
+        - 0 g
+        - 6 g
+        - 12 g
+      explanation: Masy nie dzielimy przez 4, tylko cztery razy przez 2, czyli przez 16.
+
+tasks:
+  - id: nuclear-physics-01
+    level: 1
+    question: Co zawiera jądro $^{14}_{6}C$?
+    answer: 6 protonów i 8 neutronów
+    wrong:
+      - 8 protonów i 6 neutronów
+      - 6 protonów i 14 neutronów
+      - 14 protonów i 6 neutronów
+    explanation: 'Dolna liczba to liczba protonów, a górna to łączna liczba protonów i neutronów: $14 - 6 = 8$.'
+
+  - id: nuclear-physics-02
+    level: 2
+    question: Co dzieje się w jądrze podczas rozpadu beta minus?
+    answer: neutron zamienia się w proton
+    wrong:
+      - proton zamienia się w neutron
+      - z jądra ucieka jeden z protonów
+      - z jądra uciekają 2 protony i 2 neutrony
+    explanation: Powstaje przy tym elektron, który opuszcza jądro. Liczba atomowa rośnie o 1, a masowa się nie zmienia.
+
+  - id: nuclear-physics-03
+    level: 3
+    question: Jod $^{131}_{53}I$ ulega rozpadowi beta minus. Jakie jądro powstaje?
+    answer: $^{131}_{54}Xe$
+    wrong:
+      - $^{131}_{52}Te$
+      - $^{130}_{53}I$
+      - $^{127}_{51}Sb$
+    explanation: Wylatuje elektron o ładunku $-1$, więc liczba atomowa rośnie do 54. Liczba nukleonów zostaje taka sama.
+
+  - id: nuclear-physics-04
+    level: 3
+    question: 'Uzupełnij reakcję: $^{14}_{7}N + \,^{4}_{2}He \rightarrow \,^{17}_{8}O + X$. Czym jest X?'
+    answer: protonem
+    wrong:
+      - neutronem
+      - elektronem
+      - cząstką alfa
+    explanation: 'Liczba nukleonów: $14 + 4 - 17 = 1$. Ładunek: $7 + 2 - 8 = 1$. Taką cząstką jest proton.'
+
+  - id: nuclear-physics-05
+    level: 2
+    question: Wzbudzone jądro wysyła promieniowanie gamma. Jak zmienia się jego skład?
+    answer: nie zmienia się
+    wrong:
+      - traci jeden proton
+      - traci jeden neutron
+      - traci jeden elektron
+    explanation: Gamma to fotony. Jądro oddaje tylko nadmiar energii, podobnie jak wzbudzony atom wysyła światło.
+
+  - id: nuclear-physics-06
+    level: 1
+    question: Które promieniowanie zatrzyma już kartka papieru?
+    answer: alfa
+    wrong:
+      - beta
+      - gamma
+      - neutronowe
+    explanation: Cząstki alfa są ciężkie i silnie jonizują, więc szybko tracą energię. Gamma osłabia dopiero gruby ołów lub beton.
+
+  - id: nuclear-physics-07
+    level: 2
+    question: Wiązki promieniowania alfa, beta i gamma wpadają w pole magnetyczne prostopadle do jego linii. Która się nie odchyli?
+    answer: gamma, bo nie ma ładunku
+    wrong:
+      - alfa, bo ma największą masę
+      - beta, bo elektrony są bardzo szybkie
+      - odchylą się wszystkie, choć w różne strony
+    explanation: Pole magnetyczne działa na poruszające się ładunki. Alfa i beta minus mają ładunki przeciwnych znaków, więc odchylają się w przeciwne strony.
+
+  - id: nuclear-physics-08
+    level: 2
+    question: Mija czas równy dwóm okresom połowicznego rozpadu. Jaka część początkowej liczby jąder się **rozpadła**?
+    answer: $\frac{3}{4}$
+    wrong:
+      - $\frac{1}{4}$
+      - $\frac{1}{2}$
+      - wszystkie
+    explanation: Po pierwszym okresie zostaje połowa, a po drugim ćwierć. Reszta, czyli trzy czwarte, uległa rozpadowi.
+
+  - id: nuclear-physics-09
+    level: 2
+    question: Czy można przewidzieć, które konkretne jądro w próbce rozpadnie się jako następne?
+    answer: false
+    explanation: Rozpad jest zjawiskiem losowym. Czas połowicznego rozpadu mówi tylko, jak zachowa się bardzo duża liczba jąder.
+
+  - id: nuclear-physics-10
+    level: 3
+    question: W starym drewnie została $\frac{1}{4}$ początkowej ilości izotopu $^{14}C$. Jego czas połowicznego rozpadu to około 5700 lat. Ile lat ma drewno?
+    answer: około 11 400 lat
+    wrong:
+      - około 1425 lat
+      - około 17 100 lat
+      - około 22 800 lat
+    explanation: 'Ćwierć zostaje po dwóch okresach: $2 \cdot 5700 = 11\,400$ lat. Częsty błąd to mnożenie przez 4.'
+
+  - id: nuclear-physics-11
+    level: 2
+    question: 'Porównujesz masę jądra helu z sumą mas 2 swobodnych protonów i 2 swobodnych neutronów. Masa jądra jest:'
+    answer: mniejsza
+    wrong:
+      - większa
+      - dokładnie taka sama
+      - raz większa, raz mniejsza
+    explanation: Różnica to deficyt masy. Odpowiada jej energia wiązania, którą trzeba dostarczyć, żeby rozdzielić jądro.
+
+  - id: nuclear-physics-12
+    level: 3
+    question: W reakcji jądrowej masa zmalała o 1 g. Ile energii się wydzieliło? Przyjmij $c = 3 \cdot 10^8$ m/s.
+    answer: $9 \cdot 10^{13}$ J
+    wrong:
+      - $3 \cdot 10^{5}$ J
+      - $9 \cdot 10^{10}$ J
+      - $9 \cdot 10^{16}$ J
+    explanation: $E = mc^2 = 10^{-3} \cdot 9 \cdot 10^{16} = 9 \cdot 10^{13}$ J. Masę trzeba najpierw zamienić na kilogramy.
+
+  - id: nuclear-physics-13
+    level: 1
+    question: Co podtrzymuje reakcję łańcuchową w uranie?
+    answer: neutrony uwolnione przy rozszczepieniu
+    wrong:
+      - protony wybite z sąsiednich jąder
+      - cząstki alfa z naturalnych rozpadów
+      - wysoka temperatura paliwa
+    explanation: Jedno rozszczepienie wywołuje neutron, a uwalnia ono 2 lub 3 nowe neutrony, które mogą rozszczepić kolejne jądra.
+
+  - id: nuclear-physics-14
+    level: 3
+    question: W bardzo małym kawałku czystego $^{235}U$ reakcja łańcuchowa sama się nie rozwinie. Dlaczego?
+    answer: Za dużo neutronów ucieka na zewnątrz
+    wrong:
+      - W małym kawałku jądra są trwalsze
+      - Rozszczepienie nie uwalnia wtedy neutronów
+      - Mały kawałek ma za niską temperaturę
+    explanation: Potrzebna jest co najmniej masa krytyczna. Wtedy średnio co najmniej jeden neutron z każdego rozszczepienia wywołuje następne.
+
+  - id: nuclear-physics-15
+    level: 2
+    question: Operator reaktora wsuwa głębiej pręty sterujące. Co się dzieje?
+    answer: Pręty pochłaniają neutrony i moc reaktora maleje
+    wrong:
+      - Pręty dostarczają neutronów i moc reaktora rośnie
+      - Pręty dostarczają paliwa i moc reaktora rośnie
+      - Pręty chłodzą paliwo, a moc się nie zmienia
+    explanation: Mniej neutronów to mniej rozszczepień. Całkowite wsunięcie prętów zatrzymuje reakcję łańcuchową.
+
+  - id: nuclear-physics-16
+    level: 2
+    question: Czym elektrownia jądrowa różni się od węglowej?
+    answer: źródłem ciepła, które wytwarza parę
+    wrong:
+      - rodzajem energii oddawanej do sieci
+      - brakiem turbiny i prądnicy
+      - brakiem chłodzenia i obiegu wody
+    explanation: W obu para obraca turbinę połączoną z prądnicą. Ciepło pochodzi z rozszczepiania jąder albo ze spalania węgla.
+
+  - id: nuclear-physics-17
+    level: 1
+    question: Która cecha jest prawdziwą wadą energetyki jądrowej?
+    answer: odpady długo pozostają promieniotwórcze
+    wrong:
+      - praca reaktora emituje dużo dwutlenku węgla
+      - produkcja prądu zależy od pogody
+      - paliwa zużywa się więcej ton niż węgla
+    explanation: Wypalone paliwo trzeba bezpiecznie przechowywać przez tysiące lat. Zaletami są mała emisja CO₂ i stała produkcja prądu.
+
+  - id: nuclear-physics-18
+    level: 1
+    question: Skąd Słońce bierze energię, którą świeci?
+    answer: z łączenia jąder wodoru w hel
+    wrong:
+      - z rozszczepiania jąder uranu
+      - ze spalania wodoru w tlenie
+      - z rozpadu jąder helu na wodór
+    explanation: To reakcja termojądrowa. Hel ma mniejszą masę niż jądra, z których powstał, a różnica zamienia się w energię.
+
+  - id: nuclear-physics-19
+    level: 3
+    question: Dlaczego synteza wodoru w hel wymaga temperatury milionów stopni?
+    answer: Jądra muszą pokonać odpychanie elektryczne
+    wrong:
+      - Wodór musi się najpierw zapalić
+      - Neutrony muszą zamienić się w fotony
+      - Jądra wodoru muszą się najpierw rozszczepić
+    explanation: Jądra mają ładunek dodatni. Tylko bardzo szybkie zbliżą się na tyle, by połączyły je siły jądrowe.
+
+  - id: nuclear-physics-20
+    level: 2
+    question: Jaki los czeka Słońce, gdy w jego jądrze skończy się wodór?
+    answer: stanie się czerwonym olbrzymem, a potem białym karłem
+    wrong:
+      - wybuchnie jako supernowa i stanie się czarną dziurą
+      - od razu zapadnie się w czarną dziurę
+      - stanie się gwiazdą neutronową, a potem czerwonym olbrzymem
+    explanation: Wybuch supernowej na końcu życia i czarna dziura to los gwiazd o masie wiele razy większej od Słońca.
+
+  - id: nuclear-physics-21
+    level: 1
+    question: Dlaczego czarnej dziury nie widać bezpośrednio?
+    answer: Światło nie może się z niej wydostać
+    wrong:
+      - Jest za daleko od innych gwiazd
+      - Jej materia jest zbyt zimna, by świecić
+      - Zasłaniają ją chmury ciemnego pyłu
+    explanation: Jej grawitacja jest zbyt silna. Widać za to gorącą materię, która krąży wokół niej, i ruch pobliskich gwiazd.
+
+  - id: nuclear-physics-22
+    level: 2
+    question: Sprzęt medyczny sterylizuje się promieniowaniem gamma. Czy staje się przez to promieniotwórczy?
+    answer: false
+    explanation: Promieniowanie niszczy drobnoustroje i przechodzi dalej, a jądra atomów w sprzęcie się nie zmieniają. Napromienienie to nie skażenie.
+
+  - id: nuclear-physics-23
+    level: 2
+    question: Do badania narządów podaje się pacjentowi izotop o czasie połowicznego rozpadu kilku godzin, a nie wielu lat. Dlaczego?
+    answer: Promieniowanie w ciele szybko zanika po badaniu
+    wrong:
+      - Taki izotop nie wysyła promieniowania jonizującego
+      - Taki izotop nie zmienia się w ciele pacjenta
+      - Tylko taki izotop da się wykryć z zewnątrz
+    explanation: Po dobie zostaje zwykle niewielka część izotopu, więc dawka dla organizmu jest mała.
+
+  - id: nuclear-physics-24
+    level: 1
+    question: Pracujesz w pobliżu źródła promieniowania jonizującego. Jak zmniejszysz dawkę, którą otrzymasz?
+    answer: stajesz dalej i skracasz czas pracy
+    wrong:
+      - stajesz bliżej i pracujesz szybciej
+      - wietrzysz pomieszczenie co godzinę
+      - ustawiasz źródło w chłodnym miejscu
+    explanation: Chronią odległość, krótki czas i osłony. Temperatura nie wpływa na rozpad jąder.
+
+  - id: nuclear-physics-25
+    level: 2
+    question: 'Promieniowanie alfa, beta minus i gamma przechodzi między naładowanymi płytkami. Które tory do nich należą?'
+    figure:
+      alt: 'Dwie poziome płytki: górna ujemna, dolna dodatnia. Tor 1 lekko zakrzywia się w górę, tor 2 jest prosty, tor 3 mocno zakrzywia się w dół'
+      box: [0, 0, 30, 13]
+      draw:
+        - { line: [[7, 1.5], [26, 1.5]] }
+        - { line: [[7, 11.5], [26, 11.5]] }
+        - { text: [8, 12.6], is: '−' }
+        - { text: [11, 12.6], is: '−' }
+        - { text: [14, 12.6], is: '−' }
+        - { text: [17, 12.6], is: '−' }
+        - { text: [20, 12.6], is: '−' }
+        - { text: [23, 12.6], is: '−' }
+        - { text: [26, 12.6], is: '−' }
+        - { text: [8, 0.4], is: '+' }
+        - { text: [11, 0.4], is: '+' }
+        - { text: [14, 0.4], is: '+' }
+        - { text: [17, 0.4], is: '+' }
+        - { text: [20, 0.4], is: '+' }
+        - { text: [23, 0.4], is: '+' }
+        - { text: [26, 0.4], is: '+' }
+        - { line: [[1, 6.5], [5, 6.5]], arrow: true }
+        - { line: [[5, 6.5], [7, 6.5]] }
+        - { line: [[7, 6.5], [8.9, 6.53], [10.8, 6.6], [12.7, 6.73], [14.6, 6.9], [16.5, 7.13], [18.4, 7.41], [20.3, 7.74], [22.2, 8.12], [24.1, 8.55], [26, 9.03]], tone: accent }
+        - { text: [27.3, 9.1], is: '1' }
+        - { line: [[7, 6.5], [26, 6.5]], tone: accent }
+        - { text: [27.3, 6.5], is: '2' }
+        - { line: [[7, 6.5], [7.8, 6.45], [8.6, 6.31], [9.4, 6.07], [10.2, 5.73], [11, 5.3], [11.8, 4.77], [12.6, 4.15], [13.4, 3.43], [14.2, 2.61], [15, 1.7]], tone: accent }
+        - { text: [17, 2.7], is: '3' }
+    answer: '1 alfa, 2 gamma, 3 beta'
+    wrong: ['1 beta, 2 gamma, 3 alfa', '1 alfa, 2 beta, 3 gamma', '1 gamma, 2 alfa, 3 beta']
+    explanation: 'Alfa ma ładunek dodatni, więc skręca do minusa. Beta minus to lekkie elektrony, dlatego skręca mocno do plusa. Gamma nie ma ładunku.'
+
+  - id: nuclear-physics-26
+    level: 1
+    question: 'Jakie promieniowanie wysyła próbka?'
+    figure:
+      alt: 'Z próbki wychodzi promień. Przechodzi przez kartkę papieru i zatrzymuje się w blaszce z aluminium o grubości 5 mm. Dalej stoi gruba płyta z ołowiu'
+      box: [0, 0, 30, 12]
+      draw:
+        - { area: [[1, 4.5], [4, 4.5], [4, 7.5], [1, 7.5]] }
+        - { text: [3, 9], is: 'próbka' }
+        - { line: [[10, 2.5], [10, 9.5]] }
+        - { text: [10, 11], is: 'papier' }
+        - { area: [[17, 2.5], [18.4, 2.5], [18.4, 9.5], [17, 9.5]] }
+        - { text: [17.7, 11], is: 'aluminium' }
+        - { text: [17.7, 1], is: '5 mm' }
+        - { area: [[24.5, 2.5], [28, 2.5], [28, 9.5], [24.5, 9.5]] }
+        - { text: [26.2, 11], is: 'ołów' }
+        - { line: [[4, 6], [17.4, 6]], arrow: true, tone: accent }
+    answer: 'beta'
+    wrong: ['alfa', 'gamma', 'alfa i gamma']
+    explanation: 'Alfa zatrzymałby już papier, a gamma przeszłoby przez aluminium. Papier przechodzi, a w kilku milimetrach aluminium grzęźnie beta.'
+
+  - id: nuclear-physics-27
+    level: 2
+    question: 'Licznik pokazał, że po 110 minutach rozpadła się połowa jąder fluoru w próbce. Jaka część początkowej liczby **rozpadnie się** do 330. minuty?'
+    answer: '$\frac{7}{8}$'
+    wrong: ['$\frac{1}{8}$', '$\frac{3}{4}$', '$\frac{3}{2}$']
+    explanation: '330 minut to 3 okresy, więc zostaje $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$, a rozpada się reszta.'
+
+  - id: nuclear-physics-28
+    level: 2
+    question: 'Spoczywające jądro samo się rozpada, a produkty odlatują z dużą prędkością. Co wiadomo o ich łącznej masie?'
+    answer: 'jest mniejsza od masy jądra przed rozpadem'
+    wrong: ['jest większa od masy jądra przed rozpadem', 'jest równa masie jądra przed rozpadem', 'może być dowolna, bo decyduje ładunek']
+    explanation: 'Energia kinetyczna produktów pochodzi z ubytku masy: $E = \Delta m \cdot c^2$. Bez niego jądro nie rozpadłoby się samo.'
+
+generators:
+  - id: nuclear-physics-remaining
+    params: { r: [ 2, 20 ], T: [ 3, 12 ] }
+    compute: { m: 8*r, t: 3*T, a: 4*r, b: 2*r }
+    question: Izotop ma czas połowicznego rozpadu **<T> h**. Na początku było go **<m> g**. Ile zostanie po **<t> h**?
+    answer: r
+    wrong: [ b, a, m - r, m - 3 ]
+    option: <value> g
+    explanation: 'To $<t> : <T> = 3$ okresy, więc trzy razy bierzemy połowę: $<m> \rightarrow <a> \rightarrow <b> \rightarrow <r>$ g.'
+
+  - id: nuclear-physics-half-life
+    params: { r: [ 2, 20 ], h: [ 2, 12 ] }
+    compute: { m: 4*r, T: 2*h, t: 4*h, b: 2*r }
+    question: W ciągu **<t> dni** masa izotopu w próbce zmalała z **<m> g** do **<r> g**. Jaki jest jego czas połowicznego rozpadu?
+    answer: T
+    wrong: [ t, h, T + h, 2*t ]
+    option: <value> dni
+    explanation: 'Masa zmalała 2 razy po 2 razy: $<m> \rightarrow <b> \rightarrow <r>$. Minęły 2 okresy, więc $<t> : 2 = <T>$ dni.'
+
+  - id: nuclear-physics-alpha-neutrons
+    params: { Z: [ 84, 92 ], n: [ 46, 54 ] }
+    compute: { A: 2*Z + n, N: A - Z, k: N - 2 }
+    question: Jądro ma **<Z> protonów** i liczbę masową **<A>**. Wysyła cząstkę alfa. Ile neutronów w nim zostaje?
+    answer: k
+    wrong: [ N, N - 4, A - 4, Z - 2, N - 1 ]
+    option: '<value>'
+    explanation: 'Na początku: $<A> - <Z> = <N>$ neutronów. Cząstka alfa zabiera 2, więc zostaje $<k>$.'
+
+  - id: nuclear-physics-graph-half-life
+    params: { h: [1, 9], n: [1, 4] }
+    compute: { r: 5*n, s: 10*n, T: 2*h, m: 20*n, e: 4*h }
+    question: 'Wykres pokazuje masę promieniotwórczego izotopu w próbce. Jaki jest jego czas połowicznego rozpadu?'
+    figure:
+      alt: 'Wykres masy izotopu od czasu, linia opada coraz wolniej. Na początku jest <m> g, a po <e> h zostaje <r> g'
+      box: [0, 0, 8*h, 20*n]
+      ratio: 0.48
+      step: [h, 5*n]
+      axes: ['t [h]', 'm [g]']
+      draw:
+        - { line: [[0*h, 20*n], [0.5*h, 16.82*n], [1*h, 14.14*n], [1.5*h, 11.89*n], [2*h, 10*n], [2.5*h, 8.41*n], [3*h, 7.07*n], [3.5*h, 5.95*n], [4*h, 5*n], [4.5*h, 4.2*n], [5*h, 3.54*n], [5.5*h, 2.97*n], [6*h, 2.5*n], [6.5*h, 2.1*n], [7*h, 1.77*n], [7.5*h, 1.49*n], [8*h, 1.25*n]], tone: accent }
+    answer: T
+    wrong: [h, 4*h, 8*h, 10*n, 3*h, 6*h]
+    option: '<value> h'
+    explanation: 'Czas połowicznego rozpadu mija, gdy z <m> g zostaje połowa. Wykres dochodzi tam po <T> h.'
+
+  - id: nuclear-physics-graph-decayed
+    params: { h: [1, 9], n: [1, 4] }
+    compute: { r: 5*n, s: 10*n, T: 2*h, m: 20*n, e: 4*h }
+    question: 'Wykres pokazuje masę promieniotwórczego izotopu w próbce. Po jakim czasie **rozpadnie się** $\frac{3}{4}$ jego jąder?'
+    figure:
+      alt: 'Wykres masy izotopu od czasu, linia opada coraz wolniej. Na początku jest <m> g, a po <T> h zostaje <s> g'
+      box: [0, 0, 8*h, 20*n]
+      ratio: 0.46
+      step: [h, 5*n]
+      axes: ['t [h]', 'm [g]']
+      draw:
+        - { line: [[0*h, 20*n], [0.5*h, 16.82*n], [1*h, 14.14*n], [1.5*h, 11.89*n], [2*h, 10*n], [2.5*h, 8.41*n], [3*h, 7.07*n], [3.5*h, 5.95*n], [4*h, 5*n], [4.5*h, 4.2*n], [5*h, 3.54*n], [5.5*h, 2.97*n], [6*h, 2.5*n], [6.5*h, 2.1*n], [7*h, 1.77*n], [7.5*h, 1.49*n], [8*h, 1.25*n]], tone: accent }
+    answer: e
+    wrong: [T, 6*h, 8*h, h, 3*h]
+    option: '<value> h'
+    explanation: 'Gdy rozpadnie się $\frac{3}{4}$ jąder, zostanie $\frac{1}{4}$ masy. Dzieje się to po dwóch czasach połowicznego rozpadu, czyli po <e> h.'

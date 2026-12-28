@@ -1,0 +1,274 @@
+title: Skóra i ruch
+description: Tkanki, budowa i ochrona skóry, kości, stawy i mięśnie.
+icon: 🦴
+
+tasks:
+  - id: skin-movement-01
+    level: 1
+    question: Dlaczego podczas biegu w upał się pocisz?
+    answer: Parujący pot chłodzi ciało
+    wrong:
+      - Pot osłania skórę przed słońcem
+      - Pot nawilża mięśnie
+      - Pot usuwa z ciała tlen
+    explanation: Parowanie potu odbiera ciału ciepło. Dlatego po wysiłku trzeba uzupełnić wodę.
+
+  - id: skin-movement-02
+    level: 2
+    question: Na mrozie naczynia krwionośne w skórze się zwężają. Co to daje?
+    answer: Ciało traci mniej ciepła
+    wrong:
+      - Skóra szybciej się ogrzewa
+      - Skóra wydziela więcej potu
+      - Mięśnie dostają mniej tlenu
+    explanation: Przez skórę płynie mniej ciepłej krwi, więc mniej ciepła ucieka na zewnątrz. Skóra robi się wtedy blada i chłodna.
+
+  - id: skin-movement-03
+    level: 2
+    question: Zadrapanie na dłoni nie krwawi. Która warstwa skóry została uszkodzona?
+    answer: tylko naskórek
+    wrong:
+      - naskórek i skóra właściwa
+      - tylko skóra właściwa
+      - tylko tkanka podskórna
+    explanation: W naskórku nie ma naczyń krwionośnych. Są one głębiej, w skórze właściwej.
+
+  - id: skin-movement-04
+    level: 2
+    question: Pod wpływem słońca skóra ciemnieje. Po co wytwarza więcej barwnika?
+    answer: by osłonić komórki przed promieniami UV
+    wrong:
+      - by szybciej się nagrzewać i oszczędzać energię
+      - by zatrzymać w ciele więcej wody
+      - by odbijać światło i chłodzić ciało
+    explanation: Melanina pochłania część promieniowania UV. To ochrona niepełna, więc krem z filtrem nadal jest potrzebny.
+
+  - id: skin-movement-05
+    level: 1
+    question: Pieprzyk na ramieniu w kilka tygodni urósł, zmienił kształt i zaczął krwawić. Co zrobić?
+    answer: jak najszybciej iść do lekarza
+    wrong:
+      - smarować go kremem z filtrem UV
+      - poczekać rok i zobaczyć, czy zniknie
+      - zakleić go plastrem i nie dotykać
+    explanation: Takie zmiany mogą oznaczać czerniaka. Wcześnie wykryty zwykle daje się wyleczyć.
+
+  - id: skin-movement-06
+    level: 1
+    question: Co najlepiej chroni przed grzybicą stóp na basenie?
+    answer: noszenie klapek i dokładne osuszenie stóp
+    wrong:
+      - chodzenie boso, by zahartować skórę
+      - założenie szczelnych butów zaraz po kąpieli
+      - posmarowanie stóp kremem z filtrem UV
+    explanation: Grzyby lubią ciepłą i wilgotną skórę, a na mokrej podłodze łatwo się nimi zarazić.
+
+  - id: skin-movement-07
+    level: 2
+    question: Którą witaminę wytwarza skóra oświetlona słońcem?
+    answer: witaminę D
+    wrong:
+      - witaminę A
+      - witaminę C
+      - witaminę K
+    explanation: Witamina D pomaga wbudowywać wapń w kości. Zimą słońca jest za mało, więc lekarze często zalecają ją dodatkowo.
+
+  - id: skin-movement-08
+    level: 3
+    question: Dlaczego częste oparzenia słoneczne w dzieciństwie zwiększają ryzyko czerniaka po latach?
+    answer: Promieniowanie UV uszkadza DNA komórek skóry
+    wrong:
+      - Promieniowanie UV zużywa cały zapas melaniny
+      - Promieniowanie UV niszczy tkankę podskórną
+      - Promieniowanie UV zatyka gruczoły potowe
+    explanation: Uszkodzenia DNA się sumują. Komórka z takimi zmianami może po latach zacząć dzielić się bez kontroli.
+
+  - id: skin-movement-09
+    level: 2
+    question: Pod mikroskopem widać komórki ściśle przylegające do siebie, prawie bez substancji między nimi. Która to tkanka?
+    answer: nabłonkowa
+    wrong:
+      - łączna
+      - nerwowa
+      - kostna
+    explanation: Ciasno ułożone komórki nabłonka tworzą szczelną osłonę. W tkance łącznej, także kostnej, substancji między komórkami jest dużo.
+
+  - id: skin-movement-10
+    level: 1
+    question: Komórka ma jedną bardzo długą wypustkę i wiele krótkich. Do czego jest przystosowana?
+    answer: do przewodzenia informacji
+    wrong:
+      - do kurczenia się
+      - do magazynowania tłuszczu
+      - do przenoszenia tlenu
+    explanation: To komórka nerwowa, czyli neuron. Długą wypustką wysyła sygnał nawet na odległość kilkudziesięciu centymetrów.
+
+  - id: skin-movement-11
+    level: 2
+    question: Kość kurczaka leżała kilka dni w occie i dała się wyginać jak guma. Dlaczego?
+    answer: Ocet usunął z niej sole wapnia
+    wrong:
+      - Ocet zniszczył w niej białko
+      - Ocet rozpuścił w niej szpik
+      - Ocet zmienił ją w tkankę mięśniową
+    explanation: Twardość dają kości sole mineralne, a elastyczność białko. Po usunięciu soli zostało białko.
+
+  - id: skin-movement-12
+    level: 3
+    question: Kość wyprażona w ogniu zachowała kształt, ale kruszy się w palcach. Co się z nią stało?
+    answer: Straciła białko, a zostały sole mineralne
+    wrong:
+      - Straciła sole mineralne, a zostało białko
+      - Straciła tylko szpik i całą wodę
+      - Zmieniła się w chrząstkę
+    explanation: Ogień spalił białko, które nadaje kości elastyczność. Same sole mineralne są twarde, ale kruche.
+
+  - id: skin-movement-13
+    level: 1
+    question: Zginasz rękę w łokciu. Co robią mięśnie ramienia?
+    answer: Dwugłowy się kurczy, a trójgłowy rozkurcza
+    wrong:
+      - Trójgłowy się kurczy, a dwugłowy rozkurcza
+      - Oba mięśnie jednocześnie się kurczą
+      - Oba mięśnie w tym samym czasie się rozkurczają
+    explanation: Mięsień dwugłowy ciągnie przedramię w górę. Przy prostowaniu ręki role się odwracają.
+
+  - id: skin-movement-14
+    level: 3
+    question: Dlaczego do zginania i prostowania ręki potrzebne są co najmniej dwa mięśnie?
+    answer: Mięsień może ciągnąć kość, ale jej nie odepchnie
+    wrong:
+      - Jeden mięsień zbyt szybko by się zmęczył
+      - Jeden mięsień rusza kością, a drugi ją odżywia
+      - Jeden mięsień rusza kością, a drugi stawem
+    explanation: Mięsień działa tylko przy skurczu. Ruch w przeciwną stronę musi wykonać inny mięsień.
+
+  - id: skin-movement-15
+    level: 2
+    question: Piłkarz zerwał ścięgno Achillesa, które łączy mięsień łydki z piętą. Czego nie zrobi tą nogą?
+    answer: nie uniesie pięty, stojąc
+    wrong:
+      - nie zegnie nogi w biodrze
+      - nie poczuje dotyku na stopie
+      - nie wyprostuje nogi w kolanie
+    explanation: Ścięgno przenosi siłę mięśnia na kość. Bez niego mięsień łydki się kurczy, ale nie unosi pięty.
+
+  - id: skin-movement-16
+    level: 1
+    question: Który staw pozwala na ruch we wszystkich kierunkach, także na krążenie?
+    answer: staw barkowy
+    wrong:
+      - staw kolanowy
+      - staw łokciowy
+      - staw w środku palca
+    explanation: Staw barkowy jest kulisty. Kolano, łokieć i palce działają głównie jak zawiasy.
+
+  - id: skin-movement-17
+    level: 1
+    question: Które kości najlepiej osłaniają serce i płuca?
+    answer: żebra i mostek
+    wrong:
+      - łopatki i obojczyki
+      - kręgi lędźwiowe i miednica
+      - kości ramienne i łokciowe
+    explanation: Żebra, mostek i kręgi piersiowe tworzą klatkę piersiową. Miednica osłania narządy położone niżej.
+
+  - id: skin-movement-18
+    level: 2
+    question: Które kości tworzą obręcz barkową?
+    answer: łopatka i obojczyk
+    wrong:
+      - mostek i żebra
+      - kość ramienna i łokciowa
+      - obojczyk i mostek
+    explanation: Obręcz barkowa łączy kończynę górną ze szkieletem osiowym. Mostek i żebra należą do szkieletu osiowego.
+
+  - id: skin-movement-19
+    level: 3
+    question: Po pół roku w stanie nieważkości kości astronauty są słabsze. Co jest główną przyczyną?
+    answer: Nieobciążane kości tracą sole wapnia
+    wrong:
+      - W nieważkości kości zamieniają się w chrząstkę
+      - W nieważkości kości rosną zbyt szybko
+      - Bez ciążenia krew nie dopływa do kości
+    explanation: Kość wzmacnia się tam, gdzie działa na nią siła. Na Ziemi podobnie szkodzi brak ruchu.
+
+  - id: skin-movement-27
+    level: 1
+    question: 'Chcesz wzmocnić kości nóg. Który wysiłek najmocniej je obciąża?'
+    answer: 'skakanie na skakance'
+    wrong:
+      - 'pływanie kraulem'
+      - 'jazda na rowerze'
+      - 'wiosłowanie na kajaku'
+    explanation: 'Przy lądowaniu nogi dźwigają cały ciężar ciała, a obciążana kość się wzmacnia. W wodzie i na siodełku ciężar ciała podtrzymuje coś innego.'
+
+  - id: skin-movement-21
+    level: 2
+    question: Lekarz zauważył, że uczennica ma jedno ramię wyżej, a kręgosłup wygięty w bok. Co to za wada?
+    answer: skolioza
+    wrong:
+      - lordoza
+      - kifoza
+      - krzywica
+    explanation: Lordoza i kifoza to wygięcia do przodu i do tyłu, które w niewielkim stopniu są prawidłowe.
+
+  - id: skin-movement-22
+    level: 2
+    question: Które mięśnie pracują niezależnie od twojej woli?
+    answer: mięśnie ściany żołądka
+    wrong:
+      - mięśnie palców dłoni
+      - mięśnie karku
+      - mięśnie brzucha
+    explanation: Mięśnie szkieletowe kurczą się, kiedy chcesz. Mięśnie gładkie, np. w ścianie żołądka, pracują bez udziału woli.
+
+  - id: skin-movement-23
+    level: 3
+    question: Dlaczego oparzenie dużej części skóry zagraża życiu?
+    answer: Ciało traci dużo wody i łatwo ulega zakażeniom
+    wrong:
+      - Ciało nie może pobierać tlenu przez płuca
+      - Mięśnie odrywają się od kości i ścięgien
+      - Krew przestaje krążyć w całym ciele
+    explanation: Skóra zatrzymuje wodę i nie wpuszcza zarazków. Bez tej osłony organizm szybko się odwadnia.
+
+  - id: skin-movement-24
+    level: 2
+    question: Czy żywa kość ma naczynia krwionośne i stale się przebudowuje?
+    answer: true
+    explanation: Dlatego złamana kość może się zrosnąć, a ćwiczenia i wapń w diecie ją wzmacniają.
+
+  - id: skin-movement-25
+    level: 2
+    question: Ręka jest zgięta jak na schemacie. Co musi się stać, żeby ją wyprostować?
+    figure:
+      alt: 'Schemat zgiętej ręki. Kość ramienia jest pionowa, a kości przedramienia poziome. Mięsień A leży po stronie zgięcia i łączy się z przedramieniem przed łokciem. Mięsień B leży z tyłu ramienia i łączy się z przedramieniem za łokciem'
+      box: [-2, 0, 302, 200]
+      draw:
+        - { area: [[92, 190], [110, 190], [108, 50], [94, 50]] }
+        - { area: [[70, 44], [270, 40], [270, 24], [70, 22]] }
+        - { area: [[112, 185], [140, 140], [148, 110], [142, 80], [130, 42], [126, 80], [120, 120]], tone: accent }
+        - { area: [[90, 185], [72, 140], [66, 110], [68, 80], [76, 44], [82, 80], [86, 120]], tone: accent }
+        - { text: [168, 112], is: A }
+        - { text: [44, 112], is: B }
+        - { text: [235, 62], is: dłoń }
+        - { line: [[270, 32], [296, 32]] }
+    answer: B się kurczy, A się rozluźnia
+    wrong: ['A się kurczy, B się rozluźnia', 'A i B kurczą się jednocześnie', 'B się wydłuża i popycha kość']
+    explanation: Mięsień B ciągnie koniec przedramienia za łokciem, więc dłoń opada. Mięsień może tylko ciągnąć, nigdy nie popycha kości.
+
+  - id: skin-movement-26
+    level: 2
+    question: 'Między którymi latami życia kobiety tracą najwięcej masy kostnej?'
+    figure:
+      alt: 'Masa kości: w wieku 10 lat 50%, 20 lat 90%, 30 lat 100%, 40 lat 98%, 50 lat 94%, 60 lat 80%, 70 lat 72%, 80 lat 67%'
+      box: [10, 40, 80, 110]
+      ratio: 0.57
+      step: [10, 10]
+      axes: [wiek, masa kości w %]
+      draw:
+        - { line: [[10, 50], [20, 90], [30, 100], [40, 98], [50, 94], [60, 80], [70, 72], [80, 67]], tone: accent }
+    answer: między 50. a 60.
+    wrong: [między 70. a 80., między 30. a 40., między 10. a 20.]
+    explanation: Między 50. a 60. rokiem ubywa 14%, czyli najwięcej. Między 70. a 80. kości jest najmniej, ale ubywa ich wolniej. Między 10. a 20. masa rośnie.

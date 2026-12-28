@@ -1,0 +1,307 @@
+title: Ewolucja
+description: Dowody ewolucji, dobór naturalny i sztuczny oraz pokrewieństwo człowieka z małpami.
+icon: 🐒
+requires:
+  - genetics
+
+examples:
+  - title: Jak działa dobór naturalny?
+    for: [evolution-01, evolution-02, evolution-03, evolution-22, evolution-27]
+    problem: Zielone i brązowe chrząszcze żyją na brązowej korze. Ptaki łatwiej zauważają zielone. Co stanie się z populacją po wielu pokoleniach?
+    steps:
+      - 'Osobniki się różnią: są zielone i brązowe, a kolor jest dziedziczny.'
+      - Ptaki częściej zjadają zielone, więc brązowe częściej przeżywają.
+      - Brązowe mają więcej potomstwa i przekazują mu swój kolor.
+      - Z pokolenia na pokolenie brązowych chrząszczy przybywa.
+    try:
+      problem: Jasne i ciemne myszy żyją na jasnym piasku. Sowy łatwiej zauważają ciemne. Co stanie się z udziałem jasnych myszy po wielu pokoleniach?
+      steps:
+        - Jasne myszy częściej przeżywają i mają więcej młodych.
+        - 'Kolor sierści jest dziedziczny, więc udział jasnych myszy: $\boxed{?}$'
+      answer: wzrośnie
+      wrong:
+        - zmaleje
+        - nie zmieni się
+        - spadnie do zera
+      explanation: Żadna mysz nie zmienia swojego koloru. Zmienia się to, ile myszy danego koloru przeżywa i się rozmnaża.
+
+tasks:
+  - id: evolution-01
+    level: 1
+    question: Jak dobór naturalny wyjaśnia długą szyję żyraf?
+    answer: Żyrafy z dłuższą szyją częściej przeżywały
+    wrong:
+      - Żyrafy wyciągały szyje i przekazały to swoim młodym
+      - Żyrafy potrzebowały dłuższych szyj, więc im urosły
+      - Żyrafy z krótką szyją zmieniły się w inny gatunek
+    explanation: Różnice w długości szyi były wrodzone. Cechy nabyte w ciągu życia, np. przez ćwiczenie, się nie dziedziczą.
+
+  - id: evolution-02
+    level: 1
+    question: W XIX wieku w Anglii sadza przyciemniła korę drzew i przybyło ciemnych ciem. Dlaczego?
+    answer: Ptaki rzadziej zauważały je na korze
+    wrong:
+      - Sadza zabarwiła im skrzydła
+      - Jasne ćmy ciemniały, żeby się ukryć
+      - Ciemne ćmy odżywiały się sadzą
+    explanation: Ciemne ćmy były na takiej korze niewidoczne, więc częściej przeżywały i przekazywały swój kolor potomstwu.
+
+  - id: evolution-03
+    level: 2
+    question: Powietrze w Anglii się oczyściło, a kora brzóz znów jest jasna. Co stało się z populacją ciem?
+    answer: Przybyło w niej jasnych ciem
+    wrong:
+      - Przybyło w niej ciemnych ciem
+      - Ciemne ćmy z czasem zjaśniały
+      - Udział jasnych i ciemnych się nie zmienił
+    explanation: Teraz to ciemne ćmy łatwiej zauważyć. Kierunek doboru zależy od środowiska.
+
+  - id: evolution-04
+    level: 1
+    question: Co jest wynikiem doboru sztucznego?
+    answer: krowy dające dużo mleka
+    wrong:
+      - zające o białym futrze zimą
+      - bakterie odporne na antybiotyki
+      - ryby głębinowe ze świecącym narządem
+    explanation: Człowiek rozmnażał te krowy, które dawały najwięcej mleka. Bakterii odpornych nikt celowo nie wybierał.
+
+  - id: evolution-05
+    level: 2
+    question: Czym dobór sztuczny różni się od naturalnego?
+    answer: O rozmnażaniu osobników decyduje człowiek
+    wrong:
+      - Wybrane cechy nie są przekazywane potomstwu
+      - Osobniki w populacji są na początku jednakowe
+      - Zmiany zachodzą w ciągu życia jednego osobnika
+    explanation: W obu przypadkach cechy muszą być dziedziczne, a osobniki różne. W doborze naturalnym wybiera środowisko.
+
+  - id: evolution-06
+    level: 3
+    question: Buldogi mają tak krótki pysk, że trudno im oddychać. Dlaczego ta cecha się utrwaliła?
+    answer: Hodowcy wybierali do rozrodu psy z krótkim pyskiem
+    wrong:
+      - Psy z krótkim pyskiem łatwiej przeżywały na wolności
+      - Pyski psów skracały się od jedzenia miękkiej karmy
+      - Krótki pysk chronił psy przed chorobami płuc
+    explanation: Dobór sztuczny może utrwalić cechy szkodliwe dla zwierzęcia, jeśli podobają się ludziom.
+
+  - id: evolution-07
+    level: 2
+    question: W szpitalu często stosowano jeden antybiotyk i po latach przestał działać na pewne bakterie. Dlaczego?
+    answer: Oporne bakterie przeżywały i się rozmnażały
+    wrong:
+      - Bakterie nauczyły się omijać antybiotyk
+      - Każda bakteria stopniowo się wzmacniała
+      - Antybiotyk zamienił bakterie w wirusy
+    explanation: Kilka opornych bakterii było tam już wcześniej. Lek zabił pozostałe, więc oporne nie miały konkurencji.
+
+  - id: evolution-08
+    level: 1
+    question: W niezaburzonych skałach leżą warstwa na warstwie skamieniałości. Jakie są te położone najgłębiej?
+    answer: najstarsze
+    wrong:
+      - najmłodsze
+      - najlepiej zachowane
+      - największe
+    explanation: Nowe warstwy osadów odkładają się na starszych. Dzięki temu można ustalić kolejność pojawiania się organizmów.
+
+  - id: evolution-09
+    level: 2
+    question: Archeopteryks miał pióra i skrzydła, ale też zęby i długi kostny ogon. O czym to świadczy?
+    answer: ptaki pochodzą od dawnych gadów
+    wrong:
+      - gady pochodzą od dawnych ptaków
+      - ptaki pochodzą od dawnych ssaków
+      - ptaki i gady nie są spokrewnione
+    explanation: Archeopteryks łączy cechy gadów i ptaków. To forma przejściowa.
+
+  - id: evolution-10
+    level: 2
+    question: Miłorząb prawie nie zmienił się od milionów lat, a jego dawni krewni wyginęli. Jak go nazwiesz?
+    answer: żywą skamieniałością
+    wrong:
+      - formą przejściową
+      - gatunkiem wymarłym
+      - skamieniałością przewodnią
+    explanation: Forma przejściowa łączy cechy dwóch grup organizmów, jak archeopteryks. Miłorząb nadal rośnie w parkach.
+
+  - id: evolution-11
+    level: 2
+    question: Ręka człowieka, skrzydło nietoperza i płetwa wieloryba mają takie same kości, choć w innych proporcjach. O czym to świadczy?
+    answer: o wspólnym pochodzeniu
+    wrong:
+      - o podobnym trybie życia
+      - o życiu w tym samym środowisku
+      - o krzyżowaniu się tych gatunków
+    explanation: Ich kończyny służą do różnych czynności, więc podobieństwa nie wyjaśni tryb życia. Wyjaśnia je wspólny przodek.
+
+  - id: evolution-12
+    level: 3
+    question: Skrzydło motyla i skrzydło gołębia służą do lotu, ale są zupełnie inaczej zbudowane. Jaki to daje wniosek?
+    answer: Powstały niezależnie, u różnych przodków
+    wrong:
+      - Powstały u wspólnego latającego przodka
+      - Ptaki pochodzą od latających owadów
+      - Motyle straciły kości skrzydeł
+    explanation: Podobna funkcja nie dowodzi pokrewieństwa. O nim świadczy podobny plan budowy.
+
+  - id: evolution-13
+    level: 2
+    question: Człowiek ma kość ogonową, choć nie ma ogona. Jak wyjaśnia to teoria ewolucji?
+    answer: To pozostałość po przodkach, którzy mieli ogon
+    wrong:
+      - To zaczątek ogona, który dopiero się rozwinie
+      - To cecha nabyta przez siedzący tryb życia
+      - To ślad po uszkodzeniu kręgosłupa u przodków
+    explanation: Narządy szczątkowe straciły dawną funkcję. Są pośrednim dowodem ewolucji.
+
+  - id: evolution-14
+    level: 1
+    question: 'DNA człowieka porównano z DNA trzech zwierząt. Różnice wyniosły: szympans około 1%, goryl około 2%, makak około 7%. Kto jest najbliżej spokrewniony z człowiekiem?'
+    answer: szympans
+    wrong:
+      - goryl
+      - makak
+      - goryl i makak w równym stopniu
+    explanation: Im mniej różnic w DNA, tym niedawniej żył wspólny przodek.
+
+  - id: evolution-15
+    level: 2
+    question: Czy człowiek pochodzi od szympansa?
+    answer: false
+    explanation: Człowiek i szympans mieli wspólnego przodka, który żył kilka milionów lat temu. Potem oba gatunki rozwijały się osobno.
+
+  - id: evolution-16
+    level: 1
+    question: Co odróżnia człowieka od małp człekokształtnych?
+    answer: stałe chodzenie na dwóch nogach
+    wrong:
+      - chwytne dłonie z paznokciami
+      - brak ogona u dorosłych
+      - opieka nad młodymi
+    explanation: Szympansy i goryle też mają chwytne dłonie, nie mają ogona i długo opiekują się młodymi. Na dwóch nogach chodzą tylko czasem.
+
+  - id: evolution-17
+    level: 3
+    question: Kręgosłup człowieka jest wygięty w kształt litery S, a szympansa w łuk. Jaką daje to korzyść człowiekowi?
+    answer: amortyzuje wstrząsy podczas chodzenia
+    wrong:
+      - ułatwia wspinanie się na drzewa
+      - przyspiesza bieg na czterech kończynach
+      - pozwala utrzymać cięższą żuchwę
+    explanation: Podwójna krzywizna działa jak sprężyna i pomaga utrzymać głowę nad miednicą. To przystosowanie do postawy pionowej.
+
+  - id: evolution-18
+    level: 2
+    question: Które zwierzę jest małpą człekokształtną?
+    answer: orangutan
+    wrong:
+      - pawian
+      - makak
+      - kapucynka
+    explanation: Do małp człekokształtnych należą też szympans, goryl i gibon. Nie mają ogona, w odróżnieniu od pozostałych trzech.
+
+  - id: evolution-19
+    level: 2
+    question: Znaleziono czaszkę z dużą mózgoczaszką, małą żuchwą i wyraźną bródką. Do kogo należała?
+    answer: do człowieka
+    wrong:
+      - do szympansa
+      - do goryla
+      - do orangutana
+    explanation: Małpy człekokształtne mają mniejszą mózgoczaszkę, silnie wysuniętą żuchwę i nie mają bródki.
+
+  - id: evolution-20
+    level: 3
+    question: Na polu rosną ziemniaki o identycznych genach. Pojawia się nowa choroba, która atakuje jedną z roślin. Co jest najbardziej prawdopodobne?
+    answer: Choroba zniszczy całe pole
+    wrong:
+      - Część roślin okaże się odporna i przetrwa
+      - Rośliny szybko wykształcą odporność i ją przekażą
+      - Choroba zniszczy tylko najstarsze rośliny
+    explanation: Bez różnic między osobnikami dobór nie ma z czego wybierać. Dlatego różnorodność genów pomaga gatunkom przetrwać.
+
+  - id: evolution-21
+    level: 2
+    question: Morze oddzieliło część populacji jaszczurek na wyspie o innym klimacie. Co może się stać po bardzo wielu pokoleniach?
+    answer: Z dwóch grup powstaną dwa różne gatunki
+    wrong:
+      - Obie grupy będą zmieniać się tak samo
+      - Obie grupy przestaną się zmieniać
+      - Jaszczurki z wyspy cofną się w rozwoju
+    explanation: Grupy się nie krzyżują, a dobór działa w każdej inaczej. Różnice mogą narastać, aż nie będą mogły mieć wspólnego potomstwa.
+
+  - id: evolution-22
+    level: 3
+    question: Na wyspie panuje susza i zostały tylko duże, twarde nasiona. Zięby mają dzioby różnej grubości. Co stanie się w następnym pokoleniu?
+    answer: Będzie więcej zięb z grubym dziobem
+    wrong:
+      - Będzie więcej zięb z cienkim dziobem
+      - Wszystkim ziębom dzioby zgrubieją od twardych nasion
+      - Udział zięb z grubym dziobem się nie zmieni
+    explanation: Zięby z grubym dziobem łatwiej rozłupują twarde nasiona, więc częściej przeżywają. Potomstwo dziedziczy po nich kształt dzioba.
+
+  - id: evolution-23
+    level: 3
+    question: Jaki warunek musi spełniać korzystna cecha, żeby dzięki doborowi stawała się coraz częstsza?
+    answer: musi być dziedziczna
+    wrong:
+      - musi być widoczna z zewnątrz
+      - musi pojawić się w ciągu życia
+      - musi występować u wszystkich osobników
+    explanation: Jeśli cecha nie przechodzi na potomstwo, zniknie razem z osobnikiem. Gdy mają ją wszyscy, nie może już być częstsza.
+
+  - id: evolution-24
+    level: 2
+    question: Co jest bezpośrednim dowodem ewolucji?
+    answer: odcisk wymarłej rośliny w skale
+    wrong:
+      - podobieństwo DNA człowieka i szympansa
+      - podobny układ kości u ssaków i gadów
+      - szczątkowe kości miednicy u wieloryba
+    explanation: Bezpośrednie dowody to ślady dawnych organizmów. Porównywanie organizmów żyjących dziś daje dowody pośrednie.
+
+  - id: evolution-25
+    level: 1
+    question: Kapusta, brokuł i kalafior pochodzą od jednego dzikiego gatunku. Skąd wzięły się różnice?
+    answer: Ludzie przez pokolenia rozmnażali rośliny o wybranych cechach
+    wrong:
+      - Rośliny przez wieki same dostosowały się do smaku ludzi
+      - Ludzie nawozili te rośliny w różny sposób
+      - Rośliny te skrzyżowały się z innymi warzywami
+    explanation: To dobór sztuczny. W jednym przypadku wybierano rośliny o dużych pąkach, w innym o grubych kwiatostanach.
+
+  - id: evolution-26
+    level: 2
+    question: To drzewo pokrewieństwa czterech gatunków. Z którym gatunkiem B jest spokrewniony najbliżej?
+    figure:
+      alt: 'Drzewo pokrewieństwa. Najpierw rozdziela się na dwie gałęzie. Jedna dzieli się niedawno na A i B, a druga dawniej na C i D'
+      box: [-15, 0, 315, 190]
+      draw:
+        - { line: [[150, 5], [150, 35]] }
+        - { line: [[75, 110], [75, 35], [215, 35], [215, 70]] }
+        - { line: [[40, 165], [40, 110], [110, 110], [110, 165]] }
+        - { line: [[180, 165], [180, 70], [250, 70], [250, 165]] }
+        - { text: [40, 180], is: A }
+        - { text: [110, 180], is: B }
+        - { text: [180, 180], is: C }
+        - { text: [250, 180], is: D }
+    answer: z gatunkiem A
+    wrong: [z gatunkiem C, z gatunkiem D, z C i D tak samo jak z A]
+    explanation: A i B mają wspólnego przodka najbliżej naszych czasów. Liczy się miejsce rozgałęzienia, a nie to, że B i C stoją obok siebie.
+
+  - id: evolution-27
+    level: 2
+    question: 'Wykres pokazuje udział ciem o ciemnych skrzydłach. Kiedy zaczęły zyskiwać przewagę ćmy jasne?'
+    figure:
+      alt: 'Udział ciemnych ciem: 1840 2%, 1860 30%, 1880 80%, 1900 95%, 1960 95%, 1980 60%, 2000 10%, 2020 2%'
+      box: [1840, 0, 2020, 110]
+      ratio: 0.49
+      step: [40, 10]
+      axes: [rok, ciemne ćmy w %]
+      draw:
+        - { line: [[1840, 2], [1860, 30], [1880, 80], [1900, 95], [1960, 95], [1980, 60], [2000, 10], [2020, 2]], tone: accent }
+    answer: około 1960 roku
+    wrong: [około 1840 roku, około 1900 roku, około 2020 roku]
+    explanation: Od około 1960 roku ciemnych ciem ubywa, czyli jasne częściej przeżywają. W 1900 roku linia tylko przestaje rosnąć.

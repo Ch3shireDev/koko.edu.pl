@@ -1,0 +1,341 @@
+title: Drgania
+description: Siła sprężystości, przemiany energii i rezonans.
+icon: 🪀
+requires:
+  - mechanics
+
+examples:
+  - title: Rozciąganie sprężyny
+    for: [oscillations-02, oscillations-spring-force, oscillations-spring-graph]
+    problem: Siła 6 N wydłuża sprężynę o 2 cm. O ile wydłuży ją siła 15 N?
+    steps:
+      - Siła i wydłużenie są do siebie proporcjonalne.
+      - 'Na 1 cm wydłużenia potrzeba $6 : 2 = 3$ N.'
+      - 'Wydłużenie: $15 : 3 = 5$ cm.'
+    try:
+      problem: Siła 8 N wydłuża sprężynę o 4 cm. Jaka siła wydłuży ją o 10 cm?
+      steps:
+        - 'Na 1 cm potrzeba $8 : 4 = 2$ N.'
+        - 'Na 10 cm: $10 \cdot 2 = \boxed{?}$'
+      answer: 20 N
+      wrong:
+        - 14 N
+        - 32 N
+        - 80 N
+      explanation: Siła rośnie tyle razy, ile razy rośnie wydłużenie. Wynik 14 N to błędne dodanie 6 do obu liczb.
+
+  - title: Amplituda i okres
+    for: [oscillations-06, oscillations-period, oscillations-graph-distance]
+    problem: Ciężarek na sprężynie porusza się między punktami 10 cm i 16 cm nad stołem. Droga z dołu do góry trwa 0,4 s. Jakie są amplituda i okres?
+    steps:
+      - 'Położenie równowagi jest w środku, na 13 cm. Amplituda: $16 - 13 = 3$ cm.'
+      - 'Okres to czas ruchu w górę i z powrotem: $2 \cdot 0{,}4 = 0{,}8$ s.'
+    try:
+      problem: Ciężarek porusza się między punktami 20 cm i 30 cm nad stołem. Droga z dołu do góry trwa 0,6 s. Jaki jest okres?
+      steps:
+        - Okres to czas jednego pełnego drgania, czyli ruchu tam i z powrotem.
+        - $T = 2 \cdot 0{,}6 = \boxed{?}$
+      answer: 1,2 s
+      wrong:
+        - 0,3 s
+        - 0,6 s
+        - 2,4 s
+      explanation: Ruch z dołu do góry to tylko połowa drgania. Po całym okresie ciężarek wraca do punktu startu.
+
+tasks:
+  - id: oscillations-23
+    level: 1
+    question: 'Ten sam ciężarek zawieszasz kolejno na różnych sprężynach. Na której będzie drgał z najkrótszym okresem?'
+    answer: 'na najsztywniejszej'
+    wrong:
+      - 'na najmiększej'
+      - 'na najdłuższej i miękkiej'
+      - 'na każdej z takim samym'
+    explanation: 'Sztywna sprężyna ciągnie mocniej przy tym samym wychyleniu, więc szybciej zawraca ciężarek.'
+
+  - id: oscillations-02
+    level: 3
+    question: Nieobciążona sprężyna ma długość 10 cm. Pod działaniem siły 3 N ma 16 cm. Jaką długość będzie miała przy sile 5 N?
+    answer: 20 cm
+    wrong:
+      - 10 cm
+      - 18 cm
+      - 27 cm
+    explanation: Proporcjonalne do siły jest wydłużenie, a nie długość. Na 1 N przypada 2 cm, więc sprężyna wydłuży się o 10 cm.
+
+  - id: oscillations-03
+    level: 2
+    question: Ciężarek na sprężynie jest poniżej położenia równowagi. Dokąd jest zwrócona siła wypadkowa, która na niego działa?
+    answer: w górę, w stronę położenia równowagi
+    wrong:
+      - w dół, od położenia równowagi
+      - tam, dokąd ciężarek się porusza
+      - donikąd, bo siły się równoważą
+    explanation: Siła wypadkowa zawsze zwraca ciężarek do położenia równowagi, niezależnie od kierunku jego ruchu.
+
+  - id: oscillations-04
+    level: 1
+    question: Ciężarek drga na sprężynie. Co ma największą wartość, gdy mija położenie równowagi?
+    answer: prędkość
+    wrong:
+      - wychylenie
+      - siła wypadkowa
+      - przyspieszenie
+    explanation: W położeniu równowagi wychylenie, siła wypadkowa i przyspieszenie są równe zeru, a prędkość jest największa.
+
+  - id: oscillations-05
+    level: 2
+    question: Ciężarek na sprężynie jest w skrajnym położeniu i właśnie zawraca. Co można powiedzieć o jego ruchu w tej chwili?
+    answer: Prędkość zero, przyspieszenie największe
+    wrong:
+      - Prędkość zero, przyspieszenie zero
+      - Prędkość największa, przyspieszenie zero
+      - Prędkość największa, przyspieszenie największe
+    explanation: Sprężyna jest odkształcona najmocniej, więc siła i przyspieszenie są największe, choć ciężarek na moment się zatrzymał.
+
+  - id: oscillations-06
+    level: 2
+    question: Jaką drogę przebywa drgający ciężarek w ciągu jednego okresu?
+    answer: cztery amplitudy
+    wrong:
+      - jedną amplitudę
+      - dwie amplitudy
+      - zero, bo wraca do punktu startu
+    explanation: 'Z położenia równowagi do góry, z powrotem, w dół i znów z powrotem: cztery razy po amplitudzie. Zero to przemieszczenie.'
+
+  - id: oscillations-22
+    level: 3
+    question: 'Ciężarek na sprężynie drga z okresem 2 s. Na początku jest w najwyższym położeniu. Gdzie będzie po 5 s?'
+    answer: 'w najniższym położeniu'
+    wrong:
+      - 'w najwyższym położeniu'
+      - 'w środku, w drodze na dół'
+      - 'w środku, w drodze do góry'
+    explanation: '5 s to dwa pełne okresy i jeszcze pół. Po połowie okresu ciężarek jest po przeciwnej stronie.'
+
+  - id: oscillations-08
+    level: 1
+    question: Na tej samej sprężynie zawieszasz cięższy ciężarek. Co stanie się z okresem drgań?
+    answer: wydłuży się
+    wrong:
+      - skróci się
+      - nie zmieni się
+      - wydłuży się tylko przy dużej amplitudzie
+    explanation: Większą masę sprężyna rozpędza wolniej, więc jedno drganie trwa dłużej.
+
+  - id: oscillations-09
+    level: 2
+    question: Chcesz sprawdzić, czy okres drgań zależy od masy ciężarka. Jak planujesz pomiary?
+    answer: Zmieniasz ciężarki, a sprężyna zostaje ta sama
+    wrong:
+      - Zmieniasz sprężyny, a ciężarek zostaje ten sam
+      - Za każdym razem zmieniasz ciężarek i sprężynę
+      - Mierzysz kilka razy ten sam ciężarek i sprężynę
+    explanation: Zmieniamy tylko badaną wielkość. Gdy zmienisz dwie rzeczy naraz, nie wiadomo, która wpłynęła na wynik.
+
+  - id: oscillations-10
+    level: 2
+    question: Mierzysz okres drgań stoperem w telefonie. Dlaczego lepiej zmierzyć czas 10 drgań i podzielić przez 10?
+    answer: Błąd reakcji dzieli się wtedy na 10 drgań
+    wrong:
+      - Każde kolejne drganie trwa dłużej
+      - Stoper nie mierzy bardzo krótkich czasów
+      - Ciężarek przyspiesza dopiero po kilku drganiach
+    explanation: Spóźnione wciśnięcie stopera daje ten sam błąd dla 1 i 10 drgań, więc na jeden okres przypada go 10 razy mniej.
+
+  - id: oscillations-11
+    level: 1
+    question: Wózek na gładkim stole drga, przyczepiony do poziomej sprężyny. Jaką energię ma układ w chwili, gdy wózek zawraca?
+    answer: tylko potencjalną sprężystości
+    wrong:
+      - tylko kinetyczną wózka
+      - po połowie kinetyczną i potencjalną sprężystości
+      - żadnej, bo wózek stoi
+    explanation: Wózek na chwilę się zatrzymał, więc cała energia jest w odkształconej sprężynie.
+
+  - id: oscillations-12
+    level: 2
+    question: Ciężarek na sprężynie drga coraz słabiej i w końcu staje. Co stało się z energią drgań?
+    answer: Zamieniła się w energię wewnętrzną otoczenia
+    wrong:
+      - Zużyła się i przestała istnieć
+      - Zamieniła się w energię kinetyczną ciężarka
+      - Została w sprężynie jako siła sprężystości
+    explanation: Opór powietrza i odkształcanie sprężyny rozpraszają energię. Powietrze i sprężyna minimalnie się ogrzewają.
+
+  - id: oscillations-13
+    level: 1
+    question: Jak pchać huśtawkę, żeby słabymi pchnięciami rozbujać ją najwyżej?
+    answer: w rytmie jej własnych drgań
+    wrong:
+      - jak najczęściej, bez przerw
+      - raz na każde półtora wahnięcia
+      - zawsze wtedy, gdy leci w twoją stronę
+    explanation: 'To rezonans mechaniczny: każde pchnięcie zgodne z rytmem drgań dodaje energię.'
+
+  - id: oscillations-14
+    level: 2
+    question: Pralka mocno trzęsie się tylko przy pewnej prędkości wirowania, a przy większej znowu pracuje spokojnie. Dlaczego?
+    answer: Obroty trafiają w jej częstotliwość drgań własnych
+    wrong:
+      - Silnik ma wtedy największą moc, a potem ją traci
+      - Bęben jest wtedy najcięższy, bo pranie jest mokre
+      - Siła dośrodkowa jest największa przy średnich obrotach
+    explanation: To rezonans. Gdy obroty wzrosną powyżej częstotliwości własnej pralki, amplituda drgań maleje.
+
+  - id: oscillations-15
+    level: 1
+    question: Dlaczego żołnierze nie przechodzą przez most równym krokiem?
+    answer: Rytm kroków mógłby wywołać rezonans mostu
+    wrong:
+      - Równy krok zwiększa łączny ciężar oddziału
+      - Wspólne kroki zmniejszają tarcie o most
+      - Równy krok zmienia masę i sprężystość mostu
+    explanation: Gdyby częstotliwość kroków była równa częstotliwości własnej mostu, amplituda jego drgań mogłaby niebezpiecznie wzrosnąć.
+
+  - id: oscillations-16
+    level: 3
+    question: Uderzasz w kamerton, a drugi, nietknięty, też zaczyna brzmieć. Co musi łączyć oba kamertony?
+    answer: ta sama częstotliwość drgań własnych
+    wrong:
+      - ta sama głośność po uderzeniu
+      - ten sam moment uderzenia
+      - ta sama amplituda drgań początkowych
+    explanation: Fala dźwiękowa pobudza drugi kamerton w rytmie jego własnych drgań, więc zachodzi rezonans.
+
+  - id: oscillations-17
+    level: 1
+    question: Który ruch jest drgający?
+    answer: ruch szarpniętej struny gitary
+    wrong:
+      - ruch końca wskazówki zegara
+      - ruch Ziemi wokół Słońca
+      - ruch piłki toczącej się po podłodze
+    explanation: Struna porusza się tam i z powrotem wokół położenia równowagi. Wskazówka i Ziemia krążą, a to inny ruch okresowy.
+
+  - id: oscillations-18
+    level: 3
+    question: 'Wózek drga na poziomej sprężynie bez tarcia. Zwiększasz amplitudę 2 razy. Największa siła, którą sprężyna działa na wózek:'
+    answer: wzrośnie 2 razy
+    wrong:
+      - wzrośnie 4 razy
+      - zmaleje 2 razy
+      - nie zmieni się
+    explanation: Siła sprężystości jest proporcjonalna do wydłużenia, a to w skrajnym położeniu jest równe amplitudzie.
+
+  - id: oscillations-19
+    level: 2
+    question: Wózek drga na poziomej sprężynie bez tarcia. Czy w położeniu równowagi działa na niego siła sprężystości?
+    answer: false
+    explanation: W tym miejscu sprężyna nie jest odkształcona. Wózek jedzie dalej, bo ma prędkość i energię kinetyczną.
+
+  - id: oscillations-20
+    level: 2
+    question: 'Ciężarek drga na sprężynie. W której z tych chwil jego prędkość jest równa zeru?'
+    figure:
+      alt: 'Wykres wychylenia od czasu. Wychylenie jest równe zeru w chwilach 0, 2, 4, 6 i 8 s, największe w górę w 1 i 5 s, a w dół w 3 i 7 s'
+      box: [0, -4, 9, 4]
+      ratio: 0.55
+      axes: ['t [s]', 'x [cm]']
+      draw:
+        - { plot: '3*sin(1.570796*x)' }
+    answer: '3 s'
+    wrong: ['2 s', '4 s', '6 s']
+    explanation: 'Ciężarek zatrzymuje się na chwilę w największym wychyleniu, czyli także w 3 s. Tam, gdzie wykres przecina oś, prędkość jest największa.'
+
+  - id: oscillations-21
+    level: 2
+    question: 'Popychasz huśtawkę w różnym rytmie i mierzysz amplitudę. Jaka jest częstotliwość jej drgań własnych?'
+    figure:
+      alt: 'Wykres amplitudy od częstotliwości popychania. Dla 0,2 Hz jest to 14 cm, dla 0,3 Hz 36 cm, dla 0,4 Hz 80 cm, dla 0,5 Hz 36 cm, dla 0,8 Hz 4 cm'
+      box: [0, 0, 1, 90]
+      ratio: 0.48
+      step: [0.1, 10]
+      axes: ['f [Hz]', 'A [cm]']
+      draw:
+        - { plot: '80/(1 + 120*(x - 0.4)*(x - 0.4))' }
+    answer: '0,4 Hz'
+    wrong: ['0,8 Hz', '1 Hz', '0,2 Hz']
+    explanation: 'Amplituda jest największa w rezonansie, czyli gdy popychasz w rytmie drgań własnych. Liczy się położenie szczytu na osi poziomej: 0,4 Hz.'
+
+  - id: oscillations-24
+    level: 2
+    question: 'Wykres pokazuje prędkość ciężarka na sprężynie. W której z chwil siły działające na ciężarek się równoważą?'
+    figure:
+      alt: 'Wykres prędkości od czasu w kształcie sinusoidy. Punkt A leży na szczycie, B i D na osi czasu, a C na opadającej części poniżej osi'
+      box: [0, -1.3, 6.6, 1.5]
+      ratio: 0.6
+      axes: ['t', 'v']
+      step: [0, 0]
+      draw:
+        - { plot: 'sin(x)' }
+        - { dot: [1.571, 1], is: 'A' }
+        - { dot: [3.142, 0], is: 'B' }
+        - { dot: [3.9, -0.688], is: 'C' }
+        - { dot: [6.283, 0], is: 'D' }
+    answer: 'A'
+    wrong: ['B', 'C', 'D']
+    explanation: 'Siły się równoważą w położeniu równowagi, a tam prędkość ma największą wartość. W chwilach B i D prędkość jest zerem, a w C ma wartość pośrednią.'
+
+generators:
+  - id: oscillations-spring-force
+    params: { k: [ 2, 9 ], x: [ 2, 6 ], y: [ 2, 15 ] }
+    require: x - y
+    compute: { F: k*x, G: k*y }
+    question: Siła **<F> N** wydłuża sprężynę o **<x> cm**. Jaka siła wydłuży ją o **<y> cm**?
+    answer: G
+    wrong: [ G + k, G - k, G + F, F + y ]
+    option: <value> N
+    explanation: 'Na 1 cm potrzeba $<F> : <x> = <k>$ N. Na $<y>$ cm: $<k> \cdot <y> = <G>$ N.'
+
+  - id: oscillations-distance
+    params: { A: [ 2, 12 ], n: [ 2, 9 ] }
+    compute: { o: 4*A, s: 4*A*n }
+    question: 'Ciężarek drga z amplitudą **<A> cm**. Liczba pełnych drgań: **<n>**. Jaką drogę przebył?'
+    answer: s
+    wrong: [ 2*A*n, A*n, o, o + n ]
+    option: <value> cm
+    explanation: 'W jednym drganiu przebywa 4 amplitudy: $4 \cdot <A> = <o>$ cm. Razem $<n> \cdot <o> = <s>$ cm.'
+
+  - id: oscillations-period
+    params: { n: [ 5, 20 ], T: [ 2, 6 ] }
+    compute: { t: n*T }
+    question: Ciężki dzwon wykonał **<n>** pełnych drgań w **<t> s**. Jaki jest okres jego drgań?
+    answer: T
+    wrong: [ T + 1, T - 1, 2*T, t - n ]
+    option: <value> s
+    explanation: 'Dzielimy czas przez liczbę drgań: $<t> : <n> = <T>$ s.'
+
+  - id: oscillations-graph-distance
+    params: { A: [1, 5], n: [1, 4] }
+    compute: { T: 12/n, s: 4*A*n, e: 4*A }
+    question: 'Wykres pokazuje wychylenie ciężarka na sprężynie. Jaką drogę przebył przez **12 s**?'
+    figure:
+      alt: 'Wykres wychylenia od czasu. Drgania mają amplitudę <A> cm i okres <T> s'
+      box: [0, -5, 12, 5]
+      ratio: 0.55
+      axes: ['t [s]', 'x [cm]']
+      draw:
+        - { plot: '-<A>*sin(0.523599*<n>*x)' }
+    answer: s
+    wrong: [A*n, 2*A*n, 4*A, 12*A, 2*A, s + A]
+    option: '<value> cm'
+    explanation: 'W jednym okresie, czyli w <T> s, ciężarek przebywa 4 amplitudy: $4 \cdot <A> = <e>$ cm. Liczba okresów w 12 s: <n>.'
+
+  - id: oscillations-spring-graph
+    params: { k: [2, 9], y: [6, 12] }
+    compute: { F: 4*k, s: k*y }
+    question: 'Wykres pokazuje siłę potrzebną do rozciągnięcia sprężyny. Jaka siła wydłuży ją o **<y> cm**?'
+    figure:
+      alt: 'Wykres siły od wydłużenia to prosta od zera. Przy wydłużeniu 4 cm siła wynosi <F> N'
+      box: [0, 0, 5, 5*k]
+      ratio: 0.5
+      step: [1, k]
+      axes: ['x [cm]', 'F [N]']
+      draw:
+        - { line: [[0, 0], [5, 5*k]], tone: accent }
+        - { dot: [4, F], tone: accent }
+    answer: k*y
+    wrong: [F, 5*k, y + k, k*y + k, F + y, 2*k*y]
+    option: '<value> N'
+    explanation: 'Siła jest proporcjonalna do wydłużenia. Na 1 cm przypada <k> N, więc na <y> cm: $<k> \cdot <y> = <s>$ N.'

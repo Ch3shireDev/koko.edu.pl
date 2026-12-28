@@ -1,0 +1,235 @@
+title: Trendy w układzie okresowym
+description: Metale grup 1 i 2, wodorki, związki manganu i chromu.
+icon: 📈
+requires: [metals, ion-electron-balance]
+
+examples:
+  - title: Manganian(VII) w różnych środowiskach
+    for: [periodic-trends-02, periodic-trends-03, periodic-trends-04, periodic-trends-05, periodic-trends-23, periodic-trends-permanganate-sulfite]
+    problem: 'Do roztworu $KMnO_4$ dodano $Na_2SO_3$ i $H_2SO_4$. Co powstanie z jonów $MnO_4^-$?'
+    steps:
+      - 'Jony $SO_3^{2-}$ są reduktorem, więc mangan się redukuje. Produkt zależy od środowiska.'
+      - 'W kwasowym powstaje prawie bezbarwny $Mn^{2+}$, w obojętnym brunatny osad $MnO_2$, a w mocno zasadowym zielony $MnO_4^{2-}$.'
+      - 'Tu jest kwas, więc fioletowy roztwór się odbarwi i powstanie $Mn^{2+}$.'
+    try:
+      problem: 'Do roztworu $KMnO_4$ dodano $Na_2SO_3$ i dużo $NaOH$. Jaki stopień utlenienia ma mangan w produkcie?'
+      steps:
+        - 'W środowisku mocno zasadowym powstaje zielony jon $MnO_4^{2-}$.'
+        - 'Tlen ma stopień −II: $x + 4 \cdot (-2) = -2$, więc $x = \boxed{?}$'
+      answer: VI
+      wrong: [VII, IV, II]
+      explanation: 'Mangan przyjął tylko jeden elektron. Stopień IV ma w $MnO_2$, a II w $Mn^{2+}$.'
+
+tasks:
+  - id: periodic-trends-01
+    level: 1
+    question: Sól wprowadzona do płomienia palnika barwi go na intensywnie żółty kolor. Który kation zawiera?
+    answer: '$Na^+$'
+    wrong: ['$K^+$', '$Ca^{2+}$', '$Ba^{2+}$']
+    explanation: 'Potas barwi płomień na fioletowo, wapń na ceglasto, a bar na zielono.'
+
+  - id: periodic-trends-02
+    level: 1
+    question: 'Fioletowy roztwór $KMnO_4$ zakwaszono i dodano $Na_2SO_3$. Co widać?'
+    answer: roztwór się odbarwia
+    wrong: [roztwór robi się zielony, powstaje brunatny osad, powstaje biały osad]
+    explanation: 'W kwasie powstają prawie bezbarwne jony $Mn^{2+}$. Zielony kolor pojawia się w mocnej zasadzie.'
+
+  - id: periodic-trends-03
+    level: 1
+    question: 'Do obojętnego roztworu $KMnO_4$ dodano $Na_2SO_3$ i powstał brunatny osad. Co to jest?'
+    answer: '$MnO_2$'
+    wrong: ['$MnSO_4$', '$K_2MnO_4$', '$Mn_2O_7$']
+    explanation: 'W środowisku obojętnym mangan przechodzi ze stopnia VII na IV. $MnSO_4$ i $K_2MnO_4$ rozpuszczają się w wodzie.'
+
+  - id: periodic-trends-04
+    level: 2
+    question: 'Fioletowy roztwór $KMnO_4$ z dużą ilością $KOH$ po dodaniu reduktora zzieleniał. Jaki jon powstał?'
+    answer: '$MnO_4^{2-}$'
+    wrong: ['$MnO_4^-$', '$Mn^{2+}$', '$Mn^{3+}$']
+    explanation: 'To jon manganianowy(VI). Różni się od fioletowego $MnO_4^-$ tylko jednym elektronem.'
+
+  - id: periodic-trends-05
+    level: 2
+    question: 'Ile elektronów przyjmuje jon $MnO_4^-$ w środowisku kwasowym, obojętnym i mocno zasadowym, w tej kolejności?'
+    answer: '5, 3, 1'
+    wrong: ['1, 3, 5', '5, 1, 3', '2, 4, 6']
+    explanation: 'Mangan przechodzi ze stopnia VII na II, IV lub VI. Liczby 2, 4, 6 to stopnie utlenienia, a nie elektrony.'
+
+  - id: periodic-trends-06
+    level: 3
+    question: 'Jaka liczba powinna stać przed $H^+$? $2MnO_4^- + 5SO_3^{2-} + \boxed{?}H^+ \rightarrow 2Mn^{2+} + 5SO_4^{2-} + 3H_2O$'
+    answer: '6'
+    wrong: ['3', '8', '16']
+    explanation: 'Trzy cząsteczki wody mają 6 atomów H. Liczba 16 to jony $H^+$ z samej redukcji, ale 10 z nich odtwarza się przy utlenianiu.'
+
+  - id: periodic-trends-07
+    level: 3
+    question: 'Jaka liczba powinna stać przed $SO_3^{2-}$? $2MnO_4^- + \boxed{?}SO_3^{2-} + H_2O \rightarrow 2MnO_2 + 3SO_4^{2-} + 2OH^-$'
+    answer: '3'
+    wrong: ['1', '2', '5']
+    explanation: 'Dwa atomy manganu przyjmują $2 \cdot 3 = 6$ elektronów, a każdy jon $SO_3^{2-}$ oddaje 2. Pięć byłoby w środowisku kwasowym.'
+
+  - id: periodic-trends-08
+    level: 2
+    question: 'Pomarańczowy, zakwaszony roztwór $K_2Cr_2O_7$ po dodaniu etanolu zzieleniał. Jaki jon nadaje mu teraz barwę?'
+    answer: '$Cr^{3+}$'
+    wrong: ['$CrO_4^{2-}$', '$Cr_2O_7^{2-}$', '$CrO_3^{2-}$']
+    explanation: 'Chrom redukuje się ze stopnia VI do III, a etanol się utlenia. Jon $CrO_4^{2-}$ jest żółty i ma nadal chrom(VI).'
+
+  - id: periodic-trends-09
+    level: 2
+    question: 'Żółty roztwór $K_2CrO_4$ po dodaniu kwasu siarkowego(VI) zrobił się pomarańczowy. Co się stało?'
+    answer: 'Powstał $Cr_2O_7^{2-}$, bez reakcji redoks'
+    wrong: ['Chrom utlenił się i powstał $Cr_2O_7^{2-}$', 'Chrom zredukował się do jonu $Cr^{3+}$', 'Chrom zredukował się do jonu $Cr^{2+}$']
+    explanation: '$2CrO_4^{2-} + 2H^+ \rightleftharpoons Cr_2O_7^{2-} + H_2O$. Chrom ma cały czas stopień VI. Zasada cofa zmianę.'
+
+  - id: periodic-trends-10
+    level: 1
+    question: 'Beryl, magnez, wapń i bar leżą w 2. grupie, w tej kolejności od góry. Który najszybciej reaguje z zimną wodą?'
+    answer: bar
+    wrong: [beryl, magnez, wapń]
+    explanation: 'W dół grupy elektrony walencyjne są coraz dalej od jądra i łatwiej je oddać.'
+
+  - id: periodic-trends-11
+    level: 2
+    question: 'W 2. grupie rozpuszczalność wodorotlenków rośnie w dół grupy. Który nasycony roztwór ma najwyższe pH?'
+    answer: '$Ba(OH)_2$'
+    wrong: ['$Mg(OH)_2$', '$Ca(OH)_2$', '$Sr(OH)_2$']
+    explanation: 'Im więcej wodorotlenku się rozpuści, tym więcej jonów $OH^-$ trafi do roztworu. Bar leży tu najniżej.'
+
+  - id: periodic-trends-12
+    level: 2
+    question: Lit spalony w tlenie daje tlenek. Co powstaje głównie, gdy w tlenie spala się sód?
+    answer: '$Na_2O_2$'
+    wrong: ['$Na_2O$', '$NaO_2$', '$NaOH$']
+    explanation: 'Sód daje głównie nadtlenek, w którym tlen ma stopień $-$I. Potas tworzy ponadtlenek $KO_2$.'
+
+  - id: periodic-trends-13
+    level: 3
+    question: 'Nadtlenek sodu $Na_2O_2$ rozpuszczono w lodowatej wodzie. Co powstaje oprócz $NaOH$?'
+    answer: '$H_2O_2$'
+    wrong: ['$H_2$', '$NaH$', '$O_3$']
+    explanation: '$Na_2O_2 + 2H_2O \rightarrow 2NaOH + H_2O_2$. W cieplejszej wodzie nadtlenek wodoru rozkłada się i wydziela się tlen.'
+
+  - id: periodic-trends-14
+    level: 1
+    question: 'Jaki stopień utlenienia ma wodór w wodorku wapnia $CaH_2$?'
+    answer: '−I'
+    wrong: ['I', '0', '−II']
+    explanation: 'Wapń ma stopień II, więc na każdy atom wodoru przypada $-$I. Tak jest w wodorkach aktywnych metali.'
+
+  - id: periodic-trends-15
+    level: 3
+    question: 'Ile moli $H_2$ wydzieli się w reakcji 1 mol $CaH_2$ z nadmiarem wody?'
+    answer: 2 mol
+    wrong: ['1 mol', '0,5 mol', '4 mol']
+    explanation: '$CaH_2 + 2H_2O \rightarrow Ca(OH)_2 + 2H_2$. Połowa atomów wodoru w gazie pochodzi z wody, a połowa z wodorku.'
+
+  - id: periodic-trends-16
+    level: 2
+    question: 'Druga energia jonizacji sodu (Z = 11) jest dużo większa niż magnezu (Z = 12). Dlaczego?'
+    answer: Sód traci wtedy elektron z powłoki wewnętrznej
+    wrong: ['Magnez ma mniejszy ładunek jądra niż sód', 'Jon $Na^+$ jest większy od jonu $Mg^+$', Sód ma więcej elektronów walencyjnych]
+    explanation: 'Jon $Na^+$ ma konfigurację neonu. $Mg^+$ ma jeszcze jeden elektron $3s$, który łatwo oddaje.'
+
+  - id: periodic-trends-17
+    level: 2
+    question: Który wodorek fluorowca jest w wodzie najmocniejszym kwasem?
+    answer: '$HI$'
+    wrong: ['$HF$', '$HCl$', '$HBr$']
+    explanation: 'Atom jodu jest największy, więc wiązanie H-I jest najdłuższe i najsłabsze. $HF$ jest słabym kwasem mimo silnej polaryzacji.'
+
+  - id: periodic-trends-18
+    level: 2
+    question: 'Jak zmienia się charakter wodorków w szeregu $NH_3$, $H_2O$, $HF$?'
+    answer: od zasadowego do kwasowego
+    wrong: [od kwasowego do zasadowego, wszystkie są kwasowe, wszystkie są obojętne]
+    explanation: 'W prawo rośnie elektroujemność, więc wiązanie z wodorem łatwiej oddaje proton. Woda jest pośrodku.'
+
+  - id: periodic-trends-19
+    level: 3
+    question: 'Ile tlenu (warunki normalne, 22,4 dm³/mol) powstanie z 31,6 g $KMnO_4$ (158 g/mol)? $2KMnO_4 \rightarrow K_2MnO_4 + MnO_2 + O_2$'
+    answer: 2,24 dm³
+    wrong: ['1,12 dm³', '4,48 dm³', '8,96 dm³']
+    explanation: 'To 0,2 mol $KMnO_4$, a z 2 mol powstaje 1 mol tlenu, czyli tu 0,1 mol. Wynik 4,48 pomija stosunek 2 : 1.'
+
+  - id: periodic-trends-20
+    level: 1
+    question: Rubid leży w 1. grupie, pod potasem. Jaki wzór ma jego siarczan(VI)?
+    answer: '$Rb_2SO_4$'
+    wrong: ['$RbSO_4$', '$Rb(SO_4)_2$', '$Rb_2SO_3$']
+    explanation: 'Litowce tworzą jony o ładunku $1+$, więc na jeden jon $SO_4^{2-}$ przypadają dwa.'
+
+  - id: periodic-trends-21
+    level: 2
+    question: Który tlenek manganu ma charakter kwasowy?
+    answer: '$Mn_2O_7$'
+    wrong: ['$MnO$', '$Mn_2O_3$', '$MnO_2$']
+    explanation: 'Mangan ma w nim najwyższy stopień utlenienia, VII. $MnO$ jest zasadowy, a $MnO_2$ amfoteryczny.'
+
+  - id: periodic-trends-22
+    level: 2
+    question: 'Słupki to druga energia jonizacji Na, Mg, Al i Si w przypadkowej kolejności. Który to sód?'
+    figure:
+      alt: 'Słupki drugiej energii jonizacji: A 1,8, B 1,5, C 4,6, D 1,6 MJ/mol'
+      box: [0, 0, 4, 5]
+      ratio: 0.55
+      axes: ['', 'MJ/mol']
+      step: [1, 1]
+      draw:
+        - { bars: { 'A': 1.8, 'B': 1.5, 'C': 4.6, 'D': 1.6 } }
+    answer: 'słupek C'
+    wrong: ['słupek A', 'słupek B', 'słupek D']
+    explanation: 'Jon $Na^+$ ma już konfigurację neonu. Drugi elektron trzeba wyrwać z pełnej powłoki, więc potrzeba dużo więcej energii.'
+
+  - id: periodic-trends-23
+    level: 2
+    question: 'W jakim środowisku zachodzą redukcje A, B i C, w tej kolejności?'
+    figure:
+      alt: 'Od MnO4− odchodzą trzy strzałki: A do Mn2+, B do MnO2, C do MnO4 2−'
+      box: [0, 0, 300, 125]
+      draw:
+        - { text: [150, 112], is: 'MnO₄⁻' }
+        - { text: [40, 12], is: 'Mn²⁺' }
+        - { text: [150, 12], is: 'MnO₂' }
+        - { text: [260, 12], is: 'MnO₄²⁻' }
+        - { line: [[126, 99], [50, 27]], arrow: true }
+        - { line: [[150, 99], [150, 27]], arrow: true }
+        - { line: [[174, 99], [250, 27]], arrow: true }
+        - { text: [72, 72], is: 'A' }
+        - { text: [165, 62], is: 'B' }
+        - { text: [228, 72], is: 'C' }
+    answer: 'kwasowe, obojętne, zasadowe'
+    wrong: ['zasadowe, obojętne, kwasowe', 'obojętne, kwasowe, zasadowe', 'kwasowe, zasadowe, obojętne']
+    explanation: 'Im więcej jonów $H^+$, tym więcej elektronów przyjmuje mangan: 5 do $Mn^{2+}$, 3 do $MnO_2$ i tylko 1 do $MnO_4^{2-}$.'
+
+  - id: periodic-trends-24
+    level: 2
+    question: 'Żółty roztwór $K_2CrO_4$ podzielono na dwie części. Do pierwszej dodano $H_2SO_4$, a do drugiej $KOH$. Co widać?'
+    answer: 'zmieni barwę tylko pierwsza część'
+    wrong: ['zmieni barwę tylko druga część', 'zmienią barwę obie części', 'nie zmieni barwy żadna część']
+    explanation: '$2CrO_4^{2-} + 2H^+ \rightleftharpoons Cr_2O_7^{2-} + H_2O$. Kwas daje pomarańczowe dichromiany(VI), a w zasadzie chromiany(VI) są trwałe.'
+
+generators:
+  - id: periodic-trends-permanganate-sulfite
+    params: { k: [1, 12] }
+    variants:
+      - { S: kwasowym, b: '5', P: 'Mn^{2+}', e: '5' }
+      - { S: obojętnym, b: '3', P: MnO_2, e: '3' }
+      - { S: mocno zasadowym, b: '1', P: 'MnO_4^{2-}', e: '1' }
+    compute: { n: 2*k, w: b*k }
+    question: 'Ile moli jonów $SO_3^{2-}$ utleni **<n> mol** $MnO_4^-$ w środowisku **<S>**? Powstają jony $SO_4^{2-}$.'
+    answer: w
+    wrong: [5*k, 3*k, k, 2*k, 10*k]
+    option: <value> mol
+    explanation: 'Powstaje $<P>$, więc liczba elektronów przyjmowanych przez jon $MnO_4^-$ to <e>. Jon $SO_3^{2-}$ oddaje 2 elektrony: $<n> \cdot <e> : 2 = <w>$.'
+
+  - id: periodic-trends-hydrides-hydrogen
+    params: { a: [1, 9], b: [1, 9] }
+    compute: { w: a + 2*b }
+    question: 'Mieszanina **<a> mol** $NaH$ i **<b> mol** $CaH_2$ przereagowała całkowicie z wodą. Ile moli $H_2$ powstało?'
+    answer: w
+    wrong: [a + b, 2*a + 2*b, w + 2, 2*a + b, w + 1]
+    option: <value> mol
+    explanation: '$NaH + H_2O \rightarrow NaOH + H_2$ oraz $CaH_2 + 2H_2O \rightarrow Ca(OH)_2 + 2H_2$, więc $<a> + 2 \cdot <b> = <w>$.'

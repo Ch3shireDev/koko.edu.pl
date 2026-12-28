@@ -1,0 +1,271 @@
+title: Regulacja hormonalna
+description: Gruczoły dokrewne, sprzężenie zwrotne, glukoza we krwi i stres.
+icon: ⚖️
+
+examples:
+  - title: Sprzężenie zwrotne ujemne
+    for: [hormonal-regulation-02, hormonal-regulation-03, hormonal-regulation-04, hormonal-regulation-13, hormonal-regulation-18]
+    problem: 'We krwi jest za dużo hormonów tarczycy. Jak zmieni się wydzielanie TSH przez przysadkę?'
+    steps:
+      - 'TSH pobudza tarczycę do pracy.'
+      - 'Nadmiar hormonów tarczycy hamuje podwzgórze i przysadkę.'
+      - 'TSH spada, więc tarczyca zwalnia, a poziom hormonów wraca do normy.'
+    try:
+      problem: 'Tarczyca pacjenta została uszkodzona i wytwarza za mało hormonów. Jaki będzie poziom TSH?'
+      steps:
+        - 'Mała ilość hormonów tarczycy słabo hamuje przysadkę.'
+        - 'Przysadka wydziela więc TSH $\boxed{?}$'
+      answer: więcej niż zwykle
+      wrong: [mniej niż zwykle, tyle samo co zwykle, dopiero po usunięciu tarczycy]
+      explanation: Przysadka próbuje pobudzić tarczycę. Wysokie TSH to typowy znak niedoczynności tarczycy.
+
+tasks:
+  - id: hormonal-regulation-01
+    level: 1
+    question: Hormon płynie krwią po całym ciele, a działa tylko na niektóre komórki. Dlaczego?
+    answer: Tylko one mają pasujący receptor
+    wrong:
+      - Tylko one mają kontakt z krwią
+      - Tylko one zawierają jądro komórkowe
+      - Tylko one leżą blisko gruczołu
+    explanation: Hormon pasuje do receptora podobnie jak antygen do przeciwciała. Bez receptora komórka nie odbiera sygnału.
+
+  - id: hormonal-regulation-02
+    level: 2
+    question: |-
+      Wyniki trzech osób (norma TSH: 0,4-4,0; norma tyroksyny: 10-20):
+      A: TSH 0,1, tyroksyna 38
+      B: TSH 2,0, tyroksyna 15
+      C: TSH 12, tyroksyna 5
+
+      Która osoba ma nadczynność tarczycy?
+    answer: A
+    wrong:
+      - B
+      - C
+      - A i C
+    explanation: 'Nadmiar tyroksyny hamuje wydzielanie TSH. U osoby C jest odwrotnie: to niedoczynność.'
+
+  - id: hormonal-regulation-03
+    level: 3
+    question: 'Wyniki pacjenta: tyroksyna poniżej normy i TSH też poniżej normy. Gdzie najpewniej leży przyczyna?'
+    answer: w przysadce
+    wrong:
+      - w tarczycy
+      - w nadnerczach
+      - w trzustce
+    explanation: Gdyby zawiodła sama tarczyca, przysadka wydzielałaby dużo TSH. Tu brakuje sygnału, który pobudza tarczycę.
+
+  - id: hormonal-regulation-04
+    level: 2
+    question: Osobę w niedoczynności tarczycy leczy się tabletkami z tyroksyną. Jak zmieni się jej TSH?
+    answer: spadnie do normy
+    wrong:
+      - wzrośnie jeszcze bardziej
+      - pozostanie wysokie
+      - spadnie, ale tylko po odstawieniu leku
+    explanation: Tyroksyna z tabletek hamuje przysadkę tak samo jak własna. Dlatego dawkę ustala się na podstawie TSH.
+
+  - id: hormonal-regulation-05
+    level: 1
+    question: Który zestaw objawów pasuje do nadczynności tarczycy?
+    answer: szybkie tętno, chudnięcie, uczucie gorąca
+    wrong:
+      - wolne tętno, chudnięcie, uczucie zimna
+      - wolne tętno, tycie, uczucie zimna
+      - szybkie tętno, tycie, uczucie zimna
+    explanation: Hormony tarczycy przyspieszają metabolizm, więc organizm szybciej zużywa energię i wytwarza więcej ciepła.
+
+  - id: hormonal-regulation-06
+    level: 2
+    question: 'Stężenie glukozy u zdrowej osoby po obiedzie (mg/dl): 0 min: 85, 30 min: 135, 60 min: 110, 120 min: 88. Co głównie spowodowało spadek po 30 minutach?'
+    answer: insulina, która kieruje glukozę do komórek
+    wrong:
+      - glukagon, który kieruje glukozę do komórek
+      - adrenalina, która rozkłada glikogen w wątrobie
+      - insulina, która rozkłada glikogen w wątrobie
+    explanation: Insulina zwiększa pobieranie glukozy i tworzenie glikogenu. Glukagon i adrenalina podnoszą jej stężenie.
+
+  - id: hormonal-regulation-07
+    level: 1
+    question: Rano, po całej nocy bez jedzenia, glukoza we krwi utrzymuje się w normie. Który hormon trzustki to umożliwia?
+    answer: glukagon
+    wrong:
+      - insulina
+      - kortyzol
+      - adrenalina
+    explanation: Glukagon pobudza rozkład glikogenu w wątrobie. Kortyzol i adrenalina też podnoszą glukozę, ale wydzielają je nadnercza.
+
+  - id: hormonal-regulation-08
+    level: 2
+    question: Dlaczego insulina i glukagon to hormony antagonistyczne?
+    answer: Mają przeciwny wpływ na stężenie glukozy
+    wrong:
+      - Powstają w dwóch różnych gruczołach
+      - Działają na zupełnie różne narządy
+      - Niszczą się nawzajem we krwi
+    explanation: Oba powstają w wyspach trzustkowych i działają między innymi na wątrobę, ale w przeciwnych kierunkach.
+
+  - id: hormonal-regulation-09
+    level: 2
+    question: Dlaczego osoby z cukrzycą typu 1 wstrzykują insulinę, zamiast połykać ją w tabletkach?
+    answer: W przewodzie pokarmowym zostałaby strawiona
+    wrong:
+      - W żołądku zamieniłaby się w glukagon
+      - W jelicie wchłonęłaby się zbyt szybko
+      - W wątrobie zostałaby zużyta na glikogen
+    explanation: Insulina jest białkiem, więc enzymy rozłożyłyby ją do aminokwasów. Tyroksyna nie jest białkiem i działa w tabletkach.
+
+  - id: hormonal-regulation-10
+    level: 3
+    question: 'W teście doustnym dwie osoby wypiły roztwór glukozy. Po 2 godzinach: osoba X: glukoza 88 mg/dl, osoba Y: glukoza 215 mg/dl przy wysokim stężeniu insuliny. Jak wyjaśnić wynik osoby Y?'
+    answer: Jej komórki słabo reagują na insulinę
+    wrong:
+      - Jej trzustka nie wytwarza wcale insuliny
+      - Jej wątroba wytwarza za dużo glikogenu
+      - Jej jelita nie wchłaniają glukozy
+    explanation: To insulinooporność, typowa dla cukrzycy typu 2. W cukrzycy typu 1 insuliny jest bardzo mało.
+
+  - id: hormonal-regulation-11
+    level: 1
+    question: Pod wpływem adrenaliny naczynia w mięśniach nóg się rozszerzają, a w jelitach zwężają. Co to daje w chwili zagrożenia?
+    answer: Więcej tlenu trafia do mięśni
+    wrong:
+      - Więcej tlenu trafia do jelit
+      - Pokarm trawi się dużo szybciej
+      - Ciśnienie krwi spada poniżej normy
+    explanation: Organizm kieruje krew tam, gdzie jest potrzebna do ucieczki. Trawienie może poczekać.
+
+  - id: hormonal-regulation-12
+    level: 2
+    question: Uczeń przez wiele miesięcy żyje w silnym stresie i często choruje na przeziębienia. Który hormon może to wyjaśniać?
+    answer: kortyzol, bo osłabia odporność
+    wrong:
+      - glukagon, bo rozkłada przeciwciała
+      - insulina, bo zużywa glukozę limfocytów
+      - melatonina, bo pobudza układ odpornościowy
+    explanation: Kortyzol pomaga przetrwać dłuższy stres, ale jego stały nadmiar hamuje układ odpornościowy i podnosi ciśnienie.
+
+  - id: hormonal-regulation-13
+    level: 3
+    question: Pacjent długo przyjmował duże dawki leku działającego jak kortyzol. Dlaczego nie wolno mu nagle go odstawić?
+    answer: Jego nadnercza przestały wytwarzać dość kortyzolu
+    wrong:
+      - Jego nadnercza wytwarzają teraz za dużo kortyzolu
+      - Lek zamienił się w organizmie w adrenalinę
+      - Przysadka zaczęła sama wytwarzać kortyzol
+    explanation: Lek przez sprzężenie zwrotne hamował przysadkę, więc nadnercza nie były pobudzane. Dawkę zmniejsza się stopniowo.
+
+  - id: hormonal-regulation-14
+    level: 1
+    question: W której parze poprawnie połączono gruczoł i jego hormon?
+    answer: przysadka i hormon wzrostu
+    wrong:
+      - tarczyca i kortyzol
+      - trzustka i tyroksyna
+      - nadnercza i glukagon
+    explanation: Tarczyca wydziela tyroksynę, trzustka insulinę i glukagon, a nadnercza adrenalinę i kortyzol.
+
+  - id: hormonal-regulation-15
+    level: 3
+    question: U dziecka przysadka wydziela za mało hormonu wzrostu. Lekarz chce podać lek jak najwcześniej, a nie po okresie dojrzewania. Dlaczego?
+    answer: Później chrząstki wzrostowe kostnieją
+    wrong:
+      - Później zanikają komórki tarczycy
+      - Później hormon zamienia się w insulinę
+      - Później kości nie mają żywych komórek
+    explanation: Kości długie wydłużają się tylko dzięki chrząstkom wzrostowym. Po ich skostnieniu hormon nie zwiększy wzrostu.
+
+  - id: hormonal-regulation-16
+    level: 2
+    question: Osoba pracująca na nocne zmiany ma kłopot z zasypianiem w jasny dzień. Wydzielanie którego hormonu hamuje światło?
+    answer: melatoniny
+    wrong:
+      - tyroksyny
+      - kortyzolu
+      - prolaktyny
+    explanation: Melatoninę wydziela szyszynka po zmroku. Ciemny pokój i brak ekranów przed snem ułatwiają zasypianie.
+
+  - id: hormonal-regulation-17
+    level: 1
+    question: Skąd uwalniana jest adrenalina?
+    answer: z rdzenia nadnerczy
+    wrong:
+      - z kory nadnerczy
+      - z przedniego płata przysadki
+      - z wysp trzustkowych
+    explanation: Kora nadnerczy wydziela między innymi kortyzol. Obie części reagują na stres, ale rdzeń robi to szybciej.
+
+  - id: hormonal-regulation-18
+    level: 2
+    question: Osobie brakuje jodu, więc tarczyca wytwarza mało tyroksyny. Co stanie się z ilością TSH?
+    figure:
+      alt: 'Schemat: od przysadki strzałka z napisem TSH prowadzi do tarczycy. Od tarczycy przerywana strzałka z napisem tyroksyna i znakiem minus wraca do przysadki'
+      box: [-8, 0, 308, 180]
+      draw:
+        - { area: [[8, 65], [92, 65], [92, 115], [8, 115]], tone: accent }
+        - { area: [[208, 65], [292, 65], [292, 115], [208, 115]], tone: accent }
+        - { text: [50, 90], is: przysadka }
+        - { text: [250, 90], is: tarczyca }
+        - { line: [[50, 115], [50, 150], [250, 150], [250, 117]], arrow: true }
+        - { line: [[250, 65], [250, 30], [50, 30], [50, 63]], arrow: true, dash: true }
+        - { text: [150, 168], is: TSH (+) }
+        - { text: [150, 12], is: tyroksyna (−) }
+    answer: Wzrośnie, bo hamowanie osłabnie
+    wrong: ['Zmaleje, bo tarczyca pracuje słabiej', 'Zmaleje, bo hamowanie się nasili', 'Nie zmieni się, bo brakuje tylko jodu']
+    explanation: Tyroksyna hamuje przysadkę. Gdy jest jej mało, przysadka wydziela więcej TSH, a stale pobudzana tarczyca może się powiększyć (wole).
+
+  - id: hormonal-regulation-19
+    level: 2
+    question: 'O 12 zdrowa osoba zjadła obiad. Linia ciągła to glukoza we krwi. Który hormon opisuje przerywana?'
+    figure:
+      alt: 'Glukoza rośnie po godzinie 12, ma szczyt około 13 i wraca do normy około 15. Linia przerywana w tym samym czasie spada, a potem wraca do poprzedniego poziomu'
+      box: [11, 0, 17, 100]
+      ratio: 0.48
+      step: [1, 0]
+      axes: [godzina, stężenie]
+      draw:
+        - { line: [[11, 50], [12, 50], [12.5, 78], [13, 88], [13.5, 80], [14, 66], [15, 52], [16, 50], [17, 49]], tone: accent }
+        - { line: [[11, 34], [12, 34], [12.5, 20], [13, 12], [13.5, 12], [14, 18], [15, 30], [16, 34], [17, 35]], dash: true }
+    answer: glukagon
+    wrong: [insulinę, tyroksynę, hormon wzrostu]
+    explanation: Glukagon podnosi poziom glukozy, więc po posiłku jego wydzielanie spada. Linia insuliny rosłaby razem z glukozą.
+
+  - id: hormonal-regulation-20
+    level: 2
+    question: 'Adrenalina znika z krwi w kilka minut, a tyroksyna krąży w niej przez wiele dni. Dlaczego to pasuje do roli adrenaliny?'
+    answer: 'Reakcja na zagrożenie ma szybko minąć'
+    wrong:
+      - 'Adrenalina musi stale podtrzymywać wzrost'
+      - 'Adrenalina gromadzi się na zapas w tarczycy'
+      - 'Reakcja na zagrożenie ma trwać wiele dni'
+    explanation: 'Po ucieczce serce powinno zwolnić, więc sygnał musi szybko zniknąć. Tyroksyna utrzymuje stałe tempo metabolizmu.'
+
+generators:
+  - id: hormonal-regulation-glucose-correction
+    params:
+      n: [3, 25]
+    compute:
+      g: 18*n
+      U: 9*n
+    question: 'Stężenie glukozy można podać w mmol/l lub w mg/dl. 1 mmol/l to 18 mg/dl. Ile mg/dl to **<n> mmol/l**?'
+    answer: g
+    wrong: [U, n + 18, g + 18, g - 18, 10*n]
+    option: <value> mg/dl
+    explanation: 'Mnożymy: $<n> \cdot 18 = <g>$ mg/dl. Na czczo norma to 70-99 mg/dl.'
+
+  - id: hormonal-regulation-half-life-chart
+    params: { T: [2, 6] }
+    question: Po jakim czasie stężenie leku hormonalnego we krwi spada o połowę?
+    figure:
+      alt: 'Stężenie maleje: na początku 80, po <T> h 40, a po dwa razy dłuższym czasie 20'
+      box: [0, 0, 12, 90]
+      ratio: 0.57
+      step: [1, 10]
+      axes: [godziny, stężenie w ng/ml]
+      draw:
+        - { line: [[0, 80], [T/4, 67.3], [T/2, 56.6], [3*T/4, 47.6], [T, 40], [5*T/4, 33.6], [3*T/2, 28.3], [7*T/4, 23.8], [2*T, 20]], tone: accent }
+    answer: T
+    wrong: [2*T, T + 1, 3*T, T - 1]
+    option: po <value> h
+    explanation: 'Na początku jest 80, a połowa to 40. Taką wartość linia osiąga po $<T>$ h. Po $2 \cdot <T>$ h zostaje już tylko ćwierć.'

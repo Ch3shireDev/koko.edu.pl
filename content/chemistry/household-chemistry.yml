@@ -1,0 +1,332 @@
+title: Chemia na co dzień
+description: Leki, używki, żywność i środki czystości.
+icon: ☕
+
+examples:
+  - title: Ile tabletek
+    for: [medicine-dose]
+    problem: Zalecana dawka leku to 10 mg na kilogram masy ciała. Ile tabletek po 250 mg odpowiada dawce dla osoby o masie 50 kg?
+    steps:
+      - 'Obliczasz dawkę: $10 \cdot 50 = 500$ mg.'
+      - 'Dzielisz przez zawartość tabletki: $500 : 250 = 2$ tabletki.'
+      - To tylko ćwiczenie. Prawdziwą dawkę zawsze sprawdzasz w ulotce lub u lekarza.
+    try:
+      problem: Dawka innego leku to 5 mg na kilogram masy ciała. Ile tabletek po 100 mg odpowiada dawce dla osoby o masie 60 kg?
+      steps:
+        - 'Dawka to $5 \cdot 60 = 300$ mg.'
+        - 'Tabletek potrzeba $\boxed{?}$'
+      answer: '3'
+      wrong:
+        - '2'
+        - '5'
+        - '6'
+      explanation: 'Dzielisz dawkę przez zawartość jednej tabletki: $300 : 100 = 3$.'
+
+tasks:
+  - id: household-chemistry-01
+    level: 1
+    question: Kofeina, witamina A i sól kuchenna mogą być obojętne albo szkodliwe. Od czego to zależy przede wszystkim?
+    answer: od dawki
+    wrong:
+      - od pochodzenia naturalnego lub sztucznego
+      - od smaku
+      - od stanu skupienia
+    explanation: Nawet potrzebna substancja szkodzi w zbyt dużej ilości. Naturalne pochodzenie niczego nie gwarantuje.
+
+  - id: household-chemistry-02
+    level: 1
+    question: Dlaczego węgiel aktywowany pomaga przy niektórych zatruciach?
+    answer: Wiąże trucizny na swojej powierzchni
+    wrong:
+      - Zobojętnia kwas zawarty w żołądku
+      - Utlenia trucizny do $CO_2$ i wody
+      - Przyspiesza wchłanianie trucizn do krwi
+    explanation: Węgiel jest bardzo porowaty, więc ma ogromną powierzchnię. To adsorpcja, a nie reakcja chemiczna.
+
+  - id: household-chemistry-03
+    level: 2
+    question: Dlaczego węgla aktywowanego nie bierze się jednocześnie z innym lekiem?
+    answer: Osłabi działanie leku, bo go zwiąże
+    wrong:
+      - Wzmocni działanie leku, bo go rozpuści
+      - Zmieni lek w kwas, bo go utleni
+      - Zatrzyma lek we krwi na wiele dni
+    explanation: Węgiel nie odróżnia trucizny od leku. Zatrzymuje oba w przewodzie pokarmowym.
+
+  - id: household-chemistry-04
+    level: 2
+    question: Lek na nadkwasotę zawiera $Al(OH)_3$. Ile moli $HCl$ zobojętni 1 mol tego związku?
+    answer: 3 mole
+    wrong:
+      - 1 mol
+      - 2 mole
+      - 6 moli
+    explanation: $Al(OH)_3 + 3HCl \rightarrow AlCl_3 + 3H_2O$. Każdy jon $OH^-$ zobojętnia jeden jon $H^+$.
+
+  - id: household-chemistry-05
+    level: 1
+    question: Po wypiciu roztworu $NaHCO_3$ na zgagę często się odbija. Jaki gaz powstał w żołądku?
+    answer: tlenek węgla(IV)
+    wrong:
+      - wodór
+      - tlen
+      - chlorowodór
+    explanation: $NaHCO_3 + HCl \rightarrow NaCl + H_2O + CO_2$. Wodór dałby metal, a nie wodorowęglan.
+
+  - id: household-chemistry-06
+    level: 2
+    question: Który składnik leku na nadkwasotę zobojętnia kwas bez wydzielania gazu?
+    answer: $Mg(OH)_2$
+    wrong:
+      - $CaCO_3$
+      - $NaHCO_3$
+      - $MgCO_3$
+    explanation: Wodorotlenek daje z kwasem tylko sól i wodę. Z węglanów i wodorowęglanów powstaje $CO_2$.
+
+  - id: household-chemistry-07
+    level: 3
+    question: Aspiryna to ester kwasu etanowego. Stare, zawilgocone tabletki pachną octem. Dlaczego?
+    answer: Ester zhydrolizował i powstał kwas etanowy
+    wrong:
+      - Ester utlenił się i powstał kwas etanowy
+      - Ester wchłonął z powietrza etanol
+      - Ester stracił wodę i powstał etanal
+    explanation: Woda powoli rozrywa wiązanie estrowe w kwasie acetylosalicylowym. Dlatego leki trzyma się w suchym miejscu.
+
+  - id: household-chemistry-08
+    level: 2
+    question: Dlaczego przed operacją trzeba powiedzieć lekarzowi o przyjmowaniu aspiryny?
+    answer: Zmniejsza krzepliwość krwi
+    wrong:
+      - Zwiększa krzepliwość krwi
+      - Podnosi temperaturę ciała
+      - Zobojętnia kwas w żołądku
+    explanation: Kwas acetylosalicylowy działa przeciwbólowo i przeciwgorączkowo, ale też nasila krwawienie.
+
+  - id: household-chemistry-09
+    level: 2
+    question: Plaster z nikotyną dostarcza ją do krwi. Jaka właściwość nikotyny to umożliwia?
+    answer: Rozpuszcza się w tłuszczach i przenika przez skórę
+    wrong:
+      - Nie rozpuszcza się w tłuszczach, więc omija skórę
+      - Jest gazem i wnika przez płuca, a nie przez skórę
+      - Jest solą i dysocjuje dopiero w żołądku
+    explanation: Błony komórek zawierają tłuszcze, więc substancje w nich rozpuszczalne łatwiej przez nie przechodzą.
+
+  - id: household-chemistry-10
+    level: 3
+    question: Dlaczego łatwiej przedawkować witaminę D niż witaminę C?
+    answer: D rozpuszcza się w tłuszczach i odkłada w ciele
+    wrong:
+      - D rozpuszcza się w wodzie i szybko opuszcza ciało
+      - C rozpuszcza się w tłuszczach i odkłada w ciele
+      - C nie rozpuszcza się w wodzie ani w tłuszczach
+    explanation: Nadmiar witaminy C rozpuszcza się w wodzie i wychodzi z moczem. Nadmiar witaminy D zostaje na długo.
+
+  - id: household-chemistry-11
+    level: 1
+    question: Jak etanol we krwi wpływa na kierowcę?
+    answer: Wydłuża czas reakcji
+    wrong:
+      - Skraca czas reakcji
+      - Poprawia ocenę odległości
+      - Poprawia podzielność uwagi
+    explanation: Etanol spowalnia pracę układu nerwowego już w małej ilości.
+
+  - id: household-chemistry-12
+    level: 1
+    question: Który składnik kawy, herbaty i napojów typu cola pobudza układ nerwowy?
+    answer: kofeina
+    wrong:
+      - laktoza
+      - garbniki
+      - kwas fosforowy(V)
+    explanation: W herbacie dawniej nazywano ją teiną, ale to ten sam związek. Garbniki dają cierpki smak herbaty.
+
+  - id: household-chemistry-13
+    level: 2
+    question: Cola ma pH około 2,5. Dlaczego częste picie szkodzi zębom, nawet bez cukru?
+    answer: Kwas rozpuszcza minerały szkliwa
+    wrong:
+      - Kwas zmydla tłuszcze szkliwa
+      - Kofeina utlenia białka szkliwa
+      - Gaz wypłukuje ze szkliwa sód
+    explanation: Szkliwo to głównie fosforan wapnia, który reaguje z jonami $H^+$. W zwykłej coli cukier szkodzi dodatkowo.
+
+  - id: household-chemistry-14
+    level: 2
+    question: Drożdże wytwarzają w cieście etanol. Dlaczego upieczony chleb prawie go nie zawiera?
+    answer: Etanol odparowuje w piecu
+    wrong:
+      - Etanol zmienia się w skrobię
+      - Etanol reaguje z solą w cieście
+      - Etanol zużywają drożdże w piecu
+    explanation: Etanol wrze w 78 °C, a wnętrze chleba osiąga prawie 100 °C. Drożdże giną już na początku pieczenia.
+
+  - id: household-chemistry-15
+    level: 1
+    question: W co bakterie zamieniają laktozę podczas produkcji jogurtu?
+    answer: w kwas mlekowy
+    wrong:
+      - w kwas etanowy
+      - w kwas cytrynowy
+      - w etanol i $CO_2$
+    explanation: To fermentacja mlekowa. Etanol i $CO_2$ powstają w fermentacji alkoholowej, na przykład w winie.
+
+  - id: household-chemistry-16
+    level: 2
+    question: Dlaczego mleko gęstnieje, gdy kwaśnieje?
+    answer: Kwas ścina białko mleka, kazeinę
+    wrong:
+      - Kwas zmienia laktozę w skrobię
+      - Kwas utwardza tłuszcz z mleka
+      - Kwas wytrąca z mleka metaliczny wapń
+    explanation: Kazeina traci rozpuszczalność i tworzy skrzep. Z odcedzonego skrzepu robi się twaróg.
+
+  - id: household-chemistry-17
+    level: 2
+    question: Środek do przetykania rur zawiera $NaOH$. Jak usuwa zator z tłuszczu i włosów?
+    answer: Zmydla tłuszcz i rozkłada białka włosów
+    wrong:
+      - Zobojętnia tłuszcz i utlenia włosy do $CO_2$
+      - Utwardza tłuszcz i skleja włosy w bryłę
+      - Obniża temperaturę wody i kruszy zator
+    explanation: $NaOH$ hydrolizuje wiązania estrowe i peptydowe. Tak samo niszczy skórę, więc zakładasz rękawice i okulary.
+
+  - id: household-chemistry-18
+    level: 3
+    question: Granulki do rur zawierają $NaOH$ i kawałki glinu. Dlaczego podczas ich używania nie wolno zbliżać ognia?
+    answer: Wydziela się palny wodór
+    wrong:
+      - Wydziela się palny chlor
+      - Powstaje łatwopalny etanol
+      - Zapalają się opary wodorotlenku
+    explanation: Glin reaguje z roztworem $NaOH$ i wypiera wodór. Pęcherzyki gazu dodatkowo rozpychają zator.
+
+  - id: household-chemistry-19
+    level: 2
+    question: Dlaczego płyn do mycia szyb zawiera alkohol?
+    answer: Rozpuszcza tłuste ślady i szybko odparowuje
+    wrong:
+      - Reaguje ze szkłem i wygładza jego powierzchnię
+      - Zobojętnia zasadowe składniki szkła
+      - Zostawia na szybie trwałą warstwę ochronną
+    explanation: Dzięki szybkiemu parowaniu na szybie nie zostają zacieki. Szkło z alkoholem nie reaguje.
+
+  - id: household-chemistry-20
+    level: 2
+    question: Wybielacz z $NaClO$ zmieszano z odkamieniaczem zawierającym $HCl$. Jaki trujący gaz się wydzielił?
+    answer: chlor
+    wrong:
+      - wodór
+      - tlenek węgla(IV)
+      - amoniak
+    explanation: $NaClO + 2HCl \rightarrow NaCl + Cl_2 + H_2O$. Dlatego takich środków nigdy nie wolno mieszać.
+
+  - id: household-chemistry-21
+    level: 3
+    question: Sczerniałą srebrną łyżkę kładziesz na folii aluminiowej w gorącym roztworze sody. Dlaczego odzyskuje blask?
+    answer: Glin redukuje siarczek srebra do srebra
+    wrong:
+      - Glin pokrywa łyżkę cienką błyszczącą warstwą
+      - Soda rozpuszcza zewnętrzną warstwę srebra
+      - Soda utlenia srebro do tlenku srebra
+    explanation: Czarny nalot to $Ag_2S$. Glin jest aktywniejszy, więc oddaje elektrony jonom srebra, a metal zostaje na łyżce.
+
+  - id: household-chemistry-22
+    level: 2
+    question: 'Wilgotna aspiryna pachnie octem, bo woda rozrywa jej wiązanie estrowe. Które to wiązanie?'
+    figure:
+      alt: 'Pierścień benzenu z dwiema grupami obok siebie. Pierwsza to COOH, z pierścieniem łączy ją wiązanie A, a jej C i OH wiązanie D. Druga to O, wiązanie B, C z podwójnie związanym O, wiązanie C i CH3'
+      box: [0, 0, 300, 165]
+      draw:
+        - { line: [[99.4, 97], [70, 114]] }
+        - { line: [[92.6, 95.2], [71.8, 107.2]] }
+        - { line: [[70, 114], [40.6, 97]] }
+        - { line: [[40.6, 97], [40.6, 63]] }
+        - { line: [[45.6, 92], [45.6, 68]] }
+        - { line: [[40.6, 63], [70, 46]] }
+        - { line: [[70, 46], [99.4, 63]] }
+        - { line: [[71.8, 52.8], [92.6, 64.8]] }
+        - { line: [[99.4, 63], [99.4, 97]] }
+        - { line: [[99.4, 97], [141.9, 118]] }
+        - { line: [[147.2, 132], [147.2, 150]] }
+        - { line: [[152.8, 132], [152.8, 150]] }
+        - { line: [[158.5, 122], [191.5, 122]] }
+        - { line: [[99.4, 63], [131.9, 43]] }
+        - { line: [[148.5, 38], [183.5, 38]] }
+        - { line: [[194.8, 28], [194.8, 10]] }
+        - { line: [[189.2, 28], [189.2, 10]] }
+        - { line: [[200.5, 38], [236.5, 38]] }
+        - { text: [150, 122], is: 'C' }
+        - { text: [150, 160], is: 'O' }
+        - { text: [205.5, 122], is: 'OH' }
+        - { text: [140, 38], is: 'O' }
+        - { text: [192, 38], is: 'C' }
+        - { text: [192, 0], is: 'O' }
+        - { text: [253.5, 38], is: 'CH₃' }
+        - { text: [118, 125], is: 'A' }
+        - { text: [166, 54], is: 'B' }
+        - { text: [219, 54], is: 'C' }
+        - { text: [175, 138], is: 'D' }
+    answer: 'wiązanie B'
+    wrong: ['wiązanie A', 'wiązanie C', 'wiązanie D']
+    explanation: 'Wiązanie estrowe łączy grupę $C=O$ z atomem tlenu niosącym resztę cząsteczki. Grupa z wiązaniami A i D to zwykła grupa $-COOH$.'
+
+  - id: household-chemistry-23
+    level: 2
+    question: 'Lek działa, gdy jego stężenie we krwi przekracza 10 mg/l. Jak długo działa jedna dawka?'
+    figure:
+      alt: 'Wykres stężenia leku od czasu. Rośnie od zera, mija 10 mg/l po 1 godzinie, osiąga szczyt około 16, spada do 10 po 6 godzinach i dalej maleje. Przerywana linia na poziomie 10'
+      box: [0, 0, 12, 20]
+      ratio: 0.58
+      axes: ['godziny', 'mg/l']
+      step: [1, 5]
+      draw:
+        - { line: [[0, 0], [0.5, 5.5], [1, 10], [1.5, 13.5], [2, 15.5], [2.5, 16.2], [3, 16], [4, 14.2], [5, 12.1], [6, 10], [7, 8.1], [8, 6.6], [10, 4.3], [12, 2.8]], tone: accent }
+        - { line: [[0, 10], [12, 10]], dash: true }
+    answer: '5 godzin'
+    wrong: ['6 godzin', '7 godzin', '1 godzinę']
+    explanation: 'Stężenie przekracza 10 mg/l po 1 godzinie i spada poniżej po 6 godzinach. Różnica to 5 godzin.'
+
+generators:
+  - id: medicine-dose
+    params:
+      c:
+        - 4
+        - 15
+      k:
+        - 4
+        - 18
+    compute:
+      m: 5*k
+      x: c*m
+    question: 'Dawka leku to **<c> mg** na kilogram masy ciała. Ile leku odpowiada osobie o masie **<m> kg**?'
+    answer: x
+    wrong:
+      - c + m
+      - x + m
+      - x - m
+      - x + 10
+      - 2*x
+    option: <value> mg
+    explanation: 'Mnożysz dawkę na kilogram przez masę ciała: $<c> \cdot <m> = <x>$ mg. Prawdziwą dawkę zawsze sprawdzasz w ulotce.'
+
+  - id: alcoholic-fermentation-mass
+    params:
+      k:
+        - 1
+        - 20
+    compute:
+      m: 90*k
+      x: 46*k
+    question: 'Podczas fermentacji $C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2$ zużyto **<m> g** glukozy (180 g/mol). Ile gramów etanolu (46 g/mol) powstało?'
+    answer: x
+    wrong:
+      - 23*k
+      - 92*k
+      - 44*k
+      - 45*k
+      - 90*k
+    option: <value> g
+    explanation: 'Ze 180 g glukozy powstaje $2 \cdot 46 = 92$ g etanolu, więc z <m> g powstaje <x> g.'

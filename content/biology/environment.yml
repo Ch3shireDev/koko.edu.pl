@@ -1,0 +1,206 @@
+title: Człowiek i środowisko
+description: Zasoby przyrody, zmiany klimatu, zanieczyszczenia i zrównoważony rozwój.
+icon: ♻️
+requires:
+  - ecosystems
+
+tasks:
+  - id: ecology-18
+    level: 2
+    question: Jaki jest główny skutek nadmiernego nawożenia zbiorników wodnych związkami azotu i fosforu?
+    answer: Eutrofizacja
+    wrong:
+      - Zmniejszenie ilości glonów
+      - Zwiększenie przejrzystości wody
+      - Spadek temperatury wody
+    explanation: Eutrofizacja (przeżyźnienie) prowadzi do masowego zakwitu glonów, a w konsekwencji do spadku ilości tlenu i obumierania organizmów.
+
+  - id: ecology-10
+    level: 3
+    question: 'Zjawisko gromadzenia się substancji toksycznych (np. metali ciężkich) w coraz większym stężeniu na wyższych poziomach troficznych to:'
+    answer: Biomagnifikacja
+    wrong:
+      - Eutrofizacja
+      - Sukcesja ekologiczna
+      - Mineralizacja
+    explanation: Biomagnifikacja sprawia, że najwięcej toksyn kumuluje się w ciałach drapieżników szczytowych.
+
+  - id: environment-01
+    level: 1
+    question: Który z tych zasobów jest odnawialny?
+    answer: drewno
+    wrong:
+      - węgiel
+      - ropa naftowa
+      - gaz ziemny
+    explanation: Las może odrosnąć w ciągu kilkudziesięciu lat. Paliwa kopalne powstawały miliony lat.
+
+  - id: environment-02
+    level: 1
+    question: Która elektrownia korzysta z odnawialnego źródła energii?
+    answer: elektrownia wiatrowa
+    wrong:
+      - elektrownia gazowa
+      - elektrownia jądrowa
+      - elektrownia węglowa
+    explanation: Wiatru nie ubywa, gdy z niego korzystamy. Gaz, uran i węgiel to zasoby nieodnawialne.
+
+  - id: environment-03
+    level: 2
+    question: Drewno jest zasobem odnawialnym, a jednak może go zabraknąć. Kiedy?
+    answer: Gdy wycina się je szybciej, niż odrasta
+    wrong:
+      - Gdy sadzi się tylko drzewa iglaste
+      - Gdy buduje się z niego domy
+      - Gdy las rośnie dłużej niż sto lat
+    explanation: Zasób odnawialny też można wyczerpać, jeśli zużywamy go szybciej, niż się odtwarza.
+
+  - id: environment-04
+    level: 2
+    question: 'Główną przyczyną obecnego ocieplania się klimatu jest:'
+    answer: spalanie paliw kopalnych
+    wrong:
+      - dziura ozonowa
+      - rosnąca aktywność Słońca
+      - ciepło z fabryk i miast
+    explanation: Ze spalania powstaje dwutlenek węgla, który zatrzymuje ciepło w atmosferze.
+
+  - id: environment-05
+    level: 2
+    question: Który gaz cieplarniany wydzielają krowy podczas trawienia?
+    answer: metan
+    wrong:
+      - tlen
+      - azot
+      - ozon
+    explanation: Metan powstaje w żołądku krów dzięki mikroorganizmom i silnie zatrzymuje ciepło.
+
+  - id: environment-06
+    level: 2
+    question: Dlaczego wycinanie lasów nasila ocieplenie klimatu?
+    answer: Mniej roślin pochłania dwutlenek węgla
+    wrong:
+      - Ubywa tlenu, który chłodzi powietrze
+      - Odsłonięta gleba wydziela ozon
+      - Drzewa przestają zatrzymywać wiatr
+    explanation: Drzewa pobierają dwutlenek węgla w fotosyntezie i magazynują węgiel w drewnie.
+
+  - id: environment-07
+    level: 1
+    question: Co najbardziej ogranicza ilość odpadów z plastiku?
+    answer: Używanie butelki wielorazowej
+    wrong:
+      - Wrzucanie butelek do żółtego pojemnika
+      - Zgniatanie butelek przed wyrzuceniem
+      - Kupowanie wody w dużych butelkach
+    explanation: Najlepszy odpad to ten, który nie powstał. Recykling pomaga, ale też zużywa energię.
+
+  - id: environment-08
+    level: 1
+    question: Gdzie oddasz zużyte baterie?
+    answer: Do punktu zbiórki
+    wrong:
+      - Do żółtego pojemnika
+      - Do odpadów zmieszanych
+      - Do pojemnika na szkło
+    explanation: Baterie zawierają szkodliwe metale, które nie mogą trafić do gleby i wody.
+
+  - id: environment-09
+    level: 3
+    question: Nawozy z pola spłynęły do jeziora i rozwinęło się mnóstwo glonów. Dlaczego potem giną ryby?
+    answer: Rozkład martwych glonów zużywa tlen
+    wrong:
+      - Glony zjadają pokarm przeznaczony dla ryb
+      - Nawozy podgrzewają wodę w jeziorze
+      - Żywe glony pobierają z wody cały azot
+    explanation: Gdy glony obumierają, bakterie rozkładają je i zużywają tlen, którego brakuje potem rybom.
+
+  - id: environment-10
+    level: 2
+    question: 'Zrównoważony rozwój polega na tym, że ludzie:'
+    answer: zostawiają zasoby następnym pokoleniom
+    wrong:
+      - przestają korzystać z zasobów przyrody
+      - najpierw rozwijają przemysł, a potem naprawiają szkody
+      - zużywają tylko zasoby nieodnawialne
+    explanation: Korzystamy z przyrody, ale tak, żeby inni po nas też mogli z niej korzystać.
+
+  - id: environment-11
+    level: 2
+    question: 'Biedronka azjatycka szybko się rozprzestrzenia i wypiera rodzime biedronki. Jest gatunkiem:'
+    answer: inwazyjnym
+    wrong:
+      - endemicznym
+      - reliktowym
+      - chronionym
+    explanation: Gatunek inwazyjny jest obcy i zagraża rodzimym gatunkom.
+
+  - id: environment-12
+    level: 1
+    question: 'Główną przyczyną zimowego smogu w polskich miastach jest:'
+    answer: dym z domowych pieców
+    wrong:
+      - para wodna z rzek
+      - pyłki roślin
+      - ozon z wysokich warstw atmosfery
+    explanation: Spalanie węgla, drewna i śmieci w piecach uwalnia dużo pyłów.
+
+  - id: environment-13
+    level: 2
+    question: Po co buduje się przejścia dla zwierząt nad autostradą?
+    answer: Łączą rozdzielone części populacji
+    wrong:
+      - Skracają drogę do wodopoju
+      - Chronią zwierzęta przed hałasem
+      - Zwiększają powierzchnię lasu po obu stronach
+    explanation: Bez przejść zwierzęta giną na drodze, a rozdzielone grupy nie mogą się ze sobą rozmnażać.
+
+  - id: environment-18
+    level: 2
+    question: 'Plastikowa butelka od lat unosi się w morzu i kruszy na coraz mniejsze kawałki. Co się z nimi stanie?'
+    answer: 'Trafią do ciał morskich zwierząt'
+    wrong:
+      - 'Bakterie szybko zamienią je w wodę'
+      - 'Rozpuszczą się w słonej wodzie'
+      - 'Zamienią się na dnie w zwykły piasek'
+    explanation: 'To mikroplastik. Zwierzęta połykają go z pokarmem, a na jego rozkład trzeba setek lat.'
+
+  - id: environment-15
+    level: 1
+    question: Co pozwala zużyć w domu najmniej wody?
+    answer: Krótki prysznic
+    wrong:
+      - Kąpiel w pełnej wannie
+      - Długi prysznic
+      - Kąpiel w wannie do połowy
+    explanation: Krótki prysznic zużywa zwykle kilkadziesiąt litrów, a pełna wanna ponad sto.
+
+  - id: environment-16
+    level: 1
+    question: 'O ile w przybliżeniu wzrosło stężenie CO₂ w powietrzu między 1960 a 2020 rokiem?'
+    figure:
+      alt: 'Stężenie dwutlenku węgla w ppm: 1960 317, 1970 326, 1980 339, 1990 354, 2000 370, 2010 390, 2020 414'
+      box: [1960, 300, 2020, 420]
+      ratio: 0.57
+      step: [10, 20]
+      axes: [rok, ppm]
+      draw:
+        - { line: [[1960, 317], [1970, 326], [1980, 339], [1990, 354], [2000, 370], [2010, 390], [2020, 414]], tone: accent }
+    answer: o 100 ppm
+    wrong: [o 410 ppm, o 50 ppm, o 320 ppm]
+    explanation: 'Od około 315 do około 415 ppm to 100 ppm różnicy. Uwaga na oś: zaczyna się od 300, a nie od zera.'
+
+  - id: environment-17
+    level: 2
+    question: 'To ilość rtęci w organizmach z jednego łańcucha pokarmowego. Ile razy więcej ma jej szczupak niż płoć?'
+    figure:
+      alt: 'Rtęć w mikrogramach na kilogram ciała: plankton 10, płoć 50, okoń 100, szczupak 200'
+      box: [0, 0, 4, 220]
+      ratio: 0.53
+      step: [1, 20]
+      axes: ['', µg na kg]
+      draw:
+        - { bars: { plankton: 10, płoć: 50, okoń: 100, szczupak: 200 }, tone: accent }
+    answer: 4 razy
+    wrong: [2 razy, 20 razy, 150 razy]
+    explanation: 'Szczupak ma 200, a płoć 50, czyli 200 : 50 = 4. Rtęć prawie nie jest wydalana, więc gromadzi się coraz bardziej w kolejnych ogniwach.'

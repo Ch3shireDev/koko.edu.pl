@@ -1,0 +1,342 @@
+title: Klasyfikacja organizmów
+description: Kladogramy, grupy monofiletyczne i rangi taksonomiczne.
+icon: 🌳
+
+examples:
+  - title: Czytanie drzewa zapisanego nawiasami
+    for: [classification-04, classification-11, classification-18, classification-22, classification-23]
+    problem: 'Drzewo zapisano tak: ((A, B), C). Wewnętrzny nawias łączy najbliższych krewnych. Z kim najbliżej spokrewniony jest C?'
+    steps:
+      - A i B mają wspólnego przodka, którego C już nie dzieli.
+      - Ostatni wspólny przodek C i A to ten sam przodek, który łączy C i B.
+      - C jest więc tak samo spokrewniony z A i z B.
+    try:
+      problem: W drzewie ((kot, pies), koń) z kim najbliżej spokrewniony jest pies?
+      steps:
+        - Szukamy najmniejszego nawiasu, w którym jest pies.
+        - W tym nawiasie obok psa jest $\boxed{?}$
+      answer: kot
+      wrong:
+        - koń
+        - kot i koń tak samo
+        - żaden z nich
+      explanation: Kot i pies mają wspólnego przodka, który nie jest przodkiem konia.
+
+tasks:
+  - id: classification-01
+    level: 1
+    question: Która kolejność prowadzi od najmniejszej grupy do największej?
+    answer: rodzaj, rodzina, rząd, gromada
+    wrong:
+      - rodzina, rodzaj, rząd, gromada
+      - rodzaj, rząd, rodzina, gromada
+      - gromada, rząd, rodzina, rodzaj
+    explanation: Gatunki łączy się w rodzaje, rodzaje w rodziny, rodziny w rzędy, a te w gromady.
+
+  - id: classification-02
+    level: 1
+    question: Który gatunek jest najbliżej spokrewniony z wilkiem Canis lupus?
+    answer: Canis aureus
+    wrong:
+      - Vulpes vulpes
+      - Lycaon pictus
+      - Felis silvestris
+    explanation: Pierwszy człon nazwy to rodzaj. Wilk i szakal złocisty należą do tego samego rodzaju.
+
+  - id: classification-03
+    level: 1
+    question: Dwa gatunki należą do tej samej rodziny, ale do różnych rodzajów. Co jeszcze na pewno mają wspólne?
+    answer: rząd i gromadę
+    wrong:
+      - drugi człon nazwy
+      - pierwszy człon nazwy
+      - tylko królestwo
+    explanation: Grupy wyższej rangi zawierają niższe, więc wspólna rodzina oznacza też wspólny rząd, gromadę i typ.
+
+  - id: classification-04
+    level: 1
+    question: 'Drzewo filogenetyczne: (((człowiek, szympans), goryl), orangutan). Z kim najbliżej spokrewniony jest goryl?'
+    answer: z człowiekiem i szympansem tak samo
+    wrong:
+      - tylko z szympansem
+      - z orangutanem bardziej niż z człowiekiem
+      - z orangutanem i szympansem tak samo
+    explanation: Goryl ma jednego wspólnego przodka z całą parą człowiek i szympans.
+
+  - id: classification-05
+    level: 1
+    question: Co oznacza miejsce rozgałęzienia na drzewie filogenetycznym?
+    answer: ostatniego wspólnego przodka gałęzi
+    wrong:
+      - gatunek żyjący dzisiaj
+      - moment wymarcia przodka
+      - krzyżowanie się dwóch gatunków
+    explanation: Od tego przodka rozeszły się dwie linie ewolucyjne.
+
+  - id: classification-06
+    level: 1
+    question: |-
+      Klucz do oznaczania:
+      1a. Ma 8 nóg: pająk lub kosarz, idź do 2.
+      1b. Ma 6 nóg: owad.
+      2a. Ciało z wyraźnym przewężeniem: pająk.
+      2b. Ciało bez przewężenia: kosarz.
+
+      Zwierzę ma 8 nóg i jednolite, owalne ciało. Co to jest?
+    answer: kosarz
+    wrong:
+      - pająk
+      - owad
+      - pająk lub owad
+    explanation: Osiem nóg prowadzi do punktu 2, a brak przewężenia do kosarza.
+
+  - id: classification-07
+    level: 2
+    question: 'Drzewo filogenetyczne: ((krokodyle, ptaki), jaszczurki). Do grupy „gady” zaliczono krokodyle i jaszczurki, ale bez ptaków. Jaka to grupa?'
+    answer: parafiletyczna
+    wrong:
+      - monofiletyczna
+      - polifiletyczna
+      - siostrzana wobec ptaków
+    explanation: Grupa obejmuje wspólnego przodka, ale pomija część jego potomków, czyli ptaki.
+
+  - id: classification-08
+    level: 2
+    question: Ktoś utworzył grupę „zwierzęta stałocieplne” z ptaków i ssaków. Ich wspólny przodek był zmiennocieplny. Jaka to grupa?
+    answer: polifiletyczna, bo stałocieplność powstała dwa razy
+    wrong:
+      - monofiletyczna, bo wszystkie są stałocieplne
+      - parafiletyczna, bo pominięto w niej jednego ssaka
+      - monofiletyczna, bo wszystkie są kręgowcami
+    explanation: Cecha pojawiła się niezależnie w dwóch liniach, więc nie świadczy o bliskim pokrewieństwie.
+
+  - id: classification-09
+    level: 2
+    question: W drzewie (((A, B), C), D) która grupa jest monofiletyczna?
+    answer: A, B i C
+    wrong:
+      - A i C
+      - B, C i D
+      - A, B i D
+    explanation: Grupa monofiletyczna to przodek i wszyscy jego potomkowie. Pozostałe zestawy kogoś pomijają.
+
+  - id: classification-10
+    level: 2
+    question: |-
+      Liczba różnic w sekwencji pewnego białka:
+      A i B: 2
+      A i C: 9
+      B i C: 9
+      D i każdy z pozostałych: 16
+
+      Które drzewo najlepiej pasuje do tych danych?
+    answer: (((A, B), C), D)
+    wrong:
+      - (((A, C), B), D)
+      - (((B, C), D), A)
+      - ((A, B), (C, D))
+    explanation: Najmniej różnic mają A i B, potem dołącza C, a na końcu D.
+
+  - id: classification-11
+    level: 2
+    question: 'Na drzewie zapisanym jako ((A, B), C) zamieniono miejscami A i B: ((B, A), C). Co się zmieniło?'
+    answer: Nic, pokrewieństwo jest takie samo
+    wrong:
+      - B stał się bliższy gatunkowi C
+      - A stał się starszy od B
+      - C ma teraz innego przodka
+    explanation: Liczy się kolejność rozgałęzień, a nie to, kto jest narysowany obok kogo.
+
+  - id: classification-24
+    level: 1
+    question: 'Który zapis łacińskiej nazwy sosny zwyczajnej jest poprawny?'
+    answer: 'Pinus sylvestris'
+    wrong:
+      - 'Pinus Sylvestris'
+      - 'pinus sylvestris'
+      - 'Sylvestris pinus'
+    explanation: 'Najpierw jest nazwa rodzaju wielką literą, a potem człon gatunkowy małą literą.'
+
+  - id: classification-13
+    level: 2
+    question: Uczeń chce ustalić pokrewieństwo psa, konia i nietoperza. Dlaczego obecność sierści mu nie pomoże?
+    answer: Mają ją wszystkie trzy zwierzęta
+    wrong:
+      - Sierść nie jest cechą dziedziczną
+      - Sierść powstała u nich niezależnie
+      - Nietoperz ma ją tylko na głowie
+    explanation: Cecha odziedziczona po dalekim przodku wszystkich ssaków nie mówi, kto z nich jest komu bliższy.
+
+  - id: classification-14
+    level: 2
+    question: Podczas budowy drzewa ssaków łożyskowych dodano do analizy kangura. Po co?
+    answer: żeby ustalić, które cechy są pierwotne
+    wrong:
+      - żeby zwiększyć liczbę wspólnych cech
+      - żeby drzewo miało tylko jedną gałąź
+      - żeby kangur znalazł się wśród łożyskowych
+    explanation: Kangur jest grupą zewnętrzną. Cecha, którą dzieli z łożyskowymi, powstała prawdopodobnie przed ich rozdzieleniem.
+
+  - id: classification-15
+    level: 2
+    question: 'Skrzydło nietoperza i skrzydło ptaka: kości ramienia są homologiczne, ale powierzchnia lotna powstała niezależnie. Skąd ta różnica?'
+    answer: Wspólny przodek miał kończynę, ale nie latał
+    wrong:
+      - Wspólny przodek latał i miał pióra oraz błonę
+      - Nietoperze pochodzą od ptaków, które straciły pióra
+      - Ptaki i nietoperze nie mają wspólnego przodka
+    explanation: Czworonożny przodek przekazał obu liniom układ kości, a zdolność lotu każda zyskała osobno.
+
+  - id: classification-16
+    level: 2
+    question: Które dane najlepiej pokażą pokrewieństwo dwóch bardzo podobnych z wyglądu gatunków?
+    answer: porównanie sekwencji ich DNA
+    wrong:
+      - pomiar masy wielu osobników
+      - porównanie diety i siedliska
+      - porównanie barwy ubarwienia
+    explanation: Wygląd i tryb życia mogą się upodobnić przez podobne warunki. Liczne różnice w DNA lepiej pokazują wspólną historię.
+
+  - id: classification-17
+    level: 3
+    question: 'Drzewo filogenetyczne: ((hipopotam, waleń), krowa). Tradycyjna grupa „parzystokopytne” obejmowała krowę i hipopotama. Co trzeba zrobić, żeby była monofiletyczna?'
+    answer: dołączyć walenie
+    wrong:
+      - dołączyć konie
+      - dołączyć tapiry i nosorożce
+      - zmienić jej rangę na rodzinę
+    explanation: Waleń jest potomkiem tego samego przodka co hipopotam i krowa. Pominięcie go tworzyło grupę parafiletyczną.
+
+  - id: classification-18
+    level: 3
+    question: 'Drzewo filogenetyczne: (rekin, (karp, (dwudyszna, (żaba, mysz)))). Która para jest ze sobą bliżej spokrewniona?'
+    answer: ryba dwudyszna i mysz
+    wrong:
+      - ryba dwudyszna i karp
+      - karp i rekin
+      - rekin i ryba dwudyszna
+    explanation: Ostatni wspólny przodek dwudysznej i myszy żył później niż przodek łączący dwudyszną z karpiem. „Ryby” są więc grupą parafiletyczną.
+
+  - id: classification-19
+    level: 3
+    question: |-
+      Cechy gatunków (1 oznacza obecność, 0 brak):
+      P: łuski 1, płuca 1, owodnia 1
+      Q: łuski 1, płuca 1, owodnia 0
+      R: łuski 1, płuca 0, owodnia 0
+
+      Ich przodek miał tylko łuski. Które drzewo wymaga najmniej zmian?
+    answer: ((P, Q), R)
+    wrong:
+      - ((P, R), Q)
+      - ((Q, R), P)
+      - drzewa są równie dobre
+    explanation: Płuca wystarczy zyskać raz, u przodka P i Q. W pozostałych drzewach musiałyby powstać dwa razy albo raz zaniknąć.
+
+  - id: classification-20
+    level: 3
+    question: 'Rośliny, grzyby i zwierzęta to eukarionty. Na drzewie grzyby i zwierzęta mają wspólnego przodka, którego nie dzielą z roślinami. Grupa „organizmy osiadłe: rośliny i grzyby” jest:'
+    answer: polifiletyczna
+    wrong:
+      - monofiletyczna
+      - parafiletyczna
+      - siostrzana wobec zwierząt
+    explanation: Osiadły tryb życia pojawił się w tych liniach niezależnie. Grzyby są bliżej spokrewnione ze zwierzętami.
+
+  - id: classification-21
+    level: 3
+    question: Ten sam gen porównano u dwóch gatunków i znaleziono 30 różnic. Dlaczego do datowania rozejścia się tych gatunków trzeba jeszcze skamieniałości?
+    answer: Pozwalają ustalić, ile zmian zachodzi w ciągu miliona lat
+    wrong:
+      - Pozwalają odczytać z kości kolejność nukleotydów w tym genie
+      - Pokazują, który z tych gatunków ma więcej mutacji
+      - Potwierdzają, że gatunki w ogóle mają wspólnego przodka
+    explanation: Zegar molekularny trzeba wyskalować rozejściem o znanym wieku. Sama liczba różnic nie mówi, ile minęło lat.
+
+  - id: classification-22
+    level: 2
+    question: 'Mysz, jaszczurka i gołąb mają błony płodowe, a żaba nie. Gdzie na drzewie pojawiła się ta cecha?'
+    figure:
+      alt: 'Drzewo: najpierw oddziela się żaba, potem mysz, na końcu rozdzielają się jaszczurka i gołąb. A leży na pniu przed oddzieleniem żaby, B między oddzieleniem żaby a oddzieleniem myszy, C między oddzieleniem myszy a rozdzieleniem jaszczurki i gołębia, D na gałęzi myszy'
+      box: [-15, 0, 315, 210]
+      draw:
+        - { line: [[95, 5], [95, 40]] }
+        - { line: [[30, 185], [30, 40], [160, 40], [160, 85]] }
+        - { line: [[105, 185], [105, 85], [215, 85], [215, 130]] }
+        - { line: [[180, 185], [180, 130], [255, 130], [255, 185]] }
+        - { dot: [95, 22], tone: accent }
+        - { dot: [160, 62], tone: accent }
+        - { dot: [215, 107], tone: accent }
+        - { dot: [105, 135], tone: accent }
+        - { text: [112, 22], is: A }
+        - { text: [177, 62], is: B }
+        - { text: [232, 107], is: C }
+        - { text: [122, 135], is: D }
+        - { text: [30, 200], is: żaba }
+        - { text: [100, 200], is: mysz }
+        - { text: [176, 200], is: jaszczurka }
+        - { text: [262, 200], is: gołąb }
+    answer: w miejscu B
+    wrong: [w miejscu A, w miejscu C, w miejscu D]
+    explanation: B to wspólny przodek myszy, jaszczurki i gołębia, już po oddzieleniu żaby. Gdyby cecha powstała w C, mysz by jej nie miała.
+
+  - id: classification-23
+    level: 3
+    question: Które gatunki tworzą razem grupę monofiletyczną?
+    figure:
+      alt: 'Drzewo z gatunkami P, Q, R, S, T. Pierwszy podział oddziela P i Q od R, S i T. Potem R oddziela się od S i T'
+      box: [0, 0, 300, 190]
+      draw:
+        - { line: [[122, 5], [122, 35]] }
+        - { line: [[60, 100], [60, 35], [185, 35], [185, 70]] }
+        - { line: [[30, 165], [30, 100], [90, 100], [90, 165]] }
+        - { line: [[150, 165], [150, 70], [235, 70], [235, 125]] }
+        - { line: [[205, 165], [205, 125], [265, 125], [265, 165]] }
+        - { text: [30, 180], is: P }
+        - { text: [90, 180], is: Q }
+        - { text: [150, 180], is: R }
+        - { text: [205, 180], is: S }
+        - { text: [265, 180], is: T }
+    answer: R, S i T
+    wrong: ['Q, R i S', 'P, Q i R', 'Q, S i T']
+    explanation: Grupa monofiletyczna to przodek i wszyscy jego potomkowie. Najbliższy wspólny przodek pozostałych trójek jest też przodkiem gatunków, których w nich brakuje.
+
+generators:
+  - id: classification-clock
+    params:
+      r:
+        - 2
+        - 9
+      t:
+        - 4
+        - 30
+    compute:
+      d: r*t
+    question: W pewnym genie dwóch rozdzielonych gatunków przybywa **<r>** różnic na każdy milion lat. Porównano dwa gatunki i znaleziono **<d>** różnic. Ile milionów lat temu żył ich wspólny przodek?
+    answer: t
+    wrong:
+      - 2*t
+      - d
+      - d - r
+      - d*r
+      - d + r
+    option: <value>
+    explanation: 'Dzielimy liczbę różnic przez tempo ich przybywania: $<d> : <r> = <t>$.'
+
+  - id: classification-nodes
+    params:
+      n:
+        - 5
+        - 40
+    question: 'Liczba współczesnych gatunków na drzewie filogenetycznym: **<n>**. W każdym węźle przodek dzieli się dokładnie na dwie linie, a żadna linia nie wymarła. Ile jest węzłów, razem z korzeniem?'
+    answer: n - 1
+    wrong:
+      - n
+      - n + 1
+      - 2*n - 1
+      - n - 2
+      - 2*n
+    option: <value>
+    explanation: Każde rozgałęzienie dodaje jeden gatunek. Zaczynamy od jednej linii, więc potrzeba $<n> - 1 = <v>$ rozgałęzień.
+    compute:
+      v: n - 1

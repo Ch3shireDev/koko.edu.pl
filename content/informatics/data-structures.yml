@@ -1,0 +1,503 @@
+title: Struktury danych
+description: Stos, kolejka, lista, słownik, drzewa i grafy.
+icon: 🗂️
+requires: [computational-thinking]
+
+examples:
+  - title: Stos i kolejka
+    for: [data-structures-03, data-structures-04, data-structures-05, data-structures-12]
+    problem: Wkładasz kolejno 4, 7 i 2, a potem wyjmujesz dwa elementy. Co zostanie na stosie, a co w kolejce?
+    steps:
+      - Ze stosu wyjmujemy od ostatnio włożonego, czyli 2 i 7. Zostaje 4.
+      - Z kolejki wyjmujemy od najdawniej włożonego, czyli 4 i 7. Zostaje 2.
+    try:
+      problem: Na pusty stos wkładasz 5, 8, wyjmujesz jeden element, wkładasz 3 i 6, znowu wyjmujesz jeden. Co leży na wierzchu?
+      steps:
+        - Po wyjęciu 8 zostaje 5. Po włożeniu 3 i 6 jest 5, 3, 6.
+        - Wyjmujemy 6, więc na wierzchu jest $\boxed{?}$
+      answer: '3'
+      wrong:
+        - '5'
+        - '6'
+        - '8'
+      explanation: Ze stosu zawsze znika ostatnio włożony element, więc najpierw 8, a potem 6.
+
+  - title: Przeszukiwanie wszerz
+    for: [data-structures-17, data-structures-26, data-structures-24]
+    problem: Znajomości to A-B, A-C, B-D, C-D, D-E. Przez ile znajomości najkrócej dojdziesz z A do E?
+    steps:
+      - Z A w jednym kroku dochodzimy do B i C.
+      - Z B i C w drugim kroku dochodzimy do D.
+      - Z D w trzecim kroku dochodzimy do E. Wynik to 3.
+    try:
+      problem: Do sieci dochodzą połączenia C-F i F-E. Przez ile znajomości najkrócej dojdziesz teraz z A do E?
+      steps:
+        - W jednym kroku są B i C, w dwóch krokach D i F.
+        - E sąsiaduje z D i F, więc krok numer $\boxed{?}$
+      answer: '3'
+      wrong:
+        - '2'
+        - '4'
+        - '5'
+      explanation: Nowa droga A-C-F-E też ma 3 kroki, więc odległość się nie zmienia.
+
+tasks:
+  - id: data-structures-01
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      s = [3]
+      s.append(7)
+      s.pop()
+      s.append(5)
+      print(s)
+      ```
+    answer: '[3, 5]'
+    wrong:
+      - '[3, 7, 5]'
+      - '[7, 5]'
+      - '[3, 7]'
+    explanation: append dokłada na koniec, a pop zdejmuje ostatni element. Lista działa tu jak stos.
+
+  - id: data-structures-02
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      from collections import deque
+      q = deque([4, 8, 1])
+      q.append(6)
+      q.popleft()
+      print(q[0])
+      ```
+    answer: '8'
+    wrong:
+      - '4'
+      - '1'
+      - '6'
+    explanation: 'To kolejka: 6 staje na końcu, a z początku odchodzi 4. Pierwsza jest teraz ósemka.'
+
+  - id: data-structures-03
+    level: 1
+    question: Edytor ma przycisk „Cofnij”, który odwraca ostatnią zmianę, potem przedostatnią i tak dalej. W czym najlepiej trzymać zmiany?
+    answer: na stosie
+    wrong:
+      - w kolejce
+      - w grafie
+      - w zbiorze
+    explanation: Najpierw cofamy to, co zrobiono ostatnio, a tak właśnie oddaje elementy stos.
+
+  - id: data-structures-04
+    level: 1
+    question: Zgłoszenia do serwisu mają być obsługiwane w kolejności, w jakiej przyszły. W czym je trzymać?
+    answer: w kolejce
+    wrong:
+      - na stosie
+      - w drzewie
+      - w zbiorze
+    explanation: Kolejka oddaje najpierw element, który czeka najdłużej. Na stosie najstarsze zgłoszenie czekałoby bez końca.
+
+  - id: data-structures-05
+    level: 2
+    question: 'Program czyta nawiasy: otwierający kładzie na stos, a zamykający musi pasować do wierzchu. Który zapis przejdzie test?'
+    answer: '{[]()}'
+    wrong:
+      - ([)]
+      - (()]
+      - '{[}]'
+    explanation: W zapisie ([)] po znaku ) na wierzchu leży [, więc nawiasy się krzyżują.
+
+  - id: data-structures-06
+    level: 2
+    question: |-
+      Program odkłada na stos każdy nawias otwierający, a przy zamykającym zdejmuje jeden. Ile nawiasów najwięcej leży na stosie dla tego wyrażenia?
+      ((a+b)*(c+(d-e)))
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '8'
+    explanation: Najgłębiej jest d-e, bo otaczają je trzy pary nawiasów. Wszystkich otwierających jest 4.
+
+  - id: data-structures-07
+    level: 2
+    question: W liście jednokierunkowej znasz element, za którym chcesz wstawić nowy. Co trzeba zrobić?
+    answer: ustawić dwa dowiązania
+    wrong:
+      - przesunąć wszystkie dalsze elementy
+      - utworzyć całą listę od nowa
+      - posortować elementy listy
+    explanation: Nowy element wskazuje na następny, a poprzedni na nowy. Przesuwanie jest potrzebne w tablicy.
+
+  - id: data-structures-08
+    level: 2
+    question: Program często odczytuje element o podanym numerze, np. pięćsetny. Dlaczego tablica jest tu lepsza niż lista z dowiązaniami?
+    answer: Od razu wiadomo, gdzie leży element
+    wrong:
+      - Tablica sama sortuje elementy
+      - Lista nie może mieć 500 elementów
+      - Tablica przechowuje tylko liczby parzyste
+    explanation: Położenie w tablicy oblicza się z numeru. W liście trzeba przejść po kolei przez 499 dowiązań.
+
+  - id: data-structures-09
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      d = {}
+      for c in 'ananas':
+        d[c] = d.get(c, 0) + 1
+      print(d['a'])
+      ```
+    answer: '3'
+    wrong:
+      - '2'
+      - '6'
+      - '1'
+    explanation: Słownik liczy wystąpienia każdej litery. Litera a jest w tym słowie trzy razy.
+
+  - id: data-structures-10
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      t = [3, 5, 3, 7, 5]
+      print(len(set(t)))
+      ```
+    answer: '3'
+    wrong:
+      - '5'
+      - '2'
+      - '4'
+    explanation: Zbiór przechowuje każdą wartość raz, więc zostają 3, 5 i 7.
+
+  - id: data-structures-11
+    level: 3
+    question: Program 100 000 razy usuwa pierwszy element listy przez t.pop(0) i działa bardzo wolno. Dlaczego?
+    answer: Za każdym razem przesuwa resztę listy
+    wrong:
+      - Za każdym razem sortuje całą listę
+      - Funkcja pop działa tylko na końcu listy
+      - Usunięte elementy zostają w pamięci na zawsze
+    explanation: Każde usunięcie kosztuje tyle kroków, ile zostało elementów. Kolejka deque robi to w stałym czasie.
+
+  - id: data-structures-12
+    level: 3
+    question: Masz dwa puste stosy. Na pierwszy kładziesz 1, 2, 3, a potem przekładasz wszystko po kolei na drugi. Zdejmujesz jeden element z drugiego. Co dostaniesz?
+    answer: '1'
+    wrong:
+      - '3'
+      - '2'
+      - '6'
+    explanation: Przełożenie odwraca kolejność, więc na wierzchu jest najstarszy element. Tak z dwóch stosów powstaje kolejka.
+
+  - id: data-structures-13
+    level: 2
+    question: Do pustego drzewa poszukiwań wstawiasz 8, 3, 10, 1, 6 (mniejsze na lewo, większe na prawo). Z iloma liczbami porównasz szukaną 6, licząc ją samą?
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '5'
+    explanation: Sprawdzasz 8, potem 3 po lewej, a potem 6 po prawej od trójki.
+
+  - id: data-structures-14
+    level: 3
+    question: Do pustego drzewa poszukiwań wstawiasz kolejno liczby 1, 2, 3, ..., 1000. Co się stanie z wyszukiwaniem?
+    answer: Będzie wolne jak w zwykłej liście
+    wrong:
+      - Będzie najszybsze, bo dane są posortowane
+      - Nie zadziała, bo drzewo nie przyjmie tylu liczb
+      - Będzie trwało około 10 porównań dla każdej liczby
+    explanation: Każda liczba trafia na prawo od poprzedniej, więc drzewo to jeden długi łańcuch. Około 10 porównań daje drzewo wyważone.
+
+  - id: data-structures-15
+    level: 1
+    question: Mapa połączeń kolejowych to graf. Co jest w nim krawędzią?
+    answer: połączenie dwóch stacji
+    wrong:
+      - każda stacja
+      - cała trasa z przesiadkami
+      - liczba pasażerów
+    explanation: Stacje to wierzchołki, a krawędzie łączą te, między którymi jedzie pociąg bez przesiadki.
+
+  - id: data-structures-16
+    level: 2
+    question: Portal ma milion osób, a każda zna średnio 200 innych. Jak zapisać znajomości, żeby nie marnować pamięci?
+    answer: przy każdej osobie lista jej znajomych
+    wrong:
+      - tabela milion na milion z zerami i jedynkami
+      - jedna długa lista imion bez powiązań
+      - osobna tabela dla każdej pary osób
+    explanation: Tabela miałaby bilion pól, prawie samych zer. Lista sąsiedztwa przechowuje tylko istniejące znajomości.
+
+  - id: data-structures-17
+    level: 2
+    question: Szukasz połączenia z najmniejszą liczbą przesiadek. Która metoda najpierw znajdzie właśnie takie?
+    answer: przeszukiwanie grafu wszerz
+    wrong:
+      - przeszukiwanie grafu w głąb
+      - sortowanie nazw stacji
+      - losowy wybór kolejnych stacji
+    explanation: Wszerz najpierw sprawdza się stacje osiągalne w 1 kroku, potem w 2. W głąb można trafić na trasę okrężną.
+
+  - id: data-structures-18
+    level: 3
+    question: 'Graf ma krawędzie A-B, A-C, B-D, C-D, D-E. Przeszukujesz go w głąb od A, a sąsiadów wybierasz alfabetycznie. Ułóż wierzchołki w kolejności odwiedzania.'
+    order:
+      - 'A'
+      - 'B'
+      - 'D'
+      - 'C'
+      - 'E'
+    explanation: 'Z D idziemy najpierw do C, bo jest wcześniej w alfabecie niż E. Kolejność A, B, C, D, E daje przeszukiwanie wszerz.'
+
+  - id: data-structures-26
+    level: 3
+    question: 'Przeszukiwanie wszerz znajduje w sieci dróg trasę z najmniejszą liczbą odcinków. Kiedy na pewno będzie ona też najkrótsza w kilometrach?'
+    answer: 'gdy wszystkie odcinki są równe'
+    wrong:
+      - 'gdy każdy odcinek ma inną długość'
+      - 'gdy odcinków jest więcej niż miast'
+      - 'gdy z każdego miasta wychodzą dwie drogi'
+    explanation: 'Przy równych odcinkach mniej odcinków to mniej kilometrów. W innym przypadku trzeba uwzględnić długości, np. algorytmem Dijkstry.'
+
+  - id: data-structures-20
+    level: 2
+    question: Kurs B wymaga kursu A, kurs C wymaga A, a kurs D wymaga B i C. Która kolejność jest możliwa?
+    answer: A, C, B, D
+    wrong:
+      - A, B, D, C
+      - B, A, C, D
+      - A, D, B, C
+    explanation: Każdy kurs musi być po tych, których wymaga. B i C można zamienić miejscami.
+
+  - id: data-structures-21
+    level: 3
+    question: W grupie jest 5 osób. Czy każda może mieć w tej grupie dokładnie 3 znajomych? Znajomość działa w obie strony.
+    answer: Nie, bo suma 15 jest nieparzysta
+    wrong:
+      - Tak, wystarczy 8 znajomości
+      - Nie, bo osób jest za mało na 3 znajomych
+      - Tak, wystarczy 15 znajomości
+    explanation: Każda znajomość liczy się u dwóch osób, więc suma liczb znajomych musi być parzysta.
+
+  - id: data-structures-28
+    level: 2
+    question: 'Odwiedzasz to drzewo tak: najpierw sam wierzchołek, potem lewa gałąź, na końcu prawa gałąź. Tę samą zasadę stosujesz w każdej gałęzi. Ułóż liczby w kolejności odwiedzania.'
+    figure:
+      alt: 'Drzewo binarne: korzeń 8, jego dzieci to 3 i 10, a dzieci trójki to 1 i 6'
+      box: [0.4, 0.6, 8.4, 5.4]
+      ratio: 0.5
+      draw:
+        - { line: [[1, 1], [2.5, 3], [5, 5], [7.5, 3]] }
+        - { line: [[2.5, 3], [4, 1]] }
+        - { text: [5, 5], is: '8' }
+        - { text: [2.5, 3], is: '3' }
+        - { text: [7.5, 3], is: '10' }
+        - { text: [1, 1], is: '1' }
+        - { text: [4, 1], is: '6' }
+    order:
+      - '8'
+      - '3'
+      - '1'
+      - '6'
+      - '10'
+    explanation: 'Całą lewą gałąź kończysz przed wejściem w prawą, więc 10 jest ostatnie. Gdyby wierzchołek był między gałęziami, liczby wyszłyby rosnąco.'
+
+  - id: data-structures-23
+    level: 2
+    question: 'W tym drzewie poszukiwań mniejsze liczby idą w lewo, a większe w prawo. Gdzie trafi nowa liczba 7?'
+    figure:
+      alt: 'Drzewo poszukiwań. Korzeń 8, pod nim 3 i 10. Pod liczbą 3 są 1 i 6. Pod liczbą 10 po prawej jest 14'
+      box: [0, 0.4, 10, 5.6]
+      draw:
+        - { line: [[4.57, 4.66], [2.93, 3.34]] }
+        - { line: [[5.43, 4.66], [7.07, 3.34]] }
+        - { line: [[2.2, 2.54], [1.5, 1.46]] }
+        - { line: [[2.8, 2.54], [3.5, 1.46]] }
+        - { line: [[7.8, 2.54], [8.5, 1.46]] }
+        - { circle: [5, 5, 0.55] }
+        - { text: [5, 5], is: '8' }
+        - { circle: [2.5, 3, 0.55] }
+        - { text: [2.5, 3], is: '3' }
+        - { circle: [7.5, 3, 0.55] }
+        - { text: [7.5, 3], is: '10' }
+        - { circle: [1.2, 1, 0.55] }
+        - { text: [1.2, 1], is: '1' }
+        - { circle: [3.8, 1, 0.55] }
+        - { text: [3.8, 1], is: '6' }
+        - { circle: [8.8, 1, 0.55] }
+        - { text: [8.8, 1], is: '14' }
+    answer: 'pod 6, po prawej'
+    wrong: ['pod 6, po lewej', 'pod 10, po lewej', 'pod 1, po prawej']
+    explanation: '7 jest mniejsze od 8, większe od 3 i większe od 6. Pod 10 po lewej jest wolne miejsce, ale tam trafiają tylko liczby większe od 8.'
+
+  - id: data-structures-24
+    level: 3
+    question: 'Przeszukujesz graf wszerz, zaczynając od A. Sąsiadów każdego wierzchołka bierzesz alfabetycznie. Ułóż wierzchołki w kolejności odwiedzania.'
+    figure:
+      alt: 'Graf z krawędziami: A i B, A i C, B i E, C i D, D i E, D i F'
+      box: [0, 0.4, 10, 5.6]
+      draw:
+        - { line: [[1.44, 3.34], [3.16, 4.66]] }
+        - { line: [[1.44, 2.66], [3.16, 1.34]] }
+        - { line: [[4.15, 5], [5.65, 5]] }
+        - { line: [[4.15, 1], [5.65, 1]] }
+        - { line: [[6.2, 1.55], [6.2, 4.45]] }
+        - { line: [[6.75, 1], [8.35, 1]] }
+        - { circle: [1, 3, 0.55] }
+        - { text: [1, 3], is: A }
+        - { circle: [3.6, 5, 0.55] }
+        - { text: [3.6, 5], is: B }
+        - { circle: [3.6, 1, 0.55] }
+        - { text: [3.6, 1], is: C }
+        - { circle: [6.2, 5, 0.55] }
+        - { text: [6.2, 5], is: E }
+        - { circle: [6.2, 1, 0.55] }
+        - { text: [6.2, 1], is: D }
+        - { circle: [8.9, 1, 0.55] }
+        - { text: [8.9, 1], is: F }
+    order:
+      - 'A'
+      - 'B'
+      - 'C'
+      - 'E'
+      - 'D'
+      - 'F'
+    explanation: 'Po A idą jego sąsiedzi B i C, potem sąsiad B, czyli E, i sąsiad C, czyli D. Kolejność A, B, E, D, C, F to przeszukiwanie w głąb.'
+
+  - id: data-structures-25
+    level: 2
+    question: 'W elemencie T ustawiasz dowiązanie na M. Potem idziesz po liście od początku. Jakie elementy odwiedzisz?'
+    figure:
+      alt: 'Lista jednokierunkowa. Strzałka z napisem początek wskazuje K. Z K prowadzi strzałka do T, z T do B, a z B do M'
+      box: [0, 0, 10.2, 2.6]
+      draw:
+        - { line: [[0.45, 0], [1.95, 0], [1.95, 1], [0.45, 1], [0.45, 0]] }
+        - { text: [1.2, 0.5], is: K }
+        - { line: [[3.05, 0], [4.55, 0], [4.55, 1], [3.05, 1], [3.05, 0]] }
+        - { text: [3.8, 0.5], is: T }
+        - { line: [[5.65, 0], [7.15, 0], [7.15, 1], [5.65, 1], [5.65, 0]] }
+        - { text: [6.4, 0.5], is: B }
+        - { line: [[8.25, 0], [9.75, 0], [9.75, 1], [8.25, 1], [8.25, 0]] }
+        - { text: [9, 0.5], is: M }
+        - { line: [[1.95, 0.5], [3.02, 0.5]], arrow: true }
+        - { line: [[4.55, 0.5], [5.62, 0.5]], arrow: true }
+        - { line: [[7.15, 0.5], [8.22, 0.5]], arrow: true }
+        - { text: [1.2, 2.3], is: początek }
+        - { line: [[1.2, 1.95], [1.2, 1.04]], arrow: true }
+    answer: 'K, T, M'
+    wrong: ['K, T, B, M', 'T, M', 'K, T, M, B']
+    explanation: 'Z T przechodzisz teraz prosto do M. Element B nadal wskazuje na M, ale nic już nie prowadzi do B.'
+
+  - id: data-structures-27
+    level: 3
+    question: 'W liście jednokierunkowej każdy element ma pole nast z dowiązaniem do następnego. Wstaw liczbę 5 zaraz za elementem a. Ułóż program.'
+    code: true
+    order:
+      - 'n = Element(5)'
+      - 'n.nast = a.nast'
+      - 'a.nast = n'
+    explanation: 'Nowy element najpierw przejmuje dowiązanie do reszty listy. Gdyby najpierw zmienić a.nast, reszta listy by przepadła.'
+
+  - id: data-structures-29
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      a, b = 'adaba', 'abbad'
+      w = 0
+      for x in set(a):
+        w += min(a.count(x),
+                 b.count(x))
+      print(w)
+      ```
+    answer: '4'
+    wrong: ['3', '5', '10']
+    explanation: 'Program liczy wspólne wystąpienia liter: a po 3 i 2, więc 2, b po 1 i 2, więc 1, d po 1. Razem 4.'
+
+  - id: data-structures-30
+    level: 2
+    material: &firma
+      text: 'Lista podaje numer szefa każdego pracownika firmy. Pracownik 1 to prezes i nie ma szefa. Szefem 2 jest 1, szefem 3 jest 1, szefem 4 jest 2, szefem 5 jest 2, a szefem 6 jest 4.'
+    question: 'Ilu pracowników nie jest niczyim szefem?'
+    answer: '3'
+    wrong: ['2', '4', '5']
+    explanation: 'Na liście szefów są tylko 1, 2 i 4. Zostają pracownicy 3, 5 i 6, czyli liście drzewa.'
+
+  - id: data-structures-31
+    level: 2
+    material: *firma
+    question: 'Ilu przełożonych ma pracownik 6, jeśli liczysz też szefów jego szefa?'
+    answer: '3'
+    wrong: ['1', '2', '4']
+    explanation: 'Idziemy w górę drzewa: 6, potem 4, 2 i 1. Przełożeni to 4, 2 i 1.'
+
+  - id: data-structures-32
+    level: 3
+    material: *firma
+    question: 'Program liczy przełożonych jednym przejściem: d[i] = d[szef[i]] + 1 dla i od 2 do n. Dlaczego wynik jest poprawny?'
+    answer: 'szef ma zawsze mniejszy numer niż podwładny'
+    wrong: ['każdy szef ma dokładnie dwóch podwładnych', 'lista szefów jest posortowana malejąco', 'numer pracownika to liczba jego podwładnych']
+    explanation: 'Gdy program dochodzi do i, wartość d dla jego szefa jest już policzona. Tak działa programowanie dynamiczne.'
+
+generators:
+  - id: data-structures-complete-graph
+    params: {n: [5, 30]}
+    compute: {m: n - 1, w: n*(n - 1)/2}
+    question: 'W sieci każdy komputer łączy się osobnym kablem z każdym innym. Liczba komputerów: <n>. Ile potrzeba kabli?'
+    answer: w
+    wrong: [n*(n - 1), n*(n + 1)/2, n*n, 2*n, w - 1]
+    option: <value>
+    explanation: 'Z każdego komputera wychodzi tyle kabli: <m>. Każdy kabel liczymy dwa razy, więc <n> · <m> : 2 = <w>.'
+
+  - id: data-structures-degree-sum
+    params: {a: [2, 6], b: [1, 6], k: [2, 8]}
+    compute: {n: 2*k, s: 2*k*(a + b), d: a + b, w: k*(a + b)}
+    question: 'Graf ma tyle wierzchołków: <n>. Z każdego wychodzi tyle krawędzi: <d>. Ile krawędzi ma graf, jeśli między dwoma wierzchołkami może być ich kilka?'
+    answer: w
+    wrong: [s, n + d, w + n, w - 1, w + 1]
+    option: <value>
+    explanation: 'Suma po wierzchołkach to <n> · <d> = <s>. Każda krawędź ma dwa końce, więc jest ich <w>.'
+
+  - id: data-structures-queue-wait
+    params: {a: [10, 60], d: [4, 15], t: [2, 6]}
+    compute: {b: a + d, m: d, w: d*t}
+    question: 'Właśnie podchodzi do okienka osoba z numerem <a>. Masz numer <b>, a obsługa jednej osoby trwa <t> min. Ile minut poczekasz?'
+    answer: w
+    wrong: [(d + 1)*t, (d - 1)*t, d + t, b*t, w + 1]
+    option: <value>
+    explanation: 'Przed tobą obsłużone będą numery od <a> włącznie, czyli tyle osób: <m>. Czekasz <m> · <t> = <w> min.'
+
+  - id: data-structures-shortest
+    params: {a: [1, 5], b: [1, 4], c: [1, 5], k: [1, 4], j: [1, 4]}
+    compute: {p: a + b + k, q: b + c + j, w: a + b + c, u: p + c, v: a + q}
+    question: 'Liczby to długości dróg w km. Jaką długość ma najkrótsza droga z A do D?'
+    figure:
+      alt: 'Graf z długościami dróg: A i B <p>, A i C <a>, C i B <b>, B i D <c>, C i D <q>'
+      box: [0, 0, 10, 6]
+      draw:
+        - { line: [[1.48, 3.27], [4.52, 4.93]] }
+        - { text: [2.8, 4.47], is: '<p>' }
+        - { line: [[5.48, 4.93], [8.52, 3.27]] }
+        - { text: [7.2, 4.47], is: '<c>' }
+        - { line: [[1.48, 2.73], [4.52, 1.07]] }
+        - { text: [2.8, 1.53], is: '<a>' }
+        - { line: [[5.48, 1.07], [8.52, 2.73]] }
+        - { text: [7.2, 1.53], is: '<q>' }
+        - { line: [[5, 1.35], [5, 4.65]] }
+        - { text: [5.42, 3], is: '<b>' }
+        - { circle: [1, 3, 0.55] }
+        - { text: [1, 3], is: A }
+        - { circle: [5, 5.2, 0.55] }
+        - { text: [5, 5.2], is: B }
+        - { circle: [5, 0.8, 0.55] }
+        - { text: [5, 0.8], is: C }
+        - { circle: [9, 3, 0.55] }
+        - { text: [9, 3], is: D }
+    answer: w
+    wrong: [p + c, a + q, p + b + q, a + c, w - 1, w + 5]
+    option: '<value>'
+    explanation: 'Droga A, C, B, D ma <a> + <b> + <c> = <w>. Przez samo B wychodzi <u>, a przez samo C <v>, choć obie mają mniej odcinków.'

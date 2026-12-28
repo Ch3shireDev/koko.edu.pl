@@ -1,0 +1,424 @@
+title: Stereometria
+description: Kąty w bryłach, objętości i pola.
+icon: 🧊
+requires: [trigonometry, areas]
+
+examples:
+  - title: Objętość ostrosłupa
+    for: [solid-geometry-19, solid-geometry-pyramid-slant-height, solid-geometry-slant-height-figure]
+    problem: 'Ostrosłup prawidłowy czworokątny ma krawędź podstawy 6 cm, a wysokość ściany bocznej 5 cm. Oblicz jego objętość.'
+    steps:
+      - 'Wysokość ostrosłupa, połowa krawędzi podstawy i wysokość ściany tworzą trójkąt prostokątny.'
+      - '$H = \sqrt{5^2 - 3^2} = 4$ cm'
+      - '$V = \frac{1}{3} \cdot 6^2 \cdot 4 = 48$ cm³'
+    try:
+      problem: 'Ostrosłup prawidłowy czworokątny ma krawędź podstawy 10 cm, a wysokość ściany bocznej 13 cm. Oblicz jego objętość.'
+      steps:
+        - '$H = \sqrt{13^2 - 5^2} = 12$ cm'
+        - '$V = \frac{1}{3} \cdot 10^2 \cdot 12 = \boxed{?}$'
+      answer: '400 cm³'
+      wrong: ['1200 cm³', '520 cm³', '800 cm³']
+      explanation: 'Wynik 1200 to objętość graniastosłupa. Ostrosłup ma trzecią część.'
+
+  - title: Pole powierzchni stożka
+    for: [solid-geometry-04, solid-geometry-16]
+    problem: 'Stożek ma promień podstawy 3 cm i tworzącą 5 cm. Oblicz jego pole powierzchni całkowitej.'
+    steps:
+      - 'Podstawa to koło: $\pi r^2 = 9\pi$ cm².'
+      - 'Powierzchnia boczna: $\pi r l = \pi \cdot 3 \cdot 5 = 15\pi$ cm².'
+      - 'Razem: $9\pi + 15\pi = 24\pi$ cm².'
+    try:
+      problem: 'Stożek ma promień podstawy 5 cm i tworzącą 13 cm. Oblicz jego pole powierzchni całkowitej.'
+      steps:
+        - 'Podstawa: $25\pi$ cm², powierzchnia boczna: $65\pi$ cm².'
+        - 'Razem: $\boxed{?}$'
+      answer: '$90\pi$ cm²'
+      wrong: ['$65\pi$ cm²', '$100\pi$ cm²', '$115\pi$ cm²']
+      explanation: 'Dodajemy jedną podstawę, bo stożek ma tylko jedną.'
+
+tasks:
+  - id: solid-geometry-01
+    level: 1
+    question: 'Sześcian ma krawędź 3 cm. Jaką długość ma jego przekątna?'
+    answer: '$3\sqrt{3}$ cm'
+    wrong:
+      - '$3\sqrt{2}$ cm'
+      - '$9$ cm'
+      - '$6\sqrt{3}$ cm'
+    explanation: 'Przekątna sześcianu to $a\sqrt{3}$. Długość $3\sqrt{2}$ ma przekątna ściany.'
+
+  - id: solid-geometry-02
+    level: 1
+    question: 'Kula ma promień 6 cm. Jaką ma objętość?'
+    answer: '$288\pi$ cm³'
+    wrong:
+      - '$144\pi$ cm³'
+      - '$216\pi$ cm³'
+      - '$72\pi$ cm³'
+    explanation: '$V = \frac{4}{3}\pi r^3 = \frac{4}{3} \cdot 216\pi = 288\pi$. Liczba $144\pi$ to pole powierzchni w cm².'
+
+  - id: solid-geometry-03
+    level: 1
+    question: 'Prostopadłościan ma krawędzie 3, 4 i 12. Jaką długość ma jego przekątna?'
+    answer: '$13$'
+    wrong:
+      - '$19$'
+      - '$5$'
+      - '$4\sqrt{10}$'
+    explanation: '$\sqrt{3^2 + 4^2 + 12^2} = \sqrt{169} = 13$.'
+
+  - id: solid-geometry-04
+    level: 1
+    question: 'Stożek ma promień podstawy 6 cm i tworzącą 10 cm. Jakie jest jego pole powierzchni bocznej?'
+    answer: '$60\pi$ cm²'
+    wrong:
+      - '$96\pi$ cm²'
+      - '$120\pi$ cm²'
+      - '$48\pi$ cm²'
+    explanation: '$\pi r l = 6 \cdot 10 \cdot \pi = 60\pi$. Liczba $96\pi$ zawiera też podstawę.'
+
+  - id: solid-geometry-05
+    level: 1
+    question: 'Ostrosłup prawidłowy czworokątny ma podstawę $ABCD$, wierzchołek $S$ i środek podstawy $O$. Który kąt jest kątem nachylenia krawędzi $SA$ do podstawy?'
+    answer: '$\sphericalangle SAO$'
+    wrong:
+      - '$\sphericalangle SAB$'
+      - '$\sphericalangle ASO$'
+      - '$\sphericalangle ASC$'
+    explanation: 'Kąt prostej z płaszczyzną to kąt z jej rzutem. Rzutem krawędzi $SA$ na podstawę jest odcinek $AO$.'
+
+  - id: solid-geometry-06
+    level: 2
+    question: 'Prostopadłościan ma podstawę $ABCD$, a nad nią krawędzie boczne $AE$, $BF$, $CG$ i $DH$. Która krawędź jest skośna do $AB$, czyli ani równoległa, ani jej nie przecina?'
+    answer: '$CG$'
+    wrong:
+      - '$CD$'
+      - '$BF$'
+      - '$AE$'
+    explanation: '$CD$ jest równoległa do $AB$, a $BF$ i $AE$ mają z nią wspólny punkt. $CG$ jest prostopadła do $AB$, choć jej nie przecina.'
+
+  - id: solid-geometry-07
+    level: 2
+    question: 'Dwa podobne posążki mają objętości 27 cm³ i 64 cm³. Jaki jest stosunek ich wysokości?'
+    answer: '$3 : 4$'
+    wrong:
+      - '$9 : 16$'
+      - '$27 : 64$'
+      - '$1 : 37$'
+    explanation: 'Stosunek objętości to sześcian skali, więc skala to $\sqrt[3]{27} : \sqrt[3]{64} = 3 : 4$.'
+
+  - id: solid-geometry-08
+    level: 2
+    question: 'Przekrój osiowy walca jest kwadratem o boku 8 cm. Jaką objętość ma walec?'
+    answer: '$128\pi$ cm³'
+    wrong:
+      - '$512\pi$ cm³'
+      - '$64\pi$ cm³'
+      - '$256\pi$ cm³'
+    explanation: 'Bok kwadratu to średnica i wysokość, więc $r = 4$ i $H = 8$: $V = 16 \cdot 8\pi = 128\pi$.'
+
+  - id: solid-geometry-09
+    level: 2
+    question: 'Tworząca stożka jest nachylona do podstawy pod kątem $45°$, a promień podstawy ma 4 cm. Jaką wysokość ma stożek?'
+    answer: '4 cm'
+    wrong:
+      - '$4\sqrt{2}$ cm'
+      - '8 cm'
+      - '$4\sqrt{3}$ cm'
+    explanation: '$\frac{H}{r} = \text{tg}\,45° = 1$, więc $H = r = 4$ cm. Długość $4\sqrt{2}$ ma tworząca.'
+
+  - id: solid-geometry-10
+    level: 2
+    question: 'Graniastosłup prosty ma wysokość 10, a jego podstawą jest trójkąt równoboczny o boku 4. Jaką ma objętość?'
+    answer: '$40\sqrt{3}$'
+    wrong:
+      - '$80\sqrt{3}$'
+      - '$160$'
+      - '$\frac{40\sqrt{3}}{3}$'
+    explanation: 'Pole podstawy to $\frac{16\sqrt{3}}{4} = 4\sqrt{3}$, a objętość $4\sqrt{3} \cdot 10 = 40\sqrt{3}$.'
+
+  - id: solid-geometry-11
+    level: 2
+    question: 'Do walca z wodą o promieniu 10 cm wrzucono kamień, który cały zatonął. Poziom wody podniósł się o 2 cm. Jaką objętość ma kamień?'
+    answer: '$200\pi$ cm³'
+    wrong:
+      - '$400\pi$ cm³'
+      - '$40\pi$ cm³'
+      - '$20\pi$ cm³'
+    explanation: 'Kamień wypiera tyle wody, ile sam zajmuje: $\pi \cdot 10^2 \cdot 2 = 200\pi$ cm³.'
+
+  - id: solid-geometry-12
+    level: 2
+    question: 'Walec ma promień 3 cm i wysokość 5 cm. Jakie ma pole powierzchni całkowitej?'
+    answer: '$48\pi$ cm²'
+    wrong:
+      - '$45\pi$ cm²'
+      - '$39\pi$ cm²'
+      - '$30\pi$ cm²'
+    explanation: 'Dwie podstawy to $18\pi$, a powierzchnia boczna $2\pi \cdot 3 \cdot 5 = 30\pi$. Liczba $45\pi$ to objętość w cm³.'
+
+  - id: solid-geometry-13
+    level: 2
+    question: 'W ostrosłupie prawidłowym czworokątnym wszystkie krawędzie mają długość 6. Pod jakim kątem krawędź boczna jest nachylona do podstawy?'
+    answer: '$45°$'
+    wrong:
+      - '$60°$'
+      - '$30°$'
+      - '$90°$'
+    explanation: 'Rzut krawędzi to połowa przekątnej podstawy: $\cos\alpha = \frac{3\sqrt{2}}{6} = \frac{\sqrt{2}}{2}$. Kąt $60°$ tworzy ona z krawędzią podstawy.'
+
+  - id: solid-geometry-14
+    level: 2
+    question: 'Kula jest wpisana w sześcian o krawędzi 6 cm. Jakie jest pole powierzchni kuli?'
+    answer: '$36\pi$ cm²'
+    wrong:
+      - '$144\pi$ cm²'
+      - '$9\pi$ cm²'
+      - '$72\pi$ cm²'
+    explanation: 'Krawędź sześcianu to średnica kuli, więc $r = 3$ cm i $P = 4\pi \cdot 3^2 = 36\pi$ cm².'
+
+  - id: solid-geometry-15
+    level: 2
+    question: 'Promień walca zwiększono 2 razy, a wysokość zmniejszono 2 razy. Co stało się z objętością?'
+    answer: 'wzrosła 2 razy'
+    wrong:
+      - 'wzrosła 4 razy'
+      - 'nie zmieniła się'
+      - 'zmalała 2 razy'
+    explanation: 'Promień jest w kwadracie, więc objętość rośnie $2^2 = 4$ razy, a potem maleje 2 razy.'
+
+  - id: solid-geometry-16
+    level: 3
+    question: 'Przekrój osiowy stożka jest trójkątem równobocznym o boku 6 cm. Jaką objętość ma stożek?'
+    answer: '$9\sqrt{3}\pi$ cm³'
+    wrong:
+      - '$27\sqrt{3}\pi$ cm³'
+      - '$36\sqrt{3}\pi$ cm³'
+      - '$18\sqrt{3}\pi$ cm³'
+    explanation: '$r = 3$, a $H = \frac{6\sqrt{3}}{2} = 3\sqrt{3}$, więc $V = \frac{1}{3} \cdot 9 \cdot 3\sqrt{3}\pi = 9\sqrt{3}\pi$.'
+
+  - id: solid-geometry-17
+    level: 3
+    question: 'Jaki jest tangens kąta między przekątną sześcianu a jego podstawą?'
+    answer: '$\frac{\sqrt{2}}{2}$'
+    wrong:
+      - '$1$'
+      - '$\frac{\sqrt{3}}{3}$'
+      - '$\sqrt{2}$'
+    explanation: 'Rzutem przekątnej jest przekątna podstawy $a\sqrt{2}$, a wysokość to $a$: $\frac{a}{a\sqrt{2}} = \frac{\sqrt{2}}{2}$. Liczba $\frac{\sqrt{3}}{3}$ to sinus.'
+
+  - id: solid-geometry-18
+    level: 3
+    question: 'Metalową kulę o promieniu 3 cm przetopiono na walec o promieniu 3 cm. Jaką wysokość ma walec?'
+    answer: '4 cm'
+    wrong:
+      - '3 cm'
+      - '12 cm'
+      - '6 cm'
+    explanation: 'Objętość kuli to $\frac{4}{3} \cdot 27\pi = 36\pi$ cm³, więc $9\pi H = 36\pi$ i $H = 4$ cm.'
+
+  - id: solid-geometry-19
+    level: 3
+    question: 'Ostrosłup prawidłowy czworokątny ma krawędź podstawy 6, a jego ściana boczna jest nachylona do podstawy pod kątem $60°$. Jaką ma wysokość?'
+    answer: '$3\sqrt{3}$'
+    wrong:
+      - '$6\sqrt{3}$'
+      - '$3\sqrt{6}$'
+      - '$\sqrt{3}$'
+    explanation: 'Kąt leży między wysokością ściany a połową krawędzi podstawy: $H = 3 \cdot \text{tg}\,60° = 3\sqrt{3}$. Wynik $3\sqrt{6}$ dotyczy nachylenia krawędzi bocznej.'
+
+  - id: solid-geometry-20
+    level: 3
+    question: 'Przekątna graniastosłupa prawidłowego czworokątnego ma długość 12 i tworzy z podstawą kąt $30°$. Jaką długość ma krawędź podstawy?'
+    answer: '$3\sqrt{6}$'
+    wrong:
+      - '$6\sqrt{3}$'
+      - '$3\sqrt{3}$'
+      - '$6$'
+    explanation: 'Przekątna podstawy to $12 \cdot \cos 30° = 6\sqrt{3}$, a krawędź to $\frac{6\sqrt{3}}{\sqrt{2}} = 3\sqrt{6}$.'
+
+  - id: solid-geometry-21
+    level: 1
+    question: 'Pod jakim kątem przekątna $AG$ prostopadłościanu jest nachylona do podstawy $ABCD$?'
+    figure:
+      alt: 'Prostopadłościan o dolnej podstawie ABCD i górnej EFGH. Krawędzie boczne to AE, BF, CG i DH. Narysowano przekątne AG i AC'
+      box: [-2.4, -0.7, 7.7, 7.9]
+      draw:
+        - { line: [[0, 0], [3.5, 0], [3.5, 6], [0, 6], [0, 0]] }
+        - { line: [[3.5, 0], [5.3, 1.4], [5.3, 7.4], [3.5, 6]] }
+        - { line: [[0, 6], [1.8, 7.4], [5.3, 7.4]] }
+        - { line: [[0, 0], [1.8, 1.4], [5.3, 1.4]], tone: muted, dash: true }
+        - { line: [[1.8, 1.4], [1.8, 7.4]], tone: muted, dash: true }
+        - { line: [[0, 0], [5.3, 1.4]], tone: accent, dash: true }
+        - { line: [[0, 0], [5.3, 7.4]], tone: accent }
+        - { text: [-0.35, -0.3], is: 'A' }
+        - { text: [3.8, -0.35], is: 'B' }
+        - { text: [5.75, 1.35], is: 'C' }
+        - { text: [2.15, 1.7], is: 'D' }
+        - { text: [-0.4, 6.1], is: 'E' }
+        - { text: [3.2, 6.35], is: 'F' }
+        - { text: [5.7, 7.6], is: 'G' }
+        - { text: [1.6, 7.8], is: 'H' }
+    answer: '$\angle GAC$'
+    wrong: ['$\angle GAB$', '$\angle AGC$', '$\angle GAD$']
+    explanation: 'Krawędź $GC$ jest prostopadła do podstawy, więc rzutem $AG$ na podstawę jest $AC$. Szukany kąt leży między nimi.'
+
+  - id: solid-geometry-22
+    level: 2
+    question: 'Ostrosłup prawidłowy ma podstawę $ABCD$ o środku $O$, a $M$ to środek $BC$. Pod jakim kątem ściana $BCS$ jest nachylona do podstawy?'
+    figure:
+      alt: 'Ostrosłup czworokątny o wierzchołku S. Narysowano wysokość SO, odcinek OM w podstawie i wysokość SM ściany bocznej BCS'
+      box: [-5.2, -1.6, 5.2, 5.6]
+      draw:
+        - { line: [[-4.35, -1.05], [1.65, -1.05], [4.35, 1.05], [0, 5], [-4.35, -1.05]] }
+        - { line: [[1.65, -1.05], [0, 5]] }
+        - { line: [[-4.35, -1.05], [-1.65, 1.05], [4.35, 1.05]], tone: muted, dash: true }
+        - { line: [[-1.65, 1.05], [0, 5]], tone: muted, dash: true }
+        - { line: [[0, 5], [0, 0], [3, 0]], tone: accent, dash: true }
+        - { line: [[3, 0], [0, 5]], tone: accent }
+        - { line: [[0, 0], [1.65, -1.05]], tone: muted, dash: true }
+        - { text: [-4.65, -1.3], is: 'A' }
+        - { text: [1.85, -1.45], is: 'B' }
+        - { text: [4.75, 1.05], is: 'C' }
+        - { text: [-2, 1.25], is: 'D' }
+        - { text: [0, 5.45], is: 'S' }
+        - { text: [-0.4, -0.1], is: 'O' }
+        - { text: [3.4, -0.45], is: 'M' }
+    answer: '$\angle SMO$'
+    wrong: ['$\angle SBO$', '$\angle SMB$', '$\angle MSO$']
+    explanation: 'Odcinki $SM$ i $OM$ są prostopadłe do $BC$, więc to między nimi mierzymy kąt ścian. Kąt $SBO$ to nachylenie krawędzi bocznej.'
+
+  - id: solid-geometry-23
+    level: 1
+    question: 'Sześcian ma objętość 64. Jaką długość ma jego przekątna?'
+    answer: '$4\sqrt{3}$'
+    wrong: ['$4\sqrt{2}$', '$8\sqrt{3}$', '$12$']
+    explanation: 'Krawędź: $\sqrt[3]{64} = 4$. Przekątna sześcianu to $a\sqrt{3} = 4\sqrt{3}$, a $4\sqrt{2}$ to przekątna ściany.'
+
+  - id: solid-geometry-24
+    level: 2
+    question: 'Stożek i walec mają równe wysokości, a promień stożka jest 3 razy większy od promienia walca. Ile razy objętość stożka jest większa?'
+    answer: '3 razy'
+    wrong: ['6 razy', '9 razy', '27 razy']
+    explanation: 'Pole podstawy stożka jest $3^2 = 9$ razy większe, ale stożek ma jeszcze czynnik $\frac{1}{3}$: $\frac{1}{3} \cdot 9 = 3$.'
+
+  - id: solid-geometry-25
+    level: 3
+    question: 'Tworząca stożka ma długość 6, a kąt rozwarcia ma 120°. Jaką objętość ma stożek?'
+    answer: '$27\pi$'
+    wrong: ['$9\pi$', '$54\pi$', '$81\pi$']
+    explanation: 'Kąt między wysokością a tworzącą ma 60°, więc $h = 3$ i $r = 3\sqrt{3}$. $V = \frac{1}{3}\pi \cdot 27 \cdot 3 = 27\pi$.'
+
+  - id: solid-geometry-26
+    level: 2
+    question: 'Dwa ostrosłupy są podobne. Mają objętości 27 i 216. Ile razy większe jest pole powierzchni większego?'
+    answer: '4 razy'
+    wrong: ['2 razy', '8 razy', '16 razy']
+    explanation: 'Stosunek objętości to $8 = 2^3$, więc skala to 2. Pola rosną z kwadratem skali: $2^2 = 4$.'
+
+  - id: solid-geometry-27
+    level: 3
+    question: 'Ostrosłup prawidłowy czworokątny ma przekątną podstawy $6\sqrt{3}$, a krawędź boczna jest nachylona do podstawy pod kątem $30°$. Jaką ma objętość?'
+    answer: '54'
+    wrong: ['108', '162', '$18\sqrt{3}$']
+    explanation: '$h = 3\sqrt{3} \cdot \text{tg}\,30° = 3$. Pole podstawy: $\frac{(6\sqrt{3})^2}{2} = 54$. $V = \frac{1}{3} \cdot 54 \cdot 3 = 54$.'
+
+  - id: solid-geometry-28
+    level: 2
+    question: 'Graniastosłup prawidłowy sześciokątny ma pole podstawy $24\sqrt{3}$ i wysokość 5. Jakie pole ma jedna ściana boczna?'
+    answer: '20'
+    wrong: ['30', '40', '120']
+    explanation: 'Sześciokąt to 6 trójkątów równobocznych: $6 \cdot \frac{a^2\sqrt{3}}{4} = 24\sqrt{3}$, więc $a = 4$. Ściana ma $4 \cdot 5 = 20$.'
+
+generators:
+  - id: solid-geometry-pyramid-slant-height
+    params: {}
+    variants:
+      - { p: '3', h: '4', l: '5' }
+      - { p: '4', h: '3', l: '5' }
+      - { p: '6', h: '8', l: '10' }
+      - { p: '8', h: '6', l: '10' }
+      - { p: '5', h: '12', l: '13' }
+      - { p: '12', h: '5', l: '13' }
+      - { p: '9', h: '12', l: '15' }
+      - { p: '12', h: '9', l: '15' }
+      - { p: '15', h: '8', l: '17' }
+      - { p: '8', h: '15', l: '17' }
+    compute: { a: 2*p, s: a*a, z: s*h, w: z/3 }
+    question: 'Ostrosłup prawidłowy czworokątny ma krawędź podstawy <a> cm, a wysokość ściany bocznej <l> cm. Jaką ma objętość?'
+    answer: w
+    wrong: [z, 2*w, w + s, a*l]
+    option: '<value> cm³'
+    explanation: 'Połowa krawędzi podstawy to $<p>$ cm, więc $H = \sqrt{<l>^2 - <p>^2} = <h>$ cm. Objętość: $\frac{1}{3} \cdot <s> \cdot <h> = <w>$ cm³.'
+
+  - id: solid-geometry-cone-volume
+    params: {}
+    variants:
+      - { r: '3', h: '4', l: '5' }
+      - { r: '4', h: '3', l: '5' }
+      - { r: '6', h: '8', l: '10' }
+      - { r: '8', h: '6', l: '10' }
+      - { r: '5', h: '12', l: '13' }
+      - { r: '12', h: '5', l: '13' }
+      - { r: '9', h: '12', l: '15' }
+      - { r: '12', h: '9', l: '15' }
+      - { r: '15', h: '8', l: '17' }
+      - { r: '8', h: '15', l: '17' }
+      - { r: '12', h: '16', l: '20' }
+      - { r: '15', h: '20', l: '25' }
+    compute: { rr: r*r, z: rr*h, w: z/3 }
+    question: 'Stożek ma promień podstawy $<r>$ cm i tworzącą $<l>$ cm. Jaką ma objętość?'
+    answer: w
+    wrong: [z, r*l, 2*w, w + rr]
+    option: '$<value>\pi$ cm³'
+    explanation: 'Z twierdzenia Pitagorasa $H = \sqrt{<l>^2 - <r>^2} = <h>$ cm. Objętość: $\frac{1}{3} \cdot <rr> \cdot <h>\pi = <w>\pi$ cm³.'
+
+  - id: solid-geometry-cylinder-volume-diameter
+    params: { r: [2, 9], h: [3, 12] }
+    compute: { d: 2*r, rr: r*r, w: rr*h }
+    question: 'Walec ma **średnicę** podstawy $<d>$ cm i wysokość $<h>$ cm. Jaką ma objętość?'
+    answer: w
+    wrong: [4*w, d*h, r*h, 2*w, w + rr]
+    option: '$<value>\pi$ cm³'
+    explanation: 'Promień to połowa średnicy, czyli $<r>$ cm. $V = <r>^2 \cdot <h>\pi = <w>\pi$ cm³.'
+
+  - id: solid-geometry-similar-volumes
+    params: { k: [2, 5], v: [2, 12] }
+    compute: { kk: k*k, kkk: kk*k, w: kkk*v }
+    question: 'Bryła ma objętość **<v> cm³**. Powiększono ją w skali **<k>**. Jaką ma teraz objętość?'
+    answer: w
+    wrong: [k*v, kk*v, 3*k*v, w + v, v + kkk]
+    option: '<value> cm³'
+    explanation: 'Każdy z trzech wymiarów rośnie $<k>$ razy, więc objętość rośnie $<k>^3 = <kkk>$ razy: $<kkk> \cdot <v> = <w>$ cm³.'
+
+  - id: solid-geometry-slant-height-figure
+    variants:
+      - { m: 3, h: 4, l: 5 }
+      - { m: 6, h: 8, l: 10 }
+      - { m: 5, h: 12, l: 13 }
+      - { m: 8, h: 15, l: 17 }
+      - { m: 9, h: 12, l: 15 }
+      - { m: 12, h: 16, l: 20 }
+      - { m: 10, h: 24, l: 26 }
+      - { m: 20, h: 21, l: 29 }
+      - { m: 15, h: 20, l: 25 }
+    params: { k: [1, 1] }
+    compute: { a: 2*m }
+    question: 'Ostrosłup prawidłowy czworokątny ma krawędź podstawy $<a>$. Jaką długość ma wysokość $x$ jego ściany bocznej?'
+    figure:
+      alt: 'Ostrosłup czworokątny o krawędzi podstawy <a> i wysokości <h>. Odcinek x łączy wierzchołek ze środkiem krawędzi podstawy'
+      box: [-1.9*m, -0.65*m, 1.9*m, h]
+      draw:
+        - { line: [[-1.45*m, -0.35*m], [0.55*m, -0.35*m], [1.45*m, 0.35*m], [0, h], [-1.45*m, -0.35*m]] }
+        - { line: [[0.55*m, -0.35*m], [0, h]] }
+        - { line: [[-1.45*m, -0.35*m], [-0.55*m, 0.35*m], [1.45*m, 0.35*m]], tone: muted, dash: true }
+        - { line: [[-0.55*m, 0.35*m], [0, h]], tone: muted, dash: true }
+        - { line: [[0, h], [0, 0], [-0.45*m, -0.35*m]], dash: true }
+        - { line: [[-0.45*m, -0.35*m], [0, h]], tone: accent }
+        - { text: [-0.45*m, -0.56*m], is: '<a>' }
+        - { text: [0.19*m, h*0.12], is: '<h>' }
+        - { text: [-0.5*m, h*0.05], is: 'x' }
+    answer: l
+    wrong: [m + h, a + h, l + 1, l - 1, 2*l]
+    option: '$<value>$'
+    explanation: 'Od środka podstawy do krawędzi jest połowa boku, czyli $<m>$. Zatem $x = \sqrt{<m>^2 + <h>^2} = <l>$.'

@@ -1,0 +1,317 @@
+title: Układ nerwowy i zmysły
+description: Mózg, odruchy, sen, używki, oko, ucho i pozostałe zmysły.
+icon: 🧠
+
+examples:
+  - title: Droga impulsu w odruchu
+    for: [nervous-senses-06, nervous-senses-26]
+    problem: Dotykasz gorącego garnka i natychmiast cofasz rękę. Jaką drogę pokonuje sygnał?
+    steps:
+      - Receptor w skórze palca wykrywa gorąco.
+      - Neuron czuciowy przekazuje sygnał do rdzenia kręgowego.
+      - Z rdzenia sygnał biegnie neuronem ruchowym do mięśnia ręki.
+      - Mięsień się kurczy i cofa rękę.
+    try:
+      problem: Lekarz uderza młoteczkiem poniżej kolana i noga się prostuje. Jaką drogę pokonuje sygnał w tym odruchu?
+      steps:
+        - Uderzenie pobudza receptor, a neuron czuciowy przekazuje sygnał do rdzenia kręgowego.
+        - 'Neuron ruchowy przekazuje sygnał z rdzenia do: $\boxed{?}$'
+      answer: mięśnia uda
+      wrong:
+        - skóry kolana
+        - kory mózgu
+        - stawu kolanowego
+      explanation: Odruch kończy się w mięśniu, który wykonuje ruch. Mózg nie musi brać udziału w tej decyzji.
+
+tasks:
+  - id: nervous-senses-01
+    level: 2
+    question: Po urazie głowy pacjent dobrze myśli i mówi, ale chwieje się i nie trafia palcem w nos. Co prawdopodobnie zostało uszkodzone?
+    answer: móżdżek
+    wrong:
+      - rdzeń kręgowy
+      - nerw wzrokowy
+      - pień mózgu
+    explanation: Móżdżek odpowiada za równowagę i precyzję ruchów. Uraz pnia mózgu zagraża oddychaniu i pracy serca.
+
+  - id: nervous-senses-02
+    level: 3
+    question: Uszkodzenie której części układu nerwowego najszybciej zatrzyma oddech?
+    answer: pnia mózgu
+    wrong:
+      - móżdżku
+      - nerwów ręki
+      - lędźwiowej części rdzenia
+    explanation: W pniu mózgu są ośrodki, które sterują oddychaniem i pracą serca.
+
+  - id: nervous-senses-03
+    level: 1
+    question: Co tworzy ośrodkowy układ nerwowy?
+    answer: mózgowie i rdzeń kręgowy
+    wrong:
+      - mózgowie i nerwy czaszkowe
+      - rdzeń kręgowy i nerwy rdzeniowe
+      - nerwy i receptory w narządach
+    explanation: Nerwy należą do układu obwodowego. Łączą one mózgowie i rdzeń z resztą ciała.
+
+  - id: nervous-senses-04
+    level: 1
+    question: Co jest odruchem bezwarunkowym?
+    answer: mruganie, gdy pyłek wpadnie do oka
+    wrong:
+      - hamowanie roweru na czerwonym świetle
+      - ślinienie się na myśl o cytrynie
+      - wiązanie butów bez patrzenia
+    explanation: Odruchy bezwarunkowe są wrodzone. Pozostałych reakcji trzeba się najpierw nauczyć.
+
+  - id: nervous-senses-05
+    level: 2
+    question: Pies zaczyna się ślinić, gdy tylko słyszy otwieranie szafki z karmą. Co to jest?
+    answer: odruch warunkowy
+    wrong:
+      - odruch bezwarunkowy
+      - reakcja wrodzona
+      - odruch kolanowy
+    explanation: Pies nauczył się, że po tym dźwięku jest jedzenie. Gdy karma przestanie się pojawiać, odruch z czasem zaniknie.
+
+  - id: nervous-senses-06
+    level: 3
+    question: Dotykasz gorącej blachy. Najpierw cofasz rękę, a dopiero potem czujesz ból. Dlaczego?
+    answer: O ruchu decyduje rdzeń, a sygnał do mózgu dociera później
+    wrong:
+      - O ruchu decyduje mózg, a ból powstaje dopiero w rdzeniu
+      - Receptory bólu w skórze włączają się z dużym opóźnieniem
+      - Ból powstaje dopiero wtedy, gdy kurczy się mięsień
+    explanation: Krótsza droga przez rdzeń przyspiesza reakcję. Ból uświadamiasz sobie dopiero, gdy sygnał dotrze do mózgu.
+
+  - id: nervous-senses-07
+    level: 2
+    question: Po wypadku z uszkodzeniem rdzenia w dolnej części pleców pacjent nie rusza nogami, ale rusza rękami. Dlaczego?
+    answer: Sygnały z mózgu nie docierają do nóg
+    wrong:
+      - Mózg przestał wysyłać sygnały do mięśni
+      - Ścięgna nóg oderwały się od kości
+      - Krew nie dopływa już do mięśni nóg
+    explanation: Nerwy rąk wychodzą z rdzenia powyżej urazu, więc działają. Dlatego rannego w kręgosłup nie wolno przenosić bez potrzeby.
+
+  - id: nervous-senses-08
+    level: 1
+    question: Jutro sprawdzian. Dlaczego warto się wyspać, zamiast uczyć się całą noc?
+    answer: Podczas snu mózg utrwala wiadomości
+    wrong:
+      - Podczas snu mózg całkowicie odpoczywa i nie działa
+      - Podczas snu mózg usuwa wiadomości z całego dnia
+      - Podczas snu mózg uczy się nowych rzeczy
+    explanation: We śnie mózg pracuje i porządkuje wspomnienia. Niewyspanie pogarsza też uwagę i nastrój.
+
+  - id: nervous-senses-09
+    level: 2
+    question: Dlaczego przed snem lepiej odłożyć telefon?
+    answer: Światło ekranu utrudnia zasypianie
+    wrong:
+      - Światło ekranu trwale uszkadza mózg
+      - Telefon zużywa tlen w sypialni
+      - Ekran powoduje krótsze sny
+    explanation: Jasne światło to dla mózgu sygnał, że trwa dzień. Dodatkowo filmy i wiadomości pobudzają.
+
+  - id: nervous-senses-10
+    level: 1
+    question: Przed występem mocno się stresujesz. Co pomoże od razu i bez szkody dla zdrowia?
+    answer: kilka powolnych, głębokich oddechów
+    wrong:
+      - napój energetyczny z kofeiną
+      - tabletka uspokajająca od koleżanki
+      - szybkie, płytkie oddychanie
+    explanation: Spokojny oddech zwalnia tętno. Kofeina nasila objawy stresu, a leki wolno brać tylko z zalecenia lekarza.
+
+  - id: nervous-senses-11
+    level: 2
+    question: Nastolatek pije codziennie kilka napojów energetycznych. Jakie objawy są najbardziej prawdopodobne?
+    answer: kołatanie serca i kłopoty ze snem
+    wrong:
+      - wolne tętno i ciągła senność
+      - obniżone ciśnienie i spokój
+      - lepszy sen i większy apetyt
+    explanation: Dużo kofeiny pobudza układ nerwowy, przyspiesza tętno i podnosi ciśnienie. Dlatego sprzedaż energetyków osobom do 18 lat jest zakazana.
+
+  - id: nervous-senses-12
+    level: 1
+    question: Kolega mówi, że e-papieros jest nieszkodliwy. Która odpowiedź jest prawdziwa?
+    answer: Może zawierać nikotynę, która uzależnia
+    wrong:
+      - Nie uzależnia, bo nie ma w nim dymu
+      - Szkodzi tylko temu, kto pali też papierosy
+      - Jest bezpieczny, jeśli pachnie owocami
+    explanation: Nikotyna uzależnia także bez dymu i szkodzi rozwijającemu się mózgowi. Zapach niczego tu nie zmienia.
+
+  - id: nervous-senses-13
+    level: 2
+    question: Dlaczego kierowca po alkoholu później naciska hamulec?
+    answer: Alkohol spowalnia pracę układu nerwowego
+    wrong:
+      - Alkohol pobudza rdzeń kręgowy do pracy
+      - Alkohol usztywnia stawy i ścięgna nogi
+      - Alkohol przyspiesza odruchy bezwarunkowe
+    explanation: Mózg wolniej odbiera sygnały i wolniej podejmuje decyzje, więc czas reakcji się wydłuża.
+
+  - id: nervous-senses-14
+    level: 1
+    question: Wychodzisz z ciemnego kina na słońce. Co dzieje się ze źrenicami?
+    answer: zwężają się i wpuszczają mniej światła
+    wrong:
+      - zwężają się i wpuszczają więcej światła
+      - rozszerzają się i wpuszczają mniej światła
+      - rozszerzają się i wpuszczają więcej światła
+    explanation: Tęczówka zmniejsza źrenicę i chroni siatkówkę przed zbyt silnym światłem.
+
+  - id: nervous-senses-28
+    level: 2
+    question: 'Dziadek dobrze widzi drzewa za oknem, ale gazetę musi odsuwać na wyciągnięcie ręki. Co zmieniło się w jego oku?'
+    answer: 'Soczewka stała się mniej elastyczna'
+    wrong:
+      - 'Gałka oczna bardzo się wydłużyła'
+      - 'Pręciki w siatkówce zanikły'
+      - 'Źrenica przestała się zwężać'
+    explanation: 'Do czytania z bliska soczewka musi się uwypuklić, a z wiekiem twardnieje. Pomagają okulary skupiające.'
+
+  - id: nervous-senses-16
+    level: 3
+    question: W oku krótkowidza gałka oczna jest zwykle zbyt długa. Gdzie powstaje ostry obraz odległych przedmiotów?
+    answer: przed siatkówką
+    wrong:
+      - za siatkówką
+      - przed soczewką
+      - na rogówce
+    explanation: Siatkówka leży za daleko, więc promienie skupiają się przed nią. Za siatkówką skupiałyby się w oku zbyt krótkim.
+
+  - id: nervous-senses-17
+    level: 3
+    question: Patrzysz na góry, a potem na książkę w dłoni. Co zmienia się w oku, żeby litery były ostre?
+    answer: Soczewka staje się bardziej wypukła
+    wrong:
+      - Soczewka staje się bardziej płaska
+      - Siatkówka przesuwa się do przodu
+      - Rogówka robi się grubsza
+    explanation: Bardziej wypukła soczewka silniej załamuje światło. To nazywamy akomodacją.
+
+  - id: nervous-senses-18
+    level: 3
+    question: Dlaczego w półmroku słabo rozróżniasz kolory?
+    answer: Czopki działają dobrze tylko w jasnym świetle
+    wrong:
+      - Pręciki działają dobrze tylko w jasnym świetle
+      - Źrenica zatrzymuje kolorowe światło
+      - Soczewka w półmroku traci przezroczystość
+    explanation: Czopki odpowiadają za barwy, ale potrzebują dużo światła. Pręciki działają w półmroku, lecz nie rozróżniają kolorów.
+
+  - id: nervous-senses-19
+    level: 2
+    question: W jakiej kolejności dźwięk przechodzi przez ucho?
+    answer: błona bębenkowa, kosteczki słuchowe, ślimak
+    wrong:
+      - kosteczki słuchowe, błona bębenkowa, ślimak
+      - ślimak, kosteczki słuchowe, błona bębenkowa
+      - błona bębenkowa, ślimak, kosteczki słuchowe
+    explanation: Fala dźwiękowa porusza błonę, kosteczki wzmacniają drgania, a w ślimaku zamieniają się one w sygnał nerwowy.
+
+  - id: nervous-senses-20
+    level: 2
+    question: Ktoś przez lata słucha w słuchawkach bardzo głośnej muzyki. Co ulega trwałemu zniszczeniu?
+    answer: komórki słuchowe w ślimaku
+    wrong:
+      - kosteczki w uchu środkowym
+      - kanały półkoliste
+      - nerw równowagi
+    explanation: Komórki słuchowe się nie odnawiają, więc takiej utraty słuchu nie da się cofnąć.
+
+  - id: nervous-senses-21
+    level: 3
+    question: Podczas startu samolotu zatyka ci uszy. Dlaczego pomaga przełykanie śliny?
+    answer: Wyrównuje się ciśnienie po obu stronach błony bębenkowej
+    wrong:
+      - Ślina nawilża błonę bębenkową i przywraca jej sprężystość
+      - Kosteczki słuchowe wracają na swoje miejsce w uchu
+      - Ze ślimaka odpływa nadmiar płynu, który tłumił dźwięki
+    explanation: Przełykanie otwiera trąbkę słuchową, która łączy ucho z gardłem, i wpuszcza lub wypuszcza powietrze.
+
+  - id: nervous-senses-22
+    level: 2
+    question: Po szybkim kręceniu się w kółko i zatrzymaniu nadal wydaje ci się, że wirujesz. Dlaczego?
+    answer: Płyn w kanałach półkolistych ucha jeszcze się porusza
+    wrong:
+      - Kosteczki słuchowe nadal przekazują drgania powietrza
+      - Krew w mózgu krąży jeszcze w tym samym kierunku
+      - Gałki oczne nie przekazują już sygnałów do mózgu
+    explanation: Kanały półkoliste wykrywają obrót głowy. Płyn w nich zatrzymuje się z opóźnieniem i myli mózg.
+
+  - id: nervous-senses-23
+    level: 1
+    question: Masz katar i jedzenie wydaje się bez smaku. Dlaczego?
+    answer: Zatkany nos nie czuje zapachu potraw
+    wrong:
+      - Zatkany nos osłabia receptory na języku
+      - Podczas kataru ślina przestaje się wydzielać
+      - Podczas kataru język traci kubki smakowe
+    explanation: To, co nazywamy smakiem, to w dużej części węch. Sam język odróżnia tylko kilka smaków podstawowych.
+
+  - id: nervous-senses-24
+    level: 2
+    question: Dwie wykałaczki oddalone o 5 mm czujesz na opuszce palca jako dwa ukłucia, a na plecach jako jedno. Jaki to daje wniosek?
+    answer: Na opuszce receptory leżą gęściej niż na plecach
+    wrong:
+      - Na plecach receptory leżą gęściej niż na opuszce
+      - Na plecach skóra nie ma receptorów dotyku
+      - Na opuszce ukłucia są zawsze mocniejsze
+    explanation: Tam, gdzie receptorów jest dużo, mózg odróżnia nawet bliskie punkty. Dlatego przedmioty badasz palcami.
+
+  - id: nervous-senses-25
+    level: 2
+    question: Dlaczego zażycie dopalacza nawet jeden raz może skończyć się śmiercią?
+    answer: Nie wiadomo, co zawiera i w jakiej dawce
+    wrong:
+      - Każdy dopalacz zawiera czystą nikotynę
+      - Organizm nie może wydalić go z moczem
+      - Lekarz nie ma prawa pomóc po jego zażyciu
+    explanation: Skład dopalaczy ciągle się zmienia, więc skutków nie da się przewidzieć. Przy zatruciu dzwoń pod 112, a ratownikom powiedz, co się stało.
+
+  - id: nervous-senses-26
+    level: 2
+    question: To droga odruchu cofania ręki. Nerw jest przecięty w miejscu X. Co się stanie po ukłuciu palca?
+    figure:
+      alt: 'Schemat: od skóry palca strzałka prowadzi do rdzenia kręgowego, od rdzenia jedna strzałka biegnie do mózgu, a druga do mięśnia ręki. X leży na strzałce od rdzenia do mięśnia'
+      box: [-2, 0, 302, 200]
+      draw:
+        - { area: [[185, 20], [235, 20], [235, 120], [185, 120]], tone: accent }
+        - { text: [210, 70], is: rdzeń }
+        - { circle: [210, 170, 26], fill: true, tone: accent }
+        - { text: [210, 170], is: mózg }
+        - { text: [38, 100], is: skóra }
+        - { text: [38, 40], is: mięsień }
+        - { line: [[66, 100], [183, 100]], arrow: true }
+        - { line: [[185, 40], [76, 40]], arrow: true }
+        - { line: [[210, 120], [210, 143]], arrow: true }
+        - { line: [[122, 32], [138, 48]] }
+        - { line: [[122, 48], [138, 32]] }
+        - { text: [130, 62], is: X }
+    answer: 'Poczujesz ból, ale nie cofniesz ręki'
+    wrong: ['Cofniesz rękę, ale nie poczujesz bólu', 'Nie poczujesz bólu i nie cofniesz ręki', 'Poczujesz ból i cofniesz rękę wolniej']
+    explanation: Sygnał ze skóry dociera do rdzenia i mózgu, więc czujesz ból. Przecięty jest nerw ruchowy, dlatego mięsień nie dostaje polecenia.
+
+  - id: nervous-senses-27
+    level: 2
+    question: Tak biegną w oku promienie od dalekiego przedmiotu. Jaka to wada i jakie szkła ją skorygują?
+    figure:
+      alt: Schemat oka. Równoległe promienie przechodzą przez soczewkę i przecinają się przed siatkówką
+      box: [-15, 0, 315, 180]
+      draw:
+        - { circle: [185, 90, 85] }
+        - { area: [[118, 128], [128, 112], [131, 90], [128, 68], [118, 52], [108, 68], [105, 90], [108, 112]], tone: accent }
+        - { line: [[2, 112], [118, 112], [215, 90], [268, 78]] }
+        - { line: [[2, 68], [118, 68], [215, 90], [268, 102]] }
+        - { text: [172, 144], is: soczewka }
+        - { text: [40, 90], is: promienie }
+        - { text: [192, 32], is: siatkówka }
+        - { line: [[232, 40], [255, 50]] }
+    answer: 'krótkowzroczność, szkła rozpraszające'
+    wrong: ['krótkowzroczność, szkła skupiające', 'dalekowzroczność, szkła skupiające', 'dalekowzroczność, szkła rozpraszające']
+    explanation: Promienie spotykają się przed siatkówką, więc obraz dalekich rzeczy jest zamazany. Szkła rozpraszające przesuwają ognisko do tyłu.

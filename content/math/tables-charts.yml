@@ -1,0 +1,407 @@
+title: Tabele i wykresy
+description: Zbieranie, porządkowanie i odczytywanie danych.
+icon: 📊
+
+examples:
+  - title: Największa i najmniejsza wartość
+    for: [data-spread]
+    problem: 'Biblioteka notuje wypożyczenia. Poniedziałek: 14, wtorek: 9, środa: 17, czwartek: 12. O ile więcej książek wypożyczono w najlepszym dniu niż w najsłabszym?'
+    steps:
+      - Największa liczba to 17 (środa), a najmniejsza to 9 (wtorek).
+      - 'Odejmujemy: $17 - 9 = 8$.'
+    try:
+      problem: 'Temperatura w ciągu dnia: o 8:00 było 4 °C, o 12:00 było 11 °C, o 16:00 było 13 °C, a o 20:00 było 6 °C. Jaka jest różnica między najwyższą a najniższą?'
+      steps:
+        - Najwyższa to 13 °C, a najniższa to 4 °C.
+        - $13 - 4 = \boxed{?}$
+      answer: 9 °C
+      wrong:
+        - 2 °C
+        - 7 °C
+        - 17 °C
+      explanation: Wynik 2 daje odjęcie pierwszego pomiaru od ostatniego, a nie najniższego od najwyższego.
+
+  - title: Skala diagramu
+    for: [tables-charts-06, chart-bar-difference]
+    problem: Na diagramie słupkowym jedna kratka oznacza 5 osób. Wysokość słupka „pies” to 4 kratki, a słupka „kot” to 3 kratki. Ile osób wybrało psa lub kota?
+    steps:
+      - Razem to $4 + 3 = 7$ kratek.
+      - 'Każda kratka to 5 osób: $7 \cdot 5 = 35$.'
+    try:
+      problem: Na diagramie jedna kratka oznacza 20 zł. Słupek „maj” ma 6 kratek, a „czerwiec” 4 kratki. Ile złotych zebrano razem?
+      steps:
+        - Razem to $6 + 4 = 10$ kratek.
+        - $10 \cdot 20 = \boxed{?}$
+      answer: '200'
+      wrong:
+        - '10'
+        - '80'
+        - '120'
+      explanation: Liczba 10 to kratki, a nie złotówki. Trzeba ją jeszcze pomnożyć przez 20.
+
+tasks:
+  - id: tables-charts-01
+    level: 1
+    question: 'Punkty w konkursie: Ania 17, Bartek 23, Celina 19, Darek 21. Kto zajął drugie miejsce?'
+    answer: Darek
+    wrong:
+      - Ania
+      - Bartek
+      - Celina
+    explanation: 'Porządkujemy wyniki od największego: 23, 21, 19, 17. Drugi wynik należy do Darka.'
+
+  - id: tables-charts-02
+    level: 1
+    question: Kolejne pomiary temperatury to 3 °C, 5 °C, 8 °C, 8 °C i 6 °C. Między którymi pomiarami temperatura się nie zmieniła?
+    answer: między trzecim a czwartym
+    wrong:
+      - między drugim a trzecim
+      - między pierwszym a drugim
+      - między czwartym a piątym
+    explanation: W obu tych pomiarach jest 8 °C. Wcześniej temperatura rosła, a na końcu spadła.
+
+  - id: tables-charts-03
+    level: 1
+    question: W ankiecie każdy podał jedną odpowiedź. Psa ma 12 osób, kota 9, chomika 4, a 5 osób nie ma zwierzęcia. Ile osób wzięło udział w ankiecie?
+    answer: '30'
+    wrong:
+      - '21'
+      - '25'
+      - '29'
+    explanation: 'Dodajemy wszystkie odpowiedzi, także „nie mam zwierzęcia”: $12 + 9 + 4 + 5 = 30$.'
+
+  - id: tables-charts-04
+    level: 1
+    question: Oceny ze sprawdzianu to 3, 4, 4, 5, 3, 4, 2, 5. Ile osób dostało co najmniej 4?
+    answer: '5'
+    wrong:
+      - '2'
+      - '3'
+      - '6'
+    explanation: '„Co najmniej 4” to czwórki i piątki: trzy osoby i dwie osoby. Sama liczba czwórek to za mało.'
+
+  - id: tables-charts-05
+    level: 1
+    question: Przy liczeniu głosów piąta kreska przekreśla cztery poprzednie. Na kartce są 3 przekreślone grupy i jeszcze 2 osobne kreski. Ile to głosów?
+    answer: '17'
+    wrong:
+      - '5'
+      - '14'
+      - '15'
+    explanation: Przekreślona grupa to 5 głosów, więc $3 \cdot 5 + 2 = 17$. Wynik 14 pomija kreski przekreślające.
+
+  - id: tables-charts-06
+    level: 1
+    question: Na diagramie obrazkowym jeden rower oznacza 10 osób. Czy pół roweru oznacza 5 osób?
+    answer: true
+    explanation: 'Połowa obrazka to połowa wartości: $10 : 2 = 5$.'
+
+  - id: tables-charts-07
+    level: 1
+    question: Kolejne pomiary wysokości rośliny to 5 cm, 7 cm, 7 cm i 9 cm. Czy wartości rosły między każdymi dwoma pomiarami?
+    answer: false
+    explanation: Między drugim a trzecim pomiarem wartość się nie zmieniła.
+
+  - id: tables-charts-08
+    level: 2
+    question: Wykres pokazuje, ile kilometrów przejechał już rowerzysta. Od 10:00 do 10:30 linia jest pozioma. Co to znaczy?
+    answer: Rowerzysta stał w miejscu
+    wrong:
+      - Rowerzysta jechał po płaskiej drodze
+      - Rowerzysta jechał ze stałą prędkością
+      - Rowerzysta wracał do domu
+    explanation: Liczba przejechanych kilometrów nie rosła, więc w tym czasie nie jechał. Stałą prędkość widać jako linię ukośną.
+
+  - id: tables-charts-09
+    level: 2
+    question: Diagram kołowy pokazuje, jak 24 osoby docierają do szkoły. Połowa koła to rower, ćwierć to autobus, a reszta to droga pieszo. Ile osób chodzi pieszo?
+    answer: '6'
+    wrong:
+      - '4'
+      - '8'
+      - '12'
+    explanation: 'Reszta to też ćwierć koła: $24 : 4 = 6$.'
+
+  - id: tables-charts-10
+    level: 2
+    question: 'Rozkład odjazdów: 7:10, 7:35, 8:05, 8:50. Przychodzisz na przystanek o 7:38. Ile minut czekasz na najbliższy autobus?'
+    answer: '27'
+    wrong:
+      - '3'
+      - '33'
+      - '72'
+    explanation: Autobus o 7:35 już odjechał, następny jest o 8:05. Do 8:00 są 22 minuty i jeszcze 5.
+
+  - id: tables-charts-11
+    level: 2
+    question: W klasie 5a jest 12 dziewczyn i 13 chłopców, a w 5b 15 dziewczyn i 9 chłopców. O ile więcej jest dziewczyn niż chłopców w obu klasach razem?
+    answer: '5'
+    wrong:
+      - '1'
+      - '6'
+      - '7'
+    explanation: Dziewczyn jest $12 + 15 = 27$, a chłopców $13 + 9 = 22$. Wynik 6 dotyczy tylko klasy 5b.
+
+  - id: tables-charts-12
+    level: 2
+    question: 'Cennik: woda 2 zł, bułka 3 zł, sok 4 zł, jogurt 5 zł. Masz 10 zł. Na który zestaw wystarczy pieniędzy?'
+    answer: sok, bułka i woda
+    wrong:
+      - sok, bułka i jogurt
+      - dwa jogurty i woda
+      - dwa soki i bułka
+    explanation: $4 + 3 + 2 = 9$ zł. Pozostałe zestawy kosztują 12, 12 i 11 zł.
+
+  - id: tables-charts-13
+    level: 2
+    question: Wyniki skoku w dal to 312, 298, 321, 305 i 289 cm. Porządkujesz je od najmniejszego. Który stoi w środku?
+    answer: '305'
+    wrong:
+      - '298'
+      - '312'
+      - '321'
+    explanation: 'Po uporządkowaniu: 289, 298, 305, 312, 321. Liczba 321 stoi w środku tylko przed uporządkowaniem.'
+
+  - id: tables-charts-14
+    level: 2
+    question: 'Tabela pokazuje, ile kilometrów pokonał turysta od startu. Po 1 h: 4, po 2 h: 8, po 3 h: 8, po 4 h: 14. W której godzinie marszu pokonał najdłuższą drogę?'
+    answer: w czwartej
+    wrong:
+      - w pierwszej
+      - w drugiej
+      - w trzeciej
+    explanation: W kolejnych godzinach przybywało 4, 4, 0 i 6 km. Trzeba porównać różnice, a nie same liczby.
+
+  - id: tables-charts-25
+    level: 2
+    question: 'Diagram kołowy pokazuje, jaki jeden sport wybrała każda osoba: piłka 50%, pływanie 30%, rower 30%. Co jest nie tak?'
+    answer: 'Procenty dają razem więcej niż 100'
+    wrong:
+      - 'Dwa sporty nie mogą mieć po tyle samo'
+      - 'Jeden sport nie może mieć aż połowy'
+      - 'Na diagramie muszą być cztery sporty'
+    explanation: '$50 + 30 + 30 = 110$. Każda osoba wybrała jeden sport, więc całe koło to dokładnie 100%.'
+
+  - id: tables-charts-16
+    level: 3
+    question: 'Oszczędności w kolejnych miesiącach: styczeń 40 zł, luty 58 zł, marzec 35 zł, kwiecień 52 zł. Kiedy kwota najbardziej wzrosła w porównaniu z poprzednim miesiącem?'
+    answer: w lutym, o 18 zł
+    wrong:
+      - w kwietniu, o 17 zł
+      - w marcu, o 23 zł
+      - w kwietniu, o 12 zł
+    explanation: 'Luty: $58 - 40 = 18$, a kwiecień: $52 - 35 = 17$. W marcu zmiana jest największa, ale to spadek.'
+
+  - id: tables-charts-17
+    level: 3
+    question: Sklep A sprzedał 100 rowerów, a sklep B 95. Na diagramie słupek A jest 2 razy wyższy od słupka B. Skąd to wrażenie?
+    answer: Oś zaczyna się od 90, a nie od zera
+    wrong:
+      - Sklep A sprzedał 2 razy więcej rowerów
+      - Jedna kratka na osi oznacza za dużo rowerów
+      - Oś zaczyna się od zera, a nie od 90
+    explanation: Nad liczbą 90 słupki mają wysokość 10 i 5, więc jeden jest 2 razy wyższy. Zawsze sprawdzaj, od czego zaczyna się oś.
+
+  - id: tables-charts-18
+    level: 3
+    question: Wody w zbiorniku ubywa równomiernie. Pomiary co godzinę to 90, 75, 60 i 45 litrów. Po ilu godzinach od pierwszego pomiaru zbiornik będzie pusty?
+    answer: '6'
+    wrong:
+      - '3'
+      - '4'
+      - '7'
+    explanation: 'Co godzinę ubywa 15 litrów, a $90 : 15 = 6$. Trzy godziny liczymy od ostatniego pomiaru.'
+
+  - id: tables-charts-19
+    level: 3
+    question: Na kolejnych czterech meczach było 120, 150, 150 i 180 kibiców. Który wniosek na pewno wynika z tych danych?
+    answer: Z meczu na mecz liczba kibiców nie malała
+    wrong:
+      - Na każdym meczu było więcej kibiców niż na poprzednim
+      - Na piątym meczu będzie 210 kibiców
+      - Na drugim meczu było najmniej kibiców
+    explanation: Drugi i trzeci mecz mają tyle samo kibiców, więc nie zawsze było więcej. O piątym meczu dane nic nie mówią.
+
+  - id: tables-charts-20
+    level: 1
+    question: Diagram pokazuje, ile książek wypożyczono każdego dnia. O ile więcej wypożyczono we wtorek niż w środę?
+    figure:
+      alt: 'Diagram słupkowy wypożyczeń: poniedziałek 4, wtorek 7, środa 3, czwartek 6, piątek 5'
+      box: [0, 0, 5, 8]
+      ratio: 0.6
+      axes: ['', książki]
+      draw:
+        - { bars: { pon.: 4, wt.: 7, śr.: 3, czw.: 6, pt.: 5 }, tone: accent }
+    answer: '4'
+    wrong: ['3', '7', '10']
+    explanation: 'We wtorek było 7, a w środę 3: $7 - 3 = 4$. Liczba 10 to suma tych dni.'
+
+  - id: tables-charts-21
+    level: 2
+    question: Diagram pokazuje, ile książek wypożyczono każdego dnia. Ile wypożyczano średnio dziennie?
+    figure:
+      alt: 'Diagram słupkowy wypożyczeń: poniedziałek 4, wtorek 7, środa 3, czwartek 6, piątek 5'
+      box: [0, 0, 5, 8]
+      ratio: 0.6
+      axes: ['', książki]
+      draw:
+        - { bars: { pon.: 4, wt.: 7, śr.: 3, czw.: 6, pt.: 5 }, tone: accent }
+    answer: '5'
+    wrong: ['7', '6', '25']
+    explanation: 'Dodajesz wszystkie słupki i dzielisz przez liczbę dni: $(4 + 7 + 3 + 6 + 5) : 5 = 5$.'
+
+  - id: tables-charts-22
+    level: 2
+    question: Wykres pokazuje temperaturę w ciągu dnia. Kiedy wzrosła najbardziej?
+    figure:
+      alt: 'Wykres temperatury: o 6 było 2 stopnie, o 8 było 4, o 10 było 9, o 12 było 12, o 14 było 13, o 16 było 11'
+      box: [6, 0, 16, 14]
+      ratio: 0.65
+      step: [2, 2]
+      axes: [godzina, °C]
+      draw:
+        - { line: [[6, 2], [8, 4], [10, 9], [12, 12], [14, 13], [16, 11]], tone: accent }
+    answer: między 8 a 10
+    wrong: [między 10 a 12, między 6 a 8, między 12 a 14]
+    explanation: Linia jest tam najbardziej stroma, bo temperatura wzrosła o 5 stopni. Między 12 a 14 było najcieplej, ale wzrost był mały.
+
+  - id: tables-charts-23
+    level: 2
+    question: 'Ola i Kuba idą tą samą trasą. Po ilu godzinach od startu Oli Kuba ją dogonił?'
+    figure:
+      alt: Wykres drogi. Linia Oli rośnie równo od zera do 15 kilometrów po 5 godzinach. Linia Kuby zaczyna się od zera po 2 godzinach i kończy na 18 kilometrach po 5 godzinach
+      box: [0, 0, 6, 18]
+      ratio: 0.62
+      axes: [godziny, km]
+      step: [1, 3]
+      draw:
+        - { line: [[0, 0], [5, 15]], tone: accent }
+        - { line: [[2, 0], [5, 18]], dash: true }
+        - { text: [1.4, 6.4], is: Ola }
+        - { text: [3.6, 4.5], is: Kuba }
+    answer: '4'
+    wrong: ['2', '6', '3']
+    explanation: 'Linie przecinają się po 4 godzinach, 12 km od startu. Kuba ruszył 2 godziny później, więc sam szedł tylko 2 godziny.'
+
+  - id: tables-charts-24
+    level: 2
+    question: 'Diagram pokazuje, ile rowerów sprzedano. Ile razy więcej sprzedano w maju niż w kwietniu?'
+    figure:
+      alt: 'Diagram słupkowy, którego oś zaczyna się od 50. Marzec 70, kwiecień 60, maj 90, czerwiec 80 rowerów'
+      box: [0, 50, 4, 100]
+      ratio: 0.6
+      axes: ['', rowery]
+      step: [1, 10]
+      draw:
+        - { bars: { marz.: 70, kwi.: 60, maj: 90, cze.: 80 }, tone: accent }
+    answer: '1,5 raza'
+    wrong: [2 razy, 3 razy, 4 razy]
+    explanation: 'W kwietniu sprzedano 60, a w maju 90: $90 : 60 = 1{,}5$. Słupek jest 4 razy wyższy, bo oś zaczyna się od 50, a nie od zera.'
+
+  - id: tables-charts-26
+    level: 1
+    question: 'Z Dębu do Sosny można jechać przez jedno z czterech miast. Drogi mają: przez Klon 24 i 35 km, przez Buk 31 i 27 km, przez Jodłę 19 i 41 km, przez Olchę 28 i 29 km. Która trasa jest najkrótsza?'
+    answer: 'przez Olchę'
+    wrong: ['przez Klon', 'przez Buk', 'przez Jodłę']
+    explanation: 'Liczy się suma obu odcinków: Klon 59, Buk 58, Jodła 60, Olcha 57 km. Najkrótszy pierwszy odcinek (Jodła) daje tu najdłuższą trasę.'
+
+  - id: tables-charts-27
+    level: 2
+    question: 'Za wygrany mecz są 3 punkty, a za przegrany 1 punkt. Remisów nie ma. Drużyna rozegrała 10 meczów i ma 24 punkty. Ile meczów wygrała?'
+    answer: '7'
+    wrong: ['6', '8', '9']
+    explanation: 'Za same mecze byłoby 10 punktów. Każda wygrana dodaje jeszcze 2, a brakuje 14, więc wygranych jest $14 : 2 = 7$.'
+
+  - id: tables-charts-28
+    level: 2
+    question: 'Diagram pokazuje zysk firmy w czterech kwartałach. Jaką częścią zysku z całego roku jest zysk z pierwszego?'
+    figure:
+      alt: 'Diagram słupkowy zysku w tysiącach złotych: pierwszy kwartał 100, drugi 150, trzeci 200, czwarty 150'
+      box: [0, 0, 4, 250]
+      ratio: 0.6
+      axes: ['', 'tys. zł']
+      step: [1, 50]
+      draw:
+        - { bars: { I: 100, II: 150, III: 200, IV: 150 }, tone: 'accent' }
+    answer: '$\frac{1}{6}$'
+    wrong: ['$\frac{1}{5}$', '$\frac{1}{4}$', '$\frac{1}{2}$']
+    explanation: 'Cały rok: $100 + 150 + 200 + 150 = 600$ tys. zł. Pierwszy kwartał to $\frac{100}{600} = \frac{1}{6}$. Porównujemy z całością, a nie z resztą roku.'
+
+generators:
+  - id: chart-bar-difference
+    params: { k: [ 2, 10 ], b: [ 1, 6 ], d: [ 2, 6 ] }
+    compute: { a: b + d, w: k*d }
+    question: 'Na diagramie jedna kratka oznacza tyle osób: $<k>$. Wysokości słupków w kratkach to: rower $<a>$, autobus $<b>$. O ile więcej osób wybrało rower?'
+    answer: w
+    wrong: [ d, k*a, k*b, k*(a + b), w + k, w - k ]
+    option: $<value>$
+    explanation: Różnica to $<a> - <b> = <d>$ w kratkach, a w osobach $<d> \cdot <k> = <w>$.
+
+  - id: table-missing-value
+    params: { a: [ 5, 25 ], b: [ 5, 25 ], c: [ 5, 25 ] }
+    compute: { s: a + b, n: s + c }
+    question: 'Oddano głosów: $<n>$. Ala dostała $<a>$, Olek $<b>$, a resztę Zosia. Ile głosów dostała Zosia?'
+    answer: c
+    wrong: [ s, n - a, n - b, c + 10, c + 1, c - 1 ]
+    option: $<value>$
+    explanation: Ala i Olek mają razem $<a> + <b> = <s>$, więc zostaje $<n> - <s> = <c>$.
+
+  - id: data-spread
+    params: { a: [ 2, 12 ], u: [ 1, 6 ], v: [ 1, 6 ], z: [ 1, 6 ] }
+    compute: { b: a + u, c: b + v, d: c + z, w: d - a }
+    question: 'Pomiary temperatury w °C: $<b>$, $<d>$, $<a>$, $<c>$. Jaka jest różnica między największym a najmniejszym?'
+    answer: w
+    wrong: [ c - b, d - b, d, w + 1, d - c ]
+    option: $<value>$
+    explanation: 'Największy pomiar to $<d>$, a najmniejszy to $<a>$: $<d> - <a> = <w>$.'
+
+  - id: tables-charts-bars-figure
+    params: { a: [2, 8], b: [2, 8], c: [1, 8] }
+    variants:
+      - { s: 2 }
+      - { s: 5 }
+      - { s: 10 }
+      - { s: 20 }
+    require: (a - b)*(a - c)*(b - c)
+    compute: { A: a*s, B: b*s, D: c*s, w: A + B }
+    question: 'Diagram pokazuje, jak uczniowie docierają do szkoły. Ilu z nich czymś jedzie?'
+    figure:
+      alt: 'Diagram słupkowy: rower <A>, autobus <B>, pieszo <D>'
+      box: [0, 0, 3, 8*s]
+      ratio: 0.6
+      axes: ['', uczniowie]
+      step: [1, 2*s]
+      draw:
+        - { bars: { rower: A, autobus: B, pieszo: D }, tone: accent }
+    answer: w
+    wrong: [w + D, A + D, B + D, w + s, w - s]
+    option: '$<value>$'
+    explanation: 'Jadą dwie grupy: rower $<A>$ i autobus $<B>$, razem $<w>$.'
+
+  - id: tables-charts-pie-figure
+    params: { m: [2, 12] }
+    variants:
+      - { a: 30, q: 12 }
+      - { a: 40, q: 9 }
+      - { a: 45, q: 8 }
+      - { a: 60, q: 6 }
+      - { a: 72, q: 5 }
+      - { a: 120, q: 3 }
+    compute: { n: q*m }
+    question: 'Diagram pokazuje wyniki ankiety. Liczba pytanych osób to $<n>$. Ile z nich wybrało kino?'
+    figure:
+      alt: 'Diagram kołowy z trzema częściami: kino, basen i park. Kąt części z kinem ma <a> stopni'
+      box: [-7.4, -5, 7.4, 5.6]
+      draw:
+        - { circle: [0, 0, 5] }
+        - { line: [[0, 0], [5, 0]] }
+        - { line: [[0, 0], [0 + 5*sin((a + 90)*3.14159/180), 0 + 5*sin((a)*3.14159/180)]] }
+        - { line: [[0, 0], [0 + 5*sin((a + (360 - a)*0.45 + 90)*3.14159/180), 0 + 5*sin((a + (360 - a)*0.45)*3.14159/180)]] }
+        - { angle: [[5, 0], [0, 0], [0 + 5*sin((a + 90)*3.14159/180), 0 + 5*sin((a)*3.14159/180)]], is: '<a>°' }
+        - { text: [0 + 6.2*sin((a/2 + 90)*3.14159/180), 0 + 6.2*sin((a/2)*3.14159/180)], is: kino }
+        - { text: [0 + 3.2*sin((a + (360 - a)*0.22 + 90)*3.14159/180), 0 + 3.2*sin((a + (360 - a)*0.22)*3.14159/180)], is: basen }
+        - { text: [0 + 3.2*sin((a + (360 - a)*0.72 + 90)*3.14159/180), 0 + 3.2*sin((a + (360 - a)*0.72)*3.14159/180)], is: park }
+    answer: m
+    wrong: [a, n - m, m + 2, q, m + 1, m - 1]
+    option: '$<value>$'
+    explanation: 'Kąt $<a>°$ to $\frac{1}{<q>}$ całego koła, bo $360 : <a> = <q>$. Liczba osób, które wybrały kino, to $<n> : <q> = <m>$.'

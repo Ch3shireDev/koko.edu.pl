@@ -1,0 +1,427 @@
+title: Planimetria
+description: Okręgi, styczne, podobieństwo i twierdzenie Talesa.
+icon: ⭕
+requires: [pythagoras, areas]
+
+examples:
+  - title: Twierdzenie Talesa
+    for: [circles-similarity-10, circles-similarity-thales-segment, circles-similarity-parallel-section]
+    problem: 'Ramiona kąta o wierzchołku $O$ przecięto prostymi równoległymi $AC$ i $BD$. Na jednym ramieniu $|OA| = 4$ i $|AB| = 6$, a na drugim $|OC| = 6$. Oblicz $|CD|$.'
+    steps:
+      - 'Proste są równoległe, więc odcinki na obu ramionach są proporcjonalne: $\frac{|OA|}{|AB|} = \frac{|OC|}{|CD|}$.'
+      - 'Wstawiamy: $\frac{4}{6} = \frac{6}{|CD|}$.'
+      - 'Mnożymy na krzyż: $4 \cdot |CD| = 36$, więc $|CD| = 9$.'
+    try:
+      problem: 'Ramiona kąta o wierzchołku $O$ przecięto prostymi równoległymi $AC$ i $BD$. $|OA| = 3$, $|AB| = 5$ i $|OC| = 6$. Oblicz $|CD|$.'
+      steps:
+        - '$\frac{3}{5} = \frac{6}{|CD|}$'
+        - '$3 \cdot |CD| = 30$, więc $|CD| = \boxed{?}$'
+      answer: '10'
+      wrong: ['8', '16', '30']
+      explanation: '$|OC|$ jest 2 razy dłuższy od $|OA|$, więc $|CD|$ jest 2 razy dłuższy od $|AB|$.'
+
+  - title: Kąt wpisany i środkowy
+    for: [circles-similarity-01, circles-similarity-inscribed-angle-isosceles, circles-similarity-central-inscribed]
+    problem: 'Kąt środkowy ma $110°$. Ile ma kąt wpisany oparty na tym samym łuku?'
+    steps:
+      - 'Kąt środkowy ma wierzchołek w środku okręgu, a wpisany na okręgu.'
+      - 'Kąt wpisany jest dwa razy mniejszy od środkowego opartego na tym samym łuku.'
+      - '$110° : 2 = 55°$'
+    try:
+      problem: 'Kąt wpisany ma $40°$. Ile ma kąt środkowy oparty na tym samym łuku?'
+      steps:
+        - 'Kąt środkowy jest dwa razy większy od wpisanego.'
+        - '$2 \cdot 40° = \boxed{?}$'
+      answer: '$80°$'
+      wrong: ['$20°$', '$40°$', '$140°$']
+      explanation: 'Mnożymy przez 2, bo szukamy kąta środkowego. Wynik $20°$ to dzielenie w złą stronę.'
+
+tasks:
+  - id: circles-similarity-01
+    level: 1
+    question: 'Trójkąt jest wpisany w okrąg, a jeden z jego boków jest średnicą. Ile ma kąt naprzeciw tego boku?'
+    answer: '$90°$'
+    wrong:
+      - '$60°$'
+      - '$45°$'
+      - '$180°$'
+    explanation: 'Średnica wyznacza kąt środkowy $180°$, więc kąt wpisany ma połowę, czyli $90°$.'
+
+  - id: circles-similarity-02
+    level: 1
+    question: 'Który trójkąt jest podobny do trójkąta o bokach 4, 5 i 6?'
+    answer: '12, 15 i 18'
+    wrong:
+      - '5, 6 i 7'
+      - '8, 10 i 11'
+      - '16, 25 i 36'
+    explanation: 'Każdy bok pomnożono przez 3. Dodanie tej samej liczby do boków nie daje trójkąta podobnego.'
+
+  - id: circles-similarity-03
+    level: 1
+    question: 'Gdzie leży środek okręgu opisanego na trójkącie?'
+    answer: 'na przecięciu symetralnych boków'
+    wrong:
+      - 'na przecięciu dwusiecznych kątów'
+      - 'na przecięciu środkowych trójkąta'
+      - 'na przecięciu wysokości trójkąta'
+    explanation: 'Punkt symetralnej jest równo odległy od obu końców boku. Dwusieczne wyznaczają środek okręgu wpisanego.'
+
+  - id: circles-similarity-04
+    level: 1
+    question: 'Osoba o wzroście 1,8 m rzuca cień 2,4 m. Drzewo obok rzuca cień 12 m. Jaką wysokość ma drzewo?'
+    answer: '9 m'
+    wrong:
+      - '16 m'
+      - '11,4 m'
+      - '10,8 m'
+    explanation: 'Trójkąty są podobne: $\frac{1{,}8}{2{,}4} = \frac{h}{12}$, więc $h = 9$ m.'
+
+  - id: circles-similarity-05
+    level: 1
+    question: 'Punkt $P$ leży 13 cm od środka okręgu o promieniu 5 cm. Jaką długość ma odcinek stycznej od $P$ do punktu styczności?'
+    answer: '12 cm'
+    wrong:
+      - '8 cm'
+      - '18 cm'
+      - '13 cm'
+    explanation: 'Promień jest prostopadły do stycznej, więc z twierdzenia Pitagorasa $\sqrt{13^2 - 5^2} = 12$ cm.'
+
+  - id: circles-similarity-06
+    level: 2
+    question: 'Trójkąty są podobne i mają obwody 12 cm i 30 cm. Pole mniejszego to 8 cm². Jakie pole ma większy?'
+    answer: '50 cm²'
+    wrong:
+      - '20 cm²'
+      - '26 cm²'
+      - '40 cm²'
+    explanation: 'Skala to $30 : 12 = 2{,}5$, a pola rosną z jej kwadratem: $8 \cdot 6{,}25 = 50$ cm².'
+
+  - id: circles-similarity-07
+    level: 2
+    question: 'Sześciokąt foremny ma bok 4. Jakie ma pole?'
+    answer: '$24\sqrt{3}$'
+    wrong:
+      - '$12\sqrt{3}$'
+      - '$4\sqrt{3}$'
+      - '$96\sqrt{3}$'
+    explanation: 'Składa się z 6 trójkątów równobocznych o boku 4: $6 \cdot \frac{16\sqrt{3}}{4} = 24\sqrt{3}$.'
+
+  - id: circles-similarity-08
+    level: 2
+    question: 'Okrąg ma promień 9 cm. Jaką długość ma łuk, na którym oparty jest kąt środkowy $80°$?'
+    answer: '$4\pi$ cm'
+    wrong:
+      - '$18\pi$ cm'
+      - '$8\pi$ cm'
+      - '$2\pi$ cm'
+    explanation: '$\frac{80°}{360°} = \frac{2}{9}$ okręgu, a cały okrąg ma $18\pi$ cm. Wynik $18\pi$ to pole wycinka.'
+
+  - id: circles-similarity-09
+    level: 2
+    question: 'Cięciwa okręgu o promieniu 10 cm jest oddalona od środka o 6 cm. Jaką ma długość?'
+    answer: '16 cm'
+    wrong:
+      - '8 cm'
+      - '12 cm'
+      - '14 cm'
+    explanation: 'Połowa cięciwy to $\sqrt{10^2 - 6^2} = 8$ cm, więc cała ma 16 cm.'
+
+  - id: circles-similarity-10
+    level: 2
+    question: 'W trójkącie $ABC$ odcinek $DE$ jest równoległy do $AB$, punkt $D$ leży na boku $AC$, a $E$ na $BC$. $|CD| = 4$, $|DA| = 2$, $|AB| = 9$. Ile wynosi $|DE|$?'
+    answer: '6'
+    wrong:
+      - '4,5'
+      - '3'
+      - '7'
+    explanation: 'Trójkąt $DEC$ jest podobny do $ABC$ w skali $\frac{4}{4 + 2} = \frac{2}{3}$, więc $|DE| = 6$. Nie wolno użyć stosunku $4 : 2$.'
+
+  - id: circles-similarity-11
+    level: 2
+    question: 'Trójkąt ma boki 5, 6 i 8. Jaki to trójkąt?'
+    answer: 'rozwartokątny'
+    wrong:
+      - 'ostrokątny'
+      - 'prostokątny'
+      - 'równoramienny'
+    explanation: '$5^2 + 6^2 = 61$ to mniej niż $8^2 = 64$, więc kąt naprzeciw boku 8 jest rozwarty.'
+
+  - id: circles-similarity-12
+    level: 2
+    question: 'W trójkącie $ABC$ kąt przy $A$ ma $50°$, a kąt przy $B$ ma $60°$. Który bok jest najdłuższy?'
+    answer: '$AB$'
+    wrong:
+      - '$AC$'
+      - '$BC$'
+      - 'nie da się tego ustalić'
+    explanation: 'Kąt przy $C$ ma $70°$, więc jest największy. Naprzeciw niego leży bok $AB$.'
+
+  - id: circles-similarity-13
+    level: 2
+    question: 'Środkowa trójkąta ma 12 cm. W jakiej odległości od wierzchołka, z którego wychodzi, leży środek ciężkości?'
+    answer: '8 cm'
+    wrong:
+      - '4 cm'
+      - '6 cm'
+      - '9 cm'
+    explanation: 'Środek ciężkości dzieli środkową w stosunku $2 : 1$, licząc od wierzchołka.'
+
+  - id: circles-similarity-14
+    level: 2
+    question: 'Trójkąt prostokątny ma przyprostokątne 9 cm i 12 cm. Jaki promień ma okrąg na nim opisany?'
+    answer: '7,5 cm'
+    wrong:
+      - '15 cm'
+      - '3 cm'
+      - '10,5 cm'
+    explanation: 'Średnicą jest przeciwprostokątna: $\sqrt{81 + 144} = 15$ cm, więc promień to $7{,}5$ cm.'
+
+  - id: circles-similarity-15
+    level: 2
+    question: 'Równoległobok ma boki 8 i 5, a kąt między nimi $30°$. Jakie ma pole?'
+    answer: '$20$'
+    wrong:
+      - '$40$'
+      - '$10$'
+      - '$20\sqrt{3}$'
+    explanation: '$P = ab\sin\alpha = 8 \cdot 5 \cdot \frac{1}{2} = 20$.'
+
+  - id: circles-similarity-16
+    level: 2
+    question: 'Trapez równoramienny ma podstawy 14 cm i 8 cm oraz ramiona po 5 cm. Jakie ma pole?'
+    answer: '44 cm²'
+    wrong:
+      - '55 cm²'
+      - '88 cm²'
+      - '110 cm²'
+    explanation: 'Połowa różnicy podstaw to 3 cm, więc wysokość to $\sqrt{25 - 9} = 4$ cm. Pole: $\frac{14 + 8}{2} \cdot 4 = 44$ cm².'
+
+  - id: circles-similarity-17
+    level: 2
+    question: 'Romb ma bok 6 i kąt ostry $60°$. Jaką długość ma krótsza przekątna?'
+    answer: '$6$'
+    wrong:
+      - '$3$'
+      - '$6\sqrt{3}$'
+      - '$6\sqrt{2}$'
+    explanation: 'Krótsza przekątna dzieli romb na dwa trójkąty równoboczne. Przekątna $6\sqrt{3}$ to ta dłuższa.'
+
+  - id: circles-similarity-18
+    level: 3
+    question: 'Trójkąt prostokątny ma boki 6, 8 i 10. Jaki promień ma okrąg wpisany w ten trójkąt?'
+    answer: '$2$'
+    wrong:
+      - '$5$'
+      - '$2{,}4$'
+      - '$4$'
+    explanation: '$P = \frac{1}{2} \cdot \text{obwód} \cdot r$, więc $24 = 12r$ i $r = 2$. Promień 5 ma okrąg opisany.'
+
+  - id: circles-similarity-19
+    level: 3
+    question: 'W równoległoboku poprowadzono dwusieczne dwóch sąsiednich kątów. Pod jakim kątem się przecinają?'
+    answer: 'zawsze $90°$'
+    wrong:
+      - 'zawsze $60°$'
+      - 'zawsze $45°$'
+      - 'zależy to od kątów równoległoboku'
+    explanation: 'Sąsiednie kąty mają razem $180°$, więc ich połowy razem $90°$. Trzeci kąt trójkąta to $180° - 90° = 90°$.'
+
+  - id: circles-similarity-20
+    level: 3
+    question: 'Prostokąt o bokach 6 i 8 jest wpisany w okrąg. Jakie jest pole tej części koła, która leży poza prostokątem?'
+    answer: '$25\pi - 48$'
+    wrong:
+      - '$100\pi - 48$'
+      - '$25\pi - 28$'
+      - '$10\pi - 48$'
+    explanation: 'Średnica to przekątna prostokąta, czyli 10, więc koło ma pole $25\pi$. Odejmujemy $6 \cdot 8 = 48$.'
+
+  - id: circles-similarity-21
+    level: 3
+    question: 'Wysokość opuszczona z kąta prostego dzieli przeciwprostokątną na odcinki 4 i 9. Jaką ma długość?'
+    answer: '$6$'
+    wrong:
+      - '$6{,}5$'
+      - '$13$'
+      - '$36$'
+    explanation: 'Wysokość tworzy dwa trójkąty podobne: $\frac{4}{h} = \frac{h}{9}$, więc $h^2 = 36$ i $h = 6$.'
+
+  - id: circles-similarity-22
+    level: 2
+    question: 'Proste $PA$ i $PB$ są styczne do okręgu o środku $O$. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Okrąg o środku O. Z punktu P wychodzą dwie styczne, które dotykają okręgu w punktach A i B. Kąt między stycznymi ma 50 stopni, a alfa to kąt AOB między promieniami'
+      box: [-2.4, -2.8, 5.6, 2.8]
+      draw:
+        - { circle: [0, 0, 2] }
+        - { line: [[4.73, 0], [0.85, 1.81]] }
+        - { line: [[4.73, 0], [0.85, -1.81]] }
+        - { line: [[0.85, 1.81], [0, 0], [0.85, -1.81]], tone: muted }
+        - { angle: [[0.85, 1.81], [0, 0], [0.85, -1.81]], is: 'α' }
+        - { angle: [[0.85, 1.81], [4.73, 0], [0.85, -1.81]], is: '50°' }
+        - { dot: [0, 0] }
+        - { text: [-0.45, 0], is: 'O' }
+        - { text: [1, 2.25], is: 'A' }
+        - { text: [1, -2.25], is: 'B' }
+        - { text: [5.18, 0], is: 'P' }
+    answer: '$130°$'
+    wrong: ['$100°$', '$140°$', '$50°$']
+    explanation: 'Promienie są prostopadłe do stycznych, więc w czworokącie $PAOB$ mamy $\alpha = 360° - 90° - 90° - 50° = 130°$.'
+
+  - id: circles-similarity-23
+    level: 2
+    question: 'Prosta $k$ jest styczna do okręgu w punkcie $A$. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Okrąg o środku O. Styczna k dotyka go w punkcie A. Cięciwa AB tworzy ze styczną kąt 55 stopni, a alfa to kąt AOB między promieniami'
+      box: [-4, -3, 4, 2.5]
+      draw:
+        - { circle: [0, 0, 2.3] }
+        - { line: [[-3.8, -2.3], [3.8, -2.3]] }
+        - { line: [[0, -2.3], [2.16, 0.79]] }
+        - { line: [[0, -2.3], [0, 0], [2.16, 0.79]], tone: muted }
+        - { angle: [[0, -2.3], [0, 0], [2.16, 0.79]], is: 'α' }
+        - { angle: [[3, -2.3], [0, -2.3], [2.16, 0.79]] }
+        - { text: [2.3, -1.85], is: '55°' }
+        - { dot: [0, 0] }
+        - { text: [-0.4, 0.1], is: 'O' }
+        - { text: [0, -2.75], is: 'A' }
+        - { text: [2.56, 0.99], is: 'B' }
+        - { text: [-3.4, -1.9], is: 'k' }
+    answer: '$110°$'
+    wrong: ['$55°$', '$70°$', '$125°$']
+    explanation: 'Promień $OA$ jest prostopadły do $k$, więc kąt $OAB$ ma $90° - 55° = 35°$. Trójkąt $AOB$ jest równoramienny: $\alpha = 180° - 2 \cdot 35°$.'
+
+  - id: circles-similarity-24
+    level: 2
+    question: 'Dwusieczna kąta $C$ dzieli bok $AB$ trójkąta na odcinki $|AD| = 6$ i $|DB| = 4$. Bok $AC$ ma długość 9. Jaką długość ma $BC$?'
+    answer: '6'
+    wrong: ['5', '7', '13,5']
+    explanation: 'Dwusieczna dzieli bok w stosunku boków przyległych: $\frac{|AC|}{|BC|} = \frac{6}{4}$, więc $|BC| = 9 \cdot \frac{4}{6} = 6$.'
+
+  - id: circles-similarity-25
+    level: 3
+    question: 'W trójkącie $ABC$ jest $|AC| = |BC| = 6$ i $|AB| = 4$. Punkt $D$ leży na boku $BC$ i $|AD| = 4$. Jaką długość ma $BD$?'
+    answer: '$\frac{8}{3}$'
+    wrong: ['$\frac{3}{2}$', '$\frac{10}{3}$', '$3$']
+    explanation: 'Trójkąt $ABD$ też jest równoramienny i ma ten sam kąt przy $B$, więc jest podobny do $ABC$: $\frac{|BD|}{4} = \frac{4}{6}$.'
+
+  - id: circles-similarity-26
+    level: 2
+    question: 'Trójkąt równoboczny jest wpisany w okrąg o promieniu $4\sqrt{3}$. Jaki ma bok?'
+    answer: '12'
+    wrong: ['6', '$8\sqrt{3}$', '24']
+    explanation: 'Promień to $\frac{2}{3}$ wysokości, więc $h = 6\sqrt{3}$. Z $h = \frac{a\sqrt{3}}{2}$ mamy $a = 12$.'
+
+  - id: circles-similarity-27
+    level: 1
+    question: 'Punkt $N$ dzieli bok $KL$ trójkąta $KLM$ tak, że $|KN| : |NL| = 2 : 3$. Pole trójkąta $KNM$ to 10. Jakie pole ma trójkąt $NLM$?'
+    answer: '15'
+    wrong: ['20', '22,5', '25']
+    explanation: 'Oba trójkąty mają tę samą wysokość z $M$, więc ich pola mają się do siebie jak podstawy: $10 : P = 2 : 3$. Kwadrat stosunku dotyczy tylko trójkątów podobnych.'
+
+generators:
+  - id: circles-similarity-inscribed-angle-isosceles
+    params: { x: [10, 80] }
+    compute: { s: 180 - 2*x, w: 90 - x }
+    question: 'Punkty $A$, $B$ i $C$ leżą na okręgu o środku $O$, a trójkąt $ABC$ jest ostrokątny. Kąt $OAB$ ma $<x>°$. Ile stopni ma kąt $ACB$?'
+    answer: w
+    wrong: [s, x, 180 - x, w + 10, w + 5]
+    option: '$<value>°$'
+    explanation: '$|OA| = |OB|$, więc kąt środkowy $AOB$ ma $180° - 2 \cdot <x>° = <s>°$. Kąt wpisany to połowa: $<w>°$.'
+
+  - id: circles-similarity-thales-segment
+    params: { a: [2, 5], b: [2, 7], m: [1, 4], n: [2, 5] }
+    require: (a - b)*(m - n)
+    compute: { oa: a*m, ab: b*m, oc: a*n, w: b*n }
+    question: 'Ramiona kąta o wierzchołku $O$ przecięto prostymi równoległymi $AC$ i $BD$. $|OA| = <oa>$, $|AB| = <ab>$, a na drugim ramieniu $|OC| = <oc>$. Ile wynosi $|CD|$?'
+    answer: w
+    wrong: [oc + ab - oa, oc + w, oc, ab, w + 1, w + 2]
+    option: '$<value>$'
+    explanation: '$\frac{|OA|}{|AB|} = \frac{|OC|}{|CD|}$, czyli $\frac{<oa>}{<ab>} = \frac{<oc>}{|CD|}$. Stąd $|CD| = <w>$.'
+
+  - id: circles-similarity-similar-areas
+    params: { k: [2, 6], p: [3, 15], a: [2, 7] }
+    compute: { b: k*a, kk: k*k, w: kk*p }
+    question: 'Bok trójkąta ma **<a> cm**, a odpowiadający mu bok trójkąta podobnego **<b> cm**. Mniejszy trójkąt ma pole **<p> cm²**. Jakie pole ma większy?'
+    answer: w
+    wrong: [k*p, p + kk, 2*k*p, w + p, k*p + k]
+    option: '<value> cm²'
+    explanation: 'Skala podobieństwa to $<b> : <a> = <k>$. Pole rośnie z kwadratem skali: $<kk> \cdot <p> = <w>$ cm².'
+
+  - id: circles-similarity-regular-polygon-angle
+    params: {}
+    variants:
+      - { n: '5' }
+      - { n: '6' }
+      - { n: '8' }
+      - { n: '9' }
+      - { n: '10' }
+      - { n: '12' }
+      - { n: '15' }
+      - { n: '18' }
+      - { n: '20' }
+      - { n: '24' }
+    compute: { z: 360/n, w: 180 - z }
+    question: 'Liczba boków wielokąta foremnego to **<n>**. Ile stopni ma jego kąt wewnętrzny?'
+    answer: w
+    wrong: [z, w - z, w + 6, w - 6]
+    option: '$<value>°$'
+    explanation: 'Kąt zewnętrzny to $360° : <n> = <z>°$, a wewnętrzny dopełnia go do $180°$: $180° - <z>° = <w>°$.'
+
+  - id: circles-similarity-circle-sector-area
+    params: { m: [1, 5] }
+    variants:
+      - { t: '30' }
+      - { t: '60' }
+      - { t: '90' }
+      - { t: '120' }
+      - { t: '150' }
+    compute: { r: 6*m, rr: r*r, u: 2*r*t/360, w: rr*t/360 }
+    question: 'Koło ma promień $<r>$ cm. Jakie pole ma wycinek o kącie środkowym $<t>°$?'
+    answer: w
+    wrong: [u, rr, 2*w, w + r]
+    option: '$<value>\pi$ cm²'
+    explanation: 'To $\frac{<t>}{360}$ koła o polu $<rr>\pi$ cm², czyli $<w>\pi$ cm². Długość łuku to $<u>\pi$ cm.'
+
+  - id: circles-similarity-central-inscribed
+    params: { x: [28, 68] }
+    compute: { m: 2*x }
+    question: 'Punkt $O$ to środek okręgu. Ile stopni ma kąt $\alpha$?'
+    figure:
+      alt: 'Okrąg o środku O i trzy punkty A, B i C na nim. Kąt środkowy AOB ma <m> stopni. Kąt alfa to kąt ACB oparty na tym samym łuku'
+      box: [-4.8, -3.6, 4.8, 3.7]
+      draw:
+        - { circle: [0, 0, 3] }
+        - { line: [[-3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)], [0, 0], [3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)]], tone: muted }
+        - { line: [[-3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)], [-0.52, 2.95], [3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)]] }
+        - { angle: [[-3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)], [0, 0], [3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)]], is: '<m>°', tone: muted }
+        - { angle: [[-3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)], [-0.52, 2.95], [3*sin((x)*0.0174533), -3*sin((90 - x)*0.0174533)]], is: 'α' }
+        - { dot: [0, 0] }
+        - { text: [0, 0.45], is: 'O' }
+        - { text: [-3.5*sin((x)*0.0174533), -3.5*sin((90 - x)*0.0174533)], is: 'A' }
+        - { text: [3.5*sin((x)*0.0174533), -3.5*sin((90 - x)*0.0174533)], is: 'B' }
+        - { text: [-0.6, 3.4], is: 'C' }
+    answer: x
+    wrong: [m, 180 - m, 180 - x, 90 - x, 2*m]
+    option: '$<value>°$'
+    explanation: 'Kąt wpisany jest połową kąta środkowego opartego na tym samym łuku: $<m>° : 2 = <x>°$.'
+
+  - id: circles-similarity-parallel-section
+    params: { a: [2, 6], b: [1, 5], m: [2, 4] }
+    compute: { d: a*m, s: a + b, w: s*m }
+    question: 'Poziome odcinki są równoległe. Jaką długość ma $x$?'
+    figure:
+      alt: 'Trójkąt o podstawie x przecięty odcinkiem równoległym do podstawy, o długości <d>. Lewy bok jest podzielony na części <a> przy górnym wierzchołku i <b> przy podstawie'
+      box: [-1.2, -0.8, 9.2, 6.2]
+      draw:
+        - { line: [[0, 0], [8, 0], [3, 6], [0, 0]] }
+        - { line: [[3*b/(a + b), 6*b/(a + b)], [8 - 5*b/(a + b), 6*b/(a + b)]], tone: accent }
+        - { text: [3 - 1.5*a/(a + b) - 0.5, 6 - 3*a/(a + b) + 0.25], is: '<a>' }
+        - { text: [1.5*b/(a + b) - 0.5, 3*b/(a + b) + 0.25], is: '<b>' }
+        - { text: [(4*a + 3*b)/(a + b), 6*b/(a + b) - 0.55], is: '<d>' }
+        - { text: [4, -0.55], is: 'x' }
+    answer: w
+    wrong: [b*m, d + b, d + m, w + b, a*b]
+    option: '$<value>$'
+    explanation: 'Mały trójkąt ma lewy bok $<a>$, a cały $<a> + <b> = <s>$. Zatem $x = <d> \cdot \frac{<s>}{<a>} = <w>$.'

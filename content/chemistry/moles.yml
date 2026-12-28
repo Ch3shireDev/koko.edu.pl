@@ -1,0 +1,291 @@
+title: Mol i stechiometria
+description: Masa molowa, objętość gazów, wzory i obliczenia z równań reakcji.
+icon: 🎈
+
+examples:
+  - title: Z gramów na mole
+    for: [moles-06, mass-to-moles, moles-to-mass]
+    problem: 'Ile moli to 88 g $CO_2$? Masy molowe: C 12 g/mol, O 16 g/mol.'
+    steps:
+      - 'Masa molowa: $12 + 2 \cdot 16 = 44$ g/mol.'
+      - 'Dzielimy masę przez masę molową: $88 : 44 = 2$ mol.'
+    try:
+      problem: 'Ile moli to 54 g $H_2O$? Masy molowe: H 1 g/mol, O 16 g/mol.'
+      steps:
+        - 'Masa molowa: $2 \cdot 1 + 16 = 18$ g/mol.'
+        - 'Dzielimy: $54 : 18 = \boxed{?}$'
+      answer: 3 mol
+      wrong: ['18 mol', '36 mol', '6 mol']
+      explanation: 'W 54 g mieszczą się trzy porcje po 18 g.'
+
+  - title: Z równania na masę
+    for: [moles-11, moles-12, moles-13, mole-ratio]
+    problem: 'Ile gramów wody powstanie z 4 g wodoru? $2H_2 + O_2 \rightarrow 2H_2O$. Masy molowe: $H_2$ 2 g/mol, $H_2O$ 18 g/mol.'
+    steps:
+      - 'Mole wodoru: $4 : 2 = 2$ mol.'
+      - 'Z równania: z 2 mol $H_2$ powstają 2 mol $H_2O$.'
+      - 'Masa wody: $2 \cdot 18 = 36$ g.'
+    try:
+      problem: 'Ile moli amoniaku powstanie z 6 mol wodoru? $N_2 + 3H_2 \rightarrow 2NH_3$'
+      steps:
+        - 'Z równania: z 3 mol $H_2$ powstają 2 mol $NH_3$.'
+        - 'Wodoru jest 2 razy więcej, więc amoniaku też: $2 \cdot 2 = \boxed{?}$'
+      answer: 4 mol
+      wrong: ['2 mol', '6 mol', '9 mol']
+      explanation: 'Stosunek moli czytamy ze współczynników: 3 do 2, czyli 6 do 4.'
+
+tasks:
+  - id: moles-01
+    level: 1
+    question: 'W której próbce jest tyle samo cząsteczek co w 1 mol wody?'
+    answer: 'w 1 mol $CO_2$'
+    wrong: ['w 1 g $CO_2$', 'w 18 g $CO_2$', 'w 18 mol $CO_2$']
+    explanation: 'Mol to zawsze ta sama liczba cząsteczek, około $6{,}02 \cdot 10^{23}$. Masa mola zależy od substancji.'
+
+  - id: moles-02
+    level: 1
+    question: 'Jaka jest masa molowa $CaCO_3$? Masy molowe: Ca 40, C 12, O 16 g/mol.'
+    answer: '100 g/mol'
+    wrong: ['68 g/mol', '84 g/mol', '204 g/mol']
+    explanation: '$40 + 12 + 3 \cdot 16 = 100$ g/mol. Indeks 3 dotyczy tylko tlenu.'
+
+  - id: moles-03
+    level: 2
+    question: 'Jaka jest masa molowa $Al_2(SO_4)_3$? Masy molowe: Al 27, S 32, O 16 g/mol.'
+    answer: '342 g/mol'
+    wrong: ['150 g/mol', '214 g/mol', '315 g/mol']
+    explanation: '$2 \cdot 27 + 3 \cdot (32 + 4 \cdot 16) = 54 + 288 = 342$ g/mol. Indeks za nawiasem mnoży i siarkę, i tlen.'
+
+  - id: moles-04
+    level: 1
+    question: 'Ile cząsteczek jest w 0,5 mol tlenu $O_2$?'
+    answer: '$3{,}01 \cdot 10^{23}$'
+    wrong: ['$6{,}02 \cdot 10^{23}$', '$1{,}204 \cdot 10^{24}$', '$1{,}505 \cdot 10^{23}$']
+    explanation: 'Połowa stałej Avogadra: $0{,}5 \cdot 6{,}02 \cdot 10^{23}$. Pytanie jest o cząsteczki, więc nie mnożymy przez 2.'
+
+  - id: moles-05
+    level: 2
+    question: 'Ile atomów jest w 1 mol azotu $N_2$?'
+    answer: '$1{,}204 \cdot 10^{24}$'
+    wrong: ['$6{,}02 \cdot 10^{23}$', '$3{,}01 \cdot 10^{23}$', '$2{,}408 \cdot 10^{24}$']
+    explanation: 'Cząsteczek jest $6{,}02 \cdot 10^{23}$, a każda ma 2 atomy.'
+
+  - id: moles-06
+    level: 2
+    question: 'Masz po 10 g czterech gazów. Którego gazu masz najwięcej cząsteczek? Masy molowe: $H_2$ 2, $N_2$ 28, $O_2$ 32, $CO_2$ 44 g/mol.'
+    answer: '$H_2$'
+    wrong: ['$CO_2$', '$O_2$', '$N_2$']
+    explanation: 'Im mniejsza masa molowa, tym więcej moli w tej samej masie: $10 : 2 = 5$ mol.'
+
+  - id: moles-07
+    level: 1
+    question: 'W dwóch balonach jest po 1 dm³ wodoru i tlenu, w tej samej temperaturze i pod tym samym ciśnieniem. Co jest w nich równe?'
+    answer: liczba cząsteczek
+    wrong: ['masa gazu', 'gęstość gazu', 'masa molowa gazu']
+    explanation: 'To prawo Avogadra: równe objętości gazów w tych samych warunkach mają tyle samo cząsteczek.'
+
+  - id: moles-08
+    level: 2
+    question: 'Jaką masę ma 11,2 dm³ $CO_2$ w warunkach normalnych? Masa molowa to 44 g/mol, objętość molowa 22,4 dm³/mol.'
+    answer: 22 g
+    wrong: ['44 g', '88 g', '11 g']
+    explanation: '$11{,}2 : 22{,}4 = 0{,}5$ mol, a $0{,}5 \cdot 44 = 22$ g.'
+
+  - id: moles-09
+    level: 2
+    question: 'Co poprawnie odczytano z równania $N_2 + 3H_2 \rightarrow 2NH_3$? Gazy mierzymy w tych samych warunkach.'
+    answer: '1 dm³ azotu reaguje z 3 dm³ wodoru'
+    wrong: ['1 g azotu reaguje z 3 g wodoru', '1 mol azotu daje 1 mol amoniaku', 'z 4 g substratów powstają 2 g amoniaku']
+    explanation: 'Współczynniki to stosunek moli, a dla gazów także objętości. Nie jest to stosunek mas.'
+
+  - id: moles-10
+    level: 3
+    question: '10 dm³ azotu przereagowało całkowicie z 30 dm³ wodoru: $N_2 + 3H_2 \rightarrow 2NH_3$. Ile amoniaku powstało, jeśli warunki pomiaru są takie same?'
+    answer: 20 dm³
+    wrong: ['40 dm³', '30 dm³', '10 dm³']
+    explanation: 'Objętości gazów są w stosunku 1 : 3 : 2. Masa się zachowuje, ale objętość nie musi.'
+
+  - id: moles-11
+    level: 2
+    question: 'Ile wodoru (warunki normalne) powstanie z 24 g magnezu? $Mg + 2HCl \rightarrow MgCl_2 + H_2$. Masa molowa Mg to 24 g/mol, objętość molowa 22,4 dm³/mol.'
+    answer: 22,4 dm³
+    wrong: ['11,2 dm³', '44,8 dm³', '24 dm³']
+    explanation: '24 g to 1 mol magnezu, a z 1 mol Mg powstaje 1 mol $H_2$.'
+
+  - id: moles-12
+    level: 3
+    question: 'Rozłożono 50 g $CaCO_3$ (100 g/mol): $CaCO_3 \rightarrow CaO + CO_2$. Ile $CO_2$ powstało w warunkach normalnych (22,4 dm³/mol)?'
+    answer: 11,2 dm³
+    wrong: ['22,4 dm³', '44,8 dm³', '5,6 dm³']
+    explanation: '50 g to 0,5 mol węglanu, więc powstaje 0,5 mol gazu: $0{,}5 \cdot 22{,}4 = 11{,}2$ dm³.'
+
+  - id: moles-13
+    level: 3
+    question: 'Ile żelaza powstanie ze 160 g $Fe_2O_3$? $Fe_2O_3 + 3CO \rightarrow 2Fe + 3CO_2$. Masy molowe: $Fe_2O_3$ 160, Fe 56 g/mol.'
+    answer: 112 g
+    wrong: ['56 g', '168 g', '80 g']
+    explanation: '160 g to 1 mol tlenku, a z niego powstają 2 mol żelaza: $2 \cdot 56 = 112$ g.'
+
+  - id: moles-14
+    level: 3
+    question: 'Tlenek siarki zawiera masowo 40% siarki i 60% tlenu. Jaki ma wzór? Masy molowe: S 32, O 16 g/mol.'
+    answer: '$SO_3$'
+    wrong: ['$SO_2$', '$S_2O_3$', '$SO$']
+    explanation: 'W 100 g: $40 : 32 = 1{,}25$ mol S i $60 : 16 = 3{,}75$ mol O, czyli 1 do 3.'
+
+  - id: moles-15
+    level: 2
+    question: 'Nadtlenek wodoru ma wzór rzeczywisty $H_2O_2$. Jaki jest jego wzór empiryczny?'
+    answer: '$HO$'
+    wrong: ['$H_2O$', '$HO_2$', '$H_2O_2$']
+    explanation: 'Wzór empiryczny podaje najprostszy stosunek atomów: 2 do 2 to 1 do 1.'
+
+  - id: moles-16
+    level: 3
+    question: 'Związek ma wzór empiryczny $CH_2O$ (30 g/mol) i masę molową 180 g/mol. Jaki jest jego wzór rzeczywisty?'
+    answer: '$C_6H_{12}O_6$'
+    wrong: ['$C_3H_6O_3$', '$C_5H_{10}O_5$', '$C_{12}H_{24}O_{12}$']
+    explanation: '$180 : 30 = 6$, więc każdy indeks mnożymy przez 6.'
+
+  - id: moles-17
+    level: 2
+    question: 'Ola mówi: „1 mol miedzi i 1 mol żelaza mają tę samą masę, bo zawierają tyle samo atomów”. Gdzie jest błąd?'
+    answer: Atomy tych metali mają różne masy
+    wrong: ['W molu miedzi jest więcej atomów', 'Ilości metali nie podaje się w molach', 'Każdy mol metalu ma masę 22,4 g']
+    explanation: 'Atomów jest tyle samo, ale atom miedzi jest cięższy od atomu żelaza.'
+
+  - id: moles-18
+    level: 2
+    question: 'Dla której substancji w warunkach normalnych NIE wolno przyjąć, że 1 mol zajmuje 22,4 dm³?'
+    answer: dla wody
+    wrong: ['dla azotu', 'dla metanu', 'dla helu']
+    explanation: 'Ta wartość dotyczy tylko gazów. Mol ciekłej wody to 18 g, czyli około 18 cm³.'
+
+  - id: moles-19
+    level: 2
+    question: 'Ile procent masy $CaCO_3$ stanowi wapń? Masy molowe: $CaCO_3$ 100, Ca 40 g/mol.'
+    answer: 40%
+    wrong: ['20%', '60%', '56%']
+    explanation: '$\frac{40}{100} = 40\%$. Wynik 20% bierze się z liczenia atomów (1 z 5), a nie mas.'
+
+  - id: moles-20
+    level: 3
+    question: 'Ile moli tlenu potrzeba do spalenia 22 g propanu (44 g/mol)? $C_3H_8 + 5O_2 \rightarrow 3CO_2 + 4H_2O$'
+    answer: 2,5 mol
+    wrong: ['5 mol', '0,5 mol', '10 mol']
+    explanation: '22 g to 0,5 mol propanu, a tlenu potrzeba 5 razy więcej moli.'
+
+  - id: moles-21
+    level: 2
+    question: 'Do jednakowych porcji kwasu solnego dodawano coraz więcej magnezu. Ile moli $HCl$ było w porcji?'
+    figure:
+      alt: 'Wykres liczby moli wodoru od masy magnezu. Rośnie od zera do 0,1 mol przy 2,4 g, a dalej jest poziomy'
+      box: [0, 0, 4, 0.12]
+      ratio: 0.48
+      axes: ['g Mg', 'mol H₂']
+      step: [0.4, 0.02]
+      draw:
+        - { line: [[0, 0], [2.4, 0.1], [4, 0.1]], tone: accent }
+    answer: '0,2 mol'
+    wrong: ['0,1 mol', '0,05 mol', '2,4 mol']
+    explanation: 'Od 2,4 g wodoru nie przybywa, bo skończył się kwas. Z równania $Mg + 2HCl \rightarrow MgCl_2 + H_2$ na 0,1 mol $H_2$ zużywa się 0,2 mol $HCl$.'
+
+  - id: moles-22
+    level: 3
+    question: 'Związek zawiera masowo 50% wapnia, 15% węgla i 35% azotu. Jaki ma wzór empiryczny? Masy molowe: Ca 40, C 12, N 14 g/mol.'
+    answer: '$CaCN_2$'
+    wrong: ['$Ca(CN)_2$', '$CaCN$', '$Ca_2CN$']
+    explanation: 'W 100 g jest $\frac{50}{40} = 1{,}25$ mol Ca, $\frac{15}{12} = 1{,}25$ mol C i $\frac{35}{14} = 2{,}5$ mol N. To stosunek 1 : 1 : 2.'
+
+  - id: moles-23
+    level: 3
+    question: 'Zmieszano 0,2 mol związku A i 0,3 mol związku B. Reagują w stosunku 1 : 1. Otrzymano 0,15 mol produktu. Jaka jest wydajność?'
+    answer: '75%'
+    wrong: ['50%', '67%', '85%']
+    explanation: 'Produktu może powstać najwyżej tyle, ile jest substratu w niedomiarze, czyli 0,2 mol. $0{,}15 : 0{,}2 = 75\%$.'
+
+  - id: moles-24
+    level: 3
+    question: 'Jony $Fe^{3+}$ ze 100 cm³ roztworu strącono i wyprażono do 0,16 g $Fe_2O_3$ (160 g/mol). Jakie było stężenie jonów $Fe^{3+}$?'
+    answer: '0,02 mol/dm³'
+    wrong: ['0,001 mol/dm³', '0,01 mol/dm³', '0,2 mol/dm³']
+    explanation: '$0{,}16 : 160 = 0{,}001$ mol tlenku, a w nim 0,002 mol żelaza. $0{,}002 : 0{,}1 = 0{,}02$ mol/dm³.'
+
+generators:
+  - id: mass-to-moles
+    params: { n: [2, 12] }
+    variants: &substances
+      - { F: H_2O, M: '18' }
+      - { F: CO_2, M: '44' }
+      - { F: NaOH, M: '40' }
+      - { F: CaCO_3, M: '100' }
+      - { F: NH_3, M: '17' }
+      - { F: O_2, M: '32' }
+      - { F: CH_4, M: '16' }
+    compute: { m: n*M }
+    question: 'Ile moli to **<m> g** $<F>$? Masa molowa: <M> g/mol.'
+    answer: n
+    wrong: [m - M, M, 2*n, n + 1, n + 2]
+    option: <value> mol
+    explanation: 'Masę dzielimy przez masę molową: $<m> : <M> = <n>$ mol.'
+
+  - id: moles-to-mass
+    params: { n: [2, 12] }
+    variants: *substances
+    compute: { m: n*M }
+    question: 'Jaką masę ma **<n> mol** $<F>$? Masa molowa: <M> g/mol.'
+    answer: m
+    wrong: [M, M + n, m + M, m - M]
+    option: <value> g
+    explanation: 'Liczbę moli mnożymy przez masę molową: $<n> \cdot <M> = <m>$ g.'
+
+  - id: gas-molar-volume
+    params: { k: [1, 10] }
+    variants: [{ G: tlenu }, { G: azotu }, { G: metanu }, { G: wodoru }]
+    compute: { n: 5*k, V: 112*k }
+    question: 'Jaką objętość ma **<n> mol** <G> w warunkach normalnych? Objętość molowa: 22,4 dm³/mol.'
+    answer: V
+    wrong: [56*k, 224*k, 110*k, V + 5]
+    option: <value> dm³
+    explanation: '$<n> \cdot 22{,}4 = <V>$ dm³. Dla każdego gazu jest to tyle samo.'
+
+  - id: mole-ratio
+    params: { k: [2, 9] }
+    variants:
+      - { R: 'N_2 + 3H_2 \rightarrow 2NH_3', S: H_2, a: '3', P: NH_3, b: '2' }
+      - { R: '4Al + 3O_2 \rightarrow 2Al_2O_3', S: Al, a: '4', P: Al_2O_3, b: '2' }
+      - { R: '2KClO_3 \rightarrow 2KCl + 3O_2', S: KClO_3, a: '2', P: O_2, b: '3' }
+      - { R: 'C_3H_8 + 5O_2 \rightarrow 3CO_2 + 4H_2O', S: O_2, a: '5', P: CO_2, b: '3' }
+      - { R: '2Al + 6HCl \rightarrow 2AlCl_3 + 3H_2', S: HCl, a: '6', P: H_2, b: '3' }
+      - { R: '3Fe + 2O_2 \rightarrow Fe_3O_4', S: Fe, a: '3', P: Fe_3O_4, b: '1' }
+    compute: { s: a*k, w: b*k }
+    question: 'Reakcja: $<R>$. Ile moli $<P>$ powstanie z **<s> mol** $<S>$?'
+    answer: w
+    wrong: [s, s*b, w + k, w + 1, w + 2]
+    option: <value> mol
+    explanation: 'Stosunek moli $<S>$ do $<P>$ to <a> do <b>. Mamy $<k> \cdot <a>$ mol, więc powstaje $<k> \cdot <b> = <w>$ mol.'
+
+  - id: moles-molar-mass-plot
+    variants:
+      - { M: 4 }
+      - { M: 16 }
+      - { M: 18 }
+      - { M: 28 }
+      - { M: 32 }
+      - { M: 34 }
+      - { M: 44 }
+    params: {}
+    compute: { d: 2*M }
+    question: 'Wykres pokazuje masę różnych porcji tego samego gazu. Jaka jest jego masa molowa?'
+    figure:
+      alt: 'Wykres masy gazu od liczby moli: prosta od zera. Dla 2 mol masa wynosi <d> g'
+      box: [0, 0, 6, 6*M]
+      ratio: 0.57
+      axes: ['mol', 'g']
+      step: [1, 2*M]
+      draw:
+        - { line: [[0, 0], [6, 6*M]], tone: accent }
+    answer: M
+    wrong: [2*M, M/2, 6*M, 4*M, M + 2]
+    option: '<value> g/mol'
+    explanation: 'Masa 2 mol to <d> g, więc 1 mol ma masę $<d> : 2 = <M>$ g.'

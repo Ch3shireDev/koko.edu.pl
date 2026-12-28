@@ -1,0 +1,260 @@
+title: Kwasy (Test zbiorczy)
+description: Kompleksowy przegląd wiedzy o wszystkich rodzajach kwasów, ich reakcjach i teoriach.
+icon: 🍋
+requires: [ hydroacids, oxyacids ]
+results:
+  perfect:
+    emoji: 👑
+    title: Król Kwasów!
+    text: Twoja wiedza o kwasach jest kompletna. Wzory, właściwości i nazewnictwo masz w małym palcu.
+  great:
+    emoji: 🧪
+    title: Wybitny chemik!
+    text: Bardzo dobry wynik. Jeszcze chwila i kwasy nie będą miały przed Tobą żadnych tajemnic.
+  good:
+    emoji: 🥈
+    title: Dobra robota!
+    text: Podstawy są opanowane, ale wciąż zdarzają się potknięcia przy wzorach lub właściwościach kwasów.
+  poor:
+    emoji: 🧪
+    title: Wymagana powtórka
+    text: Kwasy jeszcze trochę gryzą. Trzeba wrócić do wzorów, nazw i charakterystycznych właściwości.
+tasks:
+  - id: acids-08
+    level: 2
+    question: 'Kwas węglowy ($H_2CO_3$) jest kwasem:'
+    answer: Nietrwałym
+    wrong:
+      - Silnym
+      - Trwałym
+      - Stałym
+    explanation: Kwas węglowy łatwo rozkłada się na wodę i tlenek węgla(IV), co widzimy jako bąbelki w wodzie gazowanej.
+
+  - id: acids-10
+    level: 2
+    question: 'Wartościowość reszty kwasowej w kwasie siarkowym(IV) ($H_2SO_3$) wynosi:'
+    answer: II
+    wrong:
+      - I
+      - IV
+      - VI
+    explanation: Reszta kwasowa ma taką wartościowość, ile atomów wodoru znajduje się w cząsteczce kwasu. Tutaj są 2 wodory, więc II.
+
+  - id: acids-37
+    level: 1
+    question: 'Który z tych płynów z domu ma odczyn kwasowy?'
+    answer: 'ocet'
+    wrong:
+      - 'roztwór sody oczyszczonej'
+      - 'woda wapienna'
+      - 'płyn do udrażniania rur'
+    explanation: 'Ocet to roztwór kwasu octowego. Pozostałe płyny mają odczyn zasadowy.'
+
+  - id: acids-16
+    level: 3
+    question: 'Wzór tlenku kwasowego, z którego powstaje kwas azotowy(V), to:'
+    answer: $N_2O_5$
+    wrong:
+      - $NO$
+      - $NO_2$
+      - $N_2O_3$
+    explanation: Tlenek azotu(V) ($N_2O_5$) reagując z wodą tworzy kwas azotowy(V).
+
+  - id: acids-18
+    level: 2
+    question: Który kwas ma właściwości higroskopijne (pochłania wodę)?
+    answer: $H_2SO_4$
+    wrong:
+      - $HCl$
+      - $H_2S$
+      - $H_2CO_3$
+    explanation: Stężony kwas siarkowy(VI) jest silnie higroskopijny i może odbierać wodę substancjom.
+
+  - id: acids-21
+    level: 1
+    question: Co jest cechą wspólną wszystkich kwasów?
+    answer: Obecność wodoru
+    wrong:
+      - Obecność tlenu
+      - Obecność siarki
+      - Obecność metalu
+    explanation: Każdy kwas zawiera wodór i w roztworze wodnym może tworzyć kationy wodoru.
+
+  - id: acids-22
+    level: 2
+    question: 'W której parze są same kwasy beztlenowe?'
+    answer: '$HCl$ i $H_2S$'
+    wrong:
+      - $HCl$ i $HNO_3$
+      - $H_2S$ i $H_2SO_4$
+      - $H_2CO_3$ i $HCl$
+    explanation: 'W pozostałych parach jeden z kwasów ma w cząsteczce tlen.'
+
+  - id: acids-23
+    level: 2
+    question: 'Masz dwie probówki bez etykiet: z kwasem solnym i z roztworem wodorotlenku sodu. Jak je bezpiecznie odróżnisz?'
+    answer: Papierkiem wskaźnikowym
+    wrong: [ Porównując barwę roztworów, Dolewając do obu wody, Wąchając oba roztwory ]
+    explanation: 'Papierek w kwasie robi się czerwony, a w zasadzie niebieski. Oba roztwory są bezbarwne, a wąchanie jest niebezpieczne.'
+
+  - id: acids-24
+    level: 2
+    question: 'Który kwas ma trójwartościową resztę kwasową?'
+    answer: '$H_3PO_4$'
+    wrong: [ '$H_2SO_4$', '$HNO_3$', '$H_2SO_3$' ]
+    explanation: 'Wartościowość reszty jest równa liczbie atomów wodoru. $HNO_3$ ma trzy atomy tlenu, ale tylko jeden atom wodoru.'
+
+  - id: acids-25
+    level: 2
+    question: 'Który tlenek w reakcji z wodą NIE tworzy kwasu?'
+    answer: '$CaO$'
+    wrong: [ '$SO_3$', '$CO_2$', '$N_2O_5$' ]
+    explanation: 'Tlenek wapnia to tlenek metalu i z wodą tworzy wodorotlenek. Kwasy tlenowe powstają z tlenków niemetali.'
+
+  - id: acids-26
+    level: 3
+    question: 'Które równanie poprawnie opisuje dysocjację kwasu siarkowego(VI)?'
+    answer: '$H_2SO_4 \rightarrow 2H^+ + SO_4^{2-}$'
+    wrong: [ '$H_2SO_4 \rightarrow H^+ + SO_4^{2-}$', '$H_2SO_4 \rightarrow 2H^+ + SO_4^-$', '$H_2SO_4 \rightarrow H_2 + SO_4^{2-}$' ]
+    explanation: 'Liczba atomów i suma ładunków muszą się zgadzać: dwa kationy $H^+$ i jeden anion $SO_4^{2-}$ dają razem zero.'
+
+  - id: acids-27
+    level: 1
+    question: 'Roztwór A ma pH 2, a roztwór B ma pH 5. Który jest bardziej kwasowy?'
+    answer: Roztwór A
+    wrong: [ Roztwór B, Oba tak samo, 'Żaden, oba są zasadowe' ]
+    explanation: 'Im niższe pH, tym bardziej kwasowy roztwór. Oba są kwasowe, bo mają pH mniejsze od 7.'
+
+  - id: acids-28
+    level: 2
+    question: 'Kwaśne opady powstają głównie wtedy, gdy z wodą w powietrzu reagują:'
+    answer: tlenki siarki i azotu
+    wrong: [ tlenki wapnia i magnezu, tlen i azot, tlenek węgla(II) i wodór ]
+    explanation: 'Tlenki siarki i azotu pochodzą głównie ze spalania paliw. Z wodą tworzą kwasy.'
+
+  - id: acids-29
+    level: 3
+    question: 'Który metal nie wypiera wodoru z kwasu solnego?'
+    answer: Miedź
+    wrong: [ Cynk, Magnez, Żelazo ]
+    explanation: 'Miedź jest mniej aktywna od wodoru, więc nie reaguje z kwasem solnym.'
+
+  - id: acids-30
+    level: 1
+    question: 'Kwas prysnął ci na rękę. Co robisz najpierw?'
+    answer: Spłukuję rękę dużą ilością wody
+    wrong: [ Polewam rękę roztworem wodorotlenku sodu, Wycieram rękę i czekam, Smaruję rękę tłustym kremem ]
+    explanation: 'Bieżąca woda szybko usuwa kwas. Wodorotlenek sodu sam jest żrący.'
+
+  - id: acids-31
+    level: 3
+    question: 'Masa cząsteczkowa $H_2SO_4$ to (H: 1 u, S: 32 u, O: 16 u):'
+    answer: 98 u
+    wrong: [ 96 u, 82 u, 49 u ]
+    explanation: '$2 \cdot 1 + 32 + 4 \cdot 16 = 98$ u.'
+
+  - id: acids-32
+    level: 2
+    question: 'Stężony kwas solny dymi na powietrzu, ponieważ:'
+    answer: ulatnia się z niego chlorowodór
+    wrong: [ wrze w temperaturze pokojowej, wydziela się z niego wodór, pochłania z powietrza tlen ]
+    explanation: 'Chlorowodór jest gazem. Uwalnia się z roztworu i tworzy z parą wodną mgiełkę.'
+
+  - id: acids-33
+    level: 2
+    question: 'Stężony kwas azotowy(V) trzyma się w ciemnych butelkach, ponieważ:'
+    answer: rozkłada się pod wpływem światła
+    wrong: [ reaguje z bezbarwnym szkłem, ulatnia się tylko w jasnym świetle, zamarza pod wpływem światła ]
+    explanation: 'Światło przyspiesza rozkład kwasu, dlatego chroni się go ciemnym szkłem.'
+
+  - id: acids-34
+    level: 1
+    question: 'Słupki pokazują pH czterech cieczy. Gdzie stężenie jonów $H^+$ jest największe?'
+    figure:
+      alt: 'Wykres słupkowy pH. Sok z cytryny 2, kawa 5, woda 7, woda z mydłem 9'
+      box: [0, 0, 4, 10]
+      ratio: 0.57
+      axes: ['', 'pH']
+      step: [1, 2]
+      draw:
+        - { bars: { 'cytryna': 2, 'kawa': 5, 'woda': 7, 'mydło': 9 } }
+    answer: 'w soku z cytryny'
+    wrong: ['w wodzie z mydłem', 'w czystej wodzie', 'w kawie']
+    explanation: 'Im niższe pH, tym więcej jonów $H^+$. Najwyższy słupek oznacza więc najmniej tych jonów.'
+
+  - id: acids-35
+    level: 2
+    question: 'Kropki to jony $H^+$ w czterech roztworach. Który roztwór ma najniższe pH?'
+    figure:
+      alt: 'Cztery roztwory z kropkami. A: duże naczynie, 8 kropek. B: małe naczynie, 5 kropek. C: małe naczynie, 2 kropki. D: duże naczynie, 12 kropek. Duże mają około cztery razy większą powierzchnię'
+      box: [0, 0, 300, 140]
+      draw:
+        - { line: [[0, 0], [92, 0], [92, 110], [0, 110], [0, 0]] }
+        - { text: [46, 124], is: 'A' }
+        - { dot: [15, 20] }
+        - { dot: [45, 30] }
+        - { dot: [75, 18] }
+        - { dot: [25, 55] }
+        - { dot: [65, 60] }
+        - { dot: [14, 92] }
+        - { dot: [48, 86] }
+        - { dot: [78, 96] }
+        - { line: [[105, 0], [151, 0], [151, 55], [105, 55], [105, 0]] }
+        - { text: [128, 69], is: 'B' }
+        - { dot: [117, 12] }
+        - { dot: [138, 14] }
+        - { dot: [127, 29] }
+        - { dot: [115, 43] }
+        - { dot: [140, 42] }
+        - { line: [[164, 0], [210, 0], [210, 55], [164, 55], [164, 0]] }
+        - { text: [187, 69], is: 'C' }
+        - { dot: [178, 15] }
+        - { dot: [196, 38] }
+        - { line: [[222, 0], [300, 0], [300, 110], [222, 110], [222, 0]] }
+        - { text: [261, 124], is: 'D' }
+        - { dot: [234, 14] }
+        - { dot: [260, 18] }
+        - { dot: [286, 12] }
+        - { dot: [242, 38] }
+        - { dot: [272, 42] }
+        - { dot: [288, 62] }
+        - { dot: [234, 62] }
+        - { dot: [260, 68] }
+        - { dot: [240, 90] }
+        - { dot: [266, 94] }
+        - { dot: [288, 88] }
+        - { dot: [288, 38] }
+    answer: 'roztwór B'
+    wrong: ['roztwór A', 'roztwór C', 'roztwór D']
+    explanation: 'O pH decyduje liczba jonów $H^+$ w tej samej objętości. W B kropki są najgęściej, choć w D jest ich więcej.'
+
+  - id: acids-36
+    level: 2
+    question: 'Rysunek pokazuje jony po całkowitej dysocjacji kwasu, bez cząsteczek wody. R to reszta kwasowa. Jaki to może być kwas?'
+    figure:
+      alt: 'Naczynie z jonami: cztery kółka z napisem H+ i dwa większe z literą R'
+      box: [0, 0, 300, 110]
+      draw:
+        - { line: [[20, 0], [280, 0], [280, 110], [20, 110], [20, 0]] }
+        - { circle: [80, 70, 18], fill: true }
+        - { text: [80, 70], is: 'R' }
+        - { circle: [210, 42, 18], fill: true }
+        - { text: [210, 42], is: 'R' }
+        - { circle: [125, 85, 14] }
+        - { text: [125, 85], is: 'H⁺' }
+        - { circle: [132, 28, 14] }
+        - { text: [132, 28], is: 'H⁺' }
+        - { circle: [245, 85, 14] }
+        - { text: [245, 85], is: 'H⁺' }
+        - { circle: [50, 25, 14] }
+        - { text: [50, 25], is: 'H⁺' }
+    answer: 'kwas siarkowy(VI)'
+    wrong: ['kwas azotowy(V)', 'kwas chlorowodorowy', 'kwas fosforowy(V)']
+    explanation: 'Na jedną resztę przypadają 2 jony $H^+$, więc reszta jest dwuwartościowa, jak $SO_4$.'
+
+  - id: acids-38
+    level: 3
+    question: 'Do trzech probówek z kwasem solnym wrzucono magnez, cynk i miedź. W której nic się nie dzieje i dlaczego?'
+    answer: 'z miedzią, bo nie wypiera ona wodoru'
+    wrong: ['z cynkiem, bo pokrywa go warstwa tlenku', 'z magnezem, bo jest za mało aktywny', 'z miedzią, bo tworzy ona trwały wodorek']
+    explanation: 'Miedź leży za wodorem w szeregu aktywności, więc kwas solny jej nie roztwarza.'

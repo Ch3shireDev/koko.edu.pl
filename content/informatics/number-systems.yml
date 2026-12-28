@@ -1,0 +1,434 @@
+title: Systemy liczbowe i kodowanie
+description: System szesnastkowy, liczby ujemne, znaki i odwrotna notacja polska.
+icon: 🔢
+requires: [computational-thinking]
+
+examples:
+  - title: Odwrotna notacja polska
+    for: [number-systems-26, number-systems-17, number-systems-18, number-systems-19, number-systems-rpn]
+    problem: Oblicz 5 2 3 + *, czytając od lewej i używając stosu.
+    steps:
+      - Liczby 5, 2 i 3 kładziemy na stos.
+      - Znak + zdejmuje 2 i 3, a kładzie 5. Na stosie są 5 i 5.
+      - Znak * zdejmuje 5 i 5, a kładzie 25. To jest wynik.
+    try:
+      problem: Oblicz tak samo 4 6 2 - *.
+      steps:
+        - Znak - zdejmuje 6 i 2, a kładzie 6 - 2 = 4.
+        - 'Znak * mnoży dwie liczby ze stosu: $4 \cdot 4 = \boxed{?}$'
+      answer: '16'
+      wrong:
+        - '22'
+        - '8'
+        - '-16'
+      explanation: Odejmujemy od liczby położonej wcześniej, czyli 6 - 2. Wynik 22 to 4 · 6 - 2.
+
+  - title: Liczby ujemne w kodzie U2
+    for: [number-systems-07, number-systems-u2]
+    problem: Zapisz -6 na 8 bitach w kodzie uzupełnień do dwóch (U2).
+    steps:
+      - Liczba 6 to 00000110.
+      - 'Zamieniamy każdy bit na przeciwny: 11111001.'
+      - 'Dodajemy 1: 11111010.'
+    try:
+      problem: Zapisz tak samo -12 na 8 bitach.
+      steps:
+        - 12 to 00001100, a po zamianie bitów 11110011.
+        - Dodajemy 1 i mamy $\boxed{?}$
+      answer: '11110100'
+      wrong:
+        - '11110011'
+        - '10001100'
+        - '11110010'
+      explanation: Zapis 11110011 pomija dodanie jedynki, a 10001100 to zwykła dwunastka z bitem znaku.
+
+tasks:
+  - id: number-systems-01
+    level: 1
+    question: Zamieniasz dwójkowe 11101010 na system szesnastkowy, dzieląc bity na czwórki. Jaki jest wynik?
+    answer: EA
+    wrong:
+      - AE
+      - DA
+      - E9
+    explanation: 1110 to 14, czyli E, a 1010 to 10, czyli A.
+
+  - id: number-systems-25
+    level: 1
+    question: 'Ile różnych wartości da się zapisać na 3 bitach?'
+    answer: '8'
+    wrong:
+      - '3'
+      - '6'
+      - '7'
+    explanation: 'Każdy bit ma 2 możliwości: $2 \cdot 2 \cdot 2 = 8$. Siedem to największa liczba, ale jest jeszcze zero.'
+
+  - id: number-systems-03
+    level: 1
+    question: Ile cyfr szesnastkowych wystarczy, żeby zapisać dowolną liczbę 32-bitową?
+    answer: '8'
+    wrong:
+      - '2'
+      - '4'
+      - '16'
+    explanation: 'Jedna cyfra szesnastkowa odpowiada dokładnie 4 bitom, a 32 : 4 = 8.'
+
+  - id: number-systems-04
+    level: 2
+    question: Jaką liczbą dziesiętną jest ósemkowe 75?
+    answer: '61'
+    wrong:
+      - '75'
+      - '113'
+      - '47'
+    explanation: 7 · 8 + 5 = 61. Wynik 113 dałoby odwrotne przeliczenie, z dziesiętnego na ósemkowy.
+
+  - id: number-systems-05
+    level: 2
+    question: Dodajesz dwójkowo 1011 + 110. Jaki jest wynik?
+    answer: '10001'
+    wrong:
+      - '1121'
+      - '1101'
+      - '10011'
+    explanation: 'W systemie dwójkowym 1 + 1 to 0 i jedynka przeniesienia. Sprawdzenie: 11 + 6 = 17.'
+
+  - id: number-systems-06
+    level: 3
+    question: W pewnym systemie pozycyjnym zapis 121 oznacza dziesiętne 36. Jaka jest podstawa tego systemu?
+    answer: '5'
+    wrong:
+      - '4'
+      - '6'
+      - '8'
+    explanation: 25 + 2 · 5 + 1 = 36. Dla podstawy 6 zapis 121 oznacza 49.
+
+  - id: number-systems-07
+    level: 2
+    question: Jaki zakres mają liczby zapisane na 8 bitach w kodzie U2?
+    answer: od -128 do 127
+    wrong:
+      - od -127 do 127
+      - od -128 do 128
+      - od 0 do 255
+    explanation: 8 bitów daje 256 wzorców. Jeden z nich to zero, dlatego liczb dodatnich jest o jedną mniej niż ujemnych.
+
+  - id: number-systems-08
+    level: 2
+    question: Licznik ma 8 bitów i przechowuje liczby od 0 do 255. Pokazuje 250, a program dodaje 10. Jaka będzie wartość?
+    answer: '4'
+    wrong:
+      - '260'
+      - '255'
+      - '5'
+    explanation: 260 się nie mieści, więc ginie najstarszy bit i zostaje 260 - 256. To przepełnienie.
+
+  - id: number-systems-09
+    level: 3
+    question: Zmienna 8-bitowa w kodzie U2 ma wartość 100, a program dodaje do niej 50. Jaką wartość odczyta?
+    answer: '-106'
+    wrong:
+      - '150'
+      - '127'
+      - '-22'
+    explanation: 150 przekracza 127, więc te same bity oznaczają 150 - 256 = -106.
+
+  - id: number-systems-10
+    level: 2
+    question: |-
+      Co wypisze program?
+      ```
+      print(0.1 + 0.2 == 0.3)
+      ```
+    answer: 'False'
+    wrong:
+      - 'True'
+      - '0.3'
+      - błąd
+    explanation: Tych ułamków nie da się dokładnie zapisać dwójkowo, więc suma to 0.30000000000000004. Porównuj z małą tolerancją.
+
+  - id: number-systems-11
+    level: 2
+    question: Jak zapiszesz 0,625 w systemie dwójkowym?
+    answer: 0,101
+    wrong:
+      - 0,110
+      - 0,011
+      - 0,1001
+    explanation: 0,625 = 0,5 + 0,125, a pozycje po przecinku mają wartości 1/2, 1/4, 1/8.
+
+  - id: number-systems-12
+    level: 3
+    question: Który ułamek ma skończony zapis dwójkowy?
+    answer: 0,375
+    wrong:
+      - 0,1
+      - 0,3
+      - 0,6
+    explanation: 0,375 = 3/8, a mianownik jest potęgą dwójki. W pozostałych mianownik zawiera piątkę.
+
+  - id: number-systems-13
+    level: 3
+    question: |-
+      Co wypisze program?
+      ```
+      x = 1e16
+      print((x + 1) - x)
+      ```
+    answer: '0.0'
+    wrong:
+      - '1.0'
+      - '1'
+      - '1e16'
+    explanation: Liczba zmiennoprzecinkowa ma około 16 cyfr znaczących. Dodana jedynka się w nich nie mieści i ginie przy zaokrągleniu.
+
+  - id: number-systems-14
+    level: 1
+    question: |-
+      Co wypisze program?
+      ```
+      print(chr(ord('C') + 2))
+      ```
+    answer: E
+    wrong:
+      - C2
+      - D
+      - '69'
+    explanation: ord daje kod znaku, a chr zamienia kod z powrotem na znak. Dwa miejsca za C jest E.
+
+  - id: number-systems-15
+    level: 2
+    question: W UTF-8 polska litera ze znakiem (np. ż, ó, ł) zajmuje 2 bajty, a zwykła litera łacińska 1 bajt. Ile bajtów zajmie słowo „żółw”?
+    answer: '7'
+    wrong:
+      - '4'
+      - '5'
+      - '8'
+    explanation: 2 + 2 + 2 + 1 = 7. Dlatego liczba bajtów pliku nie zawsze jest równa liczbie znaków.
+
+  - id: number-systems-26
+    level: 1
+    question: 'Dlaczego w odwrotnej notacji polskiej nie potrzeba nawiasów?'
+    answer: 'Kolejność działań wynika z samego zapisu'
+    wrong:
+      - 'Mnożenie zawsze wykonuje się jako pierwsze'
+      - 'Można w niej używać tylko dodawania'
+      - 'Działania wykonuje się od prawej do lewej'
+    explanation: 'Każdy znak działania łączy dwa ostatnie wyniki przed nim, więc nie ma wątpliwości, co policzyć najpierw.'
+
+  - id: number-systems-17
+    level: 2
+    question: Jak zapiszesz a + b * c w odwrotnej notacji polskiej?
+    answer: a b c * +
+    wrong:
+      - a b + c *
+      - a b * c +
+      - + a * b c
+    explanation: Mnożenie jest pierwsze, więc jego znak stoi wcześniej. Zapis a b + c * oznacza (a + b) * c.
+
+  - id: number-systems-18
+    level: 2
+    question: |-
+      Oblicz wyrażenie w odwrotnej notacji polskiej:
+      8 3 2 - / 4 +
+    answer: '12'
+    wrong:
+      - '5'
+      - '6'
+      - '2'
+    explanation: 3 - 2 = 1, potem 8 / 1 = 8, na końcu 8 + 4 = 12.
+
+  - id: number-systems-19
+    level: 3
+    question: |-
+      Obliczasz to wyrażenie za pomocą stosu. Ile liczb najwięcej leży na nim jednocześnie?
+      5 1 2 + 4 * + 3 -
+    answer: '3'
+    wrong:
+      - '2'
+      - '4'
+      - '5'
+    explanation: Najwięcej jest po wczytaniu 5, 1, 2. Potem każdy znak zamienia dwie liczby na jedną.
+
+  - id: number-systems-20
+    level: 2
+    question: 'Kolor na stronie ma kod #FF8000. Kolejne pary cyfr to czerwony, zielony i niebieski. Ile wynosi zielony?'
+    answer: '128'
+    wrong:
+      - '80'
+      - '8'
+      - '255'
+    explanation: 80 w systemie szesnastkowym to 8 · 16 = 128. Kolor jest pomarańczowy.
+
+  - id: number-systems-21
+    level: 2
+    question: |-
+      Znak & porównuje bity dwóch liczb i daje 1 tam, gdzie obie mają 1. Co wypisze ten program?
+      ```
+      print(12 & 10)
+      ```
+    answer: '8'
+    wrong:
+      - '22'
+      - '14'
+      - '6'
+    explanation: 1100 i 1010 mają wspólną jedynkę tylko na pozycji o wartości 8. Wynik 14 to suma logiczna (or).
+
+  - id: number-systems-22
+    level: 1
+    question: Bramka XOR daje 1 tylko wtedy, gdy jej wejścia są różne. Co da kolejno dla par 1 i 1, 1 i 0, 0 i 1, 0 i 0?
+    answer: 0, 1, 1, 0
+    wrong:
+      - 1, 1, 1, 0
+      - 1, 0, 0, 0
+      - 1, 0, 0, 1
+    explanation: Zapis 1, 1, 1, 0 daje bramka OR, a 1, 0, 0, 0 bramka AND.
+
+  - id: number-systems-23
+    level: 2
+    question: 'Dla których wejść ten układ da na wyjściu 0?'
+    figure:
+      alt: 'Układ bramek. A i B wchodzą do bramki AND. C wchodzi do bramki NOT. Wyniki obu bramek wchodzą do bramki OR, a z niej wychodzi wynik'
+      box: [0, 0.4, 10, 4.8]
+      draw:
+        - { text: [0.4, 4.4], is: A }
+        - { text: [0.4, 3.6], is: B }
+        - { text: [0.4, 1.2], is: C }
+        - { line: [[0.8, 4.4], [2.6, 4.4]] }
+        - { line: [[0.8, 3.6], [2.6, 3.6]] }
+        - { line: [[2.6, 3.25], [4.5, 3.25], [4.5, 4.75], [2.6, 4.75], [2.6, 3.25]] }
+        - { text: [3.55, 4], is: AND }
+        - { line: [[4.5, 4], [5.4, 4], [5.4, 3], [6.2, 3]] }
+        - { line: [[6.2, 1.85], [8.1, 1.85], [8.1, 3.35], [6.2, 3.35], [6.2, 1.85]] }
+        - { text: [7.15, 2.6], is: OR }
+        - { line: [[8.1, 2.6], [9.1, 2.6]], arrow: true }
+        - { text: [9.7, 2.6], is: '?' }
+        - { line: [[0.8, 1.2], [2.6, 1.2]] }
+        - { line: [[2.6, 0.45], [4.5, 0.45], [4.5, 1.95], [2.6, 1.95], [2.6, 0.45]] }
+        - { text: [3.55, 1.2], is: NOT }
+        - { line: [[4.5, 1.2], [5.4, 1.2], [5.4, 2.2], [6.2, 2.2]] }
+    answer: 'A = 1, B = 0, C = 1'
+    wrong: ['A = 1, B = 1, C = 1', 'A = 0, B = 0, C = 0', 'A = 0, B = 1, C = 0']
+    explanation: 'OR daje 0 tylko wtedy, gdy oba wejścia są zerami. AND musi więc dać 0, a C musi być jedynką, bo NOT ją odwróci.'
+
+  - id: number-systems-24
+    level: 3
+    question: 'Każde wejście może być równe 0 albo 1. Dla ilu z 8 ustawień wejść ten układ da na wyjściu 1?'
+    figure:
+      alt: 'Układ bramek. A i B wchodzą do bramki AND. Jej wynik i C wchodzą do bramki OR, a z niej wychodzi wynik'
+      box: [0, 0.8, 10, 4.8]
+      draw:
+        - { text: [0.4, 4.4], is: A }
+        - { text: [0.4, 3.6], is: B }
+        - { text: [0.4, 1.2], is: C }
+        - { line: [[0.8, 4.4], [2.6, 4.4]] }
+        - { line: [[0.8, 3.6], [2.6, 3.6]] }
+        - { line: [[2.6, 3.25], [4.5, 3.25], [4.5, 4.75], [2.6, 4.75], [2.6, 3.25]] }
+        - { text: [3.55, 4], is: AND }
+        - { line: [[4.5, 4], [5.4, 4], [5.4, 3], [6.2, 3]] }
+        - { line: [[6.2, 1.85], [8.1, 1.85], [8.1, 3.35], [6.2, 3.35], [6.2, 1.85]] }
+        - { text: [7.15, 2.6], is: OR }
+        - { line: [[8.1, 2.6], [9.1, 2.6]], arrow: true }
+        - { text: [9.7, 2.6], is: '?' }
+        - { line: [[0.8, 1.2], [5.4, 1.2], [5.4, 2.2], [6.2, 2.2]] }
+    answer: '5'
+    wrong: ['4', '3', '6']
+    explanation: 'Gdy C = 1, wynik to zawsze 1: to 4 ustawienia. Gdy C = 0, jedynkę daje tylko A = 1 i B = 1. Razem 5.'
+
+  - id: number-systems-27
+    level: 2
+    question: 'Jaką liczbą dziesiętną jest trójkowe 2102?'
+    answer: '65'
+    wrong: ['38', '56', '71']
+    explanation: '$2 \cdot 27 + 1 \cdot 9 + 0 \cdot 3 + 2 \cdot 1 = 65$. Kolejne pozycje to potęgi trójki.'
+
+  - id: number-systems-28
+    level: 2
+    question: 'Jak zapiszesz dziewiątkowe 75 w systemie trójkowym?'
+    answer: '2112'
+    wrong: ['2100', '1221', '75']
+    explanation: '9 to trzy razy trzy, więc każda cyfra dziewiątkowa to dwie trójkowe: 7 = 21, a 5 = 12.'
+
+  - id: number-systems-29
+    level: 3
+    question: 'Dodajesz piątkowe 132 i pewną liczbę, a suma to dziesiętne 100. Ile wynosi ta liczba w systemie piątkowym?'
+    answer: '213'
+    wrong: ['58', '223', '312']
+    explanation: 'Piątkowe 132 to $25 + 15 + 2 = 42$. Brakuje 58, a $58 = 2 \cdot 25 + 1 \cdot 5 + 3$.'
+
+  - id: number-systems-30
+    level: 2
+    question: 'Jakiej liczby brakuje w dodawaniu dwójkowym? 1011 + ? = 10101'
+    answer: '1010'
+    wrong: ['1100', '1110', '110']
+    explanation: 'Dziesiętnie: $21 - 11 = 10$, czyli 1010.'
+
+generators:
+  - id: number-systems-hex
+    params: {a: [1, 9]}
+    variants:
+      - {c: A, v: '10'}
+      - {c: B, v: '11'}
+      - {c: C, v: '12'}
+      - {c: D, v: '13'}
+      - {c: E, v: '14'}
+      - {c: F, v: '15'}
+    compute: {p: 16*a, w: 16*a + v}
+    question: Jaką liczbą dziesiętną jest szesnastkowe <a><c>?
+    answer: w
+    wrong: [10*a + v, a + v, 16*v + a, w + 1, w - 1, 16*a]
+    option: <value>
+    explanation: 'Cyfra <c> to <v>, a <a> stoi na pozycji o wartości 16: <a> · 16 + <v> = <w>.'
+
+  - id: number-systems-u2
+    params: {x: [2, 60]}
+    compute: {u: 256 - x, w: 0 - x}
+    question: Osiem bitów czytanych jako liczba bez znaku daje <u>. Jaką liczbę oznaczają te same bity w kodzie U2?
+    answer: w
+    wrong: [x, 1 - x, 0 - x - 1, 128 - x, x - 128, 0 - u]
+    option: <value>
+    explanation: 'Najstarszy bit to 1, więc liczba jest ujemna: <u> - 256 = <w>.'
+
+  - id: number-systems-rpn
+    params: {a: [2, 9], b: [2, 9], c: [2, 9]}
+    compute: {p: b + c, w: a*(b + c)}
+    question: |-
+      Oblicz wyrażenie w odwrotnej notacji polskiej:
+      <a> <b> <c> + *
+    answer: w
+    wrong: [a*b + c, a + b*c, a + b + c, w + a, a*b*c + 1, w - 1]
+    option: <value>
+    explanation: 'Znak + dodaje dwie ostatnie liczby: <b> + <c> = <p>. Potem <a> · <p> = <w>.'
+
+  - id: number-systems-tree
+    params: {a: [3, 9], b: [3, 9], c: [1, 5], d: [1, 4]}
+    compute: {i: a*b, s: c + d, w: a*b - c - d}
+    question: 'Drzewo przedstawia wyrażenie: każdy znak łączy wyniki dwóch gałęzi pod nim. Ile wynosi to wyrażenie?'
+    figure:
+      alt: 'Drzewo wyrażenia. Na górze minus. Po lewej mnożenie liczb <a> i <b>. Po prawej dodawanie liczb <c> i <d>'
+      box: [0, 0.4, 10, 5.6]
+      draw:
+        - { line: [[4.57, 4.66], [2.93, 3.34]] }
+        - { line: [[5.43, 4.66], [7.07, 3.34]] }
+        - { line: [[2.2, 2.54], [1.5, 1.46]] }
+        - { line: [[2.8, 2.54], [3.5, 1.46]] }
+        - { line: [[7.2, 2.54], [6.5, 1.46]] }
+        - { line: [[7.8, 2.54], [8.5, 1.46]] }
+        - { circle: [5, 5, 0.55] }
+        - { text: [5, 5], is: − }
+        - { circle: [2.5, 3, 0.55] }
+        - { text: [2.5, 3], is: '*' }
+        - { circle: [7.5, 3, 0.55] }
+        - { text: [7.5, 3], is: '+' }
+        - { circle: [1.2, 1, 0.55] }
+        - { text: [1.2, 1], is: '<a>' }
+        - { circle: [3.8, 1, 0.55] }
+        - { text: [3.8, 1], is: '<b>' }
+        - { circle: [6.2, 1, 0.55] }
+        - { text: [6.2, 1], is: '<c>' }
+        - { circle: [8.8, 1, 0.55] }
+        - { text: [8.8, 1], is: '<d>' }
+    answer: w
+    wrong: [w + d + d, i + s, a + b - c*d, s - i, w + c, w - 1]
+    option: '<value>'
+    explanation: 'Najpierw liczysz gałęzie: <a> · <b> = <i> oraz <c> + <d> = <s>. Potem <i> - <s> = <w>. Bez drzewa trzeba by tu wpisać nawias.'

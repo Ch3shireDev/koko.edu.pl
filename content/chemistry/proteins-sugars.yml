@@ -1,0 +1,332 @@
+title: Białka i cukry
+description: Wykrywanie i denaturacja białek, glukoza, skrobia i celuloza.
+icon: 🍞
+requires:
+  - amines-amino-acids
+
+examples:
+  - title: Klasyfikacja cukru prostego
+    for: [proteins-sugars-08, proteins-sugars-20, proteins-sugars-21]
+    problem: 'Glukoza ma wzór $CHO-(CHOH)_4-CH_2OH$. Do jakich cukrów należy?'
+    steps:
+      - 'Liczysz atomy węgla: $1 + 4 + 1 = 6$, czyli to heksoza.'
+      - 'Grupa $-CHO$ to grupa aldehydowa, więc dodajesz człon „aldo”.'
+      - Glukoza jest aldoheksozą.
+    try:
+      problem: 'Fruktoza ma wzór $CH_2OH-CO-(CHOH)_3-CH_2OH$. Do jakich cukrów należy?'
+      steps:
+        - 'Atomów węgla jest $1 + 1 + 3 + 1 = 6$.'
+        - 'Grupa $CO$ leży między atomami węgla, więc fruktoza to $\boxed{?}$'
+      answer: ketoheksoza
+      wrong:
+        - aldoheksoza
+        - ketopentoza
+        - aldopentoza
+      explanation: Grupa karbonylowa wewnątrz łańcucha to grupa ketonowa, a 6 atomów węgla oznacza heksozę.
+
+tasks:
+  - id: proteins-sugars-01
+    level: 1
+    question: Do roztworu białka dodano $NaOH$ i trochę roztworu $CuSO_4$. Co widać?
+    answer: fioletowe zabarwienie
+    wrong:
+      - ceglasty osad
+      - żółte zabarwienie
+      - lustro srebrne
+    explanation: To reakcja biuretowa, która wykrywa wiązania peptydowe. Żółty kolor daje stężony kwas azotowy(V).
+
+  - id: proteins-sugars-02
+    level: 2
+    question: Kropla stężonego $HNO_3$ zostawia na skórze żółtą plamę. Z czym reaguje kwas?
+    answer: z pierścieniami aromatycznymi w białkach
+    wrong:
+      - z wiązaniami podwójnymi w tłuszczach skóry
+      - z grupami hydroksylowymi cukrów
+      - z jonami sodu zawartymi w pocie
+    explanation: To reakcja ksantoproteinowa. Pierścienie mają reszty niektórych aminokwasów, na przykład tyrozyny.
+
+  - id: proteins-sugars-03
+    level: 2
+    question: Osad białka po dodaniu $NaCl$ znika w dużej ilości wody. Osad po dodaniu $CuSO_4$ nie znika. Co zaszło?
+    answer: Najpierw wysolenie, a w drugiej próbie denaturacja
+    wrong:
+      - Najpierw denaturacja, a w drugiej próbie wysolenie
+      - W obu próbach denaturacja białka
+      - W obu próbach wysolenie białka
+    explanation: Wysolenie jest odwracalne. Jony metalu ciężkiego trwale niszczą przestrzenną budowę białka.
+
+  - id: proteins-sugars-04
+    level: 3
+    question: Dlaczego przy zatruciu solami metali ciężkich podawano dawniej białko jaja lub mleko?
+    answer: Białko wiąże jony metalu
+    wrong:
+      - Białko utlenia jony metalu
+      - Białko zobojętnia te sole jak zasada
+      - Białko redukuje jony do czystego metalu
+    explanation: 'Jony denaturują podane białko zamiast białek organizmu. Przy zatruciu zawsze dzwonisz po pomoc: 112.'
+
+  - id: proteins-sugars-05
+    level: 1
+    question: W jakiej reakcji z aminokwasów powstają białka?
+    answer: kondensacji, z oddaniem wody
+    wrong:
+      - addycji, bez produktu ubocznego
+      - hydrolizy, z udziałem wody
+      - estryfikacji, z udziałem alkoholu
+    explanation: Każde wiązanie peptydowe powstaje z oddaniem cząsteczki wody. Hydroliza to proces odwrotny.
+
+  - id: proteins-sugars-06
+    level: 2
+    question: Czego nie zmienia denaturacja białka podczas gotowania?
+    answer: kolejności aminokwasów
+    wrong:
+      - kształtu cząsteczki
+      - rozpuszczalności w wodzie
+      - działania białka w organizmie
+    explanation: Pękają słabsze oddziaływania, a wiązania peptydowe zostają. Rozrywa je dopiero hydroliza.
+
+  - id: proteins-sugars-07
+    level: 1
+    question: Który cukier nie ulega hydrolizie?
+    answer: fruktoza
+    wrong:
+      - sacharoza
+      - skrobia
+      - celuloza
+    explanation: Fruktoza jest cukrem prostym, więc nie da się jej rozłożyć na mniejsze cukry.
+
+  - id: proteins-sugars-08
+    level: 2
+    question: Cukier prosty ma w cząsteczce 5 atomów węgla i grupę aldehydową. Jak go zaklasyfikujesz?
+    answer: aldopentoza
+    wrong:
+      - aldoheksoza
+      - ketopentoza
+      - ketoheksoza
+    explanation: „Aldo” oznacza grupę aldehydową, a „pentoza” 5 atomów węgla. Przykładem jest ryboza.
+
+  - id: proteins-sugars-09
+    level: 3
+    question: Glukoza rozpuszcza $Cu(OH)_2$ na zimno i powstaje szafirowy roztwór. Jaką cechę jej budowy to pokazuje?
+    answer: wiele grup hydroksylowych
+    wrong:
+      - jedną grupę aldehydową
+      - pierścień aromatyczny
+      - wiązanie peptydowe
+    explanation: Tak samo zachowuje się glicerol. Grupę aldehydową wykrywa dopiero ceglasty osad po ogrzaniu.
+
+  - id: proteins-sugars-10
+    level: 1
+    question: Czego użyjesz, żeby pokazać właściwości redukujące glukozy?
+    answer: $Cu(OH)_2$ i ogrzewania
+    wrong:
+      - jodu w roztworze $KI$
+      - stężonego $HNO_3$
+      - fenoloftaleiny i $NaOH$
+    explanation: Glukoza redukuje miedź(II) i powstaje ceglasty $Cu_2O$. Jod wykrywa skrobię, a $HNO_3$ białka.
+
+  - id: proteins-sugars-11
+    level: 3
+    question: Fruktoza ma grupę ketonową, a mimo to daje dodatnią próbę Tollensa. Dlaczego?
+    answer: W roztworze zasadowym zmienia się w glukozę
+    wrong:
+      - W roztworze zasadowym hydrolizuje do glukozy i fruktozy
+      - Wszystkie ketony redukują jony srebra
+      - Jej grupy hydroksylowe wytrącają chlorek srebra
+    explanation: Odczynnik Tollensa jest zasadowy, a w takim środowisku powstają cukry z grupą aldehydową. Zwykłe ketony tego nie robią.
+
+  - id: proteins-sugars-12
+    level: 2
+    question: Glukoza i fruktoza mają ten sam wzór $C_6H_{12}O_6$. Co je łączy?
+    answer: Są izomerami z różnymi grupami karbonylowymi
+    wrong:
+      - Są homologami z tą samą grupą karbonylową
+      - Są tym samym związkiem w dwóch roztworach
+      - Są cząsteczkami dwucukru i cukru prostego
+    explanation: Glukoza ma grupę aldehydową, a fruktoza ketonową. Homologi różniłyby się o $CH_2$.
+
+  - id: proteins-sugars-13
+    level: 2
+    question: Rośliny tworzą glukozę w fotosyntezie. Jaka liczba powinna stać przed $O_2$? $6CO_2 + 6H_2O \rightarrow C_6H_{12}O_6 + \boxed{?}O_2$
+    answer: '6'
+    wrong:
+      - '3'
+      - '9'
+      - '12'
+    explanation: Po lewej jest $12 + 6 = 18$ atomów tlenu. W glukozie jest 6, więc zostaje 12, czyli 6 cząsteczek $O_2$.
+
+  - id: proteins-sugars-14
+    level: 1
+    question: Na kromkę chleba i na bawełnianą watę kapnięto roztworem jodu. Co ciemnieje na granatowo?
+    answer: tylko chleb
+    wrong:
+      - tylko wata
+      - chleb i wata
+      - ani chleb, ani wata
+    explanation: Chleb zawiera skrobię. Bawełna to celuloza, która nie daje z jodem granatowego koloru.
+
+  - id: proteins-sugars-15
+    level: 2
+    question: Skrobia i celuloza powstają z glukozy, ale trawisz tylko skrobię. Dlaczego?
+    answer: Reszty glukozy są w nich inaczej połączone
+    wrong:
+      - Celuloza zawiera też reszty fruktozy
+      - Celuloza zawiera wiązania peptydowe
+      - Skrobia jest cukrem prostym, a celuloza złożonym
+    explanation: Enzymy człowieka pasują tylko do wiązań w skrobi. Celuloza działa jako błonnik.
+
+  - id: proteins-sugars-16
+    level: 2
+    question: 'Masz dwa białe proszki: skrobię i celulozę. Jak je odróżnisz bez jodu?'
+    answer: Ogrzejesz je z wodą i sprawdzisz, gdzie powstał kleik
+    wrong:
+      - Dodasz zimnej wody i sprawdzisz, co się rozpuściło
+      - Ogrzejesz je z odczynnikiem Tollensa i poszukasz lustra
+      - Dodasz stężony $HNO_3$ i poszukasz żółtej barwy
+    explanation: Skrobia pęcznieje w gorącej wodzie i tworzy kleik. Oba cukry nie mają właściwości redukujących.
+
+  - id: proteins-sugars-17
+    level: 3
+    question: Kleik skrobiowy długo gotowano z kwasem i zobojętniono. Jod go nie barwi, a próba Trommera jest dodatnia. Co się stało?
+    answer: Skrobia zhydrolizowała do glukozy
+    wrong:
+      - Skrobia uległa denaturacji
+      - Skrobia utleniła się do $CO_2$
+      - Skrobia zmieniła się w celulozę
+    explanation: Kwas przyspiesza rozpad wiązań między resztami glukozy. Denaturacja dotyczy białek.
+
+  - id: proteins-sugars-18
+    level: 2
+    question: Próbka nie barwi się z jodem ani w reakcji biuretowej, a w próbie Trommera daje ceglasty osad. Co to może być?
+    answer: roztwór glukozy
+    wrong:
+      - roztwór sacharozy
+      - kleik skrobiowy
+      - roztwór białka jaja
+    explanation: Ceglasty osad daje cukier redukujący. Sacharoza nie ma właściwości redukujących.
+
+  - id: proteins-sugars-19
+    level: 1
+    question: Dlaczego glukoza bardzo dobrze rozpuszcza się w wodzie?
+    answer: Jej grupy OH tworzą z wodą wiązania wodorowe
+    wrong:
+      - Jej cząsteczki rozpadają się w wodzie na jony
+      - Jej długi łańcuch węglowy jest hydrofobowy
+      - Jej cząsteczki reagują z wodą i powstaje kwas
+    explanation: Pięć grup $-OH$ mocno oddziałuje z wodą. Glukoza nie dysocjuje, więc roztwór nie przewodzi prądu.
+
+  - id: proteins-sugars-20
+    level: 3
+    question: Dlaczego glukozę zaliczamy do polihydroksyaldehydów?
+    answer: Ma grupę aldehydową i pięć hydroksylowych
+    wrong:
+      - Ma grupę ketonową i pięć hydroksylowych
+      - Ma pięć grup aldehydowych i jedną hydroksylową
+      - Ma grupę karboksylową i cztery hydroksylowe
+    explanation: We wzorze $CHO-(CHOH)_4-CH_2OH$ są 4 grupy $-OH$ w środku i jedna na końcu. Zestaw z grupą ketonową ma fruktoza.
+
+  - id: proteins-sugars-21
+    level: 1
+    question: 'Do której grupy cukrów należy ten związek?'
+    figure:
+      alt: 'Łańcuch sześciu atomów węgla w pionie. Od góry: CH2OH, C z podwójnie związanym O, trzy atomy C, każdy z H i OH, na dole CH2OH'
+      box: [0, 0, 300, 175]
+      draw:
+        - { line: [[150, 155], [150, 144]] }
+        - { line: [[158.5, 136.8], [186.5, 136.8]] }
+        - { line: [[158.5, 131.2], [186.5, 131.2]] }
+        - { line: [[150, 124], [150, 113]] }
+        - { line: [[150, 93], [150, 82]] }
+        - { line: [[150, 62], [150, 51]] }
+        - { line: [[150, 31], [150, 20]] }
+        - { line: [[113.5, 103], [141.5, 103]] }
+        - { line: [[158.5, 103], [186.5, 103]] }
+        - { line: [[113.5, 72], [141.5, 72]] }
+        - { line: [[158.5, 72], [186.5, 72]] }
+        - { line: [[113.5, 41], [141.5, 41]] }
+        - { line: [[158.5, 41], [186.5, 41]] }
+        - { text: [169.5, 165], is: 'CH₂OH' }
+        - { text: [150, 134], is: 'C' }
+        - { text: [195, 134], is: 'O' }
+        - { text: [169.5, 10], is: 'CH₂OH' }
+        - { text: [150, 103], is: 'C' }
+        - { text: [99.5, 103], is: 'HO' }
+        - { text: [195, 103], is: 'H' }
+        - { text: [150, 72], is: 'C' }
+        - { text: [105, 72], is: 'H' }
+        - { text: [200.5, 72], is: 'OH' }
+        - { text: [150, 41], is: 'C' }
+        - { text: [105, 41], is: 'H' }
+        - { text: [200.5, 41], is: 'OH' }
+    answer: 'do ketoheksoz'
+    wrong: ['do aldoheksoz', 'do ketopentoz', 'do aldopentoz']
+    explanation: 'Atomów węgla jest 6, a grupa $C=O$ leży wewnątrz łańcucha, więc to grupa ketonowa. Tak zbudowana jest fruktoza.'
+
+  - id: proteins-sugars-22
+    level: 1
+    question: 'Sześciokąty to reszty glukozy. Ile cząsteczek wody potrzeba, żeby rozłożyć tę cząsteczkę na glukozę?'
+    figure:
+      alt: 'Cztery sześciokąty połączone w łańcuch, między sąsiednimi jest atom O'
+      box: [0, 0, 300, 60]
+      draw:
+        - { line: [[55, 30], [44, 49.05], [22, 49.05], [11, 30], [22, 10.95], [44, 10.95], [55, 30]] }
+        - { line: [[133, 30], [122, 49.05], [100, 49.05], [89, 30], [100, 10.95], [122, 10.95], [133, 30]] }
+        - { line: [[55, 30], [64, 30]] }
+        - { line: [[80, 30], [89, 30]] }
+        - { text: [72, 30], is: 'O' }
+        - { line: [[211, 30], [200, 49.05], [178, 49.05], [167, 30], [178, 10.95], [200, 10.95], [211, 30]] }
+        - { line: [[133, 30], [142, 30]] }
+        - { line: [[158, 30], [167, 30]] }
+        - { text: [150, 30], is: 'O' }
+        - { line: [[289, 30], [278, 49.05], [256, 49.05], [245, 30], [256, 10.95], [278, 10.95], [289, 30]] }
+        - { line: [[211, 30], [220, 30]] }
+        - { line: [[236, 30], [245, 30]] }
+        - { text: [228, 30], is: 'O' }
+    answer: '3'
+    wrong: ['2', '4', '5']
+    explanation: 'Woda rozrywa każde wiązanie przez atom tlenu, a są trzy. Z 4 reszt powstają 4 cząsteczki glukozy.'
+
+  - id: proteins-sugars-23
+    level: 3
+    question: 'Do odczynnika Tollensa dodano osobno roztwory glukozy, fruktozy, maltozy i sacharozy. W której probówce **nie** powstanie lustro srebrne?'
+    answer: 'z sacharozą'
+    wrong: ['z fruktozą', 'z maltozą', 'z glukozą']
+    explanation: 'W sacharozie oba pierścienie są połączone tak, że żaden się nie otworzy. Fruktoza w zasadowym odczynniku zamienia się w glukozę, więc daje wynik dodatni.'
+
+generators:
+  - id: starch-glucose-units
+    params:
+      k:
+        - 2
+        - 60
+    compute:
+      n: 50*k
+      M: 162*n
+    question: 'Łańcuch skrobi ma masę cząsteczkową około **<M> u**. Reszta glukozy $C_6H_{10}O_5$ ma masę 162 u. Z ilu reszt składa się łańcuch?'
+    answer: n
+    wrong:
+      - 45*k
+      - 100*k
+      - 25*k
+      - n + 10
+      - n - 10
+    option: <value>
+    explanation: 'Dzielisz masę łańcucha przez masę reszty: $<M> : 162 = <n>$. Cząsteczka glukozy ma 180 u, ale przy łączeniu oddaje wodę.'
+
+  - id: glucose-respiration
+    params:
+      n:
+        - 1
+        - 20
+    compute:
+      x: 6*n
+    question: 'W komórkach utleniła się całkowicie glukoza $C_6H_{12}O_6$ w ilości **<n> mol**. Ile moli $CO_2$ powstało?'
+    answer: x
+    wrong:
+      - n
+      - 2*n
+      - 3*n
+      - 12*n
+      - x + 1
+    option: <value> mol
+    explanation: 'Z 6 atomów węgla powstaje 6 cząsteczek $CO_2$, więc $6 \cdot <n> = <x>$ mol. Dwie cząsteczki $CO_2$ daje fermentacja alkoholowa.'

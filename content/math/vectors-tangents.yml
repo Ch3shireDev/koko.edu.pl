@@ -1,0 +1,299 @@
+title: Wektory i styczne
+description: Wektory, wzajemne położenie prostej i okręgu, punkty wspólne okręgów.
+icon: 🧭
+requires: [analytic-geometry]
+
+examples:
+  - title: Wektor i jego długość
+    for: [vectors-tangents-01, vectors-tangents-02, vectors-tangents-length]
+    problem: 'Dane są punkty $A = (1, 2)$ i $B = (7, 10)$. Wyznacz współrzędne i długość wektora $\overrightarrow{AB}$.'
+    steps:
+      - 'Od współrzędnych końca odejmujemy współrzędne początku: $[7 - 1, 10 - 2] = [6, 8]$.'
+      - 'Długość z twierdzenia Pitagorasa: $\sqrt{6^2 + 8^2} = \sqrt{100} = 10$.'
+    try:
+      problem: 'Jaką długość ma wektor $[-5, 12]$?'
+      steps:
+        - '$(-5)^2 + 12^2 = 25 + 144 = 169$'
+        - '$\sqrt{169} = \boxed{?}$'
+      answer: '$13$'
+      wrong: ['$7$', '$17$', '$12$']
+      explanation: 'Kwadrat liczby ujemnej jest dodatni, a $13^2 = 169$.'
+
+  - title: Prosta styczna do okręgu
+    for: [vectors-tangents-07, vectors-tangents-16, vectors-tangents-20]
+    problem: 'Dla jakich $m$ prosta $3x + 4y + m = 0$ jest styczna do okręgu $x^2 + y^2 = 4$?'
+    steps:
+      - 'Środek to $(0, 0)$, a promień 2. Styczna leży w odległości 2 od środka.'
+      - 'Odległość środka od prostej: $\frac{|m|}{\sqrt{3^2 + 4^2}} = \frac{|m|}{5}$.'
+      - '$\frac{|m|}{5} = 2$, więc $m = -10$ lub $m = 10$.'
+    try:
+      problem: 'Dla jakich $m$ prosta $4x - 3y + m = 0$ jest styczna do okręgu $x^2 + y^2 = 9$?'
+      steps:
+        - 'Promień to 3, więc $\frac{|m|}{5} = 3$.'
+        - 'Stąd $\boxed{?}$'
+      answer: '$m = \pm 15$'
+      wrong: ['$m = \pm 3$', '$m = \pm 45$', '$m = \pm 5$']
+      explanation: '$|m| = 3 \cdot 5 = 15$. Promień to 3, a nie 9.'
+
+tasks:
+  - id: vectors-tangents-01
+    level: 1
+    question: 'Dane są punkty $A = (2, -1)$ i $B = (5, 3)$. Jakie współrzędne ma wektor $\overrightarrow{AB}$?'
+    answer: '$[3, 4]$'
+    wrong: ['$[-3, -4]$', '$[7, 2]$', '$[3, 2]$']
+    explanation: 'Koniec minus początek: $5 - 2 = 3$ i $3 - (-1) = 4$. Odwrotna kolejność daje wektor $\overrightarrow{BA}$.'
+
+  - id: vectors-tangents-02
+    level: 1
+    question: 'Jaką długość ma wektor $[-6, 8]$?'
+    answer: '$10$'
+    wrong: ['$14$', '$2$', '$\sqrt{28}$']
+    explanation: '$\sqrt{36 + 64} = \sqrt{100} = 10$. Kwadrat liczby ujemnej jest dodatni, więc $\sqrt{28}$ to błąd znaku.'
+
+  - id: vectors-tangents-03
+    level: 1
+    question: 'Dane są wektory $\vec{u} = [1, 3]$ i $\vec{v} = [4, -2]$. Ile wynosi $2\vec{u} - \vec{v}$?'
+    answer: '$[-2, 8]$'
+    wrong: ['$[-2, 4]$', '$[6, 4]$', '$[-3, 5]$']
+    explanation: '$2\vec{u} = [2, 6]$, a $6 - (-2) = 8$. Uważaj na odejmowanie liczby ujemnej.'
+
+  - id: vectors-tangents-04
+    level: 1
+    question: 'Wektor $[5, -4]$ ma początek w punkcie $(-2, 3)$. Gdzie ma koniec?'
+    answer: '$(3, -1)$'
+    wrong: ['$(-7, 7)$', '$(7, -7)$', '$(3, 7)$']
+    explanation: 'Do początku dodajemy współrzędne wektora: $-2 + 5 = 3$ i $3 - 4 = -1$.'
+
+  - id: vectors-tangents-05
+    level: 1
+    question: 'Okrąg ma promień 4, a jego środek leży w odległości 5 od prostej. Ile punktów wspólnych ma prosta z okręgiem?'
+    answer: '$0$'
+    wrong: ['$1$', '$2$', '$4$']
+    explanation: 'Odległość jest większa od promienia, więc prosta omija okrąg.'
+
+  - id: vectors-tangents-25
+    level: 1
+    question: 'Który wektor ma taką samą długość jak $[2, -5]$ i przeciwny zwrot?'
+    answer: '$[-2, 5]$'
+    wrong:
+      - '$[2, 5]$'
+      - '$[-5, 2]$'
+      - '$[5, -2]$'
+    explanation: 'Wektor przeciwny ma obie współrzędne ze zmienionym znakiem.'
+
+  - id: vectors-tangents-07
+    level: 2
+    question: 'Jak położona jest prosta $3x + 4y - 25 = 0$ względem okręgu $x^2 + y^2 = 25$?'
+    answer: 'Jest do niego styczna.'
+    wrong: ['Przecina go w dwóch punktach.', 'Nie ma z nim punktów wspólnych.', 'Przechodzi przez jego środek.']
+    explanation: 'Odległość od $(0, 0)$ to $\frac{25}{\sqrt{9 + 16}} = 5$, czyli dokładnie tyle co promień.'
+
+  - id: vectors-tangents-08
+    level: 2
+    question: 'Która prosta jest prostopadła do $3x - 4y + 2 = 0$ i przechodzi przez punkt $(1, 2)$?'
+    answer: '$4x + 3y - 10 = 0$'
+    wrong: ['$3x - 4y + 5 = 0$', '$4x - 3y + 2 = 0$', '$4x + 3y + 10 = 0$']
+    explanation: 'Wektor $[3, -4]$ jest prostopadły do danej prostej, a $[4, 3]$ do szukanej. Punkt: $4 + 6 - 10 = 0$. Prosta $3x - 4y + 5 = 0$ jest równoległa.'
+
+  - id: vectors-tangents-09
+    level: 2
+    question: 'Jakie równanie ma styczna do okręgu $x^2 + y^2 = 25$ w punkcie $(3, 4)$?'
+    answer: '$3x + 4y = 25$'
+    wrong: ['$4x + 3y = 25$', '$4x - 3y = 0$', '$3x + 4y = 5$']
+    explanation: 'Styczna jest prostopadła do promienia $[3, 4]$ i przechodzi przez $(3, 4)$: $9 + 16 = 25$. Prosta $4x - 3y = 0$ zawiera promień.'
+
+  - id: vectors-tangents-10
+    level: 2
+    question: 'Ile punktów wspólnych mają okręgi $x^2 + y^2 = 4$ i $(x - 3)^2 + (y - 4)^2 = 9$?'
+    answer: '$1$'
+    wrong: ['$0$', '$2$', 'nieskończenie wiele']
+    explanation: 'Odległość środków to 5, a suma promieni $2 + 3 = 5$. Okręgi są styczne zewnętrznie.'
+
+  - id: vectors-tangents-24
+    level: 2
+    question: 'Okręgi mają promienie 3 i 5, a ich środki są odległe o 2. Jak są położone?'
+    answer: 'są styczne wewnętrznie'
+    wrong:
+      - 'są styczne zewnętrznie'
+      - 'przecinają się w dwóch punktach'
+      - 'nie mają punktów wspólnych'
+    explanation: 'Odległość środków jest równa różnicy promieni: $5 - 3 = 2$.'
+
+  - id: vectors-tangents-12
+    level: 2
+    question: 'Punkty $A = (1, 1)$, $B = (4, 2)$, $C = (6, 5)$ są kolejnymi wierzchołkami równoległoboku $ABCD$. Gdzie leży $D$?'
+    answer: '$(3, 4)$'
+    wrong: ['$(9, 6)$', '$(-1, -2)$', '$(5, 4)$']
+    explanation: '$\overrightarrow{AD} = \overrightarrow{BC} = [2, 3]$, więc $D = (1 + 2, 1 + 3)$.'
+
+  - id: vectors-tangents-13
+    level: 2
+    question: 'W których punktach okrąg $(x - 1)^2 + (y - 3)^2 = 25$ przecina oś $x$?'
+    answer: '$(-3, 0)$ i $(5, 0)$'
+    wrong: ['$(-5, 0)$ i $(3, 0)$', '$(-4, 0)$ i $(6, 0)$', '$(-1, 0)$ i $(7, 0)$']
+    explanation: 'Dla $y = 0$ mamy $(x - 1)^2 = 16$, więc $x - 1 = -4$ lub $x - 1 = 4$.'
+
+  - id: vectors-tangents-14
+    level: 2
+    question: 'Dane są $A = (-1, 2)$ i $B = (5, 8)$. Punkt $P$ leży na odcinku $AB$ i $\overrightarrow{AP} = 2\overrightarrow{PB}$. Gdzie leży $P$?'
+    answer: '$(3, 6)$'
+    wrong: ['$(1, 4)$', '$(2, 5)$', '$(4, 7)$']
+    explanation: '$\overrightarrow{AP} = \frac{2}{3}\overrightarrow{AB} = [4, 4]$. Punkt $(1, 4)$ leży bliżej $A$, a nie $B$.'
+
+  - id: vectors-tangents-15
+    level: 2
+    question: 'Wyznacz punkty wspólne okręgów $x^2 + y^2 = 25$ i $(x - 6)^2 + y^2 = 13$.'
+    answer: '$(4, -3)$ i $(4, 3)$'
+    wrong: ['$(3, -4)$ i $(3, 4)$', '$(-4, 3)$ i $(4, 3)$', '$(4, 3)$ i $(3, 4)$']
+    explanation: 'Po odjęciu równań: $12x - 36 = 12$, więc $x = 4$. Potem $y^2 = 25 - 16 = 9$.'
+
+  - id: vectors-tangents-16
+    level: 3
+    question: 'Dla jakich $m$ prosta $y = 2x + m$ jest styczna do okręgu $x^2 + y^2 = 5$?'
+    answer: '$m = \pm 5$'
+    wrong: ['$m = \pm\sqrt{5}$', '$m = \pm 10$', '$m = \pm 1$']
+    explanation: 'Odległość środka od prostej $2x - y + m = 0$ to $\frac{|m|}{\sqrt{5}}$. Ma być równa promieniowi $\sqrt{5}$, więc $|m| = 5$.'
+
+  - id: vectors-tangents-17
+    level: 3
+    question: 'Dla jakich $r > 0$ okręgi $x^2 + y^2 = 4$ i $(x - 6)^2 + (y - 8)^2 = r^2$ mają dokładnie jeden punkt wspólny?'
+    answer: '$r = 8$ lub $r = 12$'
+    wrong: ['$r = 8$', '$r = 8$ lub $r = 10$', '$r = 10$ lub $r = 12$']
+    explanation: 'Odległość środków to 10. Styczność zewnętrzna: $r + 2 = 10$, a wewnętrzna: $r - 2 = 10$.'
+
+  - id: vectors-tangents-18
+    level: 3
+    question: 'Jaką długość ma cięciwa, którą prosta $3x + 4y - 15 = 0$ wycina z okręgu $x^2 + y^2 = 25$?'
+    answer: '$8$'
+    wrong: ['$4$', '$6$', '$10$']
+    explanation: 'Odległość środka od prostej to $\frac{15}{5} = 3$. Połowa cięciwy to $\sqrt{25 - 9} = 4$.'
+
+  - id: vectors-tangents-19
+    level: 3
+    question: 'Okrąg jest styczny do obu osi układu, a jego środek leży na prostej $y = 2x - 3$. Jaki może mieć promień?'
+    answer: '$1$ lub $3$'
+    wrong: ['tylko $3$', 'tylko $1$', '$1$ lub $2$']
+    explanation: 'Środek jest równie daleko od obu osi: $|x| = |2x - 3|$. Stąd $x = 3$ lub $x = 1$, a promień to $|x|$.'
+
+  - id: vectors-tangents-20
+    level: 3
+    question: 'Prosta $y = ax + 10$ jest styczna do okręgu $x^2 + y^2 = 20$. Ile wynosi $a$?'
+    answer: '$a = \pm 2$'
+    wrong: ['$a = \pm\frac{1}{2}$', '$a = \pm\sqrt{5}$', '$a = \pm 4$']
+    explanation: '$\frac{10}{\sqrt{a^2 + 1}} = 2\sqrt{5}$, więc $\sqrt{a^2 + 1} = \sqrt{5}$ i $a^2 = 4$.'
+
+  - id: vectors-tangents-21
+    level: 1
+    question: 'Jakie współrzędne ma wektor $\overrightarrow{AB}$ z rysunku?'
+    figure:
+      alt: 'Strzałka z punktu A o współrzędnych (3, -1) do punktu B o współrzędnych (-2, 2)'
+      box: [-4, -3, 5, 4]
+      axes: [x, 'y']
+      draw:
+        - { line: [[3, -1], [-2, 2]], arrow: true, tone: accent }
+        - { dot: [3, -1] }
+        - { text: [3.5, -1.3], is: 'A' }
+        - { text: [-2.4, 2.5], is: 'B' }
+    answer: '$[-5, 3]$'
+    wrong: ['$[5, -3]$', '$[1, 1]$', '$[3, -5]$']
+    explanation: 'Od współrzędnych końca odejmujemy współrzędne początku: $[-2 - 3, 2 - (-1)]$. Idziemy 5 w lewo i 3 w górę.'
+
+  - id: vectors-tangents-22
+    level: 2
+    question: 'Okrąg o środku $P$ ma być styczny **zewnętrznie** do okręgu z rysunku. Jaki musi mieć promień?'
+    figure:
+      alt: 'Okrąg o środku (-1, 0) i promieniu 3. Punkt P ma współrzędne (3, 3)'
+      box: [-5, -4, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { circle: [-1, 0, 3] }
+        - { dot: [-1, 0] }
+        - { dot: [3, 3], tone: accent }
+        - { text: [3.5, 3.4], is: 'P' }
+    answer: '$2$'
+    wrong: ['$5$', '$8$', '$4$']
+    explanation: 'Środki leżą w odległości $\sqrt{4^2 + 3^2} = 5$, a promień okręgu to 3. Suma promieni ma być równa 5. Promień 8 daje styczność wewnętrzną.'
+
+  - id: vectors-tangents-23
+    level: 2
+    question: 'Jakie równanie ma narysowana styczna do okręgu?'
+    figure:
+      alt: 'Okrąg o środku (1, 0). Punkt P o współrzędnych (3, 1) leży na okręgu. Prosta styczna w P opada w prawo'
+      box: [-3, -3, 7, 5]
+      axes: [x, 'y']
+      draw:
+        - { circle: [1, 0, 2.24] }
+        - { line: [[1, 0], [3, 1]], tone: muted, dash: true }
+        - { plot: '7 - 2*x' }
+        - { dot: [1, 0] }
+        - { dot: [3, 1] }
+        - { text: [3.5, 1.4], is: 'P' }
+    answer: '$y = -2x + 7$'
+    wrong: ['$y = \frac{1}{2}x - \frac{1}{2}$', '$y = 2x - 5$', '$y = -\frac{1}{2}x + \frac{5}{2}$']
+    explanation: 'Promień do $P$ ma współczynnik $\frac{1}{2}$, a styczna jest do niego prostopadła, więc ma $-2$. Przechodzi przez $(3, 1)$.'
+
+generators:
+  - id: vectors-tangents-length
+    params: { x: [1, 9], y: [1, 9] }
+    variants:
+      - { p: 3, q: 4, c: 5 }
+      - { p: 8, q: 6, c: 10 }
+      - { p: 12, q: 5, c: 13 }
+      - { p: 9, q: 12, c: 15 }
+      - { p: 8, q: 15, c: 17 }
+      - { p: 24, q: 7, c: 25 }
+    compute: { u: x + p, v: y + q }
+    question: 'Dane są punkty $A = (<x>, <y>)$ i $B = (<u>, <v>)$. Jaką długość ma wektor $\overrightarrow{AB}$?'
+    answer: c
+    wrong: [p + q, c + 1, p, q, c + 2]
+    option: '$<value>$'
+    explanation: '$\overrightarrow{AB} = [<p>, <q>]$, więc długość to $\sqrt{<p>^2 + <q>^2} = <c>$.'
+
+  - id: vectors-tangents-segment
+    params: { k: [1, 4] }
+    variants:
+      - { p: 3, q: 4, c: 5 }
+      - { p: 4, q: 3, c: 5 }
+      - { p: 5, q: 12, c: 13 }
+      - { p: 12, q: 5, c: 13 }
+      - { p: 8, q: 15, c: 17 }
+      - { p: 7, q: 24, c: 25 }
+    compute: { r: k*p, s: r*r, d: k*c, w: k*q }
+    question: 'Z punktu $P = (<d>, 0)$ poprowadzono styczną do okręgu $x^2 + y^2 = <s>$. Jaka jest odległość od $P$ do punktu styczności?'
+    answer: w
+    wrong: [d - r, d, d + r, w + 1, w + 2]
+    option: '$<value>$'
+    explanation: 'Promień $<r>$ jest prostopadły do stycznej, a $P$ leży $<d>$ od środka: $\sqrt{<d>^2 - <r>^2} = <w>$.'
+
+  - id: vectors-tangents-parallel
+    params: { a: [2, 9], b: [2, 9], m: [2, 6] }
+    require: a - b
+    compute: { c: b*m, w: -a*m }
+    question: 'Wektory $[<a>, -<b>]$ i $[k, <c>]$ są równoległe. Ile wynosi $k$?'
+    answer: w
+    wrong: [a*m, a + b - c, a - c, c - a, w - 1]
+    option: '$k = <value>$'
+    explanation: 'Druga współrzędna została pomnożona przez $-<m>$, więc pierwsza też: $<a> \cdot (-<m>) = <w>$.'
+
+  - id: vectors-tangents-combination-from-graph
+    variants:
+      - { s: 1 }
+      - { s: -1 }
+    params: { a: [1, 3], b: [1, 3], m: [1, 4], d: [1, 2] }
+    compute: { c: s*m, e: a - 4, f: b + 1, g: c, h: d - 3, w: 2*a - c }
+    question: 'Jaka jest **pierwsza** współrzędna wektora $2\vec{u} - \vec{v}$?'
+    figure:
+      alt: 'Wektor u to strzałka od (-4, 1) do (<e>, <f>), a wektor v to strzałka od (0, -3) do (<g>, <h>)'
+      box: [-5, -4, 6, 5]
+      axes: [x, 'y']
+      draw:
+        - { line: [[-4, 1], [e, f]], arrow: true, tone: accent }
+        - { line: [[0, -3], [g, h]], arrow: true }
+        - { dot: [-4, 1], tone: accent }
+        - { dot: [0, -3] }
+        - { text: [e + 0.5, f + 0.3], is: 'u' }
+        - { text: [g + 0.5*s, h - 0.3], is: 'v' }
+    answer: w
+    wrong: [a*2 + c, a - c, 2*b - d, -w, c - a, w + 1]
+    option: '$<value>$'
+    explanation: '$\vec{u} = [<a>, <b>]$ i $\vec{v} = [<c>, <d>]$. Pierwsza współrzędna to $2 \cdot <a> - (<c>) = <w>$. Położenie początku strzałki nie ma znaczenia.'

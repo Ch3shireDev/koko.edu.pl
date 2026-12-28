@@ -1,0 +1,274 @@
+title: Kształt cząsteczek
+description: Hybrydyzacja, VSEPR, wiązania sigma i pi oraz wiązanie koordynacyjne.
+icon: 🔺
+requires: [quantum-numbers]
+
+examples:
+  - title: Kształt z metody VSEPR
+    for: [molecular-shapes-02, molecular-shapes-04, molecular-shapes-06, molecular-shapes-12, molecular-shapes-20, molecular-shapes-21, molecular-shapes-electron-domains]
+    problem: 'Jaki kształt ma cząsteczka wody?'
+    steps:
+      - 'Tlen ma 6 elektronów walencyjnych. Dwa zużywa na wiązania z wodorem, więc zostają 4, czyli 2 wolne pary.'
+      - 'Dodajemy wiązania $\sigma$ i wolne pary: $2 + 2 = 4$. To hybrydyzacja $sp^3$.'
+      - 'Cztery pary ustawiają się jak w tetraedrze, ale kształt wyznaczają tylko atomy. Cząsteczka jest kątowa.'
+    try:
+      problem: 'Jaką hybrydyzację ma azot w $NH_3$?'
+      steps:
+        - 'Azot ma 5 elektronów walencyjnych i tworzy 3 wiązania, więc zostaje 1 wolna para.'
+        - '$3 + 1 = 4$, czyli hybrydyzacja $\boxed{?}$'
+      answer: '$sp^3$'
+      wrong: ['$sp^2$', '$sp$', '$s^2p$']
+      explanation: 'Wolna para też zajmuje orbital zhybrydyzowany. Kto ją pominie, wybierze $sp^2$.'
+
+  - title: Liczenie wiązań sigma i pi
+    for: [molecular-shapes-22, molecular-shapes-sigma-alkene, molecular-shapes-sigma-alkyne]
+    problem: 'Ile wiązań $\sigma$ i $\pi$ ma buta-1,3-dien $CH_2{=}CH{-}CH{=}CH_2$?'
+    steps:
+      - 'Każde wiązanie pojedyncze to jedno $\sigma$. Wiązań C-H jest 6, a pojedyncze C-C jedno.'
+      - 'Każde z dwóch wiązań podwójnych to jedno $\sigma$ i jedno $\pi$.'
+      - 'Razem: $6 + 1 + 2 = 9$ wiązań $\sigma$ i 2 wiązania $\pi$.'
+    try:
+      problem: 'Ile wiązań $\sigma$ ma etyn $CH{\equiv}CH$?'
+      steps:
+        - 'Są 2 wiązania C-H, każde to jedno $\sigma$.'
+        - 'Wiązanie potrójne to jedno $\sigma$ i dwa $\pi$. Wiązań $\sigma$ jest razem $\boxed{?}$'
+      answer: '3'
+      wrong: ['2', '5', '4']
+      explanation: 'Każda para połączonych atomów ma dokładnie jedno wiązanie $\sigma$. Liczba 5 to wszystkie wiązania razem.'
+
+tasks:
+  - id: molecular-shapes-01
+    level: 1
+    question: 'Jaką hybrydyzację ma węgiel w $CO_2$ i jaki kształt ma ta cząsteczka?'
+    answer: '$sp$, liniowy'
+    wrong: ['$sp^2$, kątowy', '$sp^3$, kątowy', '$sp^2$, trójkątny']
+    explanation: 'Węgiel tworzy 2 wiązania $\sigma$ i nie ma wolnych par. Wiązań $\pi$ nie liczymy.'
+
+  - id: molecular-shapes-02
+    level: 1
+    question: 'Jaki kształt ma cząsteczka $BF_3$? Bor ma 3 elektrony walencyjne.'
+    answer: trójkąt płaski
+    wrong: [piramida trójkątna, tetraedr, litera V]
+    explanation: 'Bor tworzy 3 wiązania i nie ma wolnych par, więc atomy fluoru rozsuwają się w płaszczyźnie co 120°.'
+
+  - id: molecular-shapes-03
+    level: 1
+    question: 'Jaki jest kąt między wiązaniami w metanie $CH_4$?'
+    answer: 109,5°
+    wrong: [90°, 120°, 180°]
+    explanation: 'Cztery wiązania celują w wierzchołki tetraedru. Kąt 90° widać tylko na płaskim rysunku.'
+
+  - id: molecular-shapes-04
+    level: 2
+    question: Kąt H-O-H w wodzie (104,5°) jest mniejszy niż kąt H-C-H w metanie (109,5°). Dlaczego?
+    answer: Wolne pary tlenu mocniej odpychają wiązania
+    wrong: ['Tlen w wodzie ma hybrydyzację $sp^2$, a nie $sp^3$', Atomy wodoru w wodzie mocno się przyciągają, Wiązania O-H są znacznie dłuższe niż C-H]
+    explanation: 'Tlen i węgiel mają hybrydyzację $sp^3$, ale wolne pary zajmują więcej miejsca i ściskają kąt.'
+
+  - id: molecular-shapes-05
+    level: 2
+    question: 'Amoniak przyłącza jon $H^+$ i powstaje $NH_4^+$. Co jest donorem pary elektronowej?'
+    answer: azot, bo ma wolną parę elektronową
+    wrong: ['jon $H^+$, bo ma pusty orbital $1s$', 'jon $H^+$, bo oddaje swój elektron', 'azot, bo ma lukę elektronową']
+    explanation: 'Obie strony wiązania koordynacyjnego: azot daje parę, a jon $H^+$ przyjmuje ją na pusty orbital.'
+
+  - id: molecular-shapes-06
+    level: 2
+    question: 'Siarka w $SO_2$ ma hybrydyzację $sp^2$ i jedną wolną parę. Jaki kształt ma cząsteczka?'
+    answer: kątowy
+    wrong: [liniowy, trójkąt płaski, piramida trójkątna]
+    explanation: 'Trzy pary ustawiają się w trójkąt, ale w jednym rogu jest wolna para. Atomy tworzą literę V.'
+
+  - id: molecular-shapes-07
+    level: 2
+    question: 'Są dwie odmiany cząsteczki $CHCl{=}CHCl$. Która jest niepolarna?'
+    answer: ta z atomami chloru po przeciwnych stronach
+    wrong: [ta z atomami chloru po tej samej stronie, 'obie, bo mają takie same wiązania', 'żadna, bo wiązania C-Cl są spolaryzowane']
+    explanation: 'Gdy atomy chloru leżą naprzeciw siebie, momenty wiązań C-Cl się znoszą. Po tej samej stronie się dodają.'
+
+  - id: molecular-shapes-08
+    level: 1
+    question: 'Jaką hybrydyzację mają atomy węgla w etenie $CH_2{=}CH_2$?'
+    answer: '$sp^2$'
+    wrong: ['$sp$', '$sp^3$', '$sp^2$ i $sp^3$']
+    explanation: 'Każdy węgiel tworzy 3 wiązania $\sigma$ i nie ma wolnych par. Oba atomy są takie same.'
+
+  - id: molecular-shapes-23
+    level: 3
+    question: 'Ile atomów węgla w cząsteczce $CH_3{-}C{\equiv}C{-}CH_3$ leży na jednej prostej?'
+    answer: '4'
+    wrong:
+      - '2'
+      - '3'
+      - '0'
+    explanation: 'Oba środkowe atomy mają hybrydyzację $sp$, więc wiązania po ich dwóch stronach tworzą kąt 180°.'
+
+  - id: molecular-shapes-10
+    level: 3
+    question: 'Jaką hybrydyzację mają kolejne atomy węgla w $CH_3{-}C{\equiv}N$?'
+    answer: '$sp^3$ i $sp$'
+    wrong: ['$sp^3$ i $sp^2$', '$sp^2$ i $sp$', '$sp^3$ i $sp^3$']
+    explanation: 'Pierwszy węgiel ma 4 wiązania $\sigma$, a drugi tylko 2 i nie ma wolnych par.'
+
+  - id: molecular-shapes-11
+    level: 3
+    question: '$NH_3$ i $BF_3$ łączą się w $H_3N{-}BF_3$. Jak zmienia się hybrydyzacja boru?'
+    answer: 'z $sp^2$ na $sp^3$'
+    wrong: ['z $sp^3$ na $sp^2$', 'z $sp$ na $sp^2$', 'zostaje $sp^2$']
+    explanation: 'Bor przyjmuje parę elektronową azotu i ma teraz 4 wiązania $\sigma$ zamiast 3.'
+
+  - id: molecular-shapes-12
+    level: 2
+    question: 'Jaki kształt ma jon $H_3O^+$?'
+    answer: piramida trójkątna
+    wrong: [trójkąt płaski, tetraedr, litera T]
+    explanation: 'Tlen ma 3 wiązania $\sigma$ i jedną wolną parę, tak jak azot w amoniaku.'
+
+  - id: molecular-shapes-13
+    level: 3
+    question: Który jon ma kształt trójkąta płaskiego?
+    answer: '$CO_3^{2-}$'
+    wrong: ['$SO_3^{2-}$', '$ClO_3^-$', '$SO_4^{2-}$']
+    explanation: 'Węgiel nie ma wolnej pary. Siarka w $SO_3^{2-}$ i chlor w $ClO_3^-$ ją mają, więc te jony są piramidami.'
+
+  - id: molecular-shapes-14
+    level: 1
+    question: 'W której odmianie węgla wszystkie atomy mają hybrydyzację $sp^3$?'
+    answer: w diamencie
+    wrong: [w graficie, w grafenie, 'w fulerenie $C_{60}$']
+    explanation: 'W diamencie każdy atom łączy się z czterema innymi. W pozostałych odmianach z trzema, więc to $sp^2$.'
+
+  - id: molecular-shapes-15
+    level: 3
+    question: 'Cząsteczka $BCl_3$ jest niepolarna, a $PCl_3$ polarna. Dlaczego?'
+    answer: 'Fosfor w $PCl_3$ ma wolną parę'
+    wrong: ['Wiązania B-Cl są niespolaryzowane', '$PCl_3$ ma wiązania jonowe', 'Bor w $BCl_3$ ma wolną parę']
+    explanation: 'Przez wolną parę $PCl_3$ jest piramidą i momenty wiązań się nie znoszą. Płaski $BCl_3$ jest symetryczny.'
+
+  - id: molecular-shapes-16
+    level: 1
+    question: 'Ile wolnych par elektronowych ma siarka w cząsteczce $H_2S$?'
+    answer: '2'
+    wrong: ['0', '1', '4']
+    explanation: 'Siarka ma 6 elektronów walencyjnych. Dwa zużywa na wiązania, a z 4 powstają 2 wolne pary.'
+
+  - id: molecular-shapes-17
+    level: 3
+    question: Która cząsteczka jest liniowa, a mimo to polarna?
+    answer: '$HCN$'
+    wrong: ['$CO_2$', '$H_2O$', '$C_2H_2$']
+    explanation: 'Po obu stronach węgla są różne atomy, więc momenty się nie znoszą. $CO_2$ i $C_2H_2$ są symetryczne, a woda jest kątowa.'
+
+  - id: molecular-shapes-18
+    level: 2
+    question: 'Dlaczego grupy $CH_2$ w etenie nie mogą swobodnie obracać się wokół wiązania C=C?'
+    answer: 'Obrót zerwałby wiązanie $\pi$'
+    wrong: ['Obrót zerwałby wiązanie $\sigma$', 'Wiązanie C=C to dwa wiązania $\sigma$', Atomy wodoru się przyciągają]
+    explanation: 'Orbitale $p$ nakładają się bokami i muszą być równoległe. Wiązanie $\sigma$ samo nie przeszkadza w obrocie.'
+
+  - id: molecular-shapes-19
+    level: 2
+    question: 'W cząsteczce $CO$ atomy łączą trzy pary elektronowe, a jedno z wiązań jest koordynacyjne. Który atom daje całą parę?'
+    answer: tlen, bo ma więcej elektronów
+    wrong: ['węgiel, bo ma więcej elektronów', 'tlen, bo ma lukę elektronową', 'węgiel, bo jest mniej elektroujemny']
+    explanation: 'Węgiel ma 4 elektrony walencyjne, a tlen 6. Po utworzeniu dwóch zwykłych wiązań tlen dokłada jeszcze własną parę.'
+
+  - id: molecular-shapes-20
+    level: 2
+    question: 'Które cząsteczki mają podobny kształt? Każda ma cztery pary elektronowe wokół atomu centralnego.'
+    answer: '$NH_3$ i $PCl_3$'
+    wrong: ['$NH_3$ i $CH_4$', '$H_2O$ i $CCl_4$', '$H_2S$ i $PH_3$']
+    explanation: 'Azot i fosfor mają po 3 wiązania i jednej wolnej parze, więc obie cząsteczki to piramidy.'
+
+  - id: molecular-shapes-21
+    level: 2
+    question: 'Kreska nad atomem X to jego wolna para elektronowa. Jaki kształt ma ta cząsteczka?'
+    figure:
+      alt: 'Atom X połączony pojedynczymi kreskami z trzema atomami Y. Nad X jest osobna kreska'
+      box: [0, 0, 300, 95]
+      draw:
+        - { text: [150, 60], is: 'X' }
+        - { text: [80, 60], is: 'Y' }
+        - { text: [220, 60], is: 'Y' }
+        - { text: [150, 8], is: 'Y' }
+        - { line: [[90, 60], [140, 60]] }
+        - { line: [[160, 60], [210, 60]] }
+        - { line: [[150, 49], [150, 19]] }
+        - { line: [[140, 78], [160, 78]] }
+    answer: 'piramida trygonalna'
+    wrong: ['trójkąt płaski', 'tetraedr foremny', 'litera T']
+    explanation: 'Cztery pary wokół X ustawiają się w tetraedr. Jedna z nich to wolna para, więc same atomy tworzą niską piramidę, jak w $NH_3$.'
+
+  - id: molecular-shapes-22
+    level: 2
+    question: 'Ile wiązań $\sigma$ i $\pi$ ma ta cząsteczka?'
+    figure:
+      alt: 'Wzór: C z dwoma atomami H, dwie kreski, C z jednym atomem H, jedna kreska, C, trzy kreski, N'
+      box: [0, 0, 300, 90]
+      draw:
+        - { line: [[61.7, 47.2], [38.3, 67.8]] }
+        - { line: [[61.7, 32.8], [38.3, 12.2]] }
+        - { line: [[78.5, 42.8], [121.5, 42.8]] }
+        - { line: [[78.5, 37.2], [121.5, 37.2]] }
+        - { line: [[130, 50], [130, 75]] }
+        - { line: [[138.5, 40], [181.5, 40]] }
+        - { line: [[198.5, 40], [241.5, 40]] }
+        - { line: [[198.5, 44.8], [241.5, 44.8]] }
+        - { line: [[198.5, 35.2], [241.5, 35.2]] }
+        - { text: [70, 40], is: 'C' }
+        - { text: [30, 75], is: 'H' }
+        - { text: [30, 5], is: 'H' }
+        - { text: [130, 40], is: 'C' }
+        - { text: [130, 85], is: 'H' }
+        - { text: [190, 40], is: 'C' }
+        - { text: [250, 40], is: 'N' }
+    answer: '6 $\sigma$ i 3 $\pi$'
+    wrong: ['3 $\sigma$ i 3 $\pi$', '4 $\sigma$ i 5 $\pi$', '6 $\sigma$ i 2 $\pi$']
+    explanation: 'Między każdą parą połączonych atomów jest jedno wiązanie $\sigma$, także z wodorem. Wiązanie podwójne ma jeszcze 1 $\pi$, a potrójne 2.'
+
+  - id: molecular-shapes-24
+    level: 3
+    question: 'W cząsteczce $ICl_3$ jod ma trzy wiązania i dwie wolne pary elektronowe. Ile wynosi liczba przestrzenna i czy cząsteczka jest piramidą jak $NH_3$?'
+    answer: '5, nie jest piramidą'
+    wrong: ['4, jest piramidą', '3, jest trójkątem', '5, jest piramidą']
+    explanation: '$3 + 2 = 5$. Piramidę daje liczba 4 z jedną wolną parą. $ICl_3$ ma kształt litery T.'
+
+generators:
+  - id: molecular-shapes-sigma-alkene
+    params: { n: [3, 15] }
+    compute: { h: 2*n, c: n - 1, w: 3*n - 1 }
+    question: 'Ile wiązań $\sigma$ ma cząsteczka alkenu $C_{<n>}H_{<h>}$ z jednym wiązaniem podwójnym?'
+    answer: w
+    wrong: [3*n, 2*n, 3*n - 2, 3*n + 1]
+    option: '<value>'
+    explanation: 'Wiązań C-H jest <h>, a między atomami węgla <c> wiązań $\sigma$. Drugie wiązanie z podwójnego to $\pi$.'
+
+  - id: molecular-shapes-sigma-alkyne
+    params: { n: [3, 15] }
+    compute: { h: 2*n - 2, c: n - 1, w: 3*n - 3 }
+    question: 'Ile wiązań $\sigma$ ma cząsteczka alkinu $C_{<n>}H_{<h>}$ z jednym wiązaniem potrójnym?'
+    answer: w
+    wrong: [3*n - 1, 2*n - 2, 3*n - 2, 3*n]
+    option: '<value>'
+    explanation: 'Wiązań C-H jest <h>, a między atomami węgla <c> wiązań $\sigma$. Dwa wiązania z potrójnego to $\pi$.'
+
+  - id: molecular-shapes-electron-domains
+    params: {}
+    variants:
+      - { F: CH_4, X: węgla, b: '4', p: '0', y: 'sp^3' }
+      - { F: NH_3, X: azotu, b: '3', p: '1', y: 'sp^3' }
+      - { F: H_2O, X: tlenu, b: '2', p: '2', y: 'sp^3' }
+      - { F: BCl_3, X: boru, b: '3', p: '0', y: 'sp^2' }
+      - { F: CO_2, X: węgla, b: '2', p: '0', y: sp }
+      - { F: SO_2, X: siarki, b: '2', p: '1', y: 'sp^2' }
+      - { F: SO_3, X: siarki, b: '3', p: '0', y: 'sp^2' }
+      - { F: PCl_3, X: fosforu, b: '3', p: '1', y: 'sp^3' }
+      - { F: H_2S, X: siarki, b: '2', p: '2', y: 'sp^3' }
+      - { F: 'NH_4^+', X: azotu, b: '4', p: '0', y: 'sp^3' }
+      - { F: 'H_3O^+', X: tlenu, b: '3', p: '1', y: 'sp^3' }
+    compute: { s: b + p }
+    question: 'Ile wynosi suma wiązań $\sigma$ i wolnych par wokół atomu **<X>** w $<F>$?'
+    answer: s
+    wrong: [s + 1, s - 1, s + 2, 2*s]
+    option: '<value>'
+    explanation: 'Wiązań $\sigma$ jest <b>, a wolnych par <p>. Suma <s> oznacza hybrydyzację $<y>$.'

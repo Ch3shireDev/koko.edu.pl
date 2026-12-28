@@ -1,0 +1,327 @@
+title: Odżywianie i trawienie
+description: Składniki pokarmu, droga pokarmu, zęby, dieta i choroby układu pokarmowego.
+icon: 🍎
+
+examples:
+  - title: Ile energii ma jedzenie?
+    for: [food-energy]
+    problem: Baton zawiera 5 g białka, 20 g cukrów i 10 g tłuszczu. 1 g białka lub cukrów daje 4 kcal, a 1 g tłuszczu 9 kcal. Ile energii ma baton?
+    steps:
+      - 'Białko: $5 \cdot 4 = 20$ kcal.'
+      - 'Cukry: $20 \cdot 4 = 80$ kcal.'
+      - 'Tłuszcz: $10 \cdot 9 = 90$ kcal.'
+      - 'Razem: $20 + 80 + 90 = 190$ kcal.'
+    try:
+      problem: Jogurt zawiera 5 g białka, 10 g cukrów i 2 g tłuszczu. Ile ma energii?
+      steps:
+        - 'Białko i cukry: $5 \cdot 4 + 10 \cdot 4 = 60$ kcal.'
+        - 'Tłuszcz: $2 \cdot 9 = 18$ kcal.'
+        - 'Razem: $60 + 18 = \boxed{?}$ kcal'
+      answer: 78 kcal
+      wrong:
+        - 68 kcal
+        - 17 kcal
+        - 153 kcal
+      explanation: Gram tłuszczu daje 9 kcal, a nie 4. Dlatego nie wystarczy pomnożyć wszystkiego przez tę samą liczbę.
+
+tasks:
+  - id: nutrition-01
+    level: 1
+    question: Którymi zębami odgryzasz kawałek jabłka?
+    answer: siekaczami
+    wrong:
+      - kłami
+      - zębami przedtrzonowymi
+      - zębami trzonowymi
+    explanation: Płaskie i ostre siekacze odcinają kęs. Szerokie zęby trzonowe go miażdżą.
+
+  - id: nutrition-02
+    level: 2
+    question: Jak powstaje próchnica?
+    answer: Bakterie zamieniają cukry w kwasy, które niszczą szkliwo
+    wrong:
+      - Cukier z jedzenia od razu rozpuszcza szkliwo
+      - Ślina w nocy zmiękcza szkliwo i odsłania nerw
+      - Bakterie odżywiają się wapniem ze szkliwa
+    explanation: Dlatego pomaga i mycie zębów, które usuwa bakterie, i rzadsze jedzenie słodyczy. Ślina akurat chroni zęby.
+
+  - id: nutrition-03
+    level: 2
+    question: Długo żuty kawałek chleba robi się słodki. Dlaczego?
+    answer: Ślina zaczyna trawić skrobię
+    wrong:
+      - Ślina zaczyna trawić białko
+      - Ślina zawiera dużo cukru
+      - Bakterie wytwarzają w ustach cukier
+    explanation: Enzym ze śliny rozkłada skrobię na prostsze cukry, które są słodkie.
+
+  - id: nutrition-04
+    level: 1
+    question: Kropla jodyny na plasterku ziemniaka zmieniła kolor na granatowy. Co wykryto?
+    answer: skrobię
+    wrong:
+      - tłuszcz
+      - białko
+      - witaminę C
+    explanation: Granatowe zabarwienie z jodyną daje skrobia. Tłuszcz zostawia na papierze przezroczystą plamę.
+
+  - id: nutrition-05
+    level: 3
+    question: Do dwóch probówek z kleikiem skrobiowym dodano ślinę (A) lub wodę (B). Po 20 minutach w cieple jodyna zabarwiła na granatowo tylko B. Jaki to daje wniosek?
+    answer: Ślina rozłożyła skrobię w probówce A
+    wrong:
+      - Woda rozłożyła skrobię w probówce B
+      - Ślina wytworzyła skrobię w probówce A
+      - Ciepło rozłożyło skrobię w obu probówkach
+    explanation: Granatowy kolor oznacza, że skrobia nadal tam jest. Probówka B pokazuje, że samo ciepło jej nie rozkłada.
+
+  - id: nutrition-06
+    level: 2
+    question: Choroba niszczy kosmki jelitowe. Jaki będzie skutek?
+    answer: Organizm wchłonie za mało składników odżywczych
+    wrong:
+      - Żołądek zacznie wytwarzać za mało kwasu
+      - Wątroba przestanie wytwarzać żółć
+      - Pokarm nie przejdzie z przełyku do żołądka
+    explanation: Kosmki ogromnie zwiększają powierzchnię jelita cienkiego. Bez nich strawiony pokarm słabo przenika do krwi.
+
+  - id: nutrition-07
+    level: 3
+    question: Po usunięciu pęcherzyka żółciowego lekarz zaleca unikać pewnych potraw. Których?
+    answer: smażonych i tłustych
+    wrong:
+      - bogatych w skrobię
+      - bogatych w witaminę C
+      - chudych i białkowych
+    explanation: Żółć pomaga trawić tłuszcze. Bez pęcherzyka nie ma jej zapasu na duży, tłusty posiłek.
+
+  - id: nutrition-25
+    level: 2
+    question: |-
+      W opisie trawienia jest jeden błąd. W którym kroku?
+      1. W ustach zaczyna się trawienie skrobi.
+      2. W żołądku zaczyna się trawienie białek.
+      3. Trzustka wytwarza żółć, która rozbija tłuszcz na krople.
+      4. W jelicie grubym wchłania się woda.
+    answer: 'w kroku 3'
+    wrong:
+      - 'w kroku 1'
+      - 'w kroku 2'
+      - 'w kroku 4'
+    explanation: 'Żółć wytwarza wątroba. Trzustka wydziela sok z enzymami, które trawią skrobię, białka i tłuszcze.'
+
+  - id: nutrition-09
+    level: 2
+    question: Podczas silnej biegunki jelito grube źle działa. Co wtedy najbardziej zagraża organizmowi?
+    answer: odwodnienie
+    wrong:
+      - próchnica
+      - nadmiar błonnika
+      - nadciśnienie
+    explanation: Jelito grube odzyskuje wodę z resztek. Podczas biegunki trzeba dużo pić, najlepiej z solami mineralnymi.
+
+  - id: nutrition-10
+    level: 1
+    question: Kolega ma częste zaparcia. Czego powinien jeść więcej?
+    answer: razowego pieczywa i warzyw
+    wrong:
+      - białego ryżu i czekolady
+      - żółtego sera i jajek
+      - chudego mięsa i ryb
+    explanation: Błonnik z produktów roślinnych pobudza jelita do pracy. Mięso, sery i jajka wcale go nie zawierają.
+
+  - id: nutrition-11
+    level: 2
+    question: Dawnym żeglarzom, którzy miesiącami jedli suchary i solone mięso, krwawiły dziąsła. Czego im brakowało?
+    answer: witaminy C
+    wrong:
+      - witaminy D
+      - żelaza
+      - białka
+    explanation: Szkorbut to skutek braku witaminy C. Jej źródłem są świeże warzywa i owoce, których na statku nie było.
+
+  - id: nutrition-12
+    level: 2
+    question: Ktoś coraz gorzej widzi po zmroku, choć w dzień widzi dobrze. Brak której witaminy może być przyczyną?
+    answer: witaminy A
+    wrong:
+      - witaminy C
+      - witaminy D
+      - witaminy K
+    explanation: Witamina A jest potrzebna do widzenia w słabym świetle. Organizm wytwarza ją też z barwnika marchwi.
+
+  - id: nutrition-13
+    level: 2
+    question: Uczennica z niedokrwistością ma jeść więcej żelaza. Który posiłek da go najwięcej?
+    answer: pieczeń wołowa z natką pietruszki
+    wrong:
+      - biały ryż z jabłkami i cynamonem
+      - bułka z masłem i dżemem
+      - płatki kukurydziane z mlekiem
+    explanation: Dużo dobrze przyswajalnego żelaza ma czerwone mięso, a witamina C z natki ułatwia jego wchłanianie. Mleko ma mało żelaza.
+
+  - id: nutrition-14
+    level: 1
+    question: Dlaczego rosnący organizm potrzebuje dużo białka?
+    answer: Białko służy do budowy ciała
+    wrong:
+      - Białko dostarcza błonnika
+      - Białko jest najlepszym źródłem energii
+      - Białko nawilża komórki
+    explanation: Głównym źródłem energii są cukry i tłuszcze. Białko jest przede wszystkim materiałem budulcowym.
+
+  - id: nutrition-15
+    level: 3
+    question: Dlaczego do surówki z marchwi warto dodać trochę oleju?
+    answer: Witamina A rozpuszcza się w tłuszczach
+    wrong:
+      - Witamina C rozpuszcza się w tłuszczach
+      - Olej zawiera dużo błonnika
+      - Olej ułatwia trawienie skrobi z marchwi
+    explanation: Barwnik marchwi, z którego powstaje witamina A, lepiej się wchłania z tłuszczem. Witamina C rozpuszcza się w wodzie.
+
+  - id: nutrition-16
+    level: 1
+    question: Jaki napój najlepiej pić na co dzień, gdy chce ci się pić?
+    answer: wodę
+    wrong:
+      - sok owocowy
+      - napój izotoniczny
+      - herbatę z cukrem
+    explanation: Pozostałe napoje mają cukier i dodatkowe kalorie. Izotonik przydaje się dopiero przy długim, ciężkim wysiłku.
+
+  - id: nutrition-17
+    level: 2
+    question: Co najbardziej zwiększa ryzyko cukrzycy typu 2?
+    answer: nadwaga i brak ruchu
+    wrong:
+      - kontakt z chorą osobą
+      - jedzenie dużej ilości błonnika
+      - picie zbyt dużej ilości wody
+    explanation: Cukrzycą nie można się zarazić. Ryzyko typu 2 zmniejsza ruch i prawidłowa masa ciała.
+
+  - id: nutrition-18
+    level: 1
+    question: Koleżanka bardzo schudła, prawie nie je i mówi, że jest gruba. Jak jej najlepiej pomóc?
+    answer: namówić ją na rozmowę z zaufanym dorosłym i lekarzem
+    wrong:
+      - znaleźć jej zdrowszą dietę odchudzającą
+      - namówić ją na więcej ćwiczeń dla poprawy nastroju
+      - poczekać, aż sama zacznie jeść więcej
+    explanation: To mogą być objawy anoreksji, choroby groźnej dla życia. Leczą ją lekarz i psycholog, a nie dieta.
+
+  - id: nutrition-19
+    level: 3
+    question: Dlaczego częste wymioty przy bulimii niszczą zęby?
+    answer: Kwas z żołądka uszkadza szkliwo
+    wrong:
+      - Żółć z wątroby odkłada się jako kamień
+      - Bakterie z jelita grubego trafiają na zęby
+      - Enzymy z żołądka trawią korzenie zębów
+    explanation: Kwas solny rozpuszcza szkliwo. Bulimia grozi też odwodnieniem i chorobami przełyku.
+
+  - id: nutrition-20
+    level: 2
+    question: W salonie tatuażu nie wyjałowiono igieł. Czym najbardziej można się tam zakazić?
+    answer: wirusowym zapaleniem wątroby typu B lub C
+    wrong:
+      - wirusowym zapaleniem wątroby typu A
+      - rakiem jelita grubego lub żołądka
+      - salmonellozą lub inną chorobą brudnych rąk
+    explanation: WZW B i C przenoszą się przez krew. WZW A to choroba brudnych rąk i skażonej wody. Przeciw typowi B jest szczepionka.
+
+  - id: nutrition-21
+    level: 2
+    question: Jaki sposób odżywiania zmniejsza ryzyko raka jelita grubego?
+    answer: dużo warzyw i razowego pieczywa, mało wędlin
+    wrong:
+      - dużo wędlin i czerwonego mięsa, mało pieczywa
+      - dużo smażonych potraw, mało owoców
+      - dużo białego pieczywa i słodkich soków
+    explanation: Błonnik przyspiesza usuwanie resztek pokarmu, a przetworzone mięso zwiększa ryzyko raka.
+
+  - id: nutrition-22
+    level: 3
+    question: Zdrowy uczeń łyka naraz trzy różne preparaty z witaminami A i D. Dlaczego to zły pomysł?
+    answer: Nadmiar tych witamin gromadzi się w ciele i szkodzi
+    wrong:
+      - Witaminy z tabletek w ogóle się nie wchłaniają
+      - Witaminy A i D nawzajem się niszczą
+      - Nadmiar witamin zamienia się w tkankę tłuszczową
+    explanation: Witaminy A i D rozpuszczają się w tłuszczach, więc łatwo je przedawkować. Suplementy bierz tylko, gdy są potrzebne.
+
+  - id: nutrition-23
+    level: 2
+    question: Napój ma 10 g cukru w 100 ml. Łyżeczka mieści 5 g cukru. Ile łyżeczek cukru wypijesz z butelką 500 ml?
+    answer: '10'
+    wrong:
+      - '2'
+      - '5'
+      - '50'
+    explanation: W butelce jest 5 razy po 10 g, czyli 50 g cukru. To 10 łyżeczek po 5 g.
+
+  - id: nutrition-24
+    level: 2
+    question: Wykres pokazuje, ile składnika zostało niestrawione za kolejnym odcinkiem. Co przedstawiają linie A, B i C?
+    figure:
+      alt: 'Ile zostało niestrawione. Linia A: za ustami 70%, za żołądkiem 65%, za jelitem 0%. Linia B: 100%, 60%, 10%. Linia C: 100%, 95%, 5%'
+      box: [-8, 0, 308, 180]
+      draw:
+        - { line: [[45, 25], [45, 172]] }
+        - { line: [[45, 25], [298, 25]] }
+        - { text: [18, 165], is: 100% }
+        - { text: [22, 95], is: 50% }
+        - { text: [22, 25], is: 0% }
+        - { text: [110, 9], is: usta }
+        - { text: [185, 9], is: żołądek }
+        - { text: [266, 9], is: jelito }
+        - { line: [[45, 165], [110, 123], [185, 116], [270, 25]], tone: accent }
+        - { line: [[45, 165], [110, 165], [185, 109], [270, 39]] }
+        - { line: [[45, 165], [110, 165], [185, 158], [270, 32]], dash: true }
+        - { text: [84, 118], is: A }
+        - { text: [128, 138], is: B }
+        - { text: [200, 162], is: C }
+    answer: 'A skrobia, B białko, C tłuszcz'
+    wrong: ['A białko, B skrobia, C tłuszcz', 'A tłuszcz, B białko, C skrobia', 'A skrobia, B tłuszcz, C białko']
+    explanation: Trawienie skrobi zaczyna ślina w ustach, a białka dopiero żołądek. Tłuszcz trawi się prawie cały w jelicie cienkim.
+
+generators:
+  - id: food-energy
+    params: { b: [ 1, 12 ], c: [ 5, 30 ], f: [ 1, 15 ] }
+    compute: { E: 4*b + 4*c + 9*f }
+    question: 'Skład produktu: **<b> g** białka, **<c> g** cukrów, **<f> g** tłuszczu. 1 g białka lub cukrów daje 4 kcal, a 1 g tłuszczu 9 kcal. Ile energii ma produkt?'
+    answer: E
+    wrong: [ 4*b + 4*c + 4*f, 9*b + 4*c + 4*f, 4*b + 9*c + 4*f, 4*b + 4*c, 4*c + 9*f, 9*b + 9*c + 9*f ]
+    option: <value> kcal
+    explanation: '$4 \cdot <b> + 4 \cdot <c> + 9 \cdot <f> = <E>$ kcal. Tłuszcz daje ponad dwa razy więcej energii niż cukry.'
+
+  - id: burn-energy
+    params: { m: [ 12, 60 ] }
+    variants:
+      - { s: Spokojny spacer, r: '4' }
+      - { s: Jazda na rowerze, r: '6' }
+      - { s: Bieg, r: '10' }
+    compute: { E: m*r }
+    question: '<s> zużywa około **<r> kcal** na minutę. Ile minut trzeba, aby zużyć energię z przekąski o wartości **<E> kcal**?'
+    answer: m
+    wrong: [ m + 10, m - 5, 2*m, m + 5, E - r, m - 10 ]
+    option: <value> min
+    explanation: 'Dzielimy energię przez zużycie na minutę: $<E> : <r> = <m>$ min.'
+
+  - id: nutrition-vitamin-loss
+    params: { k: [2, 8] }
+    compute: { r: 10*k, s: 100 - r }
+    question: Brokuł gotowano w wodzie. Jaka część witaminy C została utracona?
+    figure:
+      alt: 'Witamina C w brokule: surowy 100%, po ugotowaniu <r>%'
+      box: [0, 0, 2, 110]
+      ratio: 0.63
+      step: [1, 10]
+      axes: ['', witamina C w %]
+      draw:
+        - { bars: { surowy: 100, ugotowany: r }, tone: accent }
+    require: k - 5
+    answer: s
+    wrong: [r, s + 10, s - 10, '100']
+    option: <value>%
+    explanation: 'Zostało $<r>\%$, więc ubyło $100 - <r> = <s>\%$. Słupek pokazuje to, co zostało, a nie stratę.'

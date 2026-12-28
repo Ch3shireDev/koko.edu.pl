@@ -1,0 +1,372 @@
+title: 'Fotosynteza i oddychanie: szlaki'
+description: Fazy fotosyntezy, glikoliza, cykl Krebsa i bilans ATP.
+icon: 🔋
+
+examples:
+  - title: Bilans glikolizy
+    problem: W glikolizie komórka zużywa 2 ATP na aktywację glukozy, a potem wytwarza 4 ATP. Ile ATP zyskuje netto z 3 cząsteczek glukozy?
+    steps:
+      - 'Zysk z jednej glukozy: $4 - 2 = 2$ ATP.'
+      - 'Zysk z trzech: $3 \cdot 2 = 6$ ATP.'
+    try:
+      problem: Ile ATP netto daje glikoliza 5 cząsteczek glukozy?
+      steps:
+        - 'Zysk z jednej glukozy: $4 - 2 = 2$ ATP.'
+        - 'Zysk z pięciu: $5 \cdot 2 = \boxed{?}$ ATP.'
+      answer: '10'
+      wrong:
+        - '20'
+        - '5'
+        - '30'
+      explanation: 20 ATP to cały wytworzony ATP. Trzeba odjąć 10 ATP zużytych na początku.
+
+  - title: Fotosynteza brutto i netto
+    for: [metabolic-pathways-21, metabolic-pathways-gross, metabolic-pathways-gross-chart]
+    problem: Liść w ciemności pobiera 2 mg tlenu na godzinę, a w świetle wydziela 7 mg na godzinę. Ile tlenu naprawdę wytwarza w świetle?
+    steps:
+      - W świetle liść także oddycha, więc zużywa 2 mg własnego tlenu.
+      - 'Wytwarza tyle, ile wydziela i zużywa razem: $7 + 2 = 9$ mg na godzinę.'
+    try:
+      problem: Glony w ciemności pobierają 4 mg tlenu na godzinę, a w świetle wydzielają 10 mg na godzinę. Ile tlenu wytwarzają w świetle?
+      steps:
+        - 'Tlen zużyty na oddychanie: 4 mg.'
+        - 'Tlen wytworzony: $10 + 4 = \boxed{?}$ mg'
+      answer: '14'
+      wrong:
+        - '6'
+        - '10'
+        - '40'
+      explanation: Oddychanie nie ustaje w świetle, więc do tlenu wydzielonego dodajemy zużyty.
+
+tasks:
+  - id: metabolic-pathways-01
+    level: 1
+    question: Roślinie podano wodę z ciężkim izotopem tlenu $^{18}O$ i zwykły $CO_2$. Gdzie izotop pojawi się w fazie zależnej od światła?
+    answer: w wydzielanym tlenie
+    wrong:
+      - w cząsteczkach glukozy
+      - w cząsteczkach NADPH
+      - w cząsteczkach RuBP
+    explanation: Tlen pochodzi z fotolizy wody, a nie z $CO_2$.
+
+  - id: metabolic-pathways-02
+    level: 1
+    question: W którym miejscu komórki zachodzi glikoliza?
+    answer: w cytozolu
+    wrong:
+      - w macierzy mitochondrium
+      - na grzebieniach mitochondrium
+      - w stromie chloroplastu
+    explanation: Glikoliza przebiega poza mitochondrium, dlatego działa też w komórkach, które go nie mają.
+
+  - id: metabolic-pathways-03
+    level: 1
+    question: Oświetlone tylakoidy zawieszono w roztworze z ADP, fosforanem i $NADP^+$, ale bez $CO_2$. Co powstanie?
+    answer: ATP, NADPH i tlen
+    wrong:
+      - glukoza i tlen
+      - ATP, NADH i $CO_2$
+      - tylko glukoza i ATP
+    explanation: W tylakoidach zachodzi faza zależna od światła. Cukry powstają w stromie i wymagają $CO_2$.
+
+  - id: metabolic-pathways-04
+    level: 1
+    question: Który etap jest wspólny dla oddychania tlenowego i fermentacji mleczanowej?
+    answer: glikoliza
+    wrong:
+      - cykl Krebsa
+      - reakcja pomostowa
+      - łańcuch oddechowy
+    explanation: W obu procesach glukoza rozkłada się najpierw do pirogronianu. Dalsze losy pirogronianu są różne.
+
+  - id: metabolic-pathways-05
+    level: 1
+    question: Co jest ostatecznym akceptorem elektronów w łańcuchu oddechowym człowieka?
+    answer: tlen
+    wrong:
+      - woda
+      - $NAD^+$
+      - pirogronian
+    explanation: Tlen przyjmuje elektrony i protony, dzięki czemu powstaje woda.
+
+  - id: metabolic-pathways-06
+    level: 1
+    question: Komórka mięśnia zaczęła szybko pracować i brakuje jej tlenu. Po co zamienia pirogronian w mleczan?
+    answer: żeby odtworzyć $NAD^+$ dla glikolizy
+    wrong:
+      - żeby uzyskać z mleczanu więcej ATP
+      - żeby wytworzyć brakujący tlen
+      - żeby usunąć z komórki nadmiar $CO_2$
+    explanation: Sama redukcja pirogronianu nie daje ATP. Pozwala jednak glikolizie działać dalej.
+
+  - id: metabolic-pathways-07
+    level: 2
+    question: Rośliny intensywnie prowadziły fotosyntezę. Nagle zgaszono światło, a $CO_2$ nadal jest dostępny. Co stanie się w pierwszych sekundach w stromie?
+    answer: Przybędzie 3-fosfoglicerynianu, ubędzie RuBP
+    wrong:
+      - Przybędzie RuBP, ubędzie 3-fosfoglicerynianu
+      - Przybędzie obu tych związków
+      - Ilości obu związków się nie zmienią
+    explanation: $CO_2$ nadal łączy się z RuBP. Bez ATP i NADPH nie da się jednak zredukować 3-fosfoglicerynianu ani odtworzyć RuBP.
+
+  - id: metabolic-pathways-08
+    level: 2
+    question: Oświetloną roślinę przeniesiono do powietrza bez $CO_2$. Którego związku na początku przybędzie w chloroplastach?
+    answer: RuBP
+    wrong:
+      - glukozy
+      - 3-fosfoglicerynianu
+      - aldehydu 3-fosfoglicerynowego
+    explanation: Bez $CO_2$ nic nie zużywa RuBP, a ATP i NADPH z fazy jasnej jeszcze pozwalają go odtwarzać.
+
+  - id: metabolic-pathways-09
+    level: 2
+    question: Do izolowanych mitochondriów dodano glukozę i nie zaczęły zużywać tlenu. Po dodaniu pirogronianu zużycie tlenu wzrosło. Dlaczego?
+    answer: Enzymy glikolizy są w cytozolu
+    wrong:
+      - Glukoza hamuje enzymy cyklu Krebsa
+      - Mitochondria utleniają tylko tłuszcze
+      - Pirogronian jest akceptorem elektronów
+    explanation: Mitochondrium nie rozłoży glukozy samo. Potrzebuje pirogronianu powstającego poza nim.
+
+  - id: metabolic-pathways-10
+    level: 2
+    question: Substancja DNP sprawia, że wewnętrzna błona mitochondrium swobodnie przepuszcza protony. Co się stanie?
+    answer: ATP ubędzie, a więcej energii zmieni się w ciepło
+    wrong:
+      - ATP przybędzie, bo protony szybciej wracają do macierzy
+      - Ustanie zużycie tlenu, a ATP nadal będzie powstawać
+      - Glikoliza ustanie, a cykl Krebsa przyspieszy
+    explanation: Protony omijają syntazę ATP. Łańcuch oddechowy nadal pracuje, ale energia gradientu rozprasza się jako ciepło.
+
+  - id: metabolic-pathways-11
+    level: 2
+    question: Cyjanek blokuje przekazanie elektronów na tlen. Co stanie się z przenośnikami w mitochondrium?
+    answer: Przybędzie NADH, a zabraknie $NAD^+$
+    wrong:
+      - Przybędzie $NAD^+$, a zabraknie NADH
+      - NADH i $NAD^+$ całkowicie się rozłożą
+      - FAD zastąpi tlen jako końcowy akceptor
+    explanation: Zatkany łańcuch nie odbiera elektronów z NADH. Bez $NAD^+$ staje także cykl Krebsa.
+
+  - id: metabolic-pathways-12
+    level: 2
+    question: W komórce zablokowano syntazę ATP w mitochondriach. Skąd może ona nadal czerpać ATP?
+    answer: z fosforylacji substratowej
+    wrong:
+      - z fosforylacji oksydacyjnej
+      - z redukcji tlenu do wody
+      - z transportu protonów do macierzy
+    explanation: W glikolizie i cyklu Krebsa reszta fosforanowa przechodzi na ADP (lub GDP) wprost ze związku organicznego, bez syntazy ATP.
+
+  - id: metabolic-pathways-13
+    level: 2
+    question: Nitkowaty glon oświetlono światłem rozszczepionym przez pryzmat. Bakterie tlenowe zgromadziły się przy fragmentach w świetle niebieskim i czerwonym. Jaki to daje wniosek?
+    answer: W tym świetle fotosynteza jest najintensywniejsza
+    wrong:
+      - W tym świetle glon najintensywniej oddycha
+      - Bakterie używają tego światła do fotosyntezy
+      - Chlorofil odbija głównie światło czerwone
+    explanation: Bakterie płyną tam, gdzie jest najwięcej tlenu. Chlorofile najsilniej pochłaniają światło niebieskie i czerwone.
+
+  - id: metabolic-pathways-14
+    level: 2
+    question: Drożdże hodowano z tlenem i bez tlenu. Obie hodowle wytworzyły tyle samo ATP. Czym się różniły?
+    answer: Bez tlenu zużyto znacznie więcej glukozy
+    wrong:
+      - Z tlenem zużyto znacznie więcej glukozy
+      - Bez tlenu nie wydzielił się $CO_2$
+      - Z tlenem powstało więcej etanolu
+    explanation: Fermentacja daje 2 ATP z glukozy, a oddychanie tlenowe około 30. Etanol nadal zawiera dużo energii.
+
+  - id: metabolic-pathways-15
+    level: 2
+    question: Glikogen w mięśniu rozkłada się do glukozo-6-fosforanu, a mięsień nie ma enzymu, który odłącza od niego fosforan. Co z tego wynika?
+    answer: Mięsień nie odda tej glukozy do krwi
+    wrong:
+      - Mięsień nie użyje tej glukozy w glikolizie
+      - Glikogen mięśni najszybciej podnosi poziom cukru we krwi
+      - Mięsień musi wysłać ją do wątroby
+    explanation: Glukozo-6-fosforan nie przechodzi przez błonę komórki, ale może wejść do glikolizy. Poziom cukru we krwi podnosi glikogen wątroby.
+
+  - id: metabolic-pathways-16
+    level: 2
+    question: W czasie głodówki zapas glikogenu w wątrobie się skończył. Z czego wątroba może wytwarzać glukozę?
+    answer: z mleczanu, glicerolu i części aminokwasów
+    wrong:
+      - z glikogenu przysłanego przez mięśnie
+      - z cholesterolu, witamin i soli mineralnych
+      - z $CO_2$ i wody, dzięki energii z tłuszczów
+    explanation: To glukoneogeneza. Zużywa ATP, ale utrzymuje dopływ glukozy do mózgu i erytrocytów.
+
+  - id: metabolic-pathways-17
+    level: 3
+    question: Tylakoidy trzymano w ciemności w roztworze o pH 4, aż ich wnętrze się zakwasiło. Potem przeniesiono je, wciąż w ciemności, do pH 8 z ADP i fosforanem. Powstał ATP. Czego to dowodzi?
+    answer: ATP powstaje dzięki gradientowi protonów
+    wrong:
+      - ATP powstaje tylko po wzbudzeniu chlorofilu
+      - Syntaza ATP potrzebuje energii z NADPH
+      - W ciemności tylakoidy przeprowadzają fotolizę wody
+    explanation: Światło zwykle tylko buduje gradient. Tu wytworzono go sztucznie i syntaza ATP działała bez światła.
+
+  - id: metabolic-pathways-18
+    level: 3
+    question: Oligomycyna zamyka kanał protonowy syntazy ATP. Co stanie się w mitochondriach po jej dodaniu?
+    answer: Gradient protonów wzrośnie, a zużycie tlenu zmaleje
+    wrong:
+      - Gradient protonów zaniknie, a zużycie tlenu wzrośnie
+      - Gradient protonów i zużycie tlenu się nie zmienią
+      - Gradient protonów wzrośnie, a cykl Krebsa przyspieszy
+    explanation: Protony nie wracają do macierzy. Gradient staje się tak duży, że łańcuch oddechowy zwalnia i zużywa mniej tlenu.
+
+  - id: metabolic-pathways-19
+    level: 3
+    question: Malonian ma podobny kształt do bursztynianu i hamuje enzym cyklu Krebsa, który zamienia bursztynian w fumaran. Co zobaczysz po dodaniu malonianu, a potem dużej ilości bursztynianu?
+    answer: Bursztynian się nagromadzi, a potem hamowanie osłabnie
+    wrong:
+      - Fumaran się nagromadzi, a potem hamowanie osłabnie
+      - Bursztynian się nagromadzi, a potem hamowanie wzrośnie
+      - Fumaran zniknie, a dodatek bursztynianu nic nie zmieni
+    explanation: To inhibitor kompetycyjny. Nadmiar substratu wypiera go z centrum aktywnego.
+
+  - id: metabolic-pathways-20
+    level: 3
+    question: Herbicyd blokuje przepływ elektronów z fotosystemu II na następne przenośniki. Czego chloroplasty przestaną dostarczać?
+    answer: tlenu i NADPH
+    wrong:
+      - tylko NADPH
+      - tylko tlenu
+      - $CO_2$ i RuBP
+    explanation: Fotosystem II nie oddaje elektronów, więc nie rozkłada wody. Do $NADP^+$ też nie dotrą elektrony.
+
+  - id: metabolic-pathways-21
+    level: 3
+    question: Szczelnie zamknięta roślina stoi w słabym świetle, a stężenie $CO_2$ wokół niej się nie zmienia. Co z tego wynika?
+    answer: Fotosynteza i oddychanie mają równe tempo
+    wrong:
+      - Fotosynteza ustała, a roślina tylko oddycha
+      - Roślina nie oddycha, bo jest oświetlona
+      - Fotosynteza jest szybsza niż oddychanie
+    explanation: To punkt kompensacyjny. Roślina zużywa tyle $CO_2$, ile sama wytwarza.
+
+  - id: metabolic-pathways-22
+    level: 3
+    question: Dlaczego w oddychaniu tlenowym cykl Krebsa zatrzymuje się bez tlenu, choć żadna jego reakcja tlenu nie używa?
+    answer: Zabraknie utlenionych $NAD^+$ i FAD
+    wrong:
+      - Enzymy cyklu rozłożą się bez tlenu
+      - Zabraknie $CO_2$ do reakcji cyklu
+      - Nagromadzi się za dużo acetylo-CoA
+    explanation: Tlen odbiera elektrony w łańcuchu oddechowym. Bez niego NADH i $FADH_2$ nie wracają do formy utlenionej.
+
+  - id: metabolic-pathways-23
+    level: 2
+    question: 'W mięśniach sprintera brakuje tlenu. Który etap odtwarza wtedy NAD⁺ potrzebny do glikolizy?'
+    figure:
+      alt: 'Schemat: glukoza, strzałka A do pirogronianu. Od pirogronianu strzałka B do mleczanu i strzałka C do acetylo-CoA. Od acetylo-CoA strzałka D do dwutlenku węgla'
+      box: [-15, 0, 315, 190]
+      draw:
+        - { text: [150, 180], is: glukoza }
+        - { line: [[150, 168], [150, 122]], arrow: true, tone: accent }
+        - { text: [150, 108], is: pirogronian }
+        - { line: [[112, 96], [66, 56]], arrow: true, tone: accent }
+        - { line: [[188, 96], [220, 72]], arrow: true, tone: accent }
+        - { text: [50, 42], is: mleczan }
+        - { text: [240, 58], is: acetylo-CoA }
+        - { line: [[240, 46], [240, 18]], arrow: true, tone: accent }
+        - { text: [240, 6], is: CO₂ }
+        - { text: [168, 146], is: A }
+        - { text: [74, 84], is: B }
+        - { text: [222, 92], is: C }
+        - { text: [258, 32], is: D }
+    answer: etap B
+    wrong: [etap A, etap C, etap D]
+    explanation: Przy redukcji pirogronianu do mleczanu NADH oddaje elektrony i powstaje $NAD^+$. Etapy A, C i D go zużywają.
+
+  - id: metabolic-pathways-24
+    level: 2
+    question: |-
+      W którym kroku oddychania tlenowego jest błąd?
+      1. Glukoza rozpada się na 2 pirogroniany.
+      2. Pirogronian traci $CO_2$ i daje acetylo-CoA.
+      3. W cyklu Krebsa acetylo-CoA łączy się z $O_2$.
+      4. W łańcuchu oddechowym elektrony trafiają na $O_2$.
+    answer: 'w kroku 3'
+    wrong:
+      - 'w kroku 1'
+      - 'w kroku 2'
+      - 'w kroku 4'
+    explanation: 'Acetylo-CoA łączy się ze szczawiooctanem. Tlen cząsteczkowy bierze udział dopiero na końcu łańcucha oddechowego.'
+
+generators:
+  - id: metabolic-pathways-nadh
+    params:
+      n:
+        - 2
+        - 25
+    question: Do cyklu Krebsa weszły cząsteczki acetylo-CoA. Ich liczba to **<n>**. Każdy obrót cyklu daje 3 NADH, 1 $FADH_2$ i 1 ATP (lub GTP). Ile cząsteczek przenośników elektronów powstało razem?
+    answer: 4*n
+    wrong:
+      - 3*n
+      - 5*n
+      - 8*n
+      - n
+      - 6*n
+    option: <value>
+    explanation: Elektrony przenoszą NADH i $FADH_2$, czyli $3 + 1 = 4$ na obrót. ATP nie jest przenośnikiem elektronów.
+
+  - id: metabolic-pathways-calvin
+    params:
+      k:
+        - 2
+        - 25
+    compute:
+      c: 3*k
+    question: W cyklu Calvina związanie 3 cząsteczek $CO_2$ kosztuje 9 ATP i 6 NADPH. Chloroplast związał **<c>** cząsteczek $CO_2$. Ile zużył ATP?
+    answer: 9*k
+    wrong:
+      - 6*k
+      - 27*k
+      - 3*k
+      - 15*k
+      - 18*k
+    option: <value> ATP
+    explanation: 'Na jedną cząsteczkę $CO_2$ przypadają 3 ATP: $3 \cdot <c>$.'
+
+  - id: metabolic-pathways-gross
+    params:
+      r:
+        - 2
+        - 9
+      w:
+        - 10
+        - 40
+    question: Zawiesina glonów w ciemności pobiera **<r> mg** tlenu na godzinę, a w świetle wydziela **<w> mg** na godzinę. Ile mg tlenu na godzinę wytwarza fotosynteza?
+    answer: w + r
+    wrong:
+      - w - r
+      - w
+      - w + 2*r
+      - r
+      - w*r
+    option: <value> mg
+    explanation: 'W świetle glony też oddychają, więc wytwarzają $<w> + <r>$ mg. Odejmowanie byłoby błędem: wydzielony tlen już jest pomniejszony o zużyty.'
+
+  - id: metabolic-pathways-gross-chart
+    params: { r: [2, 5], n: [6, 12] }
+    compute: { g: n + r }
+    question: 'Wykres pokazuje, ile CO₂ roślina pobiera netto. Oddychanie ma stałe tempo. Ile CO₂ na godzinę wiąże fotosynteza przy świetle 6?'
+    figure:
+      alt: 'W ciemności wynik to −<r> mg na godzinę, przy świetle 2 zero, a od światła 6 stale <n> mg na godzinę'
+      box: [0, -6, 8, 14]
+      ratio: 0.45
+      step: [2, 2]
+      axes: [światło, CO₂ netto w mg/h]
+      draw:
+        - { line: [[0, 0 - r], [2, 0], [4, 0.7*n], [5, 0.92*n], [6, n], [8, n]], tone: accent }
+        - { dot: [0, 0 - r], tone: accent }
+        - { dot: [6, n], tone: accent }
+    answer: g
+    wrong: [n, r, n - r, g + r]
+    option: <value> mg
+    explanation: 'Roślina pobiera z powietrza $<n>$ mg, a dodatkowo zużywa $<r>$ mg z własnego oddychania: $<n> + <r> = <g>$ mg.'

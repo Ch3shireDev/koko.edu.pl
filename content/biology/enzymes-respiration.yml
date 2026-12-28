@@ -1,0 +1,289 @@
+title: Energia i metabolizm
+description: ATP, enzymy, oddychanie tlenowe i fermentacja mleczanowa.
+icon: ⚡
+
+examples:
+  - title: Zysk energetyczny
+    for: [enzymes-respiration-fermentation-atp, enzymes-respiration-respiration-gas]
+    problem: 'Z 1 cząsteczki glukozy oddychanie tlenowe daje około 30 cząsteczek ATP, a fermentacja mleczanowa 2. Ile glukozy musi zużyć komórka bez tlenu, żeby zyskać 30 ATP?'
+    steps:
+      - 'Fermentacja daje 2 ATP z jednej cząsteczki glukozy.'
+      - 'Dzielimy: $30 : 2 = 15$ cząsteczek glukozy.'
+      - 'To 15 razy więcej niż w oddychaniu tlenowym.'
+    try:
+      problem: 'Ile cząsteczek glukozy zużyje komórka w fermentacji, żeby zyskać 120 ATP?'
+      steps:
+        - 'Jedna cząsteczka glukozy daje w fermentacji 2 ATP.'
+        - '$120 : 2 = \boxed{?}$'
+      answer: '60'
+      wrong: ['4', '30', '240']
+      explanation: 'Fermentacja jest mało wydajna. W oddychaniu tlenowym wystarczyłyby około 4 cząsteczki.'
+
+tasks:
+  - id: enzymes-respiration-01
+    level: 1
+    question: Która przemiana jest anaboliczna?
+    answer: synteza białka z aminokwasów
+    wrong:
+      - rozkład glikogenu do glukozy
+      - trawienie skrobi do maltozy
+      - rozpad glukozy do mleczanu
+    explanation: Anabolizm to budowanie złożonych związków z prostszych, przy zużyciu energii. Pozostałe przemiany to rozkład.
+
+  - id: enzymes-respiration-02
+    level: 1
+    question: Jak ATP łączy reakcje kataboliczne z anabolicznymi?
+    answer: Powstaje w katabolizmie, a zużywa go anabolizm
+    wrong:
+      - Powstaje w anabolizmie, a zużywa go katabolizm
+      - Hamuje katabolizm i anabolizm jednocześnie
+      - Obniża energię aktywacji obu typów reakcji
+    explanation: Rozkład związków uwalnia energię, którą komórka zapisuje w ATP i wydaje na budowanie. Energię aktywacji obniżają enzymy.
+
+  - id: enzymes-respiration-03
+    level: 2
+    question: Człowiek zużywa w ciągu doby kilkadziesiąt kilogramów ATP, choć ma go w ciele tylko około 100 g. Jak to możliwe?
+    answer: ATP jest stale odtwarzany z ADP
+    wrong:
+      - ATP jest dostarczany z pokarmem
+      - ATP jest magazynowany w tłuszczu
+      - ATP działa wielokrotnie bez rozkładu
+    explanation: ATP oddaje energię i rozpada się do ADP i fosforanu, a oddychanie znów je łączy. ATP nie da się gromadzić na zapas.
+
+  - id: enzymes-respiration-04
+    level: 1
+    question: Do wody utlenionej wrzucono kawałek surowego i kawałek gotowanego ziemniaka. Pienił się tylko surowy. Dlaczego?
+    answer: Gotowanie zniszczyło strukturę katalazy
+    wrong:
+      - Gotowanie usunęło z ziemniaka skrobię
+      - Surowy ziemniak zawiera więcej tlenu
+      - Gotowanie obniżyło stężenie wody utlenionej
+    explanation: Katalaza to białko. Po denaturacji traci kształt centrum aktywnego i nie rozkłada nadtlenku wodoru.
+
+  - id: enzymes-respiration-05
+    level: 2
+    question: Jaki gaz powstaje, gdy katalaza z ziemniaka rozkłada nadtlenek wodoru ($H_2O_2$)?
+    answer: tlen, który rozpala żarzące się łuczywko
+    wrong:
+      - wodór, który spala się z charakterystycznym trzaskiem
+      - dwutlenek węgla, od którego mętnieje woda wapienna
+      - azot, który gasi żarzące się łuczywko
+    explanation: 'Produktami są woda i tlen: $2H_2O_2 \rightarrow 2H_2O + O_2$.'
+
+  - id: enzymes-respiration-06
+    level: 2
+    question: |-
+      Aktywność enzymu w różnych temperaturach (w % najwyższej):
+      10 °C: 15%
+      25 °C: 50%
+      37 °C: 100%
+      60 °C: 0%
+
+      Próbkę z 10 °C i próbkę z 60 °C przeniesiono do 37 °C. Co się stanie?
+    answer: Zadziała tylko próbka z 10 °C
+    wrong:
+      - Zadziała tylko próbka z 60 °C
+      - Zadziałają obie próbki
+      - Nie zadziała żadna z próbek
+    explanation: Zimno tylko spowalnia ruch cząsteczek. Temperatura 60 °C trwale zniszczyła strukturę tego enzymu.
+
+  - id: enzymes-respiration-07
+    level: 2
+    question: Pepsyna działa najlepiej w pH około 2, a trypsyna w pH około 8. Pepsyna trafia z żołądka do dwunastnicy. Co się z nią dzieje?
+    answer: Przestaje działać, bo pH jest zbyt wysokie
+    wrong:
+      - Przestaje działać, bo pH jest zbyt niskie
+      - Działa szybciej, bo pH jest dla niej lepsze
+      - Zmienia się w trypsynę pod wpływem pH
+    explanation: W dwunastnicy odczyn jest lekko zasadowy. Zmienia on ładunki w cząsteczce pepsyny i jej kształt.
+
+  - id: enzymes-respiration-08
+    level: 2
+    question: Co robi enzym, że reakcja zachodzi szybciej?
+    answer: obniża energię aktywacji
+    wrong:
+      - podnosi energię aktywacji
+      - podnosi temperaturę w komórce
+      - dostarcza energii w postaci ATP
+    explanation: Reakcja wymaga wtedy mniejszego „progu” energii na start. Enzym nie zmienia ilości uwolnionej energii.
+
+  - id: enzymes-respiration-09
+    level: 2
+    question: Maltaza rozkłada maltozę, ale nie rozkłada laktozy. O czym decyduje ta wybiórczość?
+    answer: o dopasowaniu centrum aktywnego do substratu
+    wrong:
+      - o ilości ATP w otoczeniu
+      - o stężeniu produktu po zakończeniu reakcji
+      - o tym, że laktoza nie rozpuszcza się w wodzie
+    explanation: Substrat musi pasować do centrum aktywnego kształtem i ładunkiem. Dlatego enzym działa na określone związki.
+
+  - id: enzymes-respiration-10
+    level: 3
+    question: |-
+      Przy stałej ilości enzymu zwiększano stężenie substratu:
+      1%: szybkość 20
+      2%: szybkość 35
+      4%: szybkość 48
+      8%: szybkość 50
+      16%: szybkość 50
+
+      Co trzeba zrobić, żeby przy stężeniu 16% reakcja przyspieszyła?
+    answer: dodać więcej enzymu
+    wrong:
+      - dodać więcej substratu
+      - rozcieńczyć substrat do 4%
+      - dodać więcej produktu
+    explanation: Wszystkie centra aktywne są już zajęte. Nowe cząsteczki enzymu przyjmą kolejne cząsteczki substratu.
+
+  - id: enzymes-respiration-11
+    level: 1
+    question: 'Uzupełnij równanie oddychania tlenowego: glukoza + tlen → ? + energia'
+    answer: dwutlenek węgla + woda
+    wrong:
+      - mleczan + woda
+      - dwutlenek węgla + mleczan
+      - skrobia + dwutlenek węgla
+    explanation: 'Glukoza utlenia się całkowicie: $C_6H_{12}O_6 + 6O_2 \rightarrow 6CO_2 + 6H_2O$. Mleczan powstaje w fermentacji.'
+
+  - id: enzymes-respiration-12
+    level: 1
+    question: Podczas sprintu do intensywnie pracujących mięśni nie dociera dość tlenu. Co się wtedy w nich gromadzi?
+    answer: mleczan
+    wrong:
+      - glikogen
+      - alkohol etylowy
+      - nadtlenek wodoru
+    explanation: Przy niedoborze tlenu komórki mięśni prowadzą fermentację mleczanową. Alkohol powstaje w fermentacji u drożdży.
+
+  - id: enzymes-respiration-13
+    level: 3
+    question: Cyjanek blokuje w mitochondriach etap, w którym zużywany jest tlen. Dlaczego najszybciej uszkadza mózg i serce?
+    answer: Zużywają bardzo dużo ATP i mają małe zapasy
+    wrong:
+      - Ich komórki nie zawierają mitochondriów
+      - Czerpią energię tylko z fermentacji
+      - Gromadzą cyjanek zamiast glikogenu
+    explanation: Bez oddychania tlenowego ATP powstaje za mało. Neurony i komórki serca nie przetrwają długo na samej fermentacji.
+
+  - id: enzymes-respiration-14
+    level: 2
+    question: Dojrzałe krwinki czerwone nie mają mitochondriów. Skąd biorą ATP?
+    answer: z fermentacji mleczanowej
+    wrong:
+      - z oddychania tlenowego
+      - z rozkładu hemoglobiny
+      - z tlenu, który przenoszą
+    explanation: Krwinka przenosi tlen, ale go nie zużywa. Powstały mleczan trafia do wątroby.
+
+  - id: enzymes-respiration-15
+    level: 2
+    question: Podczas biegu w komórkach mięśni nasila się glikogenoliza. Co dzięki niej zyskuje komórka?
+    answer: glukozę, z której powstaje ATP
+    wrong:
+      - glikogen, który odkłada się na zapas
+      - tlen potrzebny do oddychania
+      - białka potrzebne do skurczu
+    explanation: Glikogenoliza to rozkład glikogenu. Uwolnione cząsteczki glukozy wchodzą od razu w oddychanie.
+
+  - id: enzymes-respiration-16
+    level: 3
+    question: Badano drożdże i komórki mięśni w pożywce z glukozą, bez tlenu i z tlenem. W której próbie na każdą zużytą cząsteczkę glukozy powstało najwięcej ATP?
+    answer: w próbach z tlenem, niezależnie od komórek
+    wrong:
+      - w próbach bez tlenu, niezależnie od komórek
+      - tylko w drożdżach hodowanych bez tlenu
+      - tylko w mięśniach hodowanych bez tlenu
+    explanation: Z udziałem tlenu glukoza rozkłada się całkowicie. W fermentacji większość energii zostaje w mleczanie lub alkoholu.
+
+  - id: enzymes-respiration-17
+    level: 3
+    question: Kiełkujące nasiona zamknięto w termosie. Po dobie temperatura wzrosła z 20 °C do 26 °C. W termosie z nasionami ugotowanymi się nie zmieniła. Skąd wzięło się ciepło?
+    answer: Część energii z oddychania rozproszyła się
+    wrong:
+      - Fotosynteza w nasionach uwolniła ciepło
+      - Nasiona pochłonęły ciepło z otoczenia
+      - Podczas syntezy białek uwolnił się tlen
+    explanation: Tylko część energii z glukozy trafia do ATP, a reszta zamienia się w ciepło. Ugotowane nasiona nie oddychają.
+
+  - id: enzymes-respiration-18
+    level: 2
+    question: 'Ile wynosi energia aktywacji reakcji z enzymem?'
+    figure:
+      alt: 'Substraty mają 40 kJ, produkty 10 kJ. Szczyt bez enzymu 120 kJ, szczyt z enzymem 70 kJ'
+      box: [0, 0, 8, 130]
+      ratio: 0.6
+      step: [0, 20]
+      axes: ['', 'E [kJ]']
+      draw:
+        - { line: [[0, 40], [2, 40], [2.6, 55], [3.1, 90], [3.6, 114], [4, 120], [4.4, 114], [4.9, 85], [5.4, 35], [6, 10], [8, 10]], dash: true }
+        - { line: [[2, 40], [2.8, 50], [3.4, 65], [4, 70], [4.6, 62], [5.2, 30], [6, 10]], tone: accent }
+        - { text: [1, 54], is: substraty }
+        - { text: [7, 24], is: produkty }
+        - { text: [6, 112], is: bez enzymu }
+        - { text: [4, 28], is: z enzymem }
+    answer: 30 kJ
+    wrong: [70 kJ, 50 kJ, 80 kJ]
+    explanation: 'Liczysz od poziomu substratów do szczytu: 70 − 40 = 30 kJ. Różnica szczytów, 50 kJ, mówi, o ile enzym obniżył barierę.'
+
+  - id: enzymes-respiration-19
+    level: 3
+    question: 'Co wynika z wykresu o działaniu inhibitora enzymu?'
+    figure:
+      alt: 'Szybkość reakcji zależnie od stężenia substratu. Bez inhibitora szybkość rośnie od razu stromo do 100. Z inhibitorem rośnie wolniej, ale przy dużym stężeniu substratu też dochodzi prawie do 100'
+      box: [0, 0, 20, 115]
+      ratio: 0.42
+      step: [0, 20]
+      axes: [stężenie substratu, szybkość]
+      draw:
+        - { line: [[0, 0], [0.5, 40], [1, 60], [2, 78], [3, 86], [5, 93], [8, 97], [12, 99], [20, 100]], tone: accent }
+        - { line: [[0, 0], [1, 18], [2, 32], [4, 53], [6, 67], [8, 77], [10, 84], [13, 91], [16, 95], [20, 98]], dash: true }
+        - { text: [5.2, 107], is: bez inhibitora }
+        - { text: [12.5, 66], is: z inhibitorem }
+    answer: Konkuruje z substratem o centrum aktywne
+    wrong: [Trwale niszczy cząsteczki tego enzymu, Zmienia kształt enzymu poza centrum aktywnym, Wiąże substrat zamiast wiązać enzym]
+    explanation: Duża ilość substratu wypiera inhibitor i szybkość znów jest największa. Gdyby inhibitor niszczył enzym, linia zatrzymałaby się niżej.
+
+generators:
+  - id: enzymes-respiration-fermentation-atp
+    params:
+      n: [3, 60]
+    compute:
+      A: 2*n
+      T: 30*n
+    question: 'Liczba cząsteczek glukozy rozłożonych w mięśniu w fermentacji mleczanowej: **<n>**. Ile cząsteczek ATP zyskała komórka?'
+    answer: A
+    wrong: [T, n, 4*n, A + 2, 3*n]
+    option: <value>
+    explanation: 'Fermentacja daje 2 ATP z cząsteczki glukozy: $2 \cdot <n> = <A>$. Oddychanie tlenowe dałoby około $<T>$.'
+
+  - id: enzymes-respiration-respiration-gas
+    params:
+      n: [2, 60]
+    variants:
+      - { gas: 'dwutlenku węgla powstało', f: '$6CO_2$' }
+      - { gas: 'tlenu zużyto', f: '$6O_2$' }
+    compute:
+      A: 6*n
+    question: 'Liczba cząsteczek glukozy ($C_6H_{12}O_6$) rozłożonych w oddychaniu tlenowym: **<n>**. Ile cząsteczek <gas>?'
+    answer: A
+    wrong: [n, 2*n, 12*n, A + 6, 3*n]
+    option: <value>
+    explanation: 'Na 1 cząsteczkę glukozy przypada <f>, więc $6 \cdot <n> = <A>$.'
+
+  - id: enzymes-respiration-initial-rate
+    params: { v: [2, 6], t: [2, 5] }
+    compute: { P: v*t }
+    question: 'Wykres pokazuje, ile produktu dała reakcja z enzymem. Z jaką szybkością biegła na początku?'
+    figure:
+      alt: 'Ilość produktu rośnie równomiernie od zera do <P> mg w ciągu <t> min, a potem się nie zmienia'
+      box: [0, 0, 8, 32]
+      ratio: 0.57
+      step: [1, 4]
+      axes: [minuty, produkt w mg]
+      draw:
+        - { line: [[0, 0], [t, P], [8, P]], tone: accent }
+        - { dot: [t, P], is: '<P> mg', tone: accent }
+    answer: v
+    wrong: [P, t, v + 1, P - v, 2*v, v + 3]
+    option: <value> mg/min
+    explanation: 'Na początku linia rośnie: $<P> : <t> = <v>$ mg na minutę. Potem jest pozioma, bo skończył się substrat.'
