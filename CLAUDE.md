@@ -50,7 +50,7 @@ Przy dylemacie pytaj: *w którym wariancie uczeń będzie umiał więcej za kilk
 - Jeden motyw: **komiksowy zeszyt**. Papier w tle, kontur tuszem (`--ink`, ten sam co u Koko) i twardy cień, który znika po wciśnięciu. Nowe elementy dołączaj do wspólnej reguły „naklejki” w `src/style.css`.
 - Niuanse: przedmiot ma własny kolor (`subject.yml`) i wzór papieru (`--pattern`), a dział lekko przesunięty odcień (`theme()` w `src/App.tsx`) i ikonę w tle lekcji. Układ i kształty są wszędzie takie same.
 - Koko ma pozy `happy`, `think`, `cheer`, `cool`, `oops`, `sleep`, `peck`. Pozę rysuje `src/Koko.tsx`, ruch jest w CSS. Animacja nie może opóźniać przejścia do kolejnego zadania.
-- W trakcie zadania Koko odgrywa losowe scenki przedmiotu (`src/Scene.tsx`, ruch w `src/scene.css`): 9 s scenki, 5 s spokoju. Nowy przedmiot musi mieć co najmniej dwie. Scenka mieści się w wolnym miejscu (`.perch`), nie podpowiada odpowiedzi i bez animacji wygląda dobrze jako obrazek.
+- W trakcie zadania Koko odgrywa losowe scenki przedmiotu (`src/Scene.tsx`, ruch w `src/scene.css`): zwykle 9 s scenki (`time` to zmienia), 5 s spokoju. Nowy przedmiot musi mieć co najmniej dwie. Scenka mieści się w wolnym miejscu (`.perch`), nie podpowiada odpowiedzi i bez animacji wygląda dobrze jako obrazek.
 - Po odpowiedzi „Dalej” chwilę się „ładuje” (`readingTime()`), żeby uczeń przeczytał wyjaśnienie: do 2 s po dobrej, do 5 s po błędnej. Nie wydłużaj tego.
 
 ## Zasady lekcji

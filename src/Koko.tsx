@@ -12,6 +12,8 @@ const WING = {
 /** Scenka z Scene.tsx: rekwizyty, strój i skrzydła zamiast zwykłej pozy. */
 export type Act = {
   name: string
+  /** Czas scenki w ms, gdy inny niż zwykle. */
+  time?: number
   look?: [number, number]
   left?: string
   right?: string

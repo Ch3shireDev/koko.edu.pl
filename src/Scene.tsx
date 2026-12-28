@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type CSSProperties } from 'react'
 import { Koko, type Act } from './Koko'
 import './scene.css'
 
@@ -19,6 +19,8 @@ const coat = (color: string, shirt?: string) => (
     {shirt ? <path fill={shirt} strokeWidth="4" d="M84 131l19 32 19-32q-19 4-38 0z" /> : <path strokeWidth="4" d="M86 132l16 16 16-16m-16 16v24" />}
   </g>
 )
+/** Kaptur z kombinezonem albo bluzą. W otworze widać twarz. */
+const hood = (color: string) => <path fill={color} fillRule="evenodd" d="M102 8c44 0 52 48 56 86 8 48-14 82-56 82s-66-30-62-76c4-44 22-92 62-92zm1 42c-30 0-44 18-44 42s16 38 44 38 44-14 44-38-14-42-44-42z" />
 const bowtie = <path fill="#ef4444" strokeWidth="4" d="M103 142l-15-8v16zm0 0 15-8v16z" />
 const table = <><path stroke="#c98b4a" strokeWidth="7" d="M-98 150v36M-26 150v36" /><path fill="#c98b4a" d="M-116 140H-10v10H-116z" /></>
 const flask = <path fill="#e8fbf5" d="M-70 90h20M-66 92v16l-16 24c-3 5 0 8 6 8h32c6 0 9-3 6-8l-16-24V92" />
@@ -44,6 +46,25 @@ const tune = (
     {[[-120, 60], [-80, 44], [-44, 66]].map(([x, y]) => <path key={x} d={`M${x} ${y}a6 5 0 1 1 0-1V${y - 26}q3 8 11 10`} />)}
   </g>
 )
+
+// x, y, szerokość i wysokość ekranów hakera. Dwa ostatnie wystają zza Koko.
+const SCREENS = [
+  [-280, 10, 56, 40], [-218, 2, 70, 48], [-142, 8, 52, 40], [-84, 2, 64, 46], [-14, 6, 50, 36],
+  [-284, 56, 66, 46], [-212, 56, 50, 40], [-156, 54, 74, 50], [-76, 54, 58, 44],
+  [-276, 108, 52, 40], [-218, 102, 56, 46], [-156, 110, 66, 38], [-84, 104, 54, 44],
+  [148, 10, 56, 42], [156, 58, 48, 36],
+]
+const screens = SCREENS.map(([x, y, w, h], i) => (
+  <g key={i}>
+    <rect fill="#0b0f0c" stroke="#5a6172" strokeWidth="4" x={x} y={y} width={w} height={h} rx="4" />
+    <g className="term" stroke="#39ff14" strokeWidth="3" strokeLinecap="butt">
+      {Array.from({ length: Math.floor((h - 10) / 7) }, (_, n) => {
+        const word = 6 + ((i * 5 + n * 7) % 11)
+        return <path key={n} pathLength="1" style={{ animationDelay: `${((i * 370) % 1100) + n * 280}ms` }} d={`M${x + 7} ${y + 10 + n * 7}h${word}m4 0h${w - 22 - word - ((i + n * 3) % 4) * 5}`} />
+      })}
+    </g>
+  </g>
+))
 
 const PIECES = {
   pawn: 'M-9 0H9L5-6C1-12 2-16 4-18a7 7 0 1 0-8 0c2 2 3 6-1 12z',
@@ -98,7 +119,7 @@ export const SCENES: Record<string, Act[]> = {
   ],
   chemistry: [
     {
-      name: 'boom', left: REACH, look: [-6, 4], worn: coat('#ffffff'),
+      name: 'boom', time: 13000, left: REACH, look: [-6, 4], worn: coat('#ffffff'),
       props: <>{table}<g className="gone">{liquid('#5fd3b0')}{flask}{liquid('#5fd3b0')}</g><path className="drop" fill="#ef4444" strokeWidth="3" d="M-60 84c-6 9-5 14 0 14s6-5 0-14z" /></>,
       held: <g className="gone"><path strokeWidth="19" d="M-2 104l-46-20" /><path stroke="#e8fbf5" strokeWidth="10" d="M-2 104l-46-20" /><path stroke="#ef4444" strokeWidth="10" d="M-2 104l-24-10" /></g>,
       front: <>
@@ -108,6 +129,11 @@ export const SCENES: Record<string, Act[]> = {
           <text x="-21" y="107" stroke="none" fill="#b3261e" fontSize="32" fontWeight="900" textAnchor="middle">BUM!</text>
         </g></g>
         <g className="smoke" fill="#b9b3bd" strokeWidth="4"><circle cx="-62" cy="116" r="17" /><circle cx="-30" cy="104" r="20" /><circle cx="78" cy="30" r="9" /><circle cx="122" cy="24" r="11" /></g>
+        <g className="dust" fill="#4a4346" stroke="none">
+          {[[52, 70, -46, 60], [46, 120, -58, 50], [70, 40, -40, 20], [100, 26, 4, -20], [136, 44, 40, 24], [158, 80, 40, 70], [162, 126, 34, 50], [84, 150, -50, 30], [126, 152, 44, 28]].map(([x, y, dx, dy]) => (
+            <circle key={x} cx={x} cy={y} r={5 + (x % 4)} style={{ '--x': `${dx}px`, '--y': `${dy}px` } as CSSProperties} />
+          ))}
+        </g>
       </>,
     },
     {
@@ -125,7 +151,7 @@ export const SCENES: Record<string, Act[]> = {
     },
     {
       name: 'hazmat', left: REACH, look: [-5, 4], held: <g className="load">{crate(-50, 114)}</g>,
-      worn: <><path fill="#ffd21f" fillRule="evenodd" d="M102 8c44 0 52 48 56 86 8 48-14 82-56 82s-66-30-62-76c4-44 22-92 62-92zm1 42c-30 0-44 18-44 42s16 38 44 38 44-14 44-38-14-42-44-42z" /><path strokeWidth="4" d="M103 136v36" /></>,
+      worn: <>{hood('#ffd21f')}<path strokeWidth="4" d="M103 136v36" /></>,
       props: <><path fill="#c98b4a" strokeWidth="4" d="M-142 178h70v9h-70z" /><g className="first">{crate(-131, 148)}</g><g className="second">{crate(-131, 118)}</g></>,
     },
   ],
@@ -250,6 +276,18 @@ export const SCENES: Record<string, Act[]> = {
       front: <g className="bulb"><path fill="#ffe066" d="M168 46c-18-12-10-36 8-36s26 24 8 36z" /><path fill="#8a93a8" d="M168 46h16v10h-16z" /></g>,
     },
     {
+      name: 'hacker', left: REACH, look: [-6, 2],
+      worn: <>{hood('#30323f')}<path stroke="#c9d3e6" strokeWidth="4" d="M88 134v18m30-18v18" /></>,
+      face: <g strokeWidth="4">
+        <path fill="#fffaf0" d="M62 62q41-18 82 0 6 40-14 62-12 13-27 14-15-1-27-14-20-22-14-62z" />
+        <g fill="#ffb3a7" stroke="none"><circle cx="74" cy="98" r="7" /><circle cx="132" cy="98" r="7" /></g>
+        <path d="M70 67q12-10 24-1m18 0q12-9 24 1" />
+        <path fill="#3b2a2f" d="M71 81q12-12 24 0-12 5-24 0zm40 0q12-12 24 0-12 5-24 0z" />
+        <path fill="#3b2a2f" strokeWidth="2" d="M103 113c-10-4-18 2-22 5-6 2-10-2-11-8-3 14 8 20 18 16 7-3 11-7 15-13zm0 0c10-4 18 2 22 5 6 2 10-2 11-8 3 14-8 20-18 16-7-3-11-7-15-13zM99 124h8l-4 14z" />
+      </g>,
+      props: <>{screens}<path stroke="#8a93a8" strokeWidth="7" d="M-270 158v28M-40 158v28" /><path fill="#8a93a8" d="M-290 149H-8v9H-290z" /><path fill="#c9d3e6" strokeWidth="4" d="M-60 139H-4l4 10h-64z" /></>,
+    },
+    {
       name: 'robot', left: RAISED[0], right: RAISED[1], look: [-6, 2],
       props: <g className="robot">
         <path strokeWidth="8" stroke="#8a93a8" d="M-94 164v22m-8 0h12m22-22v22m-6 0h12" />
@@ -262,7 +300,7 @@ export const SCENES: Record<string, Act[]> = {
   ],
 }
 
-const PLAY = 9000 // tyle co --t w scene.css
+const PLAY = 9000 // tyle co --t w scene.css, tak samo `time` scenki
 const REST = 5000
 let last = ''
 
@@ -279,7 +317,7 @@ export default function Scene({ subject }: { subject: string }) {
   const [act, setAct] = useState<Act | undefined>(() => pick(subject))
   useEffect(() => {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const timer = setTimeout(() => setAct(act ? undefined : pick(subject)), act ? PLAY : REST)
+    const timer = setTimeout(() => setAct(act ? undefined : pick(subject)), act ? act.time ?? PLAY : REST)
     return () => clearTimeout(timer)
   }, [act, subject])
   return act ? <Koko key={act.name} act={act} /> : <Koko mood="think" />
