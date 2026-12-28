@@ -194,7 +194,7 @@ export function puzzle({ id, level, fen, moves, solution, replies }: Puzzle): Qu
 }
 
 export const phrase = ({ id, level, notes, explanation }: Phrase, { title, tempo }: Topic): Question =>
-  ({ id, level, label: title, notes, tempo, question: 'Jak nazywa się ta nuta?', options: ['przeczytane', 'błąd'], correct: 0, explanation })
+  ({ id, level, label: title, notes, tempo, question: 'Zagraj melodię na klawiszach', options: ['przeczytane', 'błąd'], correct: 0, explanation })
 
 export function toQuestion(task: Task): Question {
   const { material } = task
