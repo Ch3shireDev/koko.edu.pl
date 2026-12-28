@@ -8,7 +8,7 @@ import { Koko } from './Koko'
 import { TableScreen } from './PeriodicTable'
 import { Lesson } from './Lesson'
 import { TopBar, applyLook } from './Profile'
-import { REVIEW, due, mastery } from './plan'
+import { REVIEW, due, mastery, subjectOf } from './plan'
 import { petName, progress, save, streakAlive, today } from './progress'
 import { Settings } from './Settings'
 import { TopicPage } from './TopicPage'
@@ -102,7 +102,8 @@ function Loaded({ ids, children }: { ids: string[]; children: ReactNode }) {
 export function App() {
   const path = useSyncExternalStore(subscribe, route)
   const { needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW()
-  const subject = subjects.find(s => s.id === path.split('/')[0])
+  const subject = subjectOf(path)
+  const isReviews = path.split('/')[0] === REVIEW
   const [, topicId, part] = path.split('/')
   const topic = subject?.topics.find(t => t.route === `${subject.id}/${topicId}`)
   const chooses = !!(topic?.intro || topic?.elements) && part !== 'quiz' && part !== 'wprowadzenie'
@@ -112,7 +113,7 @@ export function App() {
     document.title = [topic?.title ?? subject?.title, 'koko.edu.pl'].filter(Boolean).join(' - ')
   }, [subject, topic])
 
-  const reviews = due(progress.cards, today()).length
+  const reviews = due(progress.cards, today(), subject).length
 
   useEffect(() => applyLook(), [path])
   // Wejście do działu odkrywa na mapie tylko ten jeden.
@@ -121,7 +122,7 @@ export function App() {
   useEffect(() => { if (path === 'debug') startDebug() }, [path])
 
   const page = () => {
-    if (path === REVIEW && (reviews > 0 || progress.sessions[REVIEW])) return <Loaded key={path} ids={subjects.map(s => s.id)}><Lesson route={REVIEW} back="#/" /></Loaded>
+    if (isReviews && (reviews > 0 || progress.sessions[path])) return <Loaded key={path} ids={(subject ? [subject] : subjects).map(s => s.id)}><Lesson route={path} back={`#/${subject?.id ?? ''}`} /></Loaded>
     if (path === 'album') return <Album />
     if (path === 'profil') return <Settings tab="poziom" />
     if (path.split('/')[0] === 'ustawienia') return <Settings tab={path.split('/')[1]} />
@@ -174,5 +175,5 @@ export function App() {
     )
   }
 
-  return <div className={`themed ${subject?.id ?? ''}`} style={theme(subject, topic)}><TopBar thin={!!lesson || path === REVIEW} />{page()}<DebugPanel /></div>
+  return <div className={`themed ${subject?.id ?? ''}`} style={theme(subject, topic)}><TopBar thin={!!lesson || isReviews} />{page()}<DebugPanel /></div>
 }

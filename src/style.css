@@ -154,6 +154,8 @@ header { display: flex; align-items: center; gap: .75rem; margin-bottom: .5rem; 
 .helpful { margin-top: .75rem; }
 .helpful a { font-weight: 800; color: var(--accent); }
 .label { font-weight: 800; color: var(--accent); }
+.about { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.skip { flex: none; min-height: 2.75rem; padding: 0 .25rem; border: 0; background: none; font-size: .875rem; font-weight: 800; color: var(--accent); text-decoration: underline; }
 .streak { font-size: 1.125rem; font-weight: 800; color: var(--text); }
 .settings h2 { margin-top: 1.25rem; }
 .shop { margin: .5rem 0 1rem; }

@@ -48,11 +48,19 @@ function fresh(item: Item, skill: State['skill'], used: Question[]): Question | 
 const make = ({ source, topic }: Item, level: Question['level']): Question =>
   'params' in source ? generate(narrow(source, level), undefined, level) : 'card' in source ? drill(source, level) : 'moves' in source ? puzzle(source) : 'notes' in source ? phrase(source, topic) : toQuestion(source)
 const ask = (item: Item, skill: State['skill']) => make(item, levelFor(item, skill))
+/** Zadanie jest powtórką spoza bieżącego działu, więc można je pominąć. */
+export const isReview = (q: Question) => !!q.label?.startsWith('Powtórka: ')
 const askReview = (item: Item, skill: State['skill']): Question => ({ ...ask(item, skill), label: `Powtórka: ${item.topic.title}` })
 
-/** Zadania, których termin powtórki minął, od najstarszych. */
-export const due = (cards: Cards, day: number) =>
-  items.filter(i => cards[i.source.id]?.due <= day && inScope(i)).sort((a, b) => cards[a.source.id].due - cards[b.source.id].due)
+/** Przedmiot z adresu działu albo jego powtórek (`powtorka/math`). Sama `powtorka` to wszystkie przedmioty. */
+export const subjectOf = (route: string) => {
+  const [first, second] = route.split('/')
+  return subjects.find(s => s.id === (first === REVIEW ? second : first))
+}
+
+/** Zadania, których termin powtórki minął, od najstarszych. Z podanym przedmiotem tylko jego. */
+export const due = (cards: Cards, day: number, subject?: Subject) =>
+  items.filter(i => cards[i.source.id]?.due <= day && inScope(i) && (!subject || subject.topics.includes(i.topic))).sort((a, b) => cards[a.source.id].due - cards[b.source.id].due)
 
 export const required = (topic: Topic) => {
   const [subject] = topic.route.split('/')
@@ -140,13 +148,13 @@ export function choose(topic: Topic, { cards, skill }: State, day: number, used:
 /** Czy kolejne zadania lekcji wolno wymieniać na lepiej dobrane. */
 export const isAdaptive = (topic: Topic | undefined) => !!topic && !topic.exam && !topic.phrases
 
-/** Co robić po lekcji: ten sam dział, dopóki ma nowe lub zaległe zadania, potem powtórki, potem następny dział. */
-export function nextRoute(route: string, p: Known, day: number): string | null {
-  const subject = subjects.find(s => route.startsWith(`${s.id}/`))
+/** Co robić po lekcji: ten sam dział, dopóki ma nowe lub zaległe zadania, potem powtórki z tego przedmiotu, potem następny dział. */
+export function nextRoute(route: string, p: Known, day: number, reviews = true): string | null {
+  const subject = subjectOf(route)
   const hasWork = (t: Topic) => !t.exam && itemsOf(t).some(i => (p.cards[i.source.id]?.due ?? day) <= day)
   const current = subject?.topics.find(t => t.route === route)
   if (current && hasWork(current)) return route
-  if (due(p.cards, day).length) return REVIEW
+  if (reviews && due(p.cards, day, subject).length) return subject ? `${REVIEW}/${subject.id}` : REVIEW
   return subject?.topics.find(t => hasWork(t) && isOpen(t, p))?.route ?? null
 }
 
@@ -154,14 +162,14 @@ export function nextRoute(route: string, p: Known, day: number): string | null {
 export function plan(route: string, state: State, day: number): Question[] {
   const { cards, skill } = state
   const review = (i: Item) => askReview(i, skill)
-  if (route === REVIEW) return shuffled(due(cards, day).slice(0, LENGTH)).map(review)
+  if (route.split('/')[0] === REVIEW) return shuffled(due(cards, day, subjectOf(route)).slice(0, LENGTH)).map(review)
 
-  const subject = subjects.find(s => route.startsWith(`${s.id}/`))!
+  const subject = subjectOf(route)!
   const topic = subject.topics.find(t => t.route === route)!
   if (topic.exam || topic.phrases) return itemsOf(topic).map(i => ask(i, skill))
 
-  const mixed = due(cards, day)
-    .filter(i => i.topic !== topic && subject.topics.includes(i.topic))
+  const mixed = due(cards, day, subject)
+    .filter(i => i.topic !== topic)
     .slice(0, MIXED)
     .map(review)
   const n = LENGTH - mixed.length

@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { loadAll, subjects } from './content'
-import { REVIEW, again, due, nextRoute, plan } from './plan'
+import { REVIEW, again, due, isReview, nextRoute, plan } from './plan'
 import { progress, extendStreak, parseBackup, review, streakAlive, upgrade, type Card } from './progress'
 
 await loadAll()
@@ -62,7 +62,10 @@ test('po lekcji: ten sam dział tylko z nowymi zadaniami, nigdy ten sam egzamin'
   const done = { ...state, cards: Object.fromEntries(all) }
   expect(nextRoute('informatics/basics', done, day)).toBeNull()
   expect(nextRoute('informatics/basics', done, day + 3)).toBe('informatics/basics')
-  expect(nextRoute('math/egzamin-2025', done, day + 3)).toBe(REVIEW)
+  // Powtórki z informatyki nie wchodzą w matematykę.
+  expect(nextRoute('math/egzamin-2025', done, day + 3)).toMatch(/^math\//)
+  expect(nextRoute('informatics/usunięty', done, day + 3)).toBe('powtorka/informatics')
+  expect(nextRoute('informatics/usunięty', done, day + 3, false)).toMatch(/^informatics\//)
 })
 
 test('poziom podstawowy: pełne lekcje bez najtrudniejszych zadań, egzamin cały', () => {
@@ -95,6 +98,9 @@ test('lekcja miesza zaległe powtórki z innych działów przedmiotu', () => {
   expect(due(cards, day).length).toBe(5)
   expect(due(cards, day - 1).length).toBe(0)
   expect(plan(REVIEW, { cards, skill: {} }, day).length).toBe(5)
+  const own = plan(`${REVIEW}/chemistry`, { cards, skill: {} }, day)
+  expect(own.map(q => q.id).sort()).toEqual(['salts-01', 'salts-02', 'salts-03', 'salts-04'])
+  expect(own.every(isReview)).toBe(true)
 })
 
 test('błędne zadanie wraca, także gdy zniknęło z treści', () => {
