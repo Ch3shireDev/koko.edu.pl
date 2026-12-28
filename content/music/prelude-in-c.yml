@@ -1,6 +1,7 @@
 title: Preludium C-dur
 description: 'Johann Sebastian Bach, „Das Wohltemperierte Klavier”, pierwsze takty. Skoki od dołu do góry.'
 icon: 🎹
+tempo: 120
 phrases:
   - id: nuty-prelude-in-c-1
     level: 2

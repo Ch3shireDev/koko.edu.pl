@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { loadAll, subjects } from './content'
-import { midiOf, nameOf, nearest, parseNotes, placeOf } from './notes'
+import { beatsOf, midiOf, nameOf, nearest, parseNotes, placeOf } from './notes'
 import { hasAdvanced, isAdaptive, plan } from './plan'
 
 await loadAll()
@@ -16,6 +16,7 @@ test('nuta: nazwa, miejsce na pięciolinii i wysokość dźwięku', () => {
     'między 1. a 2. linią', 'tuż nad 5. linią', 'na 1. linii dodanej u góry', 'tuż nad 1. linią dodaną u góry', 'tuż nad 4. linią dodaną u góry',
   ])
   expect(parseNotes('g4/8 c5/2. d4.')).toEqual([{ step: 2, length: 8, dot: false }, { step: 5, length: 2, dot: true }, { step: -1, length: 4, dot: true }])
+  expect(parseNotes('g4/8 c5/2. d4. e4/1').map(beatsOf)).toEqual([0.5, 3, 1.5, 4])
   expect(() => parseNotes('b4')).toThrow()
 })
 
@@ -32,6 +33,7 @@ test('melodie: poprawny zapis, fragmenty po kolei, od pięciolinii do wielu lini
   for (const t of topics) {
     expect(plan(t.route, { cards: {}, skill: {} }, 0).map(q => q.id), t.route).toEqual(t.phrases!.map(p => p.id))
     expect(isAdaptive(t)).toBe(false)
+    expect(t.tempo, t.route).toBeGreaterThan(40)
     for (const p of t.phrases!) {
       expect(parseNotes(p.notes).length, p.id).toBeGreaterThanOrEqual(4)
       expect(p.explanation, p.id).toBeTruthy()

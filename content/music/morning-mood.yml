@@ -1,6 +1,7 @@
 title: Poranek
 description: 'Edvard Grieg, muzyka do „Peer Gynta”. Pierwsza linia dodana u góry.'
 icon: 🌅
+tempo: 150
 phrases:
   - id: nuty-morning-mood-1
     level: 2

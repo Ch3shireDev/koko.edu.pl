@@ -1,6 +1,7 @@
 title: Largo z „Nowego Świata”
 description: 'Antonín Dvořák, IX symfonia. Nisko pod pięciolinią, aż do G.'
 icon: 🌾
+tempo: 92
 phrases:
   - id: nuty-new-world-1
     level: 2
@@ -16,5 +17,5 @@ phrases:
     explanation: 'To G jest najniższym dźwiękiem skrzypiec.'
   - id: nuty-new-world-4
     level: 2
-    notes: a3 h3/8 a3/8 g3 g3/1
+    notes: a3. h3/8 a3. g3/8 g3/1
     explanation: 'W orkiestrze tę melodię gra rożek angielski, niższy krewny oboju.'

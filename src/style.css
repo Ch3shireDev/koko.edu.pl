@@ -370,13 +370,18 @@ footer.no.slip { padding: .75rem 1rem 0; }
 .staff .float { font-size: 24px; font-weight: 900; color: var(--good); opacity: 0; pointer-events: none; animation: float .9s ease-out; }
 @keyframes float { from { opacity: .75; } to { opacity: 0; transform: translateY(-26px); } }
 .tune { transition: transform .2s; }
-.where { min-height: 1.625rem; margin-top: .375rem; font-weight: 700; color: var(--text); }
+.where { flex: none; display: flex; align-items: center; gap: .75rem; height: 4.625rem; margin-top: .375rem; } /* stała wysokość, żeby koło nie uciekało spod palca */
+.where p { font-weight: 700; line-height: 1.3; color: var(--text); }
+.where .staff { width: auto; height: 100%; min-height: 0; margin: 0; }
+.where .staff text { font-size: 21px; font-weight: 900; }
 .aids { position: relative; }
 .aids p { margin: .375rem 0 0; }
 .aids b { font-weight: 900; color: var(--accent); }
 .aids summary { width: fit-content; }
-.aids button { position: absolute; top: 0; right: 0; min-height: 2.75rem; padding: 0; border: 0; background: none; font-weight: 800; color: var(--accent); }
-.wheel { --size: clamp(13rem, 38dvh, 17rem); order: 1; flex: none; position: relative; width: var(--size); height: var(--size); margin: 0 auto var(--edge); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.tools { position: absolute; top: 0; right: 0; display: flex; gap: .875rem; }
+.aids button { min-height: 2.75rem; padding: 0; border: 0; background: none; font-weight: 800; color: var(--accent); }
+.wheel { --size: clamp(13rem, 100dvh - 27.5rem, 17rem); order: 1; flex: none; position: relative; width: var(--size); height: var(--size); margin: 0 auto var(--edge); }
 .wheel > * { position: absolute; inset: 0; margin: auto; }
 .wheel span { width: fit-content; height: fit-content; font-weight: 800; color: var(--muted); }
 .wheel button { --out: calc(var(--size) / 2 - 1.75rem); width: 3.5rem; height: 3.5rem; padding: 0; border: 2.5px solid var(--ink); border-radius: 50%; font-size: 1.375rem; font-weight: 900; color: var(--text); background: var(--card); box-shadow: 0 4px 0 var(--ink); transform: rotate(var(--turn)) translateY(calc(-1 * var(--out))) rotate(calc(-1 * var(--turn))); }

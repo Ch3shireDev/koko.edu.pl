@@ -1,6 +1,7 @@
 title: Jingle Bells
 description: 'James Lord Pierpont, 1857. Refren z powtórzeniami i skokami od C do G.'
 icon: 🛷
+tempo: 160
 phrases:
   - id: nuty-jingle-bells-1
     level: 1

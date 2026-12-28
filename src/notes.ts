@@ -5,6 +5,9 @@ const SEMITONES = [0, 2, 4, 5, 7, 9, 11]
 /** `step` to miejsce na pięciolinii: 0 to pierwsza linia (e¹), a każda kolejna linia lub przerwa to 1 więcej. */
 export type Note = { step: number; length: 1 | 2 | 4 | 8; dot: boolean }
 
+/** Ile ćwierćnut trwa nuta. */
+export const beatsOf = ({ length, dot }: Note) => (4 / length) * (dot ? 1.5 : 1)
+
 /** Pierwsza linia to e4, czyli 30. stopień licząc od c0. */
 const E4 = 30
 export const nameOf = (step: number) => NAMES[(step + E4) % 7]

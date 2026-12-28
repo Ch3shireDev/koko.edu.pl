@@ -192,7 +192,7 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
       )}
       {q.notes && (
         <Suspense fallback={<div className="staff" />}>
-          <Notes key={`${round}-${s.index}`} notes={q.notes} answered={answered} onReset={topic && restart} onSlip={() => setS({ ...s, slipped: true })} onDone={() => answer(0)} />
+          <Notes key={`${round}-${s.index}`} notes={q.notes} tempo={q.tempo} answered={answered} onReset={topic && restart} onSlip={() => setS({ ...s, slipped: true })} onDone={() => answer(0)} />
         </Suspense>
       )}
       {q.place && <PeriodicTable mark={q.element} />}

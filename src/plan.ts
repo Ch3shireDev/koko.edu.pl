@@ -46,7 +46,7 @@ function fresh(item: Item, skill: State['skill'], used: Question[]): Question | 
 }
 
 const make = ({ source, topic }: Item, level: Question['level']): Question =>
-  'params' in source ? generate(narrow(source, level), undefined, level) : 'card' in source ? drill(source, level) : 'moves' in source ? puzzle(source) : 'notes' in source ? phrase(source, topic.title) : toQuestion(source)
+  'params' in source ? generate(narrow(source, level), undefined, level) : 'card' in source ? drill(source, level) : 'moves' in source ? puzzle(source) : 'notes' in source ? phrase(source, topic) : toQuestion(source)
 const ask = (item: Item, skill: State['skill']) => make(item, levelFor(item, skill))
 const askReview = (item: Item, skill: State['skill']): Question => ({ ...ask(item, skill), label: `Powtórka: ${item.topic.title}` })
 

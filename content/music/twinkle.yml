@@ -1,6 +1,7 @@
 title: Gwiazdka
 description: 'Francuska melodia z XVIII wieku, znana z wariacji Mozarta. Pojawia się C na linii dodanej.'
 icon: ⭐
+tempo: 100
 phrases:
   - id: nuty-twinkle-1
     level: 1

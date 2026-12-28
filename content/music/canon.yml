@@ -1,6 +1,7 @@
 title: Kanon Pachelbela
 description: 'Johann Pachelbel. Zapisany oktawę wyżej, wysoko nad pięciolinią.'
 icon: 🎻
+tempo: 66
 phrases:
   - id: nuty-canon-1
     level: 2

@@ -1,6 +1,7 @@
 title: Panie Janie
 description: 'Dawna melodia francuska. Dochodzą E i większe skoki.'
 icon: 🔔
+tempo: 112
 phrases:
   - id: nuty-frere-jacques-1
     level: 1

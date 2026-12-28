@@ -75,6 +75,8 @@ export type Topic = {
   puzzles?: Puzzle[]
   /** Melodia podzielona na fragmenty. Idą po kolei, bez powtórek z innych działów w środku. */
   phrases?: Phrase[]
+  /** Tempo melodii: ćwierćnuty na minutę. */
+  tempo?: number
 }
 
 export type Subject = {
@@ -116,6 +118,7 @@ export type Question = {
   replies?: string[]
   /** Nuty, których nazwy uczeń po kolei wybiera. */
   notes?: string
+  tempo?: number
   /** Symbol pierwiastka, którego kartę pokazujemy po odpowiedzi. */
   element?: string
   /** Pytanie pokazuje miejsce pierwiastka w układzie okresowym. */
@@ -190,8 +193,8 @@ export function puzzle({ id, level, fen, moves, solution, replies }: Puzzle): Qu
   return { id, level, question, board: fen, moves: moves.split(' '), replies, options: ['rozwiązane', 'błąd'], correct: 0, explanation: `Rozwiązanie: ${solution}` }
 }
 
-export const phrase = ({ id, level, notes, explanation }: Phrase, label: string): Question =>
-  ({ id, level, label, notes, question: 'Jak nazywa się ta nuta?', options: ['przeczytane', 'błąd'], correct: 0, explanation })
+export const phrase = ({ id, level, notes, explanation }: Phrase, { title, tempo }: Topic): Question =>
+  ({ id, level, label: title, notes, tempo, question: 'Jak nazywa się ta nuta?', options: ['przeczytane', 'błąd'], correct: 0, explanation })
 
 export function toQuestion(task: Task): Question {
   const { material } = task
