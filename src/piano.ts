@@ -47,6 +47,7 @@ export function playTune(notes: Note[], tempo: number, onNote: (i?: number) => v
   const start = (ctx: AudioContext) => {
     if (stopped) return
     let beats = 0
+    onNote(0)
     notes.forEach((note, i) => {
       const hold = (beatsOf(note) * 60) / tempo
       timers.push(setTimeout(() => {

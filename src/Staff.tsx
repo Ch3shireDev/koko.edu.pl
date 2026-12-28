@@ -88,14 +88,14 @@ export default function Notes({ notes: text, tempo = 100, answered, onReset, onS
   const stop = useRef(() => {})
   const quiet = () => { stop.current(); setHeard(undefined) }
   const listen = () => { stop.current(); stop.current = playTune(notes, tempo, setHeard) }
-  // Na początku uczeń słyszy fragment, który ma przeczytać. Pierwsza wybrana nuta przerywa granie.
+  // Na początku uczeń słyszy fragment, który ma przeczytać. Do końca albo do „Pomiń” koło jest zablokowane.
   useEffect(() => {
     if (!answered) listen()
     return () => stop.current()
   }, [])
 
   const pick = (name: string) => {
-    if (answered || now >= notes.length) return
+    if (answered || heard !== undefined || now >= notes.length) return
     quiet()
     play(midiOf(nearest(name, step)))
     if (name !== right) {
@@ -128,7 +128,7 @@ export default function Notes({ notes: text, tempo = 100, answered, onReset, onS
       <Staff notes={notes} now={now} missed={missed} heard={heard} />
       {/* Wybrana nuta obok właściwej, żeby było widać, o ile stopni się różnią. Nazwa właściwej jest dopiero po drugiej pomyłce. */}
       <div className="where" role="status">
-        {slip && (
+        {heard !== undefined ? <p>🎧 Posłuchaj. Zaraz Twoja kolej.</p> : slip && (
           <>
             <Staff notes={[{ step: picked, length: 4, dot: false }, { step, length: 4, dot: false }]} missed={[0]} now={1} names={[slip, wrong.length > 1 ? right : '?']} width={134} />
             <p>To nie {slip}. Nuta leży {off} {off === 1 ? 'stopień' : 'stopnie'} {step > picked ? 'wyżej' : 'niżej'}, {placeOf(step)}.{wrong.length > 1 && ` To ${right}.`}</p>
@@ -151,13 +151,13 @@ export default function Notes({ notes: text, tempo = 100, answered, onReset, onS
           <p>Klucz wiolinowy zawija się wokół 2. linii i pokazuje, że tam leży <b>G</b>. Od G licz w górę i w dół.</p>
         </details>
         <div className="tools">
-          {heard === undefined ? <button onClick={listen}>▶ Posłuchaj</button> : <button onClick={quiet}>■ Stop</button>}
+          {heard === undefined ? <button onClick={listen}>▶ Posłuchaj</button> : <button onClick={quiet}>⏭ Pomiń</button>}
           {onReset && <button onClick={onReset}>⟲ Od nowa</button>}
         </div>
       </div>
       <div className="wheel" role="group" aria-label="Nazwa nuty">
         {NAMES.map((name, i) => (
-          <button key={name} style={{ '--turn': `${(i * 360) / 7}deg` } as React.CSSProperties}
+          <button key={name} disabled={heard !== undefined} style={{ '--turn': `${(i * 360) / 7}deg` } as React.CSSProperties}
             data-right={(debug.answers && name === right) || undefined}
             className={wrong.includes(name) ? 'bad' : wrong.length > 1 && name === right ? 'right' : ''} onClick={() => pick(name)}>{name}</button>
         ))}
