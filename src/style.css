@@ -366,6 +366,9 @@ footer.no.slip { padding: .75rem 1rem 0; }
 .staff .missed { color: var(--bad); }
 .staff :is(circle, .head:not(.open), text) { fill: currentColor; }
 .staff text { font-size: 14px; font-weight: 800; text-anchor: middle; }
+.staff { overflow: visible; }
+.staff .float { font-size: 24px; font-weight: 900; color: var(--good); opacity: 0; pointer-events: none; animation: float .9s ease-out; }
+@keyframes float { from { opacity: .75; } to { opacity: 0; transform: translateY(-26px); } }
 .tune { transition: transform .2s; }
 .where { min-height: 1.625rem; margin-top: .375rem; font-weight: 700; color: var(--text); }
 .aids { position: relative; }

@@ -56,6 +56,10 @@ function Staff({ notes, now, missed = [], names }: { notes: Note[]; now?: number
           ))}
         </g>
       </svg>
+      {/* Nazwy trafionych nut odlatują w górę. Poza wewnętrznym svg, żeby nie ucinał ich nad wysokimi nutami. */}
+      <g className="tune" style={{ transform: `translateX(${CLEF + shift}px)` }}>
+        {notes.map((n, i) => i < now! && i >= now! - (names ? 1 : 3) && <text key={i} className="float" x={at(i)} y={y(n.step) - 12}>{nameOf(n.step)}</text>)}
+      </g>
     </svg>
   )
 }
@@ -100,7 +104,7 @@ export default function Notes({ notes: text, answered, onReset, onSlip, onDone }
     return () => removeEventListener('keydown', onKey)
   })
 
-  if (answered || now >= notes.length) return <Staff notes={notes} missed={missed} names />
+  if (answered || now >= notes.length) return <Staff notes={notes} now={now || undefined} missed={missed} names />
   return (
     <>
       <Staff notes={notes} now={now} missed={missed} />
