@@ -368,6 +368,9 @@ footer.no.slip { padding: .75rem 1rem 0; }
 .staff text { font-size: 14px; font-weight: 800; text-anchor: middle; }
 .tune { transition: transform .2s; }
 .where { min-height: 1.625rem; margin-top: .375rem; font-weight: 700; color: var(--text); }
+.aids { position: relative; }
+.aids summary { width: fit-content; }
+.aids button { position: absolute; top: 0; right: 0; min-height: 2.75rem; padding: 0; border: 0; background: none; font-weight: 800; color: var(--accent); }
 .wheel { --size: clamp(13rem, 38dvh, 17rem); order: 1; flex: none; position: relative; width: var(--size); height: var(--size); margin: 0 auto var(--edge); }
 .wheel > * { position: absolute; inset: 0; margin: auto; }
 .wheel span { width: fit-content; height: fit-content; font-weight: 800; color: var(--muted); }

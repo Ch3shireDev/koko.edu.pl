@@ -68,7 +68,7 @@ const ALLOWED = 0.2
  * Czytanie nut: uczeń po kolei wybiera na kole nazwy nut melodii i słyszy wybrany dźwięk.
  * Osobny plik wczytywany tylko z muzyką.
  */
-export default function Notes({ notes: text, answered, onSlip, onDone }: { notes: string; answered: boolean; onSlip: () => void; onDone: () => void }) {
+export default function Notes({ notes: text, answered, onReset, onSlip, onDone }: { notes: string; answered: boolean; onReset?: () => void; onSlip: () => void; onDone: () => void }) {
   const [notes] = useState(() => parseNotes(text))
   const [now, setNow] = useState(0)
   const [missed, setMissed] = useState<number[]>([])
@@ -105,10 +105,13 @@ export default function Notes({ notes: text, answered, onSlip, onDone }: { notes
     <>
       <Staff notes={notes} now={now} missed={missed} />
       <p className="where" role="status">{wrong.length > 0 && `To nie ${wrong.at(-1)}. Nuta leży ${placeOf(step)}.${wrong.length > 1 ? ` To ${right}.` : ''}`}</p>
-      <details className="hint">
-        <summary>📖 Ściąga</summary>
-        <Staff notes={SCALE} names />
-      </details>
+      <div className="aids">
+        <details className="hint">
+          <summary>📖 Ściąga</summary>
+          <Staff notes={SCALE} names />
+        </details>
+        {onReset && <button onClick={onReset}>⟲ Od początku</button>}
+      </div>
       <div className="wheel" role="group" aria-label="Nazwa nuty">
         {NAMES.map((name, i) => (
           <button key={name} style={{ '--turn': `${(i * 360) / 7}deg` } as React.CSSProperties}

@@ -47,6 +47,15 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
   }, [s, done])
   useEffect(() => { scrollTo(0, 0) }, [s.index, done]) // klamry: scrollTo zwraca Promise, a React wziąłby go za cleanup
 
+  const [round, setRound] = useState(0)
+  const restart = () => {
+    log('nowa lekcja', route)
+    // Przerwana lekcja pamięta poziom i medal sprzed jej początku, żeby na końcu pokazać awans.
+    setS({ ...start(route, topic), ...(!done && { xp: s.xp, level: s.level }) })
+    setDone(false)
+    setRound(round + 1)
+  }
+
   const percent = Math.round((s.correct / s.first) * 100)
   if (done) {
     const r = (topic?.results ?? defaultResults)[percent === 100 ? 'perfect' : percent >= 80 ? 'great' : percent >= 50 ? 'good' : 'poor']
@@ -65,7 +74,6 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
     const level = levelOf(xp)
     const grown = level > levelOf(s.xp ?? xp)
     const ability = ABILITIES.find(([l]) => l === level)?.[1]
-    const restart = () => { log('nowa lekcja', route); setS(start(route, topic)); setDone(false) }
     return (
       <main className="results">
         {percent === 100 && <Confetti />}
@@ -87,6 +95,7 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
         ) : following && (
           <a className="primary" href={`#/${following}`} onClick={leaveTo(`#/${following}`)}>{nextTopic ? `Dalej: ${nextTopic.title}` : 'Czas na powtórki'}</a>
         )}
+        {topic?.phrases && <button className="secondary" onClick={restart}>⟲ Zagraj jeszcze raz</button>}
         {ready && (
           <button className="secondary" onClick={() => { save({ advanced: [...progress.advanced, subject] }); restart() }}>🌶️ Spróbuj poziomu zaawansowanego</button>
         )}
@@ -183,7 +192,7 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
       )}
       {q.notes && (
         <Suspense fallback={<div className="staff" />}>
-          <Notes key={s.index} notes={q.notes} answered={answered} onSlip={() => setS({ ...s, slipped: true })} onDone={() => answer(0)} />
+          <Notes key={`${round}-${s.index}`} notes={q.notes} answered={answered} onReset={topic && restart} onSlip={() => setS({ ...s, slipped: true })} onDone={() => answer(0)} />
         </Suspense>
       )}
       {q.place && <PeriodicTable mark={q.element} />}
