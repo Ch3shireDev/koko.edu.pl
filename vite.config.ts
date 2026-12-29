@@ -40,7 +40,7 @@ export default defineConfig({
       workbox: {
         maximumFileSizeToCacheInBytes: 10_000_000, // cała treść musi działać offline
         globPatterns: ['**/*.{js,css,html,woff2,png,svg,ico}'],
-        globIgnores: ['**/*{cyrillic,vietnamese}*', '404.html'],
+        globIgnores: ['**/*{cyrillic,vietnamese}*', '404.html', 'azure/{pwa,maskable}-*.png'],
       },
       manifest: {
         id: '/',

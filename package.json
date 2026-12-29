@@ -4,8 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "check": "tsc --noEmit && vitest run",
-    "build": "vite build",
+    "check": "tsc --noEmit && vitest run --dir src",
+    "build": "npm run azure:build && vite build",
+    "azure:build": "npm ci --prefix azure && npm run build:koko --prefix azure -- --outDir ../public/azure --emptyOutDir",
+    "azure:pull": "git subtree pull --prefix=azure https://github.com/Ch3shireDev/azure.git master --squash -m \"Azure: zmiany z repozytorium azure\"",
+    "azure:push": "git subtree push --prefix=azure https://github.com/Ch3shireDev/azure.git master",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -7,6 +7,13 @@ import { ITEMS, SLOTS, buy, canBuy, levelOf, titleOf, toggle, xpFor, type Item, 
 export const applyLook = (paper = progress.profile.wear.paper) => {
   document.documentElement.dataset.paper = paper ?? ''
   document.documentElement.dataset.theme = progress.theme
+  const { paper: worn } = progress.profile.wear
+  try {
+    // Dla modułu azure/, który jest osobną stroną. Tablica i kosmos są zawsze ciemne.
+    localStorage.setItem('koko-theme', worn === 'board' || worn === 'space' ? 'dark' : progress.theme)
+  } catch {
+    // Zablokowana pamięć: Azure weźmie tryb z telefonu.
+  }
 }
 
 export function LevelBar() {

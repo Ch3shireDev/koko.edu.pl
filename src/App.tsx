@@ -166,6 +166,11 @@ export function App() {
               </a>
             )
           })}
+          {/* Osobna strona z folderu azure/, z własnym postępem. W `npm run dev` jej nie ma, działa po `npm run build`. */}
+          <a className="card wide" href="/azure/" style={{ '--color': '#0067b8' } as CSSProperties}>
+            <span className="card-icon">☁️</span>
+            <div><h2>Azure AI-200</h2><p>Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.</p></div>
+          </a>
           {!progress.calm && (progress.loot.owned.length > 0 || progress.loot.chests > 0) && (
             <a className="card" href="#/album">
               <span className="card-icon">{progress.loot.chests > 0 ? '📦' : '🎒'}</span>

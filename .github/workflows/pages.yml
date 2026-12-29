@@ -18,9 +18,13 @@ jobs:
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            azure/package-lock.json
       - run: npm ci
       - run: npm run check
       - run: npm run build
+      - run: npm test --prefix azure
       - run: node android/assetlinks.mjs
         env:
           ANDROID_CERT_SHA256: ${{ vars.ANDROID_CERT_SHA256 }}
