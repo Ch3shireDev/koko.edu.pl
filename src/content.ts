@@ -139,7 +139,7 @@ const drills = ({ elements: pool, cards }: Topic): Drill[] | undefined =>
     return { id: `pierwiastek-${symbol}-${card}`, level: card !== 'nazwa' ? 3 : rare ? 2 : 1, symbol, card, pool }
   }))
 
-export const subjects: Subject[] = ['math', 'physics', 'chemistry', 'biology', 'informatics', 'chess', 'music'].map(id => {
+export const subjects: Subject[] = ['math', 'physics', 'chemistry', 'biology', 'informatics', 'chess', 'music', 'conservation'].map(id => {
   const subject = files[`../content/${id}/subject.yml`]
   // W yml nazwa pliku to gotowy dział, a obiekt z tytułem to dział do napisania.
   const stages: Subject['stages'] = subject.stages.map(({ topics, ...stage }: { name: string; advanced?: boolean; topics: any[] }) => ({

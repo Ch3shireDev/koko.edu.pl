@@ -108,6 +108,12 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 .flying { animation: flying var(--t) ease-in-out both; }
 .flutter { transform-origin: 50% 50%; animation: flutter .18s ease-in-out infinite alternate; }
 
+/* Ochrona przyrody */
+.a-birding .k-torso { animation: peer var(--t) ease-in-out both; }
+.eagle { transform-origin: 50% 100%; animation: tilt 3s ease-in-out infinite; }
+.a-soil .k-left { animation: s-tap .8s ease-in-out infinite alternate; }
+.worm { animation: worm 2s ease-in-out infinite alternate; }
+
 /* Informatyka */
 .a-code .k-left { animation: s-tap .13s ease-in-out infinite alternate; }
 .a-code .write path { animation-duration: 1.4s; animation-timing-function: steps(8); }
@@ -128,6 +134,7 @@ g:nth-child(4) > .beads { animation-delay: 1.5s; }
 .r-right { transform-origin: 0 100%; animation: flap .6s steps(3) infinite alternate-reverse; }
 .led { animation: led 1.2s ease-in-out infinite alternate; }
 
+@keyframes worm { to { transform: translateX(26px) scaleX(.8); } }
 @keyframes tune-up { 0% { transform: translateY(14px); opacity: 0; } 30%, 60% { opacity: 1; } 100% { transform: translate(8px, -16px); opacity: 0; } }
 @keyframes s-draw { from { stroke-dashoffset: 1.05; } to { stroke-dashoffset: 0; } }
 @keyframes s-tap { from { transform: rotate(7deg); } to { transform: rotate(-6deg); } }

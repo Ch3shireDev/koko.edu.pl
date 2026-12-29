@@ -257,6 +257,27 @@ export const SCENES: Record<string, Act[]> = {
       front: <g className="flying" strokeWidth="4"><path className="flutter" fill="#ff8fc0" d="M103 88c-6-22-30-22-26-6 2 8 12 10 26 6zm0 0c6-22 30-22 26-6-2 8-12 10-26 6zm0 0c-18 0-20 14-10 14 6 0 10-6 10-14zm0 0c18 0 20 14 10 14-6 0-10-6-10-14z" /><path d="M103 82v16" /></g>,
     },
   ],
+  conservation: [
+    {
+      name: 'birding', left: 'M56 104C44 88 48 72 66 70c10 14 8 32-4 42z', right: 'M150 104c12-16 8-32-10-34-10 14-8 32 4 42z', look: [-4, 0],
+      worn: <path fill="#7a8f4a" d="M46 122c32 16 78 16 110 0 2 32-18 50-54 50s-58-18-56-50z" />,
+      face: <g className="binoculars"><path fill="#4b5563" d="M62 60h34v34H62zm48 0h34v34h-34zM96 70h14v12H96z" /><circle fill="#9fd8f5" strokeWidth="4" cx="79" cy="77" r="11" /><circle fill="#9fd8f5" strokeWidth="4" cx="127" cy="77" r="11" /></g>,
+      props: <>
+        <path stroke="#8a5a34" strokeWidth="14" d="M-118 188V104m0 34 34-24" />
+        <path stroke="#c98b4a" strokeWidth="6" d="M-156 100l76-4m-70 12 64-14m-60 0 54 14" />
+        <g className="eagle"><path fill="#8a5a34" d="M-142 92c-6-28 10-44 28-42 18 2 26 22 18 42-14 6-32 6-46 0z" /><path fill="#fffaf0" d="M-128 54c-2-20 24-26 30-8 2 8-2 14-8 16-8 2-18 0-22-8z" /><path fill="#ffc34d" strokeWidth="4" d="M-98 44l16 6-16 6z" /><circle fill="#3b2a2f" stroke="none" cx="-108" cy="44" r="3" /></g>
+      </>,
+    },
+    {
+      name: 'soil', left: REACH, look: [-6, 5], worn: <path fill="#7a8f4a" d="M46 122c32 16 78 16 110 0 2 32-18 50-54 50s-58-18-56-50z" />,
+      held: <g transform="translate(-4 0)"><path stroke="#c98b4a" strokeWidth="8" d="M6 76l-20 66" /><path fill="#8a93a8" d="M-26 138l22 7-8 30c-14 2-22-6-22-16z" /></g>,
+      props: <>
+        <path stroke="#5cb85c" d="M-150 72q-2-14-10-20m10 20q2-16 10-22m40 22q-2-14-10-20m10 20q2-16 10-22" />
+        <path fill="#5a4634" d="M-164 72h108v26h-108z" /><path fill="#d8cfc4" d="M-164 98h108v24h-108z" /><path fill="#b5651d" d="M-164 122h108v28h-108z" /><path fill="#ecd9a0" d="M-164 150h108v38h-108z" />
+        <path className="worm" stroke="#ff8fa0" strokeWidth="8" d="M-138 86q8-10 16 0t16 0" />
+      </>,
+    },
+  ],
   informatics: [
     {
       name: 'code', left: REACH, look: [-6, 4],

@@ -1,0 +1,11 @@
+title: Ochrona przyrody
+color: '#3f6b1f'
+icon: 🦫
+stages:
+  - name: Egzamin dla ekologów
+    topics:
+      - conservation-soils
+      - conservation-habitats
+      - conservation-law
+      - conservation-geography
+      - conservation-species

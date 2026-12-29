@@ -1,0 +1,135 @@
+title: '2. Siedliskoznawstwo'
+description: 'Egzamin dla ekologów, część 2 z 5: rozpoznawanie siedlisk, ich stan, zagrożenia i ochrona czynna.'
+icon: 🌾
+exam: true
+results:
+  perfect:
+    emoji: 🦅
+    title: Poziom eksperta
+    text: Komplet punktów. Tę część masz opanowaną.
+  great:
+    emoji: 🌲
+    title: Bardzo dobry wynik
+    text: Zostały pojedyncze luki. Te zadania wrócą w powtórkach.
+  good:
+    emoji: 🌿
+    title: Solidna podstawa
+    text: Część zagadnień wymaga odświeżenia. Błędne zadania wrócą w powtórkach.
+  poor:
+    emoji: 🍂
+    title: Jest co odświeżyć
+    text: Przeczytaj wyjaśnienia. Błędne zadania wrócą w powtórkach.
+tasks:
+  - id: conservation-habitats-01
+    level: 1
+    question: 'W typologii siedlisk leśnych symbol LMśw oznacza:'
+    answer: las mieszany świeży
+    wrong: [bór mieszany świeży, las mieszany wilgotny, las łęgowy świeży]
+    explanation: 'LM to las mieszany, a „św” oznacza siedlisko świeże. Bór mieszany świeży to BMśw, a las mieszany wilgotny LMw.'
+
+  - id: conservation-habitats-02
+    level: 2
+    question: Który typ siedliska z dyrektywy siedliskowej ma znaczenie priorytetowe?
+    answer: 91E0 łęgi wierzbowe, topolowe, olszowe i jesionowe
+    wrong:
+      - 9170 grąd środkowoeuropejski i subkontynentalny
+      - 9110 kwaśne buczyny górskie i niżowe
+      - 6510 niżowe i górskie świeże łąki użytkowane ekstensywnie
+    explanation: Siedliska priorytetowe są oznaczone gwiazdką, tu 91E0*. Ma to skutek prawny, bo zgoda na ich zniszczenie wymaga mocniejszych powodów.
+
+  - id: conservation-habitats-03
+    level: 1
+    question: 'Las tworzą dąb, grab i lipa. W runie rosną gwiazdnica wielkokwiatowa i przytulia. Rzeka tu nie wylewa. Co to za zbiorowisko?'
+    answer: grąd
+    wrong: [łęg, ols, buczyna]
+    explanation: Grab z dębem i lipą na żyznej glebie bez zalewów to grąd. Łęg kształtują przepływające wody, a ols woda stojąca.
+
+  - id: conservation-habitats-04
+    level: 2
+    question: 'W lesie olszowym olsze rosną na kępach, a między nimi przez większość roku stoi woda. Jak go zakwalifikujesz?'
+    answer: 'jako ols, który nie jest siedliskiem 91E0'
+    wrong:
+      - 'jako łęg olszowy, czyli siedlisko 91E0'
+      - 'jako bór bagienny, czyli siedlisko 91D0'
+      - 'jako grąd niski, czyli siedlisko 9170'
+    explanation: Kępy i dolinki ze stojącą wodą to cecha olsu, którego nie ma w załączniku I dyrektywy siedliskowej. W łęgu olszowym woda się przemieszcza.
+
+  - id: conservation-habitats-05
+    level: 1
+    question: 'Na łące w kilka lat rozprzestrzeniły się pokrzywa, trybula leśna i podagrycznik. Na co to wskazuje?'
+    answer: na wzbogacenie gleby w azot
+    wrong:
+      - na wzrost zasolenia gleby
+      - na silne zakwaszenie gleby
+      - na długotrwałe przesuszenie i jałowienie gleby
+    explanation: To gatunki azotolubne. Częste przyczyny to nawożenie, spływ z pól albo pozostawianie skoszonej biomasy.
+
+  - id: conservation-habitats-06
+    level: 3
+    question: Torfowisko wysokie przesycha. Zaproponowano skierowanie na nie rowem wody z pól. Jaki będzie skutek?
+    answer: Wapń i biogeny z tej wody wyprą torfowce i użyźnią torf
+    wrong:
+      - Woda z pól zakwasi torf i wyprze torfowce
+      - Woda z pól wypłucze azot, którego torfowce potrzebują dużo
+      - Torfowce wyginą od samego stałego uwilgotnienia
+    explanation: Torfowisko wysokie zasila uboga woda opadowa. Zamiast doprowadzać żyzną wodę, blokuje się rowy, żeby zatrzymać deszczówkę.
+
+  - id: conservation-habitats-07
+    level: 2
+    question: 'Na łące z krwiściągiem lekarskim żyją modraszki telejus i nausitous. Jak ją kosić?'
+    answer: 'w drugiej połowie września, co roku inną część'
+    wrong:
+      - 'w połowie lipca, całą łąkę jednego dnia'
+      - 'w połowie sierpnia, co roku inną część'
+      - 'w lipcu i ponownie w sierpniu, całą łąkę'
+    explanation: Latem jaja i młode gąsienice są w kwiatostanach krwiściągu, więc koszenie w lipcu i sierpniu je niszczy. GIOŚ zaleca późny pokos i koszenie około połowy powierzchni rocznie.
+
+  - id: conservation-habitats-08
+    level: 2
+    question: Ułóż strefy roślinności zarastającego jeziora eutroficznego od otwartej wody do lasu.
+    order: [rośliny zanurzone, rośliny o liściach pływających, szuwar trzcinowy, szuwar wielkoturzycowy, zarośla łozowe, ols]
+    explanation: W miarę wypłycania kolejne strefy przesuwają się w stronę środka jeziora. Tak przebiega klasyczny schemat lądowienia.
+
+  - id: conservation-habitats-09
+    level: 2
+    question: 'W raporcie z art. 17 dyrektywy siedliskowej siedlisko ma oceny: zasięg FV, powierzchnia FV, struktura i funkcje U2, perspektywy U1. Jaka jest ocena ogólna?'
+    answer: U2
+    wrong: [U1, FV, XX]
+    explanation: Jeden parametr z oceną złą (U2) wystarcza, żeby ocena ogólna była zła. Nie liczy się tu średniej.
+
+  - id: conservation-habitats-10
+    level: 3
+    question: 'Las to kwadrat 1 km × 1 km, a efekt brzegu sięga 100 m w głąb. Wąska droga przetnie go na pół. Ile wnętrza lasu zostanie wolne od efektu brzegu?'
+    figure:
+      alt: Kwadratowy płat lasu o boku 1 km przecięty na pół pionową drogą
+      box: [-1, -1, 11, 11]
+      ratio: 0.8
+      draw:
+        - { area: [[0, 0], [10, 0], [10, 10], [0, 10]], tone: accent }
+        - { line: [[5, 0], [5, 10]], dash: true }
+        - { text: [5, -0.6], is: 1 km }
+        - { text: [2.5, 5], is: las }
+        - { text: [7.5, 5], is: las }
+    answer: 48 ha
+    wrong: [64 ha, 56 ha, 50 ha]
+    explanation: 'Z każdej połowy (1000 m × 500 m) zostaje 800 m × 300 m, czyli 24 ha. Przed budową było 64 ha, więc droga zabiera czwartą część wnętrza. 56 ha wychodzi, gdy liczysz brzeg tylko po jednej stronie drogi.'
+
+  - id: conservation-habitats-11
+    level: 1
+    question: Z zarastającej murawy kserotermicznej jednorazowo wycięto tarninę i dereń. Czego jeszcze potrzeba?
+    answer: 'regularnego wypasu lub koszenia, bo krzewy odrosną'
+    wrong:
+      - 'corocznego nawożenia, bo gleba po wycince zubożeje'
+      - 'dosiania traw pastewnych, bo gleba zostanie odsłonięta'
+      - 'odwodnienia zbocza, bo bez krzewów wzrośnie wilgotność'
+    explanation: Tarnina i dereń silnie odrastają z odrośli. Bez dalszego użytkowania po kilku latach zarośla bywają gęstsze niż przed wycinką.
+
+  - id: conservation-habitats-12
+    level: 3
+    question: Bór chrobotkowy traci porosty, bo zarasta mchami. Które działanie im pomoże?
+    answer: wygrabienie mchów i ściółki z części płatów
+    wrong:
+      - pozostawienie gałęzi po przerzedzeniu drzew
+      - wapnowanie gleby i dosadzenie buka
+      - zablokowanie rowów i podniesienie poziomu wód
+    explanation: Chrobotki potrzebują ubogiego, odsłoniętego podłoża. Zostawione gałęzie użyźniają glebę i przyspieszają zanik porostów.

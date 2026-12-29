@@ -14,9 +14,9 @@ const allOf = (topic: Topic): Item[] => [...(topic.tasks ?? []), ...(topic.gener
 /** Poziom podstawowy pomija najtrudniejsze zadania. Arkusz egzaminu jest zawsze cały. */
 const isAdvanced = (topic: Topic) => progress.advanced.includes(topic.route.split('/')[0])
 const inScope = ({ source, topic }: Item) => topic.exam || !('level' in source) || source.level < 3 || isAdvanced(topic)
-/** Bez najtrudniejszych zadań nie ma czego przełączać. */
+/** Bez najtrudniejszych zadań nie ma czego przełączać. Arkusz jest zawsze cały, więc się nie liczy. */
 export const hasAdvanced = (subject: Subject) =>
-  subject.stages.some(s => s.advanced) || subject.topics.some(t => allOf(t).some(({ source }) => 'level' in source && source.level === 3))
+  subject.stages.some(s => s.advanced) || subject.topics.some(t => !t.exam && allOf(t).some(({ source }) => 'level' in source && source.level === 3))
 const itemsOf = (topic: Topic) => allOf(topic).filter(inScope)
 const items = subjects.flatMap(s => s.topics.flatMap(allOf))
 

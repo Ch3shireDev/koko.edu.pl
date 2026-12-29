@@ -1,0 +1,139 @@
+title: '5. Ochrona gatunkowa'
+description: 'Egzamin dla ekologów, część 5 z 5: zakazy, zezwolenia, strefy ochrony i praca z gatunkami w terenie. Stan prawny: wrzesień 2026.'
+icon: 🦇
+exam: true
+results:
+  perfect:
+    emoji: 🦅
+    title: Poziom eksperta
+    text: Komplet punktów. Tę część masz opanowaną.
+  great:
+    emoji: 🌲
+    title: Bardzo dobry wynik
+    text: Zostały pojedyncze luki. Te zadania wrócą w powtórkach.
+  good:
+    emoji: 🌿
+    title: Solidna podstawa
+    text: Część zagadnień wymaga odświeżenia. Błędne zadania wrócą w powtórkach.
+  poor:
+    emoji: 🍂
+    title: Jest co odświeżyć
+    text: Przeczytaj wyjaśnienia. Błędne zadania wrócą w powtórkach.
+tasks:
+  - id: conservation-species-01
+    level: 1
+    question: Rolnik chce rozebrać tamę bobrową na swojej łące. Czego potrzebuje?
+    answer: 'zezwolenia RDOŚ, bo bóbr jest chroniony częściowo'
+    wrong:
+      - 'zezwolenia GDOŚ, bo bóbr jest chroniony ściśle'
+      - 'zgody koła łowieckiego, bo bóbr jest gatunkiem łownym'
+      - 'niczego, bo zakazy nie dotyczą tam na gruntach prywatnych'
+    explanation: Zakaz niszczenia obejmuje także tamy i żeremia, bez względu na właściciela gruntu. Za szkody wyrządzone przez bobry można się ubiegać o odszkodowanie.
+
+  - id: conservation-species-02
+    level: 1
+    question: 'Roślina ma kategorię CR na czerwonej liście, ale nie ma jej w rozporządzeniu o ochronie gatunkowej. Czy obejmują ją zakazy ochrony gatunkowej?'
+    answer: 'Nie, bo czerwona lista nie jest aktem prawnym'
+    wrong:
+      - 'Nie, bo zakazy zależą od wpisu do czerwonej księgi'
+      - 'Tak, bo CR oznacza z mocy prawa ochronę ścisłą'
+      - 'Tak, ale tylko te z ochrony częściowej gatunków'
+    explanation: Czerwona lista to ocena ryzyka wyginięcia. Zakazy wynikają z ustawy i rozporządzeń, a oba wykazy nie zawsze się pokrywają.
+
+  - id: conservation-species-03
+    level: 2
+    question: Którego ptaka od 2 stycznia 2026 r. nie ma już na liście gatunków łownych?
+    answer: czernicy
+    wrong: [krzyżówki, cyraneczki, grzywacza]
+    explanation: Z listy skreślono czernicę, głowienkę, łyskę, słonkę i jarząbka. Zostało na niej osiem gatunków ptaków.
+
+  - id: conservation-species-04
+    level: 3
+    question: 'W 2026 r. do ustawy o ochronie przyrody dodano przepis o amunicji niepenetracyjnej, na przykład gumowej. Na co pozwala wobec wilka, niedźwiedzia i żubra?'
+    answer: 'na umyślne płoszenie, za zezwoleniem'
+    wrong:
+      - 'na umyślne płoszenie, bez zezwolenia'
+      - 'na odstrzał w sezonie, za zezwoleniem'
+      - 'na odstrzał przy szkodach, bez zezwolenia'
+    explanation: Mówi o tym art. 56 ust. 4e. Gatunki te pozostają pod ochroną ścisłą, a strzelać może tylko osoba z pozwoleniem na broń, w ramach zezwolenia na płoszenie.
+
+  - id: conservation-species-05
+    level: 2
+    question: 'Bielik ma strefę 200 m przez cały rok i 500 m od 1 stycznia do 31 lipca. Planowany zrąb leży 350 m od gniazda. Kiedy strefa nie blokuje prac?'
+    figure:
+      alt: Dwa okręgi wokół gniazda o promieniach 200 m i 500 m oraz zrąb oznaczony literą Z między nimi
+      box: [-5.5, -5.5, 5.5, 5.5]
+      draw:
+        - { circle: [0, 0, 5], fill: true }
+        - { circle: [0, 0, 2] }
+        - { dot: [0, 0], is: gniazdo }
+        - { dot: [2.5, -2.45], is: Z }
+        - { text: [0, 2.5], is: 200 m }
+        - { text: [0, 4.4], is: 500 m }
+    answer: od sierpnia do grudnia
+    wrong: [od stycznia do lipca, przez cały rok, w żadnym miesiącu]
+    explanation: Zrąb leży poza strefą całoroczną, ale w okresowej, która działa do 31 lipca. Zawsze sprawdź decyzję RDOŚ, bo granice konkretnej strefy ustala się indywidualnie.
+
+  - id: conservation-species-06
+    level: 2
+    question: 'Ze względów sanitarnych trzeba usunąć puste gniazda ptaków z elewacji. Kiedy przepisy pozwalają na to bez zezwolenia?'
+    answer: od 16 października do końca lutego
+    wrong:
+      - od 1 września do końca marca
+      - od 1 listopada do końca marca
+      - od 16 sierpnia do końca lutego
+    explanation: To wyjątek dla gniazd na obiektach budowlanych i terenach zieleni, gdy wymaga tego bezpieczeństwo lub higiena. Poza tym terminem potrzebne jest zezwolenie.
+
+  - id: conservation-species-07
+    level: 2
+    question: 'W lipcu, tuż przed ociepleniem bloku, widać wieczorem nietoperze wylatujące ze szczeliny. Co zrobić?'
+    answer: wstrzymać prace przy szczelinie i wystąpić o zezwolenie
+    wrong:
+      - 'zamknąć szczelinę w nocy, gdy nietoperze żerują na zewnątrz'
+      - 'zamknąć szczelinę w dzień, a obok powiesić budki dla nietoperzy'
+      - 'wypłoszyć nietoperze światłem i od razu dokończyć ocieplenie'
+    explanation: Wszystkie krajowe nietoperze są chronione ściśle, a latem w kryjówce mogą zostać niezdolne do lotu młode. Zamknięcie szczeliny oznacza zniszczenie schronienia i śmierć zwierząt.
+
+  - id: conservation-species-08
+    level: 3
+    question: 'Inwestor chce zniszczyć siedlisko gatunku ściśle chronionego i wykazał ważny interes publiczny. Co jeszcze musi być spełnione?'
+    answer: 'brak alternatyw i brak szkody dla stanu populacji'
+    wrong:
+      - 'zgoda rady gminy i opinia Komisji Europejskiej'
+      - 'zgoda właściciela gruntu i wpłata na fundusz ochrony'
+      - 'brak alternatyw i brak gatunku na czerwonej liście'
+    explanation: Art. 56 ust. 4 wymaga łącznie trzech rzeczy. To brak rozwiązań alternatywnych, brak szkody dla właściwego stanu ochrony populacji i jedna z przesłanek, na przykład interes publiczny.
+
+  - id: conservation-species-09
+    level: 3
+    question: Gatunek jest w załączniku IV dyrektywy siedliskowej, ale nie ma go w załączniku II. Co z tego wynika?
+    answer: 'ścisła ochrona w całym zasięgu, bez obszarów Natura 2000 dla niego'
+    wrong:
+      - 'obszary Natura 2000 dla niego, bez ścisłej ochrony poza nimi'
+      - 'ścisła ochrona, ale tylko wewnątrz obszarów Natura 2000'
+      - 'możliwość pozyskiwania, jeśli nie szkodzi to stanowi populacji'
+    explanation: Załącznik II to gatunki, dla których wyznacza się obszary, a IV to ścisła ochrona wszędzie. Kontrolowane pozyskiwanie dotyczy załącznika V.
+
+  - id: conservation-species-10
+    level: 2
+    question: 'W siatce badawczej znalazł się rak pręgowaty, inwazyjny gatunek obcy z listy unijnej. Czego wymagają przepisy?'
+    answer: żeby nie wrócił do środowiska
+    wrong:
+      - żeby wrócił w miejsce złowienia
+      - żeby trafił do stawu bez rodzimych raków
+      - żeby po oznakowaniu wrócił do wody
+    explanation: Uwalnianie takich gatunków do środowiska jest zakazane, także w miejscu złowienia. Rak pręgowaty przenosi dżumę raczą, zabójczą dla raków rodzimych.
+
+  - id: conservation-species-11
+    level: 1
+    question: Kiedy zaplanujesz liczenie godujących żab moczarowych na nizinach?
+    answer: na przełomie marca i kwietnia
+    wrong: [na przełomie maja i czerwca, na przełomie lipca i sierpnia, na początku lutego]
+    explanation: Żaba moczarowa godzi się krótko i wcześnie, a samce bywają wtedy niebieskie. Kontrola w czerwcu może pominąć nawet dużą populację. Dokładny termin zależy od pogody.
+
+  - id: conservation-species-12
+    level: 3
+    question: 'W izolowanym stadzie rozmnaża się 10 samców i 90 samic. Ile wynosi efektywna wielkość populacji, jeśli uwzględnisz tylko proporcję płci?'
+    answer: '36'
+    wrong: ['100', '50', '20']
+    explanation: '$N_e = \frac{4 \cdot 10 \cdot 90}{10 + 90} = 36$. Zmienność genetyczna ubywa tak szybko, jakby stado miało 36 osobników o równej liczbie płci, choć liczy ich 100.'

@@ -1,0 +1,120 @@
+title: '4. Geografia w ochronie przyrody'
+description: 'Egzamin dla ekologów, część 4 z 5: rzeźba terenu, zlewnie, regiony, mapy i dane przestrzenne.'
+icon: 🗺️
+exam: true
+results:
+  perfect:
+    emoji: 🦅
+    title: Poziom eksperta
+    text: Komplet punktów. Tę część masz opanowaną.
+  great:
+    emoji: 🌲
+    title: Bardzo dobry wynik
+    text: Zostały pojedyncze luki. Te zadania wrócą w powtórkach.
+  good:
+    emoji: 🌿
+    title: Solidna podstawa
+    text: Część zagadnień wymaga odświeżenia. Błędne zadania wrócą w powtórkach.
+  poor:
+    emoji: 🍂
+    title: Jest co odświeżyć
+    text: Przeczytaj wyjaśnienia. Błędne zadania wrócą w powtórkach.
+tasks:
+  - id: conservation-geography-01
+    level: 1
+    question: Ułóż pasy rzeźby terenu w Polsce od północy na południe.
+    order: [pobrzeża, pojezierza, niziny środkowe, wyżyny, kotliny podkarpackie, Karpaty]
+    explanation: Równoleżnikowy układ to skutek budowy geologicznej i zlodowaceń. Pomaga przewidzieć, gdzie szukać danych siedlisk.
+
+  - id: conservation-geography-02
+    level: 2
+    question: Dlaczego na południowym Mazowszu prawie nie ma jezior polodowcowych?
+    answer: 'Ostatni lądolód tam nie dotarł, a starsze jeziora zanikły'
+    wrong:
+      - 'Lądolód skandynawski nigdy tam nie dotarł, więc nie powstały'
+      - 'Ostatni lądolód stał tam najdłużej i całkiem wyrównał teren'
+      - 'Podłoże wapienne odprowadza tam całą wodę w głąb ziemi'
+    explanation: To rzeźba staroglacjalna. Jeziora po wcześniejszych zlodowaceniach zdążyły się wypełnić osadami i torfem.
+
+  - id: conservation-geography-03
+    level: 1
+    question: 'Na mapie 1:10 000 płat siedliska ma kształt prostokąta 3 cm × 2 cm. Jaką ma powierzchnię?'
+    answer: 6 ha
+    wrong: ['0,6 ha', 60 ha, 3 ha]
+    explanation: 'W tej skali 1 cm to 100 m, więc płat ma 300 m × 200 m = 60 000 m², czyli 6 ha.'
+
+  - id: conservation-geography-04
+    level: 2
+    question: W jakim układzie współrzędnych policzysz w GIS powierzchnię płatów rozrzuconych po całej Polsce?
+    answer: 'EPSG:2180 (PL-1992)'
+    wrong: ['EPSG:4326 (WGS 84)', 'EPSG:3857 (Web Mercator)', 'EPSG:4258 (ETRS89)']
+    explanation: PL-1992 jest w metrach i obejmuje cały kraj z małym zniekształceniem. EPSG:4326 i 4258 mają stopnie, a Web Mercator zawyża powierzchnie w Polsce ponad dwukrotnie.
+
+  - id: conservation-geography-05
+    level: 2
+    question: Ścieki trafiły do Rospudy. Ułóż rzeki, którymi popłyną w stronę Bałtyku.
+    order: [Rospuda, Netta, Biebrza, Narew, Wisła]
+    explanation: Rospuda uchodzi do jeziora Necko, z którego wypływa Netta. Dlatego zanieczyszczenie z Rospudy może dotrzeć do Biebrzańskiego Parku Narodowego.
+
+  - id: conservation-geography-06
+    level: 1
+    question: W dolinie Odry szukasz muraw kserotermicznych. Gdzie zaczniesz?
+    answer: na stromym zboczu o wystawie południowej
+    wrong:
+      - na stromym zboczu o wystawie północnej
+      - na płaskim dnie doliny przy korycie rzeki
+      - na łagodnym zboczu o wystawie północno-wschodniej
+    explanation: Strome południowe zbocze dostaje najwięcej słońca i szybko traci wodę. Na północnym jest chłodniej i wilgotniej.
+
+  - id: conservation-geography-07
+    level: 2
+    question: Do których regionów biogeograficznych z dyrektywy siedliskowej należy lądowa część Polski?
+    answer: kontynentalnego i alpejskiego
+    wrong:
+      - kontynentalnego i borealnego
+      - kontynentalnego i atlantyckiego
+      - borealnego i alpejskiego
+    explanation: Region alpejski obejmuje w Polsce Karpaty, a reszta kraju jest w kontynentalnym. Stan siedlisk ocenia się osobno w każdym regionie.
+
+  - id: conservation-geography-08
+    level: 2
+    question: 'Na mapie 1:10 000 dwa punkty zbocza dzielą 2 cm. Różnica wysokości to 8 odstępów między poziomicami, rysowanymi co 2,5 m. Jakie jest średnie nachylenie?'
+    answer: 10%
+    wrong: [1%, 5%, 20%]
+    explanation: 'W poziomie to 200 m, a w pionie 8 · 2,5 m = 20 m. Nachylenie wynosi 20 : 200 = 10%.'
+
+  - id: conservation-geography-09
+    level: 1
+    question: Ułóż piętra roślinne Tatr od najniższego.
+    order: [regiel dolny, regiel górny, kosodrzewina, hale, turnie]
+    explanation: Regiel górny tworzy świerczyna, a jego koniec to górna granica lasu. Ocieplenie przesuwa piętra w górę i kurczy powierzchnię hal.
+
+  - id: conservation-geography-10
+    level: 2
+    question: Torfowisko leży 6 km od czynnej kopalni odkrywkowej i wysycha. Jaki mechanizm może to łączyć?
+    answer: lej depresji po odwadnianiu wyrobiska
+    wrong:
+      - cień opadowy za zwałowiskiem kopalni
+      - cofka po zrzucie wód kopalnianych
+      - wzrost retencji na zwałowisku nadkładu
+    explanation: Pompowanie wody z odkrywki obniża zwierciadło wód gruntowych także daleko od jej granic. Dlatego zasięg oddziaływania sprawdza się w modelu hydrogeologicznym, a nie na mapie działki.
+
+  - id: conservation-geography-11
+    level: 3
+    question: Dlaczego w grądach Puszczy Białowieskiej nie ma naturalnie buka?
+    answer: Puszcza leży poza jego naturalnym zasięgiem w Polsce
+    wrong:
+      - Gleby puszczy są dla niego wszędzie zbyt suche
+      - Buka w całości wycięto tam podczas I wojny światowej
+      - Buka co roku w całości zgryzają tam żubry i jelenie
+    explanation: Buk unika silnych mrozów i późnych przymrozków klimatu kontynentalnego. Nie jest więc gatunkiem, który należałoby tam odtwarzać.
+
+  - id: conservation-geography-12
+    level: 3
+    question: Szukasz starych rowów melioracyjnych ukrytych pod koronami drzew. Których danych użyjesz?
+    answer: numerycznego modelu terenu z lotniczego lidaru
+    wrong:
+      - numerycznego modelu pokrycia terenu z lidaru
+      - ortofotomapy z pełni lata w barwach naturalnych
+      - mapy wskaźnika NDVI ze zdjęć satelitarnych
+    explanation: Model terenu (NMT) pokazuje sam grunt, bo odfiltrowano z niego roślinność. Model pokrycia terenu (NMPT) pokazałby wierzch koron.

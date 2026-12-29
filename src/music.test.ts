@@ -44,5 +44,5 @@ test('melodie: poprawny zapis, fragmenty po kolei, od pięciolinii do wielu lini
   expect([Math.min(...range('music/ode-to-joy')), Math.max(...range('music/ode-to-joy'))]).toEqual([-1, 6])
   expect(Math.max(...range('music/canon'))).toBe(17)
   expect(Math.min(...range('music/new-world'))).toBe(-5)
-  expect(subjects.filter(s => !hasAdvanced(s)).map(s => s.id)).toEqual(['music'])
+  expect(subjects.filter(s => !hasAdvanced(s)).map(s => s.id)).toEqual(['music', 'conservation'])
 })

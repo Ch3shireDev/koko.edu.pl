@@ -1,0 +1,130 @@
+title: '1. Gleboznawstwo'
+description: 'Egzamin dla ekologów, część 1 z 5: profile glebowe, torfy, odczyn i gleba w ochronie czynnej.'
+icon: 🪱
+exam: true
+results:
+  perfect:
+    emoji: 🦅
+    title: Poziom eksperta
+    text: Komplet punktów. Tę część masz opanowaną.
+  great:
+    emoji: 🌲
+    title: Bardzo dobry wynik
+    text: Zostały pojedyncze luki. Te zadania wrócą w powtórkach.
+  good:
+    emoji: 🌿
+    title: Solidna podstawa
+    text: Część zagadnień wymaga odświeżenia. Błędne zadania wrócą w powtórkach.
+  poor:
+    emoji: 🍂
+    title: Jest co odświeżyć
+    text: Przeczytaj wyjaśnienia. Błędne zadania wrócą w powtórkach.
+tasks:
+  - id: conservation-soils-01
+    level: 1
+    question: 'Pod borem sosnowym na piasku widzisz kolejno: grubą próchnicę nadkładową, popielaty poziom wymywania i rdzawobrunatny poziom z nagromadzoną próchnicą i żelazem. Jaka to gleba?'
+    answer: bielicowa
+    wrong: [rdzawa, płowa, brunatna]
+    explanation: Popielaty poziom nad poziomem wmycia próchnicy i żelaza to skutek bielicowania. Gleba rdzawa też powstaje na piasku, ale nie ma takiego poziomu wymywania.
+
+  - id: conservation-soils-02
+    level: 2
+    question: Czym przemywanie iłu (lessivage) w glebie płowej różni się od bielicowania?
+    answer: Ił wędruje w głąb bez rozkładu chemicznego
+    wrong:
+      - Ił rozpada się pod wpływem kwaśnej próchnicy
+      - W głąb wędruje próchnica związana z żelazem
+      - Ił podnosi się ku górze z wodą kapilarną
+    explanation: W glebie płowej cząstki iłu przemieszczają się mechanicznie i osadzają niżej. Przy bielicowaniu kwaśna próchnica rozkłada minerały, a w głąb wędrują związki żelaza i glinu.
+
+  - id: conservation-soils-03
+    level: 2
+    question: W odkrywce do 40 cm są rdzawe plamy na szarym tle, a niżej zaczyna się jednolity niebieskoszary poziom. Co to mówi o wodzie?
+    answer: Od 40 cm w dół gleba jest stale mokra, a wyżej poziom wody się waha
+    wrong:
+      - Do 40 cm gleba jest stale mokra, a niżej przez większość roku sucha
+      - Woda gruntowa nigdy nie sięga profilu, a plamy zostawiły opady
+      - Od 40 cm w dół gleba jest sucha, a żelazo zostało z niej wymyte
+    explanation: Bez tlenu żelazo redukuje się i daje barwy niebieskoszare. Rdzawe plamy powstają tam, gdzie po opadnięciu wody dociera powietrze.
+
+  - id: conservation-soils-04
+    level: 2
+    question: Ułóż skutki odwodnienia torfowiska niskiego.
+    order:
+      - Rów obniża poziom wody gruntowej
+      - Powietrze wnika w wierzchnią warstwę torfu
+      - Mikroorganizmy szybko rozkładają materię organiczną
+      - W glebie przybywa azotu mineralnego
+      - Wkraczają pokrzywa i inne rośliny azotolubne
+    explanation: Dostęp tlenu uruchamia mineralizację i murszenie. Torf traci wtedy węgiel jako dwutlenek węgla, a uwolniony azot zmienia roślinność.
+
+  - id: conservation-soils-05
+    level: 1
+    question: Który typ próchnicy leśnej świadczy o szybkim rozkładzie ściółki i dużej aktywności dżdżownic?
+    answer: mull
+    wrong: [moder, mor, moder-mor]
+    explanation: Mull ma cienką ściółkę i próchnicę dobrze wymieszaną z częścią mineralną. Mor to gruba, kwaśna warstwa słabo rozłożonej ściółki, a moder jest pośredni.
+
+  - id: conservation-soils-06
+    level: 3
+    question: Rędzina pod murawą zawiera sporo fosforu ogólnego, ale rośliny mają go mało. Dlaczego?
+    answer: Wapń wiąże fosforany w trudno rozpuszczalne sole
+    wrong:
+      - Glin wiąże fosforany w trudno rozpuszczalne sole
+      - Fosforany szybko wymywają się do wód gruntowych
+      - Bakterie zamieniają fosforany w lotne związki
+    explanation: W glebie zasadowej fosfor wiąże wapń, a w kwaśnej robią to glin i żelazo. Niedobór dostępnego fosforu hamuje silnych konkurentów, na czym korzystają gatunki murawowe.
+
+  - id: conservation-soils-07
+    level: 2
+    question: Po co przy odtwarzaniu ubogiej murawy na dawnym polu zdejmuje się wierzchnią warstwę gleby?
+    answer: Żeby usunąć nadmiar fosforu i bank nasion chwastów
+    wrong:
+      - Żeby zwiększyć zapas próchnicy i azotu dla siewek
+      - Żeby przyspieszyć mineralizację i uwolnić więcej azotu
+      - Żeby trwale podnieść poziom wody gruntowej wokół siewek
+    explanation: Fosfor z nawozów zostaje w warstwie ornej przez dziesięciolecia. Samo koszenie usuwa go bardzo powoli.
+
+  - id: conservation-soils-08
+    level: 3
+    question: 'Warstwa torfu o grubości 10 cm ma gęstość objętościową 0,2 g/cm³ i zawiera 50% węgla. Ile węgla jest w niej na 1 ha?'
+    answer: 100 t
+    wrong: [10 t, 200 t, 1000 t]
+    explanation: 'Na 1 ha ta warstwa ma 1000 m³, a 0,2 g/cm³ to 0,2 t/m³. Masa torfu to 200 t, a węgiel stanowi połowę. Liczby są przykładowe.'
+
+  - id: conservation-soils-09
+    level: 2
+    question: 'Odczyn gleby leśnej (pH w KCl) spadł z 4,5 do 3,5. Co najbardziej zagrozi drobnym korzeniom drzew?'
+    answer: uwolniony toksyczny glin
+    wrong:
+      - nadmiar przyswajalnego wapnia
+      - brak rozpuszczalnego manganu
+      - zasolenie roztworu glebowego
+    explanation: W silnie kwaśnej glebie do roztworu przechodzą jony glinu, które uszkadzają korzenie. Wapnia wtedy ubywa, a mangan staje się bardziej rozpuszczalny.
+
+  - id: conservation-soils-10
+    level: 2
+    question: Rzekę odcięto wałami od łąk na madach. Co stanie się z glebą za wałem?
+    answer: Straci dopływ świeżego namułu i zacznie się przekształcać
+    wrong:
+      - Dostanie więcej świeżego namułu niż przed budową
+      - Zachowa świeże warstwowanie dzięki opadom deszczu
+      - Zacznie gromadzić torf, bo ustały coroczne zalewy
+    explanation: Mady odmładza namuł z zalewów. Bez niego warstwowanie zaciera się i przeważają inne procesy, na przykład brunatnienie.
+
+  - id: conservation-soils-11
+    level: 3
+    question: 'Na zwięzłej glinie wiosną stoi woda, a latem gleba przesycha. Lustro wody gruntowej leży na 6 m. Jaka to gleba?'
+    answer: opadowo-glejowa
+    wrong: [gruntowo-glejowa, torfowa, murszowa]
+    explanation: Glejenie wywołuje tu woda opadowa zatrzymana na słabo przepuszczalnej glinie. To ważne przy ochronie, bo o wilgotności decydują opady i spływ, a nie poziom wód gruntowych.
+
+  - id: conservation-soils-12
+    level: 1
+    question: 'Inwestor pisze: „Teren nie ma wartości przyrodniczej, bo to grunt klasy VI”. Gdzie jest błąd?'
+    answer: Klasa opisuje przydatność rolniczą, nie przyrodniczą
+    wrong:
+      - Klasa VI oznacza grunty najlepsze, a nie najsłabsze
+      - Klasa opisuje stopień zanieczyszczenia, nie żyzność
+      - Klasa VI dotyczy tylko lasów, a nie pól i łąk
+    explanation: Bonitacja ocenia przydatność rolniczą. Właśnie na najsłabszych gruntach często rosną murawy napiaskowe i wrzosowiska.

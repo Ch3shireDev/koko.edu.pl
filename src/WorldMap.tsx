@@ -13,7 +13,7 @@ const LANDS = [
 ]
 /** Rzeczy, po których widać, jaki to przedmiot. */
 const THINGS: Record<string, string[]> = {
-  math: ['📐', '🎲'], physics: ['⚡', '🔭'], chemistry: ['⚗️', '🫧'], biology: ['🦋', '🍄'], informatics: ['💾', '🛰️'], chess: ['🏆', '⏱️'], music: ['🎹', '🎻'],
+  math: ['📐', '🎲'], physics: ['⚡', '🔭'], chemistry: ['⚗️', '🫧'], biology: ['🦋', '🍄'], informatics: ['💾', '🛰️'], chess: ['🏆', '⏱️'], music: ['🎹', '🎻'], conservation: ['🦅', '🦫'],
 }
 
 const WIDTH = 320
@@ -69,7 +69,7 @@ export function WorldMap({ subject }: { subject: Subject }) {
   const fresh = all.filter(t => found.has(t.route))
   // Koko stoi na nowym terenie, przy zaczętej lekcji albo na pierwszym dziale bez medalu.
   const current = fresh[0] ?? all.find(t => progress.sessions[t.route]) ?? all.find(t => open(t) && !t.exam && mastery(t, progress.cards).level === 0)
-    ?? all.find(t => !t.exam && mastery(t, progress.cards).level === 0) ?? all[0]
+    ?? all.find(t => !t.exam && mastery(t, progress.cards).level === 0) ?? all.find(t => !open(t)) ?? all[0]
 
   useEffect(() => { if (fresh.length || all.indexOf(current) > 1) here.current?.scrollIntoView({ block: 'center' }) }, [])
 

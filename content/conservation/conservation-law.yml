@@ -1,0 +1,138 @@
+title: '3. Formy ochrony przyrody'
+description: 'Egzamin dla ekologów, część 3 z 5: kto co ustanawia, jakie są skutki i jak działa Natura 2000. Stan prawny: wrzesień 2026.'
+icon: ⚖️
+exam: true
+results:
+  perfect:
+    emoji: 🦅
+    title: Poziom eksperta
+    text: Komplet punktów. Tę część masz opanowaną.
+  great:
+    emoji: 🌲
+    title: Bardzo dobry wynik
+    text: Zostały pojedyncze luki. Te zadania wrócą w powtórkach.
+  good:
+    emoji: 🌿
+    title: Solidna podstawa
+    text: Część zagadnień wymaga odświeżenia. Błędne zadania wrócą w powtórkach.
+  poor:
+    emoji: 🍂
+    title: Jest co odświeżyć
+    text: Przeczytaj wyjaśnienia. Błędne zadania wrócą w powtórkach.
+tasks:
+  - id: conservation-law-01
+    level: 1
+    question: Co nie jest formą ochrony przyrody w rozumieniu ustawy o ochronie przyrody?
+    answer: leśny kompleks promocyjny
+    wrong: [stanowisko dokumentacyjne, użytek ekologiczny, zespół przyrodniczo-krajobrazowy]
+    explanation: Art. 6 wymienia dziesięć form i leśnych kompleksów promocyjnych wśród nich nie ma. Ich podstawą jest ustawa o lasach.
+
+  - id: conservation-law-02
+    level: 1
+    question: Kto ustanawia użytek ekologiczny?
+    answer: 'rada gminy, uchwałą'
+    wrong:
+      - 'RDOŚ, zarządzeniem'
+      - 'sejmik województwa, uchwałą'
+      - 'minister, rozporządzeniem'
+    explanation: Tak samo powstają pomniki przyrody, stanowiska dokumentacyjne i zespoły przyrodniczo-krajobrazowe (art. 44). Projekt uchwały uzgadnia się z RDOŚ.
+
+  - id: conservation-law-03
+    level: 1
+    question: Którą formę ochrony tworzy regionalny dyrektor ochrony środowiska?
+    answer: rezerwat przyrody
+    wrong: [park krajobrazowy, pomnik przyrody, obszar chronionego krajobrazu]
+    explanation: RDOŚ uznaje obszar za rezerwat zarządzeniem (art. 13). Park krajobrazowy i obszar chronionego krajobrazu tworzy sejmik, a pomnik przyrody rada gminy.
+
+  - id: conservation-law-04
+    level: 2
+    question: Rząd chce powiększyć park narodowy o tereny gminy. Jaką rolę ma rada gminy?
+    answer: 'Uzgadnia zmianę, więc może ją zablokować'
+    wrong:
+      - 'Opiniuje zmianę, ale jej sprzeciw nie wiąże rządu'
+      - 'Sama powiększa park uchwałą, a rząd ją zatwierdza'
+      - 'Nie ma żadnej roli, bo decyduje sejmik'
+    explanation: Art. 10 ust. 2 wymaga uzgodnienia z samorządami. Organizacje pozarządowe tylko opiniują projekt i mają na to 30 dni.
+
+  - id: conservation-law-05
+    level: 2
+    question: 'Rezerwat nie ma jeszcze planu ochrony, a łąkę trzeba wykosić w tym roku. Na jakiej podstawie?'
+    answer: zadań ochronnych ustanowionych przez RDOŚ
+    wrong:
+      - zadań ochronnych ustanowionych przez ministra
+      - uchwały rady gminy uzgodnionej z ministrem
+      - planu urządzenia lasu zatwierdzonego przez starostę
+    explanation: Do czasu ustanowienia planu ochrony działa się na podstawie zadań ochronnych (art. 22). Dla rezerwatu ustanawia je RDOŚ, a dla parku narodowego minister.
+
+  - id: conservation-law-06
+    level: 2
+    question: 'Działka leży w otulinie rezerwatu, poza jego granicą. Czy obowiązują na niej zakazy z art. 15, takie jak w rezerwacie?'
+    answer: 'Nie, ale plan miejscowy trzeba tam uzgodnić z RDOŚ'
+    wrong:
+      - 'Tak, bo otulina jest częścią obszaru rezerwatu'
+      - 'Tak, ale tylko zakaz zabudowy i zakaz polowań'
+      - 'Nie, a otulina nie ma żadnych skutków dla planowania'
+    explanation: Otulina nie jest rezerwatem, tylko strefą ochronną wokół niego. Ustalenia planów, które mogą zaszkodzić rezerwatowi, uzgadnia się z RDOŚ (art. 13 ust. 3a).
+
+  - id: conservation-law-07
+    level: 1
+    question: 'Obszar Natura 2000 ma kod zaczynający się od PLB. Co to za obszar?'
+    answer: obszar specjalnej ochrony ptaków
+    wrong:
+      - specjalny obszar ochrony siedlisk
+      - obszar chroniony konwencją ramsarską
+      - obszar chronionego krajobrazu
+    explanation: PLB to obszary ptasie, wyznaczone na podstawie dyrektywy ptasiej. Siedliskowe mają kod PLH, a wspólne dla obu dyrektyw PLC.
+
+  - id: conservation-law-08
+    level: 2
+    question: 'Pod drogą w obszarze Natura 2000 zaplanowano przepusty dla płazów. Jak je zakwalifikować w ocenie?'
+    answer: jako minimalizację
+    wrong: [jako kompensację]
+    reason:
+      answer: zmniejszają szkodliwy wpływ samej drogi
+      wrong:
+        - zastępują siedlisko utracone w innym miejscu
+        - finansuje je inwestor, a nie nadzorujący obszar
+    explanation: Minimalizacja ogranicza szkodę u źródła i bierze się ją pod uwagę w ocenie. Kompensacja równoważy szkodę, która mimo to powstanie, i jest dopiero ostatnim krokiem.
+
+  - id: conservation-law-09
+    level: 3
+    question: Ułóż kroki prowadzące do zgody na przedsięwzięcie, które zaszkodzi obszarowi Natura 2000.
+    order:
+      - Wstępne sprawdzenie, czy wpływ może być znaczący
+      - Właściwa ocena wpływu na cele ochrony obszaru
+      - Wykazanie, że nie ma rozwiązań alternatywnych
+      - Wykazanie nadrzędnego interesu publicznego
+      - Ustalenie kompensacji przyrodniczej
+    explanation: Ta kolejność wynika z art. 6 ust. 3 i 4 dyrektywy siedliskowej. Gdy istnieje mniej szkodliwa alternatywa, interes publiczny już nie pomoże.
+
+  - id: conservation-law-10
+    level: 3
+    question: 'Droga zniszczy łęg 91E0, siedlisko priorytetowe. Nie ma alternatyw, a jedyny argument to korzyści gospodarcze. Czego wymaga art. 34, oprócz kompensacji?'
+    answer: opinii Komisji Europejskiej
+    wrong:
+      - zgody rady gminy i sejmiku
+      - opinii Państwowej Rady Ochrony Przyrody
+      - zgody ministra rolnictwa
+    explanation: Bez tej opinii zezwolenie dla siedliska priorytetowego może dotyczyć tylko zdrowia i życia ludzi, bezpieczeństwa powszechnego albo pierwszorzędnych korzyści dla środowiska.
+
+  - id: conservation-law-11
+    level: 2
+    question: Pole rolnika znalazło się w nowym parku krajobrazowym. Co to dla niego oznacza?
+    answer: 'Uprawia je dalej, z zakazami wybranymi przez sejmik'
+    wrong:
+      - 'Musi je zalesić, bo park krajobrazowy chroni lasy'
+      - 'Uprawia je dalej, ale na każdy zabieg potrzebuje zgody RDOŚ'
+      - 'Traci je za odszkodowaniem, bo park przejmuje grunty'
+    explanation: Grunty rolne i leśne w parku krajobrazowym pozostają w gospodarczym wykorzystaniu (art. 16 ust. 6). Zakazy z art. 17 działają tylko wtedy, gdy wprowadzi je uchwała sejmiku.
+
+  - id: conservation-law-12
+    level: 3
+    question: Mokradło wpisano na listę konwencji ramsarskiej. Co to samo w sobie zmienia w ustawowej ochronie terenu?
+    answer: 'Nic, bo wpis nie tworzy formy ochrony z ustawy'
+    wrong:
+      - 'Mokradło z mocy prawa staje się rezerwatem przyrody'
+      - 'Mokradło z mocy prawa staje się obszarem Natura 2000'
+      - 'Zaczynają tam obowiązywać zakazy jak w parku narodowym'
+    explanation: Konwencja zobowiązuje państwo do rozsądnego użytkowania mokradła. Konkretne zakazy wynikają dopiero z form krajowych, na przykład parku narodowego lub rezerwatu.
