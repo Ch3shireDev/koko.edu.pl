@@ -11,7 +11,8 @@ import { ElementCard, PeriodicTable } from './PeriodicTable'
 import { MEDALS, REVIEW, again, choose, hasAdvanced, isAdaptive, isOpen, isReview, mastery, nextRoute, plan, skillIn, topicOf } from './plan'
 import { extendStreak, progress, review, save, today, type Session } from './progress'
 import { ABILITIES, earn, levelOf } from './shop'
-import { bestLevel, points, train } from './skill'
+import { Burst, ComboChip, LessonBar } from './LessonBar'
+import { bestLevel, multiplier, points, train } from './skill'
 import { RichText } from './RichText'
 
 const Board = lazy(() => import('./Board'))
@@ -112,6 +113,9 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
   const ok = s.picked === q.correct
   const retry = s.index >= s.first
   const last = s.index === s.questions.length - 1
+  const times = multiplier(s.combo)
+  /** Mnożnik dotyczy tylko zadań za pierwszym razem, zob. `answer`. */
+  const boosted = answered && ok && !retry && !s.slipped && times > 1
   const examples = topicOf(q)?.examples?.filter(e => e.for?.includes(q.id))
 
   const answer = (picked: number) => {
@@ -193,10 +197,11 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
     <main className="lesson">
       <header>
         <a className="icon" href={back} onClick={leaveTo(back)} aria-label="Wyjdź z lekcji">✕</a>
-        <progress className="grow" value={s.index + (answered ? 1 : 0)} max={s.questions.length} aria-label="Postęp lekcji" />
+        <LessonBar value={s.index + (answered ? 1 : 0)} max={s.questions.length} combo={s.combo} spark={answered && ok} />
         <span>⭐ {s.points}</span>
-        <span key={s.combo} className={s.combo > 1 ? 'combo pop' : 'combo'}>⚡ {s.combo}</span>
+        <ComboChip key={s.combo} combo={s.combo} />
       </header>
+      {boosted && times > multiplier(s.combo - 1) && <Burst times={times} />}
       <div className="about">
         <small className="label">
           <span role="img" aria-label={`Trudność: ${q.level ?? 2} z 3`}>{'🌶️'.repeat(q.level ?? 2)}</span> {q.label}
@@ -234,7 +239,7 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
         {answered && (
           <>
             <Koko mood={!ok ? 'oops' : s.combo >= 5 ? 'cool' : 'cheer'} dance={s.index} />
-            <h2>{ok ? `${s.slipped ? 'Poprawione!' : 'Dobrze!'} +${s.reward} pkt` : retry ? 'Jeszcze nie. Wróci w powtórkach:' : 'Jeszcze nie. Zobacz dlaczego:'}</h2>
+            <h2>{ok ? `${s.slipped ? 'Poprawione!' : 'Dobrze!'} +${s.reward} pkt${boosted ? ` (x${times})` : ''}` : retry ? 'Jeszcze nie. Wróci w powtórkach:' : 'Jeszcze nie. Zobacz dlaczego:'}</h2>
             <p><RichText text={q.explanation} /></p>
             {q.element && <ElementCard symbol={q.element} map={!q.place} />}
             {!ok && !!examples?.length && (

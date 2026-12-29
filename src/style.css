@@ -297,6 +297,24 @@ progress { height: 1rem; appearance: none; border: 2.5px solid var(--ink); borde
 progress::-webkit-progress-bar { background: var(--card); }
 progress::-webkit-progress-value { background: var(--accent); border-radius: 0 1rem 1rem 0; transition: width .3s; }
 progress::-moz-progress-bar { background: var(--accent); }
+/* Pasek lekcji: od pomarańczowego do zielonego (--hue), a przy mnożniku biegną po nim paski. */
+.track { position: relative; height: 1.125rem; border: 2.5px solid var(--ink); border-radius: 1rem; background: var(--card); }
+.track > i { position: absolute; inset: 0 auto 0 0; overflow: hidden; border-radius: 1rem; background: hsl(var(--hue) 85% 48%); transition: width .4s cubic-bezier(.3, 1.5, .6, 1), background-color .4s; }
+.track > i::before { content: ''; position: absolute; inset: 2px 5px auto; height: 3px; border-radius: 3px; background: #fff; opacity: .5; }
+.track:is(.x2, .x3) > i::after { content: ''; position: absolute; inset: 0 0 0 -1.5rem; background: repeating-linear-gradient(115deg, #fff6 0 .5rem, #0000 .5rem 1rem); background-size: 1.1034rem 100%; animation: stripes .9s linear infinite; }
+.track.x3 > i::after { animation-duration: .45s; }
+.track.x2 { box-shadow: 0 0 .5rem #ff9f1c; }
+.track.x3 { box-shadow: 0 0 .75rem 1px #ff4d8d; }
+.track.full { animation: pop .4s 2; }
+.track b { position: absolute; top: 50%; width: 0; height: 0; }
+.track b span { position: absolute; margin: -.5rem; font-size: .875rem; line-height: 1rem; color: hsl(var(--hue) 85% 48%); opacity: 0; animation: spark .7s ease-out; }
+.combo { padding: 0 .375rem; border: 2px solid transparent; border-radius: .75rem; white-space: nowrap; }
+.combo.x2, .combo.x3 { border-color: var(--ink); color: #2c2226; background: #ffb43d; }
+.combo.x3 { color: #fff; background: #c2266b; animation: pop .3s, throb .9s .3s ease-in-out infinite; }
+.boom { position: fixed; top: 6rem; left: 50%; z-index: 4; width: 13rem; margin-left: -6.5rem; opacity: 0; pointer-events: none; animation: boom 1.2s ease-out; }
+.boom polygon { fill: #ffb43d; stroke: #3b2a2f; stroke-width: 4; stroke-linejoin: round; }
+.boom.x3 polygon { fill: #ff5c9a; }
+.boom text { fill: #2c2226; font-weight: 900; text-anchor: middle; }
 .code { display: block; margin: .5rem 0; padding: .625rem .75rem; border: 2px solid var(--ink); border-radius: .75rem; background: var(--card); color: var(--text); font: 600 .9375rem/1.5 ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace; text-align: left; }
 .code span { display: block; text-indent: -2ch; }
 .material { margin-top: .5rem; padding: .625rem .875rem; }
@@ -558,5 +576,9 @@ footer .koko { float: right; width: 4.75rem; margin: .25rem .25rem 0 .75rem; }
 @keyframes appear { from { transform: scale(.8) rotate(-3deg); opacity: 0; } }
 @keyframes slide { from { transform: translateX(24px); opacity: 0; } }
 @keyframes up { from { transform: translateY(40%); opacity: 0; } }
+@keyframes stripes { to { transform: translateX(1.1034rem); } }
+@keyframes throb { 50% { transform: scale(1.07) rotate(-2deg); } }
+@keyframes spark { from { transform: rotate(var(--turn)) translateX(4px) scale(.5); opacity: 1; } to { transform: rotate(var(--turn)) translateX(30px) scale(1.2); opacity: 0; } }
+@keyframes boom { 0% { transform: scale(.2) rotate(-25deg); opacity: 0; } 18% { transform: scale(1.12) rotate(-6deg); opacity: 1; } 28%, 72% { transform: scale(1) rotate(-6deg); opacity: 1; } 100% { transform: scale(1.15) rotate(-6deg); opacity: 0; } }
 @keyframes pop { 50% { transform: scale(1.06); } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }

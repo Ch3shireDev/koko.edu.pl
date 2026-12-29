@@ -19,7 +19,7 @@ Test dla każdego pomysłu: *czy uczeń może zdobyć nagrodę, niczego nie ćwi
 | Zamrożenie serii | Jedno za każde 7 dni serii, najwyżej 2 w zapasie, zużywa się samo (działa) |
 | Losowe skrzynki | Po lekcji, z rzadkością od zwykłej do legendarnej. Szanse są jawne, a co 10. skrzynka ma kartę co najmniej epicką. Tylko za nowe zadania i powtórki w terminie, od 50% trafień (działa) |
 | Zakład | Stawiasz kryształy, że utrzymasz serię 7 dni albo zdasz test działu |
-| Combo i mnożnik | Rośnie z każdą poprawną odpowiedzią, najwyżej podwaja punkty (działa) |
+| Combo i mnożnik | 3 dobre odpowiedzi z rzędu dają punkty x2, a 6 punkty x3. Błąd zeruje serię, dogrywka i poprawione zadania nie są mnożone. Pasek lekcji zmienia kolor od pomarańczowego do zielonego (działa) |
 | Punkty (XP) | Zależą od trudności **względem ucznia**: zadanie w sam raz 100 pkt, banalne kilkanaście, trudne ponad 200 (działa) |
 | Konfetti | Wystrzał na cały ekran tylko za lekcję na 100% za pierwszym razem. Nie blokuje przycisków, nie daje punktów i znika samo (działa) |
 | Prawie wygrana | „Brakuje 1 zadania do złota”, tylko gdy to prawda |

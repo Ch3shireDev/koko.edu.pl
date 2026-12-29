@@ -3,7 +3,7 @@ import { loadAll, subjects, toQuestion, type Question } from './content'
 import { readingTime } from './Examples'
 import { choose, skillIn } from './plan'
 import { progress, review, type Card } from './progress'
-import { TARGET, bestLevel, chance, points, train } from './skill'
+import { TARGET, bestLevel, chance, multiplier, points, train } from './skill'
 
 await loadAll()
 
@@ -26,7 +26,9 @@ test('punkty: banalne zadanie daje mało, trudne więcej, combo ma limit', () =>
   expect(points(0, 1, 1)).toBeCloseTo(100, -1)
   expect(points(4, 1, 1)).toBeLessThan(30)
   expect(points(0, 3, 1)).toBeGreaterThan(200)
-  expect(points(0, 1, 50)).toBe(points(0, 1, 11))
+  expect([0, 1, 2, 3, 5, 6, 50].map(multiplier)).toEqual([1, 1, 1, 2, 2, 3, 3])
+  expect(points(0, 1, 3)).toBe(2 * points(0, 1, 1))
+  expect(points(0, 1, 50)).toBe(3 * points(0, 1, 1))
 })
 
 test('czas na wyjaśnienie: po błędzie dłuższy, zawsze w granicach', () => {

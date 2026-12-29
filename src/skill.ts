@@ -18,6 +18,11 @@ export const train = (skill: number, level: Level, hit: boolean) =>
 export const bestLevel = (skill: number) =>
   ([1, 2, 3] as const).reduce((a, b) => (Math.abs(chance(skill, b) - TARGET) < Math.abs(chance(skill, a) - TARGET) ? b : a))
 
-/** Zadanie w sam raz daje 100 punktów, banalne kilkanaście, a trudne więcej. Combo dodaje najwyżej drugie tyle. */
+/** Co tyle dobrych odpowiedzi z rzędu rośnie mnożnik punktów. */
+export const COMBO_STEP = 3
+export const MAX_MULTIPLIER = 3
+export const multiplier = (combo: number) => Math.min(MAX_MULTIPLIER, 1 + Math.floor(combo / COMBO_STEP))
+
+/** Zadanie w sam raz daje 100 punktów, banalne kilkanaście, a trudne więcej. Seria mnoży wynik x2 lub x3. */
 export const points = (skill: number, level: Level, combo: number) =>
-  Math.round(Math.max(10, (1 - chance(skill, level)) * 500) * Math.min(2, 1 + 0.1 * (combo - 1)))
+  Math.round(Math.max(10, (1 - chance(skill, level)) * 500)) * multiplier(combo)
