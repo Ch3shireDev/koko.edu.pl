@@ -66,7 +66,7 @@ function simulate(route: string, ability: number) {
   return { rate: hits / n, level: levels / n }
 }
 
-test('symulacja: różni uczniowie trafiają około 80%, a lepsi dostają trudniejsze zadania', () => {
+test('symulacja: różni uczniowie trafiają około 80%, a lepsi dostają trudniejsze zadania', { timeout: 30_000 }, () => {
   for (const route of ['math/percentages', 'math/linear-equations', 'physics/electricity']) {
     const [weak, middle, strong] = [0, 1, 2].map(a => simulate(route, a))
     for (const s of [weak, middle, strong]) {

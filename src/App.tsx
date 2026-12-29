@@ -174,7 +174,7 @@ export function App() {
             )
           })}
           {/* Osobna aplikacja z repozytorium azure. Punkty i powtórki zapisuje tutaj, zob. src/bridge.ts. */}
-          <a className="card wide" href="https://azure.koko.edu.pl/" style={{ '--color': '#0067b8' } as CSSProperties}>
+          <a className="card wide" href="https://azure.koko.edu.pl/?koko" style={{ '--color': '#0067b8' } as CSSProperties}>
             <span className="card-icon">☁️</span>
             <div><h2>Azure AI-200</h2><p>{azureKnown() ? `Pytania, które umiesz: ${azureKnown()}` : 'Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.'}</p></div>
           </a>
