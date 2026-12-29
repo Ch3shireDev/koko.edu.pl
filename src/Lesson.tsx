@@ -12,7 +12,7 @@ import { MEDALS, REVIEW, again, choose, hasAdvanced, isAdaptive, isOpen, isRevie
 import { progress, review, save, today, type Session } from './progress'
 import { CHEST_MIN, finishLesson, isUseful } from './rewards'
 import { ABILITIES, earn, levelOf } from './shop'
-import { Burst, ComboChip, LessonBar } from './LessonBar'
+import { LessonHeader } from './LessonBar'
 import { bestLevel, multiplier, points, train } from './skill'
 import { RichText } from './RichText'
 
@@ -190,13 +190,8 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
 
   return (
     <main className="lesson">
-      <header>
-        <a className="icon" href={back} onClick={leaveTo(back)} aria-label="Wyjdź z lekcji">✕</a>
-        <LessonBar value={s.index + (answered ? 1 : 0)} max={s.questions.length} combo={s.combo} spark={answered && ok} />
-        <span>⭐ {s.points}</span>
-        <ComboChip key={s.combo} combo={s.combo} />
-      </header>
-      {boosted && times > multiplier(s.combo - 1) && <Burst times={times} />}
+      <LessonHeader exit={<a className="icon" href={back} onClick={leaveTo(back)} aria-label="Wyjdź z lekcji">✕</a>}
+        value={s.index + (answered ? 1 : 0)} max={s.questions.length} points={s.points} combo={s.combo} hit={boosted} spark={answered && ok} />
       <div className="about">
         <small className="label">
           <span role="img" aria-label={`Trudność: ${q.level ?? 2} z 3`}>{'🌶️'.repeat(q.level ?? 2)}</span> {q.label}

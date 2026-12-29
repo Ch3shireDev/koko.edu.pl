@@ -19,7 +19,6 @@ const outline = ({ examples, results: _, tasks, generators, puzzles, phrases, ..
 export default defineConfig({
   build: {
     rolldownOptions: {
-      input: ['index.html', 'azure-most.html'],
       // Jeden plik na przedmiot zamiast jednego na dział.
       output: { codeSplitting: { groups: [{ test: /content\/\w+\/[^/]+\.yml$/, name: id => id.match(/content\/(\w+)\//)![1] }] } },
     },

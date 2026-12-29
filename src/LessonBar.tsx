@@ -1,10 +1,10 @@
-import type { CSSProperties } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import { multiplier } from './skill'
 
 const look = (combo: number) => (multiplier(combo) > 1 ? `x${multiplier(combo)}` : '')
 
 /** Pasek postępu lekcji. Ruch i kolory są w style.css. */
-export function LessonBar({ value, max, combo, spark }: { value: number; max: number; combo: number; spark: boolean }) {
+function LessonBar({ value, max, combo, spark }: { value: number; max: number; combo: number; spark: boolean }) {
   const part = value / max
   const width = `${part * 100}%`
   return (
@@ -16,12 +16,30 @@ export function LessonBar({ value, max, combo, spark }: { value: number; max: nu
   )
 }
 
-export function ComboChip({ combo }: { combo: number }) {
+function ComboChip({ combo }: { combo: number }) {
   const times = multiplier(combo)
   return (
     <span className={`combo ${look(combo)} ${combo > 1 ? 'pop' : ''}`} role="img" aria-label={`Seria dobrych odpowiedzi: ${combo}, punkty razy ${times}`}>
       ⚡ {combo}{times > 1 && ` x${times}`}
     </span>
+  )
+}
+
+type Header = { exit: ReactNode; value: number; max: number; points: number; combo: number; hit: boolean }
+
+/** Górny rząd lekcji, wspólny dla zadań Koko i modułu Azure. `hit`: dobra odpowiedź za pierwszym razem jest właśnie na ekranie. */
+export function LessonHeader({ exit, value, max, points, combo, hit, spark = hit }: Header & { spark?: boolean }) {
+  const times = multiplier(combo)
+  return (
+    <>
+      <header>
+        {exit}
+        <LessonBar value={value} max={max} combo={combo} spark={spark} />
+        <span>⭐ {points}</span>
+        <ComboChip key={combo} combo={combo} />
+      </header>
+      {hit && times > multiplier(combo - 1) && <Burst times={times} />}
+    </>
   )
 }
 
@@ -32,7 +50,7 @@ const STAR = Array.from({ length: 28 }, (_, i) => {
 }).join(' ')
 
 /** Komiksowy wybuch, gdy mnożnik rośnie. Sam znika i niczego nie zasłania dotykowi. */
-export function Burst({ times }: { times: number }) {
+function Burst({ times }: { times: number }) {
   return (
     <svg className={`boom x${times}`} viewBox="0 0 220 150" aria-hidden="true">
       <polygon points={STAR} />

@@ -2,6 +2,7 @@ import { useEffect, useState, useSyncExternalStore, type CSSProperties, type Rea
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { Album } from './Album'
 import { azureKnown } from './azure'
+import { AzureScreen } from './AzureScreen'
 import { collectibles, isLoaded, load, subjects, type Subject, type Topic } from './content'
 import { DebugPanel, startDebug } from './DebugPanel'
 import { Intro } from './Examples'
@@ -15,7 +16,7 @@ import { Settings } from './Settings'
 import { TopicPage } from './TopicPage'
 import { WorldMap } from './WorldMap'
 
-// Azure i druga karta zapisują w tej samej pamięci. Powrót przyciskiem „wstecz” może pominąć zdarzenie `storage`.
+// Druga karta zapisuje w tej samej pamięci. Powrót przyciskiem „wstecz” może pominąć zdarzenie `storage`.
 addEventListener('storage', refresh)
 addEventListener('pageshow', refresh)
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh() })
@@ -77,6 +78,8 @@ const theme = (subject?: Subject, topic?: Topic) => {
   return { '--color': !subject ? '#5b4bc4' : tint ? `color-mix(in srgb, ${subject.color} 72%, ${tint})` : subject.color } as CSSProperties
 }
 
+const AZURE_THEME = { '--color': '#0067b8' } as CSSProperties
+
 /** Koko na starcie: śpi w nocy, a dotknięta podskakuje. */
 function Greeting() {
   const [jump, setJump] = useState(0)
@@ -110,7 +113,7 @@ function Loaded({ ids, children }: { ids: string[]; children: ReactNode }) {
 
 export function App() {
   const path = useSyncExternalStore(subscribe, route)
-  useProfile() // odświeża ekran, gdy punkty przyszły z Azure
+  useProfile() // odświeża ekran, gdy punkty przyszły z innej karty
   const { needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW()
   const subject = subjectOf(path)
   const isReviews = path.split('/')[0] === REVIEW
@@ -120,9 +123,9 @@ export function App() {
   const lesson = topic && !chooses
 
   useEffect(() => {
-    const title = topic?.title ?? subject?.title
+    const title = topic?.title ?? subject?.title ?? (path.startsWith('azure') ? 'Azure AI-200' : undefined)
     document.title = title ? `${title} - koko.edu.pl` : homeTitle
-  }, [subject, topic])
+  }, [subject, topic, path])
 
   const reviews = due(progress.cards, today(), subject).length
 
@@ -173,8 +176,7 @@ export function App() {
               </a>
             )
           })}
-          {/* Osobna aplikacja z repozytorium azure. Punkty i powtórki zapisuje tutaj, zob. src/bridge.ts. */}
-          <a className="card wide" href="https://azure.koko.edu.pl/?koko" style={{ '--color': '#0067b8' } as CSSProperties}>
+          <a className="card wide" href="#/azure" style={AZURE_THEME}>
             <span className="card-icon">☁️</span>
             <div><h2>Azure AI-200</h2><p>{azureKnown() ? `Pytania, które umiesz: ${azureKnown()}` : 'Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.'}</p></div>
           </a>
@@ -191,5 +193,6 @@ export function App() {
     )
   }
 
+  if (path.split('/')[0] === 'azure') return <div className="themed" style={AZURE_THEME}><AzureScreen start={path.slice(6)} /><DebugPanel /></div>
   return <div className={`themed ${subject?.id ?? ''}`} style={theme(subject, topic)}><TopBar thin={!!lesson || isReviews} />{page()}<DebugPanel /></div>
 }
