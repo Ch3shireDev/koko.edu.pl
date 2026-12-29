@@ -13,7 +13,8 @@
 .write path:nth-child(5) { animation-delay: 3s; }
 .write path:nth-child(6) { animation-delay: 3.7s; }
 .write path:nth-child(7) { animation-delay: 4.4s; }
-.write path:nth-child(8) { animation-delay: 5.4s; animation-duration: 1.4s; }
+.write path:nth-child(8) { animation-delay: 5.2s; }
+.write path:nth-child(9) { animation-delay: 6.1s; animation-duration: 1.4s; }
 
 /* Matematyka */
 .a-chalk .k-left { animation: s-tap .35s ease-in-out 18 alternate; }

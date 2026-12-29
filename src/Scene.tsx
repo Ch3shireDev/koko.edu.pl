@@ -88,9 +88,9 @@ export const SCENES: Record<string, Act[]> = {
       name: 'chalk', left: REACH, look: [-6, 1],
       props: <>
         <path stroke="#c98b4a" strokeWidth="7" d="M-130 134l-10 52M-46 134l10 52" />
-        <rect fill="#2f6b4f" x="-168" y="28" width="148" height="106" rx="6" />
-        <g className="write" stroke="#fff">
-          {['M-156 48h14l-8 9c12 0 10 17-2 16-3 0-5-1-6-3', 'M-136 44c1-6 9-5 8 0-1 4-5 6-8 9h9', 'M-120 62h12m-6-6v12', 'M-92 48l-11 17h16m-5-8v17', 'M-82 44c1-6 9-5 8 0-1 4-5 6-8 9h9', 'M-68 59h11m-11 7h11', 'M-36 48h-12l-1 10c14-4 17 15 3 15-2 0-4 0-5-2', 'M-120 120h48V84z'].map(d => <path key={d} pathLength="1" d={d} />)}
+        <rect fill="#2f6b4f" x="-176" y="28" width="156" height="106" rx="6" />
+        <g className="write" stroke="#fff" transform="translate(-8 0)">
+          {['M-156 48h14l-8 9c12 0 10 17-2 16-3 0-5-1-6-3', 'M-136 44c1-6 9-5 8 0-1 4-5 6-8 9h9', 'M-120 62h12m-6-6v12', 'M-92 48l-11 17h16m-5-8v17', 'M-82 44c1-6 9-5 8 0-1 4-5 6-8 9h9', 'M-68 59h11m-11 7h11', 'M-36 48h-12l-1 10c14-4 17 15 3 15-2 0-4 0-5-2', 'M-29 44c1-6 9-5 8 0-1 4-5 6-8 9h9', 'M-120 120h48V84z'].map(d => <path key={d} pathLength="1" d={d} />)}
         </g>
       </>,
       held: <path stroke="#fff" strokeWidth="7" d="M-8 110l-12-6" />,
