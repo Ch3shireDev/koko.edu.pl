@@ -45,7 +45,6 @@ Push na `master` publikuje stronę pod koko.edu.pl przez GitHub Actions.
 | `src/` | Aplikacja React |
 | `public/` | Ikony i przekierowanie ze starych adresów |
 | `data/` | Arkusze egzaminacyjne z matematyki (PDF i HTML), jeszcze nieprzerobione na zadania |
-| `azure/` | Osobny moduł: quiz i artykuły do egzaminu Azure AI-200, kopia [repozytorium azure](https://github.com/Ch3shireDev/azure) |
 | `research/` | Obserwacje i decyzje projektowe |
 
 ## Plan

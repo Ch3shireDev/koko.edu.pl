@@ -19,6 +19,7 @@ const outline = ({ examples, results: _, tasks, generators, puzzles, phrases, ..
 export default defineConfig({
   build: {
     rolldownOptions: {
+      input: ['index.html', 'azure-most.html'],
       // Jeden plik na przedmiot zamiast jednego na dział.
       output: { codeSplitting: { groups: [{ test: /content\/\w+\/[^/]+\.yml$/, name: id => id.match(/content\/(\w+)\//)![1] }] } },
     },
@@ -40,7 +41,7 @@ export default defineConfig({
       workbox: {
         maximumFileSizeToCacheInBytes: 10_000_000, // cała treść musi działać offline
         globPatterns: ['**/*.{js,css,html,woff2,png,svg,ico}'],
-        globIgnores: ['**/*{cyrillic,vietnamese}*', '404.html', 'azure/{pwa,maskable}-*.png'],
+        globIgnores: ['**/*{cyrillic,vietnamese}*', '404.html'],
       },
       manifest: {
         id: '/',

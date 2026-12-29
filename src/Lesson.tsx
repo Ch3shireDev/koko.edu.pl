@@ -9,7 +9,8 @@ import { Koko } from './Koko'
 import { leaveTo } from './nav'
 import { ElementCard, PeriodicTable } from './PeriodicTable'
 import { MEDALS, REVIEW, again, choose, hasAdvanced, isAdaptive, isOpen, isReview, mastery, nextRoute, plan, skillIn, topicOf } from './plan'
-import { extendStreak, progress, review, save, today, type Session } from './progress'
+import { progress, review, save, today, type Session } from './progress'
+import { CHEST_MIN, finishLesson, isUseful } from './rewards'
 import { ABILITIES, earn, levelOf } from './shop'
 import { Burst, ComboChip, LessonBar } from './LessonBar'
 import { bestLevel, multiplier, points, train } from './skill'
@@ -26,7 +27,6 @@ const defaultResults: Results = {
 }
 
 const days = (n: number) => `${n} ${n === 1 ? 'dzień' : 'dni'}`
-const CHEST_MIN = 50
 const MILESTONES = [3, 7, 14, 30, 50, 100]
 
 const start = (route: string, topic?: Topic): Session => {
@@ -141,7 +141,7 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
       ...s, picked, combo, reward,
       // Poprawione od razu nie wraca pod koniec lekcji. W arkuszu nie ma dogrywki. Błędne zadanie wróci jutro w powtórkach.
       questions: solved || topic?.exam ? s.questions : [...s.questions, again(q)],
-      useful: (s.useful ?? 0) + (!card || card.due <= today() ? 1 : 0),
+      useful: (s.useful ?? 0) + (isUseful(card) ? 1 : 0),
       correct: s.correct + (hit ? 1 : 0),
       points: s.points + reward,
       maxCombo: Math.max(s.maxCombo, combo),
@@ -165,14 +165,9 @@ export function Lesson({ route, topic, back }: { route: string; topic?: Topic; b
     finish(s)
   }
   const finish = (end: Session) => {
-    const { loot, streak, calm } = progress
     const percent = Math.round((end.correct / end.first) * 100)
     log('koniec lekcji', { route, procent: percent, zadania: end.questions.map(x => x.id) })
-    const chest = !calm && percent >= CHEST_MIN && (end.useful ?? 0) > 0
-    save({
-      streak: extendStreak(streak, today()),
-      loot: chest ? { ...loot, chests: loot.chests + 1 } : loot,
-    })
+    finishLesson(percent, end.useful ?? 0)
     setS(end)
     setDone(true)
   }

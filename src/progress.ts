@@ -115,6 +115,19 @@ function load(): Progress {
 
 export const progress = load()
 
+/** Bierze zapis z pamięci, jeśli zmieniła go inna karta albo Azure (src/bridge.ts). Bez tego następny zapis by to skasował. */
+export function refresh() {
+  try {
+    const saved = localStorage.getItem(KEY)
+    if (!saved || saved === JSON.stringify(progress)) return
+    const next = upgrade(JSON.parse(saved))
+    if (next) Object.assign(progress, next)
+  } catch {
+    return // Zablokowana pamięć: zostaje to, co mamy.
+  }
+  watchers.forEach(cb => cb())
+}
+
 const watchers = new Set<() => void>()
 const watch = (cb: () => void) => {
   watchers.add(cb)

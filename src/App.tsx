@@ -1,6 +1,7 @@
 import { useEffect, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { Album } from './Album'
+import { azureKnown } from './azure'
 import { collectibles, isLoaded, load, subjects, type Subject, type Topic } from './content'
 import { DebugPanel, startDebug } from './DebugPanel'
 import { Intro } from './Examples'
@@ -9,10 +10,15 @@ import { TableScreen } from './PeriodicTable'
 import { Lesson } from './Lesson'
 import { TopBar, applyLook } from './Profile'
 import { REVIEW, due, mastery, subjectOf } from './plan'
-import { petName, progress, save, streakAlive, today } from './progress'
+import { petName, progress, refresh, save, streakAlive, today, useProfile } from './progress'
 import { Settings } from './Settings'
 import { TopicPage } from './TopicPage'
 import { WorldMap } from './WorldMap'
+
+// Azure i druga karta zapisują w tej samej pamięci. Powrót przyciskiem „wstecz” może pominąć zdarzenie `storage`.
+addEventListener('storage', refresh)
+addEventListener('pageshow', refresh)
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh() })
 
 // Pełny tytuł z index.html, bo Google czyta stronę po uruchomieniu skryptu.
 const homeTitle = document.title
@@ -104,6 +110,7 @@ function Loaded({ ids, children }: { ids: string[]; children: ReactNode }) {
 
 export function App() {
   const path = useSyncExternalStore(subscribe, route)
+  useProfile() // odświeża ekran, gdy punkty przyszły z Azure
   const { needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW()
   const subject = subjectOf(path)
   const isReviews = path.split('/')[0] === REVIEW
@@ -166,10 +173,10 @@ export function App() {
               </a>
             )
           })}
-          {/* Osobna strona z folderu azure/, z własnym postępem. W `npm run dev` jej nie ma, działa po `npm run build`. */}
-          <a className="card wide" href="/azure/" style={{ '--color': '#0067b8' } as CSSProperties}>
+          {/* Osobna aplikacja z repozytorium azure. Punkty i powtórki zapisuje tutaj, zob. src/bridge.ts. */}
+          <a className="card wide" href="https://azure.koko.edu.pl/" style={{ '--color': '#0067b8' } as CSSProperties}>
             <span className="card-icon">☁️</span>
-            <div><h2>Azure AI-200</h2><p>Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.</p></div>
+            <div><h2>Azure AI-200</h2><p>{azureKnown() ? `Pytania, które umiesz: ${azureKnown()}` : 'Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.'}</p></div>
           </a>
           {!progress.calm && (progress.loot.owned.length > 0 || progress.loot.chests > 0) && (
             <a className="card" href="#/album">
