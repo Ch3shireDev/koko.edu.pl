@@ -14,6 +14,9 @@ import { Settings } from './Settings'
 import { TopicPage } from './TopicPage'
 import { WorldMap } from './WorldMap'
 
+// Pełny tytuł z index.html, bo Google czyta stronę po uruchomieniu skryptu.
+const homeTitle = document.title
+
 // Przyjmuje też adresy starej wersji: #!/math/linear-equations
 const route = () => location.hash.replace(/^#!?\/?/, '').replace(/\/$/, '')
 const subscribe = (cb: () => void) => {
@@ -110,7 +113,8 @@ export function App() {
   const lesson = topic && !chooses
 
   useEffect(() => {
-    document.title = [topic?.title ?? subject?.title, 'koko.edu.pl'].filter(Boolean).join(' - ')
+    const title = topic?.title ?? subject?.title
+    document.title = title ? `${title} - koko.edu.pl` : homeTitle
   }, [subject, topic])
 
   const reviews = due(progress.cards, today(), subject).length

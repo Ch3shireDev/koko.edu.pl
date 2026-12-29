@@ -3,9 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Darmowa nauka matematyki, fizyki, chemii, biologii i informatyki przez rozwiązywanie zadań.">
+  <meta name="description" content="Darmowa nauka matematyki, fizyki, chemii, biologii i informatyki od klasy 4 do matury. Tysiące krótkich zadań z wyjaśnieniami, powtórki i kura Koko. Bez konta, bez reklam, działa offline.">
   <meta name="theme-color" content="#5b4bc4">
-  <title>koko.edu.pl</title>
+  <title>Koko - darmowa nauka od klasy 4 do matury</title>
+  <link rel="canonical" href="https://koko.edu.pl/">
+  <!-- Podgląd linku w komunikatorach. Obrazek powstaje z src/og.html. Po jego zmianie zmień też ?v=, bo komunikatory trzymają stary. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="koko.edu.pl">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:url" content="https://koko.edu.pl/">
+  <meta property="og:title" content="Koko - darmowa nauka od klasy 4 do matury">
+  <meta property="og:description" content="Tysiące krótkich zadań z matematyki, fizyki, chemii, biologii i informatyki. Bez konta, bez reklam, działa offline.">
+  <meta property="og:image" content="https://koko.edu.pl/og.jpg?v=1">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kura Koko wśród nazw przedmiotów i napis: Darmowa nauka od klasy 4 do matury">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["WebApplication", "LearningResource"],
+    "name": "Koko",
+    "alternateName": "koko.edu.pl",
+    "url": "https://koko.edu.pl/",
+    "image": "https://koko.edu.pl/og.jpg?v=1",
+    "description": "Darmowa nauka matematyki, fizyki, chemii, biologii i informatyki od klasy 4 do matury. Tysiące krótkich zadań z wyjaśnieniami, powtórki i kura Koko. Bez konta, bez reklam, działa offline.",
+    "inLanguage": "pl",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PLN" },
+    "audience": { "@type": "EducationalAudience", "educationalRole": "student" },
+    "educationalLevel": ["Szkoła podstawowa, klasy 4-8", "Szkoła ponadpodstawowa", "Matura"],
+    "learningResourceType": ["Zadania", "Quiz", "Powtórki"],
+    "about": ["Matematyka", "Fizyka", "Chemia", "Biologia", "Informatyka", "Muzyka", "Końcówki szachowe"]
+  }
+  </script>
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -15,7 +50,21 @@
 </head>
 <body>
   <div id="root"></div>
-  <noscript>Ta strona wymaga JavaScript.</noscript>
+  <noscript>
+    <h1>Koko: darmowa nauka od klasy 4 do matury</h1>
+    <p>Ta strona wymaga JavaScript.</p>
+    <p>Koko to darmowa aplikacja do nauki przez rozwiązywanie krótkich zadań. Każde zadanie ma wyjaśnienie, trudność dopasowuje się do ucznia, a powtórki wracają w odstępach. Bez konta, reklam i opłat, także bez internetu.</p>
+    <ul>
+      <li>Matematyka: od ułamków i równań do zadań maturalnych</li>
+      <li>Fizyka: ruch, siły, energia, prąd</li>
+      <li>Chemia: reakcje, roztwory i cały układ okresowy</li>
+      <li>Biologia: od przyrody w klasie 4 do matury</li>
+      <li>Informatyka: algorytmy, programowanie, bezpieczeństwo w sieci</li>
+      <li>Muzyka: czytanie nut na znanych melodiach</li>
+      <li>Końcówki szachowe</li>
+    </ul>
+    <p><a href="/prywatnosc.html">Polityka prywatności</a></p>
+  </noscript>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
