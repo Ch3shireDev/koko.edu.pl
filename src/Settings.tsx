@@ -26,7 +26,7 @@ function Level() {
       <ul className="abilities">
         {ABILITIES.map(([l, text]) => <li key={l} className={level >= l ? '' : 'later'}>{level >= l ? '✅' : '🔒'} <strong>Poziom {l}:</strong> {text}</li>)}
       </ul>
-      <p>Punkty dostajesz tylko za zadania: najwięcej za takie, które są dla ciebie w sam raz albo trudne. Zakupy nie obniżają poziomu.</p>
+      <p>Punkty dostajesz za zadania, najwięcej za takie, które są dla ciebie w sam raz albo trudne, i za skupienie w Pomodoro. Zakupy nie obniżają poziomu.</p>
     </>
   )
 }

@@ -1,4 +1,5 @@
 import { useEffect, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
+import { COLORS, onFinish, useTimer } from 'pomodoro'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { Album } from './Album'
 import { azureKnown } from './azure'
@@ -10,6 +11,8 @@ import { Koko } from './Koko'
 import { TableScreen } from './PeriodicTable'
 import { Lesson } from './Lesson'
 import { TopBar, applyLook } from './Profile'
+import { finishPhase } from './pomodoro'
+import { PomodoroScreen } from './PomodoroScreen'
 import { REVIEW, due, mastery, subjectOf } from './plan'
 import { petName, progress, refresh, save, streakAlive, today, useProfile } from './progress'
 import { Settings } from './Settings'
@@ -20,6 +23,9 @@ import { WorldMap } from './WorldMap'
 addEventListener('storage', refresh)
 addEventListener('pageshow', refresh)
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh() })
+
+// Minutnik działa w całej aplikacji, więc punkty przychodzą też w trakcie lekcji.
+onFinish(finishPhase)
 
 // Pełny tytuł z index.html, bo Google czyta stronę po uruchomieniu skryptu.
 const homeTitle = document.title
@@ -111,6 +117,12 @@ function Loaded({ ids, children }: { ids: string[]; children: ReactNode }) {
   )
 }
 
+/** Papier Koko w kolorze fazy. Osobno, żeby co sekundę odświeżał się tylko ten ekran. */
+function PomodoroPage() {
+  const { phase } = useTimer()
+  return <div className="themed tomato" style={{ '--color': COLORS[phase] } as CSSProperties}><TopBar thin={false} /><PomodoroScreen /><DebugPanel /></div>
+}
+
 export function App() {
   const path = useSyncExternalStore(subscribe, route)
   useProfile() // odświeża ekran, gdy punkty przyszły z innej karty
@@ -123,7 +135,7 @@ export function App() {
   const lesson = topic && !chooses
 
   useEffect(() => {
-    const title = topic?.title ?? subject?.title ?? (path.startsWith('azure') ? 'Azure AI-200' : undefined)
+    const title = topic?.title ?? subject?.title ?? (path.startsWith('azure') ? 'Azure AI-200' : path === 'pomodoro' ? 'Pomodoro' : undefined)
     document.title = title ? `${title} - koko.edu.pl` : homeTitle
   }, [subject, topic, path])
 
@@ -176,6 +188,10 @@ export function App() {
               </a>
             )
           })}
+          <a className="card wide" href="#/pomodoro" style={{ '--color': COLORS.focus } as CSSProperties}>
+            <span className="card-icon">🍅</span>
+            <div><h2>Pomodoro</h2><p>Skupienie i przerwy na zmianę. Punkty za każdą minutę nauki.</p></div>
+          </a>
           <a className="card wide" href="#/azure" style={AZURE_THEME}>
             <span className="card-icon">☁️</span>
             <div><h2>Azure AI-200</h2><p>{azureKnown() ? `Pytania, które umiesz: ${azureKnown()}` : 'Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.'}</p></div>
@@ -194,5 +210,6 @@ export function App() {
   }
 
   if (path.split('/')[0] === 'azure') return <div className="themed" style={AZURE_THEME}><AzureScreen start={path.slice(6)} /><DebugPanel /></div>
+  if (path === 'pomodoro') return <PomodoroPage />
   return <div className={`themed ${subject?.id ?? ''}`} style={theme(subject, topic)}><TopBar thin={!!lesson || isReviews} />{page()}<DebugPanel /></div>
 }

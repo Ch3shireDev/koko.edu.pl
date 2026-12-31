@@ -1,3 +1,4 @@
+import { COLORS, clock, useTimer } from 'pomodoro'
 import { useState } from 'react'
 import { Koko } from './Koko'
 import { progress, save, useProfile, type Profile as Data } from './progress'
@@ -23,6 +24,15 @@ export function LevelBar() {
   )
 }
 
+/** Czas z Pomodoro poza jego ekranem. W lekcji nie jest linkiem, jak cały pasek. */
+function TimerChip({ thin }: { thin: boolean }) {
+  const { phase, seconds, started } = useTimer()
+  if ((phase === 'focus' && !started) || location.hash === '#/pomodoro') return null
+  const text = `${phase === 'focus' ? '🍅' : '☕'} ${clock(seconds)}`
+  const style = { background: COLORS[phase] }
+  return thin ? <span className="chip" style={style}>{text}</span> : <a className="chip" style={style} href="#/pomodoro" aria-label={`Pomodoro ${clock(seconds)}`}>{text}</a>
+}
+
 /** Stały pasek u góry każdego ekranu. W lekcji jest cienki i nie jest linkiem, żeby przypadkiem z niej nie wyjść. */
 export function TopBar({ thin }: { thin: boolean }) {
   const { xp } = useProfile()
@@ -33,13 +43,14 @@ export function TopBar({ thin }: { thin: boolean }) {
     <>
       <strong key={level} className="pop">Poziom {level}</strong>
       <progress className="grow" value={xp - from} max={to - from} aria-label="Postęp do następnego poziomu" />
-      <span>jeszcze ⭐ {to - xp}</span>
+      <span><span className="more">jeszcze </span>⭐ {to - xp}</span>
     </>
   )
-  if (thin) return <div className="top thin">{content}</div>
+  if (thin) return <div className="top thin">{content}<TimerChip thin /></div>
   return (
     <div className="top">
       <a href="#/profil">{content}</a>
+      <TimerChip thin={false} />
       <a className="icon" href="#/ustawienia" aria-label="Ustawienia">⚙️</a>
     </div>
   )
