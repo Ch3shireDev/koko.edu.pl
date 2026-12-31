@@ -12,7 +12,7 @@
     "@fontsource-variable/nunito": "^6.0.0",
     "chess.js": "^1.4.0",
     "katex": "^0.19.2",
-    "pomodoro": "https://codeload.github.com/Ch3shireDev/pomodoro/tar.gz/d60c58c504713f38a5dabeaeddc779825f7b5cf8",
+    "pomodoro": "https://codeload.github.com/Ch3shireDev/pomodoro/tar.gz/1881ab88cd4eaca7593b285fb33b50c9210090a4",
     "react": "^19.3.1",
     "react-chessboard": "^5.12.4",
     "react-dom": "^19.3.1"

@@ -124,6 +124,7 @@ header { display: flex; align-items: center; gap: .75rem; margin-bottom: .5rem; 
   border-width: 0 0 2.5px 2.5px;
   transform: rotate(45deg);
 }
+.tomato main { -webkit-user-select: none; user-select: none; }
 .tomato .pomodoro { margin-top: 1rem; font-weight: 700; }
 .tomato .pomodoro :is(button, input) { border: 2.5px solid var(--ink); background: var(--card); }
 .tomato .pomodoro .pomodoro-start, .tomato .pomodoro-phases [aria-pressed=true] { color: #fff; background: var(--color); }
