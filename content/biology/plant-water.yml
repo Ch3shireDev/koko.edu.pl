@@ -232,8 +232,8 @@ tasks:
       step: [2, 2]
       axes: [godzina, woda w ml/h]
       draw:
-        - { line: [[6, 1], [8, 4], [10, 9], [12, 13], [14, 14], [16, 10], [18, 5], [20, 2]], tone: accent }
-        - { line: [[6, 1], [8, 2.5], [10, 5], [12, 8], [14, 10], [16, 10], [18, 8], [20, 5]], dash: true }
+        - { curve: [[6, 1], [8, 4], [10, 9], [12, 13], [14, 14], [16, 10], [18, 5], [20, 2]], tone: accent }
+        - { curve: [[6, 1], [8, 2.5], [10, 5], [12, 8], [14, 10], [16, 10], [18, 8], [20, 5]], dash: true }
     answer: '16:00'
     wrong: ['14:00', '12:00', '20:00']
     explanation: Aż do 16:00 roślina traci więcej, niż pobiera, więc brak wody narasta. O 14:00 parowanie jest największe, ale niedobór rośnie jeszcze przez dwie godziny.

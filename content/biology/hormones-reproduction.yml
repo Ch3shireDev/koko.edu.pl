@@ -269,7 +269,7 @@ tasks:
       step: [5, 2]
       axes: [dzień cyklu, mm]
       draw:
-        - { line: [[0, 12], [5, 2], [10, 5], [15, 9], [20, 11], [25, 12], [28, 12]], tone: accent }
+        - { curve: [[0, 12], [5, 2], [10, 5], [15, 9], [20, 11], [25, 12], [28, 12]], tone: accent }
     answer: od 1. do 5. dnia
     wrong: [od 5. do 15. dnia, od 12. do 16. dnia, od 20. do 25. dnia]
     explanation: W pierwszych dniach błona szybko robi się cienka, bo złuszcza się i wypływa z krwią. Potem odrasta przed kolejną owulacją.
@@ -284,7 +284,7 @@ tasks:
       step: [1, 0.5]
       axes: [miesiąc ciąży, kg]
       draw:
-        - { line: [[0, 0], [2, 0], [3, 0.03], [4, 0.15], [5, 0.4], [6, 0.9], [7, 1.5], [8, 2.4], [9, 3.4]], tone: accent }
+        - { curve: [[0, 0], [2, 0], [3, 0.03], [4, 0.15], [5, 0.4], [6, 0.9], [7, 1.5], [8, 2.4], [9, 3.4]], tone: accent }
     answer: w 8. i 9.
     wrong: [w 1. i 2., w 3. i 4., w 6. i 7.]
     explanation: Linia jest najbardziej stroma na końcu ciąży, gdy przybywa około 1 kg na miesiąc. Na początku powstają narządy, ale masa jest bardzo mała.

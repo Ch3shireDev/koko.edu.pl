@@ -232,7 +232,7 @@ tasks:
       axes: [godzina, '°C']
       draw:
         - { line: [[0, 37], [2, 37], [2, 39.05], [8, 39.05], [8, 37], [12, 37]], dash: true }
-        - { line: [[0, 36.93], [2, 36.93], [3, 38.1], [4, 38.93], [8, 38.93], [9, 37.9], [10, 37.07], [12, 36.93]], tone: accent }
+        - { curve: [[0, 36.93], [2, 36.93], [3, 38.1], [4, 38.93], [8, 38.93], [9, 37.9], [10, 37.07], [12, 36.93]], tone: accent }
     answer: od 2. do 4. godziny
     wrong: [od 4. do 8. godziny, od 8. do 10. godziny, od 10. do 12. godziny]
     explanation: Ciało jest wtedy chłodniejsze, niż chce mózg, więc mięśnie drżą i wytwarzają ciepło. Od 8. godziny jest odwrotnie i chory się poci.

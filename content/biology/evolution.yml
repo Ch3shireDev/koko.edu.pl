@@ -301,7 +301,7 @@ tasks:
       step: [40, 10]
       axes: [rok, ciemne ćmy w %]
       draw:
-        - { line: [[1840, 2], [1860, 30], [1880, 80], [1900, 95], [1960, 95], [1980, 60], [2000, 10], [2020, 2]], tone: accent }
+        - { curve: [[1840, 2], [1860, 30], [1880, 80], [1900, 95], [1960, 95], [1980, 60], [2000, 10], [2020, 2]], tone: accent }
     answer: około 1960 roku
     wrong: [około 1840 roku, około 1900 roku, około 2020 roku]
     explanation: Od około 1960 roku ciemnych ciem ubywa, czyli jasne częściej przeżywają. W 1900 roku linia tylko przestaje rosnąć.

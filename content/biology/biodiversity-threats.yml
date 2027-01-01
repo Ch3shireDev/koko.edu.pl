@@ -199,7 +199,7 @@ tasks:
       step: [20, 6]
       axes: ['powierzchnia [km²]', liczba gatunków]
       draw:
-        - { line: [[0, 0], [1, 13], [2, 18], [5, 24], [10, 30], [20, 36], [30, 41], [40, 45], [60, 51], [80, 56], [100, 60]], tone: accent }
+        - { curve: [[0, 0], [1, 13], [2, 18], [5, 24], [10, 30], [20, 36], [30, 41], [40, 45], [60, 51], [80, 56], [100, 60]], tone: accent }
     answer: około 36
     wrong: [około 12, około 48, około 60]
     explanation: Dla 20 km² odczytujesz 36 gatunków, czyli 24 mniej niż dawniej. Wynik 12 to błąd proporcji, bo liczba gatunków nie maleje tak szybko jak powierzchnia.

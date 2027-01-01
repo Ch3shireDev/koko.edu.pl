@@ -264,7 +264,7 @@ tasks:
       step: [1, 4]
       axes: [tydzień, cm]
       draw:
-        - { line: [[0, 0], [1, 2], [2, 5], [3, 14], [4, 19], [5, 22], [6, 23]], tone: accent }
+        - { curve: [[0, 0], [1, 2], [2, 5], [3, 14], [4, 19], [5, 22], [6, 23]], tone: accent }
     answer: w trzecim
     wrong: [w szóstym, w czwartym, w pierwszym]
     explanation: Między drugim a trzecim pomiarem linia jest najbardziej stroma, bo przybyło 9 cm. W szóstym tygodniu fasola jest najwyższa, ale urosła tylko 1 cm.

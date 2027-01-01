@@ -235,8 +235,8 @@ tasks:
       step: [0, 20]
       axes: [stężenie substratu, szybkość]
       draw:
-        - { line: [[0, 0], [0.5, 40], [1, 60], [2, 78], [3, 86], [5, 93], [8, 97], [12, 99], [20, 100]], tone: accent }
-        - { line: [[0, 0], [1, 18], [2, 32], [4, 53], [6, 67], [8, 77], [10, 84], [13, 91], [16, 95], [20, 98]], dash: true }
+        - { curve: [[0, 0], [0.5, 40], [1, 60], [2, 78], [3, 86], [5, 93], [8, 97], [12, 99], [20, 100]], tone: accent }
+        - { curve: [[0, 0], [1, 18], [2, 32], [4, 53], [6, 67], [8, 77], [10, 84], [13, 91], [16, 95], [20, 98]], dash: true }
         - { text: [5.2, 107], is: bez inhibitora }
         - { text: [12.5, 66], is: z inhibitorem }
     answer: Konkuruje z substratem o centrum aktywne

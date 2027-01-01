@@ -210,8 +210,8 @@ tasks:
       step: [7, 0]
       axes: [dzień, przeciwciała]
       draw:
-        - { line: [[0, 0], [5, 1], [8, 10], [11, 20], [14, 24], [18, 18], [23, 11], [28, 8], [30, 12], [32, 50], [35, 82], [38, 90], [44, 86], [56, 76]], tone: accent }
-        - { line: [[28, 0], [33, 1], [36, 10], [39, 20], [42, 24], [46, 18], [51, 11], [56, 8]], dash: true }
+        - { curve: [[0, 0], [5, 1], [8, 10], [11, 20], [14, 24], [18, 18], [23, 11], [28, 8], [30, 12], [32, 50], [35, 82], [38, 90], [44, 86], [56, 76]], tone: accent }
+        - { curve: [[28, 0], [33, 1], [36, 10], [39, 20], [42, 24], [46, 18], [51, 11], [56, 8]], dash: true }
     answer: pierwszą odpowiedź na Y
     wrong: [drugą odpowiedź na Y, pierwszą odpowiedź na X, drugą odpowiedź na X]
     explanation: Linia przerywana ma opóźnienie i niski szczyt, tak jak linia ciągła po dniu 0. Na X czekały już komórki pamięci, więc druga odpowiedź jest szybka i silna.
@@ -226,7 +226,7 @@ tasks:
       step: [1, 200]
       axes: [lata od zakażenia, limfocyty Th]
       draw:
-        - { line: [[0, 900], [1, 600], [2, 700], [4, 550], [6, 400], [8, 200], [10, 50]], tone: accent }
+        - { curve: [[0, 900], [1, 600], [2, 700], [4, 550], [6, 400], [8, 200], [10, 50]], tone: accent }
         - { line: [[0, 200], [10, 200]], dash: true }
     answer: po 8 latach
     wrong: [po 1 roku, po 6 latach, po 10 latach]

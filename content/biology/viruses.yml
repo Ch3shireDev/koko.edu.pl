@@ -233,7 +233,7 @@ tasks:
       step: [5, 0]
       axes: [minuty, fagi poza bakteriami]
       draw:
-        - { line: [[0, 2], [25, 2], [28, 12], [32, 50], [36, 80], [40, 90], [60, 90]], tone: accent }
+        - { curve: [[0, 2], [25, 2], [28, 12], [32, 50], [36, 80], [40, 90], [60, 90]], tone: accent }
     answer: po 25 minutach
     wrong: [po 40 minutach, po 60 minutach, od razu po zakażeniu]
     explanation: Do 25. minuty fagi namnażają się w bakteriach i nie widać ich na zewnątrz. W 40. minucie pękły już wszystkie zakażone komórki.
@@ -248,7 +248,7 @@ tasks:
       step: [4, 0]
       axes: [tydzień, wirusy we krwi]
       draw:
-        - { line: [[0, 85], [1, 60], [2, 38], [4, 16], [6, 7], [8, 4], [12, 4], [14, 9], [16, 22], [18, 42], [20, 62], [22, 76], [24, 82]], tone: accent }
+        - { curve: [[0, 85], [1, 60], [2, 38], [4, 16], [6, 7], [8, 4], [12, 4], [14, 9], [16, 22], [18, 42], [20, 62], [22, 76], [24, 82]], tone: accent }
     answer: Namnożyły się wirusy oporne na lek
     wrong: [Lek zaczął pobudzać podziały wirusów, Organizm zaczął wytwarzać przeciwciała, Wirusy przeszły w postać uśpioną]
     explanation: Lek zahamował wrażliwe wirusy, a rzadkie mutanty oporne mogły się mnożyć dalej. Dlatego podaje się naraz kilka leków o różnym działaniu.

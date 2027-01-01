@@ -342,7 +342,7 @@ tasks:
       step: [1, 2]
       axes: [moc światła, szybkość fotosyntezy]
       draw:
-        - { line: [[0, 0], [1, 4], [2, 7], [3, 9], [4, 10], [5, 10], [6, 10]], tone: accent }
+        - { curve: [[0, 0], [1, 4], [2, 7], [3, 9], [4, 10], [5, 10], [6, 10]], tone: accent }
     answer: '4'
     wrong: ['6', '1', '3']
     explanation: Od mocy 4 linia biegnie poziomo, więc więcej światła już nic nie daje. Fotosyntezę ogranicza wtedy coś innego, na przykład dwutlenek węgla.

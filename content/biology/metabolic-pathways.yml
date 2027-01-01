@@ -363,7 +363,7 @@ generators:
       step: [2, 2]
       axes: [światło, CO₂ netto w mg/h]
       draw:
-        - { line: [[0, 0 - r], [2, 0], [4, 0.7*n], [5, 0.92*n], [6, n], [8, n]], tone: accent }
+        - { curve: [[0, 0 - r], [2, 0], [4, 0.7*n], [5, 0.92*n], [6, n], [8, n]], tone: accent }
         - { dot: [0, 0 - r], tone: accent }
         - { dot: [6, n], tone: accent }
     answer: g

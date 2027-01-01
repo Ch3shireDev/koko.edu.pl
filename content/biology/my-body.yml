@@ -269,7 +269,7 @@ tasks:
       step: [2, 20]
       axes: [minuta, tętno]
       draw:
-        - { line: [[0, 80], [2, 80], [4, 140], [6, 160], [8, 110], [10, 90], [12, 80], [14, 80]], tone: accent }
+        - { curve: [[0, 80], [2, 80], [4, 140], [6, 160], [8, 110], [10, 90], [12, 80], [14, 80]], tone: accent }
     answer: po 6 minutach
     wrong: [po 12 minutach, po 2 minutach, po 4 minutach]
     explanation: Tętno znów wynosi 80 w 12. minucie, a bieg skończył się w 6. Od końca biegu minęło więc 6 minut.
@@ -284,8 +284,8 @@ tasks:
       step: [2, 10]
       axes: [wiek, wzrost w cm]
       draw:
-        - { line: [[8, 128], [10, 139], [12, 153], [14, 161], [16, 164], [18, 165]], tone: accent }
-        - { line: [[8, 128], [10, 138], [12, 148], [14, 163], [16, 174], [18, 178]], dash: true }
+        - { curve: [[8, 128], [10, 139], [12, 153], [14, 161], [16, 164], [18, 165]], tone: accent }
+        - { curve: [[8, 128], [10, 138], [12, 148], [14, 163], [16, 174], [18, 178]], dash: true }
         - { text: [15.2, 180], is: chłopcy }
         - { text: [15.7, 154], is: dziewczęta }
     answer: 12 lat

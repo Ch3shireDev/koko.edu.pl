@@ -230,7 +230,7 @@ tasks:
       step: [10, 0.5]
       axes: [rok, tysiące żubrów]
       draw:
-        - { line: [[1980, 0.5], [1990, 0.65], [2000, 0.7], [2010, 1.2], [2020, 2.3]], tone: accent }
+        - { curve: [[1980, 0.5], [1990, 0.65], [2000, 0.7], [2010, 1.2], [2020, 2.3]], tone: accent }
     answer: 2010-2020
     wrong: [2000-2010, 1990-2000, 1980-1990]
     explanation: Przez te lata przybyło około 1100 żubrów. To skutek ochrony gatunku, który sto lat temu przestał żyć na wolności.

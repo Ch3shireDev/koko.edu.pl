@@ -185,7 +185,7 @@ tasks:
       step: [10, 20]
       axes: [rok, ppm]
       draw:
-        - { line: [[1960, 317], [1970, 326], [1980, 339], [1990, 354], [2000, 370], [2010, 390], [2020, 414]], tone: accent }
+        - { curve: [[1960, 317], [1970, 326], [1980, 339], [1990, 354], [2000, 370], [2010, 390], [2020, 414]], tone: accent }
     answer: o 100 ppm
     wrong: [o 410 ppm, o 50 ppm, o 320 ppm]
     explanation: 'Od około 315 do około 415 ppm to 100 ppm różnicy. Uwaga na oś: zaczyna się od 300, a nie od zera.'

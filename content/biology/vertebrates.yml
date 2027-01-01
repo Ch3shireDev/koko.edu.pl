@@ -269,7 +269,7 @@ tasks:
       step: [2, 4]
       axes: [tydzień, ogon w mm]
       draw:
-        - { line: [[0, 4], [2, 10], [4, 18], [6, 25], [8, 28], [10, 12], [12, 0]], tone: accent }
+        - { curve: [[0, 4], [2, 10], [4, 18], [6, 25], [8, 28], [10, 12], [12, 0]], tone: accent }
     answer: po 8. tygodniu
     wrong: [po 12. tygodniu, po 6. tygodniu, po 2. tygodniu]
     explanation: Do 8. tygodnia ogon rósł, a potem linia opada. W 12. tygodniu ogona już nie ma, bo kijanka stała się żabą.

@@ -208,7 +208,7 @@ tasks:
       step: [1, 20]
       axes: [tydzień, liczba]
       draw:
-        - { line: [[0, 10], [1, 20], [2, 50], [3, 110], [4, 160], [5, 185], [6, 195], [7, 200]], tone: accent }
+        - { curve: [[0, 10], [1, 20], [2, 50], [3, 110], [4, 160], [5, 185], [6, 195], [7, 200]], tone: accent }
     answer: w trzecim
     wrong: [w siódmym, w pierwszym, w piątym]
     explanation: Od końca drugiego do końca trzeciego tygodnia przybyło 60 osobników i linia jest najbardziej stroma. W siódmym jest ich najwięcej, ale prawie nie przybywa.
@@ -273,7 +273,7 @@ generators:
       step: [1, 20]
       axes: [rok, liczba ryb]
       draw:
-        - { line: [[0, 0.04*K], [1, 0.12*K], [2, 0.3*K], [3, 0.6*K], [4, 0.85*K], [5, 0.96*K], [6, K], [9, K]], tone: accent }
+        - { curve: [[0, 0.04*K], [1, 0.12*K], [2, 0.3*K], [3, 0.6*K], [4, 0.85*K], [5, 0.96*K], [6, K], [9, K]], tone: accent }
     answer: K
     wrong: [h, K + 20, K - 10, K + h]
     option: <value>

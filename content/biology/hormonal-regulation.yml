@@ -225,8 +225,8 @@ tasks:
       step: [1, 0]
       axes: [godzina, stężenie]
       draw:
-        - { line: [[11, 50], [12, 50], [12.5, 78], [13, 88], [13.5, 80], [14, 66], [15, 52], [16, 50], [17, 49]], tone: accent }
-        - { line: [[11, 34], [12, 34], [12.5, 20], [13, 12], [13.5, 12], [14, 18], [15, 30], [16, 34], [17, 35]], dash: true }
+        - { curve: [[11, 50], [12, 50], [12.5, 78], [13, 88], [13.5, 80], [14, 66], [15, 52], [16, 50], [17, 49]], tone: accent }
+        - { curve: [[11, 34], [12, 34], [12.5, 20], [13, 12], [13.5, 12], [14, 18], [15, 30], [16, 34], [17, 35]], dash: true }
     answer: glukagon
     wrong: [insulinę, tyroksynę, hormon wzrostu]
     explanation: Glukagon podnosi poziom glukozy, więc po posiłku jego wydzielanie spada. Linia insuliny rosłaby razem z glukozą.
@@ -264,7 +264,7 @@ generators:
       step: [1, 10]
       axes: [godziny, stężenie w ng/ml]
       draw:
-        - { line: [[0, 80], [T/4, 67.3], [T/2, 56.6], [3*T/4, 47.6], [T, 40], [5*T/4, 33.6], [3*T/2, 28.3], [7*T/4, 23.8], [2*T, 20]], tone: accent }
+        - { curve: [[0, 80], [T/4, 67.3], [T/2, 56.6], [3*T/4, 47.6], [T, 40], [5*T/4, 33.6], [3*T/2, 28.3], [7*T/4, 23.8], [2*T, 20]], tone: accent }
     answer: T
     wrong: [2*T, T + 1, 3*T, T - 1]
     option: po <value> h

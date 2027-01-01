@@ -296,7 +296,7 @@ tasks:
       step: [2, 10]
       axes: [dzień, bakterie w %]
       draw:
-        - { line: [[0, 100], [2, 60], [4, 30], [6, 10], [8, 5], [10, 0]], tone: accent }
+        - { curve: [[0, 100], [2, 60], [4, 30], [6, 10], [8, 5], [10, 0]], tone: accent }
     answer: 30%
     wrong: [70%, 0%, 60%]
     explanation: W 4. dniu zostaje 30% bakterii, choć objawy już minęły. Mogą się znów namnożyć, dlatego antybiotyk bierze się tak długo, jak zalecił lekarz.

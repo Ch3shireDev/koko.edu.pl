@@ -275,7 +275,7 @@ tasks:
       step: [4, 2]
       axes: [godzina, °C]
       draw:
-        - { line: [[0, 5], [4, 2], [8, 6], [12, 12], [16, 14], [20, 9], [24, 5]], tone: accent }
+        - { curve: [[0, 5], [4, 2], [8, 6], [12, 12], [16, 14], [20, 9], [24, 5]], tone: accent }
     answer: o 12 °C
     wrong: [o 14 °C, o 9 °C, o 16 °C]
     explanation: Najwyższa temperatura to 14 °C, a najniższa 2 °C. Różnica wynosi 12 °C, a samo 14 °C to tylko najwyższy odczyt.

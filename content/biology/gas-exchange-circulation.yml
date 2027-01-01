@@ -200,7 +200,7 @@ tasks:
       step: [20, 10]
       axes: [tlen w mm Hg, wysycenie w %]
       draw:
-        - { line: [[0, 0], [5, 3], [10, 10], [15, 22], [20, 35], [25, 48], [30, 58], [35, 67], [40, 75], [50, 84], [60, 90], [80, 96], [100, 98]], tone: accent }
+        - { curve: [[0, 0], [5, 3], [10, 10], [15, 22], [20, 35], [25, 48], [30, 58], [35, 67], [40, 75], [50, 84], [60, 90], [80, 96], [100, 98]], tone: accent }
     answer: około 63%
     wrong: [około 35%, około 98%, około 23%]
     explanation: 'Wysycenie spada z 98% do 35%, więc tlen oddaje 63% hemoglobiny. Samo 35% to ta część, która tlen zatrzymuje.'
@@ -261,7 +261,7 @@ generators:
       step: [0, 1]
       axes: [czas, litry]
       draw:
-        - { line: [[0, m + 1], [1, m + 1.5], [2, m + 1], [3, m + 1.5], [4, m + 1], [6, M], [9, m], [11, m + 1.5], [12, m + 1], [13, m + 1.5], [14, m + 1]], tone: accent }
+        - { curve: [[0, m + 1], [1, m + 1.5], [2, m + 1], [3, m + 1.5], [4, m + 1], [6, M], [9, m], [11, m + 1.5], [12, m + 1], [13, m + 1.5], [14, m + 1]], tone: accent }
     answer: r
     wrong: [M, m, M + m, r - 1, r + 2]
     option: <value> l

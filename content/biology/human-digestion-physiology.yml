@@ -235,8 +235,8 @@ tasks:
       step: [30, 20]
       axes: [minuty, glukoza w mg/dl]
       draw:
-        - { line: [[0, 90], [30, 170], [60, 140], [90, 95], [120, 80]] }
-        - { line: [[0, 90], [30, 115], [60, 125], [90, 115], [120, 105]], tone: accent }
+        - { curve: [[0, 90], [30, 170], [60, 140], [90, 95], [120, 80]] }
+        - { curve: [[0, 90], [30, 115], [60, 125], [90, 115], [120, 105]], tone: accent }
         - { text: [48, 166], is: A }
         - { text: [104, 124], is: B }
     answer: B, bo glukoza rośnie wolniej

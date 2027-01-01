@@ -268,7 +268,7 @@ tasks:
       step: [10, 10]
       axes: [wiek, masa kości w %]
       draw:
-        - { line: [[10, 50], [20, 90], [30, 100], [40, 98], [50, 94], [60, 80], [70, 72], [80, 67]], tone: accent }
+        - { curve: [[10, 50], [20, 90], [30, 100], [40, 98], [50, 94], [60, 80], [70, 72], [80, 67]], tone: accent }
     answer: między 50. a 60.
     wrong: [między 70. a 80., między 30. a 40., między 10. a 20.]
     explanation: Między 50. a 60. rokiem ubywa 14%, czyli najwięcej. Między 70. a 80. kości jest najmniej, ale ubywa ich wolniej. Między 10. a 20. masa rośnie.
