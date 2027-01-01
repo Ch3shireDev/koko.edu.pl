@@ -1,7 +1,7 @@
-import { petName, progress, review, save, streakAlive, today } from './progress'
-import { finishLesson, isUseful } from './rewards'
-import { earn, levelOf, xpFor } from './shop'
-import { multiplier, points, train } from './skill'
+import { petName, progress, save, streakAlive, today } from './progress'
+import { answerModule, finishLesson } from './rewards'
+import { levelOf, xpFor } from './shop'
+import { multiplier } from './skill'
 
 /** Karty i poziomy z Azure leżą w tym samym zapisie co reszta, z takim początkiem w nazwie. */
 export const AZURE = 'azure/'
@@ -32,15 +32,8 @@ export function handle(m: any) {
   if (m.type === 'answer') {
     const { question, topic, level, hit, combo } = m
     if (!ID.test(question) || !ID.test(topic) || ![1, 2, 3].includes(level) || typeof hit !== 'boolean' || !natural(combo)) return null
-    const card = progress.cards[question]
-    const skill = progress.skill[topic] ?? 0
-    const reward = hit ? points(skill, level, combo) : 0
-    save({
-      cards: { ...progress.cards, [question]: review(card, hit, today()) },
-      skill: { ...progress.skill, [topic]: train(skill, level, hit) },
-      profile: earn(progress.profile, reward),
-    })
-    return { reward, times: hit ? multiplier(combo) : 1, useful: isUseful(card), state: state() }
+    const { reward, useful } = answerModule(question, topic, level, hit, combo)
+    return { reward, times: hit ? multiplier(combo) : 1, useful, state: state() }
   }
   if (m.type === 'finish') {
     const { correct, total, useful } = m
@@ -54,6 +47,3 @@ export function handle(m: any) {
   }
   return null
 }
-
-/** Ile pytań z Azure uczeń już umie, na kartę ekranu startowego. */
-export const azureKnown = () => Object.values(own(progress.cards)).filter(c => c.box > 0).length

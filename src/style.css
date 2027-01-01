@@ -26,6 +26,8 @@
 .tomato { --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5'%3E%3Cpath d='M20 14c-9-4-16 2-16 10s7 14 16 14 16-6 16-14-7-14-16-10zM20 14q-1-6 3-9M20 14q-6-4-9 0M20 14q6-4 9 0'/%3E%3Cpath d='M56 50c-9-4-16 2-16 10s7 14 16 14 16-6 16-14-7-14-16-10zM56 50q-1-6 3-9M56 50q-6-4-9 0M56 50q6-4 9 0' transform='translate(0 -4)'/%3E%3C/g%3E%3C/svg%3E"); }
 .themed.tomato::before { opacity: .3; }
 .tomato::before, .tomato::after { transition: background-color .6s; }
+/* Pułapki myślenia: znaki zapytania. */
+.pitfalls { --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M18 20q0-9 9-9t9 8q0 6-9 10v5m0 7v1M58 56q0-9 9-9t9 8q0 6-9 10v5m0 7v1' transform='translate(-8 -2)'/%3E%3C/g%3E%3C/svg%3E"); }
 /* Osobno, bo --accent musi się przeliczyć tam, gdzie zmienia się --color. */
 :root, .themed, .card { --accent: light-dark(var(--color), color-mix(in srgb, var(--color) 45%, white)); }
 

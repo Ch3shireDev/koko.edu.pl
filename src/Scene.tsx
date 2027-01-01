@@ -278,6 +278,32 @@ export const SCENES: Record<string, Act[]> = {
       </>,
     },
   ],
+  // Moduł Pułapki myślenia, zob. BiasesScreen.tsx.
+  biases: [
+    {
+      name: 'mousetrap', left: REACH, look: [-6, 5],
+      props: <>
+        <path fill="#c98b4a" d="M-160 168H-26v18h-134z" />
+        <path stroke="#8a93a8" strokeWidth="6" d="M-148 166v-20q0-8 8-8h40" />
+        <circle stroke="#8a93a8" strokeWidth="5" cx="-100" cy="160" r="9" />
+        <path fill="#ffc34d" d="M-82 166l12-28 34 18v10z" /><g fill="#fff2d8" strokeWidth="3"><circle cx="-64" cy="156" r="4" /><circle cx="-48" cy="160" r="3" /></g>
+        <path fill="#fffefa" d="M-152 56h92v42h-92z" /><path strokeWidth="6" stroke="#8a5a34" d="M-106 98v40" />
+        <text x="-106" y="85" stroke="none" fill="#b3261e" fontSize="22" fontWeight="900" textAnchor="middle">GRATIS</text>
+      </>,
+    },
+    {
+      name: 'mirror', left: CHEEK, look: [-6, 0],
+      props: <>
+        <path stroke="#c98b4a" strokeWidth="8" d="M-126 168l-12 20m72-20 12 20" />
+        <ellipse fill="#d9f1ff" stroke="#c98b4a" strokeWidth="10" cx="-96" cy="96" rx="58" ry="78" />
+        <path fill="#fffaf0" d="M-138 138c0-44 14-64 42-64s42 20 42 64c-16 24-66 24-84 0z" />
+        <path fill="#ffc34d" strokeWidth="4" d="M-122 72l-6-34 18 14 14-22 14 22 18-14-6 34z" />
+        <g fill="#3b2a2f" stroke="none"><circle cx="-110" cy="102" r="5" /><circle cx="-82" cy="102" r="5" /></g>
+        <path fill="#ff9f1c" strokeWidth="4" d="M-104 112h16l-8 12z" />
+        <path stroke="#fff" strokeWidth="5" d="M-136 70q4-16 14-26" />
+      </>,
+    },
+  ],
   informatics: [
     {
       name: 'code', left: REACH, look: [-6, 4],

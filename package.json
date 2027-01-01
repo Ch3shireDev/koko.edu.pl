@@ -11,6 +11,7 @@
   "dependencies": {
     "@fontsource-variable/nunito": "^6.0.0",
     "chess.js": "^1.4.0",
+    "cognitive-biases": "https://codeload.github.com/Ch3shireDev/cognitive-biases/tar.gz/57ed40392ea3c908e4e023c2d619c5c4628561d3",
     "katex": "^0.19.2",
     "pomodoro": "https://codeload.github.com/Ch3shireDev/pomodoro/tar.gz/1881ab88cd4eaca7593b285fb33b50c9210090a4",
     "react": "^19.3.1",

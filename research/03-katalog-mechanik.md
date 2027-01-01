@@ -29,6 +29,7 @@ Test dla każdego pomysłu: *czy uczeń może zdobyć nagrodę, niczego nie ćwi
 | Wprowadzenie z nagrodą | Przykłady z lukami przed quizem, nieobowiązkowe. 150 punktów za lukę, raz na dział i tylko za komplet, więc samo klikanie nic nie daje (działa) |
 | Czytanie nut na melodiach | Zamiast losowych nut znane utwory. Zła nazwa brzmi źle, a uczeń od razu poprawia; fragment liczy się przy najwyżej 20% pomyłek (działa) |
 | Pomodoro | Minutnik skupienia i przerw, działa także w trakcie lekcji. 20 punktów za minutę, mniej niż za ten sam czas w zadaniach, bo Koko nie widzi, czy uczeń się uczy. Od 20 minut seria dni i skrzynka. Faza trwa najwyżej 90 minut, a następną trzeba włączyć ręcznie, więc zostawiony telefon nie zbiera punktów w nieskończoność |
+| Kalibracja pewności | W Pułapkach myślenia po wyborze odpowiedzi uczeń mówi: strzelam, chyba tak albo na pewno. Na koniec widzi swoją pewność obok trafności. Bez wpływu na punkty, bo inaczej opłacałoby się kłamać (działa) |
 | Osiągnięcia | Jawne i ukryte, także za poprawienie własnych błędów |
 | Gorące godziny | Podwójne punkty o stałych, zapowiedzianych porach w ciągu dnia |
 | Jeszcze jedno | Po lekcji największy przycisk to następna lekcja |

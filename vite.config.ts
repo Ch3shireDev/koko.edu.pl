@@ -24,6 +24,7 @@ export default defineConfig({
     },
   },
   define: { __VERSION__: JSON.stringify(`${commit}, ${new Date().toISOString().slice(0, 16).replace('T', ' ')}`) },
+  optimizeDeps: { exclude: ['cognitive-biases'] }, // ma treść w YAML, którą czyta wtyczka niżej
   plugins: [
     {
       name: 'yml',

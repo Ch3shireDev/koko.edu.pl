@@ -1,8 +1,7 @@
-import { useEffect, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
+import { Suspense, lazy, useEffect, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { COLORS, onFinish, useTimer } from 'pomodoro'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { Album } from './Album'
-import { azureKnown } from './azure'
 import { AzureScreen } from './AzureScreen'
 import { collectibles, isLoaded, load, subjects, type Subject, type Topic } from './content'
 import { DebugPanel, startDebug } from './DebugPanel'
@@ -15,9 +14,13 @@ import { finishPhase } from './pomodoro'
 import { PomodoroScreen } from './PomodoroScreen'
 import { REVIEW, due, mastery, subjectOf } from './plan'
 import { petName, progress, refresh, save, streakAlive, today, useProfile } from './progress'
+import { moduleKnown } from './rewards'
 import { Settings } from './Settings'
 import { TopicPage } from './TopicPage'
 import { WorldMap } from './WorldMap'
+
+// Cały kurs jest w osobnym pliku, wczytywanym dopiero po otwarciu.
+const BiasesScreen = lazy(() => import('./BiasesScreen'))
 
 // Druga karta zapisuje w tej samej pamięci. Powrót przyciskiem „wstecz” może pominąć zdarzenie `storage`.
 addEventListener('storage', refresh)
@@ -85,6 +88,7 @@ const theme = (subject?: Subject, topic?: Topic) => {
 }
 
 const AZURE_THEME = { '--color': '#0067b8' } as CSSProperties
+const BIASES_THEME = { '--color': '#b4325a' } as CSSProperties
 
 /** Koko na starcie: śpi w nocy, a dotknięta podskakuje. */
 function Greeting() {
@@ -135,7 +139,7 @@ export function App() {
   const lesson = topic && !chooses
 
   useEffect(() => {
-    const title = topic?.title ?? subject?.title ?? (path.startsWith('azure') ? 'Azure AI-200' : path === 'pomodoro' ? 'Pomodoro' : undefined)
+    const title = topic?.title ?? subject?.title ?? (path.startsWith('azure') ? 'Azure AI-200' : path === 'pomodoro' ? 'Pomodoro' : path.startsWith('biases') ? 'Pułapki myślenia' : undefined)
     document.title = title ? `${title} - koko.edu.pl` : homeTitle
   }, [subject, topic, path])
 
@@ -192,9 +196,13 @@ export function App() {
             <span className="card-icon">🍅</span>
             <div><h2>Pomodoro</h2><p>Skupienie i przerwy na zmianę. Punkty za każdą minutę nauki.</p></div>
           </a>
+          <a className="card wide" href="#/biases" style={BIASES_THEME}>
+            <span className="card-icon">🪤</span>
+            <div><h2>Pułapki myślenia</h2><p>{moduleKnown('biases') ? `Pytania, które umiesz: ${moduleKnown('biases')}` : 'Kurs i quiz o tym, jak mózg robi cię w konia.'}</p></div>
+          </a>
           <a className="card wide" href="#/azure" style={AZURE_THEME}>
             <span className="card-icon">☁️</span>
-            <div><h2>Azure AI-200</h2><p>{azureKnown() ? `Pytania, które umiesz: ${azureKnown()}` : 'Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.'}</p></div>
+            <div><h2>Azure AI-200</h2><p>{moduleKnown('azure') ? `Pytania, które umiesz: ${moduleKnown('azure')}` : 'Egzamin Microsoftu dla dorosłych. Pytania i artykuły po angielsku.'}</p></div>
           </a>
           {!progress.calm && (progress.loot.owned.length > 0 || progress.loot.chests > 0) && (
             <a className="card" href="#/album">
@@ -211,5 +219,13 @@ export function App() {
 
   if (path.split('/')[0] === 'azure') return <div className="themed" style={AZURE_THEME}><AzureScreen start={path.slice(6)} /><DebugPanel /></div>
   if (path === 'pomodoro') return <PomodoroPage />
+  if (path.split('/')[0] === 'biases')
+    return (
+      <div className="themed pitfalls" style={BIASES_THEME}>
+        <TopBar thin={/\/(mix|kurs|quiz)/.test(path)} />
+        <Suspense fallback={<main className="results"><Koko mood="peck" /><p>Wczytuję kurs…</p></main>}><BiasesScreen path={path.slice(7)} /></Suspense>
+        <DebugPanel />
+      </div>
+    )
   return <div className={`themed ${subject?.id ?? ''}`} style={theme(subject, topic)}><TopBar thin={!!lesson || isReviews} />{page()}<DebugPanel /></div>
 }

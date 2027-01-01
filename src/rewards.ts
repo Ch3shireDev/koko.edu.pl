@@ -1,4 +1,7 @@
-import { extendStreak, progress, save, today, type Card } from './progress'
+import type { Level } from './content'
+import { extendStreak, progress, review, save, today, type Card } from './progress'
+import { earn } from './shop'
+import { points, train } from './skill'
 
 export const CHEST_MIN = 50
 
@@ -15,3 +18,19 @@ export function finishLesson(percent: number, useful: number) {
   })
   return chest
 }
+
+/** Odpowiedź z modułu spoza przedmiotów (Azure, Pułapki myślenia): karta powtórki, poziom działu i punkty jak w lekcji. */
+export function answerModule(question: string, topic: string, level: Level, hit: boolean, combo: number) {
+  const card = progress.cards[question]
+  const skill = progress.skill[topic] ?? 0
+  const reward = hit ? points(skill, level, combo) : 0
+  save({
+    cards: { ...progress.cards, [question]: review(card, hit, today()) },
+    skill: { ...progress.skill, [topic]: train(skill, level, hit) },
+    profile: earn(progress.profile, reward),
+  })
+  return { reward, useful: isUseful(card) }
+}
+
+/** Ile pytań modułu uczeń już umie, na kartę ekranu startowego. */
+export const moduleKnown = (module: string) => Object.entries(progress.cards).filter(([id, c]) => id.startsWith(`${module}/`) && c.box > 0).length
