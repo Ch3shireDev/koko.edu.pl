@@ -317,7 +317,7 @@ tasks:
       axes: ['', 'energia']
       step: [0, 0]
       draw:
-        - { line: [[0, 25], [2, 25], [2.7, 36], [3.2, 62], [3.6, 83], [4, 90], [4.4, 87], [4.9, 76], [5.4, 66], [6, 62], [8, 62]], tone: accent }
+        - { curve: [[0, 25], [2, 25], [2.7, 36], [3.2, 62], [3.6, 83], [4, 90], [4.4, 87], [4.9, 76], [5.4, 66], [6, 62], [8, 62]], tone: accent }
         - { text: [1.1, 38], is: 'substraty' }
         - { text: [6.9, 49], is: 'produkty' }
     answer: 'Reakcja pobiera energię z otoczenia'

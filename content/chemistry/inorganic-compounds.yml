@@ -220,7 +220,7 @@ tasks:
       axes: ['°C', 'g']
       step: [50, 20]
       draw:
-        - { line: [[0, 250], [55, 250], [78, 214], [97, 214], [120, 178], [205, 178], [235, 160], [300, 160]], tone: accent }
+        - { curve: [[0, 250], [55, 250], [78, 214], [97, 214], [120, 178], [205, 178], [235, 160], [300, 160]], tone: accent }
     answer: '$CuSO_4 \cdot H_2O$'
     wrong: ['$CuSO_4 \cdot 2H_2O$', '$CuSO_4 \cdot 3H_2O$', '$CuSO_4 \cdot 4H_2O$']
     explanation: 'Masa spadła o $250 - 178 = 72$ g, a $72 : 18 = 4$, więc z 5 moli wody został 1. Ostatni znika powyżej 200 °C.'

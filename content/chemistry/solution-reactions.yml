@@ -293,13 +293,13 @@ generators:
     compute: { v: 2*k }
     question: 'Do kwasu solnego dodawano $NaOH$ o stężeniu 0,5 mol/dm³. Ile milimoli $HCl$ było na początku?'
     figure:
-      alt: 'Wykres pH od objętości dodanej zasady. pH rośnie powoli od 1, przy <v> cm³ przechodzi przez 7 i kończy się przy 13'
+      alt: 'Wykres pH od objętości dodanej zasady. pH rośnie powoli od 1, przy <v> cm³ przechodzi przez 7 i kończy się powyżej 12'
       box: [0, 0, 20, 14]
       ratio: 0.46
       axes: ['cm³ NaOH', 'pH']
       step: [2, 2]
       draw:
-        - { line: [[0, 1], [v - 2, 2], [v - 0.6, 3.2], [v - 0.2, 5], [v + 0.2, 9], [v + 0.6, 10.8], [v + 2, 12], [20, 13]], tone: accent }
+        - { curve: [[0, 1], [v - 2, 2], [v - 0.6, 3.2], [v - 0.2, 5], [v + 0.2, 9], [v + 0.6, 10.8], [v + 1.2, 11.7], [20, 12.1 + (18 - v)*0.06]], tone: accent }
     answer: k
     wrong: [v, 2*v, k + 1, k + 2, 5*v]
     option: '<value> mmol'

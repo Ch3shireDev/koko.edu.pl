@@ -1,5 +1,5 @@
 import type { Figure, Point, Shape } from './figure'
-import { trace } from './figure'
+import { smooth, trace } from './figure'
 
 const WIDTH = 300
 const FONT = 15
@@ -36,6 +36,10 @@ export function FigureView({ figure }: { figure: Figure }) {
           {s.arrow && <path className="solid" d="M0 0l-11-5v10z" transform={`translate(${end[1]}) rotate(${turn})`} />}
         </g>
       )
+    }
+    if ('curve' in s) {
+      const [start, ...rest] = smooth(s.curve)
+      return <g key={i} className={look}><path d={`M${path([start])}C${path(rest)}`} /></g>
     }
     if ('area' in s) return <polygon key={i} className={`filled ${look}`} points={path(s.area)} />
     if ('circle' in s) {

@@ -337,7 +337,7 @@ tasks:
       axes: ['cm³ NaOH', 'pH']
       step: [2, 2]
       draw:
-        - { line: [[0, 1], [6, 1.3], [10, 2], [11.4, 3.2], [11.8, 5], [12.2, 9], [12.6, 10.8], [14, 12], [20, 13]], tone: accent }
+        - { curve: [[0, 1], [6, 1.3], [10, 2], [11.4, 3.2], [11.8, 5], [12.2, 9], [12.6, 10.8], [14, 12], [20, 13]], tone: accent }
     answer: 'po 12 cm³'
     wrong: ['po 7 cm³', 'po 14 cm³', 'po 20 cm³']
     explanation: 'Kwas i zasada zobojętniły się w całości tam, gdzie pH wynosi 7, czyli po 12 cm³. Później w roztworze jest nadmiar zasady.'

@@ -239,7 +239,7 @@ tasks:
       axes: ['pm', 'energia']
       step: [40, 0]
       draw:
-        - { line: [[37, 538], [38.5, 486], [40, 439], [45, 309], [50, 215], [55, 150], [60, 106], [66, 76], [74, 64], [85, 80], [100, 132], [120, 215], [150, 322], [190, 412], [240, 465]], tone: accent }
+        - { curve: [[37, 538], [38.5, 486], [40, 439], [45, 309], [50, 215], [55, 150], [60, 106], [66, 76], [74, 64], [85, 80], [100, 132], [120, 215], [150, 322], [190, 412], [240, 465]], tone: accent }
     answer: 'około 75 pm'
     wrong: ['około 40 pm', 'około 120 pm', 'około 240 pm']
     explanation: 'Atomy ustawiają się tam, gdzie energia jest najmniejsza, czyli w najniższym punkcie krzywej. Bliżej jądra zaczynają się silnie odpychać.'

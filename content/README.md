@@ -107,6 +107,7 @@ figure:
   draw:
     - { area: [[0, 0], [4, 0], [4, 3]] } # zamalowany wielokąt
     - { line: [[0, 0], [4, 3]], arrow: true, dash: true } # łamana; strzałka na końcu
+    - { curve: [[0, 0], [1, 2], [3, 3]] } # gładka krzywa przez te punkty, x musi rosnąć; ostre załamania i skoki rysuj jako line
     - { circle: [2, 2, 1], fill: true } # środek i promień; fill zamalowuje
     - { angle: [[4, 0], [0, 0], [4, 3]], is: α } # ramię, wierzchołek, ramię; prosty bez podpisu to kwadracik
     - { dot: [1, 1], is: P }
